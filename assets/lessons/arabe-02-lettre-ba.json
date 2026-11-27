@@ -1,0 +1,49 @@
+{
+  "id": "arabe-02-lettre-ba",
+  "universe": "arabe",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "La lettre ب (ba)",
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Avant de manger, Nour dit « Bismillah ». Adam se demande : comment ce mot s'écrit-il en arabe ?",
+    "illustration": "lettre_ba",
+    "illustration_alt": "La lettre arabe ba écrite en grand"
+  },
+  "story": "Voici la lettre **ب**, qui se lit **ba**. Elle ressemble à une petite barque, avec un point en dessous. C'est la toute première lettre de **Bismillah** (بِسْمِ اللَّهِ), « au nom d'Allah ». On la trouve aussi dans **بَاب** (bab), la porte, et dans **بَيْت** (bayt), la maison.",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), verset 1",
+      "note": "La basmala, « Bismillah ar-Rahman ar-Rahim », au début de la Fatiha."
+    },
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, le son et la forme de la lettre. Prononciation des mots à faire vérifier."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot commence par la lettre ب ?",
+    "choices": [
+      {
+        "text": "بَاب (bab, la porte)",
+        "correct": true,
+        "feedback": "Bravo ! بَاب commence par ب, comme Bismillah."
+      },
+      {
+        "text": "مَاء (ma', l'eau)",
+        "correct": false,
+        "feedback": "مَاء commence par la lettre م (mim). Cherche la petite barque avec un point dessous !"
+      },
+      {
+        "text": "نُور (nour, la lumière)",
+        "correct": false,
+        "feedback": "نُور commence par la lettre ن (noun), son point est au-dessus. Essaie encore !"
+      }
+    ]
+  },
+  "mission": "Trace la lettre ب trois fois avec ton doigt, et dis « Bismillah » avant chaque repas aujourd'hui.",
+  "parent_tip": "Montrez-lui « Bismillah » écrit au début d'un Mushaf et laissez-le trouver la lettre ب tout seul."
+}

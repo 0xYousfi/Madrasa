@@ -1,0 +1,49 @@
+{
+  "id": "sira-05-pierre-noire",
+  "universe": "sira",
+  "order": 5,
+  "age_group": "6-7",
+  "title": "La Pierre noire",
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "À la récré, Adam et ses copains se disputent. Tout le monde veut être le capitaine de l'équipe, et personne ne veut céder…",
+    "illustration": "tissu_pierre",
+    "illustration_alt": "Une grande pierre noire posée au milieu d'un tissu, devant la Kaaba en construction"
+  },
+  "story": "Quand le Prophète ﷺ avait 35 ans, les gens de La Mecque reconstruisaient la Kaaba. Chaque tribu voulait l'honneur de remettre la **Pierre noire** à sa place. La dispute devenait grave. Ils décidèrent que le premier homme qui entrerait choisirait. C'était lui, **al-Amin** ! Il posa la pierre sur un tissu et demanda à chaque tribu d'en tenir un bord. Ensemble, ils la soulevèrent, puis il la plaça lui-même. Tout le monde était content.",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham",
+      "note": "Reconstruction de la Kaaba par Quraych et l'arbitrage de la Pierre noire. Passage exact à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "Même épisode, le Prophète ﷺ avait 35 ans. Chapitre et page à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Comment Adam peut-il régler la dispute ?",
+    "choices": [
+      {
+        "text": "Crier plus fort que les autres pour être capitaine",
+        "correct": false,
+        "feedback": "Crier, ça fâche tout le monde. Le Prophète ﷺ a cherché une solution juste. Essaie encore !"
+      },
+      {
+        "text": "Proposer que chacun soit capitaine à son tour",
+        "correct": true,
+        "feedback": "Bravo ! Comme le Prophète ﷺ, tu trouves une solution où chacun a sa part. Tout le monde est content."
+      },
+      {
+        "text": "Partir et ne plus jouer avec eux",
+        "correct": false,
+        "feedback": "Partir ne règle pas la dispute. Cherche une idée pour que tout le monde puisse jouer !"
+      }
+    ]
+  },
+  "mission": "La prochaine fois qu'il y a une dispute, cherche une solution où tout le monde gagne.",
+  "parent_tip": "Rappelez-lui une dispute récente avec un frère, une sœur ou un ami. Demandez-lui : « Comment al-Amin l'aurait-il réglée ? »"
+}
