@@ -46,7 +46,7 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 
 1. Crée `assets/lessons/<id>.json` avec `status: "brouillon"` et `validated_by: null`.
 2. Ajoute le nom du fichier dans `assets/lessons/index.json`.
-3. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `lettre_ba`) ou un nouveau nom : un nom inconnu affiche une image provisoire.
+3. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `lettre_ba`, `la_mecque_nuit`) ou un nouveau nom : un nom inconnu affiche une image provisoire.
 4. Crée la fiche de relecture `docs/relecture/<id>.md` (modèle ci-dessous).
 5. Lance `flutter test` : tous les tests doivent passer.
 6. Travaille sur une branche Git dédiée, jamais directement sur `main`.

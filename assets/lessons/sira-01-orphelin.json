@@ -1,0 +1,59 @@
+{
+  "id": "sira-01-orphelin",
+  "universe": "sira",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "L'orphelin de La Mecque",
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Un nouvel élève, Sami, arrive dans la classe d'Adam. Il ne connaît personne. À la récré, il reste tout seul.",
+    "illustration": "la_mecque_nuit",
+    "illustration_alt": "La Mecque la nuit : des collines, des maisons, un palmier et la lune"
+  },
+  "story": "Le Prophète ﷺ est né à La Mecque. Son papa était mort avant sa naissance. Sa maman est morte quand il avait 6 ans. Mais Allah ne l'a jamais laissé seul. Son grand-père **Abd al-Muttalib**, puis son oncle **Abou Talib** l'ont aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un refuge. Plus tard, le Prophète ﷺ a toujours pris soin des enfants seuls.",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham",
+      "note": "Mort de son père Abdallah avant sa naissance, de sa mère Amina quand il avait 6 ans, puis la protection d'Abd al-Muttalib et d'Abou Talib. Passages exacts à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "Même récit de l'enfance. Chapitre et page à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ad-Duha (93), verset 6",
+      "note": "Allah l'a trouvé orphelin et lui a donné un refuge. Sens selon le tafsir d'as-Sa'di ; traduction exacte à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 5304",
+      "note": "Hadith de Sahl ibn Sa'd sur celui qui prend en charge l'orphelin, appuyant la dernière phrase. Numéro à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que peut faire Adam pour Sami ?",
+    "choices": [
+      {
+        "text": "Le laisser seul, il finira bien par se faire des amis",
+        "correct": false,
+        "feedback": "Être seul, c'est difficile. Le Prophète ﷺ prenait soin des enfants seuls. Que pourrait faire Adam ?"
+      },
+      {
+        "text": "Aller jouer avec lui et lui présenter ses copains",
+        "correct": true,
+        "feedback": "Bravo ! Comme le Prophète ﷺ, tu prends soin de celui qui est seul. Sami a trouvé un ami."
+      },
+      {
+        "text": "Attendre que la maîtresse s'occupe de lui",
+        "correct": false,
+        "feedback": "La maîtresse peut aider, mais toi aussi tu peux faire quelque chose. Essaie encore !"
+      }
+    ]
+  },
+  "mission": "Cette semaine, va vers un enfant qui est seul et propose-lui de jouer avec toi.",
+  "parent_tip": "Expliquez-lui doucement ce qu'est un orphelin. Cherchez ensemble un geste pour des enfants qui n'ont plus leurs parents."
+}

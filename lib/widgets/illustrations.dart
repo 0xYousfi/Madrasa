@@ -30,7 +30,62 @@ class LessonIllustration extends StatelessWidget {
 final Map<String, CustomPainter> _painters = {
   'vase_casse': _BrokenVasePainter(),
   'tissu_pierre': _ClothStonePainter(),
+  'la_mecque_nuit': _MeccaNightPainter(),
 };
+
+/// La Mecque la nuit : collines, maisons, palmier, lune. Aucun personnage.
+class _MeccaNightPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 350, size.height / 150);
+    Paint p(int c) => Paint()..color = Color(c);
+
+    // Ciel, étoiles, lune
+    canvas.drawRect(const Rect.fromLTWH(0, 0, 350, 150), p(0xFF1F3557));
+    for (final o in const [Offset(30, 20), Offset(80, 40), Offset(150, 16), Offset(210, 34), Offset(250, 14), Offset(320, 44)]) {
+      canvas.drawCircle(o, 1.8, p(0xFFFFF3C4));
+    }
+    canvas.drawCircle(const Offset(290, 30), 16, p(0xFFFFE9A8));
+    canvas.drawCircle(const Offset(297, 25), 14, p(0xFF1F3557));
+
+    // Collines
+    final hills = Path()
+      ..moveTo(0, 100)
+      ..quadraticBezierTo(60, 60, 130, 92)
+      ..quadraticBezierTo(200, 58, 270, 90)
+      ..quadraticBezierTo(320, 70, 350, 86)
+      ..lineTo(350, 150)
+      ..lineTo(0, 150)
+      ..close();
+    canvas.drawPath(hills, p(0xFF6B4E3D));
+    canvas.drawRect(const Rect.fromLTWH(0, 118, 350, 32), p(0xFFC9A77C));
+
+    // Maisons
+    final wall = p(0xFFE8D3B0);
+    final window = p(0xFFF5A524);
+    for (final r in const [Rect.fromLTWH(70, 96, 40, 26), Rect.fromLTWH(118, 88, 34, 34), Rect.fromLTWH(190, 98, 44, 24)]) {
+      canvas.drawRect(r, wall);
+      canvas.drawRect(Rect.fromLTWH(r.left + r.width / 2 - 4, r.top + 8, 8, 8), window);
+    }
+
+    // Palmier
+    final trunk = Paint()
+      ..color = const Color(0xFF8A5A3B)
+      ..strokeWidth = 5
+      ..strokeCap = StrokeCap.round;
+    canvas.drawLine(const Offset(270, 122), const Offset(262, 78), trunk);
+    final leaf = Paint()
+      ..color = const Color(0xFF4F8F5B)
+      ..strokeWidth = 5
+      ..strokeCap = StrokeCap.round;
+    for (final e in const [Offset(240, 80), Offset(284, 82), Offset(250, 66), Offset(278, 66)]) {
+      canvas.drawLine(const Offset(262, 76), e, leaf);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
 
 /// Une lettre arabe en très grand, pour l'univers « Mon Arabe ».
 class _LetterArt extends StatelessWidget {
