@@ -1,0 +1,92 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:explorateurs/models/lesson.dart';
+
+/// Vérifie chaque leçon de `assets/lessons/` (voir docs/format-lecon.md).
+void main() {
+  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'arabe'};
+  const ageGroups = {'3-5', '6-7', '8-10'};
+  const statuses = {'brouillon', 'validee'};
+  const sourceTypes = {'coran', 'hadith', 'sira', 'autre'};
+
+  final index = jsonDecode(File('assets/lessons/index.json').readAsStringSync()) as List;
+
+  test('L\'index liste au moins une leçon, sans doublon', () {
+    expect(index, isNotEmpty);
+    expect(index.toSet().length, index.length);
+  });
+
+  test('Chaque fichier de leçon est dans l\'index', () {
+    final files = Directory('assets/lessons')
+        .listSync()
+        .whereType<File>()
+        .map((f) => f.uri.pathSegments.last)
+        .where((n) => n.endsWith('.json') && n != 'index.json')
+        .toSet();
+    expect(files, index.toSet());
+  });
+
+  for (final name in index) {
+    group(name as String, () {
+      final raw = jsonDecode(File('assets/lessons/$name').readAsStringSync())
+          as Map<String, dynamic>;
+      final lesson = Lesson.fromJson(raw);
+
+      test('identifiant = nom du fichier', () {
+        expect('${lesson.id}.json', name);
+      });
+
+      test('valeurs autorisées', () {
+        expect(universes, contains(lesson.universe));
+        expect(ageGroups, contains(lesson.ageGroup));
+        expect(statuses, contains(lesson.status));
+        expect(lesson.order, greaterThan(0));
+      });
+
+      test('textes remplis', () {
+        for (final t in [
+          lesson.title,
+          lesson.situation,
+          lesson.illustration,
+          lesson.illustrationAlt,
+          lesson.story,
+          lesson.question,
+          lesson.mission,
+          lesson.parentTip,
+        ]) {
+          expect(t.trim(), isNotEmpty);
+        }
+      });
+
+      test('au moins une source valide', () {
+        expect(lesson.sources, isNotEmpty);
+        for (final s in lesson.sources) {
+          expect(sourceTypes, contains(s.type));
+          expect(s.reference.trim(), isNotEmpty);
+        }
+      });
+
+      test('2 à 4 choix, exactement un correct', () {
+        expect(lesson.choices.length, inInclusiveRange(2, 4));
+        expect(lesson.choices.where((c) => c.correct).length, 1);
+        for (final c in lesson.choices) {
+          expect(c.text.trim(), isNotEmpty);
+          expect(c.feedback.trim(), isNotEmpty);
+        }
+      });
+
+      test('une leçon validée indique qui l\'a validée', () {
+        if (lesson.isValidated) {
+          expect(lesson.validatedBy?.trim(), isNotEmpty);
+        }
+      });
+
+      test('le gras (**) est bien fermé', () {
+        expect('**'.allMatches(lesson.story).length.isEven, isTrue);
+      });
+    });
+  }
+}

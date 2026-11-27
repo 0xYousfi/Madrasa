@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
+import '../models/lesson.dart';
+import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/tree.dart';
@@ -183,33 +185,38 @@ class _MissionCard extends StatelessWidget {
   }
 }
 
-class _Universe {
-  const _Universe(this.title, this.progress, this.icon, this.bg, this.fg, this.route);
+/// Progression affichée sur chaque tuile (provisoire, en attendant le suivi réel).
+const _progress = {
+  'bon_caractere': '3 / 6 leçons',
+  'sira': '1 / 5 épisodes',
+  'coran': '0 / 3 histoires',
+  'pratique': '2 / 3 leçons',
+  'arabe': 'Lettres apprises : 4 / 6',
+};
 
-  final String title;
-  final String progress;
-  final IconData icon;
-  final Color bg;
-  final Color fg;
-  final String route;
+/// Ouvre la première leçon de l'univers, ou le mini-jeu pour « Ma Pratique ».
+Future<void> _openUniverse(BuildContext context, String universeId) async {
+  if (universeId == 'pratique') {
+    Navigator.of(context).pushNamed('/jeu');
+    return;
+  }
+  final lessons = await LessonRepository.ofUniverse(universeId);
+  if (!context.mounted) return;
+  if (lessons.isEmpty) {
+    ScaffoldMessenger.of(context).showSnackBar(
+      const SnackBar(content: Text('Les leçons de cet univers arrivent bientôt.')),
+    );
+    return;
+  }
+  Navigator.of(context).pushNamed('/lecon', arguments: lessons.first.id);
 }
-
-const _universes = [
-  _Universe('Le Bon Caractère', '3 / 6 leçons', Icons.favorite_border_rounded,
-      Color(0xFFFFE3E3), Color(0xFFB4232A), '/lecon'),
-  _Universe('Le Chemin du Prophète ﷺ', '1 / 5 épisodes', Icons.route_rounded,
-      Color(0xFFE1EEFF), Color(0xFF1F4E8C), '/lecon'),
-  _Universe('Les Histoires du Coran', '0 / 3 histoires', Icons.menu_book_rounded,
-      Color(0xFFEFE6FF), Color(0xFF5B3A9E), '/lecon'),
-  _Universe('Ma Pratique', '2 / 3 leçons', Icons.water_drop_outlined,
-      Color(0xFFDDF3F1), Color(0xFF0F6B63), '/jeu'),
-];
 
 class _UniverseGrid extends StatelessWidget {
   const _UniverseGrid();
 
   @override
   Widget build(BuildContext context) {
+    final tiles = universes.where((u) => u.id != 'arabe').toList();
     return Column(
       children: [
         for (var row = 0; row < 2; row++) ...[
@@ -217,15 +224,15 @@ class _UniverseGrid extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Expanded(child: _UniverseTile(u: _universes[row * 2])),
+                Expanded(child: _UniverseTile(u: tiles[row * 2])),
                 const SizedBox(width: 10),
-                Expanded(child: _UniverseTile(u: _universes[row * 2 + 1])),
+                Expanded(child: _UniverseTile(u: tiles[row * 2 + 1])),
               ],
             ),
           ),
           const SizedBox(height: 10),
         ],
-        const _ArabicTile(),
+        _ArabicTile(u: universeById('arabe')),
       ],
     );
   }
@@ -234,7 +241,7 @@ class _UniverseGrid extends StatelessWidget {
 class _UniverseTile extends StatelessWidget {
   const _UniverseTile({required this.u});
 
-  final _Universe u;
+  final Universe u;
 
   @override
   Widget build(BuildContext context) {
@@ -243,7 +250,7 @@ class _UniverseTile extends StatelessWidget {
       borderRadius: BorderRadius.circular(18),
       child: InkWell(
         borderRadius: BorderRadius.circular(18),
-        onTap: () => Navigator.of(context).pushNamed(u.route),
+        onTap: () => _openUniverse(context, u.id),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Column(
@@ -251,9 +258,9 @@ class _UniverseTile extends StatelessWidget {
             children: [
               Icon(u.icon, size: 26, color: u.fg),
               const SizedBox(height: 6),
-              Text(u.title, style: bodyStyle(15, weight: FontWeight.w800, height: 1.2)),
+              Text(u.label, style: bodyStyle(15, weight: FontWeight.w800, height: 1.2)),
               const SizedBox(height: 4),
-              Text(u.progress, style: bodyStyle(12, color: u.fg)),
+              Text(_progress[u.id] ?? '', style: bodyStyle(12, color: u.fg)),
             ],
           ),
         ),
@@ -263,17 +270,18 @@ class _UniverseTile extends StatelessWidget {
 }
 
 class _ArabicTile extends StatelessWidget {
-  const _ArabicTile();
+  const _ArabicTile({required this.u});
+
+  final Universe u;
 
   @override
   Widget build(BuildContext context) {
-    const fg = Color(0xFF9A4A0B);
     return Material(
-      color: const Color(0xFFFFEBD9),
+      color: u.bg,
       borderRadius: BorderRadius.circular(18),
       child: InkWell(
         borderRadius: BorderRadius.circular(18),
-        onTap: () => Navigator.of(context).pushNamed('/lecon'),
+        onTap: () => _openUniverse(context, u.id),
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
           child: Row(
@@ -287,7 +295,7 @@ class _ArabicTile extends StatelessWidget {
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(12),
                   ),
-                  child: Text('ب', style: titleStyle(26, color: fg)),
+                  child: Text('ب', style: titleStyle(26, color: u.fg)),
                 ),
               ),
               const SizedBox(width: 12),
@@ -295,8 +303,8 @@ class _ArabicTile extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Mon Arabe', style: bodyStyle(15, weight: FontWeight.w800)),
-                    Text('Lettres apprises : 4 / 6', style: bodyStyle(12, color: fg)),
+                    Text(u.label, style: bodyStyle(15, weight: FontWeight.w800)),
+                    Text(_progress[u.id] ?? '', style: bodyStyle(12, color: u.fg)),
                   ],
                 ),
               ),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
+import '../models/lesson.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 
@@ -103,26 +104,7 @@ class ParentsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 12),
-                SoftCard(
-                  borderColor: _border,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text('Dernière leçon : Dire la vérité', style: titleStyle(18)),
-                      const SizedBox(height: 6),
-                      _LabeledLine(
-                        label: 'Source : ',
-                        text: 'hadith sur la véracité (Bukhari et Muslim) · validé par le comité',
-                      ),
-                      const SizedBox(height: 4),
-                      _LabeledLine(
-                        label: 'À la maison : ',
-                        text:
-                            'demandez-lui une fois où il a dit la vérité alors que c\'était difficile.',
-                      ),
-                    ],
-                  ),
-                ),
+                const _LastLessonCard(lessonId: 'bon-caractere-03-verite', border: _border),
                 const SizedBox(height: 12),
                 SoftCard(
                   borderColor: _border,
@@ -175,6 +157,43 @@ class _ProgressRow extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+class _LastLessonCard extends StatelessWidget {
+  const _LastLessonCard({required this.lessonId, required this.border});
+
+  final String lessonId;
+  final Color border;
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<Lesson?>(
+      future: LessonRepository.byId(lessonId),
+      builder: (context, snap) {
+        final lesson = snap.data;
+        if (lesson == null) return const SizedBox.shrink();
+        final sources = lesson.sources.map((s) => s.reference).join(' · ');
+        final status = lesson.isValidated
+            ? 'validée par ${lesson.validatedBy ?? 'le comité'}'
+            : 'en attente de relecture par le comité';
+        return SoftCard(
+          borderColor: border,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Dernière leçon : ${lesson.title}', style: titleStyle(18)),
+              const SizedBox(height: 6),
+              _LabeledLine(label: 'Sources : ', text: sources),
+              const SizedBox(height: 4),
+              _LabeledLine(label: 'Statut : ', text: status),
+              const SizedBox(height: 4),
+              _LabeledLine(label: 'À la maison : ', text: lesson.parentTip),
+            ],
+          ),
+        );
+      },
     );
   }
 }

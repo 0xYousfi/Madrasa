@@ -1,0 +1,39 @@
+# Format d'une leçon
+
+Chaque leçon est un fichier `.json` dans `assets/lessons/`. L'appli affiche automatiquement toute leçon listée dans `assets/lessons/index.json` : ajouter une leçon, c'est ajouter un fichier et une ligne dans l'index, sans toucher au code.
+
+Le test `test/lessons_test.dart` vérifie chaque fichier (champs obligatoires, une seule bonne réponse, au moins une source…). Lancez `flutter test` après chaque nouvelle leçon.
+
+## Structure d'une leçon
+
+Une leçon suit toujours le même chemin : **une situation du quotidien → l'histoire qui y répond → une question → une mission dans la vraie vie**.
+
+| Champ | Obligatoire | Description |
+| --- | --- | --- |
+| `id` | oui | Identifiant unique, en minuscules avec des tirets. Le même que le nom du fichier, sans `.json`. |
+| `universe` | oui | L'univers : `bon_caractere`, `sira`, `coran`, `pratique` ou `arabe`. |
+| `order` | oui | Position de la leçon dans son univers (1, 2, 3…). |
+| `age_group` | oui | Tranche d'âge : `3-5`, `6-7` ou `8-10`. |
+| `title` | oui | Titre court, affiché en haut de l'écran. |
+| `status` | oui | `brouillon` tant que le comité n'a pas relu, puis `validee`. |
+| `validated_by` | non | Nom de la personne qui a validé (obligatoire si `status` est `validee`). |
+| `situation.text` | oui | La situation du quotidien, en 1 à 3 phrases simples. |
+| `situation.illustration` | oui | Nom de l'illustration (ex. `vase_casse`). Un nom inconnu affiche une illustration provisoire. |
+| `situation.illustration_alt` | oui | Description de l'image pour l'accessibilité. |
+| `story` | oui | L'histoire ou l'enseignement qui répond à la situation. `**mot**` met un mot en gras. |
+| `sources` | oui | Au moins une source : `type` (`coran`, `hadith`, `sira`, `autre`), `reference`, et une `note` facultative. |
+| `question.prompt` | oui | La question posée à l'enfant. |
+| `question.choices` | oui | 2 à 4 choix. Chacun a `text`, `correct` (vrai ou faux) et `feedback`. **Exactement un** choix correct. |
+| `mission` | oui | L'action concrète à faire dans la vraie vie. |
+| `parent_tip` | oui | Une idée pour que le parent prolonge la discussion. |
+
+## Règles de contenu
+
+- Aucun visage ni aucune description physique des prophètes, des compagnons ou des personnes pieuses.
+- Phrases courtes, vocabulaire d'un enfant de l'âge visé.
+- Pas de sujet qui fait peur (enfer, châtiments détaillés).
+- Chaque leçon cite ses sources, et reste en `brouillon` jusqu'à la relecture du comité.
+
+## Exemple
+
+Voir `assets/lessons/bon-caractere-03-verite.json`.

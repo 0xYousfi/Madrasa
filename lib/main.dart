@@ -22,7 +22,10 @@ class ExplorateursApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (_) => const HomeScreen(),
-        '/lecon': (_) => const LessonScreen(),
+        '/lecon': (context) => LessonScreen(
+              lessonId: ModalRoute.of(context)?.settings.arguments as String? ??
+                  'bon-caractere-03-verite',
+            ),
         '/jeu': (_) => const AblutionsGameScreen(),
         '/parents': (_) => const ParentsScreen(),
       },

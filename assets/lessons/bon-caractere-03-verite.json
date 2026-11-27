@@ -1,0 +1,44 @@
+{
+  "id": "bon-caractere-03-verite",
+  "universe": "bon_caractere",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "Dire la vérité",
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Yasmine a cassé le vase de maman en jouant au ballon. Elle a peur d'être grondée…",
+    "illustration": "vase_casse",
+    "illustration_alt": "Un salon : un vase cassé par terre près d'une table"
+  },
+  "story": "Le Prophète ﷺ était surnommé **al-Amin**, « le digne de confiance », parce qu'il disait toujours la vérité, même quand c'était difficile.",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6094 ; Sahih Muslim 2607",
+      "note": "Hadith sur la véracité : la véracité mène à la bonté. Référence à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham",
+      "note": "Le surnom al-Amin donné au Prophète ﷺ avant la révélation."
+    }
+  ],
+  "question": {
+    "prompt": "Que doit faire Yasmine ?",
+    "choices": [
+      {
+        "text": "Cacher les morceaux sous le canapé",
+        "correct": false,
+        "feedback": "Hmm… et si maman marchait sur un morceau ? Réfléchis encore !"
+      },
+      {
+        "text": "Aller voir maman et lui dire la vérité",
+        "correct": true,
+        "feedback": "Bravo ! Dire la vérité, c'est être courageux. Maman pardonne, et Yasmine se sent légère."
+      }
+    ]
+  },
+  "mission": "Cette semaine, dis la vérité même quand c'est un peu difficile.",
+  "parent_tip": "Demandez-lui une fois où il a dit la vérité alors que c'était difficile."
+}

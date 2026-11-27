@@ -2,7 +2,7 @@ name: Construire et publier la version web
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
   workflow_dispatch:
 
 permissions:
@@ -45,8 +45,10 @@ jobs:
         with:
           path: build/web
 
+  # Publication en ligne seulement depuis la branche main.
   deploy:
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
