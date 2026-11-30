@@ -33,6 +33,9 @@ N'utilise **que** des sources reconnues par les savants de la Sunna.
 
 ## Règles pour les enfants
 
+Respecte aussi les 10 principes de `docs/charte-pedagogique.md` : un objectif par leçon, un enfant actif, zéro distraction, une mission datée et observable, un rôle pour le parent.
+
+
 - **Aucun visage ni description physique** des prophètes, des compagnons ou des personnes pieuses. Les illustrations montrent des décors et des objets.
 - Après le nom du Prophète, écris ﷺ.
 - Phrases courtes (15 mots maximum pour les 6-7 ans), vocabulaire simple, ton chaleureux.
@@ -51,6 +54,7 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 5. Crée la fiche de relecture `docs/relecture/<id>.md` (modèle ci-dessous).
 6. Lance `flutter test` : tous les tests doivent passer.
 7. Travaille sur une branche Git dédiée, jamais directement sur `main`.
+8. Fais relire la leçon par l'agent pédagogique (`agents/pedagogue.md`, grille de `docs/charte-pedagogique.md`) avant de l'envoyer au comité. Vise 17 / 20 ou plus.
 
 ## Fiche de relecture (modèle)
 
