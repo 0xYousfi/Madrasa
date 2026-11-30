@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../models/progress.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 
@@ -141,7 +142,10 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
                 Expanded(
                   child: PillButton(
                     label: 'Terminer',
-                    onPressed: () => Navigator.of(context).maybePop(),
+                    onPressed: () {
+                      if (_finished) progressStore.markDone('jeu:ablutions');
+                      Navigator.of(context).maybePop();
+                    },
                   ),
                 ),
               ],

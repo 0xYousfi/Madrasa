@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../models/lesson.dart';
+import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -127,7 +128,12 @@ class _LessonViewState extends State<_LessonView> {
         const SizedBox(height: 16),
         PillButton(
           label: 'J\'ai compris !',
-          onPressed: solved ? () => Navigator.of(context).maybePop() : null,
+          onPressed: solved
+              ? () {
+                  progressStore.markDone(lesson.id);
+                  Navigator.of(context).maybePop();
+                }
+              : null,
         ),
       ],
     );

@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
-import '../models/lesson.dart';
+import '../models/curriculum.dart';
+import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -185,30 +186,37 @@ class _MissionCard extends StatelessWidget {
   }
 }
 
-/// Progression affichée sur chaque tuile (provisoire, en attendant le suivi réel).
-const _progress = {
-  'bon_caractere': '3 / 6 leçons',
-  'sira': '1 / 5 épisodes',
-  'coran': '0 / 3 histoires',
-  'pratique': '2 / 3 leçons',
-  'arabe': 'Lettres apprises : 4 / 6',
-};
+/// Ouvre la carte de l'univers.
+void _openUniverse(BuildContext context, String universeId) {
+  Navigator.of(context).pushNamed('/univers', arguments: universeId);
+}
 
-/// Ouvre la première leçon de l'univers, ou le mini-jeu pour « Ma Pratique ».
-Future<void> _openUniverse(BuildContext context, String universeId) async {
-  if (universeId == 'pratique') {
-    Navigator.of(context).pushNamed('/jeu');
-    return;
-  }
-  final lessons = await LessonRepository.ofUniverse(universeId);
-  if (!context.mounted) return;
-  if (lessons.isEmpty) {
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('Les leçons de cet univers arrivent bientôt.')),
+/// « 1 / 2 étapes », calculé depuis le programme et la progression enregistrée.
+class _ProgressLabel extends StatelessWidget {
+  const _ProgressLabel({required this.universeId, required this.color});
+
+  final String universeId;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<PathStep>>(
+      future: CurriculumRepository.of(universeId),
+      builder: (context, snap) {
+        return ListenableBuilder(
+          listenable: progressStore,
+          builder: (context, _) {
+            final steps = snap.data ?? const <PathStep>[];
+            final p = countProgress(steps, progressStore.done);
+            final text = p.available == 0
+                ? 'Bientôt'
+                : '${p.done} / ${p.available} étape${p.available > 1 ? 's' : ''}';
+            return Text(text, style: bodyStyle(12, color: color));
+          },
+        );
+      },
     );
-    return;
   }
-  Navigator.of(context).pushNamed('/lecon', arguments: lessons.first.id);
 }
 
 class _UniverseGrid extends StatelessWidget {
@@ -260,7 +268,7 @@ class _UniverseTile extends StatelessWidget {
               const SizedBox(height: 6),
               Text(u.label, style: bodyStyle(15, weight: FontWeight.w800, height: 1.2)),
               const SizedBox(height: 4),
-              Text(_progress[u.id] ?? '', style: bodyStyle(12, color: u.fg)),
+              _ProgressLabel(universeId: u.id, color: u.fg),
             ],
           ),
         ),
@@ -304,7 +312,7 @@ class _ArabicTile extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(u.label, style: bodyStyle(15, weight: FontWeight.w800)),
-                    Text(_progress[u.id] ?? '', style: bodyStyle(12, color: u.fg)),
+                    _ProgressLabel(universeId: u.id, color: u.fg),
                   ],
                 ),
               ),

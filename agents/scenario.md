@@ -46,10 +46,11 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 
 1. Crée `assets/lessons/<id>.json` avec `status: "brouillon"` et `validated_by: null`.
 2. Ajoute le nom du fichier dans `assets/lessons/index.json`.
-3. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `lettre_ba`, `la_mecque_nuit`) ou un nouveau nom : un nom inconnu affiche une image provisoire.
-4. Crée la fiche de relecture `docs/relecture/<id>.md` (modèle ci-dessous).
-5. Lance `flutter test` : tous les tests doivent passer.
-6. Travaille sur une branche Git dédiée, jamais directement sur `main`.
+3. Place la leçon sur le parcours de son univers dans `assets/curriculum.json` : remplis l'étape prévue correspondante avec `"lesson": "<id>"`, ou ajoute une nouvelle étape à la bonne place. L'ordre du parcours est l'ordre de déblocage pour l'enfant.
+4. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `lettre_ba`, `la_mecque_nuit`) ou un nouveau nom : un nom inconnu affiche une image provisoire.
+5. Crée la fiche de relecture `docs/relecture/<id>.md` (modèle ci-dessous).
+6. Lance `flutter test` : tous les tests doivent passer.
+7. Travaille sur une branche Git dédiée, jamais directement sur `main`.
 
 ## Fiche de relecture (modèle)
 

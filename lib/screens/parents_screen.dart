@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../app_state.dart';
+import '../models/curriculum.dart';
 import '../models/lesson.dart';
+import '../models/progress.dart';
+import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 
@@ -17,7 +20,7 @@ class ParentsScreen extends StatelessWidget {
       backgroundColor: const Color(0xFFF6F7F9),
       body: SafeArea(
         child: ListenableBuilder(
-          listenable: appState,
+          listenable: Listenable.merge([appState, progressStore]),
           builder: (context, _) {
             final validated = appState.missionValidated;
             return ListView(
@@ -95,11 +98,26 @@ class ParentsScreen extends StatelessWidget {
                     children: [
                       Text('Progression par univers', style: titleStyle(18)),
                       const SizedBox(height: 10),
-                      const _ProgressRow('Bon Caractère', 3, 6, Color(0xFFB4232A)),
-                      const _ProgressRow('Sira', 1, 5, Color(0xFF1F4E8C)),
-                      const _ProgressRow('Histoires du Coran', 0, 3, Color(0xFF5B3A9E)),
-                      const _ProgressRow('Ma Pratique', 2, 3, Color(0xFF0F6B63)),
-                      const _ProgressRow('Mon Arabe', 4, 6, Color(0xFF9A4A0B)),
+                      const _UniverseProgress(),
+                      const Divider(height: 20),
+                      SwitchListTile(
+                        contentPadding: EdgeInsets.zero,
+                        title: Text('Débloquer toutes les étapes', style: bodyStyle(15)),
+                        subtitle: Text('Sinon, chaque étape s\'ouvre quand la précédente est terminée.',
+                            style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted)),
+                        value: progressStore.unlockAll,
+                        activeTrackColor: AppColors.green,
+                        onChanged: progressStore.setUnlockAll,
+                      ),
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: TextButton.icon(
+                          style: TextButton.styleFrom(foregroundColor: AppColors.muted),
+                          onPressed: progressStore.reset,
+                          icon: const Icon(Icons.restart_alt_rounded),
+                          label: const Text('Recommencer la progression'),
+                        ),
+                      ),
                     ],
                   ),
                 ),
@@ -128,6 +146,31 @@ class ParentsScreen extends StatelessWidget {
   }
 }
 
+/// Étapes terminées par univers, d'après le programme et la progression enregistrée.
+class _UniverseProgress extends StatelessWidget {
+  const _UniverseProgress();
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<Map<String, List<PathStep>>>(
+      future: CurriculumRepository.all(),
+      builder: (context, snap) {
+        final curriculum = snap.data ?? const <String, List<PathStep>>{};
+        return Column(
+          children: [
+            for (final u in universes)
+              Builder(builder: (context) {
+                final p = countProgress(curriculum[u.id] ?? const [], progressStore.done);
+                return _ProgressRow(u.label.replaceAll('Le ', '').replaceAll('Les ', ''),
+                    p.done, p.available, u.fg);
+              }),
+          ],
+        );
+      },
+    );
+  }
+}
+
 class _ProgressRow extends StatelessWidget {
   const _ProgressRow(this.label, this.done, this.total, this.color);
 
@@ -145,7 +188,7 @@ class _ProgressRow extends StatelessWidget {
           SizedBox(width: 128, child: Text(label, style: bodyStyle(14))),
           Expanded(
             child: ProgressBar(
-              value: done / total,
+              value: total == 0 ? 0 : done / total,
               color: color,
               track: const Color(0xFFEEF0F3),
               height: 10,
