@@ -23,25 +23,25 @@ class PathStep {
       );
 }
 
-enum StepState { done, current, open, locked, soon }
+enum StopState { done, current, open, locked, soon }
 
 /// Déblocage dans l'ordre : la première étape disponible non terminée est « en cours »,
 /// les suivantes sont verrouillées (sauf si le parent a tout débloqué).
 /// Les étapes pas encore écrites (« bientôt ») ne bloquent pas le parcours.
-List<StepState> computeStepStates(List<PathStep> steps, Set<String> done,
+List<StopState> computeStepStates(List<PathStep> steps, Set<String> done,
     {bool unlockAll = false}) {
   var currentGiven = false;
-  final states = <StepState>[];
+  final states = <StopState>[];
   for (final s in steps) {
     if (!s.isAvailable) {
-      states.add(StepState.soon);
+      states.add(StopState.soon);
     } else if (done.contains(s.key)) {
-      states.add(StepState.done);
+      states.add(StopState.done);
     } else if (!currentGiven) {
       currentGiven = true;
-      states.add(StepState.current);
+      states.add(StopState.current);
     } else {
-      states.add(unlockAll ? StepState.open : StepState.locked);
+      states.add(unlockAll ? StopState.open : StopState.locked);
     }
   }
   return states;

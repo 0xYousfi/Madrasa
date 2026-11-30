@@ -57,17 +57,17 @@ void main() {
 
     test('au départ : la première étape est en cours, les autres verrouillées', () {
       expect(computeStepStates(steps, {}),
-          [StepState.current, StepState.soon, StepState.locked, StepState.locked]);
+          [StopState.current, StopState.soon, StopState.locked, StopState.locked]);
     });
 
     test('une étape « bientôt » ne bloque pas la suite', () {
       expect(computeStepStates(steps, {'a'}),
-          [StepState.done, StepState.soon, StepState.current, StepState.locked]);
+          [StopState.done, StopState.soon, StopState.current, StopState.locked]);
     });
 
     test('le parent peut tout débloquer', () {
       expect(computeStepStates(steps, {}, unlockAll: true),
-          [StepState.current, StepState.soon, StepState.open, StepState.open]);
+          [StopState.current, StopState.soon, StopState.open, StopState.open]);
     });
 
     test('compte des étapes', () {

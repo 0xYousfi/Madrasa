@@ -24,7 +24,7 @@ class UniverseMapScreen extends StatelessWidget {
             listenable: progressStore,
             builder: (context, _) {
               final states = steps == null
-                  ? const <StepState>[]
+                  ? const <StopState>[]
                   : computeStepStates(steps, progressStore.done,
                       unlockAll: progressStore.unlockAll);
               return Column(
@@ -102,7 +102,7 @@ class _PathMap extends StatelessWidget {
 
   final Universe universe;
   final List<PathStep> steps;
-  final List<StepState> states;
+  final List<StopState> states;
 
   @override
   Widget build(BuildContext context) {
@@ -147,7 +147,7 @@ class _PathMap extends StatelessWidget {
 
   List<Widget> _stop(BuildContext context, int i, Offset c, double width) {
     final state = states[i];
-    final size = state == StepState.current ? 76.0 : 60.0;
+    final size = state == StopState.current ? 76.0 : 60.0;
     final labelOnRight = c.dx <= width / 2;
     const labelWidth = 150.0;
     final labelLeft = labelOnRight ? c.dx + size / 2 + 10 : c.dx - size / 2 - 10 - labelWidth;
@@ -190,19 +190,19 @@ class _StopLabel extends StatelessWidget {
 
   final int index;
   final String title;
-  final StepState state;
+  final StopState state;
   final bool alignRight;
 
   @override
   Widget build(BuildContext context) {
     final hint = switch (state) {
-      StepState.current => 'Commencer',
-      StepState.soon => 'Bientôt',
-      StepState.done => 'Terminé',
-      StepState.open => 'Ouvert',
-      StepState.locked => null,
+      StopState.current => 'Commencer',
+      StopState.soon => 'Bientôt',
+      StopState.done => 'Terminé',
+      StopState.open => 'Ouvert',
+      StopState.locked => null,
     };
-    final muted = state == StepState.locked || state == StepState.soon;
+    final muted = state == StopState.locked || state == StopState.soon;
     return Align(
       alignment: alignRight ? Alignment.centerRight : Alignment.centerLeft,
       child: Container(
@@ -227,7 +227,7 @@ class _StopLabel extends StatelessWidget {
               Text(
                 hint,
                 style: bodyStyle(12,
-                    color: state == StepState.current ? AppColors.sunInk : AppColors.muted),
+                    color: state == StopState.current ? AppColors.sunInk : AppColors.muted),
               ),
           ],
         ),
@@ -247,25 +247,25 @@ class _StopButton extends StatelessWidget {
 
   final int index;
   final PathStep step;
-  final StepState state;
+  final StopState state;
   final double size;
   final Color color;
 
   @override
   Widget build(BuildContext context) {
     final (Color fill, Color border, Color iconColor, IconData icon) = switch (state) {
-      StepState.done => (AppColors.green, Colors.white, Colors.white, Icons.check_rounded),
-      StepState.current => (AppColors.sun, Colors.white, AppColors.sunText, Icons.play_arrow_rounded),
-      StepState.open => (Colors.white, color, color, Icons.play_arrow_rounded),
-      StepState.locked => (Colors.white, const Color(0xFFCBD3DC), AppColors.muted, Icons.lock_outline_rounded),
-      StepState.soon => (const Color(0xFFF4F5F7), const Color(0xFFCBD3DC), AppColors.muted, Icons.hourglass_empty_rounded),
+      StopState.done => (AppColors.green, Colors.white, Colors.white, Icons.check_rounded),
+      StopState.current => (AppColors.sun, Colors.white, AppColors.sunText, Icons.play_arrow_rounded),
+      StopState.open => (Colors.white, color, color, Icons.play_arrow_rounded),
+      StopState.locked => (Colors.white, const Color(0xFFCBD3DC), AppColors.muted, Icons.lock_outline_rounded),
+      StopState.soon => (const Color(0xFFF4F5F7), const Color(0xFFCBD3DC), AppColors.muted, Icons.hourglass_empty_rounded),
     };
     final status = switch (state) {
-      StepState.done => 'terminée',
-      StepState.current => 'à commencer',
-      StepState.open => 'ouverte',
-      StepState.locked => 'verrouillée',
-      StepState.soon => 'bientôt disponible',
+      StopState.done => 'terminée',
+      StopState.current => 'à commencer',
+      StopState.open => 'ouverte',
+      StopState.locked => 'verrouillée',
+      StopState.soon => 'bientôt disponible',
     };
     return Semantics(
       button: true,
@@ -278,8 +278,8 @@ class _StopButton extends StatelessWidget {
           decoration: BoxDecoration(
             color: fill,
             shape: BoxShape.circle,
-            border: Border.all(color: border, width: state == StepState.current ? 5 : 4),
-            boxShadow: state == StepState.current
+            border: Border.all(color: border, width: state == StopState.current ? 5 : 4),
+            boxShadow: state == StopState.current
                 ? [BoxShadow(color: AppColors.sun.withValues(alpha: 0.45), spreadRadius: 6)]
                 : null,
           ),
@@ -298,13 +298,13 @@ class _StopButton extends StatelessWidget {
     }
 
     switch (state) {
-      case StepState.soon:
+      case StopState.soon:
         say('Cette étape arrive bientôt.');
-      case StepState.locked:
+      case StopState.locked:
         say('Termine d\'abord l\'étape précédente pour ouvrir celle-ci.');
-      case StepState.done:
-      case StepState.current:
-      case StepState.open:
+      case StopState.done:
+      case StopState.current:
+      case StopState.open:
         if (step.lessonId != null) {
           Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
         } else if (step.game == 'ablutions') {
@@ -324,7 +324,7 @@ class _PathPainter extends CustomPainter {
   });
 
   final List<Offset> centers;
-  final List<StepState> states;
+  final List<StopState> states;
   final Color trail;
   final Color walked;
 
@@ -346,7 +346,7 @@ class _PathPainter extends CustomPainter {
         ..moveTo(a.dx, a.dy)
         ..cubicTo(a.dx, a.dy - mid, b.dx, b.dy + mid, b.dx, b.dy);
       final paint = Paint()
-        ..color = states[i] == StepState.done ? walked : trail
+        ..color = states[i] == StopState.done ? walked : trail
         ..style = PaintingStyle.stroke
         ..strokeWidth = 14
         ..strokeCap = StrokeCap.round;
