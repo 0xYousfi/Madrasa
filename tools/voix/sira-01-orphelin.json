@@ -1,24 +1,183 @@
 {
   "video": "sira-01-orphelin",
-  "note": "« ecrit » = texte affiché (celui de la leçon) ; « dit » = même texte, écrit pour être bien prononcé par la synthèse vocale. Ne jamais changer le sens.",
+  "note": "« ecrit » = texte affiché (celui de la leçon). « dit » = ce que dit la voix : soit un texte français, soit une liste de morceaux [langue, texte] ; les noms et formules arabes sont dits par une voix arabe, en écriture arabe vocalisée. Ne jamais changer le sens.",
   "repliques": [
-    {"id": "01", "ecrit": "Lundi matin, une chaise vide se remplit dans la classe d'Adam.", "dit": "Lundi matin… une chaise vide se remplit, dans la classe d'Adam."},
-    {"id": "02", "ecrit": "C'est Sami, le nouveau.", "dit": "C'est Sami. Le nouveau."},
-    {"id": "03", "ecrit": "À la récré, Sami s'assoit tout seul sur un banc.", "dit": "À la récré, Sami s'assoit… tout seul, sur un banc."},
-    {"id": "04", "ecrit": "À La Mecque, il y a très longtemps, est né Muhammad ﷺ.", "dit": "À La Mecque, il y a très longtemps, est né Mouhammad, salla Llahou alayhi wa sallam."},
-    {"id": "05", "ecrit": "Son papa était mort avant sa naissance.", "dit": "Son papa était mort avant sa naissance."},
-    {"id": "06", "ecrit": "À six ans, il a perdu sa maman.", "dit": "À six ans, il a perdu sa maman."},
-    {"id": "07", "ecrit": "Mais Allah ne l'a pas laissé seul.", "dit": "Mais Allah… ne l'a pas laissé seul."},
-    {"id": "08", "ecrit": "Son grand-père, Abd al-Muttalib, l'a pris avec lui.", "dit": "Son grand-père, Abd al-Moutalib, l'a pris avec lui."},
-    {"id": "09", "ecrit": "À l'ombre de la Kaaba, le grand-père avait une place spéciale.", "dit": "À l'ombre de la Kaaba, le grand-père avait une place spéciale."},
-    {"id": "10", "ecrit": "Ses grands fils s'asseyaient autour, jamais dessus.", "dit": "Ses grands fils s'asseyaient autour… jamais dessus."},
-    {"id": "11", "ecrit": "Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui.", "dit": "Mais lui, il laissait le petit Mouhammad, salla Llahou alayhi wa sallam, s'y asseoir, près de lui."},
-    {"id": "12", "ecrit": "Plus tard, son oncle Abou Talib l'a aimé et protégé.", "dit": "Plus tard, son oncle Abou Tâlib l'a aimé, et protégé."},
-    {"id": "13", "ecrit": "Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un abri.", "dit": "Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin… et lui a donné un abri."},
-    {"id": "14", "ecrit": "Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis.", "dit": "Devenu grand, il a dit : celui qui s'occupe d'un orphelin… sera près de lui, au Paradis."},
-    {"id": "15", "ecrit": "Sami n'est pas orphelin.", "dit": "Sami n'est pas orphelin."},
-    {"id": "16", "ecrit": "Mais aujourd'hui, il est seul.", "dit": "Mais aujourd'hui… il est seul."},
-    {"id": "17", "ecrit": "Celui qui est seul, je vais vers lui.", "dit": "Celui qui est seul… je vais vers lui."},
-    {"id": "18", "ecrit": "Sami est seul sur son banc. Que peut faire Adam ?", "dit": "Sami est seul sur son banc. Que peut faire Adam ?"}
+    {
+      "id": "01",
+      "ecrit": "Lundi matin, une chaise vide se remplit dans la classe d'Adam.",
+      "dit": "Lundi matin… une chaise vide se remplit, dans la classe d'Adam."
+    },
+    {
+      "id": "02",
+      "ecrit": "C'est Sami, le nouveau.",
+      "dit": "C'est Sami. Le nouveau."
+    },
+    {
+      "id": "03",
+      "ecrit": "À la récré, Sami s'assoit tout seul sur un banc.",
+      "dit": "À la récré, Sami s'assoit… tout seul, sur un banc."
+    },
+    {
+      "id": "04",
+      "ecrit": "À La Mecque, il y a très longtemps, est né Muhammad ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "À La Mecque, il y a très longtemps, est né"
+        ],
+        [
+          "ar",
+          "مُحَمَّدْ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Son papa était mort avant sa naissance.",
+      "dit": "Son papa était mort avant sa naissance."
+    },
+    {
+      "id": "06",
+      "ecrit": "À six ans, il a perdu sa maman.",
+      "dit": "À six ans, il a perdu sa maman."
+    },
+    {
+      "id": "07",
+      "ecrit": "Mais Allah ne l'a pas laissé seul.",
+      "dit": [
+        [
+          "fr",
+          "Mais"
+        ],
+        [
+          "ar",
+          "اللَّهْ"
+        ],
+        [
+          "fr",
+          "ne l'a pas laissé seul."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Son grand-père, Abd al-Muttalib, l'a pris avec lui.",
+      "dit": [
+        [
+          "fr",
+          "Son grand-père,"
+        ],
+        [
+          "ar",
+          "عَبْدُ الْمُطَّلِبْ"
+        ],
+        [
+          "fr",
+          "l'a pris avec lui."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "À l'ombre de la Kaaba, le grand-père avait une place spéciale.",
+      "dit": [
+        [
+          "fr",
+          "À l'ombre de la"
+        ],
+        [
+          "ar",
+          "كَعْبَة"
+        ],
+        [
+          "fr",
+          "le grand-père avait une place spéciale."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ses grands fils s'asseyaient autour, jamais dessus.",
+      "dit": "Ses grands fils s'asseyaient autour… jamais dessus."
+    },
+    {
+      "id": "11",
+      "ecrit": "Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui.",
+      "dit": [
+        [
+          "fr",
+          "Mais lui, il laissait le petit"
+        ],
+        [
+          "ar",
+          "مُحَمَّدْ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ"
+        ],
+        [
+          "fr",
+          "s'y asseoir, près de lui."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Plus tard, son oncle Abou Talib l'a aimé et protégé.",
+      "dit": [
+        [
+          "fr",
+          "Plus tard, son oncle"
+        ],
+        [
+          "ar",
+          "أَبُو طَالِبْ"
+        ],
+        [
+          "fr",
+          "l'a aimé, et protégé."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un abri.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "ar",
+          "اللَّهْ"
+        ],
+        [
+          "fr",
+          "rappelle qu'Il l'a trouvé orphelin… et lui a donné un abri."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis.",
+      "dit": "Devenu grand, il a dit : celui qui s'occupe d'un orphelin… sera près de lui, au Paradis."
+    },
+    {
+      "id": "15",
+      "ecrit": "Sami n'est pas orphelin.",
+      "dit": "Sami n'est pas orphelin."
+    },
+    {
+      "id": "16",
+      "ecrit": "Mais aujourd'hui, il est seul.",
+      "dit": "Mais aujourd'hui… il est seul."
+    },
+    {
+      "id": "17",
+      "ecrit": "Celui qui est seul, je vais vers lui.",
+      "dit": "Celui qui est seul… je vais vers lui."
+    },
+    {
+      "id": "18",
+      "ecrit": "Sami est seul sur son banc. Que peut faire Adam ?",
+      "dit": "Sami est seul sur son banc. Que peut faire Adam ?"
+    }
   ]
 }
