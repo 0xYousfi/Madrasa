@@ -1,0 +1,58 @@
+{
+  "id": "bon-caractere-salam",
+  "universe": "bon_caractere",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "Dire « Salam »",
+  "value": {
+    "name": "Salam",
+    "meaning": "répandre la paix autour de soi"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire.",
+    "illustration": "cuisine_matin",
+    "illustration_alt": "Une cuisine le matin : une table avec des bols, une fenêtre ensoleillée"
+  },
+  "story": "Sais-tu qui a dit le tout premier salam ? C'est **Adam**, le premier homme. Allah lui a dit d'aller saluer un groupe d'anges. Adam a dit : As-salamu 'alaykum, que la paix soit sur vous. Les anges ont répondu : As-salamu 'alayka wa rahmatullah. Ils ont ajouté un cadeau : la miséricorde d'Allah ! Depuis, c'est le salut d'Adam et de tous ses enfants. Dans le Coran, Allah nous demande de répondre aussi bien, ou encore mieux. Et le Prophète ﷺ a dit que le salam fait grandir l'amour entre nous. **Je dis salam, je réponds encore mieux.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur la création d'Adam",
+      "note": "Allah dit à Adam d'aller saluer un groupe d'anges ; ils répondent en ajoutant « wa rahmatullah » ; c'est son salut et celui de ses descendants. Les autres détails du hadith ne sont pas repris. Numéros à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 86",
+      "note": "Quand on vous salue, répondez par un salut meilleur, ou rendez-le (sens selon as-Sa'di)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Abu Hurayra « Répandez le salam entre vous »",
+      "note": "Le salam fait naître l'amour entre les croyants. Rapporté au discours indirect."
+    }
+  ],
+  "question": {
+    "prompt": "Papa dit à Nour : « As-salamu 'alaykum ! » Que peut-elle répondre ?",
+    "choices": [
+      {
+        "text": "Bonjour papa",
+        "correct": false,
+        "feedback": "C'est gentil ! Mais papa a dit salam. Comment répondre aussi bien, ou mieux ?"
+      },
+      {
+        "text": "Wa 'alaykum s-salam wa rahmatullah",
+        "correct": true,
+        "feedback": "Bravo ! Comme les anges avec Adam, tu réponds encore mieux. Papa sourit."
+      },
+      {
+        "text": "Rien, elle a encore sommeil",
+        "correct": false,
+        "feedback": "On a tous sommeil le matin ! Mais un petit salam réveille le cœur. Que peut-elle dire ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis « As-salamu 'alaykum » à chaque personne de ta famille que tu retrouves.",
+  "parent_tip": "Faites un jeu : le premier qui dit salam en entrant dans une pièce gagne un sourire. Répondez toujours avec « wa rahmatullah » pour montrer l'exemple."
+}

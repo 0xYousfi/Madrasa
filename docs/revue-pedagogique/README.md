@@ -6,6 +6,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 
 | Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
 | --- | --- | --- | --- | --- |
+| [Allah m'a créé](croire-allah-createur.md) | Ma Foi | nouvelle chaîne | 18 / 20 | Avis du comité : « Al-hamdu lillah, c'est le merci qu'on dit à Allah » |
+| [Dire « Bismillah »](pratique-bismillah.md) | Pratique | nouvelle chaîne | 18 / 20 | Mission « dessin ou devoirs » à confirmer |
+| [Dire « Salam »](bon-caractere-salam.md) | Bon Caractère | nouvelle chaîne | 19 / 20 | Numéros du hadith d'Adam |
+| [Al-Fatiha](coran-al-fatiha.md) | Coran | nouvelle chaîne | 18 / 20 | **Récitation audio par une vraie voix** |
+| [La naissance du Prophète ﷺ](sira-naissance.md) | Sira | nouvelle chaîne | 19 / 20 | Cadrage confirmé par le comité (aucune fête, aucune date) |
 | [La lettre ا](arabe-01-lettre-alif.md) | Arabe | nouvelle | 19 / 20 | Son de la lettre par une vraie voix |
 | [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | 19 / 20 | Son de la lettre par une vraie voix |
 | [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |

@@ -1,0 +1,63 @@
+{
+  "id": "sira-naissance",
+  "universe": "sira",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "La naissance du Prophète ﷺ",
+  "value": {
+    "name": "Mahabba",
+    "meaning": "aimer et connaître le Prophète ﷺ"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Nour regarde des photos d'elle bébé. « Où je suis née, moi ? » Maman lui raconte, puis ajoute : « Et le Prophète ﷺ, tu sais où il est né ? »",
+    "illustration": "la_mecque_nuit",
+    "illustration_alt": "La Mecque la nuit : des collines, des maisons, un palmier et la lune"
+  },
+  "story": "Il y a très longtemps, il y avait une ville entourée de montagnes : La Mecque. Au milieu de la ville se trouvait la Kaaba, la maison d'Allah. Cette année-là, Allah avait protégé la Kaaba d'une armée venue avec des éléphants. On l'appelle l'année de l'éléphant. Un lundi, un bébé est né dans une famille respectée de La Mecque. Sa maman s'appelait **Amina**. Son grand-père lui a choisi un nom : **Muhammad**. Ce nom veut dire : celui qu'on loue beaucoup. Plus tard, le Prophète ﷺ jeûnait le lundi. Il a expliqué que c'était le jour où il était né. **Un lundi, à La Mecque : Muhammad ﷺ !**",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham",
+      "note": "Naissance à La Mecque, l'année de l'éléphant, dans le clan des Banou Hachim ; sa mère Amina ; son grand-père Abd al-Muttalib lui donne le nom de Muhammad. Passages exacts à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "Même récit. Chapitre et page à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fil (105)",
+      "note": "Allah protège la Kaaba contre l'armée de l'éléphant. Le récit détaillé est gardé pour le niveau 4."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Abu Qatada sur le jeûne du lundi",
+      "note": "Interrogé sur le jeûne du lundi, il répond que c'est le jour où il est né. Rapporté au discours indirect."
+    }
+  ],
+  "question": {
+    "prompt": "Quel jour de la semaine est né le Prophète ﷺ ?",
+    "choices": [
+      {
+        "text": "Le vendredi",
+        "correct": false,
+        "feedback": "Le vendredi est un jour très spécial, mais ce n'est pas celui-là. Quel jour jeûnait-il ?"
+      },
+      {
+        "text": "Le lundi",
+        "correct": true,
+        "feedback": "Bravo ! Un lundi, à La Mecque. Et plus tard, il jeûnait ce jour-là."
+      },
+      {
+        "text": "Le dimanche",
+        "correct": false,
+        "feedback": "Ce n'est pas ça. Souviens-toi : c'était le jour où, plus tard, il jeûnait."
+      }
+    ]
+  },
+  "mission": "Ce soir, raconte à ta famille où et quel jour est né le Prophète ﷺ.",
+  "parent_tip": "Montrez La Mecque sur une carte ou un globe, puis votre ville. Demandez-lui : « Quel jour de la semaine est-il né ? » Lundi prochain, rappelez-le-lui au petit-déjeuner."
+}

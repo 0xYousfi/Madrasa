@@ -1,0 +1,63 @@
+{
+  "id": "croire-allah-createur",
+  "universe": "croire",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "Allah m'a créé",
+  "value": {
+    "name": "Shukr",
+    "meaning": "remercier Allah pour ce qu'Il nous a donné"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : « Qui a fait tout ça ? »",
+    "illustration": "dessin_famille",
+    "illustration_alt": "Un dessin d'enfant : une maison, un arbre, le soleil et une famille"
+  },
+  "story": "Il y a longtemps, tu n'existais pas encore. Personne ne connaissait ton nom. Puis Allah t'a créé. Dans le Coran, Allah dit qu'Il est le Créateur de toute chose. Le soleil, les arbres, papa, maman : c'est Allah qui les a créés. Et toi aussi ! Quand tu es né, tu ne savais rien. Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur. Pourquoi ? Le Coran le dit : pour que tu Le remercies. Alors, comment dit-on merci à Allah ? On dit : Al-hamdu lillah ! **Allah m'a créé : Al-hamdu lillah !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Insan (76), verset 1",
+      "note": "L'homme a connu un temps où il n'était même pas une chose dont on parle (sens selon le tafsir d'as-Sa'di). Traduction à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate az-Zumar (39), verset 62",
+      "note": "Allah est le Créateur de toute chose."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nahl (16), verset 78",
+      "note": "Allah vous a fait sortir du ventre de vos mères sans rien savoir, et vous a donné l'ouïe, la vue et les cœurs, afin que vous soyez reconnaissants (sens selon as-Sa'di)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-'Alaq (96), versets 1-2",
+      "note": "Allah qui a créé, qui a créé l'homme. Référence de la fiche Notion ; non citée dans le texte."
+    }
+  ],
+  "question": {
+    "prompt": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?",
+    "choices": [
+      {
+        "text": "Bismillah",
+        "correct": false,
+        "feedback": "Bismillah, on le dit pour commencer quelque chose. Pour dire merci à Allah, quel mot dit-on ?"
+      },
+      {
+        "text": "Al-hamdu lillah",
+        "correct": true,
+        "feedback": "Oui ! Al-hamdu lillah, c'est le merci qu'on dit à Allah. Adam est content."
+      },
+      {
+        "text": "Merci maman",
+        "correct": false,
+        "feedback": "C'est bien de remercier maman ! Mais qui a créé les yeux d'Adam ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, cite trois choses qu'Allah t'a données et dis « Al-hamdu lillah » pour chacune.",
+  "parent_tip": "Au coucher, comptez ensemble sur les doigts trois cadeaux d'Allah (les yeux, la famille, la maison…). Demain matin, demandez-lui de vous en citer un nouveau."
+}

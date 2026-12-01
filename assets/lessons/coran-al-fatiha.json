@@ -1,0 +1,58 @@
+{
+  "id": "coran-al-fatiha",
+  "universe": "coran",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "Al-Fatiha",
+  "value": {
+    "name": "Du'a",
+    "meaning": "parler à Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Adam regarde papa prier. Debout, papa murmure des mots. Après la prière, Adam demande : « Qu'est-ce que tu disais, papa ? »",
+    "illustration": "tapis_priere",
+    "illustration_alt": "Un tapis de prière dans un salon calme, la lumière du soir par la fenêtre"
+  },
+  "story": "Papa disait **al-Fatiha**, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : louange à Allah, le Seigneur de tous les mondes. Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : guide-nous sur le droit chemin. Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. **Avec al-Fatiha, je parle à Allah.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), versets 1-7",
+      "note": "Sens des versets 2 et 6 selon le tafsir d'as-Sa'di. Traductions à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith qudsi d'Abu Hurayra « J'ai partagé la prière entre Moi et Mon serviteur »",
+      "note": "Allah répond à chaque verset : « Mon serviteur M'a loué »… et « à Mon serviteur ce qu'il a demandé ». Seuls deux passages sont repris."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith de 'Ubada ibn as-Samit",
+      "note": "Pas de prière sans al-Fatiha : elle est récitée dans chaque prière."
+    }
+  ],
+  "question": {
+    "prompt": "Quand on récite al-Fatiha dans la prière, que fait Allah ?",
+    "choices": [
+      {
+        "text": "Il nous écoute et Il nous répond",
+        "correct": true,
+        "feedback": "Oui ! Al-Fatiha est une conversation avec Allah. Il entend chacun de tes mots."
+      },
+      {
+        "text": "Rien, c'est seulement pour apprendre des mots",
+        "correct": false,
+        "feedback": "Ce ne sont pas que des mots à apprendre. Souviens-toi du secret : qui répond ?"
+      },
+      {
+        "text": "Il attend la fin de la prière pour écouter",
+        "correct": false,
+        "feedback": "Allah n'attend pas : Il répond à chaque verset. Écoute encore l'histoire !"
+      }
+    ]
+  },
+  "mission": "Ce soir, récite al-Fatiha avec papa ou maman avant de dormir, verset par verset.",
+  "parent_tip": "Récitez un verset, l'enfant le répète. Rappelez-lui que, dans la prière, Allah répond à chaque verset. Un verset de plus chaque soir suffit."
+}
