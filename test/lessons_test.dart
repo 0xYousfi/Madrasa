@@ -115,6 +115,13 @@ void main() {
         expect(words, lessThanOrEqualTo(130), reason: 'Histoire trop longue : $words mots');
       });
 
+      test('la vidéo, si elle existe, est bien publiée avec le site', () {
+        final video = raw['video'];
+        if (video == null) return;
+        expect(File('web/videos/$video.mp4').existsSync(), isTrue, reason: '$video.mp4');
+        expect(File('web/videos/$video.jpg').existsSync(), isTrue, reason: '$video.jpg');
+      });
+
       test('le gras (**) est bien fermé', () {
         expect('**'.allMatches(lesson.story).length.isEven, isTrue);
       });

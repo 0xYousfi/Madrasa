@@ -64,6 +64,7 @@ class Lesson {
     required this.mission,
     required this.parentTip,
     this.surah,
+    this.video,
   });
 
   final String id;
@@ -86,6 +87,9 @@ class Lesson {
 
   /// Numéro de la sourate à afficher et à écouter (leçons de Coran), sinon null.
   final int? surah;
+
+  /// Vidéo de la leçon (`web/videos/<video>.mp4` et `.jpg`), à la place de l'illustration.
+  final String? video;
 
   bool get isValidated => status == 'validee';
 
@@ -115,6 +119,7 @@ class Lesson {
       mission: j['mission'] as String,
       parentTip: j['parent_tip'] as String,
       surah: j['surah'] as int?,
+      video: j['video'] as String?,
     );
   }
 }

@@ -6,6 +6,7 @@ import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
+import '../widgets/lesson_video.dart';
 import '../widgets/narrator.dart';
 import '../widgets/surah_card.dart';
 
@@ -195,7 +196,10 @@ class _StoryCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          LessonIllustration(name: lesson.illustration, alt: lesson.illustrationAlt),
+          if (lesson.video != null)
+            LessonVideo(id: lesson.video!)
+          else
+            LessonIllustration(name: lesson.illustration, alt: lesson.illustrationAlt),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
             child: Column(
