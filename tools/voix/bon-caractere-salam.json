@@ -1,0 +1,156 @@
+{
+  "video": "bon-caractere-salam",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire.",
+      "dit": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire."
+    },
+    {
+      "id": "02",
+      "ecrit": "Sais-tu qui a dit le tout premier salam ?",
+      "dit": "Sais-tu qui a dit le tout premier salam ?"
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est Adam, le premier homme.",
+      "dit": "C'est Adam, le premier homme."
+    },
+    {
+      "id": "04",
+      "ecrit": "Allah lui a dit d'aller saluer un groupe d'anges.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a dit d'aller saluer un groupe d'anges."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Adam a dit : As-salamu 'alaykum, que la paix soit sur vous.",
+      "dit": [
+        [
+          "fr",
+          "Adam a dit :"
+        ],
+        [
+          "enreg",
+          "salam_alaykum",
+          "As-salamou alaykoum"
+        ],
+        [
+          "fr",
+          ", que la paix soit sur vous."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Les anges ont répondu : As-salamu 'alayka wa rahmatullah.",
+      "dit": [
+        [
+          "fr",
+          "Les anges ont répondu :"
+        ],
+        [
+          "enreg",
+          "salam_alayka_rahma",
+          "As-salamou alayka wa rahmatoullah."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Ils ont ajouté un cadeau : la miséricorde d'Allah !",
+      "dit": [
+        [
+          "fr",
+          "Ils ont ajouté un cadeau : la miséricorde d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Depuis, c'est le salut d'Adam et de tous ses enfants.",
+      "dit": "Depuis, c'est le salut d'Adam et de tous ses enfants."
+    },
+    {
+      "id": "09",
+      "ecrit": "Dans le Coran, Allah nous demande de répondre aussi bien, ou encore mieux.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous demande de répondre aussi bien, ou encore mieux."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et le Prophète ﷺ a dit que le salam fait grandir l'amour entre nous.",
+      "dit": [
+        [
+          "fr",
+          "Et le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", a dit que le salam fait grandir l'amour entre nous."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Je dis salam, je réponds encore mieux.",
+      "dit": "Je dis salam, je réponds encore mieux."
+    },
+    {
+      "id": "12",
+      "ecrit": "Papa dit à Nour : « As-salamu 'alaykum ! » Que peut-elle répondre ?",
+      "dit": [
+        [
+          "fr",
+          "Papa dit à Nour :"
+        ],
+        [
+          "enreg",
+          "salam_alaykum",
+          "As-salamou alaykoum !"
+        ],
+        [
+          "fr",
+          "Que peut-elle répondre ?"
+        ]
+      ]
+    }
+  ]
+}

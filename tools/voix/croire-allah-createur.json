@@ -1,0 +1,170 @@
+{
+  "video": "croire-allah-createur",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : « Qui a fait tout ça ? »",
+      "dit": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : Qui a fait tout ça ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Il y a longtemps, tu n'existais pas encore.",
+      "dit": "Il y a longtemps, tu n'existais pas encore."
+    },
+    {
+      "id": "03",
+      "ecrit": "Personne ne connaissait ton nom.",
+      "dit": "Personne ne connaissait ton nom."
+    },
+    {
+      "id": "04",
+      "ecrit": "Puis Allah t'a créé.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "t'a créé."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Dans le Coran, Allah dit qu'Il est le Créateur de toute chose.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit qu'Il est le Créateur de toute chose."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le soleil, les arbres, papa, maman : c'est Allah qui les a créés.",
+      "dit": [
+        [
+          "fr",
+          "Le soleil, les arbres, papa, maman : c'est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qui les a créés."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et toi aussi !",
+      "dit": "Et toi aussi !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Quand tu es né, tu ne savais rien.",
+      "dit": "Quand tu es né, tu ne savais rien."
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur.",
+      "dit": "Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur."
+    },
+    {
+      "id": "10",
+      "ecrit": "Pourquoi ?",
+      "dit": "Pourquoi ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Le Coran le dit : pour que tu Le remercies.",
+      "dit": "Le Coran le dit : pour que tu Le remercies."
+    },
+    {
+      "id": "12",
+      "ecrit": "Alors, comment dit-on merci à Allah ?",
+      "dit": [
+        [
+          "fr",
+          "Alors, comment dit-on merci à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "On dit : Al-hamdu lillah !",
+      "dit": [
+        [
+          "fr",
+          "On dit :"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "Al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Allah m'a créé : Al-hamdu lillah !",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "m'a créé :"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "Al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?",
+      "dit": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?"
+    }
+  ]
+}

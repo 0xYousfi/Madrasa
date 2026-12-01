@@ -1,0 +1,173 @@
+{
+  "video": "coran-al-fatiha",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Adam regarde papa prier. Debout, papa murmure des mots. Après la prière, Adam demande : « Qu'est-ce que tu disais, papa ? »",
+      "dit": "Adam regarde papa prier. Debout, papa murmure des mots. Après la prière, Adam demande : Qu'est-ce que tu disais, papa ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Papa disait al-Fatiha, « celle qui ouvre ».",
+      "dit": "Papa disait al-Fatiha, celle qui ouvre."
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est la première sourate du Coran.",
+      "dit": "C'est la première sourate du Coran."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle a sept versets, et on la récite dans chaque prière.",
+      "dit": "Elle a sept versets, et on la récite dans chaque prière."
+    },
+    {
+      "id": "05",
+      "ecrit": "Et voici un secret : quand tu la récites dans la prière, Allah te répond !",
+      "dit": [
+        [
+          "fr",
+          "Et voici un secret : quand tu la récites dans la prière,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "te répond !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Tu dis : Al-hamdu lillahi rabbi l-'alamin.",
+      "dit": [
+        [
+          "fr",
+          "Tu dis :"
+        ],
+        [
+          "coran",
+          "001002"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Cela veut dire : louange à Allah, le Seigneur de tous les mondes.",
+      "dit": [
+        [
+          "fr",
+          "Cela veut dire : louange à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", le Seigneur de tous les mondes."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Allah répond : Mon serviteur M'a loué.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "répond : Mon serviteur M'a loué."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "À la fin, tu demandes : guide-nous sur le droit chemin.",
+      "dit": [
+        [
+          "fr",
+          "À la fin, tu demandes :"
+        ],
+        [
+          "coran",
+          "001006"
+        ],
+        [
+          "fr",
+          "guide-nous sur le droit chemin."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et Allah répond : il aura ce qu'il a demandé.",
+      "dit": "Et Allah répond : il aura ce qu'il a demandé."
+    },
+    {
+      "id": "11",
+      "ecrit": "Al-Fatiha, c'est une conversation avec Allah.",
+      "dit": [
+        [
+          "fr",
+          "Al-Fatiha, c'est une conversation avec"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Avec al-Fatiha, je parle à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Avec al-Fatiha, je parle à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Quand on récite al-Fatiha dans la prière, que fait Allah ?",
+      "dit": [
+        [
+          "fr",
+          "Quand on récite al-Fatiha dans la prière, que fait"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "video": "pratique-bismillah",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Nour reçoit une lettre de sa mamie. Sur l'enveloppe, il y a des mots en arabe. Nour les montre à papa : « Qu'est-ce que c'est ? »",
+      "dit": "Nour reçoit une lettre de sa mamie. Sur l'enveloppe, il y a des mots en arabe. Nour les montre à papa : Qu'est-ce que c'est ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Papa lit : Bismillah ar-Rahman ar-Rahim.",
+      "dit": [
+        [
+          "fr",
+          "Papa lit :"
+        ],
+        [
+          "enreg",
+          "bismillah_complet",
+          "Bismillah, ar-Rahmane, ar-Rahim."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Cela veut dire : au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux.",
+      "dit": [
+        [
+          "fr",
+          "Cela veut dire : au nom d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", le Tout Miséricordieux, le Très Miséricordieux."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Coran commence par ces mots.",
+      "dit": "Le Coran commence par ces mots."
+    },
+    {
+      "id": "05",
+      "ecrit": "Presque toutes ses sourates aussi !",
+      "dit": "Presque toutes ses sourates aussi !"
+    },
+    {
+      "id": "06",
+      "ecrit": "Dans le Coran, un prophète, Souleymane, écrit une lettre à une reine.",
+      "dit": "Dans le Coran, un prophète, Souleymane, écrit une lettre à une reine."
+    },
+    {
+      "id": "07",
+      "ecrit": "Et sa lettre commence par Bismillah.",
+      "dit": [
+        [
+          "fr",
+          "Et sa lettre commence par"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Plus tard, le Prophète ﷺ a écrit à un grand roi.",
+      "dit": [
+        [
+          "fr",
+          "Plus tard, le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", a écrit à un grand roi."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Devine par quoi commençait sa lettre ?",
+      "dit": "Devine par quoi commençait sa lettre ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "Par Bismillah !",
+      "dit": [
+        [
+          "fr",
+          "Par"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Avant de manger, le Prophète ﷺ a appris à un petit garçon à dire Bismillah.",
+      "dit": [
+        [
+          "fr",
+          "Avant de manger, le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", a appris à un petit garçon à dire"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Bismillah, c'est comme ouvrir une porte avec le nom d'Allah.",
+      "dit": [
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          ", c'est comme ouvrir une porte avec le nom d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Je commence avec Bismillah.",
+      "dit": [
+        [
+          "fr",
+          "Je commence avec"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Nour va manger son goûter. Que dit-elle d'abord ?",
+      "dit": "Nour va manger son goûter. Que dit-elle d'abord ?"
+    }
+  ]
+}

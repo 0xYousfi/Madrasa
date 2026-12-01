@@ -1,0 +1,184 @@
+{
+  "video": "sira-naissance",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Nour regarde des photos d'elle bébé. « Où je suis née, moi ? »",
+      "dit": "Nour regarde des photos d'elle bébé. Où je suis née, moi ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Maman lui raconte, puis ajoute : « Et le Prophète ﷺ, tu sais où il est né ? »",
+      "dit": [
+        [
+          "fr",
+          "Maman lui raconte, puis ajoute : Et le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", tu sais où il est né ?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il y a très longtemps, il y avait une ville entourée de montagnes : La Mecque.",
+      "dit": "Il y a très longtemps, il y avait une ville entourée de montagnes : La Mecque."
+    },
+    {
+      "id": "04",
+      "ecrit": "Au milieu de la ville se trouvait la Kaaba, la maison d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Au milieu de la ville se trouvait la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          ", la maison d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Cette année-là, Allah avait protégé la Kaaba d'une armée venue avec des éléphants.",
+      "dit": [
+        [
+          "fr",
+          "Cette année-là,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "avait protégé la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "d'une armée venue avec des éléphants."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "On l'appelle l'année de l'éléphant.",
+      "dit": "On l'appelle l'année de l'éléphant."
+    },
+    {
+      "id": "07",
+      "ecrit": "Un lundi, un bébé est né dans une famille respectée de La Mecque.",
+      "dit": "Un lundi, un bébé est né dans une famille respectée de La Mecque."
+    },
+    {
+      "id": "08",
+      "ecrit": "Sa maman s'appelait Amina.",
+      "dit": "Sa maman s'appelait Amina."
+    },
+    {
+      "id": "09",
+      "ecrit": "Son grand-père lui a choisi un nom : Muhammad.",
+      "dit": [
+        [
+          "fr",
+          "Son grand-père lui a choisi un nom :"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ce nom veut dire : celui qu'on loue beaucoup.",
+      "dit": "Ce nom veut dire : celui qu'on loue beaucoup."
+    },
+    {
+      "id": "11",
+      "ecrit": "Plus tard, le Prophète ﷺ jeûnait le lundi.",
+      "dit": [
+        [
+          "fr",
+          "Plus tard, le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", jeûnait le lundi."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il a expliqué que c'était le jour où il était né.",
+      "dit": "Il a expliqué que c'était le jour où il était né."
+    },
+    {
+      "id": "13",
+      "ecrit": "Un lundi, à La Mecque : Muhammad ﷺ !",
+      "dit": [
+        [
+          "fr",
+          "Un lundi, à La Mecque :"
+        ],
+        [
+          "enreg",
+          "muhammad_saw",
+          "Mouhammad, salla Llahou alayhi wa sallam !"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Quel jour de la semaine est né le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Quel jour de la semaine est né le Prophète,"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

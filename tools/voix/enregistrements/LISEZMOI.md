@@ -2,17 +2,24 @@
 
 La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes des vidéos sont donc enregistrés par une vraie personne (un parent, un enseignant), puis insérés dans la phrase française.
 
-## Les enregistrements à faire (vidéo de l'orphelin)
+## Les enregistrements à faire
 
-| Fichier | Ce qu'il faut dire |
-| --- | --- |
-| `muhammad_saw` | Muhammad, ṣalla Llāhu ʿalayhi wa sallam (مُحَمَّدٌ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) |
-| `allah` | Allah (اللَّه) |
-| `abd_al_muttalib` | ʿAbd al-Muṭṭalib (عَبْدُ الْمُطَّلِب) |
-| `abou_talib` | Abū Ṭālib (أَبُو طَالِب) |
-| `kaaba` | al-Kaʿba (الْكَعْبَة) |
+| Fichier | Ce qu'il faut dire | Vidéos |
+| --- | --- | --- |
+| `allah` | Allah (اللَّه) | presque toutes |
+| `saw` | ṣalla Llāhu ʿalayhi wa sallam (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) | presque toutes |
+| `muhammad` | Muḥammad (مُحَمَّد) | naissance |
+| `muhammad_saw` | Muḥammad, ṣalla Llāhu ʿalayhi wa sallam | orphelin, naissance |
+| `alhamdulillah` | al-ḥamdu lillāh (الْحَمْدُ لِلَّه) | Allah m'a créé |
+| `bismillah` | bismillāh (بِسْمِ اللَّه) | Bismillah |
+| `bismillah_complet` | bismillāhi r-raḥmāni r-raḥīm | Bismillah |
+| `salam_alaykum` | as-salāmu ʿalaykum (السَّلَامُ عَلَيْكُمْ) | Salam |
+| `salam_alayka_rahma` | as-salāmu ʿalayka wa raḥmatu Llāh | Salam |
+| `kaaba` | al-Kaʿba (الْكَعْبَة) | orphelin, naissance |
+| `abd_al_muttalib` | ʿAbd al-Muṭṭalib (عَبْدُ الْمُطَّلِب) | orphelin |
+| `abou_talib` | Abū Ṭālib (أَبُو طَالِب) | orphelin |
 
-`muhammad_saw` et `allah` resserviront dans presque toutes les vidéos.
+Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 
 ## Comment enregistrer
 

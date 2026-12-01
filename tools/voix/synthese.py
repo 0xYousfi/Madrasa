@@ -60,33 +60,56 @@ def ecrire(parts, sortie):
         out.writeframes(np.concatenate(parts).tobytes())
 
 
+def phrase(segs, tmp, nom):
+    """Fabrique un morceau de phrase (sans verset récité) : wav mono à TAUX Hz."""
+    enregs = [s for s in segs if s[0] == 'enreg']
+    complet = all((ENREG / f'{s[1]}.wav').exists() for s in enregs)
+    if not enregs or not complet:
+        texte = ' '.join(s[1] if s[0] == 'fr' else s[2] for s in segs)
+        for a, b in ((' .', '.'), (' ,', ','), (' …', '…'), (' !', ' !'), ("' ", "'")):
+            texte = texte.replace(a, b)
+        if not texte.strip(' .,…!?'):
+            return None
+        m = pathlib.Path(tmp) / f'{nom}.wav'
+        dire(texte, m)
+        return lire(m)
+    silence = np.zeros(int(TAUX * PAUSE), dtype=np.int16)
+    parts = []
+    for k, s in enumerate(segs):
+        if s[0] == 'fr':
+            if not s[1].strip(' .,…!?'):
+                continue
+            m = pathlib.Path(tmp) / f'{nom}_{k}.wav'
+            dire(s[1], m)
+            parts.append(lire(m))
+        else:
+            parts += [silence, lire(ENREG / f'{s[1]}.wav'), silence]
+    return np.concatenate(parts) if parts else None
+
+
 for f in sorted(ROOT.glob('*.json')):
     d = json.loads(f.read_text(encoding='utf-8'))
     out = ROOT / 'sortie' / d['video']
     out.mkdir(parents=True, exist_ok=True)
     for r in d['repliques']:
         segs = r['dit'] if isinstance(r['dit'], list) else [['fr', r['dit']]]
-        enregs = [s for s in segs if s[0] == 'enreg']
-        complet = all((ENREG / f'{s[1]}.wav').exists() for s in enregs)
-        with tempfile.TemporaryDirectory() as tmp:
-            if not enregs or not complet:
-                texte = ' '.join(s[1] if s[0] == 'fr' else s[2] for s in segs)
-                for a, b in ((' .', '.'), (' ,', ','), (' …', '…')):
-                    texte = texte.replace(a, b)
-                m = pathlib.Path(tmp) / 'tout.wav'
-                dire(texte, m)
-                ecrire([lire(m)], out / f"{r['id']}.wav")
+        # Un verset récité (« coran ») coupe la phrase en morceaux : <id>_a.wav, <id>_b.wav…
+        # Le montage de la vidéo place le verset entre eux.
+        morceaux, cur = [], []
+        for s in segs:
+            if s[0] == 'coran':
+                morceaux.append(cur)
+                cur = []
             else:
-                silence = np.zeros(int(TAUX * PAUSE), dtype=np.int16)
-                parts = []
-                for k, s in enumerate(segs):
-                    if s[0] == 'fr':
-                        if not s[1].strip(' .,…'):
-                            continue
-                        m = pathlib.Path(tmp) / f'{k}.wav'
-                        dire(s[1], m)
-                        parts.append(lire(m))
-                    else:
-                        parts += [silence, lire(ENREG / f'{s[1]}.wav'), silence]
-                ecrire(parts, out / f"{r['id']}.wav")
-        print(out.name, r['id'], 'avec enregistrements' if enregs and complet else '')
+                cur.append(s)
+        morceaux.append(cur)
+        with tempfile.TemporaryDirectory() as tmp:
+            if len(morceaux) == 1:
+                x = phrase(morceaux[0], tmp, 'p')
+                ecrire([x], out / f"{r['id']}.wav")
+            else:
+                for k, m in enumerate(morceaux):
+                    x = phrase(m, tmp, f'p{k}') if m else None
+                    if x is not None:
+                        ecrire([x], out / f"{r['id']}_{'abcdef'[k]}.wav")
+        print(out.name, r['id'])
