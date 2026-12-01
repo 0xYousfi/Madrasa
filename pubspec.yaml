@@ -25,3 +25,5 @@ flutter:
     - assets/lessons/
     - assets/path.json
     - assets/quran/
+    - assets/quran/traduction_fr/
+    - assets/audio/quran/

@@ -1,25 +1,32 @@
-# Le Coran dans l'appli : texte et récitation
+# Le Coran dans l'appli : texte, traduction et récitation
 
-## Le texte
+Règle commune : **personne ne tape ni ne corrige à la main** le texte arabe, la traduction ou les fichiers audio, ni un agent ni un humain. Tout vient de sources officielles, par des outils, avec la trace de la source et de la version.
 
-Le texte des sourates est dans `assets/quran/<numéro>.json`. C'est le **texte uthmani de The Noble Qur'an Encyclopedia** (quranenc.com, à partir du Mushaf de Médine), repris tel quel du paquet `quran-json` 3.1.2 (licence CC-BY-SA 4.0).
+## Le texte arabe
 
-- Personne ne tape ni ne corrige ce texte à la main, ni un agent ni un humain.
-- Le test `test/quran_test.dart` vérifie le nombre de versets de chaque sourate.
-- Les 14 sourates du programme sont présentes : 1 et 102 à 114.
+`assets/quran/<numéro>.json` : **texte uthmani de The Noble Qur'an Encyclopedia** (quranenc.com, d'après le Mushaf de Médine), repris tel quel du paquet `quran-json` 3.1.2 (licence CC-BY-SA 4.0). Le test `test/quran_test.dart` vérifie le nombre de versets. Les 14 sourates du programme sont présentes : 1 et 102 à 114.
 
-Pour ajouter une sourate, la reprendre de la même source avec le même script, jamais en la recopiant.
+## La traduction française du sens
+
+`assets/quran/traduction_fr/<numéro>.json` : **traduction de Muhammad Hamidullah publiée par le Complexe du Roi Fahd pour l'impression du Noble Coran (Médine)**, dans la version diffusée par QuranEnc.com (clé `french_hameedullah`). Chaque fichier garde la source, le **numéro de version** et les notes de bas de page.
+
+Conditions de QuranEnc.com respectées : mention de la source et de la version, texte non modifié, aucune publicité, mise à jour avec la dernière version (relancer l'outil ci-dessous). Dans l'appli, seuls les renvois aux notes (« [1105] ») sont masqués à l'affichage ; le fichier reste intact.
 
 ## La récitation
 
-Chaque verset se touche pour l'écouter. Un bouton fait écouter toute la sourate, verset après verset, en commençant par Bismillah (sauf al-Fatiha, où Bismillah est le verset 1).
+`assets/audio/quran/<sourate><verset>.mp3` (par exemple `112001.mp3`) : **Ali al-Hudhaify**, imam de la Mosquée du Prophète ﷺ, récitation *murattal* lente et claire. Les fichiers sont **hébergés avec l'appli** : aucune dépendance à un site extérieur, et l'écoute marche aussi sans internet sur téléphone.
 
-- **Récitant provisoire :** Mahmoud Khalil al-Husary (récitation *murattal*, lente et claire, adaptée à l'apprentissage).
-- **Fichiers :** lus en ligne depuis everyayah.com, un fichier par verset (`001001.mp3` = sourate 1, verset 1). Il faut donc une connexion internet.
-- **Pour changer de récitant ou héberger nos propres fichiers :** modifier une seule ligne, `QuranAudio.baseUrl` dans `lib/models/quran.dart`.
+**Droits :** le Complexe du Roi Fahd offre ses enregistrements de récitations « pour leur usage libre et général dans les applications, les chaînes de diffusion et les sites internet » (https://qurancomplex.gov.sa/en/?p=3979). Les fichiers verset par verset sont repris d'everyayah.com ; la source exacte et l'empreinte de chaque fichier sont notées dans `docs/coran-sources.json`.
 
-## À décider par le comité
+## Comment les fichiers arrivent
 
-- [ ] Le choix du récitant (al-Husary, ou un autre : al-Minshawi, al-Afasy, un enseignant).
-- [ ] Les droits d'utilisation des enregistrements, et l'hébergement : garder everyayah.com, ou héberger les fichiers nous-mêmes (recommandé avant une publication à grande échelle, pour ne pas dépendre d'un site extérieur).
-- [ ] Afficher ou non une traduction du sens sous chaque verset, et laquelle.
+L'outil `tools/sources_coran.py` télécharge la récitation et la traduction de chaque sourate présente dans `assets/quran/`. Il est lancé par GitHub Actions (`.github/workflows/sources-coran.yml`) :
+- automatiquement, quand l'outil ou la liste des sourates change sur `main` ;
+- à la main, depuis l'onglet **Actions** du dépôt (« Récupérer la récitation et la traduction du Coran » → *Run workflow*), par exemple pour une nouvelle version de la traduction.
+
+Il enregistre les fichiers dans le dépôt, puis relance la publication du site.
+
+## À valider par le comité
+
+- [ ] Confirmer que l'enregistrement d'al-Hudhaify repris est bien celui du Complexe du Roi Fahd (couvert par sa licence), ou choisir un autre récitant du Complexe.
+- [ ] Comparer quelques versets de la traduction avec le livre imprimé par le Complexe (*Le Noble Coran et la traduction en langue française de ses sens*), et noter la version validée.

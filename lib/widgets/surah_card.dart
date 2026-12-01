@@ -58,17 +58,20 @@ class _SurahCardState extends State<SurahCard> {
       _playing = index;
       _all = all;
     });
-    final url = index == 0 ? QuranAudio.url(1, 1) : QuranAudio.url(widget.number, index);
+    final file = index == 0 ? QuranAudio.asset(1, 1) : QuranAudio.asset(widget.number, index);
     try {
       await _player.stop();
-      await _player.play(UrlSource(url));
+      await _player.play(AssetSource(file));
     } catch (_) {
       if (!mounted) return;
-      setState(() => _playing = null);
+      setState(() {
+        _playing = null;
+        _all = false;
+      });
       ScaffoldMessenger.of(context)
         ..hideCurrentSnackBar()
         ..showSnackBar(const SnackBar(
-            content: Text('La récitation ne se charge pas. Vérifie ta connexion internet.')));
+            content: Text('La récitation de ce verset n\'est pas encore disponible.')));
     }
   }
 
@@ -148,13 +151,19 @@ class _SurahCardState extends State<SurahCard> {
               for (var i = 0; i < surah.verses.length; i++)
                 _VerseTile(
                   text: surah.verses[i],
+                  meaning: surah.translation == null
+                      ? null
+                      : withoutNoteMarks(surah.translation![i]),
                   number: i + 1,
                   playing: _playing == i + 1,
                   color: widget.color,
                   onTap: () => _playing == i + 1 ? _stop() : _play(i + 1),
                 ),
               const SizedBox(height: 6),
-              Text('Récitation : ${QuranAudio.reciter}',
+              Text(
+                  'Récitation : ${QuranAudio.reciter}'
+                  '${surah.translation != null ? ' · Traduction du sens : Muhammad Hamidullah, '
+                      'Complexe du Roi Fahd (Médine)' : ''}',
                   style: bodyStyle(11, weight: FontWeight.w500, color: AppColors.muted)),
             ],
           ),
@@ -200,6 +209,7 @@ class _ListenAllButton extends StatelessWidget {
 class _VerseTile extends StatelessWidget {
   const _VerseTile({
     required this.text,
+    this.meaning,
     required this.number,
     required this.playing,
     required this.color,
@@ -207,6 +217,9 @@ class _VerseTile extends StatelessWidget {
   });
 
   final String text;
+
+  /// Traduction française du sens, affichée sous le verset.
+  final String? meaning;
 
   /// Numéro du verset ; null pour « Bismillah ».
   final int? number;
@@ -240,13 +253,25 @@ class _VerseTile extends StatelessWidget {
                       color: color, size: 26),
                   const SizedBox(width: 10),
                   Expanded(
-                    child: ExcludeSemantics(
-                      child: Text(
-                        text,
-                        textDirection: TextDirection.rtl,
-                        textAlign: TextAlign.right,
-                        style: quranStyle(number == null ? 22 : 26),
-                      ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        ExcludeSemantics(
+                          child: Text(
+                            text,
+                            textDirection: TextDirection.rtl,
+                            textAlign: TextAlign.right,
+                            style: quranStyle(number == null ? 22 : 26),
+                          ),
+                        ),
+                        if (meaning != null)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 6),
+                            child: Text(meaning!,
+                                style: bodyStyle(14,
+                                    weight: FontWeight.w600, color: AppColors.muted, height: 1.35)),
+                          ),
+                      ],
                     ),
                   ),
                   if (number != null) ...[

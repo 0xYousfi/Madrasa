@@ -1,0 +1,45 @@
+name: Récupérer la récitation et la traduction du Coran
+
+# Télécharge, depuis les sources officielles, la récitation verset par verset et la
+# traduction française, les enregistre dans le dépôt, puis relance la publication du site.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/sources_coran.py'
+      - 'assets/quran/*.json'
+      - '.github/workflows/sources-coran.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  recuperer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Télécharger la récitation et la traduction
+        run: python3 tools/sources_coran.py
+
+      - name: Enregistrer dans le dépôt
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/audio/quran assets/quran/traduction_fr docs/coran-sources.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+            exit 0
+          fi
+          git commit -m "Récitation et traduction du Coran (récupérées par GitHub Actions)"
+          git push
+          echo "PUBLIER=oui" >> "$GITHUB_ENV"
+
+      - name: Republier le site avec les nouveaux fichiers
+        if: always() && env.PUBLIER == 'oui'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run web.yml --ref main

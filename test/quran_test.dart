@@ -29,9 +29,24 @@ void main() {
     }
   });
 
-  test('adresse audio d\'un verset', () {
-    expect(QuranAudio.url(112, 1), endsWith('/112001.mp3'));
-    expect(QuranAudio.url(1, 7), endsWith('/001007.mp3'));
+  test('fichier audio d\'un verset', () {
+    expect(QuranAudio.asset(112, 1), 'audio/quran/112001.mp3');
+    expect(QuranAudio.asset(1, 7), 'audio/quran/001007.mp3');
+  });
+
+  test('traduction : un texte par verset, quand elle est présente', () {
+    for (final n in versesCount.keys) {
+      final file = File('assets/quran/traduction_fr/$n.json');
+      if (!file.existsSync()) continue;
+      final fr = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+      expect((fr['versets'] as List).length, versesCount[n], reason: 'sourate $n');
+      expect(fr['source'], contains('Hamidullah'));
+    }
+  });
+
+  test('les renvois aux notes sont retirés', () {
+    expect(withoutNoteMarks('Que périssent les deux mains d’Abû-Lahab [1105] et que lui-même périsse'),
+        'Que périssent les deux mains d’Abû-Lahab et que lui-même périsse');
   });
 
   test('chaque leçon avec une sourate a son texte', () {

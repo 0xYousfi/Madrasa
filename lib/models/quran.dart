@@ -11,6 +11,8 @@ class Surah {
     required this.nameAr,
     required this.verses,
     this.basmala,
+    this.translation,
+    this.translationSource,
   });
 
   final int number;
@@ -21,30 +23,56 @@ class Surah {
   /// « Bismillah » affiché avant la sourate (absent pour al-Fatiha, où c'est le verset 1).
   final String? basmala;
 
-  factory Surah.fromJson(Map<String, dynamic> j) => Surah(
-        number: j['number'] as int,
-        name: j['name'] as String,
-        nameAr: j['name_ar'] as String,
-        verses: (j['verses'] as List).cast<String>(),
-        basmala: j['basmala'] as String?,
-      );
+  /// Traduction française du sens de chaque verset (Hamidullah, Complexe du Roi Fahd),
+  /// lue depuis `assets/quran/traduction_fr/<numéro>.json`. Null si elle n'est pas encore là.
+  final List<String>? translation;
+  final String? translationSource;
+
+  factory Surah.fromJson(Map<String, dynamic> j, {Map<String, dynamic>? translation}) {
+    final verses = (j['verses'] as List).cast<String>();
+    final fr = (translation?['versets'] as List?)?.cast<String>();
+    return Surah(
+      number: j['number'] as int,
+      name: j['name'] as String,
+      nameAr: j['name_ar'] as String,
+      verses: verses,
+      basmala: j['basmala'] as String?,
+      // Une traduction incomplète n'est pas affichée.
+      translation: fr != null && fr.length == verses.length ? fr : null,
+      translationSource: translation?['source'] as String?,
+    );
+  }
 
   static final _cache = <int, Future<Surah>>{};
 
-  static Future<Surah> load(int number) => _cache[number] ??= rootBundle
-      .loadString('assets/quran/$number.json')
-      .then((raw) => Surah.fromJson(jsonDecode(raw) as Map<String, dynamic>));
+  static Future<Surah> load(int number) => _cache[number] ??= _load(number);
+
+  static Future<Surah> _load(int number) async {
+    final raw = jsonDecode(await rootBundle.loadString('assets/quran/$number.json'))
+        as Map<String, dynamic>;
+    Map<String, dynamic>? fr;
+    try {
+      fr = jsonDecode(await rootBundle.loadString('assets/quran/traduction_fr/$number.json'))
+          as Map<String, dynamic>;
+    } catch (_) {
+      fr = null;
+    }
+    return Surah.fromJson(raw, translation: fr);
+  }
 }
 
-/// La récitation, verset par verset.
-/// Le récitant et l'hébergement des fichiers sont à valider par le comité :
-/// pour changer de récitant ou héberger nos propres fichiers, il suffit de changer [baseUrl].
-class QuranAudio {
-  static const reciter = 'Mahmoud Khalil al-Husary';
-  static const baseUrl = 'https://everyayah.com/data/Husary_128kbps';
+/// Retire les renvois aux notes de bas de page, par exemple « [1105] ».
+String withoutNoteMarks(String text) =>
+    text.replaceAll(RegExp(r'\s*\[\d+\]'), '').trim();
 
-  /// Adresse du fichier audio d'un verset, par exemple `.../112001.mp3`.
-  static String url(int surah, int verse) => '$baseUrl/${_pad(surah)}${_pad(verse)}.mp3';
+/// La récitation, verset par verset : Ali al-Hudhaify (enregistrement du Complexe du Roi Fahd).
+/// Les fichiers sont hébergés avec l'appli, dans `assets/audio/quran/`, et récupérés par
+/// `tools/sources_coran.py` (voir docs/coran-texte-et-audio.md).
+class QuranAudio {
+  static const reciter = 'Ali al-Hudhaify';
+
+  /// Fichier audio d'un verset, par exemple `audio/quran/112001.mp3`.
+  static String asset(int surah, int verse) => 'audio/quran/${_pad(surah)}${_pad(verse)}.mp3';
 
   static String _pad(int n) => n.toString().padLeft(3, '0');
 }
