@@ -1,0 +1,43 @@
+name: Fabriquer la voix du narrateur
+
+# Synthèse vocale provisoire (Piper, voix française libre) pour les textes de tools/voix/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/voix/*.json'
+      - 'tools/voix/synthese.py'
+      - '.github/workflows/voix.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer Piper et la voix française
+        run: |
+          pip install piper-tts==1.2.0
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+          curl -sSLf -o voix.onnx "$base/fr_FR-siwis-medium.onnx"
+          curl -sSLf -o voix.onnx.json "$base/fr_FR-siwis-medium.onnx.json"
+
+      - name: Fabriquer les répliques
+        run: python3 tools/voix/synthese.py voix.onnx
+
+      - name: Enregistrer dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/voix/sortie
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Voix du narrateur (provisoire, Piper) fabriquée par GitHub Actions"
+          git push
