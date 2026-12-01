@@ -104,6 +104,17 @@ void main() {
         }
       });
 
+      test('histoire de 130 mots maximum pour les 6-7 ans', () {
+        if (lesson.ageGroup != '6-7') return;
+        final hasLetter = RegExp(r'[\p{L}\p{N}]', unicode: true);
+        final words = lesson.story
+            .replaceAll('**', '')
+            .split(RegExp(r'\s+'))
+            .where((w) => hasLetter.hasMatch(w))
+            .length;
+        expect(words, lessThanOrEqualTo(130), reason: 'Histoire trop longue : $words mots');
+      });
+
       test('le gras (**) est bien fermé', () {
         expect('**'.allMatches(lesson.story).length.isEven, isTrue);
       });

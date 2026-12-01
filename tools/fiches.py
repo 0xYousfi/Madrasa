@@ -17,8 +17,10 @@ FICHES = ROOT / "docs" / "relecture"
 UNIVERS = {
     "bon_caractere": "Le Bon Caractère",
     "sira": "Sira",
-    "coran": "Les Histoires du Coran",
+    "coran": "Le Coran et les Prophètes",
     "pratique": "Ma Pratique",
+    "croire": "Ma Foi",
+    "creation": "La Création d'Allah",
     "arabe": "Mon Arabe",
 }
 

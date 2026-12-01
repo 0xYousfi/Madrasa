@@ -11,16 +11,19 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |
 | [Pourquoi faire les ablutions ?](pratique-01-pourquoi-ablutions.md) | Pratique | nouvelle | 19 / 20 | Question un peu facile |
 | [Les ablutions dans l'ordre](jeu-ablutions.md) | Pratique | 16 / 20 | 19 / 20 | Ordre simplifié à valider par le comité |
-| [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | 19 / 20 | Sujet sensible : à accompagner par le parent |
+| [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | **18 / 20 (nouvelle chaîne)** | Avis du comité sur l'image forte (la place à l'ombre de la Kaaba) |
 | [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 19 / 20 | Un mauvais choix trop visible |
 | [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Histoire encore un peu longue (10 phrases) |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
+**Nouvelle exigence (1er décembre 2026) :** « prête » demande désormais 18 / 20, sans critère à 0 ni critère éliminatoire, après la vérification de l'agent Sources (`agents/README.md`). Les notes des autres leçons datent de l'ancienne grille : elles seront revues avec la nouvelle chaîne. L'orphelin est la première leçon passée par les quatre agents.
+
 ## Corrections appliquées le 1er décembre 2026
 
 - **Dire la vérité :** troisième choix (« Dire que c'est le chat »), mission datée (« Ce soir… »), phrase longue coupée, sens du hadith ajouté.
-- **L'orphelin :** message centré sur « prendre soin de celui qui est seul », phrase rassurante (« Allah prend soin de chacun de nous »), conseil aux parents concret, mission « demain à la récré ».
+- **L'orphelin (nouvelle chaîne) :** réécrite par les quatre agents. Accroche « une chaise vide se remplit », image forte de la place à l'ombre de la Kaaba, trois phrases sans source retirées par l'agent Sources, phrase à retenir, storyboard. Voir `docs/verification/` et `docs/storyboards/`.
+- **L'orphelin (première correction) :** message centré sur « prendre soin de celui qui est seul », phrase rassurante (« Allah prend soin de chacun de nous »), conseil aux parents concret, mission « demain à la récré ».
 - **La Pierre noire :** mission datée, mot « tribu » expliqué, phrase longue coupée ; l'étape al-Amin existe désormais avant elle.
 - **La lettre ب :** choix en arabe seulement, lecture de droite à gauche expliquée ; l'alif existe désormais avant elle.
 - **Le jeu des ablutions :** pictogrammes, étiquettes plus courtes, « jusqu'aux chevilles » ; leçon d'introduction ajoutée avant ; conseil aux parents dans l'espace parents.

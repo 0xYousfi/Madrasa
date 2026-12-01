@@ -13,7 +13,7 @@ Une leçon suit toujours le même chemin : **une situation du quotidien → l'hi
 | Champ | Obligatoire | Description |
 | --- | --- | --- |
 | `id` | oui | Identifiant unique, en minuscules avec des tirets. Le même que le nom du fichier, sans `.json`. |
-| `universe` | oui | L'univers : `bon_caractere`, `sira`, `coran`, `pratique` ou `arabe`. |
+| `universe` | oui | L'univers : `bon_caractere`, `sira`, `coran` (Coran et prophètes), `pratique`, `croire`, `creation` ou `arabe`. |
 | `order` | oui | Position de la leçon dans son univers (1, 2, 3…). |
 | `age_group` | oui | Tranche d'âge : `3-5`, `6-7` ou `8-10`. |
 | `title` | oui | Titre court, affiché en haut de l'écran. |

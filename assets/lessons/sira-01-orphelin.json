@@ -11,53 +11,53 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Un nouvel élève, Sami, arrive dans la classe d'Adam. Il ne connaît personne. À la récré, il reste tout seul.",
+    "text": "Lundi matin, une chaise vide se remplit dans la classe d'Adam. C'est Sami, le nouveau. À la récré, Sami s'assoit tout seul sur un banc.",
     "illustration": "la_mecque_nuit",
     "illustration_alt": "La Mecque la nuit : des collines, des maisons, un palmier et la lune"
   },
-  "story": "Le Prophète ﷺ est né à La Mecque. Son papa était mort avant sa naissance. Sa maman est morte quand il avait 6 ans. Mais Allah ne l'a jamais laissé seul. Allah prend soin de chacun de nous. Son grand-père **Abd al-Muttalib**, puis son oncle **Abou Talib** l'ont aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un refuge. Lui qui avait connu la solitude, il a toujours pris soin des enfants seuls.",
+  "story": "À La Mecque, il y a très longtemps, est né Muhammad ﷺ. Son papa était mort avant sa naissance. À six ans, il a perdu sa maman. Mais Allah ne l'a pas laissé seul. Son grand-père, **Abd al-Muttalib**, l'a pris avec lui. À l'ombre de la Kaaba, le grand-père avait une place spéciale. Ses grands fils s'asseyaient autour, jamais dessus. Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui. Plus tard, son oncle **Abou Talib** l'a aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un abri. Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis. Sami n'est pas orphelin. Mais aujourd'hui, il est seul. **Celui qui est seul, je vais vers lui.**",
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham",
-      "note": "Mort de son père Abdallah avant sa naissance, de sa mère Amina quand il avait 6 ans, puis la protection d'Abd al-Muttalib et d'Abou Talib. Passages exacts à vérifier par le comité."
+      "note": "Naissance à La Mecque ; mort d'Abdallah avant la naissance ; mort d'Amina quand il avait six ans ; Abd al-Muttalib le prend avec lui ; la place (firash) à l'ombre de la Kaaba où ses fils ne s'asseyaient pas, et où il laissait le petit Muhammad ﷺ s'asseoir ; puis la protection d'Abou Talib. Passages exacts à vérifier par le comité."
     },
     {
       "type": "sira",
       "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
-      "note": "Même récit de l'enfance. Chapitre et page à vérifier par le comité."
+      "note": "Même récit de l'enfance, dont la place à l'ombre de la Kaaba. Chapitre et page à vérifier par le comité."
     },
     {
       "type": "coran",
       "reference": "Sourate ad-Duha (93), verset 6",
-      "note": "Allah l'a trouvé orphelin et lui a donné un refuge. Sens selon le tafsir d'as-Sa'di ; traduction exacte à choisir par le comité."
+      "note": "Allah l'a trouvé orphelin et lui a donné un abri (sens selon le tafsir d'as-Sa'di). « Abri » rend « refuge » plus simple pour les 6-7 ans : traduction à valider par le comité."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 5304",
-      "note": "Hadith de Sahl ibn Sa'd sur celui qui prend en charge l'orphelin, appuyant la dernière phrase. Numéro à vérifier par le comité."
+      "reference": "Sahih al-Bukhari, hadith de Sahl ibn Sa'd sur celui qui prend en charge l'orphelin",
+      "note": "Celui qui prend en charge l'orphelin sera au Paradis près du Prophète ﷺ. Rapporté au discours indirect, sans guillemets. Numéro à vérifier par le comité (livre des bonnes manières)."
     }
   ],
   "question": {
-    "prompt": "Que peut faire Adam pour Sami ?",
+    "prompt": "Sami est seul sur son banc. Que peut faire Adam ?",
     "choices": [
       {
-        "text": "Le laisser seul, il finira bien par se faire des amis",
+        "text": "Attendre que Sami vienne lui parler",
         "correct": false,
-        "feedback": "Être seul, c'est difficile. Le Prophète ﷺ prenait soin des enfants seuls. Que pourrait faire Adam ?"
+        "feedback": "Sami est nouveau : il n'ose peut-être pas. Qui pourrait faire le premier pas ?"
       },
       {
-        "text": "Aller jouer avec lui et lui présenter ses copains",
+        "text": "Aller vers lui et l'inviter à jouer",
         "correct": true,
-        "feedback": "Bravo ! Comme le Prophète ﷺ, tu prends soin de celui qui est seul. Sami a trouvé un ami."
+        "feedback": "Bravo ! Comme ceux qui ont pris soin du petit Muhammad ﷺ, tu vas vers celui qui est seul."
       },
       {
-        "text": "Attendre que la maîtresse s'occupe de lui",
+        "text": "Dire à la maîtresse de s'occuper de lui",
         "correct": false,
-        "feedback": "La maîtresse peut aider, mais toi aussi tu peux faire quelque chose. Essaie encore !"
+        "feedback": "La maîtresse peut aider. Mais toi aussi, tu peux faire un pas vers Sami !"
       }
     ]
   },
-  "mission": "Demain à la récré, va vers un enfant qui est seul et propose-lui de jouer avec toi.",
-  "parent_tip": "Rassurez-le : sa famille et Allah prennent soin de lui. Puis préparez ensemble un dessin ou un petit colis pour une association qui aide les orphelins."
+  "mission": "Demain à la récré, cherche un enfant seul et propose-lui de jouer avec toi.",
+  "parent_tip": "Demandez-lui : « Qui a pris soin du petit Muhammad ﷺ ? » Rassurez-le : sa famille est là pour lui. Ce soir, redites ensemble la phrase à retenir, puis préparez un dessin pour une association qui aide les orphelins."
 }

@@ -45,7 +45,13 @@ L'agent pédagogique note chaque leçon sur ces critères : **2** = acquis, **1*
 | 9 | Pas à pas | La leçon est-elle à la bonne place sur le parcours ? |
 | 10 | Cohérence islamique | La valeur est-elle bien reliée au Coran, à la Sunna ou à la Sira, sans visage ni sujet effrayant ? |
 
-**Total sur 20.** 17 et plus : prête pour le comité. 13 à 16 : à améliorer. Moins de 13 : à réécrire.
+**Total sur 20.** 18 et plus, sans aucun critère à 0 : prête. 15 à 17 : à améliorer. Moins de 15 : à réécrire.
+
+Certains défauts rendent une leçon **à réécrire quelle que soit sa note** : une phrase sans source, un visage, un passage qui fait peur, une phrase de plus de 15 mots ou une histoire de plus de 130 mots (6-7 ans), une question évidente, une mission vague, un retour qui humilie. La liste complète est dans `agents/pedagogue.md`.
+
+## L'art de raconter
+
+Une leçon bien construite ne suffit pas : elle doit donner envie d'écouter et laisser une trace. L'agent Scénario applique les règles de `agents/scenario.md` (une accroche, une histoire en cinq temps, une image forte et vraie, un moment de suspense, une phrase à retenir), et l'agent Réalisateur les met en images et en sons (`agents/realisateur.md`). Toujours avec la même limite : **créatif dans le cadre, fidèle dans le fond**.
 
 ## Ce que l'appli ne fera pas
 
