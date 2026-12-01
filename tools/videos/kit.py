@@ -133,7 +133,7 @@ def wrap(text, size, maxw, tf=TF_TEXT):
     return lines
 
 
-def caption(c, text, alpha=1.0, size=38, top=False):
+def caption(c, text, alpha=1.0, size=38, top=False, age=1.0):
     """Bandeau de narration en bas de l'image."""
     if not text or alpha <= 0:
         return
@@ -142,75 +142,193 @@ def caption(c, text, alpha=1.0, size=38, top=False):
     bh = lh * len(lines) + 40
     y0 = 30 if top else H - 34 - bh
     a = int(255 * alpha)
+    k = 0.94 + 0.06 * ease(age / 0.25)
+    c.save()
+    c.translate(W / 2, y0 + bh / 2)
+    c.scale(k, k)
+    c.translate(-W / 2, -(y0 + bh / 2))
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(70, y0, W - 70, y0 + bh), 26, 26), paint(0xFFFFFF, int(232 * alpha)))
     for i, ln in enumerate(lines):
         tw = measure(ln, size)
         draw_text(c, ln, (W - tw) / 2, y0 + 20 + size * 0.95 + i * lh, size, INK, a=a)
+    c.restore()
 
 
-def captions_at(t, items, fade=0.35):
-    """items : [(début, fin, texte)] → (texte, opacité) à l'instant t."""
+def captions_at(t, items, fade=0.3):
+    """items : [(début, fin, texte)] → (texte, opacité, âge) à l'instant t."""
     for t0, t1, txt in items:
         if t0 <= t < t1:
             a = min(1.0, (t - t0) / fade, (t1 - t) / fade)
-            return txt, clamp01(a)
-    return None, 0.0
+            return txt, clamp01(a), t - t0
+    return None, 0.0, 0.0
 
 
 # ---------- Personnages d'aujourd'hui (jamais de personne pieuse) ----------
 
-def kid(c, x, y, s, skin, hair, shirt, pants=0x34506B, back=False, sitting=False, look=0.0, hair_style='short'):
-    """Enfant d'aujourd'hui, style BD simple. (x, y) = pieds ; s = échelle."""
+def blink_at(t, seed=0.0, every=3.3):
+    """1 pendant un clignement d'yeux (0,13 s), environ toutes les 3 s."""
+    ph = (t + seed * 1.7) % every
+    return 1.0 if ph < 0.13 else 0.0
+
+
+def _limb(c, x, y, angle, w, h, color):
+    c.save()
+    c.translate(x, y)
+    c.rotate(angle)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-w / 2, 0, w / 2, h), w / 2, w / 2), paint(color))
+    c.restore()
+
+
+def kid(c, x, y, s, skin, hair, shirt, pants=0x34506B, back=False, sitting=False, look=0.0,
+        hair_style='short', blink=0.0, mood='neutral', walk=None, bob=0.0, head_down=0.0, swing=0.0):
+    """Enfant d'aujourd'hui, style BD. (x, y) = pieds ; s = échelle.
+    walk : phase de marche (radians) ; bob : respiration ; head_down : 0..1 tête baissée ;
+    swing : balancement des jambes quand il est assis."""
     c.save()
     c.translate(x, y)
     c.scale(s, s)
     if sitting:
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-26, -62, 30, -40), 10, 10), paint(pants))   # cuisses
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(14, -50, 30, 0), 8, 8), paint(pants))        # jambes
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-12, -50, 4, 0), 8, 8), paint(pants))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-26, -62, 30, -40), 10, 10), paint(pants))
+        a = 10 * math.sin(swing)
+        _limb(c, 22, -50, a, 16, 52, pants)
+        _limb(c, -4, -50, -a, 16, 52, pants)
         body_y = -62
     else:
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-20, -60, -4, 0), 8, 8), paint(pants))
-        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(4, -60, 20, 0), 8, 8), paint(pants))
-        body_y = -56
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-28, body_y - 62, 28, body_y + 4), 22, 22), paint(shirt))  # corps
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-38, body_y - 56, -24, body_y - 8), 7, 7), paint(shirt))   # bras
-    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(24, body_y - 56, 38, body_y - 8), 7, 7), paint(shirt))
-    hy = body_y - 92
-    c.drawCircle(0, hy, 34, paint(skin))                                                                   # tête
+        a = 28 * math.sin(walk) if walk is not None else 0
+        _limb(c, -10, -60, a, 16, 60, pants)
+        _limb(c, 10, -60, -a, 16, 60, pants)
+        body_y = -56 - (abs(math.sin(walk)) * 4 if walk is not None else 0)
+    body_y += bob
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-28, body_y - 62, 28, body_y + 4), 22, 22), paint(shirt))
+    arm = 30 * math.sin(walk) if walk is not None else 0
+    _limb(c, -30, body_y - 54, -arm + 8, 14, 46, shirt)
+    _limb(c, 30, body_y - 54, arm - 8, 14, 46, shirt)
+    hy = body_y - 92 + head_down * 8
     if back:
+        c.drawCircle(0, hy, 34, paint(skin))
         c.drawCircle(0, hy - 4, 34, paint(hair))
+        c.restore()
+        return
+    if hair_style == 'long':
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-38, hy - 40, 38, hy + 40), 30, 30), paint(hair))
+    c.drawCircle(0, hy, 34 if hair_style == 'short' else 28, paint(skin))
+    if hair_style == 'short':
+        path = skia.Path()
+        path.addArc(skia.Rect(-35, hy - 38, 35, hy + 26), 180, 180)
+        c.drawPath(path, paint(hair))
+    ex = look * 6
+    ey = hy + 2 + head_down * 4
+    if blink > 0.5:
+        c.drawLine(-15 + ex, ey, -7 + ex, ey, paint(INK, stroke=3))
+        c.drawLine(7 + ex, ey, 15 + ex, ey, paint(INK, stroke=3))
     else:
-        if hair_style == 'short':
-            path = skia.Path()
-            path.addArc(skia.Rect(-35, hy - 38, 35, hy + 26), 180, 180)
-            c.drawPath(path, paint(hair))
-        else:  # foulard / cheveux longs
-            c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-38, hy - 40, 38, hy + 40), 30, 30), paint(hair))
-            c.drawCircle(0, hy + 2, 28, paint(skin))
-        ex = look * 6
-        c.drawCircle(-11 + ex, hy + 2, 4.2, paint(INK))
-        c.drawCircle(11 + ex, hy + 2, 4.2, paint(INK))
-        smile = skia.Path()
-        smile.addArc(skia.Rect(-9 + ex, hy + 6, 9 + ex, hy + 20), 20, 140)
-        c.drawPath(smile, paint(INK, stroke=3))
+        c.drawCircle(-11 + ex, ey, 4.2, paint(INK))
+        c.drawCircle(11 + ex, ey, 4.2, paint(INK))
+        c.drawCircle(-10 + ex, ey - 1.5, 1.3, paint(0xFFFFFF))
+        c.drawCircle(12 + ex, ey - 1.5, 1.3, paint(0xFFFFFF))
+    if mood == 'sad':
+        c.drawLine(-17 + ex, ey - 12, -6 + ex, ey - 9, paint(INK, stroke=2.5))
+        c.drawLine(6 + ex, ey - 9, 17 + ex, ey - 12, paint(INK, stroke=2.5))
+        m = skia.Path()
+        m.addArc(skia.Rect(-7 + ex, ey + 12, 7 + ex, ey + 22), 200, 140)
+        c.drawPath(m, paint(INK, stroke=3))
+    else:
+        big = 1.4 if mood == 'happy' else 1.0
+        m = skia.Path()
+        m.addArc(skia.Rect(-9 * big + ex, ey + 4, 9 * big + ex, ey + 4 + 14 * big), 20, 140)
+        c.drawPath(m, paint(INK, stroke=3))
+        c.drawCircle(-20 + ex, ey + 10, 5, paint(0xF08A7E, 70))
+        c.drawCircle(20 + ex, ey + 10, 5, paint(0xF08A7E, 70))
     c.restore()
+
+
+# ---------- Décor vivant ----------
+
+def birds(c, t, n=3, y=140, speed=60, color=0x5A4A3A, scale=1.0, seed=0):
+    for i in range(n):
+        x = ((t * speed + i * 170 + seed * 400) % (W + 300)) - 150
+        yy = y + 18 * math.sin(i * 1.7 + seed) + 6 * math.sin(t * 1.3 + i)
+        flap = math.sin(t * 9 + i * 1.3) * 7 * scale
+        p = skia.Path()
+        p.moveTo(x - 12 * scale, yy - flap)
+        p.quadTo(x - 5 * scale, yy - 3 * scale, x, yy)
+        p.quadTo(x + 5 * scale, yy - 3 * scale, x + 12 * scale, yy - flap)
+        c.drawPath(p, paint(color, 220, stroke=2.6 * scale))
+
+
+def cloud(c, x, y, s=1.0, color=0xFFFFFF, a=230):
+    for dx, dy, r in ((-40, 8, 28), (0, 0, 38), (42, 8, 30), (20, 16, 26), (-18, 16, 24)):
+        c.drawCircle(x + dx * s, y + dy * s, r * s, paint(color, a))
+
+
+def clouds(c, t, specs, color=0xFFFFFF, a=230):
+    for (x0, y, s, sp) in specs:
+        x = ((x0 + t * sp) % (W + 300)) - 150
+        cloud(c, x, y, s, color, a)
+
+
+def palm(c, x, y, h, t, seed=0.0, trunk=0x9B7650, leaf=0x5E9B57):
+    sway = 4 * math.sin(t * 1.1 + seed)
+    p = skia.Path()
+    p.moveTo(x - 6, y)
+    p.quadTo(x - 14 + sway * 0.3, y - h * 0.5, x + sway - 4, y - h)
+    p.lineTo(x + sway + 6, y - h)
+    p.quadTo(x - 2 + sway * 0.3, y - h * 0.5, x + 8, y)
+    p.close()
+    c.drawPath(p, paint(trunk))
+    tx, ty = x + sway + 1, y - h
+    for k, ang in enumerate((-160, -125, -90, -55, -20, 15, -195)):
+        a = math.radians(ang + 6 * math.sin(t * 1.6 + seed + k))
+        ln = h * (0.42 if k < 6 else 0.36)
+        ex, ey = tx + math.cos(a) * ln, ty + math.sin(a) * ln + ln * 0.35
+        q = skia.Path()
+        q.moveTo(tx, ty)
+        q.quadTo((tx + ex) / 2, (ty + ey) / 2 - ln * 0.35, ex, ey)
+        q.quadTo((tx + ex) / 2 + 6, (ty + ey) / 2 - ln * 0.12, tx, ty)
+        c.drawPath(q, paint(leaf))
+
+
+def motes(c, t, box, n=30, color=0xFFF4D0, seed=0):
+    x0, y0, x1, y1 = box
+    for i in range(n):
+        fx = ((i * 0.6180339 + seed) % 1)
+        fy = ((i * 0.4142135 + seed * 0.7) % 1)
+        x = x0 + fx * (x1 - x0) + 8 * math.sin(t * 0.7 + i)
+        y = y1 - ((fy * (y1 - y0) + t * 12) % (y1 - y0))
+        a = 0.5 + 0.5 * math.sin(t * 2 + i * 1.9)
+        c.drawCircle(x, y, 1.6 + (i % 3) * 0.7, paint(color, int(170 * a)))
+
+
+def pop(t, t0, d=0.35):
+    """Petit rebond d'apparition : 0 → 1,08 → 1."""
+    k = clamp01((t - t0) / d)
+    if k <= 0:
+        return 0.0
+    return 1 + 0.08 * math.sin(k * math.pi) if k < 1 else 1.0
 
 
 # ---------- Rendu ----------
 
 class Scene:
-    def __init__(self, name, duration, draw, fade_in=0.5, fade_out=0.5):
+    def __init__(self, name, duration, draw, fade_in=0.5, fade_out=0.5, iris=False):
         self.name, self.duration, self.draw = name, duration, draw
-        self.fade_in, self.fade_out = fade_in, fade_out
+        self.fade_in, self.fade_out, self.iris = fade_in, fade_out, iris
 
 
 def render_frame(scene, t):
     surf = skia.Surface(W, H)
     c = surf.getCanvas()
     scene.draw(c, t)
+    if scene.iris and t < 0.9:
+        r = ease(t / 0.9) * math.hypot(W, H) / 2
+        hole = skia.Path()
+        hole.setFillType(skia.PathFillType.kEvenOdd)
+        hole.addRect(skia.Rect(0, 0, W, H))
+        hole.addCircle(W / 2, H / 2, max(r, 0.1))
+        c.drawPath(hole, paint(0x1D2B24))
+        return surf.makeImageSnapshot()
     a = 1.0
-    if scene.fade_in:
+    if scene.fade_in and not scene.iris:
         a = min(a, t / scene.fade_in)
     if scene.fade_out:
         a = min(a, (scene.duration - t) / scene.fade_out)
