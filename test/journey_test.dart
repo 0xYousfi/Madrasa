@@ -7,7 +7,7 @@ import 'package:explorateurs/models/curriculum.dart';
 import 'package:explorateurs/models/journey.dart';
 
 void main() {
-  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'arabe'};
+  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'croire', 'creation', 'arabe'};
 
   group('Le chemin (assets/path.json)', () {
     late List<Level> levels;
@@ -26,6 +26,13 @@ void main() {
         expect(l.steps.where((s) => s.challengeLevel != null).length,
             l.lessonIds.isEmpty ? 0 : 1);
       }
+    });
+
+    test('la carte complète : 5 niveaux, de la graine à l\'arbre qui donne des fruits', () {
+      expect(levels.map((l) => l.id).toList(),
+          ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits']);
+      final total = levels.fold<int>(0, (n, l) => n + l.steps.length);
+      expect(total, 111, reason: '106 étapes + 5 défis, comme dans Notion');
     });
 
     test('identifiants de niveaux uniques', () {

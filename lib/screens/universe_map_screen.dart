@@ -11,7 +11,7 @@ import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
 import '../widgets/tree.dart';
 
-/// Bibliothèque : l'arbre des bonnes actions, la mission du jour et les cinq univers,
+/// Bibliothèque : l'arbre des bonnes actions, la mission du jour et les univers,
 /// pour revoir les étapes déjà ouvertes sur le chemin.
 class LibraryScreen extends StatelessWidget {
   const LibraryScreen({super.key});
@@ -126,16 +126,18 @@ class _UniverseGrid extends StatelessWidget {
     final tiles = universes.where((u) => u.id != 'arabe').toList();
     return Column(
       children: [
-        for (var row = 0; row < 2; row++) ...[
+        for (var i = 0; i < tiles.length; i += 2) ...[
           IntrinsicHeight(
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Expanded(child: _UniverseTile(u: tiles[row * 2], stops: stops[tiles[row * 2].id]!)),
+                Expanded(child: _UniverseTile(u: tiles[i], stops: stops[tiles[i].id]!)),
                 const SizedBox(width: 10),
                 Expanded(
-                    child: _UniverseTile(
-                        u: tiles[row * 2 + 1], stops: stops[tiles[row * 2 + 1].id]!)),
+                  child: i + 1 < tiles.length
+                      ? _UniverseTile(u: tiles[i + 1], stops: stops[tiles[i + 1].id]!)
+                      : const SizedBox.shrink(),
+                ),
               ],
             ),
           ),

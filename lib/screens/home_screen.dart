@@ -15,6 +15,7 @@ const levelIcons = {
   'graine': Icons.grass_rounded,
   'pousse': Icons.eco_rounded,
   'jeune-arbre': Icons.park_rounded,
+  'arbre-fleurs': Icons.local_florist_rounded,
   'arbre-fruits': Icons.forest_rounded,
 };
 

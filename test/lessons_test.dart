@@ -7,7 +7,7 @@ import 'package:explorateurs/models/lesson.dart';
 
 /// Vérifie chaque leçon de `assets/lessons/` (voir docs/format-lecon.md).
 void main() {
-  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'arabe'};
+  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'croire', 'creation', 'arabe'};
   const ageGroups = {'3-5', '6-7', '8-10'};
   const statuses = {'brouillon', 'validee'};
   const sourceTypes = {'coran', 'hadith', 'sira', 'autre'};

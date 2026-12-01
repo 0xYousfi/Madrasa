@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Les cinq univers de l'appli.
+/// Les sept univers de l'appli (les matières de la carte d'apprentissage).
 class Universe {
   const Universe({
     required this.id,
@@ -38,8 +38,8 @@ const universes = <Universe>[
   ),
   Universe(
     id: 'coran',
-    label: 'Les Histoires du Coran',
-    overline: 'LES HISTOIRES DU CORAN',
+    label: 'Le Coran et les Prophètes',
+    overline: 'LE CORAN ET LES PROPHÈTES',
     icon: Icons.menu_book_rounded,
     bg: Color(0xFFEFE6FF),
     fg: Color(0xFF5B3A9E),
@@ -51,6 +51,22 @@ const universes = <Universe>[
     icon: Icons.water_drop_outlined,
     bg: Color(0xFFDDF3F1),
     fg: Color(0xFF0F6B63),
+  ),
+  Universe(
+    id: 'croire',
+    label: 'Ma Foi',
+    overline: 'MA FOI',
+    icon: Icons.wb_sunny_outlined,
+    bg: Color(0xFFFFF4D1),
+    fg: Color(0xFF8A6100),
+  ),
+  Universe(
+    id: 'creation',
+    label: 'La Création d\'Allah',
+    overline: 'LA CRÉATION D\'ALLAH',
+    icon: Icons.nature_outlined,
+    bg: Color(0xFFE3F4DF),
+    fg: Color(0xFF2E6B2A),
   ),
   Universe(
     id: 'arabe',
