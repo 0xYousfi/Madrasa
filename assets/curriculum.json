@@ -1,35 +1,92 @@
 {
   "bon_caractere": [
-    { "title": "Dire merci" },
-    { "title": "Partager" },
-    { "title": "Dire la vérité", "lesson": "bon-caractere-03-verite" },
-    { "title": "Respecter ses parents" },
-    { "title": "Calmer sa colère" },
-    { "title": "Être propre" }
+    {
+      "title": "Dire merci"
+    },
+    {
+      "title": "Partager"
+    },
+    {
+      "title": "Dire la vérité",
+      "lesson": "bon-caractere-03-verite"
+    },
+    {
+      "title": "Respecter ses parents"
+    },
+    {
+      "title": "Calmer sa colère"
+    },
+    {
+      "title": "Être propre"
+    }
   ],
   "sira": [
-    { "title": "L'orphelin de La Mecque", "lesson": "sira-01-orphelin" },
-    { "title": "Chez Halima" },
-    { "title": "Le jeune berger" },
-    { "title": "Al-Amin, le digne de confiance" },
-    { "title": "La Pierre noire", "lesson": "sira-05-pierre-noire" }
+    {
+      "title": "L'orphelin de La Mecque",
+      "lesson": "sira-01-orphelin"
+    },
+    {
+      "title": "Chez Halima"
+    },
+    {
+      "title": "Le jeune berger"
+    },
+    {
+      "title": "Al-Amin, le digne de confiance",
+      "lesson": "sira-04-al-amin"
+    },
+    {
+      "title": "La Pierre noire",
+      "lesson": "sira-05-pierre-noire"
+    }
   ],
   "coran": [
-    { "title": "Nouh et l'arche" },
-    { "title": "Ibrahim et son père" },
-    { "title": "Youssouf pardonne à ses frères" }
+    {
+      "title": "Nouh et l'arche"
+    },
+    {
+      "title": "Ibrahim et son père"
+    },
+    {
+      "title": "Youssouf pardonne à ses frères"
+    }
   ],
   "pratique": [
-    { "title": "Les ablutions dans l'ordre", "game": "ablutions" },
-    { "title": "Les invocations du repas et du coucher" },
-    { "title": "La sourate al-Fatiha" }
+    {
+      "title": "Pourquoi faire les ablutions ?",
+      "lesson": "pratique-01-pourquoi-ablutions"
+    },
+    {
+      "title": "Les ablutions dans l'ordre",
+      "game": "ablutions"
+    },
+    {
+      "title": "Les invocations du repas et du coucher"
+    },
+    {
+      "title": "La sourate al-Fatiha"
+    }
   ],
   "arabe": [
-    { "title": "La lettre ا (alif)" },
-    { "title": "La lettre ب (ba)", "lesson": "arabe-02-lettre-ba" },
-    { "title": "La lettre ت (ta)" },
-    { "title": "La lettre ث (tha)" },
-    { "title": "La lettre ج (jim)" },
-    { "title": "La lettre ح (ha)" }
+    {
+      "title": "La lettre ا (alif)",
+      "lesson": "arabe-01-lettre-alif"
+    },
+    {
+      "title": "La lettre ب (ba)",
+      "lesson": "arabe-02-lettre-ba"
+    },
+    {
+      "title": "La lettre ت (ta)"
+    },
+    {
+      "title": "La lettre ث (tha)"
+    },
+    {
+      "title": "La lettre ج (jim)"
+    },
+    {
+      "title": "La lettre ح (ha)"
+    }
   ]
 }

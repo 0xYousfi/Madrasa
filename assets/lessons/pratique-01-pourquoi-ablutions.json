@@ -1,0 +1,53 @@
+{
+  "id": "pratique-01-pourquoi-ablutions",
+  "universe": "pratique",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "Pourquoi faire les ablutions ?",
+  "value": {
+    "name": "Tahara",
+    "meaning": "être propre devant Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Avant la prière, papa se lave les mains, le visage, les bras et les pieds. Adam le regarde et demande : pourquoi ?",
+    "illustration": "eau_robinet",
+    "illustration_alt": "Un robinet d'où coule de l'eau, une serviette et un tapis de prière"
+  },
+  "story": "Avant de prier, on fait les **ablutions** : en arabe, le **wudu'**. On se lave avec de l'eau, dans un ordre précis. Allah l'a enseigné dans le Coran, dans la sourate al-Ma'ida. Ainsi, on se présente propre devant Allah. Le Prophète ﷺ a enseigné que les petites fautes partent avec l'eau des ablutions.",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ma'ida (5), verset 6",
+      "note": "Le verset des ablutions : visage, mains jusqu'aux coudes, tête, pieds jusqu'aux chevilles. Sens selon le tafsir d'as-Sa'di ; traduction exacte à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 244",
+      "note": "Hadith d'Abu Hurayra : les fautes partent avec l'eau des ablutions. Numéro à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi fait-on les ablutions avant la prière ?",
+    "choices": [
+      {
+        "text": "Parce qu'il fait chaud",
+        "correct": false,
+        "feedback": "On fait les ablutions même quand il fait froid ! Pense à la prière. Essaie encore !"
+      },
+      {
+        "text": "Pour être propre devant Allah, comme Il l'a demandé",
+        "correct": true,
+        "feedback": "Bravo ! On se lave pour se présenter propre devant Allah, et les petites fautes partent avec l'eau."
+      },
+      {
+        "text": "Pour s'amuser avec l'eau",
+        "correct": false,
+        "feedback": "L'eau, c'est agréable, mais les ablutions ont un but plus beau. Réfléchis encore !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, regarde papa ou maman faire les ablutions et nomme chaque partie qui est lavée.",
+  "parent_tip": "Faites les ablutions côte à côte : il nomme chaque étape à voix haute avant de la faire. Ensuite, il pourra jouer au jeu des ablutions."
+}

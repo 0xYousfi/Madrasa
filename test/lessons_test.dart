@@ -84,6 +84,26 @@ void main() {
         }
       });
 
+      test('la valeur est nommée et expliquée', () {
+        expect(lesson.value.name.trim(), isNotEmpty);
+        expect(lesson.value.meaning.trim(), isNotEmpty);
+      });
+
+      test('phrases de 15 mots maximum pour les 6-7 ans', () {
+        if (lesson.ageGroup != '6-7') return;
+        final hasLetter = RegExp(r'[\p{L}\p{N}]', unicode: true);
+        for (final text in [lesson.situation, lesson.story]) {
+          for (final sentence in text.split(RegExp(r'(?<=[.!?…])\s+'))) {
+            final words = sentence
+                .replaceAll('**', '')
+                .split(RegExp(r'\s+'))
+                .where((w) => hasLetter.hasMatch(w))
+                .length;
+            expect(words, lessThanOrEqualTo(15), reason: 'Phrase trop longue : $sentence');
+          }
+        }
+      });
+
       test('le gras (**) est bien fermé', () {
         expect('**'.allMatches(lesson.story).length.isEven, isTrue);
       });

@@ -4,6 +4,10 @@
   "order": 1,
   "age_group": "6-7",
   "title": "L'orphelin de La Mecque",
+  "value": {
+    "name": "Rahma",
+    "meaning": "prendre soin de celui qui est seul"
+  },
   "status": "brouillon",
   "validated_by": null,
   "situation": {
@@ -11,7 +15,7 @@
     "illustration": "la_mecque_nuit",
     "illustration_alt": "La Mecque la nuit : des collines, des maisons, un palmier et la lune"
   },
-  "story": "Le Prophète ﷺ est né à La Mecque. Son papa était mort avant sa naissance. Sa maman est morte quand il avait 6 ans. Mais Allah ne l'a jamais laissé seul. Son grand-père **Abd al-Muttalib**, puis son oncle **Abou Talib** l'ont aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un refuge. Plus tard, le Prophète ﷺ a toujours pris soin des enfants seuls.",
+  "story": "Le Prophète ﷺ est né à La Mecque. Son papa était mort avant sa naissance. Sa maman est morte quand il avait 6 ans. Mais Allah ne l'a jamais laissé seul. Allah prend soin de chacun de nous. Son grand-père **Abd al-Muttalib**, puis son oncle **Abou Talib** l'ont aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un refuge. Lui qui avait connu la solitude, il a toujours pris soin des enfants seuls.",
   "sources": [
     {
       "type": "sira",
@@ -54,6 +58,6 @@
       }
     ]
   },
-  "mission": "Cette semaine, va vers un enfant qui est seul et propose-lui de jouer avec toi.",
-  "parent_tip": "Expliquez-lui doucement ce qu'est un orphelin. Cherchez ensemble un geste pour des enfants qui n'ont plus leurs parents."
+  "mission": "Demain à la récré, va vers un enfant qui est seul et propose-lui de jouer avec toi.",
+  "parent_tip": "Rassurez-le : sa famille et Allah prennent soin de lui. Puis préparez ensemble un dessin ou un petit colis pour une association qui aide les orphelins."
 }

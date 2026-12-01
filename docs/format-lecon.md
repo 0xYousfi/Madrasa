@@ -17,6 +17,8 @@ Une leçon suit toujours le même chemin : **une situation du quotidien → l'hi
 | `order` | oui | Position de la leçon dans son univers (1, 2, 3…). |
 | `age_group` | oui | Tranche d'âge : `3-5`, `6-7` ou `8-10`. |
 | `title` | oui | Titre court, affiché en haut de l'écran. |
+| `value.name` | oui | La valeur travaillée, par son nom (ex. `Sidq`, `Rahma`, `Amana`). |
+| `value.meaning` | oui | Son sens en quelques mots simples (ex. « dire la vérité »). |
 | `status` | oui | `brouillon` tant que le comité n'a pas relu, puis `validee`. |
 | `validated_by` | non | Nom de la personne qui a validé (obligatoire si `status` est `validee`). |
 | `situation.text` | oui | La situation du quotidien, en 1 à 3 phrases simples. |
@@ -32,9 +34,13 @@ Une leçon suit toujours le même chemin : **une situation du quotidien → l'hi
 ## Règles de contenu
 
 - Aucun visage ni aucune description physique des prophètes, des compagnons ou des personnes pieuses.
-- Phrases courtes, vocabulaire d'un enfant de l'âge visé.
+- Phrases courtes, vocabulaire d'un enfant de l'âge visé : 15 mots maximum par phrase pour les 6-7 ans (vérifié par le test).
 - Pas de sujet qui fait peur (enfer, châtiments détaillés).
 - Chaque leçon cite ses sources, et reste en `brouillon` jusqu'à la relecture du comité.
+
+## Fiches de relecture
+
+Après avoir ajouté ou modifié une leçon, lancez `python3 tools/fiches.py` : la fiche de relecture du comité (`docs/relecture/<id>.md`) est créée ou son texte est mis à jour.
 
 ## Exemple
 

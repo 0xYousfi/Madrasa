@@ -1,0 +1,48 @@
+{
+  "id": "arabe-01-lettre-alif",
+  "universe": "arabe",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "La lettre ا (alif)",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Adam regarde son grand-père lire le Coran. Il voit plein de lettres. Il se demande : par laquelle commence-t-on ?",
+    "illustration": "lettre_alif",
+    "illustration_alt": "La lettre arabe alif écrite en grand"
+  },
+  "story": "La première lettre de l'alphabet arabe est **ا**, l'**alif**. C'est un simple trait, tout droit, comme un bâton. En arabe, on lit de droite à gauche : la première lettre est à droite. L'alif est la première lettre du nom **Allah** (الله). On la trouve aussi au début de **أَسَد** (assad), le lion.",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et la place de l'alif. Prononciation et voyelles des mots à faire vérifier."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot commence par la lettre ا ? Regarde bien la première lettre, à droite.",
+    "choices": [
+      {
+        "text": "بَاب",
+        "correct": false,
+        "feedback": "بَاب commence par ب, la petite barque. Cherche le trait tout droit !"
+      },
+      {
+        "text": "نُور",
+        "correct": false,
+        "feedback": "نُور commence par ن (noun). L'alif, lui, est un trait tout droit. Essaie encore !"
+      },
+      {
+        "text": "أَسَد",
+        "correct": true,
+        "feedback": "Bravo ! أَسَد (assad) veut dire « le lion ». Il commence par l'alif, tout droit comme un bâton."
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, trace l'alif trois fois avec ton doigt, bien droit, de haut en bas.",
+  "parent_tip": "Montrez-lui le mot « Allah » écrit dans un Mushaf ou sur un mur de la maison, et laissez-le trouver l'alif."
+}

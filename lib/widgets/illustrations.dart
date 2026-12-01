@@ -13,8 +13,9 @@ class LessonIllustration extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final Widget art;
-    if (name == 'lettre_ba') {
-      art = const _LetterArt(letter: 'ب', color: Color(0xFF9A4A0B), bg: Color(0xFFFFEBD9));
+    final letter = _letters[name];
+    if (letter != null) {
+      art = _LetterArt(letter: letter, color: const Color(0xFF9A4A0B), bg: const Color(0xFFFFEBD9));
     } else {
       final painter = _painters[name];
       art = painter != null ? CustomPaint(painter: painter) : const _Placeholder();
@@ -27,11 +28,110 @@ class LessonIllustration extends StatelessWidget {
   }
 }
 
+/// Illustrations « lettre_<nom> » : la lettre arabe en très grand.
+const _letters = {
+  'lettre_alif': 'ا',
+  'lettre_ba': 'ب',
+};
+
 final Map<String, CustomPainter> _painters = {
   'vase_casse': _BrokenVasePainter(),
   'tissu_pierre': _ClothStonePainter(),
   'la_mecque_nuit': _MeccaNightPainter(),
+  'coffre_cle': _ChestKeyPainter(),
+  'eau_robinet': _TapWaterPainter(),
 };
+
+/// Un coffre en bois fermé et une grande clé. Aucun personnage.
+class _ChestKeyPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 350, size.height / 150);
+    Paint p(int c) => Paint()..color = Color(c);
+
+    canvas.drawRect(const Rect.fromLTWH(0, 0, 350, 150), p(0xFFFFF3DC));
+    canvas.drawRect(const Rect.fromLTWH(0, 112, 350, 38), p(0xFFE9D3AE));
+
+    // Coffre
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(70, 52, 120, 66), const Radius.circular(8)),
+        p(0xFFA0673E));
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(70, 36, 120, 26), const Radius.circular(12)),
+        p(0xFF8A5A3B));
+    canvas.drawRect(const Rect.fromLTWH(70, 60, 120, 6), p(0xFFC9A227));
+    canvas.drawRect(const Rect.fromLTWH(92, 36, 8, 82), p(0xFFC9A227));
+    canvas.drawRect(const Rect.fromLTWH(160, 36, 8, 82), p(0xFFC9A227));
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(120, 66, 20, 22), const Radius.circular(4)),
+        p(0xFFC9A227));
+    canvas.drawCircle(const Offset(130, 75), 3, p(0xFF5A3A24));
+
+    // Clé
+    final gold = p(0xFFE2B93B);
+    canvas.drawCircle(const Offset(236, 100), 16, gold);
+    canvas.drawCircle(const Offset(236, 100), 7, p(0xFFFFF3DC));
+    canvas.drawRect(const Rect.fromLTWH(250, 96, 56, 8), gold);
+    canvas.drawRect(const Rect.fromLTWH(288, 104, 6, 10), gold);
+    canvas.drawRect(const Rect.fromLTWH(298, 104, 6, 14), gold);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+/// Un robinet, des gouttes d'eau, une serviette et un tapis de prière. Aucun personnage.
+class _TapWaterPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 350, size.height / 150);
+    Paint p(int c) => Paint()..color = Color(c);
+
+    canvas.drawRect(const Rect.fromLTWH(0, 0, 350, 150), p(0xFFE8F4F2));
+    canvas.drawRect(const Rect.fromLTWH(0, 118, 350, 32), p(0xFFCFE3E0));
+
+    // Robinet et lavabo
+    final metal = p(0xFF9AA5B1);
+    canvas.drawRect(const Rect.fromLTWH(60, 20, 12, 30), metal);
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(60, 20, 56, 12), const Radius.circular(6)),
+        metal);
+    canvas.drawRect(const Rect.fromLTWH(104, 30, 10, 10), metal);
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(40, 92, 140, 22), const Radius.circular(10)),
+        p(0xFFFFFFFF));
+
+    // Eau
+    final water = p(0xFF5DA9E9);
+    canvas.drawRect(const Rect.fromLTWH(106, 42, 6, 46), water);
+    for (final o in const [Offset(98, 70), Offset(122, 78), Offset(94, 86), Offset(126, 62)]) {
+      canvas.drawOval(Rect.fromCenter(center: o, width: 6, height: 9), water);
+    }
+
+    // Serviette
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(const Rect.fromLTWH(196, 26, 34, 56), const Radius.circular(4)),
+        p(0xFFF5A524));
+    canvas.drawRect(const Rect.fromLTWH(190, 22, 46, 6), metal);
+
+    // Tapis de prière
+    final rug = Path()
+      ..moveTo(250, 136)
+      ..lineTo(330, 136)
+      ..lineTo(330, 70)
+      ..quadraticBezierTo(290, 44, 250, 70)
+      ..close();
+    canvas.drawPath(rug, p(0xFF1F6F4A));
+    final border = Paint()
+      ..color = const Color(0xFFC9A227)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3;
+    canvas.drawPath(rug, border);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
 
 /// La Mecque la nuit : collines, maisons, palmier, lune. Aucun personnage.
 class _MeccaNightPainter extends CustomPainter {

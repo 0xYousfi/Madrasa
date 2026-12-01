@@ -17,6 +17,17 @@ class LessonSource {
       );
 }
 
+/// La valeur travaillée par la leçon (ex. Sidq : dire la vérité).
+class LessonValue {
+  const LessonValue({required this.name, required this.meaning});
+
+  final String name;
+  final String meaning;
+
+  factory LessonValue.fromJson(Map<String, dynamic> j) =>
+      LessonValue(name: j['name'] as String, meaning: j['meaning'] as String);
+}
+
 /// Un choix de réponse à la question de la leçon.
 class LessonChoice {
   const LessonChoice({required this.text, required this.correct, required this.feedback});
@@ -40,6 +51,7 @@ class Lesson {
     required this.order,
     required this.ageGroup,
     required this.title,
+    required this.value,
     required this.status,
     required this.validatedBy,
     required this.situation,
@@ -58,6 +70,7 @@ class Lesson {
   final int order;
   final String ageGroup;
   final String title;
+  final LessonValue value;
   final String status;
   final String? validatedBy;
   final String situation;
@@ -81,6 +94,7 @@ class Lesson {
       order: j['order'] as int,
       ageGroup: j['age_group'] as String,
       title: j['title'] as String,
+      value: LessonValue.fromJson(j['value'] as Map<String, dynamic>),
       status: j['status'] as String,
       validatedBy: j['validated_by'] as String?,
       situation: situation['text'] as String,

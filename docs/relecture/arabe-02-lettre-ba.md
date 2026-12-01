@@ -6,14 +6,16 @@ Statut : brouillon, en attente du comité.
 Reconnaître la lettre ب : son nom, son son, sa forme (une barque avec un point dessous), et la retrouver au début de « Bismillah ».
 
 ## Texte de la leçon
-- **Situation :** Nour dit « Bismillah » avant de manger ; Adam se demande comment le mot s'écrit.
-- **Histoire :** la lettre ب se lit « ba », ressemble à une petite barque avec un point dessous, et commence « Bismillah » (بِسْمِ اللَّهِ). Exemples : بَاب (bab, la porte), بَيْت (bayt, la maison).
-- **Question :** « Quel mot commence par la lettre ب ? »
-  - **بَاب (bab, la porte) (bonne réponse)**
-  - مَاء (ma', l'eau) (faux, commence par م)
-  - نُور (nour, la lumière) (faux, commence par ن)
-- **Mission :** tracer ب trois fois avec le doigt et dire « Bismillah » avant chaque repas.
-- **Conseil aux parents :** montrer « Bismillah » au début d'un Mushaf et laisser l'enfant trouver la lettre.
+- **Valeur :** 'Ilm, apprendre la langue du Coran.
+- **Situation :** Avant de manger, Nour dit « Bismillah ». Adam se demande : comment ce mot s'écrit-il en arabe ?
+- **Histoire :** Voici la lettre ب, qui se lit ba. Elle ressemble à une petite barque, avec un point en dessous. En arabe, on lit de droite à gauche : la première lettre est à droite. ب est la toute première lettre de Bismillah (بِسْمِ اللَّهِ), « au nom d'Allah ». On la trouve aussi dans بَاب (bab), la porte, et dans بَيْت (bayt), la maison.
+- **Question :** « Quel mot commence par la lettre ب ? Regarde bien la première lettre, à droite. »
+  - مَاء (faux)
+  - **بَاب (bonne réponse)**
+  - نُور (faux)
+- **Mission :** Aujourd'hui, trace la lettre ب trois fois avec ton doigt, et dis « Bismillah » avant chaque repas.
+- **Conseil aux parents :** Montrez-lui « Bismillah » écrit au début d'un Mushaf et laissez-le trouver la lettre ب tout seul.
+- **Illustration :** La lettre arabe ba écrite en grand (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

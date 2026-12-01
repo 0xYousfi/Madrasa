@@ -2,18 +2,32 @@
 
 Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille de `docs/charte-pedagogique.md`.
 
-| Étape | Univers | Note | Verdict |
-| --- | --- | --- | --- |
-| [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | Prête pour le comité |
-| [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | Prête pour le comité |
-| [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | Prête pour le comité, l'audio manque |
-| [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | À améliorer |
-| [Les ablutions dans l'ordre](jeu-ablutions.md) | Pratique | 16 / 20 | À améliorer |
+## Tableau de bord (1er décembre 2026)
 
-## Ce qui revient dans plusieurs leçons
+| Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
+| --- | --- | --- | --- | --- |
+| [La lettre ا](arabe-01-lettre-alif.md) | Arabe | nouvelle | 19 / 20 | Son de la lettre par une vraie voix |
+| [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | 19 / 20 | Son de la lettre par une vraie voix |
+| [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |
+| [Pourquoi faire les ablutions ?](pratique-01-pourquoi-ablutions.md) | Pratique | nouvelle | 19 / 20 | Question un peu facile |
+| [Les ablutions dans l'ordre](jeu-ablutions.md) | Pratique | 16 / 20 | 19 / 20 | Ordre simplifié à valider par le comité |
+| [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | 19 / 20 | Sujet sensible : à accompagner par le parent |
+| [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 19 / 20 | Un mauvais choix trop visible |
+| [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Histoire encore un peu longue (10 phrases) |
 
-1. **Les missions sont parfois trop vagues** (« cette semaine », « la prochaine fois »). Une mission doit être datée et observable par le parent.
-2. **Quelques phrases dépassent 15 mots.** Le test automatique pourrait le vérifier.
-3. **L'audio manque.** C'est indispensable pour l'arabe, et pour les 6-7 ans qui lisent encore lentement. À prévoir avant le test avec les familles.
-4. **Les étapes manquantes cassent la progression** : l'alif avant ب, al-Amin avant la Pierre noire, une leçon sur le sens des ablutions avant le jeu.
-5. **Le nom de la valeur n'apparaît nulle part** (*sidq*, *rahma*, *'adl*). Un champ `valeur` dans le format permettrait de l'afficher et de suivre les valeurs sur l'arbre des bonnes actions.
+Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
+
+## Corrections appliquées le 1er décembre 2026
+
+- **Dire la vérité :** troisième choix (« Dire que c'est le chat »), mission datée (« Ce soir… »), phrase longue coupée, sens du hadith ajouté.
+- **L'orphelin :** message centré sur « prendre soin de celui qui est seul », phrase rassurante (« Allah prend soin de chacun de nous »), conseil aux parents concret, mission « demain à la récré ».
+- **La Pierre noire :** mission datée, mot « tribu » expliqué, phrase longue coupée ; l'étape al-Amin existe désormais avant elle.
+- **La lettre ب :** choix en arabe seulement, lecture de droite à gauche expliquée ; l'alif existe désormais avant elle.
+- **Le jeu des ablutions :** pictogrammes, étiquettes plus courtes, « jusqu'aux chevilles » ; leçon d'introduction ajoutée avant ; conseil aux parents dans l'espace parents.
+- **Partout :** la valeur de chaque leçon est affichée (Sidq, Rahma, 'Adl, Amana, Tahara, 'Ilm) ; lecture à voix haute (voix de synthèse provisoire) ; un test vérifie que les phrases font 15 mots maximum.
+
+## Ce qui reste à faire
+
+1. **Enregistrer une vraie voix** pour remplacer la voix de synthèse, surtout pour les lettres arabes que la voix française ne lit pas.
+2. **Faire valider par le comité** les 7 fiches de `docs/relecture/`.
+3. **Écrire les étapes « bientôt »** des parcours (Halima, le jeune berger, les invocations…).

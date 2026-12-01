@@ -4,6 +4,10 @@
   "order": 3,
   "age_group": "6-7",
   "title": "Dire la vérité",
+  "value": {
+    "name": "Sidq",
+    "meaning": "dire la vérité"
+  },
   "status": "brouillon",
   "validated_by": null,
   "situation": {
@@ -11,12 +15,12 @@
     "illustration": "vase_casse",
     "illustration_alt": "Un salon : un vase cassé par terre près d'une table"
   },
-  "story": "Le Prophète ﷺ était surnommé **al-Amin**, « le digne de confiance », parce qu'il disait toujours la vérité, même quand c'était difficile.",
+  "story": "Le Prophète ﷺ était surnommé **al-Amin**, « le digne de confiance ». Il disait toujours la vérité, même quand c'était difficile. Il a enseigné que dire la vérité mène vers le bien.",
   "sources": [
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari 6094 ; Sahih Muslim 2607",
-      "note": "Hadith sur la véracité : la véracité mène à la bonté. Référence à vérifier par le comité."
+      "note": "Hadith sur la véracité : la véracité mène à la bonté. Appuie la phrase « dire la vérité mène vers le bien ». Référence à vérifier par le comité."
     },
     {
       "type": "sira",
@@ -33,12 +37,17 @@
         "feedback": "Hmm… et si maman marchait sur un morceau ? Réfléchis encore !"
       },
       {
+        "text": "Dire que c'est le chat qui l'a cassé",
+        "correct": false,
+        "feedback": "Accuser le chat, c'est un mensonge. Et si maman le grondait à ta place ? Réfléchis encore !"
+      },
+      {
         "text": "Aller voir maman et lui dire la vérité",
         "correct": true,
         "feedback": "Bravo ! Dire la vérité, c'est être courageux. Maman pardonne, et Yasmine se sent légère."
       }
     ]
   },
-  "mission": "Cette semaine, dis la vérité même quand c'est un peu difficile.",
-  "parent_tip": "Demandez-lui une fois où il a dit la vérité alors que c'était difficile."
+  "mission": "Ce soir, raconte à papa ou maman une fois où tu as dit la vérité alors que c'était difficile.",
+  "parent_tip": "Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison."
 }

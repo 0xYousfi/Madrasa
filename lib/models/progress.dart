@@ -5,13 +5,18 @@ import 'package:shared_preferences/shared_preferences.dart';
 class ProgressStore extends ChangeNotifier {
   static const _doneKey = 'progress.done';
   static const _unlockKey = 'progress.unlockAll';
+  static const _lastKey = 'progress.last';
 
   final Set<String> _done = {};
   bool _unlockAll = false;
+  String? _last;
   SharedPreferences? _prefs;
 
   Set<String> get done => Set.unmodifiable(_done);
   bool get unlockAll => _unlockAll;
+
+  /// Dernière étape terminée (clé de leçon ou « jeu:… »), pour l'espace parents.
+  String? get last => _last;
 
   Future<void> load() async {
     try {
@@ -20,6 +25,7 @@ class ProgressStore extends ChangeNotifier {
         ..clear()
         ..addAll(_prefs!.getStringList(_doneKey) ?? const []);
       _unlockAll = _prefs!.getBool(_unlockKey) ?? false;
+      _last = _prefs!.getString(_lastKey);
     } catch (_) {
       // Sans stockage (navigateur privé…), la progression reste en mémoire.
     }
@@ -27,10 +33,11 @@ class ProgressStore extends ChangeNotifier {
   }
 
   void markDone(String key) {
-    if (_done.add(key)) {
-      _prefs?.setStringList(_doneKey, _done.toList());
-      notifyListeners();
-    }
+    _done.add(key);
+    _last = key;
+    _prefs?.setStringList(_doneKey, _done.toList());
+    _prefs?.setString(_lastKey, key);
+    notifyListeners();
   }
 
   void setUnlockAll(bool value) {
@@ -41,7 +48,9 @@ class ProgressStore extends ChangeNotifier {
 
   void reset() {
     _done.clear();
+    _last = null;
     _prefs?.remove(_doneKey);
+    _prefs?.remove(_lastKey);
     notifyListeners();
   }
 }

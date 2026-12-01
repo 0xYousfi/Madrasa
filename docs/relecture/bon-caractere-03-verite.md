@@ -6,13 +6,16 @@ Statut : brouillon, en attente du comité.
 Dire la vérité même quand c'est difficile, à l'exemple du Prophète ﷺ surnommé al-Amin.
 
 ## Texte de la leçon
-- **Situation :** Yasmine a cassé le vase de maman en jouant au ballon et a peur d'être grondée.
-- **Histoire :** le Prophète ﷺ était surnommé al-Amin, « le digne de confiance », parce qu'il disait toujours la vérité.
+- **Valeur :** Sidq, dire la vérité.
+- **Situation :** Yasmine a cassé le vase de maman en jouant au ballon. Elle a peur d'être grondée…
+- **Histoire :** Le Prophète ﷺ était surnommé al-Amin, « le digne de confiance ». Il disait toujours la vérité, même quand c'était difficile. Il a enseigné que dire la vérité mène vers le bien.
 - **Question :** « Que doit faire Yasmine ? »
   - Cacher les morceaux sous le canapé (faux)
+  - Dire que c'est le chat qui l'a cassé (faux)
   - **Aller voir maman et lui dire la vérité (bonne réponse)**
-- **Mission :** cette semaine, dire la vérité même quand c'est un peu difficile.
-- **Conseil aux parents :** lui demander une fois où il a dit la vérité alors que c'était difficile.
+- **Mission :** Ce soir, raconte à papa ou maman une fois où tu as dit la vérité alors que c'était difficile.
+- **Conseil aux parents :** Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison.
+- **Illustration :** Un salon : un vase cassé par terre près d'une table (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |
@@ -24,6 +27,7 @@ Dire la vérité même quand c'est difficile, à l'exemple du Prophète ﷺ surn
 - [ ] Les numéros des hadiths.
 - [ ] La traduction de « al-Amin » par « le digne de confiance ».
 - [ ] Le retour de la mauvaise réponse (« et si maman marchait sur un morceau ? »).
+- [ ] La nouvelle phrase « Il a enseigné que dire la vérité mène vers le bien », qui reprend le sens du hadith.
 
 ## Décision
 - [ ] Validée par : ……  le : ……

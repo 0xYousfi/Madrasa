@@ -6,6 +6,7 @@ import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
+import '../widgets/narrator.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
 class LessonScreen extends StatelessWidget {
@@ -88,6 +89,8 @@ class _LessonViewState extends State<_LessonView> {
           title: lesson.title,
           overlineColor: universe.fg,
         ),
+        const SizedBox(height: 10),
+        _ValueChip(value: lesson.value, color: universe.fg, bg: universe.bg),
         const SizedBox(height: 12),
         _StepDots(current: solved ? 4 : 3, total: 5),
         const SizedBox(height: 12),
@@ -204,22 +207,7 @@ class _StoryCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 12),
-                OutlinedButton.icon(
-                  style: OutlinedButton.styleFrom(
-                    minimumSize: const Size(0, 44),
-                    foregroundColor: AppColors.green,
-                    side: const BorderSide(color: AppColors.green, width: 1.5),
-                    shape: const StadiumBorder(),
-                    textStyle: bodyStyle(15, weight: FontWeight.w800),
-                  ),
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('La narration audio arrivera bientôt.')),
-                    );
-                  },
-                  icon: const Icon(Icons.volume_up_rounded),
-                  label: const Text('Écouter l\'histoire'),
-                ),
+                ListenButton(text: '${lesson.situation} ${lesson.story}'),
               ],
             ),
           ),
@@ -237,6 +225,45 @@ List<TextSpan> boldSpans(String text, TextStyle boldStyle) {
       if (parts[i].isNotEmpty) TextSpan(text: parts[i], style: i.isOdd ? boldStyle : null),
   ];
 }
+
+/// La valeur travaillée par la leçon, par exemple « Sidq · dire la vérité ».
+class _ValueChip extends StatelessWidget {
+  const _ValueChip({required this.value, required this.color, required this.bg});
+
+  final LessonValue value;
+  final Color color;
+  final Color bg;
+
+  @override
+  Widget build(BuildContext context) {
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+        decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(20)),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(Icons.eco_outlined, size: 16, color: color),
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text.rich(
+                TextSpan(children: [
+                  TextSpan(text: value.name, style: bodyStyle(13, weight: FontWeight.w800, color: color)),
+                  TextSpan(
+                      text: ' · ${value.meaning}',
+                      style: bodyStyle(13, weight: FontWeight.w600, color: AppColors.ink)),
+                ]),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+final _arabic = RegExp(r'[\u0600-\u06FF]');
 
 enum _ChoiceState { idle, right, wrong }
 
@@ -269,7 +296,9 @@ class _ChoiceButton extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
             child: Align(
               alignment: Alignment.centerLeft,
-              child: Text(label, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
+              child: _arabic.hasMatch(label) && !RegExp(r'[A-Za-z]').hasMatch(label)
+                  ? Text(label, style: titleStyle(28).copyWith(height: 1.4))
+                  : Text(label, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
             ),
           ),
         ),

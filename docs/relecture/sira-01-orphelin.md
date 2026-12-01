@@ -6,14 +6,16 @@ Statut : brouillon, en attente du comité.
 Allah n'a jamais laissé le Prophète ﷺ seul malgré la perte de ses parents ; à son exemple, on prend soin des enfants qui sont seuls.
 
 ## Texte de la leçon
-- **Situation :** Sami, un nouvel élève, ne connaît personne et reste seul à la récré.
-- **Histoire :** le Prophète ﷺ est né orphelin de père ; sa mère meurt quand il a 6 ans. Son grand-père Abd al-Muttalib, puis son oncle Abou Talib l'aiment et le protègent. Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un refuge. Plus tard, il a toujours pris soin des enfants seuls.
+- **Valeur :** Rahma, prendre soin de celui qui est seul.
+- **Situation :** Un nouvel élève, Sami, arrive dans la classe d'Adam. Il ne connaît personne. À la récré, il reste tout seul.
+- **Histoire :** Le Prophète ﷺ est né à La Mecque. Son papa était mort avant sa naissance. Sa maman est morte quand il avait 6 ans. Mais Allah ne l'a jamais laissé seul. Allah prend soin de chacun de nous. Son grand-père Abd al-Muttalib, puis son oncle Abou Talib l'ont aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un refuge. Lui qui avait connu la solitude, il a toujours pris soin des enfants seuls.
 - **Question :** « Que peut faire Adam pour Sami ? »
   - Le laisser seul, il finira bien par se faire des amis (faux)
   - **Aller jouer avec lui et lui présenter ses copains (bonne réponse)**
   - Attendre que la maîtresse s'occupe de lui (faux)
-- **Mission :** cette semaine, aller vers un enfant seul et lui proposer de jouer.
-- **Conseil aux parents :** expliquer doucement ce qu'est un orphelin, et chercher ensemble un geste pour des enfants qui n'ont plus leurs parents.
+- **Mission :** Demain à la récré, va vers un enfant qui est seul et propose-lui de jouer avec toi.
+- **Conseil aux parents :** Rassurez-le : sa famille et Allah prennent soin de lui. Puis préparez ensemble un dessin ou un petit colis pour une association qui aide les orphelins.
+- **Illustration :** La Mecque la nuit : des collines, des maisons, un palmier et la lune (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

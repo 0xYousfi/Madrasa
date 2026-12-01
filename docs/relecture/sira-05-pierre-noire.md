@@ -6,14 +6,16 @@ Statut : brouillon, en attente du comité.
 Régler une dispute avec justice, en trouvant une solution où chacun a sa part, à l'exemple du Prophète ﷺ avant la révélation.
 
 ## Texte de la leçon
-- **Situation :** à la récré, Adam et ses copains se disputent, tout le monde veut être capitaine.
-- **Histoire :** à 35 ans, le Prophète ﷺ arbitre la dispute des tribus de La Mecque sur la Pierre noire lors de la reconstruction de la Kaaba. Il la pose sur un tissu, chaque tribu en tient un bord, puis il la place lui-même.
+- **Valeur :** 'Adl, être juste avec chacun.
+- **Situation :** À la récré, Adam et ses copains se disputent. Tout le monde veut être le capitaine de l'équipe, et personne ne veut céder…
+- **Histoire :** Quand le Prophète ﷺ avait 35 ans, les gens de La Mecque reconstruisaient la Kaaba. Il y avait plusieurs tribus : une tribu, c'est une très grande famille. Chaque tribu voulait l'honneur de remettre la Pierre noire à sa place. La dispute devenait grave. Ils décidèrent que le premier homme qui entrerait choisirait. C'était lui, al-Amin ! Il posa la pierre sur un tissu. Chaque tribu en tint un bord. Ensemble, ils la soulevèrent, puis il la plaça lui-même. Tout le monde était content.
 - **Question :** « Comment Adam peut-il régler la dispute ? »
   - Crier plus fort que les autres pour être capitaine (faux)
   - **Proposer que chacun soit capitaine à son tour (bonne réponse)**
   - Partir et ne plus jouer avec eux (faux)
-- **Mission :** à la prochaine dispute, chercher une solution où tout le monde gagne.
-- **Conseil aux parents :** reprendre une dispute récente et demander comment al-Amin l'aurait réglée.
+- **Mission :** Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part.
+- **Conseil aux parents :** Rappelez-lui une dispute récente avec un frère, une sœur ou un ami. Demandez-lui : « Comment al-Amin l'aurait-il réglée ? »
+- **Illustration :** Une grande pierre noire posée au milieu d'un tissu, devant la Kaaba en construction (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

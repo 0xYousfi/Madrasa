@@ -13,10 +13,11 @@ class AblutionsGameScreen extends StatefulWidget {
 }
 
 class _Step {
-  const _Step(this.id, this.label);
+  const _Step(this.id, this.label, this.icon);
 
   final String id;
   final String label;
+  final IconData icon;
 }
 
 /// Ordre correct (version simplifiée pour les 6-7 ans, à faire valider par le comité).
@@ -24,13 +25,13 @@ const _order = ['bismillah', 'mains', 'bouche', 'visage', 'bras', 'tete', 'pieds
 
 /// Ordre d'affichage mélangé.
 const _shown = [
-  _Step('visage', 'Laver le visage'),
-  _Step('pieds', 'Laver les pieds'),
-  _Step('bismillah', 'Dire « Bismillah »'),
-  _Step('bras', 'Laver les bras jusqu\'aux coudes'),
-  _Step('mains', 'Laver les mains'),
-  _Step('tete', 'Passer les mains mouillées sur la tête et les oreilles'),
-  _Step('bouche', 'Rincer la bouche et le nez'),
+  _Step('visage', 'Laver le visage', Icons.face_outlined),
+  _Step('pieds', 'Laver les pieds jusqu\'aux chevilles', Icons.directions_walk_rounded),
+  _Step('bismillah', 'Dire « Bismillah »', Icons.record_voice_over_outlined),
+  _Step('bras', 'Laver les bras jusqu\'aux coudes', Icons.front_hand_outlined),
+  _Step('mains', 'Laver les mains', Icons.back_hand_outlined),
+  _Step('tete', 'Passer l\'eau sur la tête et les oreilles', Icons.hearing_outlined),
+  _Step('bouche', 'Rincer la bouche et le nez', Icons.water_drop_outlined),
 ];
 
 class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
@@ -106,6 +107,7 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
             for (final s in _shown) ...[
               _StepCard(
                 label: s.label,
+                icon: s.icon,
                 position: _done.contains(s.id) ? _done.indexOf(s.id) + 1 : null,
                 onTap: () => _pick(s),
               ),
@@ -158,9 +160,11 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
 }
 
 class _StepCard extends StatelessWidget {
-  const _StepCard({required this.label, required this.position, required this.onTap});
+  const _StepCard(
+      {required this.label, required this.icon, required this.position, required this.onTap});
 
   final String label;
+  final IconData icon;
   final int? position;
   final VoidCallback onTap;
 
@@ -196,7 +200,9 @@ class _StepCard extends StatelessWidget {
                         weight: FontWeight.w800, color: done ? Colors.white : AppColors.muted),
                   ),
                 ),
-                const SizedBox(width: 12),
+                const SizedBox(width: 10),
+                Icon(icon, size: 26, color: AppColors.teal),
+                const SizedBox(width: 10),
                 Expanded(
                   child: Text(label, style: bodyStyle(15, weight: FontWeight.w800, height: 1.25)),
                 ),

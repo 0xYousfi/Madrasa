@@ -4,6 +4,10 @@
   "order": 5,
   "age_group": "6-7",
   "title": "La Pierre noire",
+  "value": {
+    "name": "'Adl",
+    "meaning": "être juste avec chacun"
+  },
   "status": "brouillon",
   "validated_by": null,
   "situation": {
@@ -11,7 +15,7 @@
     "illustration": "tissu_pierre",
     "illustration_alt": "Une grande pierre noire posée au milieu d'un tissu, devant la Kaaba en construction"
   },
-  "story": "Quand le Prophète ﷺ avait 35 ans, les gens de La Mecque reconstruisaient la Kaaba. Chaque tribu voulait l'honneur de remettre la **Pierre noire** à sa place. La dispute devenait grave. Ils décidèrent que le premier homme qui entrerait choisirait. C'était lui, **al-Amin** ! Il posa la pierre sur un tissu et demanda à chaque tribu d'en tenir un bord. Ensemble, ils la soulevèrent, puis il la plaça lui-même. Tout le monde était content.",
+  "story": "Quand le Prophète ﷺ avait 35 ans, les gens de La Mecque reconstruisaient la Kaaba. Il y avait plusieurs tribus : une tribu, c'est une très grande famille. Chaque tribu voulait l'honneur de remettre la **Pierre noire** à sa place. La dispute devenait grave. Ils décidèrent que le premier homme qui entrerait choisirait. C'était lui, **al-Amin** ! Il posa la pierre sur un tissu. Chaque tribu en tint un bord. Ensemble, ils la soulevèrent, puis il la plaça lui-même. Tout le monde était content.",
   "sources": [
     {
       "type": "sira",
@@ -44,6 +48,6 @@
       }
     ]
   },
-  "mission": "La prochaine fois qu'il y a une dispute, cherche une solution où tout le monde gagne.",
+  "mission": "Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part.",
   "parent_tip": "Rappelez-lui une dispute récente avec un frère, une sœur ou un ami. Demandez-lui : « Comment al-Amin l'aurait-il réglée ? »"
 }

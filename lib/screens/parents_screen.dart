@@ -122,7 +122,7 @@ class ParentsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 12),
-                const _LastLessonCard(lessonId: 'bon-caractere-03-verite', border: _border),
+                const _LastStepCard(border: _border),
                 const SizedBox(height: 12),
                 SoftCard(
                   borderColor: _border,
@@ -204,16 +204,33 @@ class _ProgressRow extends StatelessWidget {
   }
 }
 
-class _LastLessonCard extends StatelessWidget {
-  const _LastLessonCard({required this.lessonId, required this.border});
+/// La dernière étape terminée par l'enfant, avec ses sources et un conseil pour la maison.
+class _LastStepCard extends StatelessWidget {
+  const _LastStepCard({required this.border});
 
-  final String lessonId;
   final Color border;
 
   @override
   Widget build(BuildContext context) {
+    final last = progressStore.last;
+    if (last == null) {
+      return _card('Dernière étape', [
+        Text('Aucune étape terminée pour l\'instant. Les leçons s\'ouvrent depuis les cartes de l\'accueil.',
+            style: bodyStyle(14, weight: FontWeight.w500, color: AppColors.muted)),
+      ]);
+    }
+    if (last == 'jeu:ablutions') {
+      return _card('Dernière étape : le jeu des ablutions', const [
+        _LabeledLine(label: 'Statut : ', text: 'ordre simplifié pour les 6-7 ans, en attente du comité'),
+        SizedBox(height: 4),
+        _LabeledLine(
+          label: 'À la maison : ',
+          text: 'faites les ablutions côte à côte. Il nomme chaque étape à voix haute avant de la faire.',
+        ),
+      ]);
+    }
     return FutureBuilder<Lesson?>(
-      future: LessonRepository.byId(lessonId),
+      future: LessonRepository.byId(last),
       builder: (context, snap) {
         final lesson = snap.data;
         if (lesson == null) return const SizedBox.shrink();
@@ -221,22 +238,32 @@ class _LastLessonCard extends StatelessWidget {
         final status = lesson.isValidated
             ? 'validée par ${lesson.validatedBy ?? 'le comité'}'
             : 'en attente de relecture par le comité';
-        return SoftCard(
-          borderColor: border,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text('Dernière leçon : ${lesson.title}', style: titleStyle(18)),
-              const SizedBox(height: 6),
-              _LabeledLine(label: 'Sources : ', text: sources),
-              const SizedBox(height: 4),
-              _LabeledLine(label: 'Statut : ', text: status),
-              const SizedBox(height: 4),
-              _LabeledLine(label: 'À la maison : ', text: lesson.parentTip),
-            ],
-          ),
-        );
+        return _card('Dernière étape : ${lesson.title}', [
+          _LabeledLine(label: 'Valeur : ', text: '${lesson.value.name}, ${lesson.value.meaning}'),
+          const SizedBox(height: 4),
+          _LabeledLine(label: 'Mission : ', text: lesson.mission),
+          const SizedBox(height: 4),
+          _LabeledLine(label: 'Sources : ', text: sources),
+          const SizedBox(height: 4),
+          _LabeledLine(label: 'Statut : ', text: status),
+          const SizedBox(height: 4),
+          _LabeledLine(label: 'À la maison : ', text: lesson.parentTip),
+        ]);
       },
+    );
+  }
+
+  Widget _card(String title, List<Widget> lines) {
+    return SoftCard(
+      borderColor: border,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(title, style: titleStyle(18)),
+          const SizedBox(height: 6),
+          ...lines,
+        ],
+      ),
     );
   }
 }
