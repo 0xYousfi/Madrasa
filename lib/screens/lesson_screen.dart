@@ -7,6 +7,7 @@ import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
 import '../widgets/narrator.dart';
+import '../widgets/surah_card.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
 class LessonScreen extends StatelessWidget {
@@ -95,6 +96,10 @@ class _LessonViewState extends State<_LessonView> {
         _StepDots(current: solved ? 4 : 3, total: 5),
         const SizedBox(height: 12),
         _StoryCard(lesson: lesson),
+        if (lesson.surah != null) ...[
+          const SizedBox(height: 14),
+          SurahCard(number: lesson.surah!, color: universe.fg, bg: universe.bg),
+        ],
         const SizedBox(height: 16),
         Text(lesson.question, style: titleStyle(20)),
         const SizedBox(height: 10),

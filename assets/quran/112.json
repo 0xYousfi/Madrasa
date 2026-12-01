@@ -1,0 +1,13 @@
+{
+  "number": 112,
+  "name": "Al-Ikhlas",
+  "name_ar": "الإخلاص",
+  "source": "Texte uthmani de The Noble Qur'an Encyclopedia (quranenc.com), repris du paquet quran-json 3.1.2 (licence CC-BY-SA 4.0). Ne pas modifier à la main.",
+  "verses": [
+    "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+    "ٱللَّهُ ٱلصَّمَدُ",
+    "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+    "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+  ],
+  "basmala": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"
+}

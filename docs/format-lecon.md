@@ -30,6 +30,7 @@ Une leçon suit toujours le même chemin : **une situation du quotidien → l'hi
 | `question.choices` | oui | 2 à 4 choix. Chacun a `text`, `correct` (vrai ou faux) et `feedback`. **Exactement un** choix correct. |
 | `mission` | oui | L'action concrète à faire dans la vraie vie. |
 | `parent_tip` | oui | Une idée pour que le parent prolonge la discussion. |
+| `surah` | non | Leçons de Coran : numéro de la sourate (ex. `112`). L'appli affiche alors la sourate en arabe, et chaque verset se touche pour l'écouter. Le texte vient de `assets/quran/<numéro>.json` (voir `docs/coran-texte-et-audio.md`). |
 
 ## Règles de contenu
 

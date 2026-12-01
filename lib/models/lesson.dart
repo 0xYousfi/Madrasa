@@ -63,6 +63,7 @@ class Lesson {
     required this.choices,
     required this.mission,
     required this.parentTip,
+    this.surah,
   });
 
   final String id;
@@ -82,6 +83,9 @@ class Lesson {
   final List<LessonChoice> choices;
   final String mission;
   final String parentTip;
+
+  /// Numéro de la sourate à afficher et à écouter (leçons de Coran), sinon null.
+  final int? surah;
 
   bool get isValidated => status == 'validee';
 
@@ -110,6 +114,7 @@ class Lesson {
           .toList(),
       mission: j['mission'] as String,
       parentTip: j['parent_tip'] as String,
+      surah: j['surah'] as int?,
     );
   }
 }

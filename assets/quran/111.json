@@ -1,0 +1,14 @@
+{
+  "number": 111,
+  "name": "Al-Masad",
+  "name_ar": "المسد",
+  "source": "Texte uthmani de The Noble Qur'an Encyclopedia (quranenc.com), repris du paquet quran-json 3.1.2 (licence CC-BY-SA 4.0). Ne pas modifier à la main.",
+  "verses": [
+    "تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ",
+    "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+    "سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ",
+    "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+    "فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ"
+  ],
+  "basmala": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"
+}

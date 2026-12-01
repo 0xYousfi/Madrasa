@@ -97,11 +97,19 @@ List<LevelView> computeJourney(List<Level> levels, Set<String> done, {bool unloc
   return views;
 }
 
+/// Nombre de niveaux visibles sur la carte : les niveaux ouverts, pas ceux d'après.
+/// Comme dans un jeu, l'enfant découvre le chemin au fur et à mesure.
+int visibleLevelCount(List<LevelView> views) {
+  final firstLocked = views.indexWhere((v) => v.status == LevelStatus.locked);
+  return firstLocked < 0 ? views.length : firstLocked;
+}
+
 /// Les étapes d'un univers, pour la bibliothèque, avec leur état sur le chemin :
 /// une étape déjà ouverte sur le chemin peut être revue.
+/// Les niveaux encore fermés restent cachés, comme sur la carte.
 List<(PathStep, StopState)> libraryStops(List<LevelView> views, String universe) {
   return [
-    for (final v in views)
+    for (final v in views.take(visibleLevelCount(views)))
       for (var i = 0; i < v.level.steps.length; i++)
         if (v.level.steps[i].universe == universe)
           (

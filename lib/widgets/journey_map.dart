@@ -27,6 +27,7 @@ class MapSection {
     this.icon,
     this.note,
     this.locked = false,
+    this.teaser = false,
   });
 
   final List<MapStop> stops;
@@ -37,6 +38,9 @@ class MapSection {
   /// Message sous la bannière (ex. « Feu vert de papa ou maman nécessaire »).
   final String? note;
   final bool locked;
+
+  /// Aperçu du niveau suivant, caché dans les nuages : son nom, sans ses étapes.
+  final bool teaser;
 }
 
 /// Ouvre une étape selon son état : leçon, jeu ou défi.
@@ -216,7 +220,10 @@ class _Banner extends StatelessWidget {
                 color: locked ? const Color(0xFFDDE1E7) : AppColors.goodBg,
                 shape: BoxShape.circle,
               ),
-              child: Icon(locked ? Icons.lock_outline_rounded : section.icon,
+              child: Icon(
+                  section.teaser
+                      ? Icons.cloud_rounded
+                      : (locked ? Icons.lock_outline_rounded : section.icon),
                   color: locked ? AppColors.muted : AppColors.green, size: 26),
             ),
             const SizedBox(width: 12),

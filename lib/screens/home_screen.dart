@@ -42,6 +42,7 @@ class HomeScreen extends StatelessWidget {
                     unlockAll: progressStore.unlockAll);
                 final found = views.lastIndexWhere((v) => v.status != LevelStatus.locked);
                 final currentIndex = found < 0 ? 0 : found;
+                final visible = visibleLevelCount(views);
                 return Column(
                   children: [
                     Padding(
@@ -61,7 +62,8 @@ class HomeScreen extends StatelessWidget {
                       child: JourneyMap(
                         walkedColor: AppColors.green,
                         sections: [
-                          for (var i = 0; i < views.length; i++) _section(context, views, i),
+                          for (var i = 0; i < visible; i++) _section(context, views, i),
+                          if (visible < views.length) _teaser(views, visible),
                         ],
                       ),
                     ),
@@ -73,6 +75,21 @@ class HomeScreen extends StatelessWidget {
         ),
       ),
       bottomNavigationBar: const _BottomNav(),
+    );
+  }
+
+  /// Le niveau suivant, dans les nuages : on voit son nom, pas ses étapes.
+  MapSection _teaser(List<LevelView> views, int i) {
+    final previous = views[i - 1];
+    return MapSection(
+      title: 'Niveau ${i + 1} · ${views[i].level.title}',
+      subtitle: 'Un nouveau niveau t\'attend…',
+      locked: true,
+      teaser: true,
+      note: previous.status == LevelStatus.waitingParent
+          ? 'Feu vert de papa ou maman nécessaire'
+          : 'Réussis le défi pour le découvrir',
+      stops: const [],
     );
   }
 

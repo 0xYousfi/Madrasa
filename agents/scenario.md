@@ -97,11 +97,12 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 1. Crée `assets/lessons/<id>.json` avec `status: "brouillon"`, `validated_by: null`, et la valeur travaillée (`value.name`, `value.meaning`).
 2. Ajoute le nom du fichier dans `assets/lessons/index.json`.
 3. Place la leçon sur le chemin unique dans `assets/path.json` (voir `docs/chemin.md`) : remplis l'étape « bientôt » correspondante avec `"lesson": "<id>"`. La carte complète (objectif, valeur, mission, sources de chaque étape) est dans Notion, base « Leçons à produire » : pars de sa fiche.
-4. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `la_mecque_nuit`, `coffre_cle`, `eau_robinet`, ou `lettre_alif`, `lettre_ba`… pour l'arabe) ou un nouveau nom : un nom inconnu affiche une image provisoire.
-5. Lance `python3 tools/fiches.py` pour créer la fiche de relecture `docs/relecture/<id>.md`, puis complète son « Intention » et ses « points à valider » (modèle ci-dessous).
-6. Lance `flutter test` : tous les tests doivent passer.
-7. Travaille sur une branche Git dédiée, jamais directement sur `main`.
-8. Passe la leçon à la suite de la chaîne : **Sources** (`agents/sources.md`), puis **Pédagogue** (`agents/pedagogue.md`, 18 / 20 minimum), puis **Réalisateur** (`agents/realisateur.md`). Applique leurs corrections, puis repasse par Sources si une phrase de l'histoire a changé.
+4. Pour une leçon de Coran (mémorisation d'une sourate), ajoute `"surah": <numéro>` : l'appli affiche la sourate et sa récitation verset par verset. N'écris jamais toi-même le texte arabe d'un verset : il vient de `assets/quran/`.
+5. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `la_mecque_nuit`, `coffre_cle`, `eau_robinet`, ou `lettre_alif`, `lettre_ba`… pour l'arabe) ou un nouveau nom : un nom inconnu affiche une image provisoire.
+6. Lance `python3 tools/fiches.py` pour créer la fiche de relecture `docs/relecture/<id>.md`, puis complète son « Intention » et ses « points à valider » (modèle ci-dessous).
+7. Lance `flutter test` : tous les tests doivent passer.
+8. Travaille sur une branche Git dédiée, jamais directement sur `main`.
+9. Passe la leçon à la suite de la chaîne : **Sources** (`agents/sources.md`), puis **Pédagogue** (`agents/pedagogue.md`, 18 / 20 minimum), puis **Réalisateur** (`agents/realisateur.md`). Applique leurs corrections, puis repasse par Sources si une phrase de l'histoire a changé.
 
 ## Avant de passer la main : ta propre vérification
 

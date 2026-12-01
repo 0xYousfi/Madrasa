@@ -134,10 +134,17 @@ void main() {
       expect(v[1].states.first, StopState.current);
     });
 
-    test('la bibliothèque montre les étapes ouvertes d\'un univers', () {
+    test('la bibliothèque montre les étapes ouvertes, pas celles des niveaux fermés', () {
       final v = computeJourney(levels, {'a'});
       final sira = libraryStops(v, 'sira');
-      expect(sira.map((s) => s.$2).toList(), [StopState.done, StopState.locked]);
+      expect(sira.map((s) => s.$2).toList(), [StopState.done]);
+    });
+
+    test('la carte cache les niveaux fermés', () {
+      expect(visibleLevelCount(computeJourney(levels, {})), 1);
+      expect(visibleLevelCount(computeJourney(levels, {'a', 'defi:n1'})), 1);
+      expect(visibleLevelCount(computeJourney(levels, {'a', 'defi:n1', 'feu:n1'})), 2);
+      expect(visibleLevelCount(computeJourney(levels, {}, unlockAll: true)), 2);
     });
   });
 

@@ -30,7 +30,8 @@ Les 8 matières de la carte sont rangées dans 7 univers : Ma Foi (croire), Ma P
 3. **Les étapes s'ouvrent dans l'ordre.** Une étape « bientôt » (pas encore écrite) ne bloque pas.
 4. **Un défi à la fin de chaque niveau.** Il reprend 8 questions au plus, tirées des leçons du niveau, avec au moins une question par univers : un défi trop long fatigue l'enfant. L'enfant peut se tromper et réessayer sans pénalité.
 5. **Le feu vert du parent ouvre le niveau suivant.** Après le défi, le parent confirme dans son espace que les missions ont bien été vécues à la maison. L'écran ne suffit pas : le caractère se vérifie dans la vraie vie.
-6. **La bibliothèque** permet de revoir, par univers, toutes les étapes déjà ouvertes.
+6. **On ne voit pas tout le chemin d'avance.** Comme dans un jeu, la carte montre les niveaux ouverts, puis le nom du niveau suivant dans les nuages, sans ses étapes. Il se dévoile quand le défi est réussi et que le parent a donné son feu vert. Le bouton « tout débloquer » de l'espace parents montre tout le chemin.
+7. **La bibliothèque** permet de revoir, par univers, les étapes des niveaux déjà ouverts.
 
 ## Ajouter une étape
 

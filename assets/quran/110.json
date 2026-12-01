@@ -1,0 +1,12 @@
+{
+  "number": 110,
+  "name": "An-Nasr",
+  "name_ar": "النصر",
+  "source": "Texte uthmani de The Noble Qur'an Encyclopedia (quranenc.com), repris du paquet quran-json 3.1.2 (licence CC-BY-SA 4.0). Ne pas modifier à la main.",
+  "verses": [
+    "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+    "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا",
+    "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا"
+  ],
+  "basmala": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ"
+}

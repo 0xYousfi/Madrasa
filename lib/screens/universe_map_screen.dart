@@ -261,7 +261,11 @@ class UniverseMapScreen extends StatelessWidget {
                         ? Center(child: CircularProgressIndicator(color: u.fg))
                         : stops.isEmpty
                             ? Center(
-                                child: Text('Les étapes arrivent bientôt.', style: bodyStyle(16)))
+                                child: Padding(
+                                  padding: const EdgeInsets.all(24),
+                                  child: Text('Avance sur ton chemin pour découvrir cet univers.',
+                                      textAlign: TextAlign.center, style: bodyStyle(16)),
+                                ))
                             : JourneyMap(
                                 walkedColor: u.fg,
                                 sections: [
