@@ -1,0 +1,63 @@
+{
+  "id": "pratique-proprete",
+  "universe": "pratique",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "Être propre",
+  "value": {
+    "name": "Tahara",
+    "meaning": "être propre, parce qu'Allah aime ceux qui se purifient"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau.",
+    "illustration": "mains_terre",
+    "illustration_alt": "Des petites mains pleines de terre, à côté d'une assiette de gâteaux"
+  },
+  "story": "Sais-tu ce qu'Allah aime ? Dans le Coran, Allah dit qu'Il aime ceux qui se purifient. Être propre, c'est donc quelque chose qu'Allah aime ! Le Prophète ﷺ a même dit que la purification est la moitié de la foi. Il utilisait souvent le siwak, un petit bâton pour se nettoyer les dents. Il a dit qu'il l'aurait demandé à chaque prière. Mais il ne voulait pas que ce soit trop difficile pour nous. Au réveil, il demandait de se laver les mains avant de les plonger dans l'eau. Des mains propres, des dents propres : c'est la Sunna ! **Je suis propre, et Allah aime ça.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 222",
+      "note": "Allah aime ceux qui se repentent et Il aime ceux qui se purifient (sens selon as-Sa'di)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Abu Malik al-Ash'ari « La purification est la moitié de la foi »",
+      "note": "Rapporté au discours indirect. « Purification » (tuhur) et non « propreté » : à valider par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur le siwak",
+      "note": "S'il n'avait pas craint de rendre la chose pénible pour sa communauté, il aurait ordonné le siwak à chaque prière."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur le réveil",
+      "note": "Au réveil, se laver les mains avant de les plonger dans un récipient."
+    }
+  ],
+  "question": {
+    "prompt": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?",
+    "choices": [
+      {
+        "text": "Il s'essuie les mains sur son pantalon",
+        "correct": false,
+        "feedback": "Le pantalon devient sale, et les mains ne sont pas vraiment propres. Que faut-il pour bien les laver ?"
+      },
+      {
+        "text": "Il se lave les mains avec de l'eau et du savon",
+        "correct": true,
+        "feedback": "Bravo ! Des mains propres : c'est ce qu'Allah aime. Bon goûter, Adam !"
+      },
+      {
+        "text": "Il mange vite, avant que maman le voie",
+        "correct": false,
+        "feedback": "Même si maman ne voit pas, la terre reste sur les mains. Que pourrait faire Adam ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, lave-toi les mains avant chaque repas, sans qu'on te le rappelle.",
+  "parent_tip": "Ce soir, brossez-vous les dents ensemble devant le miroir et rappelez que le Prophète ﷺ utilisait souvent le siwak. Si vous en avez un, montrez-le-lui."
+}

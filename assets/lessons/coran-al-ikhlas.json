@@ -1,0 +1,58 @@
+{
+  "id": "coran-al-ikhlas",
+  "universe": "coran",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "Al-Ikhlas",
+  "value": {
+    "name": "Tawhid",
+    "meaning": "aimer la sourate qui décrit Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Dans la voiture, Adam entend papa réciter une toute petite sourate. Papa la récite une fois, deux fois, trois fois. « Pourquoi tu la répètes ? »",
+    "illustration": "voiture_route",
+    "illustration_alt": "L'intérieur d'une voiture, une route et un ciel bleu par le pare-brise"
+  },
+  "story": "Papa récitait **al-Ikhlas**, une sourate de quatre versets. Elle dit qui est Allah : Il est Un, et rien ne Lui est égal. Le Prophète ﷺ a dit qu'elle vaut le tiers du Coran ! Un jour, un compagnon dirigeait la prière de ses amis. À chaque prière, il terminait par al-Ikhlas. Ses amis l'ont raconté au Prophète ﷺ. Il a dit : demandez-lui pourquoi. Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter. Que va dire le Prophète ﷺ ? Il a dit : annoncez-lui qu'Allah l'aime ! **Al-Ikhlas : je la récite avec amour.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), versets 1-4",
+      "note": "Sens selon le tafsir d'as-Sa'di. Traduction à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith d'Abu Sa'id al-Khudri",
+      "note": "Al-Ikhlas équivaut au tiers du Coran. Rapporté au discours indirect."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith de 'Aïcha",
+      "note": "Le compagnon qui terminait sa récitation par al-Ikhlas : « c'est la description du Tout Miséricordieux, et j'aime la réciter » ; « annoncez-lui qu'Allah l'aime ». Paroles du hadith, sans guillemets ; traduction à valider par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi le compagnon récitait-il al-Ikhlas à chaque prière ?",
+    "choices": [
+      {
+        "text": "Parce que c'était la seule sourate qu'il connaissait",
+        "correct": false,
+        "feedback": "L'histoire ne dit pas ça. Souviens-toi de sa réponse : de qui parle la sourate ?"
+      },
+      {
+        "text": "Parce qu'elle parle d'Allah et qu'il aimait la réciter",
+        "correct": true,
+        "feedback": "Oui ! Il l'aimait parce qu'elle décrit Allah. Et le Prophète ﷺ a annoncé qu'Allah l'aimait."
+      },
+      {
+        "text": "Parce qu'elle est courte et qu'il voulait finir vite",
+        "correct": false,
+        "feedback": "Ce n'était pas pour aller vite. Écoute encore sa réponse : qu'aimait-il ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, récite al-Ikhlas trois fois avec un parent.",
+  "parent_tip": "Récitez-la avec lui un verset à la fois. Puis demandez : « Que dit cette sourate sur Allah ? » Reprenez la leçon « Allah est Unique » s'il hésite."
+}

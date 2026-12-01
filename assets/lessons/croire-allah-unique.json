@@ -1,0 +1,63 @@
+{
+  "id": "croire-allah-unique",
+  "universe": "croire",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "Allah est Unique",
+  "value": {
+    "name": "Tawhid",
+    "meaning": "croire qu'Allah est Un, et que rien ne Lui ressemble"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le soir, Adam est sur le balcon avec papa. Une étoile brille très fort. « Elle est belle, hein ? » dit papa.",
+    "illustration": "balcon_etoile",
+    "illustration_alt": "Un balcon le soir, et une étoile brillante dans le ciel"
+  },
+  "story": "Il y a très longtemps, le peuple d'**Ibrahim** adorait plusieurs dieux. Ibrahim voulait leur montrer la vérité. Un soir, il a regardé une étoile qui brillait. Puis l'étoile a disparu. Ibrahim a dit : je n'aime pas ceux qui disparaissent. Ensuite, la lune s'est levée… puis elle a disparu. Le matin, le grand soleil s'est levé… puis il s'est couché. Alors Ibrahim s'est tourné vers Celui qui a créé le ciel et la terre. Allah, Lui, ne disparaît jamais. Il est Un, Il n'a besoin de personne, et rien ne Lui ressemble. **Allah est Un, Il ne disparaît jamais.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-An'am (6), versets 74-79",
+      "note": "Le peuple d'Ibrahim adore des idoles ; l'étoile, la lune et le soleil qui disparaissent ; « je n'aime pas ceux qui disparaissent » ; il se tourne vers Celui qui a créé les cieux et la terre. Selon as-Sa'di, Ibrahim argumente pour montrer la vérité à son peuple."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112)",
+      "note": "Allah est Un, Il n'a besoin de personne (as-Samad), nul ne Lui est égal."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ash-Shura (42), verset 11",
+      "note": "Rien ne Lui ressemble."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 255",
+      "note": "Le Vivant, Celui qui subsiste par Lui-même : appuie « Il ne disparaît jamais » (sens selon as-Sa'di)."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a montré Ibrahim en regardant le ciel ?",
+    "choices": [
+      {
+        "text": "Que le soleil est le plus fort, alors c'est lui le chef",
+        "correct": false,
+        "feedback": "Le soleil est grand, mais le soir, il se couche. Qui ne disparaît jamais ?"
+      },
+      {
+        "text": "Que seul Allah ne disparaît jamais",
+        "correct": true,
+        "feedback": "Oui ! L'étoile, la lune et le soleil disparaissent. Allah, Lui, est toujours là."
+      },
+      {
+        "text": "Que la lune est plus belle que l'étoile",
+        "correct": false,
+        "feedback": "La lune est belle, mais elle aussi disparaît. Qu'a compris Ibrahim ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, explique à un parent avec tes mots qu'Allah est Unique.",
+  "parent_tip": "Ce soir, regardez le ciel ensemble. Montrez une étoile ou la lune et demandez : « Est-ce qu'elle va rester toute la nuit ? Et Allah ? »"
+}

@@ -11,6 +11,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Dire « Salam »](bon-caractere-salam.md) | Bon Caractère | nouvelle chaîne | 19 / 20 | Numéros du hadith d'Adam |
 | [Al-Fatiha](coran-al-fatiha.md) | Coran | nouvelle chaîne | 18 / 20 | **Récitation audio par une vraie voix** |
 | [La naissance du Prophète ﷺ](sira-naissance.md) | Sira | nouvelle chaîne | 19 / 20 | Cadrage confirmé par le comité (aucune fête, aucune date) |
+| [Être propre](pratique-proprete.md) | Pratique | nouvelle chaîne | 18 / 20 | Sens de « ceux qui se purifient » (2:222) |
+| [Dire merci](bon-caractere-merci.md) | Bon Caractère | nouvelle chaîne | 19 / 20 | Références des deux hadiths (Abu Dawud, at-Tirmidhi) |
+| [Allah est Unique](croire-allah-unique.md) | Ma Foi | nouvelle chaîne | 19 / 20 | Récit d'Ibrahim raccourci : à confirmer |
+| [Al-Ikhlas](coran-al-ikhlas.md) | Coran | nouvelle chaîne | 18 / 20 | **Récitation audio par une vraie voix** |
+| [Adam, le premier homme](coran-adam.md) | Coran | nouvelle chaîne | 18 / 20 | Mots « jardin » et « Shaytan » pour 6-7 ans |
 | [La lettre ا](arabe-01-lettre-alif.md) | Arabe | nouvelle | 19 / 20 | Son de la lettre par une vraie voix |
 | [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | 19 / 20 | Son de la lettre par une vraie voix |
 | [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |

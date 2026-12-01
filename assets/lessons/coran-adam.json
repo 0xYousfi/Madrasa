@@ -1,0 +1,53 @@
+{
+  "id": "coran-adam",
+  "universe": "coran",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "Adam, le premier homme",
+  "value": {
+    "name": "Tawba",
+    "meaning": "reconnaître son erreur et demander pardon"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "En jouant, Nour renverse son verre de jus sur le tapis. Une grosse tache ! Elle a peur et court se cacher dans sa chambre.",
+    "illustration": "jus_renverse",
+    "illustration_alt": "Un verre renversé et une tache de jus sur un tapis"
+  },
+  "story": "Allah a créé **Adam**, le premier homme. Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas ! Allah a installé Adam et sa femme dans un magnifique jardin. Ils pouvaient manger de tout, sauf d'un seul arbre. Mais le Shaytan leur a soufflé une mauvaise idée. Ils ont mangé de l'arbre. Qu'ont-ils fait ensuite ? Ils ont reconnu leur erreur et ont demandé pardon à Allah. Et Allah a accepté son repentir, car Il accueille celui qui revient vers Lui. **Je me trompe, je dis pardon.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), versets 30-37",
+      "note": "Création d'Adam ; Allah lui apprend les noms ; les anges ne les connaissaient pas ; le jardin et l'arbre ; Allah accepte son repentir, Il est at-Tawwab, ar-Rahim (sens selon as-Sa'di)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-A'raf (7), versets 19-23",
+      "note": "Le Shaytan leur murmure ; ils mangent de l'arbre ; leur invocation : « Notre Seigneur, nous nous sommes fait du tort… »."
+    }
+  ],
+  "question": {
+    "prompt": "Nour a renversé son jus. Que peut-elle faire, comme Adam ?",
+    "choices": [
+      {
+        "text": "Rester cachée dans sa chambre",
+        "correct": false,
+        "feedback": "Se cacher ne fait pas partir la tache. Qu'ont fait Adam et sa femme après leur erreur ?"
+      },
+      {
+        "text": "Dire pardon et aider à nettoyer",
+        "correct": true,
+        "feedback": "Bravo ! Comme Adam, Nour reconnaît son erreur. Et maman lui fait un câlin."
+      },
+      {
+        "text": "Faire comme si rien ne s'était passé",
+        "correct": false,
+        "feedback": "La tache est toujours là ! Quand on se trompe, que faut-il dire ?"
+      }
+    ]
+  },
+  "mission": "Si tu te trompes aujourd'hui, dis pardon et « Astaghfirullah ».",
+  "parent_tip": "Quand il reconnaît une erreur, félicitez-le d'abord pour son courage, avant de parler de la bêtise. Dites aussi pardon devant lui quand vous vous trompez."
+}

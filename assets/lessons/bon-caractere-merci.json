@@ -1,0 +1,58 @@
+{
+  "id": "bon-caractere-merci",
+  "universe": "bon_caractere",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "Dire merci",
+  "value": {
+    "name": "Shukr",
+    "meaning": "remercier les gens et remercier Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir.",
+    "illustration": "gateau_mamie",
+    "illustration_alt": "Un gâteau au chocolat sur une table, une part déjà coupée"
+  },
+  "story": "Le Prophète ﷺ a dit : qui ne remercie pas les gens ne remercie pas Allah. Dire merci aux gens, c'est donc aussi une façon de remercier Allah ! Et le Prophète ﷺ nous a appris un merci très spécial : Jazak Allahu khayran. Cela veut dire : qu'Allah te récompense par le bien. Avec ce merci, on demande à Allah de récompenser la personne. C'est un merci qui va jusqu'au ciel ! Et quand on remercie Allah, Il promet dans le Coran de nous donner encore plus. **Merci aux gens, merci à Allah.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud et Jami' at-Tirmidhi, hadith d'Abu Hurayra « Celui qui ne remercie pas les gens ne remercie pas Allah »",
+      "note": "Jugé authentique (sahih) par les savants. Rapporté sans guillemets ; numéros à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Jami' at-Tirmidhi, hadith d'Usama ibn Zayd sur « Jazak Allahu khayran »",
+      "note": "Celui à qui l'on fait du bien et qui dit « Jazak Allahu khayran » a pleinement remercié. Jugé authentique par les savants ; référence et jugement à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Ibrahim (14), verset 7",
+      "note": "Si vous êtes reconnaissants, J'augmenterai pour vous Mes bienfaits (sens selon as-Sa'di)."
+    }
+  ],
+  "question": {
+    "prompt": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?",
+    "choices": [
+      {
+        "text": "Rien, elle a déjà dit merci hier",
+        "correct": false,
+        "feedback": "Hier, c'était pour autre chose. Aujourd'hui, Mamie a fait un nouveau gâteau. Que dire ?"
+      },
+      {
+        "text": "« Jazak Allahu khayran, Mamie ! »",
+        "correct": true,
+        "feedback": "Bravo ! Nour remercie Mamie et demande à Allah de la récompenser. Mamie est toute contente."
+      },
+      {
+        "text": "« Il est plus petit que la dernière fois »",
+        "correct": false,
+        "feedback": "Ce n'est pas gentil pour Mamie, qui l'a fait avec amour. Que pourrait dire Nour ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis « Jazak Allahu khayran » à trois personnes qui t'aident.",
+  "parent_tip": "Le soir, demandez-lui : « Qui as-tu remercié aujourd'hui ? » Remerciez-le aussi devant lui avec « Jazak Allahu khayran » quand il vous aide."
+}
