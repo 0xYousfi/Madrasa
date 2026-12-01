@@ -1,6 +1,6 @@
 {
   "video": "sira-01-orphelin",
-  "note": "« ecrit » = texte affiché (celui de la leçon). « dit » = ce que dit la voix : soit un texte français, soit une liste de morceaux [langue, texte] ; les noms et formules arabes sont dits par une voix arabe, en écriture arabe vocalisée. Ne jamais changer le sens.",
+  "note": "« ecrit » = texte affiché (celui de la leçon). « dit » = ce que dit la voix : un texte français, ou une liste de morceaux. [\"fr\", texte] = voix française ; [\"enreg\", nom, texte de secours] = mot arabe enregistré par une vraie voix (tools/voix/enregistrements/<nom>.wav). Tant qu'un enregistrement manque, toute la phrase est dite par la voix française. Ne jamais changer le sens.",
   "repliques": [
     {
       "id": "01",
@@ -26,8 +26,13 @@
           "À La Mecque, il y a très longtemps, est né"
         ],
         [
-          "ar",
-          "مُحَمَّدْ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ"
+          "enreg",
+          "muhammad_saw",
+          "Mouhammad, salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
         ]
       ]
     },
@@ -50,12 +55,13 @@
           "Mais"
         ],
         [
-          "ar",
-          "اللَّهْ"
+          "enreg",
+          "allah",
+          "Allah"
         ],
         [
           "fr",
-          "ne l'a pas laissé seul."
+          "… ne l'a pas laissé seul."
         ]
       ]
     },
@@ -68,12 +74,13 @@
           "Son grand-père,"
         ],
         [
-          "ar",
-          "عَبْدُ الْمُطَّلِبْ"
+          "enreg",
+          "abd_al_muttalib",
+          "Abd al-Moutalib"
         ],
         [
           "fr",
-          "l'a pris avec lui."
+          ", l'a pris avec lui."
         ]
       ]
     },
@@ -86,12 +93,13 @@
           "À l'ombre de la"
         ],
         [
-          "ar",
-          "كَعْبَة"
+          "enreg",
+          "kaaba",
+          "Kaaba"
         ],
         [
           "fr",
-          "le grand-père avait une place spéciale."
+          ", le grand-père avait une place spéciale."
         ]
       ]
     },
@@ -109,12 +117,13 @@
           "Mais lui, il laissait le petit"
         ],
         [
-          "ar",
-          "مُحَمَّدْ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمْ"
+          "enreg",
+          "muhammad_saw",
+          "Mouhammad, salla Llahou alayhi wa sallam"
         ],
         [
           "fr",
-          "s'y asseoir, près de lui."
+          ", s'y asseoir, près de lui."
         ]
       ]
     },
@@ -127,8 +136,9 @@
           "Plus tard, son oncle"
         ],
         [
-          "ar",
-          "أَبُو طَالِبْ"
+          "enreg",
+          "abou_talib",
+          "Abou Tâlib"
         ],
         [
           "fr",
@@ -145,8 +155,9 @@
           "Dans le Coran,"
         ],
         [
-          "ar",
-          "اللَّهْ"
+          "enreg",
+          "allah",
+          "Allah"
         ],
         [
           "fr",

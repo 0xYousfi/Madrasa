@@ -8,6 +8,7 @@ on:
     paths:
       - 'tools/voix/*.json'
       - 'tools/voix/synthese.py'
+      - 'tools/voix/enregistrements/**'
       - '.github/workflows/voix.yml'
 
 permissions:
@@ -23,18 +24,15 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Installer Piper, une voix française et une voix arabe
+      - name: Installer Piper et la voix française
         run: |
-          pip install piper-tts==1.2.0
-          hf=https://huggingface.co/rhasspy/piper-voices/resolve/main
-          get() { curl -sSLf -o "$2.onnx" "$hf/$1.onnx" && curl -sSLf -o "$2.onnx.json" "$hf/$1.onnx.json"; }
-          # voix d'homme pour le français (à défaut, la voix de femme siwis)
-          get fr/fr_FR/tom/medium/fr_FR-tom-medium fr || get fr/fr_FR/upmc/medium/fr_FR-upmc-medium fr \
-            || get fr/fr_FR/siwis/medium/fr_FR-siwis-medium fr
-          get ar/ar_JO/kareem/medium/ar_JO-kareem-medium ar || get ar/ar_JO/kareem/low/ar_JO-kareem-low ar
+          pip install piper-tts==1.2.0 numpy
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+          curl -sSLf -o voix.onnx "$base/fr_FR-siwis-medium.onnx"
+          curl -sSLf -o voix.onnx.json "$base/fr_FR-siwis-medium.onnx.json"
 
       - name: Fabriquer les répliques
-        run: python3 tools/voix/synthese.py fr.onnx ar.onnx
+        run: python3 tools/voix/synthese.py voix.onnx
 
       - name: Enregistrer dans le dépôt
         run: |
