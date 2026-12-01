@@ -1,0 +1,48 @@
+{
+  "id": "arabe-lettre-tha",
+  "universe": "arabe",
+  "order": 4,
+  "age_group": "6-7",
+  "title": "La lettre ث (tha)",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Adam joue à compter en arabe avec papa : wahid, ithnan… Au chiffre trois, papa écrit le mot. Adam voit trois points !",
+    "illustration": "lettre_tha",
+    "illustration_alt": "La lettre arabe tha écrite en grand"
+  },
+  "story": "Voici la lettre **ث**, qui se lit **tha**. Pour la dire, mets le bout de la langue entre les dents, et souffle. C'est encore la petite barque, avec trois points au-dessus. Et devine quel mot commence par **ث** ? **ثَلَاثَة** (thalatha) : trois ! Trois points, pour le mot trois. Maintenant, tu connais toute la famille de la barque. **ب** : un point dessous. **ت** : deux points dessus. **ث** : trois points dessus. **ب un point, ت deux, ث trois !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, le son (langue entre les dents) et la forme de la lettre. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « trois » en arabe ?",
+    "choices": [
+      {
+        "text": "تَمْر",
+        "correct": false,
+        "feedback": "تَمْر (tamr), c'est la datte : il commence par ت, deux points. Pour « trois », combien de points ?"
+      },
+      {
+        "text": "ثَلَاثَة",
+        "correct": true,
+        "feedback": "Bravo ! ثَلَاثَة (thalatha), trois : il commence par ث, la barque aux trois points."
+      },
+      {
+        "text": "بَاب",
+        "correct": false,
+        "feedback": "بَاب (bab), c'est la porte : il commence par ب, un seul point. Cherche les trois points !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, compte les points : trace ب, ت et ث, une fois chacune.",
+  "parent_tip": "Jouez à « Quelle barque ? » : dites « un », « deux » ou « trois », et il trace la bonne lettre."
+}

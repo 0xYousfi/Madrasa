@@ -32,6 +32,8 @@ class LessonIllustration extends StatelessWidget {
 const _letters = {
   'lettre_alif': 'ا',
   'lettre_ba': 'ب',
+  'lettre_ta': 'ت',
+  'lettre_tha': 'ث',
 };
 
 final Map<String, CustomPainter> _painters = {

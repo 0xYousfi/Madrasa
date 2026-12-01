@@ -1,0 +1,48 @@
+{
+  "id": "creation-soleil-lune",
+  "universe": "creation",
+  "order": 1,
+  "age_group": "6-7",
+  "title": "Le soleil et la lune",
+  "value": {
+    "name": "Tafakkur",
+    "meaning": "réfléchir à la création d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Ce soir, Nour voit une lune toute fine dans le ciel. La semaine dernière, elle était ronde comme une assiette ! « Elle est cassée, la lune ? »",
+    "illustration": "lune_croissant",
+    "illustration_alt": "Un fin croissant de lune dans un ciel du soir"
+  },
+  "story": "Chaque matin, le soleil se lève. Chaque soir, il se couche. Qui lui a appris son chemin ? Dans le Coran, Allah dit que le soleil court vers un lieu qu'Il a fixé. Et la lune passe par des étapes, nuit après nuit. À la fin, elle devient toute fine et courbée, comme une vieille branche de palmier. Le soleil ne rattrape jamais la lune. La nuit ne passe jamais avant le jour. Chacun nage dans son orbite, comme un poisson dans l'eau ! C'est Allah, le Savant, qui a tout réglé. **Le soleil, la lune : Allah a tout réglé.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Ya-Sin (36), versets 38-40",
+      "note": "Le soleil court vers un lieu fixé, par décret du Tout-Puissant, de l'Omniscient ; la lune a des phases jusqu'à devenir comme la vieille tige de palmier ; le soleil ne peut rattraper la lune, ni la nuit devancer le jour ; chacun vogue dans une orbite (sens selon as-Sa'di)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi la lune change-t-elle de forme ?",
+    "choices": [
+      {
+        "text": "Parce qu'elle est cassée",
+        "correct": false,
+        "feedback": "Elle n'est pas cassée : dans quelques nuits, elle sera de nouveau ronde ! Qui lui a fixé ses étapes ?"
+      },
+      {
+        "text": "Parce qu'Allah lui a fixé des étapes",
+        "correct": true,
+        "feedback": "Oui ! Nuit après nuit, la lune suit les étapes qu'Allah a réglées. Subhan Allah !"
+      },
+      {
+        "text": "Parce que les nuages la mangent",
+        "correct": false,
+        "feedback": "Les nuages la cachent parfois, mais ne la mangent pas ! Souviens-toi de l'histoire."
+      }
+    ]
+  },
+  "mission": "Ce soir, regarde la lune avec un parent, dessine sa forme, et dis « Subhan Allah ».",
+  "parent_tip": "Pendant une semaine, dessinez la lune chaque soir sur le même papier. Expliquez-lui que c'est la lumière du soleil qui l'éclaire plus ou moins."
+}

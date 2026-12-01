@@ -28,7 +28,7 @@ Les 8 matières de la carte sont rangées dans 7 univers : Ma Foi (croire), Ma P
    - Le pardon de Youssouf (niveau 4) revient avec le grand pardon de La Mecque (niveau 5).
    - Croire : Allah Unique (1), les anges (2), les livres et les messagers (3), le Paradis (4), puis les 6 piliers de la foi qui rassemblent tout (5).
 3. **Les étapes s'ouvrent dans l'ordre.** Une étape « bientôt » (pas encore écrite) ne bloque pas.
-4. **Un défi à la fin de chaque niveau.** Il reprend les questions des leçons du niveau. L'enfant peut se tromper et réessayer sans pénalité.
+4. **Un défi à la fin de chaque niveau.** Il reprend 8 questions au plus, tirées des leçons du niveau, avec au moins une question par univers : un défi trop long fatigue l'enfant. L'enfant peut se tromper et réessayer sans pénalité.
 5. **Le feu vert du parent ouvre le niveau suivant.** Après le défi, le parent confirme dans son espace que les missions ont bien été vécues à la maison. L'écran ne suffit pas : le caractère se vérifie dans la vraie vie.
 6. **La bibliothèque** permet de revoir, par univers, toutes les étapes déjà ouvertes.
 

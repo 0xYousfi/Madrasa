@@ -16,6 +16,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Allah est Unique](croire-allah-unique.md) | Ma Foi | nouvelle chaîne | 19 / 20 | Récit d'Ibrahim raccourci : à confirmer |
 | [Al-Ikhlas](coran-al-ikhlas.md) | Coran | nouvelle chaîne | 18 / 20 | **Récitation audio par une vraie voix** |
 | [Adam, le premier homme](coran-adam.md) | Coran | nouvelle chaîne | 18 / 20 | Mots « jardin » et « Shaytan » pour 6-7 ans |
+| [L'invocation du repas](pratique-invocation-repas.md) | Pratique | nouvelle chaîne | 19 / 20 | Traduction de « Ô garçon » |
+| [Partager](bon-caractere-partager.md) | Bon Caractère | nouvelle chaîne | 19 / 20 | Traduction du hadith des Ash'arites |
+| [La lettre ت](arabe-lettre-ta.md) | Arabe | nouvelle chaîne | 19 / 20 | Voix arabophone |
+| [Le soleil et la lune](creation-soleil-lune.md) | Création | nouvelle chaîne | 19 / 20 | Explication scientifique dans le conseil aux parents |
+| [La lettre ث](arabe-lettre-tha.md) | Arabe | nouvelle chaîne | 18 / 20 | **Voix arabophone pour le son ث** |
 | [La lettre ا](arabe-01-lettre-alif.md) | Arabe | nouvelle | 19 / 20 | Son de la lettre par une vraie voix |
 | [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | 19 / 20 | Son de la lettre par une vraie voix |
 | [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |

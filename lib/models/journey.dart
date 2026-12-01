@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/services.dart' show rootBundle;
 
@@ -111,6 +112,33 @@ List<(PathStep, StopState)> libraryStops(List<LevelView> views, String universe)
             }
           ),
   ];
+}
+
+/// Choisit les questions du défi : au plus [max], au moins une par univers,
+/// le reste au hasard. Elles restent dans l'ordre du chemin.
+/// Un défi trop long fatigue un enfant de 6-7 ans (charte, principe 10).
+List<T> pickForChallenge<T>(
+  List<T> items,
+  String Function(T) universeOf, {
+  int max = 8,
+  Random? random,
+}) {
+  if (items.length <= max) return List.of(items);
+  final rnd = random ?? Random();
+  final byUniverse = <String, List<T>>{};
+  for (final item in items) {
+    byUniverse.putIfAbsent(universeOf(item), () => []).add(item);
+  }
+  final picked = <T>[
+    for (final list in byUniverse.values) list[rnd.nextInt(list.length)],
+  ]..shuffle(rnd);
+  if (picked.length > max) {
+    picked.removeRange(max, picked.length);
+  }
+  final rest = items.where((i) => !picked.contains(i)).toList()..shuffle(rnd);
+  picked.addAll(rest.take(max - picked.length));
+  picked.sort((a, b) => items.indexOf(a).compareTo(items.indexOf(b)));
+  return picked;
 }
 
 Future<List<Level>> parsePath(String json) async {

@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter_test/flutter_test.dart';
 
@@ -137,6 +138,32 @@ void main() {
       final v = computeJourney(levels, {'a'});
       final sira = libraryStops(v, 'sira');
       expect(sira.map((s) => s.$2).toList(), [StopState.done, StopState.locked]);
+    });
+  });
+
+  group('Questions du défi', () {
+    final items = [for (var i = 0; i < 18; i++) 'l$i'];
+    String universeOf(String id) => ['sira', 'coran', 'arabe', 'croire'][int.parse(id.substring(1)) % 4];
+
+    test('8 questions au plus, sans doublon, dans l\'ordre du chemin', () {
+      for (var seed = 0; seed < 20; seed++) {
+        final picked = pickForChallenge(items, universeOf, random: Random(seed));
+        expect(picked.length, 8);
+        expect(picked.toSet().length, 8);
+        final positions = picked.map(items.indexOf).toList();
+        expect(positions, [...positions]..sort());
+      }
+    });
+
+    test('au moins une question par univers', () {
+      for (var seed = 0; seed < 20; seed++) {
+        final picked = pickForChallenge(items, universeOf, random: Random(seed));
+        expect(picked.map(universeOf).toSet(), {'sira', 'coran', 'arabe', 'croire'});
+      }
+    });
+
+    test('un petit niveau garde toutes ses questions', () {
+      expect(pickForChallenge(['a', 'b', 'c'], (_) => 'sira'), ['a', 'b', 'c']);
     });
   });
 }

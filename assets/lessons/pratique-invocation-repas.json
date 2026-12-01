@@ -1,0 +1,53 @@
+{
+  "id": "pratique-invocation-repas",
+  "universe": "pratique",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "L'invocation du repas",
+  "value": {
+    "name": "Shukr",
+    "meaning": "manger en se souvenant d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Au dîner, Adam pioche les frites dans tous les coins du plat, même devant papa. Nour rigole. Papa sourit : « Je connais une histoire… »",
+    "illustration": "plat_frites",
+    "illustration_alt": "Un grand plat de frites au milieu d'une table de famille"
+  },
+  "story": "Il y a très longtemps, un petit garçon vivait chez le Prophète ﷺ. Il s'appelait **'Umar**. Pendant le repas, sa main allait partout dans le plat. Le Prophète ﷺ lui a dit : Ô garçon, dis Bismillah. Mange de ta main droite, et mange ce qui est devant toi. Trois conseils, tout simples ! 'Umar a raconté qu'il a toujours mangé ainsi depuis ce jour. Et après le repas ? Le Prophète ﷺ a dit qu'Allah est satisfait de celui qui mange, puis Le remercie. On dit alors : al-hamdu lillah. **Bismillah avant, al-hamdu lillah après.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith de 'Umar ibn Abi Salama",
+      "note": "Garçon élevé chez le Prophète ﷺ ; sa main allait partout dans le plat ; « Ô garçon, dis le nom d'Allah, mange de ta main droite et mange de ce qui est devant toi » ; « ce fut ma façon de manger depuis ». Traduction à valider par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Anas ibn Malik",
+      "note": "Allah est satisfait du serviteur qui mange un repas puis Le loue pour cela. Rapporté au discours indirect."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a conseillé le Prophète ﷺ à 'Umar pendant le repas ?",
+    "choices": [
+      {
+        "text": "Manger ce qu'il préfère, où il veut dans le plat",
+        "correct": false,
+        "feedback": "C'est justement ce que faisait 'Umar ! Qu'est-ce que le Prophète ﷺ lui a appris ?"
+      },
+      {
+        "text": "Dire Bismillah, manger de la main droite, et devant soi",
+        "correct": true,
+        "feedback": "Bravo ! Trois conseils tout simples. Et après le repas : al-hamdu lillah !"
+      },
+      {
+        "text": "Manger sans dire un seul mot",
+        "correct": false,
+        "feedback": "Ce n'était pas son conseil. Il a dit à 'Umar trois choses : lesquelles ?"
+      }
+    ]
+  },
+  "mission": "À chaque repas aujourd'hui, dis « Bismillah » avant et « al-hamdu lillah » après, et mange de ta main droite.",
+  "parent_tip": "Au prochain repas, mettez un plat au centre et laissez-le rappeler à toute la famille les trois conseils. À la fin, c'est lui qui lance le « al-hamdu lillah »."
+}

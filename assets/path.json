@@ -18,12 +18,12 @@
         { "title": "Allah est Unique", "universe": "croire", "lesson": "croire-allah-unique" },
         { "title": "Al-Ikhlas", "universe": "coran", "lesson": "coran-al-ikhlas" },
         { "title": "Adam, le premier homme", "universe": "coran", "lesson": "coran-adam" },
-        { "title": "L'invocation du repas", "universe": "pratique" },
-        { "title": "Partager", "universe": "bon_caractere" },
-        { "title": "La lettre ت (ta)", "universe": "arabe" },
-        { "title": "Le soleil et la lune", "universe": "creation" },
+        { "title": "L'invocation du repas", "universe": "pratique", "lesson": "pratique-invocation-repas" },
+        { "title": "Partager", "universe": "bon_caractere", "lesson": "bon-caractere-partager" },
+        { "title": "La lettre ت (ta)", "universe": "arabe", "lesson": "arabe-lettre-ta" },
+        { "title": "Le soleil et la lune", "universe": "creation", "lesson": "creation-soleil-lune" },
         { "title": "L'orphelin de La Mecque", "universe": "sira", "lesson": "sira-01-orphelin" },
-        { "title": "La lettre ث (tha)", "universe": "arabe" }
+        { "title": "La lettre ث (tha)", "universe": "arabe", "lesson": "arabe-lettre-tha" }
       ]
     },
     {

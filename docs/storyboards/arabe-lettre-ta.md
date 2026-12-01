@@ -1,0 +1,23 @@
+# Storyboard : La lettre ت (ta)
+
+**Durée :** 1 min · **Image forte :** plan 3 · **Couleurs :** Mon Arabe (orange brûlé `#9A4A0B`, pêche `#FFEBD9`)
+
+**Intention de mise en scène :** Une leçon de lettres sans décor : la lettre est l'héroïne. Elle « navigue » comme une barque sur une ligne d'eau, et ses points tombent du ciel un par un. Aucune musique : la voix et les sons naturels.
+
+| Plan | Cadrage | Image | Son | Texte dit | Durée |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Gros plan | Une boîte de dattes, un mot arabe sur l'étiquette. | Boîte qu'on ouvre | « Au goûter, maman pose des dattes… Adam reconnaît la petite barque ! » | 7 s |
+| 2 | Plan fixe, fond pêche | ب navigue sur une ligne d'eau, son point en dessous. | Clapotis léger | « Voici la lettre ت, qui se lit ta. Elle ressemble à ب : la même petite barque. » | 8 s |
+| 3 ★ | Même plan | Le point de ب s'efface ; deux points descendent doucement au-dessus : ت apparaît. | Silence de 2 s, puis deux petites notes de voix (« un, deux ») | « Mais regarde bien les points ! ب a un point en dessous. ت a deux points au-dessus. » | 10 s |
+| 4 | Plan moyen | Les mots تَمْر et تِين s'écrivent, ت en couleur ; une datte et une figue dessinées. | Voix qui lit les mots | « On la trouve au début de تَمْر (tamr)… Une sourate du Coran porte même ce nom : at-Tin ! » | 12 s |
+| 5 | Gros plan | La phrase à retenir. | Voix seule | « Deux points dessus : c'est ت ! » | 4 s |
+| 6 | Plan fixe | Question à l'écran. | Silence | « Quel mot commence par la lettre ت ? » | 10 s + choix |
+
+## Illustrations à créer
+| Nom | Description (accessibilité) |
+| --- | --- |
+| `lettre_ta` | La lettre arabe ta écrite en grand (déjà dessinée dans l'appli) |
+| `datte_figue` | Une datte et une figue, côte à côte |
+
+## Points à vérifier
+- [ ] **Voix :** lecture de ت, تَمْر et تِين par une voix arabophone.

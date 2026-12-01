@@ -6,7 +6,7 @@ import '../models/progress.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 
-/// Défi de fin de niveau : les questions des leçons du niveau, l'une après l'autre.
+/// Défi de fin de niveau : 8 questions au plus, tirées des leçons du niveau.
 /// L'enfant peut se tromper et réessayer, sans pénalité.
 class ChallengeScreen extends StatefulWidget {
   const ChallengeScreen({super.key, required this.levelId});
@@ -38,7 +38,8 @@ class _ChallengeScreenState extends State<ChallengeScreen> {
       final l = await LessonRepository.byId(id);
       if (l != null) lessons.add(l);
     }
-    return lessons.isEmpty ? null : _ChallengeData(level, lessons);
+    if (lessons.isEmpty) return null;
+    return _ChallengeData(level, pickForChallenge(lessons, (l) => l.universe));
   }
 
   @override
