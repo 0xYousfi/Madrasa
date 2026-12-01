@@ -1,92 +1,224 @@
 import 'package:flutter/material.dart';
 
+import '../app_state.dart';
 import '../models/curriculum.dart';
 import '../models/journey.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
+import '../widgets/common.dart';
 import '../widgets/journey_map.dart';
+import '../widgets/mission_card.dart';
+import '../widgets/tree.dart';
 
-/// Bibliothèque : les cinq univers, pour revoir les étapes déjà ouvertes sur le chemin.
+/// Bibliothèque : l'arbre des bonnes actions, la mission du jour et les cinq univers,
+/// pour revoir les étapes déjà ouvertes sur le chemin.
 class LibraryScreen extends StatelessWidget {
   const LibraryScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: AppColors.ground,
-        title: Text('Bibliothèque', style: titleStyle(22)),
-      ),
-      body: FutureBuilder<List<Level>>(
-        future: JourneyRepository.levels(),
-        builder: (context, snap) {
-          final levels = snap.data;
-          if (levels == null) {
-            return const Center(child: CircularProgressIndicator(color: AppColors.green));
-          }
-          return ListenableBuilder(
-            listenable: progressStore,
-            builder: (context, _) {
-              final views = computeJourney(levels, progressStore.done,
-                  unlockAll: progressStore.unlockAll);
-              return ListView(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-                children: [
-                  Text('Revois les étapes que tu as déjà ouvertes sur ton chemin.',
-                      style: bodyStyle(15, weight: FontWeight.w600, color: AppColors.muted)),
-                  const SizedBox(height: 14),
-                  for (final u in universes) ...[
-                    _UniverseTile(universe: u, stops: libraryStops(views, u.id)),
+      body: SafeArea(
+        child: FutureBuilder<List<Level>>(
+          future: JourneyRepository.levels(),
+          builder: (context, snap) {
+            final levels = snap.data;
+            if (levels == null) {
+              return const Center(child: CircularProgressIndicator(color: AppColors.green));
+            }
+            return ListenableBuilder(
+              listenable: Listenable.merge([appState, progressStore]),
+              builder: (context, _) {
+                final views = computeJourney(levels, progressStore.done,
+                    unlockAll: progressStore.unlockAll);
+                final stops = {for (final u in universes) u.id: libraryStops(views, u.id)};
+                return ListView(
+                  padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
+                  children: [
+                    const ScreenHeader(
+                      overline: 'MES UNIVERS',
+                      title: 'Bibliothèque',
+                      overlineColor: AppColors.green,
+                    ),
+                    const SizedBox(height: 14),
+                    _TreeCard(leaves: appState.leaves, flowers: appState.flowers),
+                    const SizedBox(height: 12),
+                    const MissionCard(),
+                    const SizedBox(height: 16),
+                    Text('Mes univers', style: titleStyle(20)),
+                    const SizedBox(height: 4),
+                    Text('Revois les étapes déjà ouvertes sur ton chemin.',
+                        style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted)),
                     const SizedBox(height: 10),
+                    _UniverseGrid(stops: stops),
                   ],
-                ],
-              );
-            },
-          );
-        },
+                );
+              },
+            );
+          },
+        ),
       ),
     );
   }
 }
 
-class _UniverseTile extends StatelessWidget {
-  const _UniverseTile({required this.universe, required this.stops});
+class _TreeCard extends StatelessWidget {
+  const _TreeCard({required this.leaves, required this.flowers});
 
-  final Universe universe;
+  final int leaves;
+  final int flowers;
+
+  @override
+  Widget build(BuildContext context) {
+    final remaining = AppState.leavesPerFlower - leaves;
+    return SoftCard(
+      child: Row(
+        children: [
+          TreeIllustration(flowers: flowers, size: const Size(78, 88)),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('Mon arbre des bonnes actions', style: titleStyle(19)),
+                const SizedBox(height: 4),
+                Text('$leaves feuilles et $flowers fleurs',
+                    style: bodyStyle(14, color: AppColors.muted)),
+                const SizedBox(height: 6),
+                Semantics(
+                  label: 'Progression : $leaves feuilles sur ${AppState.leavesPerFlower}',
+                  child: ProgressBar(
+                    value: leaves / AppState.leavesPerFlower,
+                    color: AppColors.green,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  remaining > 0
+                      ? 'Encore $remaining feuilles pour une nouvelle fleur'
+                      : 'Une nouvelle fleur va pousser !',
+                  style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// « 2 / 3 étapes » : étapes terminées sur étapes écrites de l'univers.
+String _progressText(List<(PathStep, StopState)> stops) {
+  final available = stops.where((s) => s.$1.isAvailable).length;
+  final done = stops.where((s) => s.$2 == StopState.done).length;
+  return available == 0 ? 'Bientôt' : '$done / $available étape${available > 1 ? 's' : ''}';
+}
+
+class _UniverseGrid extends StatelessWidget {
+  const _UniverseGrid({required this.stops});
+
+  final Map<String, List<(PathStep, StopState)>> stops;
+
+  @override
+  Widget build(BuildContext context) {
+    final tiles = universes.where((u) => u.id != 'arabe').toList();
+    return Column(
+      children: [
+        for (var row = 0; row < 2; row++) ...[
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _UniverseTile(u: tiles[row * 2], stops: stops[tiles[row * 2].id]!)),
+                const SizedBox(width: 10),
+                Expanded(
+                    child: _UniverseTile(
+                        u: tiles[row * 2 + 1], stops: stops[tiles[row * 2 + 1].id]!)),
+              ],
+            ),
+          ),
+          const SizedBox(height: 10),
+        ],
+        _ArabicTile(u: universeById('arabe'), stops: stops['arabe']!),
+      ],
+    );
+  }
+}
+
+class _UniverseTile extends StatelessWidget {
+  const _UniverseTile({required this.u, required this.stops});
+
+  final Universe u;
   final List<(PathStep, StopState)> stops;
 
   @override
   Widget build(BuildContext context) {
-    final opened = stops.where((s) => s.$2 == StopState.done || s.$2 == StopState.open).length;
-    final available = stops.where((s) => s.$1.isAvailable).length;
     return Material(
-      color: universe.bg,
+      color: u.bg,
       borderRadius: BorderRadius.circular(18),
       child: InkWell(
         borderRadius: BorderRadius.circular(18),
-        onTap: () => Navigator.of(context).pushNamed('/univers', arguments: universe.id),
+        onTap: () => Navigator.of(context).pushNamed('/univers', arguments: u.id),
         child: Padding(
-          padding: const EdgeInsets.all(14),
+          padding: const EdgeInsets.all(12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Icon(u.icon, size: 26, color: u.fg),
+              const SizedBox(height: 6),
+              Text(u.label, style: bodyStyle(15, weight: FontWeight.w800, height: 1.2)),
+              const SizedBox(height: 4),
+              Text(_progressText(stops), style: bodyStyle(12, color: u.fg)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _ArabicTile extends StatelessWidget {
+  const _ArabicTile({required this.u, required this.stops});
+
+  final Universe u;
+  final List<(PathStep, StopState)> stops;
+
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: u.bg,
+      borderRadius: BorderRadius.circular(18),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(18),
+        onTap: () => Navigator.of(context).pushNamed('/univers', arguments: u.id),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
           child: Row(
             children: [
-              Icon(universe.icon, size: 30, color: universe.fg),
-              const SizedBox(width: 14),
+              ExcludeSemantics(
+                child: Container(
+                  width: 44,
+                  height: 44,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Text('ب', style: titleStyle(26, color: u.fg)),
+                ),
+              ),
+              const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(universe.label, style: bodyStyle(16, weight: FontWeight.w800)),
-                    Text(
-                      available == 0
-                          ? 'Bientôt'
-                          : '$opened étape${opened > 1 ? 's' : ''} ouverte${opened > 1 ? 's' : ''} sur $available',
-                      style: bodyStyle(13, color: universe.fg),
-                    ),
+                    Text(u.label, style: bodyStyle(15, weight: FontWeight.w800)),
+                    Text(_progressText(stops), style: bodyStyle(12, color: u.fg)),
                   ],
                 ),
               ),
-              Icon(Icons.chevron_right_rounded, color: universe.fg),
             ],
           ),
         ),
