@@ -2,12 +2,22 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../models/curriculum.dart';
+import '../models/journey.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
-import '../widgets/tree.dart';
+import '../widgets/journey_map.dart';
 
+/// Icône de chaque niveau : l'enfant grandit comme un arbre.
+const levelIcons = {
+  'graine': Icons.grass_rounded,
+  'pousse': Icons.eco_rounded,
+  'jeune-arbre': Icons.park_rounded,
+  'arbre-fruits': Icons.forest_rounded,
+};
+
+/// L'accueil : le chemin unique de l'enfant, niveau après niveau.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -15,22 +25,47 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
-        child: ListenableBuilder(
-          listenable: appState,
-          builder: (context, _) {
-            return ListView(
-              padding: const EdgeInsets.fromLTRB(20, 18, 20, 20),
-              children: [
-                _Header(name: appState.childName, level: appState.level),
-                const SizedBox(height: 14),
-                _TreeCard(leaves: appState.leaves, flowers: appState.flowers),
-                const SizedBox(height: 12),
-                const _MissionCard(),
-                const SizedBox(height: 16),
-                Text('Mes univers', style: titleStyle(20)),
-                const SizedBox(height: 10),
-                const _UniverseGrid(),
-              ],
+        bottom: false,
+        child: FutureBuilder<List<Level>>(
+          future: JourneyRepository.levels(),
+          builder: (context, snap) {
+            final levels = snap.data;
+            if (levels == null) {
+              return const Center(child: CircularProgressIndicator(color: AppColors.green));
+            }
+            return ListenableBuilder(
+              listenable: Listenable.merge([appState, progressStore]),
+              builder: (context, _) {
+                final views = computeJourney(levels, progressStore.done,
+                    unlockAll: progressStore.unlockAll);
+                final found = views.lastIndexWhere((v) => v.status != LevelStatus.locked);
+                final currentIndex = found < 0 ? 0 : found;
+                return Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(20, 14, 20, 10),
+                      child: _Header(
+                        name: appState.childName,
+                        levelNumber: currentIndex + 1,
+                        levelTitle: views[currentIndex].level.title,
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 20),
+                      child: _LevelProgress(view: views[currentIndex]),
+                    ),
+                    const SizedBox(height: 8),
+                    Expanded(
+                      child: JourneyMap(
+                        walkedColor: AppColors.green,
+                        sections: [
+                          for (var i = 0; i < views.length; i++) _section(context, views, i),
+                        ],
+                      ),
+                    ),
+                  ],
+                );
+              },
             );
           },
         ),
@@ -38,13 +73,51 @@ class HomeScreen extends StatelessWidget {
       bottomNavigationBar: const _BottomNav(),
     );
   }
+
+  MapSection _section(BuildContext context, List<LevelView> views, int i) {
+    final v = views[i];
+    final previous = i > 0 ? views[i - 1] : null;
+    final String? note = switch (v.status) {
+      LevelStatus.locked when previous?.status == LevelStatus.waitingParent =>
+        'Feu vert de papa ou maman nécessaire',
+      LevelStatus.locked => 'Termine le niveau précédent',
+      LevelStatus.waitingParent => 'Défi réussi ! Demande le feu vert à papa ou maman',
+      _ => null,
+    };
+    return MapSection(
+      title: 'Niveau ${i + 1} · ${v.level.title}',
+      subtitle: v.level.subtitle,
+      icon: levelIcons[v.level.id] ?? Icons.eco_rounded,
+      locked: v.status == LevelStatus.locked,
+      note: note,
+      stops: [
+        for (var j = 0; j < v.level.steps.length; j++)
+          MapStop(
+            step: v.level.steps[j],
+            state: v.states[j],
+            color: v.level.steps[j].universe != null
+                ? universeById(v.level.steps[j].universe!).fg
+                : AppColors.sunInk,
+            onTap: () => openStop(
+              context,
+              v.level.steps[j],
+              v.states[j],
+              lockedMessage: v.status == LevelStatus.locked
+                  ? 'Ce niveau s\'ouvrira après le niveau précédent.'
+                  : 'Termine d\'abord l\'étape précédente pour ouvrir celle-ci.',
+            ),
+          ),
+      ],
+    );
+  }
 }
 
 class _Header extends StatelessWidget {
-  const _Header({required this.name, required this.level});
+  const _Header({required this.name, required this.levelNumber, required this.levelTitle});
 
   final String name;
-  final int level;
+  final int levelNumber;
+  final String levelTitle;
 
   @override
   Widget build(BuildContext context) {
@@ -65,68 +138,112 @@ class _Header extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text('Salam $name !', style: titleStyle(24)),
-              Text('Explorateur · niveau $level', style: bodyStyle(14, color: AppColors.muted)),
+              Text('Niveau $levelNumber · $levelTitle',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: bodyStyle(14, color: AppColors.muted)),
             ],
           ),
         ),
-        Semantics(
-          button: true,
-          label: 'Espace parents',
-          child: Material(
-            color: Colors.white,
-            shape: const CircleBorder(side: BorderSide(color: AppColors.line, width: 1.5)),
-            child: InkWell(
-              customBorder: const CircleBorder(),
-              onTap: () => Navigator.of(context).pushNamed('/parents'),
-              child: const SizedBox(
-                width: 44,
-                height: 44,
-                child: Icon(Icons.lock_outline_rounded, size: 20, color: AppColors.green),
+        _RoundIcon(
+          icon: Icons.track_changes_rounded,
+          label: 'Mission du jour',
+          color: AppColors.sunInk,
+          background: AppColors.sunBg,
+          onTap: () => showModalBottomSheet<void>(
+            context: context,
+            backgroundColor: AppColors.ground,
+            showDragHandle: true,
+            builder: (_) => ListenableBuilder(
+              listenable: appState,
+              builder: (context, _) => const Padding(
+                padding: EdgeInsets.fromLTRB(20, 0, 20, 28),
+                child: _MissionCard(),
               ),
             ),
           ),
+        ),
+        const SizedBox(width: 8),
+        _RoundIcon(
+          icon: Icons.lock_outline_rounded,
+          label: 'Espace parents',
+          color: AppColors.green,
+          background: Colors.white,
+          onTap: () => Navigator.of(context).pushNamed('/parents'),
         ),
       ],
     );
   }
 }
 
-class _TreeCard extends StatelessWidget {
-  const _TreeCard({required this.leaves, required this.flowers});
+class _RoundIcon extends StatelessWidget {
+  const _RoundIcon({
+    required this.icon,
+    required this.label,
+    required this.color,
+    required this.background,
+    required this.onTap,
+  });
 
-  final int leaves;
-  final int flowers;
+  final IconData icon;
+  final String label;
+  final Color color;
+  final Color background;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    final remaining = AppState.leavesPerFlower - leaves;
+    return Semantics(
+      button: true,
+      label: label,
+      child: Material(
+        color: background,
+        shape: const CircleBorder(side: BorderSide(color: AppColors.line, width: 1.5)),
+        child: InkWell(
+          customBorder: const CircleBorder(),
+          onTap: onTap,
+          child: SizedBox(width: 44, height: 44, child: Icon(icon, size: 20, color: color)),
+        ),
+      ),
+    );
+  }
+}
+
+/// La progression dans le niveau en cours.
+class _LevelProgress extends StatelessWidget {
+  const _LevelProgress({required this.view});
+
+  final LevelView view;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = countProgress(view.level.steps, progressStore.done);
+    final text = switch (view.status) {
+      LevelStatus.waitingParent => 'Défi réussi ! Papa ou maman doit donner le feu vert.',
+      LevelStatus.complete => 'Niveau terminé, bravo !',
+      _ => p.available == 0
+          ? 'Les étapes de ce niveau arrivent bientôt.'
+          : '${p.done} étape${p.done > 1 ? 's' : ''} sur ${p.available} · continue ton chemin !',
+    };
     return SoftCard(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       child: Row(
         children: [
-          TreeIllustration(flowers: flowers, size: const Size(78, 88)),
-          const SizedBox(width: 14),
+          Icon(levelIcons[view.level.id] ?? Icons.eco_rounded, color: AppColors.green, size: 28),
+          const SizedBox(width: 12),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Mon arbre des bonnes actions', style: titleStyle(19)),
-                const SizedBox(height: 4),
-                Text('$leaves feuilles et $flowers fleurs',
-                    style: bodyStyle(14, color: AppColors.muted)),
+                Text(text, style: bodyStyle(13)),
                 const SizedBox(height: 6),
                 Semantics(
-                  label: 'Progression : $leaves feuilles sur ${AppState.leavesPerFlower}',
+                  label: 'Progression du niveau : ${p.done} sur ${p.available}',
                   child: ProgressBar(
-                    value: leaves / AppState.leavesPerFlower,
+                    value: p.available == 0 ? 0 : p.done / p.available,
                     color: AppColors.green,
+                    height: 10,
                   ),
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  remaining > 0
-                      ? 'Encore $remaining feuilles pour une nouvelle fleur'
-                      : 'Une nouvelle fleur va pousser !',
-                  style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
                 ),
               ],
             ),
@@ -149,6 +266,7 @@ class _MissionCard extends StatelessWidget {
       borderColor: AppColors.sunLine,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
         children: [
           Row(
             children: [
@@ -186,144 +304,6 @@ class _MissionCard extends StatelessWidget {
   }
 }
 
-/// Ouvre la carte de l'univers.
-void _openUniverse(BuildContext context, String universeId) {
-  Navigator.of(context).pushNamed('/univers', arguments: universeId);
-}
-
-/// « 1 / 2 étapes », calculé depuis le programme et la progression enregistrée.
-class _ProgressLabel extends StatelessWidget {
-  const _ProgressLabel({required this.universeId, required this.color});
-
-  final String universeId;
-  final Color color;
-
-  @override
-  Widget build(BuildContext context) {
-    return FutureBuilder<List<PathStep>>(
-      future: CurriculumRepository.of(universeId),
-      builder: (context, snap) {
-        return ListenableBuilder(
-          listenable: progressStore,
-          builder: (context, _) {
-            final steps = snap.data ?? const <PathStep>[];
-            final p = countProgress(steps, progressStore.done);
-            final text = p.available == 0
-                ? 'Bientôt'
-                : '${p.done} / ${p.available} étape${p.available > 1 ? 's' : ''}';
-            return Text(text, style: bodyStyle(12, color: color));
-          },
-        );
-      },
-    );
-  }
-}
-
-class _UniverseGrid extends StatelessWidget {
-  const _UniverseGrid();
-
-  @override
-  Widget build(BuildContext context) {
-    final tiles = universes.where((u) => u.id != 'arabe').toList();
-    return Column(
-      children: [
-        for (var row = 0; row < 2; row++) ...[
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Expanded(child: _UniverseTile(u: tiles[row * 2])),
-                const SizedBox(width: 10),
-                Expanded(child: _UniverseTile(u: tiles[row * 2 + 1])),
-              ],
-            ),
-          ),
-          const SizedBox(height: 10),
-        ],
-        _ArabicTile(u: universeById('arabe')),
-      ],
-    );
-  }
-}
-
-class _UniverseTile extends StatelessWidget {
-  const _UniverseTile({required this.u});
-
-  final Universe u;
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: u.bg,
-      borderRadius: BorderRadius.circular(18),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
-        onTap: () => _openUniverse(context, u.id),
-        child: Padding(
-          padding: const EdgeInsets.all(12),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(u.icon, size: 26, color: u.fg),
-              const SizedBox(height: 6),
-              Text(u.label, style: bodyStyle(15, weight: FontWeight.w800, height: 1.2)),
-              const SizedBox(height: 4),
-              _ProgressLabel(universeId: u.id, color: u.fg),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-class _ArabicTile extends StatelessWidget {
-  const _ArabicTile({required this.u});
-
-  final Universe u;
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: u.bg,
-      borderRadius: BorderRadius.circular(18),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
-        onTap: () => _openUniverse(context, u.id),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-          child: Row(
-            children: [
-              ExcludeSemantics(
-                child: Container(
-                  width: 44,
-                  height: 44,
-                  alignment: Alignment.center,
-                  decoration: BoxDecoration(
-                    color: Colors.white,
-                    borderRadius: BorderRadius.circular(12),
-                  ),
-                  child: Text('ب', style: titleStyle(26, color: u.fg)),
-                ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(u.label, style: bodyStyle(15, weight: FontWeight.w800)),
-                    _ProgressLabel(universeId: u.id, color: u.fg),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 class _BottomNav extends StatelessWidget {
   const _BottomNav();
 
@@ -341,18 +321,29 @@ class _BottomNav extends StatelessWidget {
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
-              _NavItem(icon: Icons.home_rounded, label: 'Accueil', active: true, onTap: () {}),
+              _NavItem(icon: Icons.route_rounded, label: 'Mon chemin', active: true, onTap: () {}),
+              _NavItem(
+                icon: Icons.local_library_outlined,
+                label: 'Bibliothèque',
+                onTap: () => Navigator.of(context).pushNamed('/bibliotheque'),
+              ),
               _NavItem(
                 icon: Icons.nightlight_round,
                 label: 'Histoire du soir',
-                onTap: () => Navigator.of(context).pushNamed('/lecon'),
+                onTap: () => _openBedtimeStory(context),
               ),
-              _NavItem(icon: Icons.emoji_events_outlined, label: 'Mes badges', onTap: () {}),
             ],
           ),
         ),
       ),
     );
+  }
+
+  /// Relit la dernière leçon terminée, ou la première du chemin.
+  void _openBedtimeStory(BuildContext context) {
+    final last = progressStore.last;
+    final id = last != null && !last.contains(':') ? last : 'arabe-01-lettre-alif';
+    Navigator.of(context).pushNamed('/lecon', arguments: id);
   }
 }
 

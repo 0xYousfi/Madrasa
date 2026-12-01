@@ -4,6 +4,7 @@ import 'screens/ablutions_game_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
 import 'screens/parents_screen.dart';
+import 'screens/challenge_screen.dart';
 import 'screens/universe_map_screen.dart';
 import 'models/progress.dart';
 import 'theme.dart';
@@ -32,6 +33,10 @@ class ExplorateursApp extends StatelessWidget {
             ),
         '/univers': (context) => UniverseMapScreen(
               universeId: ModalRoute.of(context)?.settings.arguments as String? ?? 'sira',
+            ),
+        '/bibliotheque': (_) => const LibraryScreen(),
+        '/defi': (context) => ChallengeScreen(
+              levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),
         '/jeu': (_) => const AblutionsGameScreen(),
         '/parents': (_) => const ParentsScreen(),

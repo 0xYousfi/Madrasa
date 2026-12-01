@@ -22,4 +22,4 @@ flutter:
   uses-material-design: true
   assets:
     - assets/lessons/
-    - assets/curriculum.json
+    - assets/path.json

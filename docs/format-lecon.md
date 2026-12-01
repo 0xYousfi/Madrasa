@@ -2,9 +2,9 @@
 
 Chaque leçon est un fichier `.json` dans `assets/lessons/`. L'appli affiche automatiquement toute leçon listée dans `assets/lessons/index.json` : ajouter une leçon, c'est ajouter un fichier et une ligne dans l'index, sans toucher au code.
 
-Chaque leçon doit aussi avoir sa place sur le **parcours** de son univers, dans `assets/curriculum.json`. Ce fichier liste, pour chaque univers, toutes les étapes prévues dans l'ordre. Une étape avec `"lesson": "<id>"` s'ouvre, une étape avec `"game"` ouvre un mini-jeu, et une étape avec seulement un `title` s'affiche « bientôt ». L'enfant débloque les étapes dans cet ordre.
+Chaque leçon doit aussi avoir sa place sur le **chemin unique** de l'enfant, dans `assets/path.json` (voir `docs/chemin.md`). Ce fichier liste les niveaux (la graine, la pousse…) et leurs étapes dans l'ordre, chacune avec son `universe`. Une étape avec `"lesson": "<id>"` s'ouvre, une étape avec `"game"` ouvre un mini-jeu, et une étape avec seulement un `title` s'affiche « bientôt ». Le défi de fin de niveau est créé automatiquement à partir des questions des leçons du niveau.
 
-Le test `test/lessons_test.dart` vérifie chaque fichier (champs obligatoires, une seule bonne réponse, au moins une source…). Le test `test/curriculum_test.dart` vérifie que chaque leçon est placée une seule fois, dans le bon univers. Lancez `flutter test` après chaque nouvelle leçon.
+Le test `test/lessons_test.dart` vérifie chaque fichier (champs obligatoires, une seule bonne réponse, au moins une source…). Le test `test/journey_test.dart` vérifie que chaque leçon est placée une seule fois, dans le bon univers. Lancez `flutter test` après chaque nouvelle leçon.
 
 ## Structure d'une leçon
 

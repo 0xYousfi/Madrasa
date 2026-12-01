@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../models/curriculum.dart';
+import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
@@ -91,6 +92,8 @@ class ParentsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 12),
+                const _LevelsCard(border: _border),
+                const SizedBox(height: 12),
                 SoftCard(
                   borderColor: _border,
                   child: Column(
@@ -146,21 +149,102 @@ class ParentsScreen extends StatelessWidget {
   }
 }
 
+/// Les niveaux du chemin : c'est ici que le parent donne le feu vert.
+class _LevelsCard extends StatelessWidget {
+  const _LevelsCard({required this.border});
+
+  final Color border;
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<Level>>(
+      future: JourneyRepository.levels(),
+      builder: (context, snap) {
+        final levels = snap.data;
+        if (levels == null) return const SizedBox.shrink();
+        final views = computeJourney(levels, progressStore.done, unlockAll: progressStore.unlockAll);
+        return SoftCard(
+          borderColor: border,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Niveaux du chemin', style: titleStyle(18)),
+              const SizedBox(height: 4),
+              Text(
+                'Après le défi d\'un niveau, donnez le feu vert quand les missions ont bien été vécues à la maison.',
+                style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
+              ),
+              const SizedBox(height: 10),
+              for (var i = 0; i < views.length; i++) _row(views[i], i),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _row(LevelView v, int i) {
+    final status = switch (v.status) {
+      LevelStatus.locked => 'Pas encore ouvert',
+      LevelStatus.active => 'En cours',
+      LevelStatus.waitingParent => 'Défi réussi : en attente de votre feu vert',
+      LevelStatus.complete => 'Terminé',
+    };
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('${i + 1}. ${v.level.title}', style: bodyStyle(15, weight: FontWeight.w800)),
+                Text(status,
+                    style: bodyStyle(13,
+                        color: v.status == LevelStatus.waitingParent
+                            ? AppColors.sunInk
+                            : AppColors.muted)),
+              ],
+            ),
+          ),
+          if (v.status == LevelStatus.waitingParent)
+            FilledButton(
+              style: FilledButton.styleFrom(
+                backgroundColor: AppColors.green,
+                shape: const StadiumBorder(),
+                minimumSize: const Size(0, 44),
+              ),
+              onPressed: () => progressStore.approve(v.level.approvalKey),
+              child: const Text('Donner le feu vert'),
+            )
+          else if (v.status == LevelStatus.complete)
+            const Icon(Icons.check_circle_rounded, color: AppColors.green),
+        ],
+      ),
+    );
+  }
+}
+
 /// Étapes terminées par univers, d'après le programme et la progression enregistrée.
 class _UniverseProgress extends StatelessWidget {
   const _UniverseProgress();
 
   @override
   Widget build(BuildContext context) {
-    return FutureBuilder<Map<String, List<PathStep>>>(
-      future: CurriculumRepository.all(),
+    return FutureBuilder<List<Level>>(
+      future: JourneyRepository.levels(),
       builder: (context, snap) {
-        final curriculum = snap.data ?? const <String, List<PathStep>>{};
+        final levels = snap.data ?? const <Level>[];
         return Column(
           children: [
             for (final u in universes)
               Builder(builder: (context) {
-                final p = countProgress(curriculum[u.id] ?? const [], progressStore.done);
+                final steps = [
+                  for (final l in levels)
+                    for (final s in l.steps)
+                      if (s.universe == u.id) s,
+                ];
+                final p = countProgress(steps, progressStore.done);
                 return _ProgressRow(u.label.replaceAll('Le ', '').replaceAll('Les ', ''),
                     p.done, p.available, u.fg);
               }),

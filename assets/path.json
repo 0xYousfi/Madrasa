@@ -1,0 +1,61 @@
+{
+  "levels": [
+    {
+      "id": "graine",
+      "title": "La graine",
+      "subtitle": "Mes premiers gestes",
+      "challenge": "Le défi de la graine",
+      "steps": [
+        { "title": "Dire « Bismillah »", "universe": "pratique" },
+        { "title": "La lettre ا (alif)", "universe": "arabe", "lesson": "arabe-01-lettre-alif" },
+        { "title": "Dire merci", "universe": "bon_caractere" },
+        { "title": "La lettre ب (ba)", "universe": "arabe", "lesson": "arabe-02-lettre-ba" },
+        { "title": "Être propre", "universe": "bon_caractere" },
+        { "title": "L'orphelin de La Mecque", "universe": "sira", "lesson": "sira-01-orphelin" }
+      ]
+    },
+    {
+      "id": "pousse",
+      "title": "La pousse",
+      "subtitle": "J'apprends à bien faire",
+      "challenge": "Le défi de la pousse",
+      "steps": [
+        { "title": "Partager", "universe": "bon_caractere" },
+        { "title": "Dire la vérité", "universe": "bon_caractere", "lesson": "bon-caractere-03-verite" },
+        { "title": "Pourquoi faire les ablutions ?", "universe": "pratique", "lesson": "pratique-01-pourquoi-ablutions" },
+        { "title": "Les ablutions dans l'ordre", "universe": "pratique", "game": "ablutions" },
+        { "title": "Chez Halima", "universe": "sira" },
+        { "title": "Nouh et l'arche", "universe": "coran" },
+        { "title": "La lettre ت (ta)", "universe": "arabe" }
+      ]
+    },
+    {
+      "id": "jeune-arbre",
+      "title": "Le jeune arbre",
+      "subtitle": "Je deviens digne de confiance",
+      "challenge": "Le défi du jeune arbre",
+      "steps": [
+        { "title": "Le jeune berger", "universe": "sira" },
+        { "title": "Al-Amin, le digne de confiance", "universe": "sira", "lesson": "sira-04-al-amin" },
+        { "title": "Respecter ses parents", "universe": "bon_caractere" },
+        { "title": "La Pierre noire", "universe": "sira", "lesson": "sira-05-pierre-noire" },
+        { "title": "Les invocations du repas et du coucher", "universe": "pratique" },
+        { "title": "La lettre ث (tha)", "universe": "arabe" }
+      ]
+    },
+    {
+      "id": "arbre-fruits",
+      "title": "L'arbre qui donne des fruits",
+      "subtitle": "Je fais grandir le bien autour de moi",
+      "challenge": "Le défi de l'arbre",
+      "steps": [
+        { "title": "Ibrahim et son père", "universe": "coran" },
+        { "title": "Calmer sa colère", "universe": "bon_caractere" },
+        { "title": "La sourate al-Fatiha", "universe": "pratique" },
+        { "title": "Youssouf pardonne à ses frères", "universe": "coran" },
+        { "title": "La lettre ج (jim)", "universe": "arabe" },
+        { "title": "La lettre ح (ha)", "universe": "arabe" }
+      ]
+    }
+  ]
+}

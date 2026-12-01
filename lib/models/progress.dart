@@ -40,6 +40,14 @@ class ProgressStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Feu vert du parent pour un niveau (sans changer la « dernière étape »).
+  void approve(String key) {
+    if (_done.add(key)) {
+      _prefs?.setStringList(_doneKey, _done.toList());
+      notifyListeners();
+    }
+  }
+
   void setUnlockAll(bool value) {
     _unlockAll = value;
     _prefs?.setBool(_unlockKey, value);

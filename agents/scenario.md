@@ -49,7 +49,7 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 
 1. Crée `assets/lessons/<id>.json` avec `status: "brouillon"`, `validated_by: null`, et la valeur travaillée (`value.name`, `value.meaning`).
 2. Ajoute le nom du fichier dans `assets/lessons/index.json`.
-3. Place la leçon sur le parcours de son univers dans `assets/curriculum.json` : remplis l'étape prévue correspondante avec `"lesson": "<id>"`, ou ajoute une nouvelle étape à la bonne place. L'ordre du parcours est l'ordre de déblocage pour l'enfant.
+3. Place la leçon sur le chemin unique dans `assets/path.json` (voir `docs/chemin.md`) : remplis l'étape « bientôt » correspondante avec `"lesson": "<id>"`, ou ajoute une étape au bon niveau, avec son `universe`. L'ordre du chemin est l'ordre de déblocage pour l'enfant.
 4. Choisis une illustration existante (`vase_casse`, `tissu_pierre`, `la_mecque_nuit`, `coffre_cle`, `eau_robinet`, ou `lettre_alif`, `lettre_ba`… pour l'arabe) ou un nouveau nom : un nom inconnu affiche une image provisoire.
 5. Lance `python3 tools/fiches.py` pour créer la fiche de relecture `docs/relecture/<id>.md`, puis complète ses « points à valider » (modèle ci-dessous).
 6. Lance `flutter test` : tous les tests doivent passer.

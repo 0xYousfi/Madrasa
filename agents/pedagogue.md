@@ -12,7 +12,7 @@ Tu ne parles jamais aux enfants. Tu travailles pour l'équipe.
 
 - Une leçon : `assets/lessons/<id>.json`.
 - Un mini-jeu : son écran dans `lib/screens/`.
-- Sa place sur le parcours : `assets/curriculum.json`.
+- Sa place sur le parcours : `assets/path.json`.
 
 ## Comment tu relis
 

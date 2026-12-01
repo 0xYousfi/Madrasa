@@ -1,0 +1,140 @@
+import 'dart:convert';
+
+import 'package:flutter/services.dart' show rootBundle;
+
+import 'curriculum.dart';
+
+/// Un niveau du chemin unique (la graine, la pousse…), terminé par un défi.
+class Level {
+  const Level({
+    required this.id,
+    required this.title,
+    required this.subtitle,
+    required this.steps,
+  });
+
+  final String id;
+  final String title;
+  final String subtitle;
+
+  /// Les étapes du niveau, le défi en dernier.
+  final List<PathStep> steps;
+
+  PathStep get challenge => steps.last;
+  String get challengeKey => 'defi:$id';
+  String get approvalKey => 'feu:$id';
+
+  List<String> get lessonIds => [
+        for (final s in steps)
+          if (s.lessonId != null) s.lessonId!,
+      ];
+
+  factory Level.fromJson(Map<String, dynamic> j) {
+    final id = j['id'] as String;
+    final steps =
+        (j['steps'] as List).map((s) => PathStep.fromJson(s as Map<String, dynamic>)).toList();
+    final hasLesson = steps.any((s) => s.lessonId != null);
+    steps.add(PathStep(
+      title: j['challenge'] as String,
+      // Le défi reprend les questions des leçons : sans leçon, il reste « bientôt ».
+      challengeLevel: hasLesson ? id : null,
+    ));
+    return Level(
+      id: id,
+      title: j['title'] as String,
+      subtitle: j['subtitle'] as String,
+      steps: steps,
+    );
+  }
+}
+
+enum LevelStatus {
+  /// Le niveau précédent n'est pas terminé.
+  locked,
+
+  /// L'enfant avance dans ce niveau.
+  active,
+
+  /// Défi réussi : on attend le feu vert du parent.
+  waitingParent,
+
+  /// Défi réussi et feu vert donné.
+  complete,
+}
+
+class LevelView {
+  const LevelView(this.level, this.states, this.status);
+
+  final Level level;
+  final List<StopState> states;
+  final LevelStatus status;
+}
+
+/// Calcule l'état de chaque étape du chemin.
+/// Un niveau s'ouvre quand le précédent est terminé : défi réussi ET feu vert du parent.
+List<LevelView> computeJourney(List<Level> levels, Set<String> done, {bool unlockAll = false}) {
+  final views = <LevelView>[];
+  var previousComplete = true;
+  for (final level in levels) {
+    final unlocked = previousComplete || unlockAll;
+    final states = unlocked
+        ? computeStepStates(level.steps, done, unlockAll: unlockAll)
+        : [for (final s in level.steps) s.isAvailable ? StopState.locked : StopState.soon];
+    final LevelStatus status;
+    if (!unlocked) {
+      status = LevelStatus.locked;
+    } else if (!level.challenge.isAvailable || !done.contains(level.challengeKey)) {
+      status = LevelStatus.active;
+    } else if (done.contains(level.approvalKey)) {
+      status = LevelStatus.complete;
+    } else {
+      status = LevelStatus.waitingParent;
+    }
+    views.add(LevelView(level, states, status));
+    previousComplete = status == LevelStatus.complete;
+  }
+  return views;
+}
+
+/// Les étapes d'un univers, pour la bibliothèque, avec leur état sur le chemin :
+/// une étape déjà ouverte sur le chemin peut être revue.
+List<(PathStep, StopState)> libraryStops(List<LevelView> views, String universe) {
+  return [
+    for (final v in views)
+      for (var i = 0; i < v.level.steps.length; i++)
+        if (v.level.steps[i].universe == universe)
+          (
+            v.level.steps[i],
+            switch (v.states[i]) {
+              StopState.current || StopState.open => StopState.open,
+              final other => other,
+            }
+          ),
+  ];
+}
+
+Future<List<Level>> parsePath(String json) async {
+  final raw = jsonDecode(json) as Map<String, dynamic>;
+  return (raw['levels'] as List).map((l) => Level.fromJson(l as Map<String, dynamic>)).toList();
+}
+
+class JourneyRepository {
+  static Future<List<Level>>? _cache;
+
+  static Future<List<Level>> levels() =>
+      _cache ??= rootBundle.loadString('assets/path.json').then(parsePath);
+
+  static Future<Level?> level(String id) async {
+    for (final l in await levels()) {
+      if (l.id == id) return l;
+    }
+    return null;
+  }
+
+  /// Toutes les étapes d'un univers (hors défis), dans l'ordre du chemin.
+  static Future<List<PathStep>> stepsOfUniverse(String universe) async => [
+        for (final l in await levels())
+          for (final s in l.steps)
+            if (s.universe == universe) s,
+      ];
+}

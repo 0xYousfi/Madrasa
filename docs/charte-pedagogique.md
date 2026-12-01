@@ -26,7 +26,7 @@ Elle s'inspire des meilleurs modèles d'éducation de la petite enfance, adapté
 7. **Apprendre ensemble.** Chaque leçon donne au parent une question ou une activité pour prolonger à la maison. L'écran est un point de départ, pas une fin.
 8. **À la hauteur de l'enfant.** Pour les 6-7 ans : phrases de 15 mots maximum, mots connus, idées concrètes. Pour les 3-5 ans : tout passe par la voix et l'image.
 9. **Douceur.** L'erreur est normale. Un mauvais choix reçoit une piste pour réfléchir, jamais une moquerie ni une punition. On encourage l'effort.
-10. **Pas à pas.** Chaque étape s'appuie sur la précédente. Le temps d'écran reste court : 10 à 15 minutes par séance pour les 6-7 ans.
+10. **Pas à pas.** Un seul chemin, en niveaux qui grandissent avec l'enfant (voir `docs/chemin.md`). Chaque étape s'appuie sur la précédente, et une valeur revient plus tard, plus profonde. Le temps d'écran reste court : 10 à 15 minutes par séance pour les 6-7 ans.
 
 ## La grille de relecture
 

@@ -1,0 +1,135 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:explorateurs/models/curriculum.dart';
+import 'package:explorateurs/models/journey.dart';
+
+void main() {
+  const universes = {'bon_caractere', 'sira', 'coran', 'pratique', 'arabe'};
+
+  group('Le chemin (assets/path.json)', () {
+    late List<Level> levels;
+    final index = (jsonDecode(File('assets/lessons/index.json').readAsStringSync()) as List)
+        .map((f) => (f as String).replaceAll('.json', ''))
+        .toSet();
+
+    setUpAll(() async {
+      levels = await parsePath(File('assets/path.json').readAsStringSync());
+    });
+
+    test('au moins un niveau, chacun terminé par un défi', () {
+      expect(levels, isNotEmpty);
+      for (final l in levels) {
+        expect(l.steps.last.title, isNotEmpty);
+        expect(l.steps.where((s) => s.challengeLevel != null).length,
+            l.lessonIds.isEmpty ? 0 : 1);
+      }
+    });
+
+    test('identifiants de niveaux uniques', () {
+      final ids = levels.map((l) => l.id).toList();
+      expect(ids.toSet().length, ids.length);
+    });
+
+    test('chaque étape (hors défi) a un univers connu', () {
+      for (final l in levels) {
+        for (final s in l.steps.take(l.steps.length - 1)) {
+          expect(universes, contains(s.universe), reason: s.title);
+        }
+      }
+    });
+
+    test('chaque leçon écrite est sur le chemin, une seule fois', () {
+      final placed = [for (final l in levels) ...l.lessonIds];
+      expect(placed.toSet().length, placed.length);
+      expect(placed.toSet(), index);
+    });
+
+    test('l\'univers de chaque étape est celui de sa leçon', () {
+      for (final l in levels) {
+        for (final s in l.steps.where((s) => s.lessonId != null)) {
+          final raw = jsonDecode(File('assets/lessons/${s.lessonId}.json').readAsStringSync())
+              as Map<String, dynamic>;
+          expect(raw['universe'], s.universe, reason: s.lessonId);
+        }
+      }
+    });
+  });
+
+  group('Déblocage dans l\'ordre', () {
+    const steps = [
+      PathStep(title: 'A', lessonId: 'a'),
+      PathStep(title: 'B (bientôt)'),
+      PathStep(title: 'C', lessonId: 'c'),
+      PathStep(title: 'D', game: 'd'),
+    ];
+
+    test('au départ : la première étape est en cours, les autres verrouillées', () {
+      expect(computeStepStates(steps, {}),
+          [StopState.current, StopState.soon, StopState.locked, StopState.locked]);
+    });
+
+    test('une étape « bientôt » ne bloque pas la suite', () {
+      expect(computeStepStates(steps, {'a'}),
+          [StopState.done, StopState.soon, StopState.current, StopState.locked]);
+    });
+  });
+
+  group('Niveaux, défi et feu vert du parent', () {
+    final levels = [
+      Level.fromJson({
+        'id': 'n1',
+        'title': 'Niveau 1',
+        'subtitle': '',
+        'challenge': 'Défi 1',
+        'steps': [
+          {'title': 'A', 'universe': 'sira', 'lesson': 'a'},
+          {'title': 'B', 'universe': 'arabe'},
+        ],
+      }),
+      Level.fromJson({
+        'id': 'n2',
+        'title': 'Niveau 2',
+        'subtitle': '',
+        'challenge': 'Défi 2',
+        'steps': [
+          {'title': 'C', 'universe': 'sira', 'lesson': 'c'},
+        ],
+      }),
+    ];
+
+    test('au départ, seul le premier niveau est ouvert', () {
+      final v = computeJourney(levels, {});
+      expect(v[0].status, LevelStatus.active);
+      expect(v[0].states, [StopState.current, StopState.soon, StopState.locked]);
+      expect(v[1].status, LevelStatus.locked);
+      expect(v[1].states, [StopState.locked, StopState.locked]);
+    });
+
+    test('le défi s\'ouvre quand les étapes du niveau sont terminées', () {
+      final v = computeJourney(levels, {'a'});
+      expect(v[0].states.last, StopState.current);
+    });
+
+    test('défi réussi : on attend le feu vert, le niveau 2 reste fermé', () {
+      final v = computeJourney(levels, {'a', 'defi:n1'});
+      expect(v[0].status, LevelStatus.waitingParent);
+      expect(v[1].status, LevelStatus.locked);
+    });
+
+    test('feu vert donné : le niveau 2 s\'ouvre', () {
+      final v = computeJourney(levels, {'a', 'defi:n1', 'feu:n1'});
+      expect(v[0].status, LevelStatus.complete);
+      expect(v[1].status, LevelStatus.active);
+      expect(v[1].states.first, StopState.current);
+    });
+
+    test('la bibliothèque montre les étapes ouvertes d\'un univers', () {
+      final v = computeJourney(levels, {'a'});
+      final sira = libraryStops(v, 'sira');
+      expect(sira.map((s) => s.$2).toList(), [StopState.done, StopState.locked]);
+    });
+  });
+}
