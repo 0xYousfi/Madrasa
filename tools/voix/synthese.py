@@ -21,26 +21,40 @@ TAUX = 22050
 PAUSE = 0.12                             # petit silence entre deux morceaux
 
 
+def lire(chemin):
+    """Lit un fichier wav et le ramène en mono 16 bits à TAUX Hz (sans ffmpeg)."""
+    import numpy as np
+    with wave.open(str(chemin)) as w:
+        taux, canaux = w.getframerate(), w.getnchannels()
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
+    if canaux > 1:
+        x = x.reshape(-1, canaux).mean(axis=1)
+    if taux != TAUX and len(x):
+        n = int(round(len(x) * TAUX / taux))
+        x = np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x)
+    return np.clip(x, -32768, 32767).astype(np.int16)
+
+
 def dire(langue, texte, sortie):
     texte = texte.replace('…', ',').strip(' ,')
-    brut = sortie.with_suffix('.brut.wav')
     subprocess.run(['piper', '--model', MODELES[langue], '--length_scale', LENTEUR[langue],
-                    '--sentence_silence', '0.3', '--output_file', str(brut)],
+                    '--sentence_silence', '0.3', '--output_file', str(sortie)],
                    input=texte.encode('utf-8'), check=True)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(brut), '-ar', str(TAUX), '-ac', '1',
-                    '-sample_fmt', 's16', str(sortie)], check=True)
 
 
 def assembler(morceaux, sortie):
+    import numpy as np
+    silence = np.zeros(int(TAUX * PAUSE), dtype=np.int16)
+    parts = []
+    for k, m in enumerate(morceaux):
+        if k:
+            parts.append(silence)
+        parts.append(lire(m))
     with wave.open(str(sortie), 'wb') as out:
         out.setnchannels(1)
         out.setsampwidth(2)
         out.setframerate(TAUX)
-        for k, m in enumerate(morceaux):
-            if k:
-                out.writeframes(b'\x00\x00' * int(TAUX * PAUSE))
-            with wave.open(str(m)) as w:
-                out.writeframes(w.readframes(w.getnframes()))
+        out.writeframes(np.concatenate(parts).tobytes())
 
 
 for f in sorted(ROOT.glob('*.json')):
