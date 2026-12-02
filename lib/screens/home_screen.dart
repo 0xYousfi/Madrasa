@@ -3,12 +3,15 @@ import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../models/curriculum.dart';
 import '../models/journey.dart';
+import '../models/profiles.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/avatar.dart';
 import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
+import 'parent_gate.dart';
 
 /// Icône de chaque niveau : l'enfant grandit comme un arbre.
 const levelIcons = {
@@ -142,13 +145,25 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        ExcludeSemantics(
-          child: Container(
-            width: 48,
-            height: 48,
-            alignment: Alignment.center,
-            decoration: const BoxDecoration(color: AppColors.green, shape: BoxShape.circle),
-            child: Text(name.substring(0, 1), style: titleStyle(24, color: Colors.white)),
+        // Toucher son dessin : revenir à « Qui joue ? » pour changer d'enfant.
+        Semantics(
+          button: true,
+          label: 'Changer de profil',
+          child: InkWell(
+            customBorder: const CircleBorder(),
+            onTap: () => Navigator.of(context).pushReplacementNamed('/'),
+            child: profileStore.active != null
+                ? Avatar(id: profileStore.active!.avatar, size: 48)
+                : ExcludeSemantics(
+                    child: Container(
+                      width: 48,
+                      height: 48,
+                      alignment: Alignment.center,
+                      decoration: const BoxDecoration(color: AppColors.green, shape: BoxShape.circle),
+                      child: Text(name.isEmpty ? '?' : name.substring(0, 1),
+                          style: titleStyle(24, color: Colors.white)),
+                    ),
+                  ),
           ),
         ),
         const SizedBox(width: 12),
@@ -156,7 +171,7 @@ class _Header extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Salam $name !', style: titleStyle(24)),
+              Text('Salam $name !', maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(24)),
               Text('Niveau $levelNumber · $levelTitle',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -188,7 +203,11 @@ class _Header extends StatelessWidget {
           label: 'Espace parents',
           color: AppColors.green,
           background: Colors.white,
-          onTap: () => Navigator.of(context).pushNamed('/parents'),
+          onTap: () async {
+            if (await openParentGate(context) && context.mounted) {
+              await Navigator.of(context).pushNamed('/parents');
+            }
+          },
         ),
       ],
     );
@@ -291,6 +310,11 @@ class _BottomNav extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               _NavItem(icon: Icons.route_rounded, label: 'Mon chemin', active: true, onTap: () {}),
+              _NavItem(
+                icon: Icons.park_outlined,
+                label: 'Mon arbre',
+                onTap: () => Navigator.of(context).pushNamed('/arbre'),
+              ),
               _NavItem(
                 icon: Icons.local_library_outlined,
                 label: 'Bibliothèque',

@@ -1,17 +1,22 @@
 import 'package:flutter/material.dart';
 
 import 'screens/ablutions_game_screen.dart';
+import 'screens/add_profile_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
 import 'screens/parents_screen.dart';
 import 'screens/challenge_screen.dart';
+import 'screens/profiles_screen.dart';
+import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
+import 'models/profiles.dart';
 import 'models/progress.dart';
 import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await progressStore.load();
+  await profileStore.load();
+  await progressStore.load(profileId: profileStore.active?.id);
   runApp(const ExplorateursApp());
 }
 
@@ -26,7 +31,10 @@ class ExplorateursApp extends StatelessWidget {
       theme: buildTheme(),
       initialRoute: '/',
       routes: {
-        '/': (_) => const HomeScreen(),
+        '/': (_) => const ProfilesScreen(),
+        '/carte': (_) => const HomeScreen(),
+        '/arbre': (_) => const TreeScreen(),
+        '/profil/nouveau': (_) => const AddProfileScreen(),
         '/lecon': (context) => LessonScreen(
               lessonId: ModalRoute.of(context)?.settings.arguments as String? ??
                   'bon-caractere-03-verite',

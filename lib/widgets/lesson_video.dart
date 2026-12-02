@@ -12,7 +12,8 @@ Uri videoUri(String file) => kIsWeb
 
 /// La vidéo d'une leçon. Rien ne se charge avant que l'enfant touche ▶ :
 /// on affiche d'abord une image légère, et la vidéo n'est téléchargée qu'à ce moment-là.
-/// Pause : un bouton ⏸ toujours visible pendant la lecture, ou un toucher n'importe où sur l'image
+/// Pause : un bouton ⏸ toujours visible pendant la lecture (à moitié effacé quand la souris n'est pas
+/// sur la vidéo), ou un toucher n'importe où sur l'image
 /// (une couche transparente posée au-dessus, car sur le web la vidéo ne reçoit pas les touchers).
 class LessonVideo extends StatefulWidget {
   const LessonVideo({super.key, required this.id});
@@ -28,6 +29,9 @@ class _LessonVideoState extends State<LessonVideo> {
   VideoPlayerController? _controller;
   bool _loading = false;
   bool _failed = false;
+
+  /// La souris est sur la vidéo : le bouton pause est net ; sinon il s'efface à moitié.
+  bool _hover = false;
 
   @override
   void dispose() {
@@ -83,7 +87,10 @@ class _LessonVideoState extends State<LessonVideo> {
   Widget build(BuildContext context) {
     final c = _controller;
     final ready = c != null && c.value.isInitialized;
-    return AspectRatio(
+    return MouseRegion(
+      onEnter: (_) => setState(() => _hover = true),
+      onExit: (_) => setState(() => _hover = false),
+      child: AspectRatio(
       aspectRatio: 16 / 9,
       child: Stack(
         fit: StackFit.expand,
@@ -108,7 +115,10 @@ class _LessonVideoState extends State<LessonVideo> {
             Positioned(
               left: 10,
               bottom: 14,
-              child: Semantics(
+              child: AnimatedOpacity(
+                opacity: _hover ? 1 : 0.35,
+                duration: const Duration(milliseconds: 250),
+                child: Semantics(
                 button: true,
                 label: 'Mettre la vidéo en pause',
                 child: GestureDetector(
@@ -124,6 +134,7 @@ class _LessonVideoState extends State<LessonVideo> {
                     child: const Icon(Icons.pause_rounded, size: 34, color: AppColors.green),
                   ),
                 ),
+              ),
               ),
             ),
           if (!ready || !c!.value.isPlaying)
@@ -179,6 +190,7 @@ class _LessonVideoState extends State<LessonVideo> {
               ),
             ),
         ],
+      ),
       ),
     );
   }

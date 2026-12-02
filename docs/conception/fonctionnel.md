@@ -91,7 +91,10 @@
 - Vidéo : un bouton pause toujours visible, et une pause en touchant l'image (corrigé le 2 décembre).
 - Pas de lecture automatique de la suite, pas de pub, aucun achat accessible sans la porte parentale.
 
-## 7. Les décisions à prendre
+## 7. Les décisions
+
+**Tranchées par le porteur du projet le 2 décembre 2026 : les quatre recommandations sont retenues** (A1 profils sur l'appareil, B défi contre soi-même et en famille, C trésors après l'arbre, D un seul parcours avec la tranche d'âge enregistrée).
+
 
 | Décision | Options | Recommandation |
 | --- | --- | --- |
@@ -102,8 +105,8 @@
 
 ## 8. La suite
 
-1. Le porteur du projet tranche les décisions A à D.
-2. Maquettes des écrans nouveaux : Qui joue ?, Création d'un profil, Porte parentale, Mon arbre.
+1. ~~Le porteur du projet tranche les décisions A à D.~~ Fait.
+2. Maquettes des écrans nouveaux : Qui joue ?, Création d'un profil, Porte parentale, Mon arbre (canevas Design du 2 décembre), à valider.
 3. L'agent Architecte technique écrit `docs/conception/technique.md` et découpe la construction en petites étapes.
 
 ## Sources

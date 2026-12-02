@@ -1,0 +1,51 @@
+# Conception technique : profils et arbre
+
+*Agent Architecte technique. Version 1, 2 décembre 2026. Part de `docs/conception/fonctionnel.md` et des décisions du porteur du projet (profils sur l'appareil, défi contre soi-même et en famille, trésors après l'arbre, un seul parcours).*
+
+## 1. Le choix : tout sur l'appareil
+
+Aucun serveur pour le prototype. Les profils, le code parent et la progression sont enregistrés sur l'appareil (`shared_preferences` : le stockage local du navigateur sur le web). Rien ne quitte le téléphone, il n'y a rien à déclarer, et l'appli marche hors ligne.
+
+**Limite connue :** un profil n'existe que sur l'appareil où il a été créé, et vider les données du navigateur l'efface. Le compte parent en ligne (étape 4) lèvera cette limite.
+
+## 2. Le modèle de données
+
+| Donnée | Où | Contenu |
+| --- | --- | --- |
+| Profils | `profils.liste` | Liste de `{id, name, age, avatar}`. `age` : `petits` (3-5), `moyens` (6-7), `grands` (8-10). `avatar` : un dessin (chouette, abeille, chameau, tortue, poisson, palmier). |
+| Profil actif | `profils.actif` | L'`id` de l'enfant qui joue. |
+| Code parent | `parent.code` | 4 chiffres. En clair sur l'appareil pour le prototype : il protège des enfants, pas d'un adulte qui a l'appareil. |
+| Progression | `p.<id>.progress.done`, `p.<id>.progress.last`, `p.<id>.progress.unlockAll` | Les étapes terminées de chaque enfant, comme avant mais une par profil. |
+
+**Migration (rien ne se perd) :** au premier lancement de cette version, si une progression d'avant les profils existe (`progress.done`…), elle devient un premier profil nommé « Explorateur », et les anciennes clés sont rangées sous ce profil.
+
+## 3. Les règles de l'arbre (`lib/models/tree_stats.dart`)
+
+- Une **feuille** par leçon terminée, de la couleur de son univers.
+- Une **fleur** par mission validée par le parent (clés `mission:<leçon>` ; elles seront enregistrées par profil à l'étape 2).
+- Un **fruit** par univers dont toutes les leçons écrites sont terminées.
+- La **taille** suit le nombre de feuilles : graine (0), pousse (1-5), arbuste (6-14), jeune arbre (15-39), grand arbre (40 et plus).
+- L'arbre ne dépend que de ce qui est fait : il ne perd jamais rien.
+
+## 4. L'organisation du code
+
+| Fichier | Rôle |
+| --- | --- |
+| `lib/models/profiles.dart` | `ProfileStore` : profils, profil actif, code parent, migration. |
+| `lib/models/progress.dart` | `ProgressStore` : la progression du profil actif (`useProfile`), et celle d'un autre profil sans le charger (`doneOf`). |
+| `lib/models/tree_stats.dart` | Calcul de l'arbre à partir de la progression. |
+| `lib/screens/profiles_screen.dart` | « Qui joue ? » (premier écran, route `/`), et l'accueil du premier lancement. |
+| `lib/screens/add_profile_screen.dart` | « Ajouter un enfant » (`/profil/nouveau`). |
+| `lib/screens/parent_gate.dart` | La porte parentale : une multiplication, puis le code (créé la première fois). |
+| `lib/screens/tree_screen.dart` | « Mon arbre » (`/arbre`). |
+| `lib/widgets/avatar.dart`, `lib/widgets/growing_tree.dart` | Les dessins des avatars et de l'arbre. |
+
+La carte du chemin passe de `/` à `/carte`. Toucher son dessin sur la carte ramène à « Qui joue ? ». Le bouton Parents passe par la porte parentale.
+
+## 5. Les étapes
+
+1. **Fait (2 décembre) :** profils sur l'appareil, migration, « Qui joue ? », « Ajouter un enfant », porte parentale, « Mon arbre », tests (`test/profiles_test.dart`).
+2. **Missions par profil :** « Je l'ai faite » et la validation du parent enregistrés pour chaque enfant (les fleurs). Espace parent avec un onglet par enfant, renommer ou supprimer un profil.
+3. **Le jardin de la famille et le défi contre soi-même :** « +3 feuilles cette semaine » (il faut dater chaque étape terminée).
+4. **Compte parent en ligne (plus tard) :** connexion du parent, synchronisation entre appareils, avec un hébergement dans l'Union européenne. Options à comparer à ce moment-là : Supabase (région UE possible) ou Firebase (région UE possible). Les profils de l'appareil seront repris dans le compte.
+5. **Les trésors**, une fois leurs noms validés par le comité.
