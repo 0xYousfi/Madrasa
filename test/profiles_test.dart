@@ -122,7 +122,7 @@ void main() {
 
   group('L\'arbre', () {
     final levels = [
-      Level(id: 'graine', title: 'La graine', subtitle: '', steps: const [
+      const Level(id: 'graine', title: 'La graine', subtitle: '', steps: [
         PathStep(title: 'A', universe: 'sira', lessonId: 'a'),
         PathStep(title: 'B', universe: 'sira', lessonId: 'b'),
         PathStep(title: 'C', universe: 'coran', lessonId: 'c'),

@@ -101,6 +101,13 @@ class _TreeCard extends StatelessWidget {
   }
 }
 
+/// « 2 / 3 étapes » : étapes terminées sur étapes écrites de l'univers.
+String _progressText(List<(PathStep, StopState)> stops) {
+  final available = stops.where((s) => s.$1.isAvailable).length;
+  final done = stops.where((s) => s.$2 == StopState.done).length;
+  return available == 0 ? 'Bientôt' : '$done / $available étape${available > 1 ? 's' : ''}';
+}
+
 class _UniverseGrid extends StatelessWidget {
   const _UniverseGrid({required this.stops});
 
