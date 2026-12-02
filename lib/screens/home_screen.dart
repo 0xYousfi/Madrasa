@@ -189,7 +189,7 @@ class _Header extends StatelessWidget {
             backgroundColor: AppColors.ground,
             showDragHandle: true,
             builder: (_) => ListenableBuilder(
-              listenable: appState,
+              listenable: progressStore,
               builder: (context, _) => const Padding(
                 padding: EdgeInsets.fromLTRB(20, 0, 20, 28),
                 child: MissionCard(),

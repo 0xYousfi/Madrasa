@@ -15,14 +15,14 @@ Aucun serveur pour le prototype. Les profils, le code parent et la progression s
 | Profils | `profils.liste` | Liste de `{id, name, age, avatar}`. `age` : `petits` (3-5), `moyens` (6-7), `grands` (8-10). `avatar` : un dessin (chouette, abeille, chameau, tortue, poisson, palmier). |
 | Profil actif | `profils.actif` | L'`id` de l'enfant qui joue. |
 | Code parent | `parent.code` | 4 chiffres. En clair sur l'appareil pour le prototype : il protège des enfants, pas d'un adulte qui a l'appareil. |
-| Progression | `p.<id>.progress.done`, `p.<id>.progress.last`, `p.<id>.progress.unlockAll` | Les étapes terminées de chaque enfant, comme avant mais une par profil. |
+| Progression | `p.<id>.progress.done`, `p.<id>.progress.last`, `p.<id>.progress.unlockAll`, `p.<id>.progress.dates` | Les étapes terminées de chaque enfant (et ses missions), avec la date de chacune. |
 
 **Migration (rien ne se perd) :** au premier lancement de cette version, si une progression d'avant les profils existe (`progress.done`…), elle devient un premier profil nommé « Explorateur », et les anciennes clés sont rangées sous ce profil.
 
 ## 3. Les règles de l'arbre (`lib/models/tree_stats.dart`)
 
 - Une **feuille** par leçon terminée, de la couleur de son univers.
-- Une **fleur** par mission validée par le parent (clés `mission:<leçon>` ; elles seront enregistrées par profil à l'étape 2).
+- Une **fleur** par mission validée par le parent (clés `mission:<leçon>`).
 - Un **fruit** par univers dont toutes les leçons écrites sont terminées.
 - La **taille** suit le nombre de feuilles : graine (0), pousse (1-5), arbuste (6-14), jeune arbre (15-39), grand arbre (40 et plus).
 - L'arbre ne dépend que de ce qui est fait : il ne perd jamais rien.
@@ -45,7 +45,7 @@ La carte du chemin passe de `/` à `/carte`. Toucher son dessin sur la carte ram
 ## 5. Les étapes
 
 1. **Fait (2 décembre) :** profils sur l'appareil, migration, « Qui joue ? », « Ajouter un enfant », porte parentale, « Mon arbre », tests (`test/profiles_test.dart`).
-2. **Missions par profil :** « Je l'ai faite » et la validation du parent enregistrés pour chaque enfant (les fleurs). Espace parent avec un onglet par enfant, renommer ou supprimer un profil.
-3. **Le jardin de la famille et le défi contre soi-même :** « +3 feuilles cette semaine » (il faut dater chaque étape terminée).
+2. **Fait (2 décembre) : missions par profil.** « Je l'ai faite » (clé `mission-faite:<leçon>`) et la validation du parent (`mission:<leçon>`, une fleur), enregistrés pour chaque enfant. Espace parent avec un onglet par enfant : missions à valider, feu vert, progression, renommer, recommencer, supprimer un profil.
+3. **Fait (2 décembre) : le défi contre soi-même.** Chaque étape terminée est datée (`p.<id>.progress.dates`) ; « Mon arbre » affiche « +N feuilles cette semaine ». Le jardin de la famille additionne les feuilles de tous les enfants sur « Qui joue ? ».
 4. **Compte parent en ligne (plus tard) :** connexion du parent, synchronisation entre appareils, avec un hébergement dans l'Union européenne. Options à comparer à ce moment-là : Supabase (région UE possible) ou Firebase (région UE possible). Les profils de l'appareil seront repris dans le compte.
 5. **Les trésors**, une fois leurs noms validés par le comité.

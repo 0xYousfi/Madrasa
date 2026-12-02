@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../models/curriculum.dart';
 import '../models/journey.dart';
 import '../models/progress.dart';
+import '../models/tree_stats.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -42,7 +43,7 @@ class LibraryScreen extends StatelessWidget {
                       overlineColor: AppColors.green,
                     ),
                     const SizedBox(height: 14),
-                    _TreeCard(leaves: appState.leaves, flowers: appState.flowers),
+                    _TreeCard(stats: TreeStats.of(levels, progressStore.done)),
                     const SizedBox(height: 12),
                     const MissionCard(),
                     const SizedBox(height: 16),
@@ -64,56 +65,40 @@ class LibraryScreen extends StatelessWidget {
 }
 
 class _TreeCard extends StatelessWidget {
-  const _TreeCard({required this.leaves, required this.flowers});
+  const _TreeCard({required this.stats});
 
-  final int leaves;
-  final int flowers;
+  final TreeStats stats;
 
   @override
   Widget build(BuildContext context) {
-    final remaining = AppState.leavesPerFlower - leaves;
-    return SoftCard(
-      child: Row(
-        children: [
-          TreeIllustration(flowers: flowers, size: const Size(78, 88)),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('Mon arbre des bonnes actions', style: titleStyle(19)),
-                const SizedBox(height: 4),
-                Text('$leaves feuilles et $flowers fleurs',
-                    style: bodyStyle(14, color: AppColors.muted)),
-                const SizedBox(height: 6),
-                Semantics(
-                  label: 'Progression : $leaves feuilles sur ${AppState.leavesPerFlower}',
-                  child: ProgressBar(
-                    value: leaves / AppState.leavesPerFlower,
-                    color: AppColors.green,
-                  ),
-                ),
-                const SizedBox(height: 6),
-                Text(
-                  remaining > 0
-                      ? 'Encore $remaining feuilles pour une nouvelle fleur'
-                      : 'Une nouvelle fleur va pousser !',
-                  style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
-                ),
-              ],
+    return InkWell(
+      borderRadius: BorderRadius.circular(20),
+      onTap: () => Navigator.of(context).pushNamed('/arbre'),
+      child: SoftCard(
+        child: Row(
+          children: [
+            TreeIllustration(flowers: stats.flowers, size: const Size(78, 88)),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Mon arbre', style: titleStyle(19)),
+                  const SizedBox(height: 4),
+                  Text(
+                      '${stats.leaves} feuille${stats.leaves > 1 ? 's' : ''}, ${stats.flowers} fleur${stats.flowers > 1 ? 's' : ''}, ${stats.fruits} fruit${stats.fruits > 1 ? 's' : ''}',
+                      style: bodyStyle(14, color: AppColors.muted)),
+                  const SizedBox(height: 4),
+                  Text(stats.stageName,
+                      style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.green)),
+                ],
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
-}
-
-/// « 2 / 3 étapes » : étapes terminées sur étapes écrites de l'univers.
-String _progressText(List<(PathStep, StopState)> stops) {
-  final available = stops.where((s) => s.$1.isAvailable).length;
-  final done = stops.where((s) => s.$2 == StopState.done).length;
-  return available == 0 ? 'Bientôt' : '$done / $available étape${available > 1 ? 's' : ''}';
 }
 
 class _UniverseGrid extends StatelessWidget {

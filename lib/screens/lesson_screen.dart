@@ -4,6 +4,7 @@ import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
+import '../widgets/mission_card.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
 import '../widgets/lesson_video.dart';
@@ -123,15 +124,7 @@ class _LessonViewState extends State<_LessonView> {
           SoftCard(
             color: AppColors.sunBg,
             borderColor: AppColors.sunLine,
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text('TA MISSION',
-                    style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.sunInk)),
-                const SizedBox(height: 6),
-                Text(lesson.mission, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
-              ],
-            ),
+            child: MissionBody(lessonId: lesson.id, mission: lesson.mission),
           ),
         ],
         const SizedBox(height: 16),

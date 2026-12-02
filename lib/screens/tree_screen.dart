@@ -30,6 +30,10 @@ class TreeScreen extends StatelessWidget {
               builder: (context, _) {
                 final p = profileStore.active;
                 final stats = TreeStats.of(levels, progressStore.done);
+                // Le défi contre soi-même : ce qui a poussé ces 7 derniers jours.
+                final week = TreeStats.of(levels,
+                        progressStore.doneSince(DateTime.now().subtract(const Duration(days: 6))))
+                    .leaves;
                 final branches = [
                   for (final e in stats.byUniverse.entries)
                     if (e.value > 0) (universeById(e.key), e.value),
@@ -58,6 +62,7 @@ class TreeScreen extends StatelessWidget {
                     const SizedBox(height: 14),
                     Container(
                       height: 330,
+                      clipBehavior: Clip.antiAlias,
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(28),
                         gradient: const LinearGradient(
@@ -66,8 +71,28 @@ class TreeScreen extends StatelessWidget {
                           colors: [Color(0xFFE7F5FA), AppColors.ground],
                         ),
                       ),
-                      alignment: Alignment.bottomCenter,
-                      child: GrowingTree(stats: stats, size: const Size(310, 310)),
+                      child: Stack(
+                        children: [
+                          Align(
+                            alignment: Alignment.bottomCenter,
+                            child: GrowingTree(stats: stats, size: const Size(310, 310)),
+                          ),
+                          if (week > 0)
+                            Positioned(
+                              top: 12,
+                              right: 12,
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+                                decoration: BoxDecoration(
+                                  color: Colors.white,
+                                  borderRadius: BorderRadius.circular(16),
+                                ),
+                                child: Text('+$week feuille${week > 1 ? 's' : ''} cette semaine',
+                                    style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.green)),
+                              ),
+                            ),
+                        ],
+                      ),
                     ),
                     const SizedBox(height: 14),
                     Row(

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -7,7 +9,14 @@ class ProgressStore extends ChangeNotifier {
   static const _doneBase = 'progress.done';
   static const _unlockBase = 'progress.unlockAll';
   static const _lastBase = 'progress.last';
-  static const _bases = [_doneBase, _unlockBase, _lastBase];
+  static const _datesBase = 'progress.dates';
+  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase];
+
+  /// L'enfant dit avoir fait la mission d'une leçon.
+  static String claimKey(String lessonId) => 'mission-faite:$lessonId';
+
+  /// Le parent a validé la mission d'une leçon (une fleur sur l'arbre).
+  static String missionKey(String lessonId) => 'mission:$lessonId';
 
   /// Clé d'enregistrement d'un profil : « p.<profil>.progress.done »…
   /// Sans profil (avant les profils), la clé d'origine.
@@ -22,6 +31,8 @@ class ProgressStore extends ChangeNotifier {
     final done = prefs.getStringList(_doneBase);
     final unlock = prefs.getBool(_unlockBase);
     final last = prefs.getString(_lastBase);
+    final dates = prefs.getString(_datesBase);
+    if (dates != null) prefs.setString(keyFor(profileId, _datesBase), dates);
     if (done != null) prefs.setStringList(keyFor(profileId, _doneBase), done);
     if (unlock != null) prefs.setBool(keyFor(profileId, _unlockBase), unlock);
     if (last != null) prefs.setString(keyFor(profileId, _lastBase), last);
@@ -42,6 +53,9 @@ class ProgressStore extends ChangeNotifier {
       (prefs.getStringList(keyFor(profileId, _doneBase)) ?? const <String>[]).toSet();
 
   final Set<String> _done = {};
+
+  /// Date (AAAA-MM-JJ) à laquelle chaque étape a été terminée, pour « cette semaine ».
+  final Map<String, String> _dates = {};
   bool _unlockAll = false;
   String? _last;
   String? _profileId;
@@ -61,11 +75,16 @@ class ProgressStore extends ChangeNotifier {
   Future<void> load({String? profileId}) async {
     _profileId = profileId;
     _done.clear();
+    _dates.clear();
     _unlockAll = false;
     _last = null;
     try {
       _prefs ??= await SharedPreferences.getInstance();
       _done.addAll(_prefs!.getStringList(_k(_doneBase)) ?? const []);
+      final dates = _prefs!.getString(_k(_datesBase));
+      if (dates != null) {
+        _dates.addAll((jsonDecode(dates) as Map<String, dynamic>).map((k, v) => MapEntry(k, v as String)));
+      }
       _unlockAll = _prefs!.getBool(_k(_unlockBase)) ?? false;
       _last = _prefs!.getString(_k(_lastBase));
     } catch (_) {
@@ -80,14 +99,73 @@ class ProgressStore extends ChangeNotifier {
   void markDone(String key) {
     _done.add(key);
     _last = key;
+    _stamp(key);
     _prefs?.setStringList(_k(_doneBase), _done.toList());
     _prefs?.setString(_k(_lastBase), key);
     notifyListeners();
   }
 
+  static String _day(DateTime d) => d.toIso8601String().substring(0, 10);
+
+  void _stamp(String key) {
+    _dates.putIfAbsent(key, () => _day(DateTime.now()));
+    _prefs?.setString(_k(_datesBase), jsonEncode(_dates));
+  }
+
+  /// Étapes terminées depuis une date (pour « +3 feuilles cette semaine »).
+  Set<String> doneSince(DateTime since) {
+    final from = _day(since);
+    return {
+      for (final k in _done)
+        if (_dates[k] != null && _dates[k]!.compareTo(from) >= 0) k,
+    };
+  }
+
+  // ---------- Missions ----------
+
+  bool isClaimed(String lessonId) =>
+      _done.contains(claimKey(lessonId)) || _done.contains(missionKey(lessonId));
+  bool isValidated(String lessonId) => _done.contains(missionKey(lessonId));
+
+  /// Missions que l'enfant dit avoir faites, en attente du parent.
+  List<String> get pendingMissions => [
+        for (final k in _done)
+          if (k.startsWith('mission-faite:') && !_done.contains('mission:${k.substring(14)}'))
+            k.substring(14),
+      ];
+
+  /// Missions validées par le parent.
+  List<String> get validatedMissions => [
+        for (final k in _done)
+          if (k.startsWith('mission:')) k.substring(8),
+      ];
+
+  void claimMission(String lessonId) => _addFlag(claimKey(lessonId));
+
+  void validateMission(String lessonId) {
+    _done.add(claimKey(lessonId));
+    _addFlag(missionKey(lessonId));
+  }
+
+  void cancelValidation(String lessonId) {
+    if (_done.remove(missionKey(lessonId))) {
+      _prefs?.setStringList(_k(_doneBase), _done.toList());
+      notifyListeners();
+    }
+  }
+
+  void _addFlag(String key) {
+    if (_done.add(key)) {
+      _stamp(key);
+      _prefs?.setStringList(_k(_doneBase), _done.toList());
+      notifyListeners();
+    }
+  }
+
   /// Feu vert du parent pour un niveau (sans changer la « dernière étape »).
   void approve(String key) {
     if (_done.add(key)) {
+      _stamp(key);
       _prefs?.setStringList(_k(_doneBase), _done.toList());
       notifyListeners();
     }
@@ -101,9 +179,11 @@ class ProgressStore extends ChangeNotifier {
 
   void reset() {
     _done.clear();
+    _dates.clear();
     _last = null;
     _prefs?.remove(_k(_doneBase));
     _prefs?.remove(_k(_lastBase));
+    _prefs?.remove(_k(_datesBase));
     notifyListeners();
   }
 }

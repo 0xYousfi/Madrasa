@@ -113,6 +113,23 @@ class ProfileStore extends ChangeNotifier {
     return p;
   }
 
+  void rename(String id, String name) {
+    final i = _profiles.indexWhere((p) => p.id == id);
+    final n = name.trim();
+    if (i < 0 || n.isEmpty) return;
+    final p = _profiles[i];
+    _profiles[i] = ChildProfile(id: p.id, name: n, age: p.age, avatar: p.avatar);
+    _save();
+    notifyListeners();
+  }
+
+  ChildProfile? byId(String id) {
+    for (final p in _profiles) {
+      if (p.id == id) return p;
+    }
+    return null;
+  }
+
   void select(String id) {
     if (_profiles.every((p) => p.id != id)) return;
     _activeId = id;

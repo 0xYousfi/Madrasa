@@ -85,6 +85,39 @@ void main() {
       expect(profiles.profiles, isEmpty);
       expect(ProgressStore.doneOf(prefs, p.id), isEmpty);
     });
+
+    test('missions : l\'enfant dit, le parent valide, une fleur éclot', () async {
+      SharedPreferences.setMockInitialValues({});
+      final progress = ProgressStore();
+      await progress.useProfile('p1');
+      progress.markDone('a');
+      expect(progress.isClaimed('a'), isFalse);
+      progress.claimMission('a');
+      expect(progress.isClaimed('a'), isTrue);
+      expect(progress.pendingMissions, ['a']);
+      progress.validateMission('a');
+      expect(progress.isValidated('a'), isTrue);
+      expect(progress.pendingMissions, isEmpty);
+      expect(progress.validatedMissions, ['a']);
+      expect(progress.last, 'a', reason: 'une mission ne change pas la dernière étape');
+
+      final again = ProgressStore();
+      await again.useProfile('p1');
+      expect(again.isValidated('a'), isTrue, reason: 'enregistré sur l\'appareil');
+      expect(again.doneSince(DateTime.now().subtract(const Duration(days: 6))), contains('a'));
+      expect(again.doneSince(DateTime.now().add(const Duration(days: 2))), isEmpty);
+    });
+
+    test('renommer un profil', () async {
+      SharedPreferences.setMockInitialValues({});
+      final profiles = ProfileStore();
+      await profiles.load();
+      final p = profiles.add(name: 'Explorateur', age: AgeBand.moyens, avatar: 'chouette');
+      profiles.rename(p.id, '  Adam ');
+      expect(profiles.byId(p.id)?.name, 'Adam');
+      profiles.rename(p.id, '   ');
+      expect(profiles.byId(p.id)?.name, 'Adam', reason: 'un nom vide est refusé');
+    });
   });
 
   group('L\'arbre', () {
