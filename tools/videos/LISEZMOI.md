@@ -8,6 +8,7 @@ Chaque vidéo est **dessinée par du code**, en style BD animée vectorielle, d'
 - `orphelin.py` : « L'orphelin de La Mecque ».
 - `v_croire_allah_createur.py`, `v_pratique_bismillah.py`, `v_bon_caractere_salam.py`, `v_coran_al_fatiha.py`, `v_sira_naissance.py` : les 5 vidéos suivantes du niveau La graine.
 - `v_croire_allah_unique.py`, `v_coran_al_ikhlas.py`, `v_bon_caractere_merci.py`, `v_pratique_proprete.py` : la série suivante.
+- `v_lettres.py` : les leçons de lettres (ا ب ت ث), en petit cours : voir la lettre, la tracer, la répéter (« À toi ! », avec un silence pour l'enfant), la retrouver dans des mots. `python3 v_lettres.py <id de la leçon> render`.
 
 **Règle absolue :** aucun visage, aucune silhouette, aucune main d'un prophète, d'un compagnon ou d'une personne pieuse. On montre les lieux et les objets. Seuls les enfants d'aujourd'hui (Adam, Sami, Nour…) sont dessinés.
 

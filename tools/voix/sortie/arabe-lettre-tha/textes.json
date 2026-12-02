@@ -1,0 +1,13 @@
+{
+ "01": "[[[\"fr\", \"Adam joue à compter en arabe avec papa :\"], [\"enreg\", \"wahid_ithnan\", \"wahid, ithnane\"], [\"fr\", \"Au chiffre trois, papa écrit le mot. Adam voit trois points !\"]], []]",
+ "02": "[[[\"fr\", \"Voici la lettre\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \", qui se lit\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \".\"]], []]",
+ "03": "[[[\"fr\", \"Pour la dire, mets le bout de la langue entre les dents, et souffle.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"C'est encore la petite barque, avec trois points au-dessus.\"]], []]",
+ "06": "[[[\"fr\", \"Traçons-la : la barque… puis un, deux, trois points.\"]], []]",
+ "07": "[[[\"fr\", \"Et devine quel mot commence par\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \"?\"], [\"enreg\", \"thalatha\", \"thalatha\"], [\"fr\", \": trois ! Trois points, pour le mot trois.\"]], []]",
+ "08": "[[[\"fr\", \"Maintenant, tu connais toute la famille de la barque.\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \": un point dessous.\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \": deux points dessus.\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \": trois points dessus.\"]], []]",
+ "10": "[[[\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \"un point,\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"deux,\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \"trois !\"]], []]",
+ "11": "[[[\"fr\", \"Quel mot veut dire trois en arabe ?\"]], []]"
+}

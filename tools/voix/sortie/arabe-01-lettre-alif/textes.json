@@ -1,0 +1,12 @@
+{
+ "01": "[[[\"fr\", \"Adam regarde son grand-père lire le Coran. Il voit plein de lettres. Il se demande : par laquelle commence-t-on ?\"]], []]",
+ "02": "[[[\"fr\", \"La première lettre de l'alphabet arabe est\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \", l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \".\"]], []]",
+ "03": "[[[\"fr\", \"C'est un simple trait, tout droit, comme un bâton.\"]], []]",
+ "04": "[[[\"fr\", \"Traçons-le ensemble : de haut en bas, bien droit.\"]], []]",
+ "05": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"!\"]], []]",
+ "06": "[[[\"fr\", \"En arabe, on lit de droite à gauche : la première lettre est à droite.\"]], []]",
+ "07": "[[[\"fr\", \"L'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"est la première lettre du nom\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"On la trouve aussi au début de\"], [\"enreg\", \"assad\", \"assad\"], [\"fr\", \", le lion.\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \": tout droit, comme un bâton !\"]], []]",
+ "10": "[[[\"fr\", \"Quel mot commence par la lettre\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"? Regarde bien la première lettre, à droite.\"]], []]"
+}

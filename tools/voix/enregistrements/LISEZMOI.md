@@ -20,8 +20,22 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `abou_talib` | Abū Ṭālib (أَبُو طَالِب) | orphelin |
 | `ibrahim` | Ibrāhīm (إِبْرَاهِيم) | Allah est Unique |
 | `jazak_allahu_khayran` | jazāka Llāhu khayran (جَزَاكَ اللَّهُ خَيْرًا) | Dire merci |
+| `lettre_alif` | alif (أَلِف), le nom de la lettre | Lettre ا |
+| `lettre_ba` | ba (بَاء), le son de la lettre : « ba » | Lettre ب, ت, ث |
+| `lettre_ta` | ta (تَاء), le son de la lettre : « ta » | Lettre ت, ث |
+| `lettre_tha` | tha (ثَاء), le son de la lettre : « tha », la langue entre les dents | Lettre ث |
+| `assad` | asad (أَسَد), le lion | Lettre ا |
+| `bab` | bāb (بَاب), la porte | Lettre ب |
+| `bayt` | bayt (بَيْت), la maison | Lettre ب |
+| `tamr` | tamr (تَمْر), la datte | Lettre ت |
+| `tin` | tīn (تِين), la figue | Lettre ت |
+| `at_tin` | at-Tīn (التِّين), le nom de la sourate | Lettre ت |
+| `thalatha` | thalātha (ثَلَاثَة), trois | Lettre ث |
+| `wahid_ithnan` | wāḥid, ithnān… (وَاحِد، اِثْنَان), en comptant | Lettre ث |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
+
+**Pour les lettres, ces enregistrements sont indispensables** : la voix française ne sait pas dire ث (elle dit « ta »), et un enfant apprend un son en l'imitant.
 
 ## Comment enregistrer
 

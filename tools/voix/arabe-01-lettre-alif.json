@@ -1,0 +1,157 @@
+{
+  "video": "arabe-01-lettre-alif",
+  "note": "Voir tools/voix/enregistrements/LISEZMOI.md. {cle} dans « ecrit » de l'outil = mot arabe enregistré par une vraie voix. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les répliques marquées « cadre » sont des phrases de cours ajoutées par le Réalisateur (à relire par l'agent Sources).",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Adam regarde son grand-père lire le Coran. Il voit plein de lettres. Il se demande : par laquelle commence-t-on ?",
+      "dit": "Adam regarde son grand-père lire le Coran. Il voit plein de lettres. Il se demande : par laquelle commence-t-on ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "La première lettre de l'alphabet arabe est ا, l'alif.",
+      "dit": [
+        [
+          "fr",
+          "La première lettre de l'alphabet arabe est"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ", l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est un simple trait, tout droit, comme un bâton.",
+      "dit": "C'est un simple trait, tout droit, comme un bâton."
+    },
+    {
+      "id": "04",
+      "ecrit": "Traçons-le ensemble : de haut en bas, bien droit.",
+      "dit": "Traçons-le ensemble : de haut en bas, bien droit.",
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Répète après moi : alif !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "06",
+      "ecrit": "En arabe, on lit de droite à gauche : la première lettre est à droite.",
+      "dit": "En arabe, on lit de droite à gauche : la première lettre est à droite."
+    },
+    {
+      "id": "07",
+      "ecrit": "L'alif est la première lettre du nom Allah.",
+      "dit": [
+        [
+          "fr",
+          "L'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "est la première lettre du nom"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "On la trouve aussi au début de assad, le lion.",
+      "dit": [
+        [
+          "fr",
+          "On la trouve aussi au début de"
+        ],
+        [
+          "enreg",
+          "assad",
+          "assad"
+        ],
+        [
+          "fr",
+          ", le lion."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "ا : tout droit, comme un bâton !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ": tout droit, comme un bâton !"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "10",
+      "ecrit": "Quel mot commence par la lettre ا ? Regarde bien la première lettre, à droite.",
+      "dit": [
+        [
+          "fr",
+          "Quel mot commence par la lettre"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "? Regarde bien la première lettre, à droite."
+        ]
+      ]
+    }
+  ]
+}

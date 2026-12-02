@@ -1,0 +1,187 @@
+{
+  "video": "arabe-lettre-ta",
+  "note": "Voir tools/voix/enregistrements/LISEZMOI.md. {cle} dans « ecrit » de l'outil = mot arabe enregistré par une vraie voix. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les répliques marquées « cadre » sont des phrases de cours ajoutées par le Réalisateur (à relire par l'agent Sources).",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au goûter, maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Adam reconnaît la petite barque !",
+      "dit": "Au goûter, maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Adam reconnaît la petite barque !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici la lettre ت, qui se lit ta. Elle ressemble à ب : la même petite barque.",
+      "dit": [
+        [
+          "fr",
+          "Voici la lettre"
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          ", qui se lit"
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          ". Elle ressemble à"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ": la même petite barque."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Mais regarde bien les points ! ب a un point en dessous. ت a deux points au-dessus.",
+      "dit": [
+        [
+          "fr",
+          "Mais regarde bien les points !"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "a un point en dessous."
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          "a deux points au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Traçons-la : la barque… puis un, deux points, au-dessus.",
+      "dit": "Traçons-la : la barque… puis un, deux points, au-dessus.",
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Répète après moi : ta !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "06",
+      "ecrit": "On la trouve au début de tamr, la datte. Et au début de tin, la figue.",
+      "dit": [
+        [
+          "fr",
+          "On la trouve au début de"
+        ],
+        [
+          "enreg",
+          "tamr",
+          "tamr"
+        ],
+        [
+          "fr",
+          ", la datte. Et au début de"
+        ],
+        [
+          "enreg",
+          "tin",
+          "tine"
+        ],
+        [
+          "fr",
+          ", la figue."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Une sourate du Coran porte même ce nom : at-Tin !",
+      "dit": [
+        [
+          "fr",
+          "Une sourate du Coran porte même ce nom :"
+        ],
+        [
+          "enreg",
+          "at_tin",
+          "at-tine"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Deux points dessus : c'est ت !",
+      "dit": [
+        [
+          "fr",
+          "Deux points dessus : c'est"
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Quel mot commence par la lettre ت ? Regarde bien la première lettre, à droite.",
+      "dit": [
+        [
+          "fr",
+          "Quel mot commence par la lettre"
+        ],
+        [
+          "enreg",
+          "lettre_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          "? Regarde bien la première lettre, à droite."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "video": "arabe-02-lettre-ba",
+  "note": "Voir tools/voix/enregistrements/LISEZMOI.md. {cle} dans « ecrit » de l'outil = mot arabe enregistré par une vraie voix. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les répliques marquées « cadre » sont des phrases de cours ajoutées par le Réalisateur (à relire par l'agent Sources).",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Avant de manger, Nour dit « Bismillah ». Adam se demande : comment ce mot s'écrit-il en arabe ?",
+      "dit": [
+        [
+          "fr",
+          "Avant de manger, Nour dit"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          ". Adam se demande : comment ce mot s'écrit-il en arabe ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici la lettre ب, qui se lit ba.",
+      "dit": [
+        [
+          "fr",
+          "Voici la lettre"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ", qui se lit"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Elle ressemble à une petite barque, avec un point en dessous.",
+      "dit": "Elle ressemble à une petite barque, avec un point en dessous."
+    },
+    {
+      "id": "04",
+      "ecrit": "Traçons-la : la barque, de droite à gauche… puis le point, en dessous.",
+      "dit": "Traçons-la : la barque, de droite à gauche… puis le point, en dessous.",
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Répète après moi : ba !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "06",
+      "ecrit": "En arabe, on lit de droite à gauche : la première lettre est à droite.",
+      "dit": "En arabe, on lit de droite à gauche : la première lettre est à droite."
+    },
+    {
+      "id": "07",
+      "ecrit": "ب est la toute première lettre de Bismillah, « au nom d'Allah ». Écoute :",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "est la toute première lettre de"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          ", au nom d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ". Écoute :"
+        ],
+        [
+          "coran",
+          "001001"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "On la trouve aussi dans bab, la porte, et dans bayt, la maison.",
+      "dit": [
+        [
+          "fr",
+          "On la trouve aussi dans"
+        ],
+        [
+          "enreg",
+          "bab",
+          "babe"
+        ],
+        [
+          "fr",
+          ", la porte, et dans"
+        ],
+        [
+          "enreg",
+          "bayt",
+          "baït"
+        ],
+        [
+          "fr",
+          ", la maison."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "ب : une barque, un point dessous !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ": une barque, un point dessous !"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "10",
+      "ecrit": "Quel mot commence par la lettre ب ? Regarde bien la première lettre, à droite.",
+      "dit": [
+        [
+          "fr",
+          "Quel mot commence par la lettre"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "? Regarde bien la première lettre, à droite."
+        ]
+      ]
+    }
+  ]
+}

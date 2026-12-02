@@ -1,0 +1,11 @@
+{
+ "01": "[[[\"fr\", \"Au goûter, maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Adam reconnaît la petite barque !\"]], []]",
+ "02": "[[[\"fr\", \"Voici la lettre\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \", qui se lit\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \". Elle ressemble à\"], [\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \": la même petite barque.\"]], []]",
+ "03": "[[[\"fr\", \"Mais regarde bien les points !\"], [\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \"a un point en dessous.\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"a deux points au-dessus.\"]], []]",
+ "04": "[[[\"fr\", \"Traçons-la : la barque… puis un, deux points, au-dessus.\"]], []]",
+ "05": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"!\"]], []]",
+ "06": "[[[\"fr\", \"On la trouve au début de\"], [\"enreg\", \"tamr\", \"tamr\"], [\"fr\", \", la datte. Et au début de\"], [\"enreg\", \"tin\", \"tine\"], [\"fr\", \", la figue.\"]], []]",
+ "07": "[[[\"fr\", \"Une sourate du Coran porte même ce nom :\"], [\"enreg\", \"at_tin\", \"at-tine\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Deux points dessus : c'est\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"!\"]], []]",
+ "09": "[[[\"fr\", \"Quel mot commence par la lettre\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"? Regarde bien la première lettre, à droite.\"]], []]"
+}

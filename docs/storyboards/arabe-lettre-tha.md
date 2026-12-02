@@ -24,3 +24,5 @@
 ## Points à vérifier
 - [ ] **Comité :** le schéma de la langue (plan 2) est un dessin anatomique simple, pas un personnage.
 - [ ] **Voix :** son de ث et lecture de ثَلَاثَة par une voix arabophone.
+- [ ] **Réalisateur (2 décembre) :** ajout de deux plans de cours *(cadre)* : « Répète après moi : tha ! » après le schéma de la langue (silence de 2,5 s), et « Traçons-la : la barque… puis un, deux, trois points. » après le plan 3. À relire par l'agent Sources.
+- [ ] **Voix :** sans enregistrement, la voix française dit « ta » au lieu de ث. L'enregistrement `lettre_tha` est indispensable avant de montrer la vidéo aux enfants.
