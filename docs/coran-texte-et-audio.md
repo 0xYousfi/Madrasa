@@ -8,7 +8,9 @@ Règle commune : **personne ne tape ni ne corrige à la main** le texte arabe, l
 
 ## La traduction française du sens
 
-`assets/quran/traduction_fr/<numéro>.json` : **traduction de Muhammad Hamidullah publiée par le Complexe du Roi Fahd pour l'impression du Noble Coran (Médine)**, dans la version diffusée par QuranEnc.com (clé `french_hameedullah`). Chaque fichier garde la source, le **numéro de version** et les notes de bas de page.
+`assets/quran/traduction_fr/<numéro>.json` : **traduction de Muhammad Hamidullah publiée par le Complexe du Roi Fahd pour l'impression du Noble Coran (Médine)**, dans la version diffusée par QuranEnc.com (clé `french_hameedullah`). Chaque fichier garde la source, l'édition et les notes de bas de page.
+
+**Version :** QuranEnc ne publie pas de numéro de version pour cette traduction (vérifié le 2 décembre 2026 : elle n'apparaît plus dans sa liste des traductions, qui ne propose en français que Rachid Maach et le Centre Noor International, mais son texte reste servi). À la place, l'outil note la **date du relevé** (1er décembre 2026) et une **empreinte** du texte (`aa9512013fdc12cd`) : si QuranEnc change un jour le texte, l'empreinte change et la date du relevé aussi. Le livre imprimé reste la référence que le comité compare.
 
 Conditions de QuranEnc.com respectées : mention de la source et de la version, texte non modifié, aucune publicité, mise à jour avec la dernière version (relancer l'outil ci-dessous). Dans l'appli, seuls les renvois aux notes (« [1105] ») sont masqués à l'affichage ; le fichier reste intact.
 

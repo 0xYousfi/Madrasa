@@ -83,35 +83,51 @@ def recitation(s: dict[int, int], manifest: dict) -> None:
 
 
 def traduction(s: dict[int, int], manifest: dict) -> None:
-    version, titre = "inconnue", ""
+    # QuranEnc ne publie pas de numéro de version pour la traduction de Hamidullah (elle n'est
+    # plus dans sa liste des traductions) : on note alors la date du relevé et une empreinte du
+    # texte, pour voir tout de suite si le texte change un jour.
+    version, titre = "", "La traduction en français - Muhammad Hamidullah"
     try:
-        liste = json.loads(get("https://quranenc.com/api/v1/translations/list/fr"))
+        liste = json.loads(get("https://quranenc.com/api/v1/translations/list"))
         for t in liste.get("translations", []):
             if t.get("key") == TRADUCTION_CLE:
-                version, titre = str(t.get("version")), t.get("title", "")
+                version, titre = str(t.get("version") or ""), t.get("title") or titre
     except RuntimeError as e:
         print("liste des traductions indisponible :", e)
+    releve = time.strftime("%Y-%m-%d")
     TRAD.mkdir(parents=True, exist_ok=True)
-    source = (f"Traduction des sens du Noble Coran en français par Muhammad Hamidullah, "
-              f"publiée par le Complexe du Roi Fahd (Médine) ; texte de QuranEnc.com "
-              f"(clé {TRADUCTION_CLE}, version {version}). Ne pas modifier à la main.")
+    textes = {}
     for n, total in s.items():
         res = json.loads(get(f"https://quranenc.com/api/v1/translation/sura/{TRADUCTION_CLE}/{n}"))["result"]
         res = sorted(res, key=lambda r: int(r["aya"]))
         if len(res) != total:
             raise RuntimeError(f"sourate {n} : {len(res)} versets traduits au lieu de {total}")
+        textes[n] = res
+        time.sleep(0.2)
+    empreinte = hashlib.sha256(json.dumps({n: [r["translation"] for r in textes[n]] for n in sorted(textes)},
+                                          ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+    ancienne = manifest.get("traduction", {})
+    if ancienne.get("empreinte") == empreinte and ancienne.get("releve"):
+        releve = ancienne["releve"]   # texte inchangé : on garde la date du premier relevé
+    edition = f"version {version}" if version else f"relevé du {releve}, empreinte {empreinte}"
+    source = (f"Traduction des sens du Noble Coran en français par Muhammad Hamidullah, "
+              f"publiée par le Complexe du Roi Fahd (Médine) ; texte de QuranEnc.com "
+              f"(clé {TRADUCTION_CLE}, {edition}). Ne pas modifier à la main.")
+    for n, res in textes.items():
         out = {
             "number": n,
             "source": source,
-            "version": version,
+            "version": version or f"relevé du {releve}",
+            "empreinte": empreinte,
             "versets": [r["translation"] for r in res],
             "notes": [r.get("footnotes") or "" for r in res],
         }
         (TRAD / f"{n}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        time.sleep(0.2)
-    manifest["traduction"] = {"cle": TRADUCTION_CLE, "titre": titre, "version": version,
+    manifest["traduction"] = {"cle": TRADUCTION_CLE, "titre": titre,
+                              "version": version or "non publiée par QuranEnc",
+                              "releve": releve, "empreinte": empreinte,
                               "source": "https://quranenc.com/fr/browse/" + TRADUCTION_CLE}
-    print(f"traduction : {len(s)} sourates (version {version})")
+    print(f"traduction : {len(s)} sourates ({edition})")
 
 
 def main() -> int:

@@ -1,0 +1,136 @@
+{
+  "video": "pratique-proprete",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau.",
+      "dit": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau."
+    },
+    {
+      "id": "02",
+      "ecrit": "Sais-tu ce qu'Allah aime ?",
+      "dit": [
+        [
+          "fr",
+          "Sais-tu ce qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aime ?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Dans le Coran, Allah dit qu'Il aime ceux qui se purifient.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit qu'Il aime ceux qui se purifient."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Être propre, c'est donc quelque chose qu'Allah aime !",
+      "dit": [
+        [
+          "fr",
+          "Être propre, c'est donc quelque chose qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aime !"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Prophète ﷺ a même dit que la purification est la moitié de la foi.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a même dit que la purification est la moitié de la foi."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il utilisait souvent le siwak, un petit bâton pour se nettoyer les dents.",
+      "dit": "Il utilisait souvent le siwak, un petit bâton pour se nettoyer les dents."
+    },
+    {
+      "id": "07",
+      "ecrit": "Il a dit qu'il l'aurait demandé à chaque prière.",
+      "dit": "Il a dit qu'il l'aurait demandé à chaque prière."
+    },
+    {
+      "id": "08",
+      "ecrit": "Mais il ne voulait pas que ce soit trop difficile pour nous.",
+      "dit": "Mais il ne voulait pas que ce soit trop difficile pour nous."
+    },
+    {
+      "id": "09",
+      "ecrit": "Au réveil, il demandait de se laver les mains avant de les plonger dans l'eau.",
+      "dit": "Au réveil, il demandait de se laver les mains avant de les plonger dans l'eau."
+    },
+    {
+      "id": "10",
+      "ecrit": "Des mains propres, des dents propres : c'est la Sunna !",
+      "dit": "Des mains propres, des dents propres : c'est la Sunna !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Je suis propre, et Allah aime ça.",
+      "dit": [
+        [
+          "fr",
+          "Je suis propre, et"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aime ça."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?",
+      "dit": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?"
+    }
+  ]
+}

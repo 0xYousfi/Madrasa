@@ -1,0 +1,178 @@
+{
+  "video": "bon-caractere-merci",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir.",
+      "dit": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ a dit : qui ne remercie pas les gens ne remercie pas Allah.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : qui ne remercie pas les gens ne remercie pas"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Dire merci aux gens, c'est donc aussi une façon de remercier Allah !",
+      "dit": [
+        [
+          "fr",
+          "Dire merci aux gens, c'est donc aussi une façon de remercier"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Et le Prophète ﷺ nous a appris un merci très spécial :",
+      "dit": [
+        [
+          "fr",
+          "Et le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "nous a appris un merci très spécial :"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Jazak Allahu khayran.",
+      "dit": [
+        [
+          "enreg",
+          "jazak_allahu_khayran",
+          "Jazak Allahou khayran"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Cela veut dire : qu'Allah te récompense par le bien.",
+      "dit": [
+        [
+          "fr",
+          "Cela veut dire : qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "te récompense par le bien."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Avec ce merci, on demande à Allah de récompenser la personne.",
+      "dit": [
+        [
+          "fr",
+          "Avec ce merci, on demande à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "de récompenser la personne."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "C'est un merci qui va jusqu'au ciel !",
+      "dit": "C'est un merci qui va jusqu'au ciel !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Et quand on remercie Allah, Il promet dans le Coran de nous donner encore plus.",
+      "dit": [
+        [
+          "fr",
+          "Et quand on remercie"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", Il promet dans le Coran de nous donner encore plus."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Merci aux gens, merci à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Merci aux gens, merci à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?",
+      "dit": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?"
+    }
+  ]
+}

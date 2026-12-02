@@ -1,0 +1,167 @@
+{
+  "video": "coran-al-ikhlas",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans la voiture, Adam entend papa réciter une toute petite sourate. Papa la récite une fois, deux fois, trois fois. « Pourquoi tu la répètes ? »",
+      "dit": "Dans la voiture, Adam entend papa réciter une toute petite sourate. Papa la récite une fois, deux fois, trois fois. Pourquoi tu la répètes ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Papa récitait al-Ikhlas.",
+      "dit": [
+        [
+          "fr",
+          "Papa récitait al-Ikhlas."
+        ],
+        [
+          "coran",
+          "112001"
+        ],
+        [
+          "coran",
+          "112002"
+        ],
+        [
+          "coran",
+          "112003"
+        ],
+        [
+          "coran",
+          "112004"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est une sourate de quatre versets.",
+      "dit": "C'est une sourate de quatre versets."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle dit qui est Allah : Il est Un, et rien ne Lui est égal.",
+      "dit": [
+        [
+          "fr",
+          "Elle dit qui est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ": Il est Un, et rien ne Lui est égal."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Prophète ﷺ a dit qu'elle vaut le tiers du Coran !",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit qu'elle vaut le tiers du Coran !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Un jour, un compagnon dirigeait la prière de ses amis.",
+      "dit": "Un jour, un compagnon dirigeait la prière de ses amis."
+    },
+    {
+      "id": "07",
+      "ecrit": "À chaque prière, il terminait par al-Ikhlas.",
+      "dit": "À chaque prière, il terminait par al-Ikhlas."
+    },
+    {
+      "id": "08",
+      "ecrit": "Ses amis l'ont raconté au Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Ses amis l'ont raconté au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il a dit : demandez-lui pourquoi.",
+      "dit": "Il a dit : demandez-lui pourquoi."
+    },
+    {
+      "id": "10",
+      "ecrit": "Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter.",
+      "dit": "Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter."
+    },
+    {
+      "id": "11",
+      "ecrit": "Que va dire le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Que va dire le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il a dit : annoncez-lui qu'Allah l'aime !",
+      "dit": [
+        [
+          "fr",
+          "Il a dit : annoncez-lui qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'aime !"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Al-Ikhlas : je la récite avec amour.",
+      "dit": "Al-Ikhlas : je la récite avec amour."
+    },
+    {
+      "id": "14",
+      "ecrit": "Pourquoi le compagnon récitait-il al-Ikhlas à chaque prière ?",
+      "dit": "Pourquoi le compagnon récitait-il al-Ikhlas à chaque prière ?"
+    }
+  ]
+}

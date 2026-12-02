@@ -18,6 +18,8 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `kaaba` | al-Kaʿba (الْكَعْبَة) | orphelin, naissance |
 | `abd_al_muttalib` | ʿAbd al-Muṭṭalib (عَبْدُ الْمُطَّلِب) | orphelin |
 | `abou_talib` | Abū Ṭālib (أَبُو طَالِب) | orphelin |
+| `ibrahim` | Ibrāhīm (إِبْرَاهِيم) | Allah est Unique |
+| `jazak_allahu_khayran` | jazāka Llāhu khayran (جَزَاكَ اللَّهُ خَيْرًا) | Dire merci |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

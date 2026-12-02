@@ -7,6 +7,7 @@ Chaque vidéo est **dessinée par du code**, en style BD animée vectorielle, d'
 - `decors.py` : les décors partagés (cuisine, salon, La Mecque, carte-question, refrain…).
 - `orphelin.py` : « L'orphelin de La Mecque ».
 - `v_croire_allah_createur.py`, `v_pratique_bismillah.py`, `v_bon_caractere_salam.py`, `v_coran_al_fatiha.py`, `v_sira_naissance.py` : les 5 vidéos suivantes du niveau La graine.
+- `v_croire_allah_unique.py`, `v_coran_al_ikhlas.py`, `v_bon_caractere_merci.py`, `v_pratique_proprete.py` : la série suivante.
 
 **Règle absolue :** aucun visage, aucune silhouette, aucune main d'un prophète, d'un compagnon ou d'une personne pieuse. On montre les lieux et les objets. Seuls les enfants d'aujourd'hui (Adam, Sami, Nour…) sont dessinés.
 

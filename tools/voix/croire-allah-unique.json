@@ -1,0 +1,163 @@
+{
+  "video": "croire-allah-unique",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le soir, Adam est sur le balcon avec papa. Une étoile brille très fort. « Elle est belle, hein ? » dit papa.",
+      "dit": "Le soir, Adam est sur le balcon avec papa. Une étoile brille très fort. Elle est belle, hein ? dit papa."
+    },
+    {
+      "id": "02",
+      "ecrit": "Il y a très longtemps, le peuple d'Ibrahim adorait plusieurs dieux.",
+      "dit": [
+        [
+          "fr",
+          "Il y a très longtemps, le peuple d'"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "adorait plusieurs dieux."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ibrahim voulait leur montrer la vérité.",
+      "dit": [
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "voulait leur montrer la vérité."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Un soir, il a regardé une étoile qui brillait.",
+      "dit": "Un soir, il a regardé une étoile qui brillait."
+    },
+    {
+      "id": "05",
+      "ecrit": "Puis l'étoile a disparu.",
+      "dit": "Puis l'étoile a disparu."
+    },
+    {
+      "id": "06",
+      "ecrit": "Ibrahim a dit : je n'aime pas ceux qui disparaissent.",
+      "dit": [
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "a dit : je n'aime pas ceux qui disparaissent."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Ensuite, la lune s'est levée…",
+      "dit": "Ensuite, la lune s'est levée…"
+    },
+    {
+      "id": "08",
+      "ecrit": "… puis elle a disparu.",
+      "dit": "… puis elle a disparu."
+    },
+    {
+      "id": "09",
+      "ecrit": "Le matin, le grand soleil s'est levé…",
+      "dit": "Le matin, le grand soleil s'est levé…"
+    },
+    {
+      "id": "10",
+      "ecrit": "… puis il s'est couché.",
+      "dit": "… puis il s'est couché."
+    },
+    {
+      "id": "11",
+      "ecrit": "Alors Ibrahim s'est tourné vers Celui qui a créé le ciel et la terre.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "s'est tourné vers Celui qui a créé le ciel et la terre."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Allah, Lui, ne disparaît jamais.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", Lui, ne disparaît jamais."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Il est Un, Il n'a besoin de personne, et rien ne Lui ressemble.",
+      "dit": "Il est Un, Il n'a besoin de personne, et rien ne Lui ressemble."
+    },
+    {
+      "id": "14",
+      "ecrit": "Allah est Un, Il ne disparaît jamais.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est Un, Il ne disparaît jamais."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Qu'a montré Ibrahim en regardant le ciel ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a montré"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "en regardant le ciel ?"
+        ]
+      ]
+    }
+  ]
+}

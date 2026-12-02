@@ -9,6 +9,11 @@
 Si un enregistrement manque, toute la phrase est dite d'un seul tenant par la voix française
 (avec les textes de secours), pour garder une intonation naturelle.
 Sortie : tools/voix/sortie/<video>/<id>.wav.
+
+Seules les répliques nouvelles ou modifiées sont refaites (la voix de synthèse change un peu
+à chaque passage, et une vidéo déjà montée doit garder sa voix) : tools/voix/sortie/<video>/textes.json
+garde, pour chaque réplique, le texte dit et les enregistrements utilisés.
+« python3 synthese.py voix.onnx --marquer » note l'état actuel sans rien refaire.
 """
 import json
 import pathlib
@@ -22,6 +27,7 @@ import numpy as np
 ROOT = pathlib.Path(__file__).resolve().parent
 ENREG = ROOT / 'enregistrements'
 MODELE = sys.argv[1]
+MARQUER = '--marquer' in sys.argv[2:]
 LENTEUR = '1.15'     # un peu plus lent que la normale, pour les enfants
 TAUX = 22050
 PAUSE = 0.12         # petit silence autour d'un mot enregistré
@@ -91,8 +97,19 @@ for f in sorted(ROOT.glob('*.json')):
     d = json.loads(f.read_text(encoding='utf-8'))
     out = ROOT / 'sortie' / d['video']
     out.mkdir(parents=True, exist_ok=True)
+    fait_p = out / 'textes.json'
+    fait = json.loads(fait_p.read_text(encoding='utf-8')) if fait_p.exists() else {}
     for r in d['repliques']:
         segs = r['dit'] if isinstance(r['dit'], list) else [['fr', r['dit']]]
+        cle = json.dumps([segs, sorted({s[1] for s in segs if s[0] == 'enreg' and (ENREG / f'{s[1]}.wav').exists()})],
+                         ensure_ascii=False)
+        if MARQUER or (fait.get(r['id']) == cle and list(out.glob(f"{r['id']}*.wav"))):
+            fait[r['id']] = cle
+            continue
+        for vieux in out.glob(f"{r['id']}.wav"):
+            vieux.unlink()
+        for vieux in out.glob(f"{r['id']}_?.wav"):
+            vieux.unlink()
         # Un verset récité (« coran ») coupe la phrase en morceaux : <id>_a.wav, <id>_b.wav…
         # Le montage de la vidéo place le verset entre eux.
         morceaux, cur = [], []
@@ -112,4 +129,6 @@ for f in sorted(ROOT.glob('*.json')):
                     x = phrase(m, tmp, f'p{k}') if m else None
                     if x is not None:
                         ecrire([x], out / f"{r['id']}_{'abcdef'[k]}.wav")
+        fait[r['id']] = cle
         print(out.name, r['id'])
+    fait_p.write_text(json.dumps(fait, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
