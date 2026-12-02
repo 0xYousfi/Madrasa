@@ -1,0 +1,123 @@
+{
+  "video": "coran-adam",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "En jouant, Nour renverse son verre de jus sur le tapis. Une grosse tache ! Elle a peur et court se cacher dans sa chambre.",
+      "dit": "En jouant, Nour renverse son verre de jus sur le tapis. Une grosse tache ! Elle a peur et court se cacher dans sa chambre."
+    },
+    {
+      "id": "02",
+      "ecrit": "Allah a créé Adam, le premier homme.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a créé Adam, le premier homme."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas !",
+      "dit": "Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas !"
+    },
+    {
+      "id": "04",
+      "ecrit": "Allah a installé Adam et sa femme dans un magnifique jardin.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a installé Adam et sa femme dans un magnifique jardin."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils pouvaient manger de tout, sauf d'un seul arbre.",
+      "dit": "Ils pouvaient manger de tout, sauf d'un seul arbre."
+    },
+    {
+      "id": "06",
+      "ecrit": "Mais le Shaytan leur a soufflé une mauvaise idée. Ils ont mangé de l'arbre.",
+      "dit": [
+        [
+          "fr",
+          "Mais le"
+        ],
+        [
+          "enreg",
+          "shaytan",
+          "Chaïtane"
+        ],
+        [
+          "fr",
+          "leur a soufflé une mauvaise idée. Ils ont mangé de l'arbre."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Qu'ont-ils fait ensuite ?",
+      "dit": "Qu'ont-ils fait ensuite ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Ils ont reconnu leur erreur et ont demandé pardon à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ils ont reconnu leur erreur et ont demandé pardon à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et Allah a accepté son repentir, car Il accueille celui qui revient vers Lui.",
+      "dit": [
+        [
+          "fr",
+          "Et"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a accepté son repentir, car Il accueille celui qui revient vers Lui."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Je me trompe, je dis pardon.",
+      "dit": "Je me trompe, je dis pardon."
+    },
+    {
+      "id": "11",
+      "ecrit": "Nour a renversé son jus. Que peut-elle faire, comme Adam ?",
+      "dit": "Nour a renversé son jus. Que peut-elle faire, comme Adam ?"
+    }
+  ]
+}

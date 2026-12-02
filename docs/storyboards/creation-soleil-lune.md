@@ -22,3 +22,4 @@
 
 ## Points à vérifier
 - [ ] **Agent Sources :** la branche de palmier (plan 4) illustre la comparaison du verset 36:39 ; elle est dessinée comme un objet, sans arbre complet.
+- [ ] **Réalisateur (vidéo, 2 décembre) :** au plan 5, deux lignes (ellipses) montrent que le soleil et la lune ont chacun leur chemin ; c'est un schéma, pas une carte du ciel. Un petit poisson illustre « comme un poisson dans l'eau ». Au plan 4, une rangée de petites lunes montre les étapes nuit après nuit.

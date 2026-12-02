@@ -32,6 +32,9 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `at_tin` | at-Tīn (التِّين), le nom de la sourate | Lettre ت |
 | `thalatha` | thalātha (ثَلَاثَة), trois | Lettre ث |
 | `wahid_ithnan` | wāḥid, ithnān… (وَاحِد، اِثْنَان), en comptant | Lettre ث |
+| `shaytan` | ash-Shayṭān (الشَّيْطَان) | Adam |
+| `umar` | ʿUmar (عُمَر) | Invocation du repas |
+| `ash_arites` | al-Ashʿariyyūn (الأَشْعَرِيُّون), les Ash'arites | Partager |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

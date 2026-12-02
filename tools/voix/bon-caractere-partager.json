@@ -1,0 +1,103 @@
+{
+  "video": "bon-caractere-partager",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures.",
+      "dit": "À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ a dit une parole très forte.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit une parole très forte."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Pour vraiment croire, il faut aimer pour son frère ce qu'on aime pour soi.",
+      "dit": "Pour vraiment croire, il faut aimer pour son frère ce qu'on aime pour soi."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il connaissait une tribu qui vivait cette parole : les Ash'arites.",
+      "dit": [
+        [
+          "fr",
+          "Il connaissait une tribu qui vivait cette parole : les"
+        ],
+        [
+          "enreg",
+          "ash_arites",
+          "Achaarites"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Quand ils manquaient de nourriture, ils faisaient quelque chose de beau.",
+      "dit": "Quand ils manquaient de nourriture, ils faisaient quelque chose de beau."
+    },
+    {
+      "id": "06",
+      "ecrit": "Chacun apportait ce qu'il avait sur un seul tissu.",
+      "dit": "Chacun apportait ce qu'il avait sur un seul tissu."
+    },
+    {
+      "id": "07",
+      "ecrit": "Puis ils partageaient tout, à parts égales.",
+      "dit": "Puis ils partageaient tout, à parts égales."
+    },
+    {
+      "id": "08",
+      "ecrit": "Que va dire le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Que va dire le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il a dit : ils sont de moi, et je suis d'eux.",
+      "dit": "Il a dit : ils sont de moi, et je suis d'eux."
+    },
+    {
+      "id": "10",
+      "ecrit": "Ce que j'aime, je le partage.",
+      "dit": "Ce que j'aime, je le partage."
+    },
+    {
+      "id": "11",
+      "ecrit": "Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ?",
+      "dit": "Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ?"
+    }
+  ]
+}

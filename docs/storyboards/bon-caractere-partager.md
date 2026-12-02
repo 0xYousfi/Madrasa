@@ -22,3 +22,5 @@
 
 ## Points à vérifier
 - [ ] **Agent Sources :** la nourriture posée sur le tissu (dattes, pain, farine) est un choix de décor : le hadith ne précise pas ce qu'ils avaient.
+- [ ] **Réalisateur (vidéo, 2 décembre) :** le tissu forme quatre tas égaux, chacun avec une datte, un pain et un peu de farine (choix de décor).
+- [ ] **Voix :** « Ash'arites » est à enregistrer (`ash_arites`).

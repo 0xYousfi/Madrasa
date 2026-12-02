@@ -1,0 +1,196 @@
+{
+  "video": "pratique-invocation-repas",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au dîner, Adam pioche les frites dans tous les coins du plat, même devant papa. Nour rigole. Papa sourit : « Je connais une histoire… »",
+      "dit": "Au dîner, Adam pioche les frites dans tous les coins du plat, même devant papa. Nour rigole. Papa sourit : Je connais une histoire…"
+    },
+    {
+      "id": "02",
+      "ecrit": "Il y a très longtemps, un petit garçon vivait chez le Prophète ﷺ. Il s'appelait 'Umar.",
+      "dit": [
+        [
+          "fr",
+          "Il y a très longtemps, un petit garçon vivait chez le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ". Il s'appelait"
+        ],
+        [
+          "enreg",
+          "umar",
+          "Oumar"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Pendant le repas, sa main allait partout dans le plat.",
+      "dit": "Pendant le repas, sa main allait partout dans le plat."
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Prophète ﷺ lui a dit : Ô garçon, dis Bismillah.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "lui a dit : Ô garçon, dis"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Mange de ta main droite, et mange ce qui est devant toi.",
+      "dit": "Mange de ta main droite, et mange ce qui est devant toi."
+    },
+    {
+      "id": "06",
+      "ecrit": "Trois conseils, tout simples !",
+      "dit": "Trois conseils, tout simples !"
+    },
+    {
+      "id": "07",
+      "ecrit": "'Umar a raconté qu'il a toujours mangé ainsi depuis ce jour.",
+      "dit": [
+        [
+          "enreg",
+          "umar",
+          "Oumar"
+        ],
+        [
+          "fr",
+          "a raconté qu'il a toujours mangé ainsi depuis ce jour."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et après le repas ? Le Prophète ﷺ a dit qu'Allah est satisfait de celui qui mange, puis Le remercie.",
+      "dit": [
+        [
+          "fr",
+          "Et après le repas ? Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est satisfait de celui qui mange, puis Le remercie."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "On dit alors : al-hamdu lillah.",
+      "dit": [
+        [
+          "fr",
+          "On dit alors :"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "Al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Bismillah avant, al-hamdu lillah après.",
+      "dit": [
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "avant,"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "Al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "après."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Qu'a conseillé le Prophète ﷺ à 'Umar pendant le repas ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a conseillé le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à"
+        ],
+        [
+          "enreg",
+          "umar",
+          "Oumar"
+        ],
+        [
+          "fr",
+          "pendant le repas ?"
+        ]
+      ]
+    }
+  ]
+}

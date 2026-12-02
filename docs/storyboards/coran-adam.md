@@ -25,3 +25,5 @@
 - [ ] **Comité :** l'arbre n'a aucun fruit dessiné (le Coran ne précise pas lesquels).
 - [ ] **Comité :** la lumière qui « se voile » au plan 4 ne doit pas faire peur : changement très léger.
 - [ ] **Comité :** le jardin (*al-Janna*) dessiné : un décor simple, sans prétendre montrer le Paradis tel qu'il est.
+- [ ] **Réalisateur (vidéo, 2 décembre) :** au plan 2, sur « le nom de toutes les choses », de petites images apparaissent (soleil, arbre, poisson, oiseau, fleur, montagne) : des exemples de choses, sans prétendre lesquelles Adam a apprises.
+- [ ] **Voix :** « Shaytan » est à enregistrer (`shaytan`).

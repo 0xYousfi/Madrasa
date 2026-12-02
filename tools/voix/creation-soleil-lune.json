@@ -1,0 +1,108 @@
+{
+  "video": "creation-soleil-lune",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ce soir, Nour voit une lune toute fine dans le ciel. La semaine dernière, elle était ronde comme une assiette ! « Elle est cassée, la lune ? »",
+      "dit": "Ce soir, Nour voit une lune toute fine dans le ciel. La semaine dernière, elle était ronde comme une assiette ! Elle est cassée, la lune ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Chaque matin, le soleil se lève. Chaque soir, il se couche.",
+      "dit": "Chaque matin, le soleil se lève. Chaque soir, il se couche."
+    },
+    {
+      "id": "03",
+      "ecrit": "Qui lui a appris son chemin ?",
+      "dit": "Qui lui a appris son chemin ?"
+    },
+    {
+      "id": "04",
+      "ecrit": "Dans le Coran, Allah dit que le soleil court vers un lieu qu'Il a fixé.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit que le soleil court vers un lieu qu'Il a fixé."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Et la lune passe par des étapes, nuit après nuit.",
+      "dit": "Et la lune passe par des étapes, nuit après nuit."
+    },
+    {
+      "id": "06",
+      "ecrit": "À la fin, elle devient toute fine et courbée, comme une vieille branche de palmier.",
+      "dit": "À la fin, elle devient toute fine et courbée, comme une vieille branche de palmier."
+    },
+    {
+      "id": "07",
+      "ecrit": "Le soleil ne rattrape jamais la lune.",
+      "dit": "Le soleil ne rattrape jamais la lune."
+    },
+    {
+      "id": "08",
+      "ecrit": "La nuit ne passe jamais avant le jour.",
+      "dit": "La nuit ne passe jamais avant le jour."
+    },
+    {
+      "id": "09",
+      "ecrit": "Chacun nage dans son orbite, comme un poisson dans l'eau !",
+      "dit": "Chacun nage dans son orbite, comme un poisson dans l'eau !"
+    },
+    {
+      "id": "10",
+      "ecrit": "C'est Allah, le Savant, qui a tout réglé.",
+      "dit": [
+        [
+          "fr",
+          "C'est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", le Savant, qui a tout réglé."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Le soleil, la lune : Allah a tout réglé.",
+      "dit": [
+        [
+          "fr",
+          "Le soleil, la lune :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a tout réglé."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Pourquoi la lune change-t-elle de forme ?",
+      "dit": "Pourquoi la lune change-t-elle de forme ?"
+    }
+  ]
+}

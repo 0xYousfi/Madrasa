@@ -22,3 +22,5 @@
 
 ## Points à vérifier
 - [ ] **Comité :** les trois petites lumières (plan 3) symbolisent les trois conseils, pas une personne.
+- [ ] **Réalisateur (vidéo, 2 décembre) :** le plan 1 est filmé de face (la famille à table) plutôt qu'en plongée. Au plan 3, chaque lumière porte une étiquette : « 1. Bismillah », « 2. Main droite », « 3. Devant soi ». Aucune main n'est montrée autour du plat d'autrefois.
+- [ ] **Voix :** « 'Umar » est à enregistrer (`umar`).
