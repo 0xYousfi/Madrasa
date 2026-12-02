@@ -1,0 +1,41 @@
+{
+  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé).",
+  "status": "brouillon",
+  "validated_by": null,
+  "veillees": [
+    {"id": "histoire", "titre": "L'histoire racontée", "intro": "Ce soir, on se raconte une histoire que tu connais déjà. Installe-toi bien."},
+    {"id": "coran", "titre": "Le Coran du soir", "intro": "Ce soir, on écoute une sourate, tout doucement, verset par verset."},
+    {"id": "bilan", "titre": "Le petit bilan", "intro": "Ce soir, on parle avec papa ou maman. Pose l'écran, et réponds à voix haute."},
+    {"id": "invocations", "titre": "Les invocations du coucher", "intro": "Ce soir, on apprend ce que le Prophète ﷺ faisait avant de dormir."}
+  ],
+  "bilan": [
+    "Pour quoi veux-tu dire « al-hamdu lillah » ce soir ?",
+    "Quelle bonne action as-tu faite aujourd'hui ?",
+    "À qui veux-tu demander pardon, ou à qui veux-tu pardonner ?"
+  ],
+  "invocations": [
+    {
+      "id": "trois-sourates",
+      "titre": "Les trois dernières sourates dans les mains",
+      "geste": "Joins tes mains, souffle doucement dedans, récite al-Ikhlas, al-Falaq et an-Nas, puis passe tes mains sur ton corps. Trois fois.",
+      "sourates": [112, 113, 114],
+      "source": "Sahih al-Bukhari, hadith de 'Aïcha",
+      "note": "Numéro du hadith à vérifier par le comité."
+    },
+    {
+      "id": "ayat-al-kursi",
+      "titre": "Ayat al-Kursi",
+      "geste": "Avant de dormir, on récite le Verset du Trône.",
+      "verset": "Sourate al-Baqara (2), verset 255",
+      "source": "Sahih al-Bukhari, hadith d'Abu Hurayra",
+      "note": "Numéro du hadith à vérifier par le comité. Récitation audio du verset 2:255 pas encore dans l'appli."
+    }
+  ],
+  "coucher": {
+    "titre": "Avant de dormir",
+    "translitteration": "Bismika Allahumma amoutou wa ahya",
+    "sens": "C'est en Ton nom, ô Allah, que je meurs et que je vis.",
+    "source": "Sahih al-Bukhari, hadith de Hudhayfa",
+    "note": "Le sens et le numéro du hadith sont à vérifier par le comité. À enregistrer par une voix arabophone (bismika_allahumma)."
+  }
+}

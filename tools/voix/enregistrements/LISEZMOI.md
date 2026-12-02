@@ -35,6 +35,7 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `shaytan` | ash-Shayṭān (الشَّيْطَان) | Adam |
 | `umar` | ʿUmar (عُمَر) | Invocation du repas |
 | `ash_arites` | al-Ashʿariyyūn (الأَشْعَرِيُّون), les Ash'arites | Partager |
+| `bismika_allahumma` | bismika Llāhumma amūtu wa aḥyā (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا) | Veillée du soir |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

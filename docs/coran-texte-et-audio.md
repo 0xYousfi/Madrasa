@@ -6,6 +6,8 @@ Règle commune : **personne ne tape ni ne corrige à la main** le texte arabe, l
 
 `assets/quran/<numéro>.json` : **texte uthmani de The Noble Qur'an Encyclopedia** (quranenc.com, d'après le Mushaf de Médine), repris tel quel du paquet `quran-json` 3.1.2 (licence CC-BY-SA 4.0). Le test `test/quran_test.dart` vérifie le nombre de versets. Les 14 sourates du programme sont présentes : 1 et 102 à 114.
 
+**Versets cités par les leçons** (`assets/quran/cites/versets.json`) : le texte arabe de chaque verset cité dans les sources d'une leçon ou de la veillée du soir, pris du même paquet `quran-json` 3.1.2 par `tools/versets_cites.py`. Il s'affiche dans le volet « Pour les parents ». Le test `test/cited_verses_test.dart` vérifie que chaque référence a son texte et qu'il est identique à celui des sourates de l'appli. Après avoir ajouté une référence coranique dans une leçon, relancer l'outil (mode d'emploi en tête du fichier).
+
 ## La traduction française du sens
 
 `assets/quran/traduction_fr/<numéro>.json` : **traduction de Muhammad Hamidullah publiée par le Complexe du Roi Fahd pour l'impression du Noble Coran (Médine)**, dans la version diffusée par QuranEnc.com (clé `french_hameedullah`). Chaque fichier garde la source, l'édition et les notes de bas de page.

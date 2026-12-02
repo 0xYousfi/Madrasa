@@ -76,3 +76,32 @@ class QuranAudio {
 
   static String _pad(int n) => n.toString().padLeft(3, '0');
 }
+
+/// Texte arabe d'un passage du Coran cité par une leçon (assets/quran/cites/versets.json,
+/// produit par tools/versets_cites.py à partir du même texte uthmani que les sourates).
+class CitedPassage {
+  const CitedPassage({required this.surah, required this.nameAr, required this.from, required this.verses});
+
+  final int surah;
+  final String nameAr;
+  final int from;
+  final List<String> verses;
+
+  /// Les versets cités, par référence écrite dans la leçon (« Sourate al-Baqara (2), versets 30-37 »).
+  static Future<Map<String, CitedPassage>> all() => _cache ??= _load();
+  static Future<Map<String, CitedPassage>>? _cache;
+
+  static Future<Map<String, CitedPassage>> _load() async {
+    final raw = jsonDecode(await rootBundle.loadString('assets/quran/cites/versets.json')) as Map<String, dynamic>;
+    final refs = raw['references'] as Map<String, dynamic>;
+    return {
+      for (final e in refs.entries)
+        e.key: CitedPassage(
+          surah: (e.value as Map<String, dynamic>)['sourate'] as int,
+          nameAr: e.value['nom'] as String,
+          from: e.value['de'] as int,
+          verses: [for (final v in e.value['versets'] as List) v as String],
+        ),
+    };
+  }
+}

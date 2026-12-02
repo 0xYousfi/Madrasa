@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 import '../models/lesson.dart';
+import '../models/quran.dart';
 import '../theme.dart';
+import 'surah_card.dart' show quranStyle;
 
 /// « Pour les parents », sous chaque leçon : l'idée pour prolonger à la maison,
 /// les sources de la leçon et son état de relecture par le comité.
@@ -65,6 +67,7 @@ class ParentsPanel extends StatelessWidget {
                             _types.containsKey(s.type) ? '${_types[s.type]} · ${s.reference}' : s.reference,
                             style: bodyStyle(14, weight: FontWeight.w800),
                           ),
+                          if (s.type == 'coran') _ArabicPassage(reference: s.reference),
                           if (s.note != null && s.note!.isNotEmpty)
                             Text(s.note!,
                                 style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted, height: 1.35)),
@@ -101,6 +104,46 @@ class ParentsPanel extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Le texte arabe du passage cité (uthmani, Mushaf de Médine), avec le numéro de chaque verset.
+class _ArabicPassage extends StatelessWidget {
+  const _ArabicPassage({required this.reference});
+
+  final String reference;
+
+  static String _digits(int n) =>
+      n.toString().split('').map((d) => '٠١٢٣٤٥٦٧٨٩'[int.parse(d)]).join();
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<Map<String, CitedPassage>>(
+      future: CitedPassage.all(),
+      builder: (context, snap) {
+        final p = snap.data?[reference];
+        if (p == null) return const SizedBox.shrink();
+        final text = [
+          for (var i = 0; i < p.verses.length; i++) '${p.verses[i]} ﴿${_digits(p.from + i)}﴾',
+        ].join(' ');
+        return Container(
+          width: double.infinity,
+          margin: const EdgeInsets.symmetric(vertical: 6),
+          padding: const EdgeInsets.fromLTRB(12, 6, 12, 6),
+          decoration: BoxDecoration(
+            color: const Color(0xFFFBF8EF),
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: const Color(0xFFE9DFC4)),
+          ),
+          child: Text(
+            text,
+            textDirection: TextDirection.rtl,
+            textAlign: TextAlign.right,
+            style: quranStyle(20),
+          ),
+        );
+      },
     );
   }
 }

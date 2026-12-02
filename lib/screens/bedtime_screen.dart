@@ -1,14 +1,22 @@
+import 'dart:convert';
+import 'dart:math';
+
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 
 import '../app_state.dart';
 import '../models/lesson.dart';
 import '../models/progress.dart';
+import '../models/quran.dart';
 import '../theme.dart';
 import '../widgets/lesson_video.dart';
 import '../widgets/narrator.dart';
+import '../widgets/surah_card.dart';
 
-/// L'histoire du soir : on revoit une histoire déjà apprise, au calme.
-/// Pas de question, pas de nouvelle étape, un écran sombre, puis « Bonne nuit ».
+/// La veillée des Explorateurs (« Histoire du soir ») : un rituel court et calme.
+/// Chaque soir, une veillée différente (histoire, Coran, petit bilan, invocations), à tour de rôle ;
+/// chaque soir la même fin : l'invocation du coucher, puis « Bonne nuit ». Pas de question, pas de nouvelle étape.
+/// Contenu : assets/veillee.json (brouillon, à valider par le comité).
 class BedtimeScreen extends StatefulWidget {
   const BedtimeScreen({super.key});
 
@@ -16,34 +24,58 @@ class BedtimeScreen extends StatefulWidget {
   State<BedtimeScreen> createState() => _BedtimeScreenState();
 }
 
-class _BedtimeScreenState extends State<BedtimeScreen> {
-  static const _night = Color(0xFF16213E);
-  static const _card = Color(0xFF22305A);
-  static const _soft = Color(0xFFC9D3EE);
+const _night = Color(0xFF16213E);
+const _card = Color(0xFF22305A);
+const _soft = Color(0xFFC9D3EE);
+const _gold = Color(0xFFF4E3A1);
 
-  String? _picked;
+class _Veillee {
+  _Veillee(this.json, this.lessons);
+
+  final Map<String, dynamic> json;
+  final List<Lesson> lessons;
+
+  List<Map<String, dynamic>> get veillees =>
+      [for (final v in json['veillees'] as List) v as Map<String, dynamic>];
+  List<String> get bilan => [for (final q in json['bilan'] as List) q as String];
+  List<Map<String, dynamic>> get invocations =>
+      [for (final v in json['invocations'] as List) v as Map<String, dynamic>];
+  Map<String, dynamic> get coucher => json['coucher'] as Map<String, dynamic>;
+}
+
+class _BedtimeScreenState extends State<BedtimeScreen> {
+  late final Future<_Veillee> _data = _load();
+  int? _picked;
+  bool _goodNight = false;
+
+  Future<_Veillee> _load() async {
+    final raw = jsonDecode(await rootBundle.loadString('assets/veillee.json')) as Map<String, dynamic>;
+    return _Veillee(raw, await LessonRepository.all());
+  }
+
+  /// La veillée de ce soir : à tour de rôle, une par jour.
+  int _tonight(int count) {
+    final now = DateTime.now();
+    final day = now.difference(DateTime(now.year)).inDays;
+    return day % count;
+  }
 
   @override
   Widget build(BuildContext context) {
+    if (_goodNight) return _GoodNight(onClose: () => Navigator.of(context).maybePop());
     return Scaffold(
       backgroundColor: _night,
       body: SafeArea(
-        child: FutureBuilder<List<Lesson>>(
-          future: LessonRepository.all(),
+        child: FutureBuilder<_Veillee>(
+          future: _data,
           builder: (context, snap) {
-            final all = snap.data;
-            if (all == null) {
-              return const Center(child: CircularProgressIndicator(color: _soft));
-            }
-            final done = [for (final l in all) if (progressStore.done.contains(l.id)) l];
-            final last = progressStore.last;
-            final wanted = _picked ?? last;
-            Lesson? current = done.isEmpty ? null : done.last;
-            for (final l in done) {
-              if (l.id == wanted) current = l;
-            }
+            final v = snap.data;
+            if (v == null) return const Center(child: CircularProgressIndicator(color: _soft));
+            final list = v.veillees;
+            final index = _picked ?? _tonight(list.length);
+            final current = list[index];
             return ListView(
-              padding: const EdgeInsets.fromLTRB(20, 14, 20, 28),
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
               children: [
                 Row(
                   children: [
@@ -52,66 +84,57 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
                       onPressed: () => Navigator.of(context).maybePop(),
                       icon: const Icon(Icons.close_rounded, color: _soft),
                     ),
-                    const Spacer(),
-                    const Icon(Icons.nightlight_round, color: Color(0xFFF4E3A1), size: 30),
                   ],
                 ),
-                const SizedBox(height: 6),
-                Text('Histoire du soir', style: titleStyle(28, color: Colors.white)),
+                const SizedBox(height: 120, child: CustomPaint(painter: _NightCamp(), size: Size.infinite)),
+                const SizedBox(height: 10),
+                Text('La veillée des Explorateurs',
+                    textAlign: TextAlign.center, style: bodyStyle(14, weight: FontWeight.w800, color: _gold)),
                 const SizedBox(height: 4),
-                Text('Une histoire que tu connais déjà, pour finir la journée au calme.',
-                    style: bodyStyle(15, weight: FontWeight.w600, color: _soft)),
+                Text(current['titre'] as String,
+                    textAlign: TextAlign.center, style: titleStyle(26, color: Colors.white)),
+                const SizedBox(height: 6),
+                Text(current['intro'] as String,
+                    textAlign: TextAlign.center,
+                    style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
                 const SizedBox(height: 18),
-                if (current == null)
-                  Text('Termine ta première leçon : son histoire t\'attendra ici ce soir.',
-                      style: bodyStyle(16, color: _soft))
-                else ...[
-                  Container(
-                    clipBehavior: Clip.antiAlias,
-                    decoration: BoxDecoration(color: _card, borderRadius: BorderRadius.circular(22)),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        if (current.video != null) LessonVideo(key: ValueKey(current.id), id: current.video!),
-                        Padding(
-                          padding: const EdgeInsets.all(16),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(current.title, style: titleStyle(20, color: Colors.white)),
-                              const SizedBox(height: 8),
-                              Text(current.story.replaceAll('**', ''),
-                                  style: bodyStyle(15, weight: FontWeight.w500, color: _soft, height: 1.5)),
-                              const SizedBox(height: 12),
-                              ListenButton(key: ValueKey('ecouter-${current.id}'), text: current.story),
-                            ],
-                          ),
-                        ),
-                      ],
+                switch (current['id']) {
+                  'histoire' => _Story(lessons: v.lessons),
+                  'coran' => _Quran(lessons: v.lessons),
+                  'bilan' => _Bilan(questions: v.bilan),
+                  _ => _Invocations(items: v.invocations),
+                },
+                const SizedBox(height: 18),
+                _Coucher(data: v.coucher),
+                const SizedBox(height: 18),
+                SizedBox(
+                  height: 56,
+                  child: FilledButton.icon(
+                    onPressed: () => setState(() => _goodNight = true),
+                    icon: const Icon(Icons.nightlight_round),
+                    label: const Text('Bonne nuit'),
+                    style: FilledButton.styleFrom(
+                      backgroundColor: _gold,
+                      foregroundColor: _night,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+                      textStyle: titleStyle(20, color: _night),
                     ),
                   ),
-                  if (done.length > 1) ...[
-                    const SizedBox(height: 18),
-                    Text('Une autre histoire ?', style: bodyStyle(15, weight: FontWeight.w800, color: Colors.white)),
-                    const SizedBox(height: 8),
-                    Wrap(
-                      spacing: 8,
-                      runSpacing: 8,
-                      children: [
-                        for (final l in done.reversed)
-                          ChoiceChip(
-                            label: Text(l.title),
-                            selected: l.id == current.id,
-                            onSelected: (_) => setState(() => _picked = l.id),
-                          ),
-                      ],
-                    ),
+                ),
+                const SizedBox(height: 22),
+                Text('Les autres veillées', style: bodyStyle(13, weight: FontWeight.w800, color: _soft)),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    for (var i = 0; i < list.length; i++)
+                      ChoiceChip(
+                        label: Text(list[i]['titre'] as String),
+                        selected: i == index,
+                        onSelected: (_) => setState(() => _picked = i),
+                      ),
                   ],
-                ],
-                const SizedBox(height: 28),
-                Center(
-                  child: Text('Bonne nuit, ${appState.childName} !',
-                      style: titleStyle(22, color: const Color(0xFFF4E3A1))),
                 ),
               ],
             );
@@ -120,4 +143,307 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
       ),
     );
   }
+}
+
+/// Un cadre sombre et doux pour chaque bloc de la veillée.
+class _Panel extends StatelessWidget {
+  const _Panel({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(color: _card, borderRadius: BorderRadius.circular(22)),
+      child: child,
+    );
+  }
+}
+
+/// L'histoire racontée : une leçon déjà apprise, à tour de rôle, sans question.
+class _Story extends StatelessWidget {
+  const _Story({required this.lessons});
+
+  final List<Lesson> lessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final done = [for (final l in lessons) if (progressStore.done.contains(l.id)) l];
+    if (done.isEmpty) {
+      return Text('Termine ta première leçon : son histoire t\'attendra ici ce soir.',
+          textAlign: TextAlign.center, style: bodyStyle(16, color: _soft));
+    }
+    final l = done[DateTime.now().day % done.length];
+    return _Panel(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (l.video != null) LessonVideo(key: ValueKey(l.id), id: l.video!),
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(l.title, style: titleStyle(20, color: Colors.white)),
+                const SizedBox(height: 8),
+                Text(l.story.replaceAll('**', ''),
+                    style: bodyStyle(15, weight: FontWeight.w500, color: _soft, height: 1.5)),
+                const SizedBox(height: 12),
+                ListenButton(key: ValueKey('ecouter-${l.id}'), text: l.story),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Le Coran du soir : une sourate déjà apprise, verset par verset.
+class _Quran extends StatelessWidget {
+  const _Quran({required this.lessons});
+
+  final List<Lesson> lessons;
+
+  @override
+  Widget build(BuildContext context) {
+    final learned = <int>{
+      for (final l in lessons)
+        if (l.surah != null && progressStore.done.contains(l.id)) l.surah!,
+    }.toList()
+      ..sort();
+    final surahs = learned.isEmpty ? const [112] : learned;
+    final n = surahs[DateTime.now().day % surahs.length];
+    return SurahCard(key: ValueKey(n), number: n, color: _night, bg: const Color(0xFFE9EEFB));
+  }
+}
+
+/// Le petit bilan : trois questions à vivre avec le parent, l'écran posé.
+class _Bilan extends StatelessWidget {
+  const _Bilan({required this.questions});
+
+  final List<String> questions;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        for (var i = 0; i < questions.length; i++)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: _Panel(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Row(
+                  children: [
+                    CircleAvatar(
+                      radius: 18,
+                      backgroundColor: _gold,
+                      child: Text('${i + 1}', style: titleStyle(18, color: _night)),
+                    ),
+                    const SizedBox(width: 14),
+                    Expanded(
+                      child: Text(questions[i],
+                          style: bodyStyle(17, weight: FontWeight.w700, color: Colors.white, height: 1.35)),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+/// Les invocations du coucher : les gestes, avec la récitation quand elle est dans l'appli.
+class _Invocations extends StatelessWidget {
+  const _Invocations({required this.items});
+
+  final List<Map<String, dynamic>> items;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        for (final it in items)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: _Panel(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Text(it['titre'] as String, style: titleStyle(19, color: Colors.white)),
+                    const SizedBox(height: 6),
+                    Text(it['geste'] as String,
+                        style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
+                    if (it['sourates'] != null)
+                      for (final n in (it['sourates'] as List).cast<int>())
+                        Padding(
+                          padding: const EdgeInsets.only(top: 10),
+                          child: SurahCard(number: n, color: _night, bg: const Color(0xFFE9EEFB)),
+                        ),
+                    if (it['verset'] != null) _CitedVerse(reference: it['verset'] as String),
+                    const SizedBox(height: 8),
+                    Text('Source : ${it['source']}', style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
+                  ],
+                ),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+/// Le texte arabe d'un verset cité (même texte uthmani que les sourates de l'appli).
+class _CitedVerse extends StatelessWidget {
+  const _CitedVerse({required this.reference});
+
+  final String reference;
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<Map<String, CitedPassage>>(
+      future: CitedPassage.all(),
+      builder: (context, snap) {
+        final p = snap.data?[reference];
+        if (p == null) return const SizedBox.shrink();
+        return Container(
+          margin: const EdgeInsets.only(top: 10),
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(color: const Color(0xFFE9EEFB), borderRadius: BorderRadius.circular(14)),
+          child: Text(p.verses.join(' '),
+              textDirection: TextDirection.rtl, textAlign: TextAlign.right, style: quranStyle(20)),
+        );
+      },
+    );
+  }
+}
+
+/// La même fin chaque soir : l'invocation du coucher.
+class _Coucher extends StatelessWidget {
+  const _Coucher({required this.data});
+
+  final Map<String, dynamic> data;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: _gold.withValues(alpha: 0.6), width: 1.5),
+      ),
+      child: Column(
+        children: [
+          Text(data['titre'] as String, style: bodyStyle(13, weight: FontWeight.w800, color: _gold)),
+          const SizedBox(height: 8),
+          Text(data['translitteration'] as String,
+              textAlign: TextAlign.center, style: titleStyle(22, color: Colors.white)),
+          const SizedBox(height: 6),
+          Text('« ${data['sens']} »',
+              textAlign: TextAlign.center, style: bodyStyle(15, weight: FontWeight.w600, color: _soft)),
+          const SizedBox(height: 6),
+          Text('Source : ${data['source']}', style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
+        ],
+      ),
+    );
+  }
+}
+
+/// « Bonne nuit » : un écran presque noir, puis retour à l'appli.
+class _GoodNight extends StatefulWidget {
+  const _GoodNight({required this.onClose});
+
+  final VoidCallback onClose;
+
+  @override
+  State<_GoodNight> createState() => _GoodNightState();
+}
+
+class _GoodNightState extends State<_GoodNight> {
+  @override
+  void initState() {
+    super.initState();
+    Future.delayed(const Duration(seconds: 12), () {
+      if (mounted) widget.onClose();
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: widget.onClose,
+      child: Scaffold(
+        backgroundColor: const Color(0xFF05070F),
+        body: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              const Icon(Icons.nightlight_round, color: _gold, size: 64),
+              const SizedBox(height: 16),
+              Text('Bonne nuit, ${appState.childName} !', style: titleStyle(26, color: _gold)),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Le décor de la veillée : un ciel étoilé, une lune, une tente et sa lanterne.
+class _NightCamp extends CustomPainter {
+  const _NightCamp();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width, h = size.height;
+    final rnd = Random(3);
+    for (var i = 0; i < 40; i++) {
+      canvas.drawCircle(Offset(rnd.nextDouble() * w, rnd.nextDouble() * h * 0.7), rnd.nextDouble() * 1.6 + 0.6,
+          Paint()..color = Colors.white.withValues(alpha: 0.5 + rnd.nextDouble() * 0.5));
+    }
+    // La lune.
+    canvas.drawCircle(Offset(w * 0.82, h * 0.25), 18, Paint()..color = _gold);
+    canvas.drawCircle(Offset(w * 0.82 + 8, h * 0.25 - 4), 16, Paint()..color = _night);
+    // Le sol et la tente.
+    canvas.drawRect(Rect.fromLTWH(0, h * 0.86, w, h * 0.14), Paint()..color = const Color(0xFF1C2A4D));
+    final cx = w * 0.42, base = h * 0.88;
+    canvas.drawPath(
+        Path()
+          ..moveTo(cx - 70, base)
+          ..lineTo(cx, base - 70)
+          ..lineTo(cx + 70, base)
+          ..close(),
+        Paint()..color = const Color(0xFF3A4C7E));
+    canvas.drawPath(
+        Path()
+          ..moveTo(cx - 14, base)
+          ..lineTo(cx, base - 30)
+          ..lineTo(cx + 14, base)
+          ..close(),
+        Paint()..color = const Color(0xFF0F1730));
+    // La lanterne et sa lumière.
+    final lx = cx + 100, ly = base - 22;
+    canvas.drawCircle(
+        Offset(lx, ly),
+        40,
+        Paint()
+          ..shader = RadialGradient(colors: [_gold.withValues(alpha: 0.45), _gold.withValues(alpha: 0)])
+              .createShader(Rect.fromCircle(center: Offset(lx, ly), radius: 40)));
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(Rect.fromCenter(center: Offset(lx, ly), width: 16, height: 22), const Radius.circular(4)),
+        Paint()..color = _gold);
+    canvas.drawLine(Offset(lx, ly - 11), Offset(lx, base - 50),
+        Paint()
+          ..color = const Color(0xFF8B6B47)
+          ..strokeWidth = 2);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
