@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
@@ -12,7 +13,7 @@ import '../theme.dart';
 import '../widgets/surah_card.dart';
 
 /// La veillée des Explorateurs (« Histoire du soir ») : un rituel court et calme.
-/// Chaque soir, une veillée différente (Coran, petit bilan, invocations), à tour de rôle ;
+/// Chaque soir, une veillée différente (histoire du soir, Coran, petit bilan, invocations), à tour de rôle ;
 /// chaque soir la même fin : l'invocation du coucher, puis « Bonne nuit ». Pas de question, pas de nouvelle étape.
 /// Contenu : assets/veillee.json (brouillon, à valider par le comité).
 class BedtimeScreen extends StatefulWidget {
@@ -97,6 +98,7 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
                     style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
                 const SizedBox(height: 18),
                 switch (current['id']) {
+                  'histoire' => const _Story(),
                   'coran' => _Quran(lessons: v.lessons),
                   'bilan' => _Bilan(questions: v.bilan),
                   _ => _Invocations(items: v.invocations),
@@ -154,6 +156,100 @@ class _Panel extends StatelessWidget {
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(color: _card, borderRadius: BorderRadius.circular(22)),
       child: child,
+    );
+  }
+}
+
+/// L'histoire du soir : une histoire écrite pour la nuit (pas une leçon), lue par la voix du narrateur.
+/// Une différente chaque soir où revient cette veillée. Contenu : assets/histoires_soir.json.
+class _Story extends StatefulWidget {
+  const _Story();
+
+  @override
+  State<_Story> createState() => _StoryState();
+}
+
+class _StoryState extends State<_Story> {
+  late final Future<List<Map<String, dynamic>>> _stories = _load();
+  final _player = AudioPlayer();
+  bool _playing = false;
+
+  static Future<List<Map<String, dynamic>>> _load() async {
+    final raw = jsonDecode(await rootBundle.loadString('assets/histoires_soir.json')) as Map<String, dynamic>;
+    return [for (final h in raw['histoires'] as List) h as Map<String, dynamic>];
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    _player.onPlayerComplete.listen((_) {
+      if (mounted) setState(() => _playing = false);
+    });
+  }
+
+  @override
+  void dispose() {
+    _player.dispose();
+    super.dispose();
+  }
+
+  Future<void> _toggle(String id) async {
+    if (_playing) {
+      await _player.pause();
+      setState(() => _playing = false);
+    } else {
+      setState(() => _playing = true);
+      await _player.play(AssetSource('audio/soir/$id.mp3'));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<List<Map<String, dynamic>>>(
+      future: _stories,
+      builder: (context, snap) {
+        final all = snap.data;
+        if (all == null || all.isEmpty) return const SizedBox(height: 80);
+        // Une histoire par soir, à tour de rôle (le jour de l'année).
+        final now = DateTime.now();
+        final h = all[now.difference(DateTime(now.year)).inDays % all.length];
+        final sources = [for (final s in h['sources'] as List) (s as Map<String, dynamic>)['reference'] as String];
+        return _Panel(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(h['titre'] as String, style: titleStyle(21, color: Colors.white)),
+                const SizedBox(height: 12),
+                SizedBox(
+                  height: 52,
+                  child: FilledButton.icon(
+                    onPressed: () => _toggle(h['id'] as String),
+                    icon: Icon(_playing ? Icons.pause_rounded : Icons.play_arrow_rounded),
+                    label: Text(_playing ? 'Pause' : 'Écouter l\'histoire'),
+                    style: FilledButton.styleFrom(
+                      backgroundColor: const Color(0xFF3A4C7E),
+                      foregroundColor: Colors.white,
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26)),
+                      textStyle: bodyStyle(16, weight: FontWeight.w800, color: Colors.white),
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 14),
+                for (final p in (h['paragraphes'] as List).cast<String>())
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 10),
+                    child: Text(p, style: bodyStyle(16, weight: FontWeight.w500, color: _soft, height: 1.55)),
+                  ),
+                const SizedBox(height: 4),
+                Text('Source : ${sources.join(' ; ')}',
+                    style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

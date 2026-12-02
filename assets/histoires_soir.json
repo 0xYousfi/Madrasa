@@ -1,0 +1,94 @@
+{
+  "note": "Histoires du soir (veillée des Explorateurs). Pas de question ni de mission. Brouillon : à vérifier par l'agent Sources (docs/verification/histoires-du-soir.md) puis à valider par le comité. Paroles rapportées au discours indirect, sauf la parole du hadith d'Abu 'Umayr, citée telle que le rapporte le hadith. La dernière phrase de chaque histoire est du cadre.",
+  "status": "brouillon",
+  "validated_by": null,
+  "histoires": [
+    {
+      "id": "dormants-caverne",
+      "titre": "Les dormants de la caverne",
+      "paragraphes": [
+        "Il y a très longtemps, dans une ville, vivaient quelques jeunes gens. Ils croyaient en Allah, leur Seigneur, et Allah les a guidés encore davantage.",
+        "Autour d'eux, les gens adoraient d'autres que Lui. Alors les jeunes gens sont partis se réfugier dans une caverne, avec leur chien.",
+        "Dans la caverne, ils ont demandé à Allah Sa miséricorde, et de les guider dans tout ce qu'ils faisaient.",
+        "Et Allah les a fait dormir. Longtemps. Très longtemps.",
+        "Quand le soleil se levait, il passait à côté de leur caverne, sur la droite. Quand il se couchait, il s'éloignait d'eux, sur la gauche. Ils dormaient à l'abri, protégés.",
+        "Si tu les avais vus, tu aurais cru qu'ils étaient éveillés. Allah les tournait sur le côté droit, puis sur le côté gauche. Et leur chien était allongé à l'entrée, les pattes étendues.",
+        "Puis Allah les a réveillés. Ils se sont demandé combien de temps ils avaient dormi. Un jour, ou une partie d'un jour, pensaient-ils.",
+        "Ils ont envoyé l'un d'eux en ville, avec une pièce d'argent, acheter une nourriture pure, en restant très discret.",
+        "Ils avaient dormi trois cents ans, et neuf de plus. Et Allah sait mieux que personne combien de temps ils sont restés.",
+        "Allah a protégé ces jeunes gens pendant tout leur sommeil. Ce soir aussi, avant de dormir, on se confie à Lui."
+      ],
+      "sources": [
+        {"type": "coran", "reference": "Sourate al-Kahf (18), versets 9-26", "note": "Les jeunes gens croyants, la caverne, l'invocation (v. 10), le sommeil (v. 11), le soleil (v. 17), retournés à droite et à gauche, le chien (v. 18), le réveil et la pièce d'argent (v. 19), trois cents ans et neuf (v. 25-26). Sens selon as-Sa'di. Le nombre des jeunes gens n'est pas donné (v. 22)."}
+      ]
+    },
+    {
+      "id": "chien-assoiffe",
+      "titre": "L'homme et le chien qui avait soif",
+      "paragraphes": [
+        "Le Prophète ﷺ a raconté l'histoire d'un homme qui marchait sur un chemin. Il avait très, très soif.",
+        "Il a trouvé un puits. Il est descendu dedans, il a bu, puis il est remonté.",
+        "En haut, il a vu un chien. Le chien haletait, et il mangeait la terre humide, tellement il avait soif.",
+        "L'homme s'est dit : ce chien a aussi soif que j'avais soif.",
+        "Alors il est redescendu dans le puits. Il a rempli sa chaussure de cuir avec de l'eau, il l'a tenue avec sa bouche, et il est remonté.",
+        "Puis il a donné à boire au chien.",
+        "Allah a remercié cet homme pour son geste, et Il lui a pardonné.",
+        "Les compagnons ont demandé s'il y avait une récompense pour ce qu'on fait aux animaux. Le Prophète ﷺ a répondu que pour chaque être vivant, il y a une récompense.",
+        "Un peu d'eau pour un chien qui avait soif, et Allah a pardonné. Ce soir, pense à un petit geste doux que tu pourrais faire demain."
+      ],
+      "sources": [
+        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra", "note": "L'homme assoiffé, le puits, le chien qui halète et mange la terre humide, la chaussure de cuir tenue avec la bouche ; Allah le remercie et lui pardonne ; « pour chaque être vivant, une récompense ». Numéros à vérifier par le comité."}
+      ]
+    },
+    {
+      "id": "abu-umayr",
+      "titre": "Abou 'Oumayr et son petit oiseau",
+      "paragraphes": [
+        "Anas était un jeune garçon qui servait le Prophète ﷺ. Il a raconté que le Prophète ﷺ était le meilleur des gens par son caractère.",
+        "Anas avait un petit frère, tout petit. On l'appelait Abou 'Oumayr.",
+        "Abou 'Oumayr avait un petit oiseau. Il jouait avec lui.",
+        "Quand le Prophète ﷺ venait chez eux, il disait au petit garçon : « Ô Abou 'Oumayr, qu'a fait le petit oiseau ? »",
+        "Le Messager d'Allah ﷺ prenait le temps de parler à un tout petit enfant, de son petit oiseau.",
+        "Ce qui comptait pour un enfant comptait aussi pour lui. Ce soir, raconte à papa ou maman ce qui compte pour toi."
+      ],
+      "sources": [
+        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik", "note": "Le Prophète ﷺ, le meilleur des gens par le caractère ; le petit frère d'Anas, Abu 'Umayr ; « Ô Abu 'Umayr, qu'a fait le nughayr ? », un petit oiseau avec lequel il jouait. Numéros à vérifier par le comité."}
+      ]
+    },
+    {
+      "id": "petit-fils-priere",
+      "titre": "Le petit-fils sur le dos du Prophète ﷺ",
+      "paragraphes": [
+        "Un jour, le Prophète ﷺ est arrivé pour diriger la prière, en portant l'un de ses petits-fils, al-Hasan ou al-Husayn.",
+        "Il l'a posé près de lui, et la prière a commencé.",
+        "Pendant la prière, le Prophète ﷺ s'est prosterné. Et cette fois, la prosternation a duré longtemps. Très longtemps.",
+        "Un des compagnons, Shaddad, a levé un peu la tête pour voir. Le petit garçon était monté sur le dos du Prophète ﷺ, pendant qu'il était prosterné ! Alors Shaddad est retourné à sa prosternation.",
+        "Après la prière, les gens ont dit au Prophète ﷺ que sa prosternation avait été si longue qu'ils avaient cru qu'il s'était passé quelque chose, ou qu'il recevait une révélation.",
+        "Le Prophète ﷺ a répondu que rien de tout cela n'était arrivé : son petit-fils était monté sur son dos, et il n'avait pas voulu le presser, jusqu'à ce qu'il ait fini.",
+        "Même pendant la prière, le Prophète ﷺ a été doux avec un petit enfant. Ce soir, raconte un moment où quelqu'un a été doux avec toi."
+      ],
+      "sources": [
+        {"type": "hadith", "reference": "Sunan an-Nasa'i et Musnad Ahmad, hadith de Shaddad ibn al-Had", "note": "Le Prophète ﷺ porte al-Hasan ou al-Husayn, le pose, prolonge une prosternation ; l'enfant sur son dos ; « je n'ai pas voulu le presser ». Jugement du hadith (sahih selon al-Albani) et numéros à confirmer par le comité."}
+      ]
+    },
+    {
+      "id": "pluie-vendredi",
+      "titre": "La pluie du vendredi",
+      "paragraphes": [
+        "C'était un vendredi, à Médine. Les gens avaient besoin de pluie : les bêtes mouraient, et les chemins étaient coupés.",
+        "Pendant que le Prophète ﷺ faisait le sermon, un homme est entré dans la mosquée. Il lui a demandé de prier Allah pour qu'Il donne la pluie.",
+        "Le Prophète ﷺ a levé les mains, et il a demandé à Allah la pluie, trois fois.",
+        "Anas a raconté que, dans le ciel, il n'y avait pas un seul nuage.",
+        "Puis, derrière la montagne, un nuage est apparu, rond comme un bouclier. Il est monté jusqu'au milieu du ciel, il s'est étendu, et la pluie est tombée.",
+        "Pendant six jours, on n'a plus vu le soleil !",
+        "Le vendredi suivant, un homme est entré. Les bêtes mouraient, les chemins étaient coupés : il a demandé au Prophète ﷺ de prier Allah pour que la pluie s'arrête.",
+        "Le Prophète ﷺ a levé les mains, et il a demandé à Allah que la pluie tombe autour d'eux et non sur eux : sur les collines, dans les vallées, là où poussent les arbres.",
+        "Et la pluie s'est arrêtée. Les gens sont sortis marcher au soleil.",
+        "Allah entend quand on Lui demande. Ce soir, demande-Lui quelque chose, et remercie-Le pour la pluie, pour le soleil, et pour tout le reste."
+      ],
+      "sources": [
+        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik", "note": "Le vendredi, l'homme qui entre pendant le sermon, les mains levées, le nuage comme un bouclier derrière le mont Sal', six jours sans soleil, le vendredi suivant, « autour de nous et non sur nous ». Numéros à vérifier par le comité."}
+      ]
+    }
+  ]
+}

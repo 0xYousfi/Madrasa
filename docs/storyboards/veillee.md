@@ -8,11 +8,12 @@
 
 | Veillée | Ce qu'on y fait | Contenu |
 | --- | --- | --- |
+| L'histoire du soir | Une histoire écrite pour la nuit, lue par la voix, une différente à chaque fois | `assets/histoires_soir.json` (5 histoires, brouillon) |
 | Le Coran du soir | Une sourate déjà apprise, verset par verset, récitée par al-Hudhaify | Sourates de l'appli |
 | Le petit bilan | Trois questions à vivre avec le parent, l'écran posé | Cadre (sans source) |
 | Les invocations du coucher | Les trois dernières sourates dans les mains ; Ayat al-Kursi | À vérifier (voir `docs/verification/veillee.md`) |
 
-« Les étoiles » a été retirée par le porteur du projet (3 décembre 2026), ainsi que « L'histoire racontée », qui rejouait une leçon déjà apprise. Elle reviendra sous la forme de vraies histoires du soir, écrites pour la nuit (`docs/histoires-du-soir/propositions.md`).
+« Les étoiles » a été retirée par le porteur du projet (3 décembre 2026), ainsi que « L'histoire racontée », qui rejouait une leçon déjà apprise ; elle est remplacée par « L'histoire du soir » (`docs/histoires-du-soir/propositions.md`).
 
 ## La fin, chaque soir
 

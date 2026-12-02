@@ -1,8 +1,13 @@
 {
-  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé). « L'histoire racontée » est retirée (3 décembre 2026) : elle reviendra avec de vraies histoires du soir, écrites pour la nuit (docs/histoires-du-soir/propositions.md).",
+  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé). « L'histoire du soir » raconte une des histoires écrites pour la nuit (assets/histoires_soir.json), à tour de rôle ; ce n'est jamais une leçon rejouée.",
   "status": "brouillon",
   "validated_by": null,
   "veillees": [
+    {
+      "id": "histoire",
+      "titre": "L'histoire du soir",
+      "intro": "Ce soir, installe-toi bien et écoute une histoire. Juste écouter, rien à répondre."
+    },
     {
       "id": "coran",
       "titre": "Le Coran du soir",
