@@ -1,12 +1,23 @@
 {
-  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé).",
+  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé). « L'histoire racontée » est retirée (3 décembre 2026) : elle reviendra avec de vraies histoires du soir, écrites pour la nuit (docs/histoires-du-soir/propositions.md).",
   "status": "brouillon",
   "validated_by": null,
   "veillees": [
-    {"id": "histoire", "titre": "L'histoire racontée", "intro": "Ce soir, on se raconte une histoire que tu connais déjà. Installe-toi bien."},
-    {"id": "coran", "titre": "Le Coran du soir", "intro": "Ce soir, on écoute une sourate, tout doucement, verset par verset."},
-    {"id": "bilan", "titre": "Le petit bilan", "intro": "Ce soir, on parle avec papa ou maman. Pose l'écran, et réponds à voix haute."},
-    {"id": "invocations", "titre": "Les invocations du coucher", "intro": "Ce soir, on apprend ce que le Prophète ﷺ faisait avant de dormir."}
+    {
+      "id": "coran",
+      "titre": "Le Coran du soir",
+      "intro": "Ce soir, on écoute une sourate, tout doucement, verset par verset."
+    },
+    {
+      "id": "bilan",
+      "titre": "Le petit bilan",
+      "intro": "Ce soir, on parle avec papa ou maman. Pose l'écran, et réponds à voix haute."
+    },
+    {
+      "id": "invocations",
+      "titre": "Les invocations du coucher",
+      "intro": "Ce soir, on apprend ce que le Prophète ﷺ faisait avant de dormir."
+    }
   ],
   "bilan": [
     "Pour quoi veux-tu dire « al-hamdu lillah » ce soir ?",
@@ -18,7 +29,11 @@
       "id": "trois-sourates",
       "titre": "Les trois dernières sourates dans les mains",
       "geste": "Joins tes mains, souffle doucement dedans, récite al-Ikhlas, al-Falaq et an-Nas, puis passe tes mains sur ton corps. Trois fois.",
-      "sourates": [112, 113, 114],
+      "sourates": [
+        112,
+        113,
+        114
+      ],
       "source": "Sahih al-Bukhari, hadith de 'Aïcha",
       "note": "Numéro du hadith à vérifier par le comité."
     },

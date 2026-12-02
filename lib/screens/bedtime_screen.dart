@@ -9,12 +9,10 @@ import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/quran.dart';
 import '../theme.dart';
-import '../widgets/lesson_video.dart';
-import '../widgets/narrator.dart';
 import '../widgets/surah_card.dart';
 
 /// La veillée des Explorateurs (« Histoire du soir ») : un rituel court et calme.
-/// Chaque soir, une veillée différente (histoire, Coran, petit bilan, invocations), à tour de rôle ;
+/// Chaque soir, une veillée différente (Coran, petit bilan, invocations), à tour de rôle ;
 /// chaque soir la même fin : l'invocation du coucher, puis « Bonne nuit ». Pas de question, pas de nouvelle étape.
 /// Contenu : assets/veillee.json (brouillon, à valider par le comité).
 class BedtimeScreen extends StatefulWidget {
@@ -99,7 +97,6 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
                     style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
                 const SizedBox(height: 18),
                 switch (current['id']) {
-                  'histoire' => _Story(lessons: v.lessons),
                   'coran' => _Quran(lessons: v.lessons),
                   'bilan' => _Bilan(questions: v.bilan),
                   _ => _Invocations(items: v.invocations),
@@ -157,45 +154,6 @@ class _Panel extends StatelessWidget {
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(color: _card, borderRadius: BorderRadius.circular(22)),
       child: child,
-    );
-  }
-}
-
-/// L'histoire racontée : une leçon déjà apprise, à tour de rôle, sans question.
-class _Story extends StatelessWidget {
-  const _Story({required this.lessons});
-
-  final List<Lesson> lessons;
-
-  @override
-  Widget build(BuildContext context) {
-    final done = [for (final l in lessons) if (progressStore.done.contains(l.id)) l];
-    if (done.isEmpty) {
-      return Text('Termine ta première leçon : son histoire t\'attendra ici ce soir.',
-          textAlign: TextAlign.center, style: bodyStyle(16, color: _soft));
-    }
-    final l = done[DateTime.now().day % done.length];
-    return _Panel(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          if (l.video != null) LessonVideo(key: ValueKey(l.id), id: l.video!),
-          Padding(
-            padding: const EdgeInsets.all(16),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(l.title, style: titleStyle(20, color: Colors.white)),
-                const SizedBox(height: 8),
-                Text(l.story.replaceAll('**', ''),
-                    style: bodyStyle(15, weight: FontWeight.w500, color: _soft, height: 1.5)),
-                const SizedBox(height: 12),
-                ListenButton(key: ValueKey('ecouter-${l.id}'), text: l.story),
-              ],
-            ),
-          ),
-        ],
-      ),
     );
   }
 }

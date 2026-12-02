@@ -8,12 +8,11 @@
 
 | Veillée | Ce qu'on y fait | Contenu |
 | --- | --- | --- |
-| L'histoire racontée | Une histoire déjà apprise, sa vidéo et son texte, sans question | Leçons terminées (déjà sourcées) |
 | Le Coran du soir | Une sourate déjà apprise, verset par verset, récitée par al-Hudhaify | Sourates de l'appli |
 | Le petit bilan | Trois questions à vivre avec le parent, l'écran posé | Cadre (sans source) |
 | Les invocations du coucher | Les trois dernières sourates dans les mains ; Ayat al-Kursi | À vérifier (voir `docs/verification/veillee.md`) |
 
-« Les étoiles » a été retirée par le porteur du projet (3 décembre 2026).
+« Les étoiles » a été retirée par le porteur du projet (3 décembre 2026), ainsi que « L'histoire racontée », qui rejouait une leçon déjà apprise. Elle reviendra sous la forme de vraies histoires du soir, écrites pour la nuit (`docs/histoires-du-soir/propositions.md`).
 
 ## La fin, chaque soir
 
