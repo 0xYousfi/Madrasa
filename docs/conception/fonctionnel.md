@@ -1,0 +1,113 @@
+# Conception fonctionnelle : la structure de l'appli
+
+*Agent Designer fonctionnel. Version 1, 2 décembre 2026. À valider par le porteur du projet avant l'étape technique.*
+
+## 1. Ce que fait le marché
+
+| Appli | Ce qu'elle fait bien | Ce qu'on en retient |
+| --- | --- | --- |
+| Khan Academy Kids | Le parent donne son e-mail, puis crée un profil par enfant ; l'enfant choisit son animal guide. Un suivi parent volontairement léger. Gratuit, sans pub. | Le modèle à suivre : **un compte parent, des profils enfants**. |
+| Thurayya (Coran pour enfants) | Plusieurs profils sous un même compte, suivi des progrès pour les parents. | Les profils multiples sont devenus la norme. |
+| Rawa | Chaque bonne action fait fleurir un jardin virtuel ; deux espaces séparés, parent et enfant. | Très proche de notre arbre : l'idée plaît. |
+| NoorQuest | L'enfant gagne des étoiles et débloque des morceaux de mosquée. | Construire quelque chose qui grandit motive plus qu'un score. |
+| Deenee, NOOR, DeenBloom | Trophées, récompenses, points d'expérience, niveaux. | Courant, mais à doser : récompenser l'effort, pas la vitesse. |
+| Hakma | Un classement entre enfants. | **À éviter** chez les 3-10 ans (voir § 5). |
+| Kahf Kids | Contenus islamiques avec contrôle parental. | La porte parentale est attendue par les parents. |
+
+**Ce que dit la recherche sur la motivation :** les effets des badges, points et classements sur la motivation intérieure sont **contrastés**. Les deux écueils relevés sont un enfant qui ne se sent pas capable, et un enfant qui ne se sent pas libre de ses choix. Laisser l'enfant choisir parmi plusieurs badges peut nourrir ce besoin d'autonomie.
+
+**Ce que dit la loi (France) :** sous 15 ans, le consentement au traitement des données se donne **ensemble, par l'enfant et par un parent** (CNIL, recommandation 4). La CNIL demande aussi des précautions particulières, notamment d'éviter le profilage des mineurs.
+
+## 2. Les principes retenus
+
+1. **Le parent possède le compte, l'enfant a un profil.** L'enfant ne tape jamais d'e-mail ni de mot de passe : il touche son avatar.
+2. **Une porte parentale** devant tout ce qui est réglage, donnée ou lien vers l'extérieur.
+3. **Le moins de données possible** : prénom ou surnom, tranche d'âge, avatar dessiné. Pas de photo, pas de date de naissance.
+4. **La motivation par ce qui grandit** (l'arbre) et par la collection (les trésors), **jamais par la peur de perdre** : pas de série perdue, pas d'arbre qui fane.
+5. **Pas de classement public.** Le défi se fait contre soi-même, ou ensemble en famille.
+6. **Trois touchers au plus** de l'ouverture à une leçon.
+
+## 3. Les parcours
+
+**Premier lancement (une seule fois, avec le parent)**
+1. Écran d'accueil : l'arbre, le nom de l'appli, « Commencer ».
+2. Porte parentale, puis « Créons l'espace de votre famille » : le parent choisit un **code parent** à 4 chiffres.
+3. Ajouter un enfant : prénom ou surnom, tranche d'âge (3-5, 6-7, 8-10), avatar parmi des dessins.
+4. Ajouter un autre enfant, ou « C'est parti ».
+
+**Chaque jour (l'enfant seul)**
+1. « Qui joue aujourd'hui ? » : les avatars des enfants. Un toucher.
+2. La carte de son niveau (comme aujourd'hui), avec **son** arbre en haut.
+3. Il touche l'étape suivante : la leçon.
+
+**Fin de leçon**
+1. Bonne réponse : une feuille s'envole vers l'arbre.
+2. La mission du jour s'affiche, « Je l'ai faite ! » quand c'est fait.
+3. Parfois, un trésor gagné (voir § 4) : une petite animation, puis retour à la carte.
+
+**Espace parent (derrière la porte parentale)**
+- Pour chaque enfant : où il en est, ses dernières leçons, les missions à valider.
+- Gérer les profils : ajouter, renommer, supprimer (avec toutes ses données).
+- Réglages : son, durée de jeu par jour, verrouiller le contenu de niveaux plus avancés.
+
+## 4. Les écrans
+
+| Écran | But | Ce qu'on y voit | Ce qu'on peut y faire |
+| --- | --- | --- | --- |
+| **Accueil** | Ouvrir l'appli | L'arbre, le nom, un bouton | Commencer |
+| **Qui joue ?** | Choisir son profil | Les avatars et les prénoms, chacun avec son petit arbre | Toucher son avatar ; « Parents » (porte parentale) |
+| **Création d'un profil** | Ajouter un enfant | Champ prénom, trois tranches d'âge, une grille d'avatars | Valider |
+| **Carte du niveau** (existe) | Avancer | Le chemin, les étapes, l'arbre de l'enfant | Ouvrir une étape |
+| **Leçon** (existe) | Apprendre | Vidéo, histoire, question, mission | Répondre, regarder, « Je l'ai faite » |
+| **Mon arbre** | Voir ses progrès | L'arbre en grand ; une branche par univers ; feuilles, fleurs, fruits | Toucher une branche : ce qu'on a appris dans cet univers |
+| **Mes trésors** | Collectionner | Les badges gagnés, et des silhouettes pour ceux à venir | Toucher un trésor : comment on l'a gagné |
+| **Porte parentale** | Protéger | Une question d'adulte (« Tape le résultat de 7 × 8 »), puis le code parent | — |
+| **Espace parent** (existe, à enrichir) | Suivre et régler | Un onglet par enfant | Valider des missions, gérer les profils, réglages |
+
+## 5. La motivation
+
+**L'arbre de l'enfant (un par profil)**
+- Chaque leçon terminée ajoute **une feuille** sur la branche de son univers (Croire, Coran, Sira, Bon caractère, Pratique, Arabe…).
+- Chaque **mission validée par le parent** fait éclore **une fleur** : on récompense ce qui se fait dans la vraie vie.
+- Un niveau terminé fait apparaître **les fruits**, et l'arbre grandit d'une taille (graine, pousse, arbuste, arbre…), comme les niveaux du chemin.
+- L'arbre ne perd jamais rien.
+
+**Les trésors (badges), pour plus tard**
+- Ils récompensent un **cap** : première leçon, première mission, un univers terminé, une sourate écoutée en entier, cinq missions validées, toutes les lettres de la barque…
+- Jamais la vitesse, jamais un nombre de jours d'affilée.
+- Beaucoup de silhouettes visibles : l'enfant voit ce qu'il peut encore découvrir et choisit son prochain objectif.
+- **Point pour le comité :** les noms et l'esprit des trésors (on apprend pour Allah, pas pour un badge). Proposition : chaque trésor rappelle une parole ou une valeur (« La graine de la sincérité »), sans promesse de récompense divine.
+
+**Le défi**
+- **Recommandé :** défi contre soi-même (« Ton arbre a 3 feuilles de plus que la semaine dernière ») et **défi en famille** (frères et sœurs remplissent ensemble un « jardin de la famille »).
+- **Plus tard, si besoin :** un mode classe, où un enseignant voit sa classe, sans classement affiché aux enfants.
+- **Exclu :** classement entre enfants inconnus, comparaison publique.
+
+## 6. Le confort d'utilisation
+
+- Chaque consigne est aussi **dite à voix haute** (les 3-5 ans ne lisent pas).
+- Boutons d'au moins 64 points, couleurs contrastées, rien d'important ne dépend de la couleur seule.
+- Une seule action principale par écran.
+- Vidéo : un bouton pause toujours visible, et une pause en touchant l'image (corrigé le 2 décembre).
+- Pas de lecture automatique de la suite, pas de pub, aucun achat accessible sans la porte parentale.
+
+## 7. Les décisions à prendre
+
+| Décision | Options | Recommandation |
+| --- | --- | --- |
+| **A. Le compte pour le prototype** | 1. Profils sur l'appareil seulement (pas d'inscription, rien ne quitte le téléphone). 2. Compte parent en ligne dès maintenant (e-mail, synchronisation entre appareils). | **1** pour le prototype : rapide, aucune donnée en ligne, rien à déclarer. Le compte en ligne vient à l'étape suivante, en reprenant les profils existants. |
+| **B. Le défi** | Contre soi-même et en famille / classement entre enfants | **Contre soi-même et en famille.** |
+| **C. Les trésors** | Dans le prototype / après | **Après** l'arbre par profil, une fois les noms validés par le comité. |
+| **D. Les tranches d'âge** | Un seul parcours pour tous / un parcours adapté par tranche | Un seul parcours au début, avec la tranche d'âge enregistrée pour plus tard. |
+
+## 8. La suite
+
+1. Le porteur du projet tranche les décisions A à D.
+2. Maquettes des écrans nouveaux : Qui joue ?, Création d'un profil, Porte parentale, Mon arbre.
+3. L'agent Architecte technique écrit `docs/conception/technique.md` et découpe la construction en petites étapes.
+
+## Sources
+
+- Applis : fiches App Store et Google Play de Deenee, Hakma, Rawa, Thurayya, NOOR, DeenBloom, NoorQuest ; comparatif Kahf Kids 2026 ; Common Sense Media sur Khan Academy Kids.
+- Motivation : méta-analyse sur la gamification et la motivation intrinsèque (Educational Technology Research and Development, 2023) ; Hadi Mogavi et al., *When Gamification Spoils Your Learning* (2022).
+- Loi : CNIL, recommandations 4 et 8 sur les droits numériques des mineurs.

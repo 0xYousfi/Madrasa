@@ -12,6 +12,8 @@ Uri videoUri(String file) => kIsWeb
 
 /// La vidéo d'une leçon. Rien ne se charge avant que l'enfant touche ▶ :
 /// on affiche d'abord une image légère, et la vidéo n'est téléchargée qu'à ce moment-là.
+/// Pause : un bouton ⏸ toujours visible pendant la lecture, ou un toucher n'importe où sur l'image
+/// (une couche transparente posée au-dessus, car sur le web la vidéo ne reçoit pas les touchers).
 class LessonVideo extends StatefulWidget {
   const LessonVideo({super.key, required this.id});
 
@@ -87,12 +89,42 @@ class _LessonVideoState extends State<LessonVideo> {
         fit: StackFit.expand,
         children: [
           if (ready)
-            GestureDetector(onTap: _toggle, child: VideoPlayer(c!))
+            VideoPlayer(c!)
           else
             Image.network(
               videoUri('${widget.id}.jpg').toString(),
               fit: BoxFit.cover,
               errorBuilder: (_, __, ___) => Container(color: AppColors.tealBg),
+            ),
+          if (ready)
+            Positioned.fill(
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: _toggle,
+                child: const SizedBox.expand(),
+              ),
+            ),
+          if (ready && c!.value.isPlaying)
+            Positioned(
+              left: 10,
+              bottom: 14,
+              child: Semantics(
+                button: true,
+                label: 'Mettre la vidéo en pause',
+                child: GestureDetector(
+                  onTap: _toggle,
+                  child: Container(
+                    width: 52,
+                    height: 52,
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.85),
+                      shape: BoxShape.circle,
+                      boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 8)],
+                    ),
+                    child: const Icon(Icons.pause_rounded, size: 34, color: AppColors.green),
+                  ),
+                ),
+              ),
             ),
           if (!ready || !c!.value.isPlaying)
             Center(
