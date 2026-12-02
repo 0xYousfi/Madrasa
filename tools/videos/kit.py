@@ -358,3 +358,42 @@ def encode(scene, path, crf=24):
         os.replace(tmp, path)
     else:
         raise RuntimeError('ffmpeg a échoué pour ' + scene.name)
+
+
+# ---------- Arabe (lettres liées, de droite à gauche) ----------
+
+import uharfbuzz as hb
+
+_HB = {}
+
+
+def _hb_font(path):
+    if path not in _HB:
+        face = hb.Face(hb.Blob.from_file_path(path))
+        _HB[path] = (hb.Font(face), face.upem, skia.Typeface.MakeFromFile(path))
+    return _HB[path]
+
+
+def arabic_blob(text, size, path=F + 'amiri_quran.ttf'):
+    """Façonne un texte arabe (HarfBuzz) et renvoie (blob skia, largeur)."""
+    font, upem, tf = _hb_font(path)
+    buf = hb.Buffer()
+    buf.add_str(text)
+    buf.guess_segment_properties()
+    hb.shape(font, buf, {})
+    k = size / upem
+    glyphs, pts, x = [], [], 0.0
+    for info, pos in zip(buf.glyph_infos, buf.glyph_positions):
+        glyphs.append(info.codepoint)
+        pts.append(skia.Point(x + pos.x_offset * k, -pos.y_offset * k))
+        x += pos.x_advance * k
+    builder = skia.TextBlobBuilder()
+    builder.allocRunPos(skia.Font(tf, size), glyphs, pts)
+    return builder.make(), x
+
+
+def draw_arabic(c, text, cx, y, size, color=INK, a=255, path=F + 'amiri_quran.ttf'):
+    """Dessine un texte arabe centré sur cx ; renvoie sa largeur."""
+    blob, w = arabic_blob(text, size, path)
+    c.drawTextBlob(blob, cx - w / 2, y, paint(color, a))
+    return w
