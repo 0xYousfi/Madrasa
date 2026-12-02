@@ -11,14 +11,20 @@ import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
 import 'models/profiles.dart';
 import 'models/progress.dart';
+import 'models/screen_time.dart';
+import 'widgets/screen_time_pause.dart';
 import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await profileStore.load();
   await progressStore.load(profileId: profileStore.active?.id);
+  await screenTime.load();
+  screenTime.start();
   runApp(const ExplorateursApp());
 }
+
+final _navigatorKey = GlobalKey<NavigatorState>();
 
 class ExplorateursApp extends StatelessWidget {
   const ExplorateursApp({super.key});
@@ -26,6 +32,7 @@ class ExplorateursApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      navigatorKey: _navigatorKey,
       title: 'Les Explorateurs',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
@@ -56,7 +63,17 @@ class ExplorateursApp extends StatelessWidget {
           child: Center(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 520),
-              child: child,
+              // La pause du temps d'écran se pose au-dessus de tous les écrans.
+              child: ListenableBuilder(
+                listenable: screenTime,
+                builder: (context, _) => Stack(
+                  children: [
+                    if (child != null) child,
+                    if (screenTime.limitReached)
+                      Positioned.fill(child: ScreenTimePause(navigatorKey: _navigatorKey)),
+                  ],
+                ),
+              ),
             ),
           ),
         );

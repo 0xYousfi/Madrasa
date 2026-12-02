@@ -6,6 +6,7 @@ import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
+import '../models/screen_time.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
@@ -29,6 +30,9 @@ class _ParentsScreenState extends State<ParentsScreen> {
   @override
   void initState() {
     super.initState();
+    // Le temps passé dans l'espace parents ne compte pas pour l'enfant
+    // (après l'image : on ne prévient pas les écouteurs pendant la construction).
+    WidgetsBinding.instance.addPostFrameCallback((_) => screenTime.pause());
     final p = profileStore.active ?? (profileStore.profiles.isEmpty ? null : profileStore.profiles.first);
     if (p != null) _load(p.id);
   }
@@ -36,6 +40,7 @@ class _ParentsScreenState extends State<ParentsScreen> {
   @override
   void dispose() {
     _other?.dispose();
+    WidgetsBinding.instance.addPostFrameCallback((_) => screenTime.resume());
     super.dispose();
   }
 
@@ -101,6 +106,7 @@ class _ParentsScreenState extends State<ParentsScreen> {
     if (ok != true) return;
     final wasPlaying = p.id == progressStore.profileId;
     profileStore.remove(p.id);
+    screenTime.forget(p.id);
     if (wasPlaying) await progressStore.useProfile(null);
     final next = profileStore.profiles;
     if (next.isEmpty) {
@@ -116,7 +122,7 @@ class _ParentsScreenState extends State<ParentsScreen> {
       backgroundColor: const Color(0xFFF6F7F9),
       body: SafeArea(
         child: ListenableBuilder(
-          listenable: Listenable.merge([profileStore, _store]),
+          listenable: Listenable.merge([profileStore, _store, screenTime]),
           builder: (context, _) {
             final profiles = profileStore.profiles;
             final viewed = _viewedId == null ? null : profileStore.byId(_viewedId!);
@@ -177,6 +183,8 @@ class _ParentsScreenState extends State<ParentsScreen> {
                   const SizedBox(height: 12),
                   _LastStepCard(border: _border, store: _store),
                   const SizedBox(height: 12),
+                  _ScreenTimeCard(profile: viewed, border: _border),
+                  const SizedBox(height: 12),
                   SoftCard(
                     borderColor: _border,
                     child: Column(
@@ -216,6 +224,50 @@ class _ParentsScreenState extends State<ParentsScreen> {
             );
           },
         ),
+      ),
+    );
+  }
+}
+
+/// Le temps d'écran par jour de cet enfant : une limite au choix, et le temps joué aujourd'hui.
+class _ScreenTimeCard extends StatelessWidget {
+  const _ScreenTimeCard({required this.profile, required this.border});
+
+  final ChildProfile profile;
+  final Color border;
+
+  @override
+  Widget build(BuildContext context) {
+    final limit = screenTime.limitOf(profile.id);
+    final used = screenTime.usedMinutesOf(profile.id);
+    return SoftCard(
+      borderColor: border,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('Temps d\'écran par jour', style: titleStyle(18)),
+          const SizedBox(height: 4),
+          Text(
+            'Aujourd\'hui : $used min${limit > 0 ? ' sur $limit' : ''}. Une pause douce s\'affiche à la fin ; vous pouvez ajouter 15 minutes.',
+            style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
+          ),
+          const SizedBox(height: 10),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final m in ScreenTimeStore.choices)
+                ChoiceChip(
+                  label: Text(m == 0 ? 'Sans limite' : '$m min'),
+                  selected: m == limit,
+                  onSelected: (_) => screenTime.setLimit(profile.id, m),
+                ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Text('Conseil de la charte : 10 à 15 minutes par séance pour les 6-7 ans.',
+              style: bodyStyle(12, weight: FontWeight.w500, color: AppColors.muted)),
+        ],
       ),
     );
   }

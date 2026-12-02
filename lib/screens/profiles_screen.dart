@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../models/journey.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
+import '../models/screen_time.dart';
 import '../models/tree_stats.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
@@ -17,6 +18,7 @@ class ProfilesScreen extends StatelessWidget {
   Future<void> _play(BuildContext context, ChildProfile p) async {
     profileStore.select(p.id);
     await progressStore.useProfile(p.id);
+    screenTime.useProfile(p.id);
     appState.childName = p.name;
     if (context.mounted) Navigator.of(context).pushReplacementNamed('/carte');
   }
@@ -33,7 +35,8 @@ class ProfilesScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return _EndSession(
+      child: Scaffold(
       body: SafeArea(
         child: FutureBuilder<List<Level>>(
           future: JourneyRepository.levels(),
@@ -122,6 +125,7 @@ class ProfilesScreen extends StatelessWidget {
           },
         ),
       ),
+    ),
     );
   }
 }
@@ -259,4 +263,25 @@ class _Welcome extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Sur « Qui joue ? », personne ne joue : le temps d'écran ne compte pas.
+class _EndSession extends StatefulWidget {
+  const _EndSession({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_EndSession> createState() => _EndSessionState();
+}
+
+class _EndSessionState extends State<_EndSession> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => screenTime.useProfile(null));
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
