@@ -332,11 +332,9 @@ class _BottomNav extends StatelessWidget {
     );
   }
 
-  /// Relit la dernière leçon terminée, ou la première du chemin.
+  /// L'histoire du soir : une histoire déjà apprise, au calme, sans question.
   void _openBedtimeStory(BuildContext context) {
-    final last = progressStore.last;
-    final id = last != null && !last.contains(':') ? last : 'arabe-01-lettre-alif';
-    Navigator.of(context).pushNamed('/lecon', arguments: id);
+    Navigator.of(context).pushNamed('/soir');
   }
 }
 

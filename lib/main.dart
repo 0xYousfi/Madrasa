@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'screens/ablutions_game_screen.dart';
 import 'screens/add_profile_screen.dart';
+import 'screens/bedtime_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
 import 'screens/parents_screen.dart';
@@ -41,6 +42,7 @@ class ExplorateursApp extends StatelessWidget {
         '/': (_) => const ProfilesScreen(),
         '/carte': (_) => const HomeScreen(),
         '/arbre': (_) => const TreeScreen(),
+        '/soir': (_) => const BedtimeScreen(),
         '/profil/nouveau': (_) => const AddProfileScreen(),
         '/lecon': (context) => LessonScreen(
               lessonId: ModalRoute.of(context)?.settings.arguments as String? ??

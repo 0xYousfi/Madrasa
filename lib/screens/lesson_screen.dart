@@ -9,6 +9,7 @@ import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
 import '../widgets/lesson_video.dart';
 import '../widgets/narrator.dart';
+import '../widgets/parents_panel.dart';
 import '../widgets/surah_card.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
@@ -137,6 +138,8 @@ class _LessonViewState extends State<_LessonView> {
                 }
               : null,
         ),
+        const SizedBox(height: 18),
+        ParentsPanel(lesson: lesson),
       ],
     );
   }
