@@ -1,0 +1,33 @@
+name: Construire l'appli iPhone (vérification)
+
+# Vérifie à chaque envoi que l'appli se construit pour iPhone et iPad.
+# La construction n'est pas signée : pour l'installer sur un iPhone, il faut encore
+# soit Xcode sur un Mac (compte Apple gratuit), soit le programme développeur Apple (TestFlight).
+on:
+  push:
+    branches: ['**']
+    paths-ignore: ['docs/**', 'agents/**', 'tools/**', '**.md']
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Compléter le projet
+        run: flutter create --project-name explorateurs --org org.explorateurs --platforms=ios .
+
+      - name: Nom affiché sur l'iPhone
+        run: /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Explorateurs" ios/Runner/Info.plist
+
+      - name: Installer les dépendances
+        run: flutter pub get
+
+      - name: Construire pour iPhone (sans signature)
+        run: flutter build ios --release --no-codesign
