@@ -45,12 +45,12 @@
         { "title": "Nouh et l'arche", "universe": "coran", "lesson": "coran-nouh-arche" },
         { "title": "Al-Falaq", "universe": "coran", "lesson": "coran-al-falaq" },
         { "title": "Respecter ses parents", "universe": "bon_caractere", "lesson": "bon-caractere-respecter-parents" },
-        { "title": "Le jeune berger", "universe": "sira" },
-        { "title": "Les 5 piliers de l'islam", "universe": "pratique" },
-        { "title": "Les lettres د ذ", "universe": "arabe" },
-        { "title": "Ibrahim et son père", "universe": "coran" },
+        { "title": "Le jeune berger", "universe": "sira", "lesson": "sira-jeune-berger" },
+        { "title": "Les 5 piliers de l'islam", "universe": "pratique", "lesson": "pratique-cinq-piliers" },
+        { "title": "Les lettres د ذ", "universe": "arabe", "lesson": "arabe-lettres-dal-dhal" },
+        { "title": "Ibrahim et son père", "universe": "coran", "lesson": "coran-ibrahim-pere" },
         { "title": "Al-Amin, le digne de confiance", "universe": "sira", "lesson": "sira-04-al-amin" },
-        { "title": "L'eau qui donne la vie", "universe": "creation" }
+        { "title": "L'eau qui donne la vie", "universe": "creation", "lesson": "creation-eau-vie" }
       ]
     },
     {

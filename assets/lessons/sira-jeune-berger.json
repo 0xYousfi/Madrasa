@@ -1,0 +1,53 @@
+{
+  "id": "sira-jeune-berger",
+  "universe": "sira",
+  "order": 4,
+  "age_group": "6-7",
+  "title": "Le jeune berger",
+  "value": {
+    "name": "Amana",
+    "meaning": "prendre soin de ce qu'on nous confie"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir.",
+    "illustration": "moutons_colline",
+    "illustration_alt": "Des moutons sur une colline près de La Mecque, sans personne"
+  },
+  "story": "Sais-tu quel a été le premier travail du Prophète ﷺ ? Tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. **Je prends soin de ce qu'on me confie.**",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham, récit de Halima as-Sa'diyya (rapporté par Ibn Ishaq)",
+      "note": "Il était avec son frère de lait parmi les agneaux, derrière les tentes des Banu Sa'd."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith d'Abu Hurayra",
+      "note": "« Allah n'a envoyé aucun prophète sans qu'il ait fait paître des moutons. — Et toi ? — Oui, je les faisais paître pour les gens de La Mecque contre quelques qirats. » Rapporté au discours indirect. Numéro (2262) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Quel travail faisait le Prophète ﷺ quand il était jeune ?",
+    "choices": [
+      {
+        "text": "Il construisait des maisons",
+        "correct": false,
+        "feedback": "Ce n'est pas dans l'histoire. Souviens-toi des agneaux derrière les tentes !"
+      },
+      {
+        "text": "Il gardait des moutons",
+        "correct": true,
+        "feedback": "Oui ! Comme tous les prophètes, il a été berger."
+      },
+      {
+        "text": "Il ne travaillait pas, il jouait",
+        "correct": false,
+        "feedback": "Il jouait aussi, bien sûr ! Mais il avait un travail. Lequel ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou le petit frère avec maman.",
+  "parent_tip": "Confiez-lui une vraie responsabilité pour la semaine (une plante, un animal, une tâche), et faites le point avec lui chaque soir. C'est la suite de l'histoire de Halima."
+}

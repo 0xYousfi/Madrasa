@@ -39,6 +39,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Nouh et l'arche](coran-nouh-arche.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Déluge raconté sans la noyade : à valider |
 | [Al-Falaq](coran-al-falaq.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Verset 4 non expliqué : à valider |
 | [Respecter ses parents](bon-caractere-respecter-parents.md) | Bon Caractère | nouvelle chaîne (niveau 2) | 19 / 20 | Phrase à retenir tirée du hadith |
+| [Le jeune berger](sira-jeune-berger.md) | Sira | nouvelle chaîne (niveau 2) | 18 / 20 | Reformulation du hadith des bergers |
+| [Les 5 piliers de l'islam](pratique-cinq-piliers.md) | Pratique | nouvelle chaîne (niveau 2) | 19 / 20 | Ordre et définition de la zakat |
+| [Les lettres د ذ](arabe-lettres-dal-dhal.md) | Arabe | nouvelle chaîne (niveau 2) | 19 / 20 | **Voix arabophone pour ذ** |
+| [Ibrahim et son père](coran-ibrahim-pere.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Menace du père adoucie (19:46) |
+| [L'eau qui donne la vie](creation-eau-vie.md) | Création | nouvelle chaîne (niveau 2) | 19 / 20 | Formulation du hadith d'Anas |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

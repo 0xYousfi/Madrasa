@@ -1,0 +1,53 @@
+{
+  "id": "pratique-cinq-piliers",
+  "universe": "pratique",
+  "order": 7,
+  "age_group": "6-7",
+  "title": "Les 5 piliers de l'islam",
+  "value": {
+    "name": "Islam",
+    "meaning": "les fondations de notre religion"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sami construit une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !",
+    "illustration": "cabane_piliers",
+    "illustration_alt": "Une cabane de bâtons tombée dans un jardin"
+  },
+  "story": "Une maison tient debout grâce à ses piliers. Le Prophète ﷺ a dit que l'islam est bâti sur cinq. Le premier : dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager. C'est la **chahada**. Le deuxième : la **prière**. Le troisième : la **zakat**, donner aux pauvres une part de ses biens. Le quatrième : le **pèlerinage** à La Mecque, pour ceux qui le peuvent. Le cinquième : le **jeûne** du mois de Ramadan. Toi, tu les apprends déjà, petit à petit ! **Chahada, prière, zakat, pèlerinage, jeûne.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Umar",
+      "note": "L'islam est bâti sur cinq : le témoignage, la prière, la zakat, le pèlerinage et le jeûne du Ramadan (ordre de la version de Bukhari). Numéros (Bukhari 8, Muslim 16) à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Al 'Imran (3), verset 97",
+      "note": "Le pèlerinage pour qui en a les moyens. Sens selon le tafsir d'as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Lequel de ces gestes est un pilier de l'islam ?",
+    "choices": [
+      {
+        "text": "Dire « salam »",
+        "correct": false,
+        "feedback": "Dire salam, c'est très beau ! Mais ce n'est pas l'un des cinq piliers. Cherche encore."
+      },
+      {
+        "text": "Le jeûne du mois de Ramadan",
+        "correct": true,
+        "feedback": "Bravo ! C'est le cinquième pilier."
+      },
+      {
+        "text": "Faire son lit le matin",
+        "correct": false,
+        "feedback": "C'est une bonne habitude ! Mais les cinq piliers, ce sont la chahada, la prière… et ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, compte les cinq piliers sur les doigts d'une main, avec un parent.",
+  "parent_tip": "Un doigt par pilier, en commençant par le pouce pour la chahada. Racontez-lui lequel vous vivez en ce moment (la prière chaque jour, le Ramadan qui viendra)."
+}

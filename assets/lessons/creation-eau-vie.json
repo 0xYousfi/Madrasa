@@ -1,0 +1,63 @@
+{
+  "id": "creation-eau-vie",
+  "universe": "creation",
+  "order": 2,
+  "age_group": "6-7",
+  "title": "L'eau qui donne la vie",
+  "value": {
+    "name": "Shukr",
+    "meaning": "remercier Allah pour l'eau en la respectant"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Yanis se brosse les dents… et le robinet coule, coule, coule, tout le temps.",
+    "illustration": "robinet_coule",
+    "illustration_alt": "Un lavabo, une brosse à dents et un robinet ouvert"
+  },
+  "story": "As-tu déjà vu un jardin après la pluie ? Tout redevient vert ! Dans le Coran, Allah dit qu'Il a fait de l'eau toute chose vivante. Les plantes, les animaux, et toi aussi : tous ont besoin d'eau. Allah fait descendre la pluie du ciel. Avec elle, on boit, et les plantes poussent. Allah dit aussi : regarde comment Il redonne vie à la terre sèche. Et le Prophète ﷺ ? Il faisait ses ablutions avec très peu d'eau. **L'eau est un cadeau : je ne la gaspille pas.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Anbiya (21), verset 30",
+      "note": "À partir de l'eau, Allah a fait toute chose vivante. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nahl (16), versets 10-11",
+      "note": "L'eau du ciel : on en boit, et elle fait pousser les plantes."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ar-Rum (30), verset 50",
+      "note": "Regarde les traces de la miséricorde d'Allah : comment Il redonne vie à la terre après sa mort."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas",
+      "note": "Il faisait ses ablutions avec un mudd d'eau (environ deux mains jointes) et se lavait avec un sa'. Numéros à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi faut-il faire attention à l'eau ?",
+    "choices": [
+      {
+        "text": "Parce qu'elle coûte cher",
+        "correct": false,
+        "feedback": "C'est vrai qu'elle a un prix. Mais il y a une raison plus belle. Laquelle ?"
+      },
+      {
+        "text": "Parce que c'est un cadeau d'Allah qui donne la vie",
+        "correct": true,
+        "feedback": "Oui ! Sans eau, rien ne vit. On la respecte et on dit merci."
+      },
+      {
+        "text": "Ce n'est pas important, il y en a partout",
+        "correct": false,
+        "feedback": "Dans certains pays, l'eau manque beaucoup. Et le Prophète ﷺ, comment faisait-il ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, ferme le robinet pendant que tu te brosses les dents.",
+  "parent_tip": "Faites l'expérience : un verre sous le robinet pendant le brossage, robinet ouvert puis fermé. Puis montrez-lui le cycle de l'eau : la mer, les nuages, la pluie, la rivière."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "arabe-lettres-dal-dhal",
+  "universe": "arabe",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Les lettres د ذ",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !",
+    "illustration": "lettres_dal_dhal",
+    "illustration_alt": "Les lettres arabes dal et dhal écrites en grand, côte à côte"
+  },
+  "story": "Voici deux nouvelles lettres, en forme de petit coin. **د** (dal) n'a pas de point. Comme dans **دُبّ** (doubb) : l'ours ! **ذ** (dhal) a un point au-dessus. Pour la dire, mets le bout de la langue entre les dents, comme pour ث. Mais cette fois, avec la voix ! Comme dans **ذَهَب** (dhahab) : l'or. Un secret : elles ne se lient jamais à la lettre suivante. **د sans point, ذ avec un point !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres dal et dhal ; elles ne se lient pas à la lettre suivante. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « l'or » en arabe ?",
+    "choices": [
+      {
+        "text": "دُبّ",
+        "correct": false,
+        "feedback": "دُبّ (doubb), c'est l'ours : il commence par د, sans point. Cherche le point !"
+      },
+      {
+        "text": "ذَهَب",
+        "correct": true,
+        "feedback": "Bravo ! ذَهَب (dhahab), l'or, commence par ذ, avec son point."
+      },
+      {
+        "text": "بَاب",
+        "correct": false,
+        "feedback": "بَاب (bab), c'est la porte : il commence par ب. Cherche le petit coin avec un point !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, trace د et ذ, et montre à un parent où est le point.",
+  "parent_tip": "Jouez à « Avec ou sans point ? » : montrez une lettre, il dit son nom. Avec ث, comparez : même langue entre les dents, mais ذ se dit avec la voix."
+}
