@@ -1,0 +1,15 @@
+{
+ "01": "[[[\"fr\", \"Dans le Coran de la maison, Lina voit de petits traits autour des lettres. À quoi servent-ils ?\"]], []]",
+ "02": "[[[\"fr\", \"Les lettres arabes ont besoin de petits signes pour chanter : ce sont les voyelles.\"]], []]",
+ "03": "[[[\"fr\", \"La fatha est un petit trait au-dessus.\"]], []]",
+ "04": "[[[\"fr\", \"Elle fait a :\"], [\"enreg\", \"syll_ba\", \"ba\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"La kasra est un petit trait en dessous.\"]], []]",
+ "06": "[[[\"fr\", \"Elle fait i :\"], [\"enreg\", \"syll_bi\", \"bi\"], [\"fr\", \"!\"]], []]",
+ "07": "[[[\"fr\", \"La damma est une petite boucle au-dessus, comme un petit\"], [\"enreg\", \"lettre_waw\", \"waw\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"Elle fait ou :\"], [\"enreg\", \"syll_bu\", \"bou\"], [\"fr\", \"!\"]], []]",
+ "09": "[[[\"fr\", \"Sans voyelle, on ne sait pas comment dire la lettre.\"]], []]",
+ "10": "[[[\"fr\", \"Avec elles, tu peux lire.\"]], []]",
+ "11": "[[[\"fr\", \"Essaie :\"], [\"enreg\", \"syll_ta_ti_tu\", \"ta, ti, tou\"], [\"fr\", \"!\"]], []]",
+ "12": "[[[\"fr\", \"Fatha a , kasra i , damma ou .\"]], []]",
+ "13": "[[[\"fr\", \"Comment se lit بِ ?\"]], []]"
+}
