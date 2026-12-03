@@ -1,0 +1,49 @@
+{
+  "id": "arabe-voyelles",
+  "universe": "arabe",
+  "order": 9,
+  "age_group": "6-7",
+  "title": "Les voyelles",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire les lettres avec leurs voyelles"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Dans le Coran de la maison, Lina voit de petits traits autour des lettres. À quoi servent-ils ?",
+    "illustration": "voyelles_ba",
+    "illustration_alt": "La lettre ba écrite trois fois, avec fatha, kasra et damma"
+  },
+  "video": "arabe-voyelles",
+  "story": "Les lettres arabes ont besoin de petits signes pour chanter : ce sont les **voyelles**. La **fatha** est un petit trait au-dessus. Elle fait « a » : بَ, ba ! La **kasra** est un petit trait en dessous. Elle fait « i » : بِ, bi ! La **damma** est une petite boucle au-dessus, comme un petit و. Elle fait « ou » : بُ, bou ! Sans voyelle, on ne sait pas comment dire la lettre. Avec elles, tu peux lire. Essaie : تَ, تِ, تُ ! **Fatha « a », kasra « i », damma « ou ».**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe",
+      "note": "Leçon de langue : les trois voyelles brèves (fatha, kasra, damma) sur ب et ت. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Comment se lit بِ ?",
+    "choices": [
+      {
+        "text": "ba",
+        "correct": false,
+        "feedback": "« ba », c'est avec la fatha, le trait au-dessus. Ici, où est le trait ?"
+      },
+      {
+        "text": "bi",
+        "correct": true,
+        "feedback": "Bravo ! Le trait est en dessous : c'est la kasra, « i »."
+      },
+      {
+        "text": "bou",
+        "correct": false,
+        "feedback": "« bou », c'est avec la damma, la petite boucle. Ici, où est le signe ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, lis à un parent بَ بِ بُ, puis تَ تِ تُ.",
+  "parent_tip": "Écrivez ب, ت et ث sur des cartes, puis ajoutez les voyelles au crayon : il lit à voix haute. Les voyelles sont la clé pour lire le Coran, lettre après lettre."
+}
