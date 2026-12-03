@@ -1,0 +1,54 @@
+{
+  "id": "bon-caractere-etre-juste",
+  "universe": "bon_caractere",
+  "order": 8,
+  "age_group": "6-7",
+  "title": "Être juste",
+  "value": {
+    "name": "'Adl",
+    "meaning": "être juste avec chacun"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sami partage des bonbons entre ses deux petites sœurs. Il a envie d'en donner plus à l'une qu'à l'autre…",
+    "illustration": "bonbons_partage",
+    "illustration_alt": "Six bonbons colorés répartis en deux petits tas égaux sur une table"
+  },
+  "video": "bon-caractere-etre-juste",
+  "story": "An-Nou'mane était un petit garçon, à Médine. Un jour, son papa lui a fait un cadeau. Sa maman a voulu que le Prophète ﷺ en soit témoin. Alors le papa est allé le voir. Le Prophète ﷺ lui a demandé : as-tu donné la même chose à tous tes enfants ? Non. Qu'a dit le Prophète ﷺ, à ton avis ? Il a dit : soyez justes entre vos enfants. Et le papa a repris son cadeau. Être juste, c'est ne laisser personne de côté. Même avec ceux qu'on aime un peu plus. **Je suis juste avec chacun.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'an-Nu'man ibn Bachir",
+      "note": "Son père lui fait un don ; sa mère veut que le Messager d'Allah ﷺ en soit témoin ; « As-tu donné la même chose à tous tes enfants ? » — « Non. » — « Craignez Allah et soyez justes entre vos enfants. » Il revint et reprit son don. « Craignez Allah » n'est pas redit aux 6-7 ans. Numéros (Bukhari 2587, Muslim 1623) à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hujurat (49), verset 9",
+      "note": "Allah aime ceux qui sont équitables."
+    }
+  ],
+  "question": {
+    "prompt": "Sami a six bonbons et deux sœurs. Que fait-il pour être juste ?",
+    "choices": [
+      {
+        "text": "Cinq pour l'une, un pour l'autre",
+        "correct": false,
+        "feedback": "L'une serait triste ! Comment partager pour que ce soit juste ?"
+      },
+      {
+        "text": "Trois pour chacune",
+        "correct": true,
+        "feedback": "Oui ! Chacune a la même part : c'est juste."
+      },
+      {
+        "text": "Il les garde tous",
+        "correct": false,
+        "feedback": "Il voulait partager ! Comment faire pour que ce soit juste ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, quand tu partages ou quand on joue chacun son tour, fais-le de façon juste.",
+  "parent_tip": "Dites-lui que vous aussi, vous essayez d'être justes entre vos enfants, comme le Prophète ﷺ l'a demandé. Au prochain partage (gâteau, temps d'écran, tour de jeu), laissez-le proposer une façon juste de faire."
+}
