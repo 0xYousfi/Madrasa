@@ -159,3 +159,17 @@ Sources de l'intention : les actes ne valent que par les intentions (Bukhari et 
 
 - **Le Coran du soir** et **l'histoire du soir** avancent d'un cran à chaque nouveau soir où l'enfant les ouvre : rien n'est sauté s'il ne les ouvre pas pendant quelques jours. Le Coran alterne petite sourate et versets d'une grande sourate.
 - **Le petit bilan** ne change (question et intentions proposées) que s'il a été **terminé** : mon cœur, « On en a parlé », mon intention. Trois points dorés montrent où en est l'enfant. « Ma journée » ne bloque pas : certains soirs, il n'y a pas de leçon.
+
+## La bibliothèque : revoir, pas avancer (3 décembre 2026)
+
+Problème : l'étape en cours du chemin était aussi ouverte dans la bibliothèque. La faire là-bas faisait avancer le chemin sans que l'enfant le voie, et revoir une leçon le renvoyait sur l'accueil.
+
+Règle retenue : **on n'avance que sur le chemin ; la bibliothèque sert à revoir.**
+
+| Étape dans la bibliothèque | Étiquette | Au toucher |
+| --- | --- | --- |
+| Terminée | « Revoir » | La leçon s'ouvre en mode revoir (« J'ai revu ! » ramène à la bibliothèque) ; une pause-jeu se rejoue sans compter ; le jeu des ablutions se refait sans compter. Rien ne change sur le chemin. |
+| En cours (ou ouverte) | « Sur ton chemin » | « Cette étape t'attend sur ton chemin : on y va ! », puis l'accueil s'ouvre sur l'étape. |
+| Pas encore atteinte | — | « Cette étape s'ouvrira quand tu l'atteindras sur ton chemin. » |
+
+Le défi d'un niveau ne se revoit pas depuis la bibliothèque.

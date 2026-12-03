@@ -18,12 +18,24 @@ class MapStop {
     required this.state,
     required this.color,
     required this.onTap,
+    this.hint,
   });
 
   final PathStep step;
   final StopState state;
   final Color color;
   final VoidCallback onTap;
+
+  /// Le petit texte sous le titre, s'il faut autre chose que « Commencer », « Terminé »…
+  final String? hint;
+}
+
+/// Une étape ouverte depuis la bibliothèque, pour la **revoir** : rien ne change sur le chemin,
+/// et l'enfant revient à la bibliothèque à la fin. Passée en argument de la route.
+class Review {
+  const Review(this.id);
+
+  final String id;
 }
 
 /// Un groupe d'arrêts précédé d'une bannière (un niveau). Sans titre : pas de bannière.
@@ -67,8 +79,11 @@ void backToPathWith(NavigatorState nav) {
 }
 
 /// Ouvre une étape selon son état : leçon, jeu ou défi.
+///
+/// Depuis la bibliothèque ([review]) : une étape terminée s'ouvre pour la revoir ; l'étape
+/// où en est l'enfant l'attend sur son chemin (on n'avance que sur le chemin).
 void openStop(BuildContext context, PathStep step, StopState state,
-    {String lockedMessage = 'Termine d\'abord l\'étape précédente pour ouvrir celle-ci.'}) {
+    {String lockedMessage = 'Termine d\'abord l\'étape précédente pour ouvrir celle-ci.', bool review = false}) {
   final messenger = ScaffoldMessenger.of(context);
   void say(String text) {
     messenger
@@ -76,6 +91,24 @@ void openStop(BuildContext context, PathStep step, StopState state,
       ..showSnackBar(SnackBar(content: Text(text)));
   }
 
+  if (review && (state == StopState.current || state == StopState.open)) {
+    say('Cette étape t\'attend sur ton chemin : on y va !');
+    backToPath(context);
+    return;
+  }
+  if (review && state == StopState.done) {
+    final nav = Navigator.of(context);
+    if (step.lessonId != null) {
+      nav.pushNamed('/lecon', arguments: Review(step.lessonId!));
+    } else if (step.isPause) {
+      nav.pushNamed('/jeux/${step.game}');   // sans pause-jeu : la partie ne compte pas sur le chemin
+    } else if (step.game == 'ablutions') {
+      nav.pushNamed('/jeu', arguments: const Review('ablutions'));
+    } else if (step.challengeLevel != null) {
+      say('Le défi se revoit sur ton chemin.');
+    }
+    return;
+  }
   switch (state) {
     case StopState.soon:
       say('Cette étape arrive bientôt.');
@@ -654,7 +687,7 @@ class _StopLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final state = stop.state;
-    final hint = switch (state) {
+    final hint = stop.hint ?? switch (state) {
       StopState.current => stop.step.isChallenge ? 'Relever le défi' : 'Commencer',
       StopState.soon => 'Bientôt',
       StopState.done when stop.step.isPause =>

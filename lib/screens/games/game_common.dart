@@ -323,7 +323,7 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
                       const SizedBox(height: 6),
                       TextButton(
                         onPressed: () => Navigator.of(context).maybePop(),
-                        child: Text('Revenir à la salle de jeux',
+                        child: Text('Revenir',
                             style: bodyStyle(15, weight: FontWeight.w800, color: widget.color)),
                       ),
                     ],

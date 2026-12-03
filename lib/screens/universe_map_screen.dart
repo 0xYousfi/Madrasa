@@ -310,7 +310,13 @@ class UniverseMapScreen extends StatelessWidget {
                                         step: step,
                                         state: state,
                                         color: u.fg,
+                                        hint: switch (state) {
+                                          StopState.done => 'Revoir',
+                                          StopState.current || StopState.open => 'Sur ton chemin',
+                                          _ => null,
+                                        },
                                         onTap: () => openStop(context, step, state,
+                                            review: true,
                                             lockedMessage:
                                                 'Cette étape s\'ouvrira quand tu l\'atteindras sur ton chemin.'),
                                       ),
@@ -340,7 +346,7 @@ class _MapHeader extends StatelessWidget {
     final available = stops.where((s) => s.$1.isAvailable).length;
     final subtitle = available == 0
         ? 'Les étapes arrivent bientôt'
-        : '$done étape${done > 1 ? 's' : ''} terminée${done > 1 ? 's' : ''} sur $available';
+        : '$done étape${done > 1 ? 's' : ''} à revoir · on avance sur son chemin';
     return Container(
       color: universe.fg,
       child: SafeArea(

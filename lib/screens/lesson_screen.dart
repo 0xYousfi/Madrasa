@@ -17,9 +17,13 @@ import '../widgets/surah_card.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
 class LessonScreen extends StatefulWidget {
-  const LessonScreen({super.key, required this.lessonId});
+  const LessonScreen({super.key, required this.lessonId, this.review = false});
 
   final String lessonId;
+
+  /// Ouverte depuis la bibliothèque pour revoir : rien ne change sur le chemin,
+  /// et « J'ai revu ! » ramène à la bibliothèque.
+  final bool review;
 
   @override
   State<LessonScreen> createState() => _LessonScreenState();
@@ -44,7 +48,7 @@ class _LessonScreenState extends State<LessonScreen> {
             if (snap.hasError || lesson == null) {
               return _LessonError(message: snap.hasError ? '${snap.error}' : null);
             }
-            return _LessonView(lesson: lesson);
+            return _LessonView(lesson: lesson, review: widget.review);
           },
         ),
       ),
@@ -78,9 +82,10 @@ class _LessonError extends StatelessWidget {
 }
 
 class _LessonView extends StatefulWidget {
-  const _LessonView({required this.lesson});
+  const _LessonView({required this.lesson, this.review = false});
 
   final Lesson lesson;
+  final bool review;
 
   @override
   State<_LessonView> createState() => _LessonViewState();
@@ -155,8 +160,14 @@ class _LessonViewState extends State<_LessonView> {
         ],
         const SizedBox(height: 16),
         PillButton(
-          label: 'J\'ai compris !',
-          onPressed: solved
+          label: widget.review ? 'J\'ai revu !' : 'J\'ai compris !',
+          onPressed: solved && widget.review
+              ? () async {
+                  final nav = Navigator.of(context);
+                  await showLessonDone(context, color: universe.fg, newLeaf: false);
+                  if (nav.mounted) nav.maybePop();
+                }
+              : solved
               ? () async {
                   // Le navigateur est gardé avant la petite fête : l'écran peut se reconstruire pendant.
                   final nav = Navigator.of(context);

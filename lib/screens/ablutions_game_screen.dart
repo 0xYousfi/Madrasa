@@ -146,7 +146,8 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
                   child: PillButton(
                     label: 'Terminer',
                     onPressed: () {
-                      if (_finished) {
+                      final review = ModalRoute.of(context)?.settings.arguments is Review;
+                      if (_finished && !review) {
                         progressStore.markDone('jeu:ablutions');
                         backToPath(context);
                       } else {

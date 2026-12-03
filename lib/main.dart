@@ -21,6 +21,7 @@ import 'models/lesson.dart';
 import 'models/profiles.dart';
 import 'models/progress.dart';
 import 'models/screen_time.dart';
+import 'widgets/journey_map.dart';
 import 'widgets/screen_time_pause.dart';
 import 'theme.dart';
 
@@ -55,10 +56,13 @@ class ExplorateursApp extends StatelessWidget {
         '/arbre': (_) => const TreeScreen(),
         '/soir': (_) => const BedtimeScreen(),
         '/profil/nouveau': (_) => const AddProfileScreen(),
-        '/lecon': (context) => LessonScreen(
-              lessonId: ModalRoute.of(context)?.settings.arguments as String? ??
-                  'bon-caractere-03-verite',
-            ),
+        '/lecon': (context) {
+          final a = ModalRoute.of(context)?.settings.arguments;
+          return LessonScreen(
+            lessonId: a is Review ? a.id : (a as String? ?? 'bon-caractere-03-verite'),
+            review: a is Review,
+          );
+        },
         '/univers': (context) => UniverseMapScreen(
               universeId: ModalRoute.of(context)?.settings.arguments as String? ?? 'sira',
             ),
