@@ -1,0 +1,59 @@
+{
+  "id": "sira-grotte-hira",
+  "universe": "sira",
+  "order": 8,
+  "age_group": "6-7",
+  "title": "La grotte de Hira : « Lis ! »",
+  "value": {
+    "name": "Iqra'",
+    "meaning": "le Coran a commencé par « Lis ! »"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?",
+    "illustration": "grotte_hira",
+    "illustration_alt": "L'entrée d'une petite grotte au sommet d'une montagne, au-dessus de La Mecque, la nuit"
+  },
+  "video": "sira-grotte-hira",
+  "story": "Près de La Mecque, en haut d'une montagne, il y a une petite grotte : **Hira**. Muhammad ﷺ aimait y aller seul, pour adorer Allah pendant plusieurs nuits. Il avait quarante ans. Un jour, l'ange Jibril est venu. Il lui a dit : lis ! Il a répondu : je ne sais pas lire. Qu'a fait Jibril ? Il lui a récité les premiers versets du Coran. Lis, au nom de ton Seigneur qui a créé ! Muhammad ﷺ est rentré chez Khadija, le cœur battant très fort. Khadija l'a rassuré. Tu es bon avec ta famille, tu aides les faibles, tu accueilles les invités. Allah ne t'humiliera jamais. **Le Coran a commencé par un mot : lis !**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3, hadith de 'Aïcha",
+      "note": "Il aimait s'isoler dans la grotte de Hira, adorant Allah plusieurs nuits ; l'ange vint : « Lis ! » — « Je ne sais pas lire » ; l'ange le serra trois fois (non raconté aux 6-7 ans), puis récita « Lis, au nom de ton Seigneur qui a créé… » ; il rentra le cœur tremblant chez Khadija, qui le rassura : « Allah ne t'humiliera jamais : tu maintiens les liens de parenté, tu aides le faible, tu honores l'invité, tu aides dans les malheurs. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3902, hadith d'Ibn 'Abbas",
+      "note": "Il a été envoyé à quarante ans. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-'Alaq (96), versets 1-5",
+      "note": "Les premiers versets révélés. Sens selon le tafsir d'as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Quel est le premier mot du Coran qu'a reçu le Prophète ﷺ ?",
+    "choices": [
+      {
+        "text": "« Prie ! »",
+        "correct": false,
+        "feedback": "La prière est venue plus tard. Que lui a dit Jibril dans la grotte ?"
+      },
+      {
+        "text": "« Lis ! »",
+        "correct": true,
+        "feedback": "Oui ! Lis, au nom de ton Seigneur qui a créé."
+      },
+      {
+        "text": "« Écoute ! »",
+        "correct": false,
+        "feedback": "Ce n'est pas ce mot-là. Souviens-toi de la grotte de Hira !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, lis (ou regarde) un livre avec un parent, en disant « Bismillah » avant de commencer.",
+  "parent_tip": "Montrez-lui le début de la sourate al-'Alaq dans le Coran de la maison. Rappelez que Khadija l'a rassuré en citant ses belles actions : dites à votre enfant une belle action que vous l'avez vu faire."
+}
