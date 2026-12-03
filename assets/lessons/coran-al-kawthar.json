@@ -1,0 +1,54 @@
+{
+  "id": "coran-al-kawthar",
+  "universe": "coran",
+  "order": 8,
+  "age_group": "6-7",
+  "title": "Al-Kawthar",
+  "value": {
+    "name": "Shukr",
+    "meaning": "remercier Allah en priant"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Pour son anniversaire, Hamza reçoit un très beau cadeau. Il ne sait pas comment dire merci.",
+    "illustration": "fleuve_paradis",
+    "illustration_alt": "Un fleuve paisible entre des arbres en fleurs, sous un ciel clair"
+  },
+  "story": "Al-Kawthar est la plus petite sourate du Coran : trois versets seulement ! Un jour, le Prophète ﷺ a levé la tête en souriant. Il a dit : une sourate vient de descendre. Et il a récité al-Kawthar. Puis il a demandé : savez-vous ce qu'est al-Kawthar ? Qu'en penses-tu ? C'est un fleuve au Paradis, qu'Allah lui a promis. Il y a en lui beaucoup de bien. Allah lui a donné beaucoup. Alors Il lui dit : prie pour ton Seigneur. Quand on reçoit beaucoup, on remercie Allah. **Allah me donne beaucoup : je Le remercie en priant.**",
+  "surah": 108,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Kawthar (108), versets 1-3",
+      "note": "« Nous t'avons donné al-Kawthar. Prie donc pour ton Seigneur et sacrifie. » Sens selon le tafsir d'as-Sa'di : al-Kawthar est le bien abondant, dont le fleuve du Paradis ; la prière et le sacrifice sont le remerciement. Le sacrifice et le verset 3 ne sont pas expliqués aux 6-7 ans. Traduction à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Anas",
+      "note": "Il s'assoupit, puis leva la tête en souriant : « Une sourate vient de m'être révélée. » Il récita al-Kawthar, puis : « Savez-vous ce qu'est al-Kawthar ? C'est un fleuve que mon Seigneur m'a promis, où il y a beaucoup de bien. » Rapporté au discours indirect. Numéro (400) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'est-ce qu'al-Kawthar ?",
+    "choices": [
+      {
+        "text": "Une ville près de La Mecque",
+        "correct": false,
+        "feedback": "Ce n'est pas une ville. Souviens-toi de ce que le Prophète ﷺ a expliqué !"
+      },
+      {
+        "text": "Un fleuve au Paradis, plein de bien",
+        "correct": true,
+        "feedback": "Oui ! Un fleuve qu'Allah a promis au Prophète ﷺ."
+      },
+      {
+        "text": "Le nom d'un ange",
+        "correct": false,
+        "feedback": "Ce n'est pas un ange. C'est un cadeau d'Allah au Paradis. Lequel ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, récite al-Kawthar avec un parent, puis dis merci à Allah pour une chose qu'Il t'a donnée.",
+  "parent_tip": "Trois versets : on peut l'apprendre en une semaine, un verset par jour à voix haute. Au dîner, que chacun dise un bienfait reçu aujourd'hui, et qu'on remercie Allah ensemble."
+}

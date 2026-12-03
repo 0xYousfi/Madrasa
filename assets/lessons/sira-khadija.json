@@ -1,0 +1,53 @@
+{
+  "id": "sira-khadija",
+  "universe": "sira",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Le mariage avec Khadija",
+  "value": {
+    "name": "Amana",
+    "meaning": "être digne de confiance"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Mamie confie son porte-monnaie à Sofia pour acheter le pain. Sofia rapporte toute la monnaie, jusqu'au dernier centime.",
+    "illustration": "caravane_desert",
+    "illustration_alt": "Une caravane de chameaux chargés de marchandises dans le désert, vue de loin, sans personne"
+  },
+  "story": "À La Mecque vivait une femme respectée et riche : **Khadija**. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était **Muhammad** ﷺ. Elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. **La confiance se gagne en étant honnête.**",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham, récit d'Ibn Ishaq sur Khadija",
+      "note": "Khadija, femme d'honneur et de biens, faisait commercer ses marchandises ; ayant appris sa véracité, sa grande loyauté et son noble caractère, elle lui propose de partir au Cham avec ses biens et son serviteur Maysara ; le commerce rapporte ; Maysara lui raconte ; elle lui propose le mariage ; il a vingt-cinq ans. Passage exact à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "Même récit : le voyage au Cham avec Maysara, puis le mariage, à vingt-cinq ans. Chapitre et page à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ?",
+    "choices": [
+      {
+        "text": "Parce qu'il était le plus fort",
+        "correct": false,
+        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'avait-elle entendu sur lui ?"
+      },
+      {
+        "text": "Parce qu'il était honnête et digne de confiance",
+        "correct": true,
+        "feedback": "Oui ! Il disait la vérité : on pouvait lui confier ses biens."
+      },
+      {
+        "text": "Parce qu'il était très riche",
+        "correct": false,
+        "feedback": "Il n'était pas riche ! Qu'avait-elle entendu dire de lui ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, si on te confie de l'argent ou un objet, rapporte-le en entier.",
+  "parent_tip": "Confiez-lui une petite somme pour un achat, et laissez-le rapporter la monnaie et le ticket. Dites-lui : « Je te fais confiance. » Cette leçon prolonge « Dire la vérité » et « Al-Amin » : c'est l'honnêteté qui fait gagner la confiance."
+}

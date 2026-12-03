@@ -1,0 +1,73 @@
+{
+  "id": "croire-les-livres",
+  "universe": "croire",
+  "order": 5,
+  "age_group": "6-7",
+  "title": "Les livres révélés",
+  "value": {
+    "name": "Iman",
+    "meaning": "croire aux livres envoyés par Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "À la bibliothèque, Lina regarde les livres. Elle se demande : et le Coran, qui l'a écrit ?",
+    "illustration": "livres_etagere",
+    "illustration_alt": "Une étagère de livres, et un Coran posé sur un support en bois"
+  },
+  "story": "Allah a envoyé des messagers pour guider les gens. À certains, Il a donné un livre. À Moussa, Il a donné la **Tawrat**. À Dawoud, le **Zabour**. À 'Issa, l'**Injil**. Et au Prophète Muhammad ﷺ ? Le **Coran**, le dernier livre. L'ange Jibril l'apportait, petit à petit, verset après verset. Et Allah a dit : c'est Nous qui le gardons. Personne ne peut le changer. Croire aux livres d'Allah fait partie de notre foi. **Allah a envoyé des livres : le dernier, c'est le Coran.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ma'ida (5), versets 44-46",
+      "note": "La Tawrat, guide et lumière, puis l'Injil donné à 'Issa. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 163",
+      "note": "« Nous avons donné le Zabour à Dawoud. »"
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ash-Shu'ara (26), versets 192-194",
+      "note": "Le Coran descendu par l'Esprit fidèle (Jibril, selon as-Sa'di) sur le cœur du Prophète ﷺ."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Isra (17), verset 106",
+      "note": "Le Coran a été descendu par parties, pour être récité peu à peu."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hijr (15), verset 9",
+      "note": "« C'est Nous qui avons fait descendre le Rappel, et c'est Nous qui en sommes gardien. » As-Sa'di : préservé de tout ajout et de toute perte."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith de 'Umar (hadith de Jibril)",
+      "note": "La foi : croire en Allah, Ses anges, Ses livres, Ses messagers, le Jour dernier et le destin. Numéro (8) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Quel livre Allah a-t-Il donné au Prophète Muhammad ﷺ ?",
+    "choices": [
+      {
+        "text": "La Tawrat",
+        "correct": false,
+        "feedback": "La Tawrat a été donnée à Moussa. Et au dernier Prophète ﷺ ?"
+      },
+      {
+        "text": "Le Coran",
+        "correct": true,
+        "feedback": "Oui ! Le Coran, le dernier livre, qu'Allah garde."
+      },
+      {
+        "text": "L'Injil",
+        "correct": false,
+        "feedback": "L'Injil a été donné à 'Issa. Cherche le dernier livre !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, redis à un parent les quatre livres, et à qui Allah les a donnés.",
+  "parent_tip": "Montrez-lui le Coran de la maison et l'endroit où on le range avec soin. Jeu des paires à l'oral : vous dites « Moussa », il répond « la Tawrat ». La leçon prolonge celle des anges : Jibril apportait le Coran."
+}

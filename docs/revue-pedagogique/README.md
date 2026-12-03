@@ -44,6 +44,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les lettres د ذ](arabe-lettres-dal-dhal.md) | Arabe | nouvelle chaîne (niveau 2) | 19 / 20 | **Voix arabophone pour ذ** |
 | [Ibrahim et son père](coran-ibrahim-pere.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Menace du père adoucie (19:46) |
 | [L'eau qui donne la vie](creation-eau-vie.md) | Création | nouvelle chaîne (niveau 2) | 19 / 20 | Formulation du hadith d'Anas |
+| [Les livres révélés](croire-les-livres.md) | Foi | nouvelle chaîne (niveau 3) | 19 / 20 | Livres d'avant présentés sans l'altération |
+| [L'appel à la prière (adhan)](pratique-adhan.md) | Pratique | nouvelle chaîne (niveau 3) | 18 / 20 | Pont entre l'appel de Bilal et les mots de l'adhan |
+| [Al-Kawthar](coran-al-kawthar.md) | Coran | nouvelle chaîne (niveau 3) | 19 / 20 | Versets 2 (sacrifice) et 3 non expliqués |
+| [Garder ce qu'on nous confie](bon-caractere-garder-secret.md) | Bon Caractère | nouvelle chaîne (niveau 3) | 19 / 20 | **Phrase de protection de l'enfant** |
+| [Le mariage avec Khadija](sira-khadija.md) | Sira | nouvelle chaîne (niveau 3) | 18 / 20 | Demande en mariage simplifiée |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
