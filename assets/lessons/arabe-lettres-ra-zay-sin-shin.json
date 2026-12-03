@@ -1,0 +1,49 @@
+{
+  "id": "arabe-lettres-ra-zay-sin-shin",
+  "universe": "arabe",
+  "order": 7,
+  "age_group": "6-7",
+  "title": "Les lettres ر ز س ش",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Au marché, Yasmine voit des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.",
+    "illustration": "lettres_ra_zay_sin_shin",
+    "illustration_alt": "Les lettres arabes ra, zay, sin et shin écrites en grand"
+  },
+  "video": "arabe-lettres-ra-zay-sin-shin",
+  "story": "Voici quatre lettres, en deux familles. **ر** (ra) est une petite vague qui glisse vers le bas. Comme dans **رُمَّان** (roummane) : la grenade ! **ز** (zay) est pareille, avec un point au-dessus. Comme dans **زَيْتُون** (zaytoune) : l'olive ! Comme د et ذ, elles ne se lient jamais à la lettre suivante. Puis **س** (sine) : trois petites dents. Comme dans **سَمَك** (samak) : le poisson ! Et **ش** (chine) : les mêmes dents, avec trois points au-dessus. Comme dans **شَمْس** (chams) : le soleil ! **ر ز : une vague ; س ش : trois dents.**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres ra, zay, sin et shin ; ra et zay ne se lient pas à la lettre suivante. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « le soleil » en arabe ?",
+    "choices": [
+      {
+        "text": "سَمَك",
+        "correct": false,
+        "feedback": "سَمَك (samak), c'est le poisson : س n'a pas de points. Cherche les trois points !"
+      },
+      {
+        "text": "شَمْس",
+        "correct": true,
+        "feedback": "Bravo ! شَمْس (chams), le soleil, commence par ش, avec ses trois points."
+      },
+      {
+        "text": "زَيْتُون",
+        "correct": false,
+        "feedback": "زَيْتُون (zaytoune), c'est l'olive : il commence par ز, la vague avec un point."
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, trace س puis ش, et compte à voix haute les trois points de ش.",
+  "parent_tip": "Cherchez ensemble ces lettres sur une étiquette ou un livre en arabe. Jeu des devinettes : « une vague avec un point ? » (ز), « des dents avec trois points ? » (ش)."
+}
