@@ -79,16 +79,17 @@
         { "title": "Être juste", "universe": "bon_caractere", "lesson": "bon-caractere-etre-juste" },
         { "title": "Pause-jeu : le labyrinthe", "game": "labyrinthe", "pause": "jeune-arbre-2" },
         { "title": "La Pierre noire", "universe": "sira", "lesson": "sira-05-pierre-noire" },
-        { "title": "Al-'Asr", "universe": "coran" },
-        { "title": "Les lettres ص ض ط ظ", "universe": "arabe" },
-        { "title": "Les 5 prières de la journée", "universe": "pratique" },
-        { "title": "Ne pas se moquer", "universe": "bon_caractere" },
-        { "title": "Le rêve de Youssouf", "universe": "coran" },
-        { "title": "La grotte de Hira : « Lis ! »", "universe": "sira" },
-        { "title": "L'invocation pour entrer et sortir de la maison", "universe": "pratique" },
-        { "title": "Les voyelles", "universe": "arabe" },
-        { "title": "Al-Kafirun", "universe": "coran" },
-        { "title": "La fourmi et l'abeille", "universe": "creation" }
+        { "title": "Al-'Asr", "universe": "coran", "lesson": "coran-al-asr" },
+        { "title": "Les lettres ص ض ط ظ", "universe": "arabe", "lesson": "arabe-lettres-sad-dad-ta-dha" },
+        { "title": "Les 5 prières de la journée", "universe": "pratique", "lesson": "pratique-cinq-prieres" },
+        { "title": "Ne pas se moquer", "universe": "bon_caractere", "lesson": "bon-caractere-ne-pas-se-moquer" },
+        { "title": "Le rêve de Youssouf", "universe": "coran", "lesson": "coran-reve-youssouf" },
+        { "title": "Pause-jeu : le cube des formes", "game": "cube", "pause": "jeune-arbre-3" },
+        { "title": "La grotte de Hira : « Lis ! »", "universe": "sira", "lesson": "sira-grotte-hira" },
+        { "title": "L'invocation pour entrer et sortir de la maison", "universe": "pratique", "lesson": "pratique-invocation-maison" },
+        { "title": "Les voyelles", "universe": "arabe", "lesson": "arabe-voyelles" },
+        { "title": "Al-Kafirun", "universe": "coran", "lesson": "coran-al-kafirun" },
+        { "title": "La fourmi et l'abeille", "universe": "creation", "lesson": "creation-fourmi-abeille" }
       ]
     },
     {
