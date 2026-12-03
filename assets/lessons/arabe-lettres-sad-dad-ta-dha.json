@@ -1,0 +1,49 @@
+{
+  "id": "arabe-lettres-sad-dad-ta-dha",
+  "universe": "arabe",
+  "order": 8,
+  "age_group": "6-7",
+  "title": "Les lettres ص ض ط ظ",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Dans un livre d'images en arabe, Lina voit une grenouille, un tambour et une boîte.",
+    "illustration": "lettres_sad_dad_ta_dha",
+    "illustration_alt": "Les lettres arabes sad, dad, ta et dha écrites en grand"
+  },
+  "video": "arabe-lettres-sad-dad-ta-dha",
+  "story": "Voici quatre lettres « lourdes » : on les dit avec une grosse voix, la bouche bien ronde. **ص** (sad) a une petite boucle et une dent. Comme dans **صُنْدُوق** (soundouq) : la boîte ! **ض** (dad) est pareille, avec un point au-dessus. Comme dans **ضِفْدَع** (difda') : la grenouille ! Puis **ط** (ta) : une boucle et un bâton. Comme dans **طَبْل** (tabl) : le tambour ! Et **ظ** (dha) : la même, avec un point. Comme dans **ظَرْف** (dharf) : l'enveloppe ! **Une boucle et une dent, une boucle et un bâton.**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres emphatiques sad, dad, ta et dha. Prononciation (en particulier ض et ظ) à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « la grenouille » en arabe ?",
+    "choices": [
+      {
+        "text": "صُنْدُوق",
+        "correct": false,
+        "feedback": "صُنْدُوق (soundouq), c'est la boîte : ص n'a pas de point. Cherche le point !"
+      },
+      {
+        "text": "ضِفْدَع",
+        "correct": true,
+        "feedback": "Bravo ! ضِفْدَع (difda'), la grenouille, commence par ض, avec son point."
+      },
+      {
+        "text": "طَبْل",
+        "correct": false,
+        "feedback": "طَبْل (tabl), c'est le tambour : ط a un bâton. Cherche la boucle avec une dent et un point !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis les quatre lettres avec ta plus grosse voix, puis trace ض et son point.",
+  "parent_tip": "Comparez avec les lettres « légères » déjà vues : س et ص, د et ض, ت et ط, ذ et ظ. Dites-les deux par deux : la bouche s'arrondit pour les lourdes."
+}
