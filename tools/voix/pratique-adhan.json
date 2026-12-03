@@ -1,0 +1,193 @@
+{
+  "video": "pratique-adhan",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Chez sa grand-mère, Rayan entend une voix qui s'élève : « Allahou akbar ! » Il se demande ce que c'est.",
+      "dit": [
+        [
+          "fr",
+          "Chez sa grand-mère, Rayan entend une voix qui s'élève :"
+        ],
+        [
+          "enreg",
+          "allahu_akbar",
+          "Allahou akbar"
+        ],
+        [
+          "fr",
+          "! Il se demande ce que c'est."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "À Médine, les musulmans se réunissaient pour prier.",
+      "dit": "À Médine, les musulmans se réunissaient pour prier."
+    },
+    {
+      "id": "03",
+      "ecrit": "Mais comment savoir que c'était l'heure ?",
+      "dit": "Mais comment savoir que c'était l'heure ?"
+    },
+    {
+      "id": "04",
+      "ecrit": "Certains ont proposé une cloche.",
+      "dit": "Certains ont proposé une cloche."
+    },
+    {
+      "id": "05",
+      "ecrit": "D'autres, une corne dans laquelle on souffle.",
+      "dit": "D'autres, une corne dans laquelle on souffle."
+    },
+    {
+      "id": "06",
+      "ecrit": "'Omar a dit : pourquoi pas un homme qui appelle à la prière ?",
+      "dit": [
+        [
+          "enreg",
+          "umar",
+          "Omar"
+        ],
+        [
+          "fr",
+          "a dit : pourquoi pas un homme qui appelle à la prière ?"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Alors le Prophète ﷺ a dit : Bilal, lève-toi, et appelle à la prière !",
+      "dit": [
+        [
+          "fr",
+          "Alors le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit :"
+        ],
+        [
+          "enreg",
+          "bilal",
+          "Bilal"
+        ],
+        [
+          "fr",
+          ", lève-toi, et appelle à la prière !"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Aujourd'hui encore, avant chaque prière, on entend l'adhan.",
+      "dit": [
+        [
+          "fr",
+          "Aujourd'hui encore, avant chaque prière, on entend"
+        ],
+        [
+          "enreg",
+          "adhan",
+          "l'adhane"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "« Allahou akbar » : Allah est le plus grand !",
+      "dit": [
+        [
+          "enreg",
+          "allahu_akbar",
+          "Allahou akbar"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est le plus grand !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et toi, que fais-tu quand tu l'entends ?",
+      "dit": "Et toi, que fais-tu quand tu l'entends ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Le Prophète ﷺ a dit : répétez ce que dit celui qui appelle.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : répétez ce que dit celui qui appelle."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "J'entends l'adhan, je le répète.",
+      "dit": [
+        [
+          "fr",
+          "J'entends"
+        ],
+        [
+          "enreg",
+          "adhan",
+          "l'adhane"
+        ],
+        [
+          "fr",
+          ", je le répète."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que fait-on quand on entend l'adhan ?",
+      "dit": [
+        [
+          "fr",
+          "Que fait-on quand on entend"
+        ],
+        [
+          "enreg",
+          "adhan",
+          "l'adhane"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

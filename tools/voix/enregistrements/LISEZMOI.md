@@ -33,13 +33,13 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `thalatha` | thalātha (ثَلَاثَة), trois | Lettre ث |
 | `wahid_ithnan` | wāḥid, ithnān… (وَاحِد، اِثْنَان), en comptant | Lettre ث |
 | `shaytan` | ash-Shayṭān (الشَّيْطَان) | Adam |
-| `umar` | ʿUmar (عُمَر) | Invocation du repas |
+| `umar` | ʿUmar (عُمَر) | Invocation du repas, L'adhan |
 | `ash_arites` | al-Ashʿariyyūn (الأَشْعَرِيُّون), les Ash'arites | Partager |
 | `bismika_allahumma` | bismika Llāhumma amūtu wa aḥyā (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا) | Veillée du soir, invocations du coucher |
-| `moussa` | Mūsā (مُوسَى) | Allah voit et entend tout |
+| `moussa` | Mūsā (مُوسَى) | Allah voit et entend tout, Les livres révélés |
 | `haroun` | Hārūn (هَارُون) | Allah voit et entend tout |
 | `an_nas` | an-Nās (النَّاس), le nom de la sourate | An-Nas |
-| `jibril` | Jibrīl (جِبْرِيل) | Les anges |
+| `jibril` | Jibrīl (جِبْرِيل) | Les anges, Les livres révélés |
 | `asr` | al-ʿaṣr (الْعَصْر), la prière de l'après-midi | Les anges |
 | `banu_sad` | Banū Saʿd (بَنُو سَعْد) | Chez Halima |
 | `halima` | Ḥalīma (حَلِيمَة) | Chez Halima |
@@ -60,6 +60,18 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `lettre_dhal` | dhāl (ذَال), le son de la lettre : « dh », la langue entre les dents, avec la voix | Lettres د ذ |
 | `dubb` | dubb (دُبّ), l'ours | Lettres د ذ |
 | `dhahab` | dhahab (ذَهَب), l'or | Lettres د ذ |
+| `tawrat` | at-Tawrāh (التَّوْرَاة) | Les livres révélés |
+| `zabur` | az-Zabūr (الزَّبُور) | Les livres révélés |
+| `injil` | al-Injīl (الإِنْجِيل) | Les livres révélés |
+| `issa` | ʿĪsā (عِيسَى) | Les livres révélés |
+| `dawud` | Dāwūd (دَاوُود) | Les livres révélés |
+| `allahu_akbar` | Allāhu akbar (اللَّهُ أَكْبَرُ) | L'adhan |
+| `adhan` | al-adhān (الأَذَان) | L'adhan |
+| `bilal` | Bilāl (بِلَال) | L'adhan |
+| `al_kawthar` | al-Kawthar (الْكَوْثَر), le nom de la sourate | Al-Kawthar |
+| `anas` | Anas (أَنَس) | Garder ce qu'on nous confie |
+| `khadija` | Khadīja (خَدِيجَة) | Le mariage avec Khadija |
+| `maysara` | Maysara (مَيْسَرَة) | Le mariage avec Khadija |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

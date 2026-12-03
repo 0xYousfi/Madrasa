@@ -1,0 +1,193 @@
+{
+  "video": "sira-khadija",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Mamie confie son porte-monnaie à Sofia pour acheter le pain. Sofia rapporte toute la monnaie, jusqu'au dernier centime.",
+      "dit": "Mamie confie son porte-monnaie à Sofia pour acheter le pain. Sofia rapporte toute la monnaie, jusqu'au dernier centime."
+    },
+    {
+      "id": "02",
+      "ecrit": "À La Mecque vivait une femme respectée et riche : Khadija.",
+      "dit": [
+        [
+          "fr",
+          "À La Mecque vivait une femme respectée et riche :"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Elle faisait du commerce, et envoyait ses marchandises très loin.",
+      "dit": "Elle faisait du commerce, et envoyait ses marchandises très loin."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle a entendu parler d'un jeune homme.",
+      "dit": "Elle a entendu parler d'un jeune homme."
+    },
+    {
+      "id": "05",
+      "ecrit": "Il disait la vérité, et on pouvait lui faire confiance.",
+      "dit": "Il disait la vérité, et on pouvait lui faire confiance."
+    },
+    {
+      "id": "06",
+      "ecrit": "C'était Muhammad ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "C'était"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Elle lui a confié ses marchandises, pour un long voyage vers le Cham.",
+      "dit": "Elle lui a confié ses marchandises, pour un long voyage vers le Cham."
+    },
+    {
+      "id": "08",
+      "ecrit": "Son serviteur, Maysara, partait avec lui.",
+      "dit": [
+        [
+          "fr",
+          "Son serviteur,"
+        ],
+        [
+          "enreg",
+          "maysara",
+          "Maïssara"
+        ],
+        [
+          "fr",
+          ", partait avec lui."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Le commerce a très bien marché.",
+      "dit": "Le commerce a très bien marché."
+    },
+    {
+      "id": "10",
+      "ecrit": "Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu.",
+      "dit": [
+        [
+          "fr",
+          "Au retour,"
+        ],
+        [
+          "enreg",
+          "maysara",
+          "Maïssara"
+        ],
+        [
+          "fr",
+          "a raconté à"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "tout ce qu'il avait vu."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Que va faire Khadija ?",
+      "dit": [
+        [
+          "fr",
+          "Que va faire"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Elle lui a proposé de se marier avec elle.",
+      "dit": "Elle lui a proposé de se marier avec elle."
+    },
+    {
+      "id": "13",
+      "ecrit": "Il avait vingt-cinq ans.",
+      "dit": "Il avait vingt-cinq ans."
+    },
+    {
+      "id": "14",
+      "ecrit": "La confiance se gagne en étant honnête.",
+      "dit": "La confiance se gagne en étant honnête."
+    },
+    {
+      "id": "15",
+      "ecrit": "Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "a-t-elle confié ses marchandises à"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

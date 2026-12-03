@@ -1,0 +1,202 @@
+{
+  "video": "coran-al-kawthar",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Pour son anniversaire, Hamza reçoit un très beau cadeau. Il ne sait pas comment dire merci.",
+      "dit": "Pour son anniversaire, Hamza reçoit un très beau cadeau. Il ne sait pas comment dire merci."
+    },
+    {
+      "id": "02",
+      "ecrit": "Al-Kawthar est la plus petite sourate du Coran : trois versets seulement !",
+      "dit": [
+        [
+          "enreg",
+          "al_kawthar",
+          "Al-Kawssar"
+        ],
+        [
+          "fr",
+          "est la plus petite sourate du Coran : trois versets seulement !"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Un jour, le Prophète ﷺ a levé la tête en souriant.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a levé la tête en souriant."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il a dit : une sourate vient de descendre.",
+      "dit": "Il a dit : une sourate vient de descendre."
+    },
+    {
+      "id": "05",
+      "ecrit": "Et il a récité al-Kawthar.",
+      "dit": [
+        [
+          "fr",
+          "Et il a récité"
+        ],
+        [
+          "enreg",
+          "al_kawthar",
+          "al-Kawssar"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "108001"
+        ],
+        [
+          "coran",
+          "108002"
+        ],
+        [
+          "coran",
+          "108003"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Puis il a demandé : savez-vous ce qu'est al-Kawthar ?",
+      "dit": [
+        [
+          "fr",
+          "Puis il a demandé : savez-vous ce qu'est"
+        ],
+        [
+          "enreg",
+          "al_kawthar",
+          "al-Kawssar"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Qu'en penses-tu ?",
+      "dit": "Qu'en penses-tu ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "C'est un fleuve au Paradis, qu'Allah lui a promis.",
+      "dit": [
+        [
+          "fr",
+          "C'est un fleuve au Paradis, qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a promis."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il y a en lui beaucoup de bien.",
+      "dit": "Il y a en lui beaucoup de bien."
+    },
+    {
+      "id": "10",
+      "ecrit": "Allah lui a donné beaucoup.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a donné beaucoup."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Alors Il lui dit : prie pour ton Seigneur.",
+      "dit": "Alors Il lui dit : prie pour ton Seigneur."
+    },
+    {
+      "id": "12",
+      "ecrit": "Quand on reçoit beaucoup, on remercie Allah.",
+      "dit": [
+        [
+          "fr",
+          "Quand on reçoit beaucoup, on remercie"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Allah me donne beaucoup : je Le remercie en priant.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "me donne beaucoup : je Le remercie en priant."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Qu'est-ce qu'al-Kawthar ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'est-ce qu'"
+        ],
+        [
+          "enreg",
+          "al_kawthar",
+          "al-Kawssar"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

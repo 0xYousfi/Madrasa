@@ -1,0 +1,254 @@
+{
+  "video": "croire-les-livres",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la bibliothèque, Lina regarde les livres. Elle se demande : et le Coran, qui l'a écrit ?",
+      "dit": "À la bibliothèque, Lina regarde les livres. Elle se demande : et le Coran, qui l'a écrit ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Allah a envoyé des messagers pour guider les gens.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé des messagers pour guider les gens."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "À certains, Il a donné un livre.",
+      "dit": "À certains, Il a donné un livre."
+    },
+    {
+      "id": "04",
+      "ecrit": "À Moussa, Il a donné la Tawrat.",
+      "dit": [
+        [
+          "fr",
+          "À"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          ", Il a donné la"
+        ],
+        [
+          "enreg",
+          "tawrat",
+          "Tawrat"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "À Dawoud, le Zabour.",
+      "dit": [
+        [
+          "fr",
+          "À"
+        ],
+        [
+          "enreg",
+          "dawud",
+          "Daoud"
+        ],
+        [
+          "fr",
+          ", le"
+        ],
+        [
+          "enreg",
+          "zabur",
+          "Zabour"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "À 'Issa, l'Injil.",
+      "dit": [
+        [
+          "fr",
+          "À"
+        ],
+        [
+          "enreg",
+          "issa",
+          "Issa"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "injil",
+          "l'Injil"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et au Prophète Muhammad ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Et au Prophète"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Coran, le dernier livre.",
+      "dit": "Le Coran, le dernier livre."
+    },
+    {
+      "id": "09",
+      "ecrit": "L'ange Jibril l'apportait, petit à petit, verset après verset.",
+      "dit": [
+        [
+          "fr",
+          "L'ange"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "l'apportait, petit à petit, verset après verset."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et Allah a dit : c'est Nous qui le gardons.",
+      "dit": [
+        [
+          "fr",
+          "Et"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a dit : c'est Nous qui le gardons."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Personne ne peut le changer.",
+      "dit": "Personne ne peut le changer."
+    },
+    {
+      "id": "12",
+      "ecrit": "Croire aux livres d'Allah fait partie de notre foi.",
+      "dit": [
+        [
+          "fr",
+          "Croire aux livres d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "fait partie de notre foi."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Allah a envoyé des livres : le dernier, c'est le Coran.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé des livres : le dernier, c'est le Coran."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Quel livre Allah a-t-Il donné au Prophète Muhammad ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Quel livre"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a-t-Il donné au Prophète"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
