@@ -5,49 +5,50 @@
   "age_group": "6-7",
   "title": "La Pierre noire",
   "value": {
-    "name": "'Adl",
-    "meaning": "être juste avec chacun"
+    "name": "Sulh",
+    "meaning": "trouver une idée qui rend la paix à tous"
   },
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "À la récré, Adam et ses copains se disputent. Tout le monde veut être le capitaine de l'équipe, et personne ne veut céder…",
+    "text": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…",
     "illustration": "tissu_pierre",
     "illustration_alt": "Une grande pierre noire posée au milieu d'un tissu, devant la Kaaba en construction"
   },
-  "story": "Quand le Prophète ﷺ avait 35 ans, les gens de La Mecque reconstruisaient la Kaaba. Il y avait plusieurs tribus : une tribu, c'est une très grande famille. Chaque tribu voulait l'honneur de remettre la **Pierre noire** à sa place. La dispute devenait grave. Ils décidèrent que le premier homme qui entrerait choisirait. C'était lui, **al-Amin** ! Il posa la pierre sur un tissu. Chaque tribu en tint un bord. Ensemble, ils la soulevèrent, puis il la plaça lui-même. Tout le monde était content.",
+  "video": "sira-05-pierre-noire",
+  "story": "Le Prophète ﷺ avait trente-cinq ans. Les gens de La Mecque reconstruisaient la Kaaba. Arrivés à la **Pierre noire**, ils se sont disputés. Chaque tribu voulait l'honneur de la remettre à sa place. Une tribu, c'est une très grande famille. La dispute devenait grave. Alors le plus âgé a proposé : le premier qui entrera choisira. Qui est entré ? Muhammad ﷺ ! Tous ont dit : c'est **al-Amin**, nous sommes d'accord ! Il a posé la pierre sur un tissu. Chaque tribu a tenu un bord. Ensemble, ils l'ont soulevée, puis il l'a placée lui-même. **Une bonne idée peut rendre la paix à tous.**",
   "sources": [
     {
       "type": "sira",
-      "reference": "Sira d'Ibn Hicham",
-      "note": "Reconstruction de la Kaaba par Quraych et l'arbitrage de la Pierre noire. Passage exact à vérifier par le comité."
+      "reference": "Sira d'Ibn Hicham, récit d'Ibn Ishaq sur la reconstruction de la Kaaba",
+      "note": "Quraych reconstruit la Kaaba ; dispute pour placer la Pierre ; Abu Umayya ibn al-Mughira, le plus âgé, propose de laisser juger le premier qui entrera par la porte de la mosquée ; c'est le Messager d'Allah ﷺ : « Voici al-Amin, nous l'acceptons, voici Muhammad » ; il pose la Pierre sur un vêtement, chaque tribu en tient un bord, puis il la place de sa main. Passage exact à vérifier par le comité."
     },
     {
       "type": "sira",
       "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
-      "note": "Même épisode, le Prophète ﷺ avait 35 ans. Chapitre et page à vérifier par le comité."
+      "note": "Même récit ; le Prophète ﷺ avait trente-cinq ans. Chapitre à vérifier par le comité."
     }
   ],
   "question": {
-    "prompt": "Comment Adam peut-il régler la dispute ?",
+    "prompt": "Comment Ilyes peut-il régler la dispute ?",
     "choices": [
       {
-        "text": "Crier plus fort que les autres pour être capitaine",
+        "text": "Crier plus fort que les autres",
         "correct": false,
-        "feedback": "Crier, ça fâche tout le monde. Le Prophète ﷺ a cherché une solution juste. Essaie encore !"
+        "feedback": "Crier fâche tout le monde. Le Prophète ﷺ a trouvé une idée juste. Essaie encore !"
       },
       {
         "text": "Proposer que chacun soit capitaine à son tour",
         "correct": true,
-        "feedback": "Bravo ! Comme le Prophète ﷺ, tu trouves une solution où chacun a sa part. Tout le monde est content."
+        "feedback": "Bravo ! Comme le Prophète ﷺ, tu trouves une idée où chacun a sa part."
       },
       {
-        "text": "Partir et ne plus jouer avec eux",
+        "text": "Partir et ne plus jouer",
         "correct": false,
-        "feedback": "Partir ne règle pas la dispute. Cherche une idée pour que tout le monde puisse jouer !"
+        "feedback": "Partir ne règle pas la dispute. Cherche une idée pour que tout le monde joue !"
       }
     ]
   },
   "mission": "Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part.",
-  "parent_tip": "Rappelez-lui une dispute récente avec un frère, une sœur ou un ami. Demandez-lui : « Comment al-Amin l'aurait-il réglée ? »"
+  "parent_tip": "Rappelez-lui une dispute récente avec un frère, une sœur ou un ami, et demandez : « Quelle idée aurait rendu la paix à tous ? » La leçon suit « Être juste » : ici, on cherche la solution qui réunit."
 }
