@@ -1,0 +1,59 @@
+{
+  "id": "pratique-invocation-maison",
+  "universe": "pratique",
+  "order": 11,
+  "age_group": "6-7",
+  "title": "L'invocation pour entrer et sortir de la maison",
+  "value": {
+    "name": "Dhikr",
+    "meaning": "se souvenir d'Allah à chaque porte"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Elias rentre de l'école en courant. Il ouvre la porte, lance son cartable, et file dans sa chambre !",
+    "illustration": "porte_maison",
+    "illustration_alt": "La porte d'entrée d'une maison, entrouverte, avec un paillasson et des chaussures rangées"
+  },
+  "video": "pratique-invocation-maison",
+  "story": "Quand on rentre à la maison, que dit-on ? Le Prophète ﷺ nous a appris à dire le nom d'Allah en entrant. Alors, a-t-il dit, le Chaytane ne trouve pas de place pour la nuit chez nous ! Puis on salue ceux qui sont là : **as-salamou 'alaykoum**. Et quand on sort ? On dit : **Bismillah, tawakkaltou 'ala Allah**. Au nom d'Allah, je compte sur Allah. Le Prophète ﷺ a dit qu'on lui répond alors : tu es guidé et protégé. Une porte, un nom : Allah, en entrant comme en sortant. **J'entre avec Bismillah, je sors avec Bismillah.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2018, hadith de Jabir",
+      "note": "Quand l'homme mentionne Allah en entrant chez lui et en mangeant, le Chaytane dit : pas de gîte ni de dîner pour vous. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nur (24), verset 61",
+      "note": "Quand vous entrez dans des maisons, saluez-vous d'une salutation venant d'Allah, bénie et agréable. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 5095, hadith d'Anas",
+      "note": "En sortant : « Bismillah, tawakkaltou 'ala Allah, la hawla wa la quwwata illa billah » ; il lui est dit : tu es guidé, suffi et protégé, et le Chaytane s'écarte. Jugé sahih par al-Albani. Numéro vérifié sur sunnah.com. La fin de la formule est donnée dans le conseil aux parents."
+    }
+  ],
+  "question": {
+    "prompt": "Que dit-on en sortant de la maison ?",
+    "choices": [
+      {
+        "text": "Rien, on part vite",
+        "correct": false,
+        "feedback": "On peut partir vite, mais d'abord deux petits mots ! Lesquels ?"
+      },
+      {
+        "text": "Bismillah, tawakkaltou 'ala Allah",
+        "correct": true,
+        "feedback": "Oui ! Au nom d'Allah, je compte sur Allah."
+      },
+      {
+        "text": "Bonne nuit",
+        "correct": false,
+        "feedback": "Bonne nuit, c'est pour le soir ! Et en sortant de la maison ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis « Bismillah » en entrant et en sortant de la maison, à chaque fois.",
+  "parent_tip": "Collez un petit papier près de la porte : « Bismillah ». La formule complète pour sortir : « Bismillah, tawakkaltou 'ala Allah, la hawla wa la quwwata illa billah » ; apprenez-la ensemble, morceau par morceau."
+}
