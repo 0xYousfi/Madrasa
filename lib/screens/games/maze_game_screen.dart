@@ -198,7 +198,7 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
   void _next() {
     if (_index + 1 >= _boards) {
       _ok = _good >= 2;
-      if (_pause != null) progressStore.markDone('pause:$_pause');
+      if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
       final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
       setState(() => _result = r);
       return;
@@ -238,7 +238,14 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
             Expanded(
               child: r != null
                   ? GameEnd(
-                      title: '$_good labyrinthes bien menés sur $_boards !',
+                      ok: _ok,
+                      title: '$_good labyrinthes bien menés sur $_boards',
+                      facts: [
+                        GameFact('Labyrinthes réussis', '$_good / $_boards', good: _ok),
+                        const GameFact('Pour gagner', '2 labyrinthes en peu de coups'),
+                      ],
+                      level: _level,
+                      game: _id,
                       message: _ok
                           ? 'Bravo ! Tu as bien prévu le chemin de la datte.'
                           : 'Avant de glisser, regarde où la datte va s\'arrêter.',

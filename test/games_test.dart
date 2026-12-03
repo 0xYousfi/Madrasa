@@ -9,6 +9,7 @@ import 'package:explorateurs/models/profiles.dart';
 import 'package:explorateurs/models/progress.dart';
 import 'package:explorateurs/screens/games/catch_game_screen.dart';
 import 'package:explorateurs/screens/games/cube_game_screen.dart';
+import 'package:explorateurs/screens/games/game_common.dart';
 import 'package:explorateurs/screens/games/maze_game_screen.dart';
 import 'package:explorateurs/screens/games/tower_game_screen.dart';
 import 'package:explorateurs/screens/games/games_room_screen.dart';
@@ -173,6 +174,78 @@ void main() {
       }
       expect(find.textContaining('dans ton panier'), findsOneWidget);
       expect(tester.takeException(), isNull);
+    });
+  });
+
+  group('la fin d\'une partie', () {
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      await progressStore.load(profileId: 'enfant3');
+    });
+
+    testWidgets('gagné : « Gagné ! », le détail, et l\'étoile de la pause-jeu', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(MaterialApp(
+        home: Scaffold(
+          body: GameEnd(
+            ok: true,
+            title: '14 dattes dans ton panier',
+            message: 'Bravo.',
+            facts: const [GameFact('Dattes attrapées', '14 / 16', good: true)],
+            record: false,
+            change: 0,
+            level: 2,
+            game: 'dattes',
+            onReplay: () {},
+            color: Colors.brown,
+            fromPath: true,
+          ),
+        ),
+      ));
+      await tester.pump(const Duration(seconds: 3));
+      await tester.pump(const Duration(seconds: 3));
+      expect(find.text('Gagné !'), findsOneWidget);
+      expect(find.text('14 / 16'), findsOneWidget);
+      expect(find.textContaining('une étoile brille'), findsOneWidget);
+      expect(find.text('Continuer mon chemin'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('perdu : « Presque ! » et un encouragement', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(MaterialApp(
+        home: Scaffold(
+          body: GameEnd(
+            ok: false,
+            title: '9 dattes dans ton panier',
+            message: 'Il te manquait 4 dattes.',
+            facts: const [GameFact('Dattes attrapées', '9 / 16', good: false)],
+            record: false,
+            change: 0,
+            level: 2,
+            game: 'dattes',
+            onReplay: () {},
+            color: Colors.brown,
+          ),
+        ),
+      ));
+      await tester.pump(const Duration(seconds: 3));
+      await tester.pump(const Duration(seconds: 3));
+      expect(find.text('Presque !'), findsOneWidget);
+      expect(find.textContaining('Rejoue, tu vas y arriver'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    test('une pause-jeu jouée compte ; gagnée, elle a son étoile', () {
+      progressStore.markPause('graine-1', ok: false);
+      expect(progressStore.done, contains('pause:graine-1'));
+      expect(progressStore.pauseWon('graine-1'), isFalse);
+      progressStore.markPause('graine-1', ok: true);
+      expect(progressStore.pauseWon('graine-1'), isTrue);
     });
   });
 

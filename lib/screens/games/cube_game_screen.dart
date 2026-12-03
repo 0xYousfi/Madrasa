@@ -193,7 +193,7 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
   void _next() {
     if (_round + 1 >= _rounds) {
       _ok = _good >= 4;
-      if (_pause != null) progressStore.markDone('pause:$_pause');
+      if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
       final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
       setState(() => _result = r);
       return;
@@ -235,7 +235,14 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
             Expanded(
               child: r != null
                   ? GameEnd(
-                      title: '$_good cubes bien tournés sur $_rounds !',
+                      ok: _ok,
+                      title: '$_good cubes bien tournés sur $_rounds',
+                      facts: [
+                        GameFact('Bonnes réponses', '$_good / $_rounds', good: _ok),
+                        const GameFact('Pour gagner', '4 bonnes réponses'),
+                      ],
+                      level: _level,
+                      game: _id,
                       message: _ok
                           ? 'Bravo ! Tu sais faire tourner le cube dans ta tête.'
                           : 'Imagine le cube qui tourne, face après face, avant de choisir.',

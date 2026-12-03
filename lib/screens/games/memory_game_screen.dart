@@ -140,7 +140,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
     final cfg = _levels[_level]!;
     _ok = _tries <= cfg.maxTries;
     // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
-    if (_pause != null) progressStore.markDone('pause:$_pause');
+    if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
     final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, maxLevel: 5);
     Future.delayed(const Duration(milliseconds: 700), () {
       if (mounted) setState(() => _result = r);
@@ -165,10 +165,17 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
             Expanded(
               child: r != null
                   ? GameEnd(
-                      title: _ok ? 'Bravo !' : 'Bien joué !',
+                      ok: _ok,
+                      title: 'Toutes les paires trouvées !',
                       message: _ok
-                          ? 'Toutes les paires en $_tries essais.'
-                          : 'Toutes les paires en $_tries essais. Essaie de te souvenir où sont les cartes déjà vues.',
+                          ? 'Bravo, ta mémoire a bien travaillé.'
+                          : 'Pour gagner, souviens-toi où sont les cartes déjà retournées : tu feras moins d\'essais.',
+                      facts: [
+                        GameFact('Tes essais', '$_tries', good: _ok),
+                        GameFact('Pour gagner', '${_levels[_level]!.maxTries} essais ou moins'),
+                      ],
+                      level: _level,
+                      game: _info,
                       record: r.record,
                       change: r.change,
                       onReplay: _start,

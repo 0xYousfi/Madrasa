@@ -129,6 +129,17 @@ class ProgressStore extends ChangeNotifier {
     };
   }
 
+  // ---------- Pauses-jeu ----------
+
+  /// Une pause-jeu compte comme une étape faite dès que la partie est jouée ; gagnée, elle
+  /// donne en plus une étoile sur le chemin.
+  void markPause(String pause, {required bool ok}) {
+    if (ok) _done.add('pause-ok:$pause');
+    markDone('pause:$pause');
+  }
+
+  bool pauseWon(String pause) => _done.contains('pause-ok:$pause');
+
   // ---------- Missions ----------
 
   bool isClaimed(String lessonId) =>

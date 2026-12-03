@@ -86,6 +86,9 @@ class GameStats extends ChangeNotifier {
     return (g?['best'] as Map<String, dynamic>?)?['$level'] as int?;
   }
 
+  /// Victoires de suite au niveau actuel (3 font passer au niveau suivant).
+  int streakOf(String game) => ((_all()[game] as Map<String, dynamic>?)?['ok'] as int?) ?? 0;
+
   /// Nombre de parties jouées à ce jeu.
   int playedOf(String game) => ((_all()[game] as Map<String, dynamic>?)?['hist'] as List?)?.length ?? 0;
 

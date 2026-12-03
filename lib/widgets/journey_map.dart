@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../models/curriculum.dart';
+import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import 'avatar.dart';
@@ -171,6 +172,9 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
   bool _pending = false;
   String? _walkFrom;
   String? _walkTo;
+
+  /// L'étape d'où part la marche (gardée pour choisir la récompense).
+  String? _rewardFrom;
   String? _partyUniverse;
 
   @override
@@ -255,6 +259,7 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
       final from = stops.indexWhere((s) => s.step.key == _seenCurrent);
       if (from >= 0 && focusIndex == from + 1 && stops[from].state == StopState.done) {
         _walkFrom = _seenCurrent;
+        _rewardFrom = _seenCurrent;
         _walkTo = current;
         _pending = true;
         // Remettre la marche au départ après ce dessin (pas pendant la construction).
@@ -288,7 +293,15 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
               duration: const Duration(milliseconds: 900), curve: Curves.easeInOut);
         }
         _move.forward(from: 0);
-        _reward.forward(from: 0);
+        // L'arc-en-ciel récompense une leçon, ou une pause-jeu gagnée ; une pause-jeu jouée
+        // sans gagner fait seulement avancer l'avatar (sans reproche).
+        PathStep? fromStep;
+        for (final s in stops) {
+          if (s.step.key == _rewardFrom) fromStep = s.step;
+        }
+        if (fromStep == null || !fromStep.isPause || progressStore.pauseWon(fromStep.pause!)) {
+          _reward.forward(from: 0);
+        }
       } else if (_partyUniverse != null) {
         _party.forward(from: 0);
       }
@@ -644,6 +657,8 @@ class _StopLabel extends StatelessWidget {
     final hint = switch (state) {
       StopState.current => stop.step.isChallenge ? 'Relever le défi' : 'Commencer',
       StopState.soon => 'Bientôt',
+      StopState.done when stop.step.isPause =>
+        progressStore.pauseWon(stop.step.pause!) ? 'Gagné, une étoile !' : 'Joué · rejoue pour l\'étoile',
       StopState.done => 'Terminé',
       StopState.open => 'Ouvert',
       StopState.locked => null,
@@ -692,6 +707,19 @@ class _StopButton extends StatelessWidget {
     final challenge = stop.step.isChallenge;
     final pause = stop.step.isPause;
     final (Color fill, Color border, Color iconColor, IconData icon) = switch (stop.state) {
+      // Une pause-jeu gagnée brille d'une étoile ; jouée sans gagner, on peut la rejouer.
+      StopState.done when pause && progressStore.pauseWon(stop.step.pause!) => (
+          AppColors.sun,
+          Colors.white,
+          AppColors.sunText,
+          Icons.star_rounded
+        ),
+      StopState.done when pause => (
+          AppColors.green,
+          Colors.white,
+          Colors.white,
+          Icons.extension_rounded
+        ),
       StopState.done => (
           AppColors.green,
           Colors.white,

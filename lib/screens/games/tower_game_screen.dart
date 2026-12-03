@@ -127,7 +127,7 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
   void _next() {
     if (_round + 1 >= _rounds) {
       _ok = _good >= 4;
-      if (_pause != null) progressStore.markDone('pause:$_pause');
+      if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
       final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
       setState(() => _result = r);
       return;
@@ -149,7 +149,14 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
             Expanded(
               child: r != null
                   ? GameEnd(
-                      title: '$_good tours bien comptées sur $_rounds !',
+                      ok: _ok,
+                      title: '$_good tours bien comptées sur $_rounds',
+                      facts: [
+                        GameFact('Bonnes réponses', '$_good / $_rounds', good: _ok),
+                        const GameFact('Pour gagner', '4 bonnes réponses'),
+                      ],
+                      level: _level,
+                      game: _id,
                       message: _ok
                           ? 'Bravo, tu as l\'œil : même les cubes cachés, tu les as trouvés.'
                           : 'Pense aux cubes cachés : tourne la tour avec ton doigt avant de répondre.',
