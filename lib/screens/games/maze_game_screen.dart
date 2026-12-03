@@ -275,8 +275,13 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
                             child: Row(
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
-                                Text(_moves <= _best ? 'Parfait, en $_moves coups !' : 'Arrivée en $_moves coups !',
-                                    style: bodyStyle(15, weight: FontWeight.w800)),
+                                Flexible(
+                                  child: Text(_moves <= _best ? 'Parfait, en $_moves coups !' : 'Arrivée en $_moves coups !',
+                                      textAlign: TextAlign.center,
+                                      maxLines: 2,
+                                      overflow: TextOverflow.ellipsis,
+                                      style: bodyStyle(15, weight: FontWeight.w800)),
+                                ),
                                 const SizedBox(width: 10),
                                 FilledButton(
                                   onPressed: _next,
@@ -301,14 +306,17 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
                                           backgroundColor: Colors.white,
                                           foregroundColor: info.color,
                                           side: BorderSide(color: info.color, width: 2),
-                                          padding: const EdgeInsets.symmetric(vertical: 8),
+                                          padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 2),
                                           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
                                         ),
                                         child: Column(
                                           mainAxisSize: MainAxisSize.min,
                                           children: [
                                             Icon(d.icon, size: 26),
-                                            Text(d.name, style: bodyStyle(12, weight: FontWeight.w800, color: info.color)),
+                                            FittedBox(
+                                              fit: BoxFit.scaleDown,
+                                              child: Text(d.name, style: bodyStyle(12, weight: FontWeight.w800, color: info.color)),
+                                            ),
                                           ],
                                         ),
                                       ),

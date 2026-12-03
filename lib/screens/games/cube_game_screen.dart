@@ -251,8 +251,10 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
                         Text(_phase == 'tour' ? 'Regarde bien toutes les faces…' : 'Quelle face sera devant ?',
                             style: titleStyle(22, color: info.color)),
                         const SizedBox(height: 6),
-                        Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
+                        Wrap(
+                          alignment: WrapAlignment.center,
+                          crossAxisAlignment: WrapCrossAlignment.center,
+                          runSpacing: 4,
                           children: [
                             Text('Le cube tourne ', style: bodyStyle(15, weight: FontWeight.w700)),
                             for (final t in _question) ...[
@@ -324,8 +326,13 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
                               : Row(
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [
-                                    Text(_picked == _answerFace ? 'Oui, c\'est elle !' : 'Regarde : c\'est celle-ci.',
-                                        style: bodyStyle(15, weight: FontWeight.w800)),
+                                    Flexible(
+                                      child: Text(_picked == _answerFace ? 'Oui, c\'est elle !' : 'Regarde : c\'est celle-ci.',
+                                          textAlign: TextAlign.center,
+                                          maxLines: 2,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: bodyStyle(15, weight: FontWeight.w800)),
+                                    ),
                                     const SizedBox(width: 10),
                                     FilledButton(
                                       onPressed: _next,

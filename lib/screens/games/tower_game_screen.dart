@@ -204,11 +204,16 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
                               : Row(
                                   mainAxisAlignment: MainAxisAlignment.center,
                                   children: [
-                                    Text(
-                                      _picked == _cubes.length
-                                          ? 'Oui ! ${_cubes.length} cubes.'
-                                          : 'Il y en a ${_cubes.length} : regarde la tour tourner.',
-                                      style: bodyStyle(15, weight: FontWeight.w800),
+                                    Flexible(
+                                      child: Text(
+                                        _picked == _cubes.length
+                                            ? 'Oui ! ${_cubes.length} cubes.'
+                                            : 'Il y en a ${_cubes.length} : regarde la tour tourner.',
+                                        textAlign: TextAlign.center,
+                                        maxLines: 2,
+                                        overflow: TextOverflow.ellipsis,
+                                        style: bodyStyle(15, weight: FontWeight.w800),
+                                      ),
                                     ),
                                     const SizedBox(width: 10),
                                     FilledButton(
