@@ -1,0 +1,59 @@
+{
+  "id": "coran-ibrahim-kaaba",
+  "universe": "coran",
+  "order": 9,
+  "age_group": "6-7",
+  "title": "Ibrahim et Ismaïl bâtissent la Kaaba",
+  "value": {
+    "name": "Ikhlas",
+    "meaning": "faire de son mieux pour qu'Allah accepte"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Avec son papa, Elias range le garage. Il porte les cartons un par un, et il a très chaud !",
+    "illustration": "pierres_kaaba",
+    "illustration_alt": "Des pierres taillées posées au pied d'un mur en construction, dans une vallée entre des montagnes"
+  },
+  "video": "coran-ibrahim-kaaba",
+  "story": "Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la **Kaaba**. Ibrahim et son fils **Ismaïl** se sont mis au travail. Ismaïl apportait les pierres. Ibrahim les posait, une par une. Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer. Et pendant qu'ils travaillaient, que disaient-ils ? Notre Seigneur, accepte cela de notre part ! Tu es Celui qui entend, Celui qui sait. Ils ne voulaient pas de bravos. Ils voulaient qu'Allah accepte leur travail. **Je fais de mon mieux, et je demande à Allah d'accepter.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), versets 127-128",
+      "note": "Ibrahim et Ismaïl élèvent les assises de la Maison : « Notre Seigneur, accepte ceci de notre part ; c'est Toi l'Audient, l'Omniscient. » Paroles redites sans guillemets ; traduction officielle à choisir par le comité. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hajj (22), verset 26",
+      "note": "Allah indique à Ibrahim l'emplacement de la Maison."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith d'Ibn 'Abbas",
+      "note": "Ismaïl apportait les pierres et Ibrahim bâtissait ; quand la construction s'éleva, il apporta une pierre pour se tenir dessus ; ils disaient : « Notre Seigneur, accepte ceci de notre part. » Numéro (3364) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ?",
+    "choices": [
+      {
+        "text": "Que tout le monde les applaudisse",
+        "correct": false,
+        "feedback": "Ils ne voulaient pas de bravos ! Que demandaient-ils à Allah ?"
+      },
+      {
+        "text": "Qu'Allah accepte leur travail",
+        "correct": true,
+        "feedback": "Oui ! Notre Seigneur, accepte cela de notre part."
+      },
+      {
+        "text": "De finir très vite",
+        "correct": false,
+        "feedback": "Ils ont travaillé pierre par pierre. Et que demandaient-ils ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna », notre Seigneur, accepte de nous.",
+  "parent_tip": "Apprenez-lui « Rabbana taqabbal minna » et dites-le ensemble après une bonne action ou une prière. La leçon prolonge « Ibrahim et son père » : le même Ibrahim, cette fois avec son fils."
+}
