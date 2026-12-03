@@ -1,0 +1,15 @@
+{
+ "01": "[[[\"fr\", \"Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !\"]], []]",
+ "02": "[[[\"fr\", \"Voici deux nouvelles lettres, en forme de petit coin.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_dal\", \"dal\"], [\"fr\", \"n'a pas de point.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_dal\", \"dal\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"dubb\", \"doubb\"], [\"fr\", \": l'ours !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_dhal\", \"dhal\"], [\"fr\", \"a un point au-dessus.\"]], []]",
+ "07": "[[[\"fr\", \"Pour la dire, mets le bout de la langue entre les dents, comme pour\"], [\"enreg\", \"lettre_tha\", \"tha\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"Mais cette fois, avec la voix !\"]], []]",
+ "09": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_dhal\", \"dhal\"], [\"fr\", \"!\"]], []]",
+ "10": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"dhahab\", \"dhahab\"], [\"fr\", \": l'or.\"]], []]",
+ "11": "[[[\"fr\", \"Un secret : elles ne se lient jamais à la lettre suivante.\"]], []]",
+ "12": "[[[\"enreg\", \"lettre_dal\", \"dal\"], [\"fr\", \"sans point,\"], [\"enreg\", \"lettre_dhal\", \"dhal\"], [\"fr\", \"avec un point !\"]], []]",
+ "13": "[[[\"fr\", \"Quel mot veut dire l'or en arabe ?\"]], []]"
+}
