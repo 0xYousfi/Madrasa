@@ -48,15 +48,14 @@ class Surah {
   static Future<Surah> load(int number) => _cache[number] ??= _load(number);
 
   static Future<Surah> _load(int number) async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/quran/$number.json'))
-        as Map<String, dynamic>;
-    Map<String, dynamic>? fr;
-    try {
-      fr = jsonDecode(await rootBundle.loadString('assets/quran/traduction_fr/$number.json'))
-          as Map<String, dynamic>;
-    } catch (_) {
-      fr = null;
-    }
+    // Le texte et la traduction sont demandés en même temps.
+    final text = rootBundle.loadString('assets/quran/$number.json');
+    final translation = rootBundle
+        .loadString('assets/quran/traduction_fr/$number.json')
+        .then<String?>((s) => s, onError: (Object _) => null);
+    final raw = jsonDecode(await text) as Map<String, dynamic>;
+    final frRaw = await translation;
+    final fr = frRaw == null ? null : jsonDecode(frRaw) as Map<String, dynamic>;
     return Surah.fromJson(raw, translation: fr);
   }
 }

@@ -130,13 +130,12 @@ class LessonRepository {
 
   static Future<List<Lesson>> all() => _cache ??= _load();
 
+  /// Toutes les leçons, chargées en même temps (et non l'une après l'autre) :
+  /// sur le web, chaque fichier est une requête au serveur.
   static Future<List<Lesson>> _load() async {
     final index = jsonDecode(await rootBundle.loadString('assets/lessons/index.json')) as List;
-    final lessons = <Lesson>[];
-    for (final file in index) {
-      final raw = await rootBundle.loadString('assets/lessons/$file');
-      lessons.add(Lesson.fromJson(jsonDecode(raw) as Map<String, dynamic>));
-    }
+    final raws = await Future.wait([for (final file in index) rootBundle.loadString('assets/lessons/$file')]);
+    final lessons = [for (final raw in raws) Lesson.fromJson(jsonDecode(raw) as Map<String, dynamic>)];
     lessons.sort((a, b) {
       final byUniverse = a.universe.compareTo(b.universe);
       return byUniverse != 0 ? byUniverse : a.order.compareTo(b.order);
@@ -144,7 +143,17 @@ class LessonRepository {
     return lessons;
   }
 
+  /// Une leçon : si toutes ne sont pas encore chargées, on lit directement son fichier
+  /// (une seule requête), pendant que les autres se chargent derrière.
   static Future<Lesson?> byId(String id) async {
+    if (_cache == null) {
+      all();
+      try {
+        return Lesson.fromJson(jsonDecode(await rootBundle.loadString('assets/lessons/$id.json')) as Map<String, dynamic>);
+      } catch (_) {
+        // Fichier introuvable : on cherche dans la liste complète.
+      }
+    }
     for (final l in await all()) {
       if (l.id == id) return l;
     }

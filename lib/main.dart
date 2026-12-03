@@ -10,6 +10,8 @@ import 'screens/challenge_screen.dart';
 import 'screens/profiles_screen.dart';
 import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
+import 'models/journey.dart';
+import 'models/lesson.dart';
 import 'models/profiles.dart';
 import 'models/progress.dart';
 import 'models/screen_time.dart';
@@ -22,6 +24,9 @@ Future<void> main() async {
   await progressStore.load(profileId: profileStore.active?.id);
   await screenTime.load();
   screenTime.start();
+  // Préchargement, sans attendre : les leçons et le chemin sont prêts quand l'enfant touche une étape.
+  LessonRepository.all();
+  JourneyRepository.levels();
   runApp(const ExplorateursApp());
 }
 
