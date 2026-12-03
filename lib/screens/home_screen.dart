@@ -187,18 +187,7 @@ class _Header extends StatelessWidget {
           label: 'Mission du jour',
           color: AppColors.sunInk,
           background: AppColors.sunBg,
-          onTap: () => showModalBottomSheet<void>(
-            context: context,
-            backgroundColor: AppColors.ground,
-            showDragHandle: true,
-            builder: (_) => ListenableBuilder(
-              listenable: progressStore,
-              builder: (context, _) => const Padding(
-                padding: EdgeInsets.fromLTRB(20, 0, 20, 28),
-                child: MissionCard(),
-              ),
-            ),
-          ),
+          onTap: () => showMissionOfDay(context),
         ),
         const SizedBox(width: 8),
         _RoundIcon(
