@@ -1,0 +1,74 @@
+{
+  "id": "croire-prophetes-messagers",
+  "universe": "croire",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Les prophètes et les messagers",
+  "value": {
+    "name": "Iman",
+    "meaning": "croire en tous les prophètes d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Lina compte sur ses doigts les prophètes qu'elle connaît : Adam, Nouh, Ibrahim… Mais combien y en a-t-il ?",
+    "illustration": "chemin_lumieres",
+    "illustration_alt": "Un long chemin avec des lanternes allumées l'une après l'autre jusqu'à l'horizon"
+  },
+  "video": "croire-prophetes-messagers",
+  "story": "Allah a envoyé des messagers à beaucoup de peuples. Chacun disait la même chose : adorez Allah, Lui seul. Il y a eu Adam, Nouh, Ibrahim, Moussa, 'Issa, et beaucoup d'autres. Allah nous a raconté l'histoire de certains, pas de tous. Le dernier, c'est Muhammad ﷺ : après lui, plus de prophète. Le Prophète ﷺ a dit : les prophètes sont des frères, et leur religion est une. Nous les aimons, et nous croyons en eux tous. Après leur nom, on ajoute : **'alayhi s-salam**, que la paix soit sur lui. **Des prophètes frères, un seul message : adorer Allah.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nahl (16), verset 36",
+      "note": "Dans chaque communauté, un messager : « Adorez Allah. » Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Anbiya (21), verset 25",
+      "note": "Tous les messagers ont reçu la même révélation : pas de divinité en dehors d'Allah."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 164",
+      "note": "Des messagers dont l'histoire nous est racontée, et d'autres non."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ahzab (33), verset 40",
+      "note": "Muhammad ﷺ, le sceau des prophètes."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra",
+      "note": "Les prophètes sont des frères ; leur religion est une. Rapporté au discours indirect. Numéros (Bukhari 3443, Muslim 2365) à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 285",
+      "note": "Nous ne faisons pas de différence entre Ses messagers : on croit en eux tous."
+    }
+  ],
+  "question": {
+    "prompt": "Qui est le dernier des prophètes ?",
+    "choices": [
+      {
+        "text": "Ibrahim",
+        "correct": false,
+        "feedback": "Ibrahim ('alayhi s-salam) est un grand prophète, mais il n'est pas le dernier."
+      },
+      {
+        "text": "Muhammad ﷺ",
+        "correct": true,
+        "feedback": "Oui ! Après lui, il n'y a plus de prophète."
+      },
+      {
+        "text": "Nouh",
+        "correct": false,
+        "feedback": "Nouh ('alayhi s-salam) est venu bien avant. Qui est venu en dernier ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, cite cinq prophètes à un parent, et ajoute « 'alayhi s-salam » après chaque nom.",
+  "parent_tip": "Reprenez les histoires déjà vues dans l'appli (Adam, Nouh, Ibrahim, Moussa) et dites-lui que d'autres l'attendent : Youssouf, Younous… Expliquez que « 'alayhi s-salam » est une invocation de paix pour chacun d'eux."
+}
