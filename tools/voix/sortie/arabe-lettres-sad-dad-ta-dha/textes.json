@@ -1,0 +1,18 @@
+{
+ "01": "[[[\"fr\", \"Dans un livre d'images en arabe, Lina voit une grenouille, un tambour et une boîte.\"]], []]",
+ "02": "[[[\"fr\", \"Voici quatre lettres lourdes : on les dit avec une grosse voix, la bouche bien ronde.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_sad\", \"sad\"], [\"fr\", \"a une petite boucle et une dent.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_sad\", \"sad\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"sunduq\", \"soundouk\"], [\"fr\", \": la boîte !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_dad\", \"dad\"], [\"fr\", \"est pareille, avec un point au-dessus.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_dad\", \"dad\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"difda\", \"difdaa\"], [\"fr\", \": la grenouille !\"]], []]",
+ "09": "[[[\"fr\", \"Puis\"], [\"enreg\", \"lettre_ta_lourd\", \"ta\"], [\"fr\", \": une boucle et un bâton.\"]], []]",
+ "10": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ta_lourd\", \"ta\"], [\"fr\", \"!\"]], []]",
+ "11": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"tabl\", \"tabl\"], [\"fr\", \": le tambour !\"]], []]",
+ "12": "[[[\"fr\", \"Et\"], [\"enreg\", \"lettre_dha\", \"dha\"], [\"fr\", \": la même, avec un point.\"]], []]",
+ "13": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_dha\", \"dha\"], [\"fr\", \"!\"]], []]",
+ "14": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"dharf\", \"dharf\"], [\"fr\", \": l'enveloppe !\"]], []]",
+ "15": "[[[\"fr\", \"Une boucle et une dent, une boucle et un bâton.\"]], []]",
+ "16": "[[[\"fr\", \"Quel mot veut dire la grenouille en arabe ?\"]], []]"
+}
