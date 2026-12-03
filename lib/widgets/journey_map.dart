@@ -1,7 +1,13 @@
+import 'dart:async';
+import 'dart:math' as math;
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../models/curriculum.dart';
+import '../models/universes.dart';
 import '../theme.dart';
+import 'avatar.dart';
 
 /// Un arrêt sur la carte.
 class MapStop {
@@ -78,25 +84,196 @@ const _topPad = 40.0;
 const _bottomPad = 48.0;
 
 /// La carte : un chemin sinueux de bas en haut. Elle s'ouvre sur l'étape en cours.
+///
+/// Animations (toutes dessinées dans le code, aucun fichier à télécharger) :
+/// - l'étape en cours respire (un halo doux) ;
+/// - après une leçon, l'avatar de l'enfant marche jusqu'à l'étape suivante,
+///   le chemin se colore derrière lui, puis le nouveau rond rebondit ;
+/// - des nuages glissent et un oiseau passe de temps en temps ;
+/// - quand un univers est terminé, des feuilles tombent.
+///
+/// Pour la batterie : une seule horloge pour le décor, arrêtée après 40 s sans
+/// toucher l'écran et quand la carte est cachée ; le décor a la taille de l'écran,
+/// pas celle de la carte. Rien ne bouge si « réduire les animations » est activé.
 class JourneyMap extends StatefulWidget {
-  const JourneyMap({super.key, required this.sections, required this.walkedColor});
+  const JourneyMap({
+    super.key,
+    required this.sections,
+    required this.walkedColor,
+    this.avatarId,
+  });
 
   final List<MapSection> sections;
   final Color walkedColor;
+
+  /// Le dessin de l'enfant, posé sur son étape (null : pas d'avatar).
+  final String? avatarId;
 
   @override
   State<JourneyMap> createState() => _JourneyMapState();
 }
 
-class _JourneyMapState extends State<JourneyMap> {
+const _ambientSeconds = 60.0;
+const _idleAfter = Duration(seconds: 40);
+const _avatarSize = 40.0;
+
+class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
   final _controller = ScrollController();
   bool _focused = false;
 
+  /// Le décor (nuages, oiseau, halo) : tourne en boucle tant que l'enfant joue.
+  late final AnimationController _ambient = AnimationController(
+      vsync: this, duration: Duration(milliseconds: (_ambientSeconds * 1000).round()));
+
+  /// La marche de l'avatar vers l'étape suivante, puis le rebond du nouveau rond.
+  late final AnimationController _move =
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 2200), value: 1)
+        ..addStatusListener(_onMoveStatus);
+
+  /// La pluie de feuilles d'un univers terminé.
+  late final AnimationController _party =
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 2800))
+        ..addStatusListener(_onPartyStatus);
+
+  Timer? _idle;
+  bool _reduced = false;
+  bool _started = false;
+
+  // La carte telle que l'enfant l'a vue la dernière fois.
+  bool _seen = false;
+  String? _seenAvatar;
+  String? _seenCurrent;
+  Set<String> _seenUniverses = const {};
+
+  // Ce qu'il reste à jouer.
+  bool _pending = false;
+  String? _walkFrom;
+  String? _walkTo;
+  String? _partyUniverse;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _reduced = MediaQuery.of(context).disableAnimations;
+    if (_reduced) {
+      _idle?.cancel();
+      _ambient.stop();
+    } else if (!_started) {
+      _started = true;
+      _wake();
+    }
+  }
+
   @override
   void dispose() {
+    _idle?.cancel();
+    _ambient.dispose();
+    _move.dispose();
+    _party.dispose();
     _controller.dispose();
     super.dispose();
   }
+
+  /// L'enfant touche l'écran : le décor reprend, pour 40 secondes.
+  void _wake() {
+    if (_reduced) return;
+    if (!_ambient.isAnimating) _ambient.repeat();
+    _idle?.cancel();
+    _idle = Timer(_idleAfter, () {
+      if (mounted) _ambient.stop();
+    });
+  }
+
+  void _onMoveStatus(AnimationStatus status) {
+    if (status != AnimationStatus.completed || !mounted) return;
+    setState(() {
+      _walkFrom = null;
+      _walkTo = null;
+    });
+    if (_partyUniverse != null) _party.forward(from: 0);
+  }
+
+  void _onPartyStatus(AnimationStatus status) {
+    if (status == AnimationStatus.completed && mounted) {
+      setState(() => _partyUniverse = null);
+    }
+  }
+
+  /// Les univers dont toutes les étapes de la carte sont terminées.
+  static Set<String> _completeUniverses(List<MapStop> stops) {
+    final count = <String, int>{};
+    final done = <String, int>{};
+    for (final s in stops) {
+      final u = s.step.universe;
+      if (u == null) continue;
+      count[u] = (count[u] ?? 0) + 1;
+      if (s.state == StopState.done) done[u] = (done[u] ?? 0) + 1;
+    }
+    return {
+      for (final e in count.entries)
+        if (e.value >= 2 && done[e.key] == e.value) e.key,
+    };
+  }
+
+  /// Compare la carte à celle que l'enfant a vue, et prépare les animations.
+  void _noticeChanges(List<MapStop> stops, int focusIndex) {
+    final current = focusIndex >= 0 ? stops[focusIndex].step.key : null;
+    final complete = _completeUniverses(stops);
+    if (!_seen || widget.avatarId != _seenAvatar) {
+      // Première fois, ou un autre enfant : pas d'animation.
+      _seen = true;
+      _seenAvatar = widget.avatarId;
+      _seenCurrent = current;
+      _seenUniverses = complete;
+      return;
+    }
+    final newUniverses = complete.difference(_seenUniverses);
+    if (current != _seenCurrent && current != null && !_reduced) {
+      final from = stops.indexWhere((s) => s.step.key == _seenCurrent);
+      if (from >= 0 && focusIndex == from + 1 && stops[from].state == StopState.done) {
+        _walkFrom = _seenCurrent;
+        _walkTo = current;
+        _pending = true;
+        // Remettre la marche au départ après ce dessin (pas pendant la construction).
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted && _walkTo != null && !_move.isAnimating) _move.value = 0;
+        });
+      }
+    }
+    if (newUniverses.isNotEmpty && !_reduced) {
+      _partyUniverse = newUniverses.first;
+      _pending = true;
+    }
+    _seenCurrent = current;
+    _seenUniverses = complete;
+  }
+
+  /// Lance les animations préparées, une fois la carte de nouveau visible
+  /// (après le retour de la leçon).
+  void _playPending(List<double> stopYs, List<MapStop> stops, double viewportHeight) {
+    if (!_pending || !TickerMode.of(context)) return;
+    _pending = false;
+    Future.delayed(const Duration(milliseconds: 450), () {
+      if (!mounted) return;
+      _wake();
+      final to = stops.indexWhere((s) => s.step.key == _walkTo);
+      if (_walkTo != null && to >= 0) {
+        if (_controller.hasClients) {
+          final target = (stopYs[to] - viewportHeight / 2)
+              .clamp(0.0, _controller.position.maxScrollExtent);
+          _controller.animateTo(target,
+              duration: const Duration(milliseconds: 900), curve: Curves.easeInOut);
+        }
+        _move.forward(from: 0);
+      } else if (_partyUniverse != null) {
+        _party.forward(from: 0);
+      }
+    });
+  }
+
+  /// Avancement de la marche (0 à 1) et du rebond (0 à 1).
+  double get _walkT => const Interval(0.0, 0.7, curve: Curves.easeInOut).transform(_move.value);
+  double get _popT => const Interval(0.7, 1.0).transform(_move.value);
 
   @override
   Widget build(BuildContext context) {
@@ -121,6 +298,7 @@ class _JourneyMapState extends State<JourneyMap> {
     }
     final height = cursor + _topPad;
     final focusIndex = stops.indexWhere((s) => s.state == StopState.current);
+    _noticeChanges(stops, focusIndex);
 
     return LayoutBuilder(builder: (context, viewport) {
       if (!_focused && focusIndex > 0) {
@@ -132,57 +310,156 @@ class _JourneyMapState extends State<JourneyMap> {
           _controller.jumpTo(target);
         });
       }
+      _playPending(stopYs, stops, viewport.maxHeight);
       final width = viewport.maxWidth;
       final centers = [
         for (var i = 0; i < stops.length; i++)
           Offset(width * _xPattern[i % _xPattern.length], height - stopYs[i]),
       ];
-      return SingleChildScrollView(
-        controller: _controller,
-        reverse: true,
-        child: SizedBox(
-          height: height,
-          width: width,
-          child: Stack(
-            children: [
-              Positioned.fill(
-                child: CustomPaint(
-                  painter: _PathPainter(
-                    centers: centers,
-                    states: [for (final s in stops) s.state],
-                    trail: const Color(0x22000000),
-                    walked: widget.walkedColor,
+      final walkFrom = _walkFrom == null ? -1 : stops.indexWhere((s) => s.step.key == _walkFrom);
+      final walkTo = _walkTo == null ? -1 : stops.indexWhere((s) => s.step.key == _walkTo);
+      final walking = walkFrom >= 0 && walkTo == walkFrom + 1;
+      // L'avatar se pose sur l'étape en cours, sinon sur la dernière terminée.
+      final home = focusIndex >= 0 ? focusIndex : stops.lastIndexWhere((s) => s.state == StopState.done);
+
+      return Listener(
+        onPointerDown: (_) => _wake(),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            // Le ciel : à la taille de l'écran, redessiné seul.
+            RepaintBoundary(
+              child: CustomPaint(painter: _SkyPainter(ambient: _ambient, scroll: _controller)),
+            ),
+            SingleChildScrollView(
+              controller: _controller,
+              reverse: true,
+              child: SizedBox(
+                height: height,
+                width: width,
+                child: Stack(
+                  children: [
+                    Positioned.fill(
+                      child: CustomPaint(
+                        painter: _PathPainter(
+                          centers: centers,
+                          states: [for (final s in stops) s.state],
+                          trail: const Color(0x22000000),
+                          walked: widget.walkedColor,
+                          walkIndex: walking ? walkFrom : -1,
+                          walk: _move,
+                        ),
+                      ),
+                    ),
+                    for (var i = 0; i < sections.length; i++)
+                      if (bannerYs[i] != null)
+                        Positioned(
+                          left: 20,
+                          right: 20,
+                          top: height - bannerYs[i]! - (_bannerHeight - 16) / 2,
+                          height: _bannerHeight - 16,
+                          child: _Banner(section: sections[i]),
+                        ),
+                    for (var i = 0; i < stops.length; i++)
+                      ..._stop(stops[i], i, centers[i], width, popping: walking && i == walkTo),
+                    if (widget.avatarId != null && home >= 0)
+                      _avatar(centers, home, walking ? walkFrom : -1),
+                  ],
+                ),
+              ),
+            ),
+            // La pluie de feuilles et le bravo, par-dessus, sans bloquer les doigts.
+            if (_partyUniverse != null)
+              IgnorePointer(
+                child: RepaintBoundary(
+                  child: Stack(
+                    fit: StackFit.expand,
+                    children: [
+                      CustomPaint(painter: _LeavesPainter(_party)),
+                      _PartyBanner(animation: _party, universe: _partyUniverse!),
+                    ],
                   ),
                 ),
               ),
-              for (var i = 0; i < sections.length; i++)
-                if (bannerYs[i] != null)
-                  Positioned(
-                    left: 20,
-                    right: 20,
-                    top: height - bannerYs[i]! - (_bannerHeight - 16) / 2,
-                    height: _bannerHeight - 16,
-                    child: _Banner(section: sections[i]),
-                  ),
-              for (var i = 0; i < stops.length; i++) ..._stop(stops[i], i, centers[i], width),
-            ],
-          ),
+          ],
         ),
       );
     });
   }
 
-  List<Widget> _stop(MapStop stop, int i, Offset c, double width) {
-    final big = stop.state == StopState.current || stop.step.isChallenge;
+  /// L'avatar, au-dessus de son étape ; pendant la marche, il suit le chemin en sautillant.
+  Widget _avatar(List<Offset> centers, int home, int walkFrom) {
+    return AnimatedBuilder(
+      animation: _move,
+      builder: (context, child) {
+        var c = centers[home];
+        var hop = 0.0;
+        if (walkFrom >= 0) {
+          final t = _walkT;
+          final metric = _segment(centers[walkFrom], centers[walkFrom + 1]).computeMetrics().first;
+          c = metric.getTangentForOffset(metric.length * t)?.position ?? c;
+          hop = (math.sin(t * math.pi * 6)).abs() * 8;
+        }
+        return Positioned(
+          left: c.dx - _avatarSize / 2,
+          top: c.dy - 37 - _avatarSize - 4 - hop,
+          width: _avatarSize,
+          height: _avatarSize,
+          child: child!,
+        );
+      },
+      child: IgnorePointer(
+        child: ExcludeSemantics(
+          child: DecoratedBox(
+            decoration: const BoxDecoration(
+              shape: BoxShape.circle,
+              boxShadow: [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+            ),
+            child: Avatar(id: widget.avatarId!, size: _avatarSize),
+          ),
+        ),
+      ),
+    );
+  }
+
+  List<Widget> _stop(MapStop stop, int i, Offset c, double width, {bool popping = false}) {
+    final current = stop.state == StopState.current;
+    final big = current || stop.step.isChallenge;
     final size = big ? 74.0 : 58.0;
     final labelOnRight = c.dx <= width / 2;
     const labelWidth = 150.0;
     final labelLeft = labelOnRight ? c.dx + size / 2 + 10 : c.dx - size / 2 - 10 - labelWidth;
+    Widget button = _StopButton(stop: stop, size: size);
+    if (popping) {
+      // Le nouveau rond apparaît avec un petit rebond, une fois le chemin tracé.
+      button = AnimatedBuilder(
+        animation: _move,
+        builder: (context, child) {
+          final p = _popT;
+          final scale = _move.value < 0.7 ? 0.6 : 0.6 + 0.4 * Curves.elasticOut.transform(p);
+          return Transform.scale(scale: scale, child: child);
+        },
+        child: button,
+      );
+    }
+    const halo = 28.0;
     return [
+      if (current)
+        Positioned(
+          left: c.dx - size / 2 - halo,
+          top: c.dy - size / 2 - halo,
+          width: size + 2 * halo,
+          height: size + 2 * halo,
+          child: IgnorePointer(
+            child: RepaintBoundary(
+              child: CustomPaint(painter: _HaloPainter(_ambient, reduced: _reduced)),
+            ),
+          ),
+        ),
       Positioned(
         left: c.dx - size / 2,
         top: c.dy - size / 2,
-        child: _StopButton(stop: stop, size: size),
+        child: button,
       ),
       Positioned(
         left: labelLeft.clamp(4.0, width - labelWidth - 4),
@@ -191,6 +468,53 @@ class _JourneyMapState extends State<JourneyMap> {
         child: ExcludeSemantics(child: _StopLabel(stop: stop, alignRight: !labelOnRight)),
       ),
     ];
+  }
+}
+
+/// Le bravo d'un univers terminé.
+class _PartyBanner extends StatelessWidget {
+  const _PartyBanner({required this.animation, required this.universe});
+
+  final Animation<double> animation;
+  final String universe;
+
+  @override
+  Widget build(BuildContext context) {
+    final u = universeById(universe);
+    return Align(
+      alignment: const Alignment(0, -0.75),
+      child: AnimatedBuilder(
+        animation: animation,
+        builder: (context, child) {
+          final v = animation.value;
+          final opacity = v < 0.15 ? v / 0.15 : (v > 0.8 ? (1 - v) / 0.2 : 1.0);
+          return Opacity(opacity: opacity.clamp(0.0, 1.0), child: child);
+        },
+        child: Semantics(
+          liveRegion: true,
+          child: Container(
+            margin: const EdgeInsets.symmetric(horizontal: 24),
+            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: u.fg, width: 2),
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(u.icon, color: u.fg, size: 26),
+                const SizedBox(width: 10),
+                Flexible(
+                  child: Text('Bravo ! Tu as fini ${u.label}',
+                      textAlign: TextAlign.center, style: titleStyle(17, color: u.fg)),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
   }
 }
 
@@ -376,19 +700,34 @@ class _StopButton extends StatelessWidget {
   }
 }
 
+/// Une courbe douce entre deux arrêts.
+Path _segment(Offset a, Offset b) {
+  final mid = (a.dy - b.dy) / 2;
+  return Path()
+    ..moveTo(a.dx, a.dy)
+    ..cubicTo(a.dx, a.dy - mid, b.dx, b.dy + mid, b.dx, b.dy);
+}
+
 /// Le chemin : une courbe entre chaque arrêt, colorée jusqu'à l'étape en cours.
+/// Pendant la marche de l'avatar, le morceau parcouru se colore peu à peu.
 class _PathPainter extends CustomPainter {
   _PathPainter({
     required this.centers,
     required this.states,
     required this.trail,
     required this.walked,
-  });
+    required this.walkIndex,
+    required this.walk,
+  }) : super(repaint: walkIndex >= 0 ? walk : null);
 
   final List<Offset> centers;
   final List<StopState> states;
   final Color trail;
   final Color walked;
+
+  /// Le morceau en train d'être parcouru (-1 : aucun).
+  final int walkIndex;
+  final Animation<double> walk;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -398,24 +737,164 @@ class _PathPainter extends CustomPainter {
       final side = c.dx < size.width / 2 ? size.width - 30 : 30.0;
       canvas.drawCircle(Offset(side, c.dy + 18), 12, bush);
     }
+    Paint stroke(Color color) => Paint()
+      ..color = color
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 14
+      ..strokeCap = StrokeCap.round;
     for (var i = 0; i < centers.length - 1; i++) {
-      final a = centers[i];
-      final b = centers[i + 1];
-      final mid = (a.dy - b.dy) / 2;
-      final path = Path()
-        ..moveTo(a.dx, a.dy)
-        ..cubicTo(a.dx, a.dy - mid, b.dx, b.dy + mid, b.dx, b.dy);
-      canvas.drawPath(
-        path,
-        Paint()
-          ..color = states[i] == StopState.done ? walked : trail
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 14
-          ..strokeCap = StrokeCap.round,
-      );
+      final path = _segment(centers[i], centers[i + 1]);
+      if (i == walkIndex) {
+        canvas.drawPath(path, stroke(trail));
+        final t = const Interval(0.0, 0.7, curve: Curves.easeInOut).transform(walk.value);
+        if (t > 0) {
+          final metric = path.computeMetrics().first;
+          canvas.drawPath(metric.extractPath(0, metric.length * t), stroke(walked));
+        }
+      } else {
+        canvas.drawPath(path, stroke(states[i] == StopState.done ? walked : trail));
+      }
     }
   }
 
   @override
-  bool shouldRepaint(covariant _PathPainter old) => true;
+  bool shouldRepaint(covariant _PathPainter old) =>
+      old.walked != walked ||
+      old.trail != trail ||
+      old.walkIndex != walkIndex ||
+      !listEquals(old.centers, centers) ||
+      !listEquals(old.states, states);
+}
+
+/// Le halo qui respire autour de l'étape en cours (une respiration toutes les 2 s).
+class _HaloPainter extends CustomPainter {
+  _HaloPainter(this.ambient, {required this.reduced}) : super(repaint: reduced ? null : ambient);
+
+  final Animation<double> ambient;
+  final bool reduced;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final center = size.center(Offset.zero);
+    final base = size.shortestSide / 2 - 28;
+    final s = ambient.value * _ambientSeconds;
+    final p = reduced ? 0.5 : (math.sin(s * math.pi) + 1) / 2;
+    canvas.drawCircle(
+      center,
+      base + 6 + 16 * p,
+      Paint()..color = AppColors.sun.withValues(alpha: 0.28 * (1 - p) + 0.06),
+    );
+  }
+
+  @override
+  bool shouldRepaint(covariant _HaloPainter old) => old.reduced != reduced;
+}
+
+/// Le ciel derrière la carte : trois nuages qui glissent et, de temps en temps,
+/// un oiseau. Les nuages suivent un peu le défilement (effet de profondeur).
+class _SkyPainter extends CustomPainter {
+  _SkyPainter({required this.ambient, required this.scroll})
+      : super(repaint: Listenable.merge([ambient, scroll]));
+
+  final Animation<double> ambient;
+  final ScrollController scroll;
+
+  // (hauteur relative, vitesse en px/s, décalage, taille)
+  static const _clouds = [
+    (0.12, 9.0, 0.0, 1.0),
+    (0.48, 6.0, 260.0, 0.8),
+    (0.80, 11.0, 520.0, 1.15),
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final s = ambient.value * _ambientSeconds;
+    final offset = scroll.hasClients ? scroll.offset : 0.0;
+    final shade = Paint()..color = const Color(0x0F1D2B24);
+    final white = Paint()..color = Colors.white.withValues(alpha: 0.9);
+    for (final (y, speed, phase, k) in _clouds) {
+      final w = 90 * k;
+      final span = size.width + 2 * w;
+      final x = (s * speed + phase) % span - w;
+      final cy = (y * size.height + offset * 0.3) % (size.height + 80) - 40;
+      _cloud(canvas, Offset(x, cy + 3), k, shade);
+      _cloud(canvas, Offset(x, cy), k, white);
+    }
+    // Un oiseau traverse deux fois par minute, en 7 secondes.
+    for (final (start, leftToRight) in const [(8.0, true), (38.0, false)]) {
+      final p = (s - start) / 7;
+      if (p < 0 || p > 1) continue;
+      final x = leftToRight ? -20 + p * (size.width + 40) : size.width + 20 - p * (size.width + 40);
+      final y = size.height * 0.22 + math.sin(p * 6) * 10;
+      final flap = math.sin(s * 12) * 5;
+      final wing = Paint()
+        ..color = AppColors.ink.withValues(alpha: 0.5)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 2.2
+        ..strokeCap = StrokeCap.round;
+      canvas.drawPath(
+        Path()
+          ..moveTo(x - 9, y - flap)
+          ..quadraticBezierTo(x - 4, y - 5 - flap / 2, x, y)
+          ..quadraticBezierTo(x + 4, y - 5 - flap / 2, x + 9, y - flap),
+        wing,
+      );
+    }
+  }
+
+  void _cloud(Canvas canvas, Offset o, double k, Paint paint) {
+    canvas.drawRRect(
+        RRect.fromRectAndRadius(Rect.fromLTWH(o.dx, o.dy, 90 * k, 22 * k), Radius.circular(11 * k)),
+        paint);
+    canvas.drawCircle(o + Offset(30 * k, 2 * k), 16 * k, paint);
+    canvas.drawCircle(o + Offset(56 * k, 0), 21 * k, paint);
+  }
+
+  @override
+  bool shouldRepaint(covariant _SkyPainter old) => false;
+}
+
+/// Des feuilles (et quelques pétales) qui tombent en se balançant.
+class _LeavesPainter extends CustomPainter {
+  _LeavesPainter(this.party) : super(repaint: party);
+
+  final Animation<double> party;
+
+  static const _colors = [
+    Color(0xFF3B8B4E),
+    Color(0xFF6DAE4F),
+    Color(0xFF97C459),
+    Color(0xFF1F6F4A),
+    AppColors.sun,
+  ];
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final v = party.value;
+    if (v <= 0 || v >= 1) return;
+    final fade = v > 0.85 ? (1 - v) / 0.15 : 1.0;
+    for (var i = 0; i < 26; i++) {
+      final x0 = ((i * 37 + 11) % 100) / 100 * size.width;
+      final delay = (i % 6) * 0.06;
+      final t = ((v - delay) / (1 - delay)).clamp(0.0, 1.0);
+      if (t <= 0) continue;
+      final y = -20 + t * (size.height + 40);
+      final x = x0 + math.sin(t * 6 + i) * 18;
+      final paint = Paint()..color = _colors[i % _colors.length].withValues(alpha: fade);
+      canvas.save();
+      canvas.translate(x, y);
+      canvas.rotate(math.sin(t * 5 + i) * 0.9);
+      canvas.drawPath(
+        Path()
+          ..moveTo(0, -8)
+          ..quadraticBezierTo(7, 0, 0, 8)
+          ..quadraticBezierTo(-7, 0, 0, -8),
+        paint,
+      );
+      canvas.restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _LeavesPainter old) => false;
 }

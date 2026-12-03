@@ -64,6 +64,7 @@ class HomeScreen extends StatelessWidget {
                     Expanded(
                       child: JourneyMap(
                         walkedColor: AppColors.green,
+                        avatarId: profileStore.active?.avatar,
                         sections: [
                           for (var i = 0; i < visible; i++) _section(context, views, i),
                           if (visible < views.length) _teaser(views, visible),

@@ -50,3 +50,13 @@ La carte du chemin passe de `/` à `/carte`. Toucher son dessin sur la carte ram
 4. **Compte parent en ligne (plus tard) :** connexion du parent, synchronisation entre appareils, avec un hébergement dans l'Union européenne. Options à comparer à ce moment-là : Supabase (région UE possible) ou Firebase (région UE possible). Les profils de l'appareil seront repris dans le compte.
 5. **Les trésors**, une fois leurs noms validés par le comité.
 6. **Fait (3 décembre) : le temps d'écran par jour** (`lib/models/screen_time.dart`). Le parent choisit une limite par enfant (sans limite, 10, 15, 20, 30 ou 45 minutes). Le temps compte toutes les 15 secondes, seulement quand un enfant joue, que l'appli est visible et hors de l'espace parents (clés `p.<id>.ecran.limite` et `p.<id>.ecran.jour`). À la limite, une pause douce couvre l'appli : « Changer d'enfant », ou un parent ajoute 15 minutes après la porte parentale. Chaque jour repart de zéro.
+
+## La carte animée (3 décembre 2026)
+
+Validé par le porteur du projet ; l'appli sera surtout utilisée sur téléphone.
+
+- **Tout est dessiné dans le code** (`lib/widgets/journey_map.dart`) : pas de Lottie, Rive, GIF ni vidéo. Poids ajouté : quelques kilo-octets de code.
+- **Ce qui bouge :** le halo de l'étape en cours ; la marche de l'avatar vers l'étape suivante après une leçon (le chemin se colore, puis le nouveau rond rebondit) ; trois nuages et un oiseau ; une pluie de feuilles et un bravo quand toutes les étapes d'un univers sur la carte sont finies.
+- **Batterie et fluidité :** une seule horloge en boucle pour le décor, arrêtée après 40 s sans toucher l'écran et quand la carte est cachée (une leçon par-dessus). Le ciel est une couche à la taille de l'écran, isolée (`RepaintBoundary`), et non une image de toute la carte. Le chemin ne se redessine que s'il change.
+- **Accessibilité :** avec « réduire les animations » activé sur le téléphone, rien ne bouge.
+- Test : `test/journey_map_test.dart`.

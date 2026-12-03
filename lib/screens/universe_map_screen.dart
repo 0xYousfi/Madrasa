@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../app_state.dart';
 import '../models/curriculum.dart';
 import '../models/journey.dart';
+import '../models/profiles.dart';
 import '../models/progress.dart';
 import '../models/tree_stats.dart';
 import '../models/universes.dart';
@@ -260,6 +261,7 @@ class UniverseMapScreen extends StatelessWidget {
                                 ))
                             : JourneyMap(
                                 walkedColor: u.fg,
+                                avatarId: profileStore.active?.avatar,
                                 sections: [
                                   MapSection(stops: [
                                     for (final (step, state) in stops)
