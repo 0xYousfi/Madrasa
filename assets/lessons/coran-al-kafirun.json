@@ -1,0 +1,65 @@
+{
+  "id": "coran-al-kafirun",
+  "universe": "coran",
+  "order": 12,
+  "age_group": "6-7",
+  "title": "Al-Kafirun",
+  "value": {
+    "name": "Tawhid",
+    "meaning": "n'adorer qu'Allah, et être bon avec tous"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le voisin de Hamza n'a pas la même religion que lui. Ils jouent souvent ensemble au ballon.",
+    "illustration": "deux_chemins",
+    "illustration_alt": "Deux chemins qui partent d'un même jardin fleuri, sous un ciel clair"
+  },
+  "video": "coran-al-kafirun",
+  "story": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate **al-Kafirun**. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. **Je n'adore qu'Allah, et je suis bon avec tous.**",
+  "surah": 109,
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham, récit d'Ibn Ishaq",
+      "note": "Des chefs de Quraych proposent : « Nous adorerons ce que tu adores, et tu adoreras ce que nous adorons » ; Allah révèle al-Kafirun. Passage exact à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Kafirun (109), versets 1-6",
+      "note": "Sens selon le tafsir d'as-Sa'di : le désaveu de tout culte autre qu'Allah, dans l'intention et dans l'acte. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Mumtahana (60), verset 8",
+      "note": "Allah n'interdit pas d'être bienfaisant et équitable envers ceux qui ne nous combattent pas pour la religion."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 5055, hadith de Nawfal",
+      "note": "Réciter al-Kafirun puis dormir : c'est un désaveu de l'association. Jugé sahih par al-Albani. Numéro vérifié sur sunnah.com. Pour le conseil aux parents."
+    }
+  ],
+  "question": {
+    "prompt": "Que répond la sourate al-Kafirun au marché des chefs de Quraych ?",
+    "choices": [
+      {
+        "text": "D'accord, on échange",
+        "correct": false,
+        "feedback": "Non ! La sourate dit autre chose. Qui adore-t-on ?"
+      },
+      {
+        "text": "Je n'adore qu'Allah",
+        "correct": true,
+        "feedback": "Oui ! On n'adore qu'Allah, et on reste bon avec tous."
+      },
+      {
+        "text": "Je ne vous parle plus jamais",
+        "correct": false,
+        "feedback": "La sourate ne dit pas cela : avec tout le monde, on reste juste et bon."
+      }
+    ]
+  },
+  "mission": "Ce soir, récite al-Kafirun avec un parent avant de dormir.",
+  "parent_tip": "Le Prophète ﷺ a conseillé de la réciter avant de dormir (Abu Dawud, sahih selon al-Albani). Insistez sur les deux idées ensemble : on n'adore qu'Allah, et on est bon et juste avec les voisins, les amis et les camarades de toutes les religions."
+}
