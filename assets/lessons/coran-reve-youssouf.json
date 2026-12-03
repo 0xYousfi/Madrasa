@@ -1,0 +1,59 @@
+{
+  "id": "coran-reve-youssouf",
+  "universe": "coran",
+  "order": 11,
+  "age_group": "6-7",
+  "title": "Le rêve de Youssouf",
+  "value": {
+    "name": "Hikma",
+    "meaning": "savoir à qui confier ce qu'on vit"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Au réveil, Inès a envie de raconter son rêve. Elle a rêvé qu'elle volait au-dessus de sa ville !",
+    "illustration": "onze_etoiles",
+    "illustration_alt": "Un ciel de nuit avec onze étoiles, la lune et le lever du soleil"
+  },
+  "video": "coran-reve-youssouf",
+  "story": "Youssouf était un jeune garçon, fils du prophète Ya'qoub. Une nuit, il a fait un rêve étonnant. Il a vu onze étoiles, le soleil et la lune se prosterner devant lui ! Au matin, il l'a raconté à son père. Ya'qoub a compris que c'était un beau rêve, un signe d'Allah. Il lui a dit : ne raconte pas ton rêve à tes frères. Que va-t-il se passer ? Toute l'histoire est dans la sourate Youssouf ! Le Prophète ﷺ a dit : un beau rêve vient d'Allah. On le raconte à ceux qu'on aime. Après un mauvais rêve, on demande à Allah de nous protéger. Puis on se tourne de l'autre côté. **Un beau rêve se raconte à ceux qu'on aime.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Yusuf (12), versets 4-6",
+      "note": "Le rêve des onze étoiles, du soleil et de la lune ; « Ne raconte pas ta vision à tes frères » ; Allah va le choisir. Sens selon le tafsir d'as-Sa'di (Ya'qoub comprend que le rêve annonce un rang élevé pour Youssouf). Le complot des frères n'est pas raconté ici."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 7044, hadith d'Abu Qatada",
+      "note": "Le beau rêve vient d'Allah : on ne le raconte qu'à qui l'on aime ; après un mauvais rêve, on demande la protection d'Allah, on crache légèrement trois fois à gauche, on ne le raconte à personne. Numéro vérifié sur sunnah.com. Le crachotement n'est pas dit aux 6-7 ans."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2262, hadith de Jabir",
+      "note": "Après un mauvais rêve : demander trois fois la protection d'Allah contre le Chaytane, et se tourner sur l'autre côté. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Que fait-on après un mauvais rêve ?",
+    "choices": [
+      {
+        "text": "On le raconte à tout le monde",
+        "correct": false,
+        "feedback": "Le Prophète ﷺ a appris autre chose. Que dit-on à Allah ?"
+      },
+      {
+        "text": "On demande la protection d'Allah, et on se tourne sur l'autre côté",
+        "correct": true,
+        "feedback": "Oui ! Puis on se rendort tranquille."
+      },
+      {
+        "text": "On reste réveillé toute la nuit",
+        "correct": false,
+        "feedback": "Pas besoin ! Qu'a appris le Prophète ﷺ à faire ?"
+      }
+    ]
+  },
+  "mission": "Demain matin, raconte un beau rêve à un parent. Et si un mauvais rêve te réveille, demande la protection d'Allah.",
+  "parent_tip": "Apprenez-lui la formule courte « A'oudhou billahi mina ch-chaytani r-rajim ». Si votre enfant fait souvent des cauchemars, rassurez-le : on le dit à Allah, on se retourne, et on se rendort."
+}
