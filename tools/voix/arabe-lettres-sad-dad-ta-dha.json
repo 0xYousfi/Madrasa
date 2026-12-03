@@ -1,0 +1,250 @@
+{
+  "video": "arabe-lettres-sad-dad-ta-dha",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans un livre d'images en arabe, Lina voit une grenouille, un tambour et une boîte.",
+      "dit": "Dans un livre d'images en arabe, Lina voit une grenouille, un tambour et une boîte."
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici quatre lettres « lourdes » : on les dit avec une grosse voix, la bouche bien ronde.",
+      "dit": "Voici quatre lettres lourdes : on les dit avec une grosse voix, la bouche bien ronde."
+    },
+    {
+      "id": "03",
+      "ecrit": "ص (sad) a une petite boucle et une dent.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_sad",
+          "sad"
+        ],
+        [
+          "fr",
+          "a une petite boucle et une dent."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : sad !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_sad",
+          "sad"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans صُنْدُوق (soundouq) : la boîte !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "sunduq",
+          "soundouk"
+        ],
+        [
+          "fr",
+          ": la boîte !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ض (dad) est pareille, avec un point au-dessus.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_dad",
+          "dad"
+        ],
+        [
+          "fr",
+          "est pareille, avec un point au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : dad !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_dad",
+          "dad"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans ضِفْدَع (difda') : la grenouille !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "difda",
+          "difdaa"
+        ],
+        [
+          "fr",
+          ": la grenouille !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Puis ط (ta) : une boucle et un bâton.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "lettre_ta_lourd",
+          "ta"
+        ],
+        [
+          "fr",
+          ": une boucle et un bâton."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Répète après moi : ta !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ta_lourd",
+          "ta"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "11",
+      "ecrit": "Comme dans طَبْل (tabl) : le tambour !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "tabl",
+          "tabl"
+        ],
+        [
+          "fr",
+          ": le tambour !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et ظ (dha) : la même, avec un point.",
+      "dit": [
+        [
+          "fr",
+          "Et"
+        ],
+        [
+          "enreg",
+          "lettre_dha",
+          "dha"
+        ],
+        [
+          "fr",
+          ": la même, avec un point."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Répète après moi : dha !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_dha",
+          "dha"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "14",
+      "ecrit": "Comme dans ظَرْف (dharf) : l'enveloppe !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "dharf",
+          "dharf"
+        ],
+        [
+          "fr",
+          ": l'enveloppe !"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Une boucle et une dent, une boucle et un bâton.",
+      "dit": "Une boucle et une dent, une boucle et un bâton."
+    },
+    {
+      "id": "16",
+      "ecrit": "Quel mot veut dire « la grenouille » en arabe ?",
+      "dit": "Quel mot veut dire la grenouille en arabe ?"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "video": "sira-05-pierre-noire",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…",
+      "dit": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…"
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ avait trente-cinq ans.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "avait trente-cinq ans."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Les gens de La Mecque reconstruisaient la Kaaba.",
+      "dit": [
+        [
+          "fr",
+          "Les gens de La Mecque reconstruisaient la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Arrivés à la Pierre noire, ils se sont disputés.",
+      "dit": "Arrivés à la Pierre noire, ils se sont disputés."
+    },
+    {
+      "id": "05",
+      "ecrit": "Chaque tribu voulait l'honneur de la remettre à sa place.",
+      "dit": "Chaque tribu voulait l'honneur de la remettre à sa place."
+    },
+    {
+      "id": "06",
+      "ecrit": "Une tribu, c'est une très grande famille.",
+      "dit": "Une tribu, c'est une très grande famille."
+    },
+    {
+      "id": "07",
+      "ecrit": "La dispute devenait grave.",
+      "dit": "La dispute devenait grave."
+    },
+    {
+      "id": "08",
+      "ecrit": "Alors le plus âgé a proposé : le premier qui entrera choisira.",
+      "dit": "Alors le plus âgé a proposé : le premier qui entrera choisira."
+    },
+    {
+      "id": "09",
+      "ecrit": "Qui est entré ?",
+      "dit": "Qui est entré ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "Muhammad ﷺ !",
+      "dit": [
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Tous ont dit : c'est al-Amin, nous sommes d'accord !",
+      "dit": [
+        [
+          "fr",
+          "Tous ont dit : c'est"
+        ],
+        [
+          "enreg",
+          "al_amin",
+          "al-Amine"
+        ],
+        [
+          "fr",
+          ", nous sommes d'accord !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il a posé la pierre sur un tissu.",
+      "dit": "Il a posé la pierre sur un tissu."
+    },
+    {
+      "id": "13",
+      "ecrit": "Chaque tribu a tenu un bord.",
+      "dit": "Chaque tribu a tenu un bord."
+    },
+    {
+      "id": "14",
+      "ecrit": "Ensemble, ils l'ont soulevée, puis il l'a placée lui-même.",
+      "dit": "Ensemble, ils l'ont soulevée, puis il l'a placée lui-même."
+    },
+    {
+      "id": "15",
+      "ecrit": "Une bonne idée peut rendre la paix à tous.",
+      "dit": "Une bonne idée peut rendre la paix à tous."
+    },
+    {
+      "id": "16",
+      "ecrit": "Comment Ilyes peut-il régler la dispute ?",
+      "dit": "Comment Ilyes peut-il régler la dispute ?"
+    }
+  ]
+}

@@ -1,30 +1,32 @@
 # Revue pédagogique : La Pierre noire (Sira, 6-7 ans)
 
-**Note : 17 / 20** · prête pour le comité, avec trois améliorations conseillées
+    **Note : 19 / 20** · prête pour le Réalisateur et le comité
 
-**Objectif de la leçon :** régler une dispute avec justice, en trouvant une solution où chacun a sa part (*'adl*).
+    **Objectif de la leçon :** Sulh, trouver une idée qui rend la paix à tous.
 
-## Grille
-| # | Critère | Note | Pourquoi |
-| --- | --- | --- | --- |
-| 1 | Objectif unique | 2 | Une seule valeur, claire. |
-| 2 | Actif | 2 | Trois choix plausibles ; la bonne réponse demande de transposer l'idée du Prophète ﷺ. |
+    ## Vérifications
+    - Critères éliminatoires : aucun (agent Sources : conforme)
+    - Phrases : 11 mots au plus · Histoire : 100 mots · Phrase à retenir : en gras
+    - Lecture à voix haute : environ 45 s
+    - Test de l'enfant : « Tout le monde voulait porter la pierre. Le Prophète ﷺ l'a mise sur un tissu, et tout le monde l'a portée ensemble. »
+
+    ## Grille
+    | # | Critère | Note | Pourquoi |
+    | --- | --- | --- | --- |
+    | 1 | Objectif unique | 2 | Un message : la bonne idée qui rend la paix. |
+| 2 | Actif | 2 | Le mauvais choix « crier » est tentant. |
 | 3 | Sans distraction | 2 | Rien en trop. |
-| 4 | Porteur de sens | 2 | La dispute pour être capitaine est très vécue. |
-| 5 | Geste concret | 1 | « La prochaine fois qu'il y a une dispute » : peut ne jamais arriver, rien à observer aujourd'hui. |
-| 6 | Social | 2 | Conseil aux parents précis et lié à la vie de famille. |
-| 7 | Adapté à l'âge | 1 | Histoire longue (8 phrases), une phrase de 16 mots, et les mots « tribu » et « reconstruisaient la Kaaba » ne sont pas expliqués. |
-| 8 | Douceur | 2 | Retours bienveillants. |
-| 9 | Pas à pas | 1 | L'histoire dit « C'était lui, al-Amin ! » alors que l'étape « Al-Amin » (n° 4) n'est pas encore écrite : l'enfant ne connaît pas encore ce surnom. |
-| 10 | Cohérence islamique | 2 | Récit fidèle aux sources citées. |
+| 4 | Porteur de sens | 2 | La dispute du capitaine. |
+| 5 | Geste concret | 2 | Mission concrète. |
+| 6 | Social | 2 | Le parent fait réfléchir sur une vraie dispute. |
+| 7 | Adapté à l'âge | 2 | 100 mots, rythme vif. |
+| 8 | Douceur | 2 | Aucune violence racontée. |
+| 9 | Pas à pas | 2 | Suit « Être juste » et « Al-Amin ». |
+| 10 | Cohérence islamique | 1 | Passage d'Ibn Hicham à vérifier. |
 
-## Améliorations proposées
-1. **Geste concret** : remplacer la mission par « Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part. »
-2. **Adapté à l'âge** : expliquer le mot nouveau et couper la phrase longue :
-   - « Chaque tribu voulait l'honneur… » devient « Chaque tribu (une très grande famille) voulait l'honneur… »
-   - « Il posa la pierre sur un tissu et demanda à chaque tribu d'en tenir un bord. » devient « Il posa la pierre sur un tissu. Chaque tribu en tint un bord. »
-3. **Pas à pas** : écrire en priorité l'étape « Al-Amin, le digne de confiance », ou, en attendant, remplacer « C'était lui, **al-Amin** ! » par « C'était lui, celui que tous appelaient **al-Amin**, le digne de confiance ! »
+    ## Améliorations proposées
+    1. **Pas à pas** : relier la vidéo au décor de la Kaaba en construction de « Ibrahim et Ismaïl ».
 
 ## Points forts
-- La meilleure question des cinq : la bonne réponse n'est pas une copie de l'histoire, l'enfant doit appliquer l'idée à sa propre vie.
-- L'illustration sans personnage fonctionne très bien.
+- « C'est al-Amin, nous sommes d'accord ! » : la confiance gagnée dans « Al-Amin » porte ses fruits.
+- Le tissu tenu par tous : une image qu'un enfant peut rejouer.

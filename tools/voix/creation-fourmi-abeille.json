@@ -1,0 +1,129 @@
+{
+  "video": "creation-fourmi-abeille",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au parc, Inès regarde une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.",
+      "dit": "Au parc, Inès regarde une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur."
+    },
+    {
+      "id": "02",
+      "ecrit": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » !",
+      "dit": "Dans le Coran, une sourate s'appelle Les fourmis , et une autre Les abeilles !"
+    },
+    {
+      "id": "03",
+      "ecrit": "Un jour, l'armée du prophète Soulaymane passait.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, l'armée du prophète"
+        ],
+        [
+          "enreg",
+          "sulayman",
+          "Soulaymane"
+        ],
+        [
+          "fr",
+          "passait."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Une petite fourmi l'a vue arriver.",
+      "dit": "Une petite fourmi l'a vue arriver."
+    },
+    {
+      "id": "05",
+      "ecrit": "Elle a dit aux autres : rentrez vite chez vous, pour ne pas être écrasées !",
+      "dit": "Elle a dit aux autres : rentrez vite chez vous, pour ne pas être écrasées !"
+    },
+    {
+      "id": "06",
+      "ecrit": "Soulaymane l'a entendue, et il a souri.",
+      "dit": [
+        [
+          "enreg",
+          "sulayman",
+          "Soulaymane"
+        ],
+        [
+          "fr",
+          "l'a entendue, et il a souri."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Puis il a remercié Allah.",
+      "dit": [
+        [
+          "fr",
+          "Puis il a remercié"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et l'abeille ?",
+      "dit": "Et l'abeille ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah lui a appris à faire sa maison dans les montagnes et les arbres.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a appris à faire sa maison dans les montagnes et les arbres."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "De son ventre sort le miel, de toutes les couleurs.",
+      "dit": "De son ventre sort le miel, de toutes les couleurs."
+    },
+    {
+      "id": "11",
+      "ecrit": "Le miel soigne les gens !",
+      "dit": "Le miel soigne les gens !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Qui pense aux autres, dans cette histoire ?",
+      "dit": "Qui pense aux autres, dans cette histoire ?"
+    },
+    {
+      "id": "13",
+      "ecrit": "La fourmi prévient, l'abeille donne.",
+      "dit": "La fourmi prévient, l'abeille donne."
+    },
+    {
+      "id": "14",
+      "ecrit": "Comme la fourmi et l'abeille, je pense aux autres.",
+      "dit": "Comme la fourmi et l'abeille, je pense aux autres."
+    },
+    {
+      "id": "15",
+      "ecrit": "Qu'a fait la petite fourmi en voyant l'armée arriver ?",
+      "dit": "Qu'a fait la petite fourmi en voyant l'armée arriver ?"
+    }
+  ]
+}

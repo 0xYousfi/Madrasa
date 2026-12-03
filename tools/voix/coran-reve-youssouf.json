@@ -1,0 +1,170 @@
+{
+  "video": "coran-reve-youssouf",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au réveil, Inès a envie de raconter son rêve. Elle a rêvé qu'elle volait au-dessus de sa ville !",
+      "dit": "Au réveil, Inès a envie de raconter son rêve. Elle a rêvé qu'elle volait au-dessus de sa ville !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Youssouf était un jeune garçon, fils du prophète Ya'qoub.",
+      "dit": [
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "était un jeune garçon, fils du prophète"
+        ],
+        [
+          "enreg",
+          "yaqub",
+          "Yakoub"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Une nuit, il a fait un rêve étonnant.",
+      "dit": "Une nuit, il a fait un rêve étonnant."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il a vu onze étoiles, le soleil et la lune se prosterner devant lui !",
+      "dit": "Il a vu onze étoiles, le soleil et la lune se prosterner devant lui !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Au matin, il l'a raconté à son père.",
+      "dit": "Au matin, il l'a raconté à son père."
+    },
+    {
+      "id": "06",
+      "ecrit": "Ya'qoub a compris que c'était un beau rêve, un signe d'Allah.",
+      "dit": [
+        [
+          "enreg",
+          "yaqub",
+          "Yakoub"
+        ],
+        [
+          "fr",
+          "a compris que c'était un beau rêve, un signe d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il lui a dit : ne raconte pas ton rêve à tes frères.",
+      "dit": "Il lui a dit : ne raconte pas ton rêve à tes frères."
+    },
+    {
+      "id": "08",
+      "ecrit": "Que va-t-il se passer ?",
+      "dit": "Que va-t-il se passer ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Toute l'histoire est dans la sourate Youssouf !",
+      "dit": [
+        [
+          "fr",
+          "Toute l'histoire est dans la sourate"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Le Prophète ﷺ a dit : un beau rêve vient d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : un beau rêve vient d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "On le raconte à ceux qu'on aime.",
+      "dit": "On le raconte à ceux qu'on aime."
+    },
+    {
+      "id": "12",
+      "ecrit": "Après un mauvais rêve, on demande à Allah de nous protéger.",
+      "dit": [
+        [
+          "fr",
+          "Après un mauvais rêve, on demande à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "de nous protéger."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Puis on se tourne de l'autre côté.",
+      "dit": "Puis on se tourne de l'autre côté."
+    },
+    {
+      "id": "14",
+      "ecrit": "Un beau rêve se raconte à ceux qu'on aime.",
+      "dit": "Un beau rêve se raconte à ceux qu'on aime."
+    },
+    {
+      "id": "15",
+      "ecrit": "Que fait-on après un mauvais rêve ?",
+      "dit": "Que fait-on après un mauvais rêve ?"
+    }
+  ]
+}

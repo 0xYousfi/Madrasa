@@ -1,0 +1,198 @@
+{
+  "video": "pratique-cinq-prieres",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demande-t-il.",
+      "dit": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. C'est quoi, ces heures ? demande-t-il."
+    },
+    {
+      "id": "02",
+      "ecrit": "Chaque jour, le musulman prie cinq fois.",
+      "dit": "Chaque jour, le musulman prie cinq fois."
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Fajr, à l'aube.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "fajr",
+          "Fajr"
+        ],
+        [
+          "fr",
+          ", à l'aube."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Dhouhr, vers midi.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "dhuhr",
+          "Dhouhr"
+        ],
+        [
+          "fr",
+          ", vers midi."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Le 'Asr, l'après-midi.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "asr",
+          "Asr"
+        ],
+        [
+          "fr",
+          ", l'après-midi."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le Maghrib, quand le soleil se couche.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "maghrib",
+          "Maghrib"
+        ],
+        [
+          "fr",
+          ", quand le soleil se couche."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et le 'Icha, quand la nuit est tombée.",
+      "dit": [
+        [
+          "fr",
+          "Et le"
+        ],
+        [
+          "enreg",
+          "isha",
+          "Icha"
+        ],
+        [
+          "fr",
+          ", quand la nuit est tombée."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Un jour, le Prophète ﷺ a posé une question à ses compagnons.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a posé une question à ses compagnons."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Une rivière coule devant ta porte.",
+      "dit": "Une rivière coule devant ta porte."
+    },
+    {
+      "id": "10",
+      "ecrit": "Tu t'y laves cinq fois par jour.",
+      "dit": "Tu t'y laves cinq fois par jour."
+    },
+    {
+      "id": "11",
+      "ecrit": "Restera-t-il de la saleté sur toi ?",
+      "dit": "Restera-t-il de la saleté sur toi ?"
+    },
+    {
+      "id": "12",
+      "ecrit": "Qu'en penses-tu ?",
+      "dit": "Qu'en penses-tu ?"
+    },
+    {
+      "id": "13",
+      "ecrit": "Ils ont dit : non, rien !",
+      "dit": "Ils ont dit : non, rien !"
+    },
+    {
+      "id": "14",
+      "ecrit": "Il a dit : c'est comme les cinq prières : par elles, Allah efface les fautes.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit : c'est comme les cinq prières : par elles,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "efface les fautes."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Cinq prières, cinq rendez-vous avec Allah.",
+      "dit": [
+        [
+          "fr",
+          "Cinq prières, cinq rendez-vous avec"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Quelle prière fait-on quand le soleil se couche ?",
+      "dit": "Quelle prière fait-on quand le soleil se couche ?"
+    }
+  ]
+}

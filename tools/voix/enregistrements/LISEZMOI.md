@@ -86,6 +86,35 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `alayhi_salam` | ʿalayhi s-salām (عَلَيْهِ السَّلَام) | Les prophètes et les messagers |
 | `ismail` | Ismāʿīl (إِسْمَاعِيل) | Ibrahim et Ismaïl bâtissent la Kaaba |
 | `an_numan` | an-Nuʿmān (النُّعْمَان) | Être juste |
+| `bismillah_tawakkaltu` | Bismillāh, tawakkaltu ʿalā Allāh (بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ) | L'invocation de la maison |
+| `ibn_masud` | ʿAbdallāh ibn Masʿūd (عَبْدُ اللَّهِ بْنُ مَسْعُود) | Ne pas se moquer |
+| `siwak` | siwāk (سِوَاك) | Ne pas se moquer |
+| `uhud` | Uḥud (أُحُد) | Ne pas se moquer |
+| `al_amin` | al-Amīn (الأَمِين) | La Pierre noire |
+| `al_asr` | al-ʿAṣr (الْعَصْر), le nom de la sourate | Al-'Asr |
+| `al_kafirun` | al-Kāfirūn (الْكَافِرُون), le nom de la sourate | Al-Kafirun |
+| `quraych` | Quraysh (قُرَيْش) | Al-Kafirun |
+| `fajr` | al-Fajr (الْفَجْر) | Les 5 prières |
+| `dhuhr` | aẓ-Ẓuhr (الظُّهْر) | Les 5 prières |
+| `maghrib` | al-Maghrib (الْمَغْرِب) | Les 5 prières |
+| `isha` | al-ʿIshāʾ (الْعِشَاء) | Les 5 prières |
+| `yusuf` | Yūsuf (يُوسُف) | Le rêve de Youssouf |
+| `yaqub` | Yaʿqūb (يَعْقُوب) | Le rêve de Youssouf |
+| `hira` | Ḥirāʾ (حِرَاء) | La grotte de Hira |
+| `sulayman` | Sulaymān (سُلَيْمَان) | La fourmi et l'abeille |
+| `lettre_sad` | la lettre ṣād (ص) | Lettres ص ض ط ظ |
+| `lettre_dad` | la lettre ḍād (ض) | Lettres ص ض ط ظ |
+| `lettre_ta_lourd` | la lettre ṭāʾ (ط) | Lettres ص ض ط ظ |
+| `lettre_dha` | la lettre ẓāʾ (ظ) | Lettres ص ض ط ظ |
+| `sunduq` | ṣundūq (صُنْدُوق), la boîte | Lettres ص ض ط ظ |
+| `difda` | ḍifdaʿ (ضِفْدَع), la grenouille | Lettres ص ض ط ظ |
+| `tabl` | ṭabl (طَبْل), le tambour | Lettres ص ض ط ظ |
+| `dharf` | ẓarf (ظَرْف), l'enveloppe | Lettres ص ض ط ظ |
+| `syll_ba` | ba (بَ) | Les voyelles |
+| `syll_bi` | bi (بِ) | Les voyelles |
+| `syll_bu` | bu (بُ) | Les voyelles |
+| `syll_ta_ti_tu` | ta, ti, tu (تَ تِ تُ) | Les voyelles |
+| `lettre_waw` | la lettre wāw (و) | Les voyelles |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

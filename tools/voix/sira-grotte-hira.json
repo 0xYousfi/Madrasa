@@ -1,0 +1,210 @@
+{
+  "video": "sira-grotte-hira",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?",
+      "dit": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Près de La Mecque, en haut d'une montagne, il y a une petite grotte : Hira.",
+      "dit": [
+        [
+          "fr",
+          "Près de La Mecque, en haut d'une montagne, il y a une petite grotte :"
+        ],
+        [
+          "enreg",
+          "hira",
+          "Hira"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Muhammad ﷺ aimait y aller seul, pour adorer Allah pendant plusieurs nuits.",
+      "dit": [
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "aimait y aller seul, pour adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "pendant plusieurs nuits."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il avait quarante ans.",
+      "dit": "Il avait quarante ans."
+    },
+    {
+      "id": "05",
+      "ecrit": "Un jour, l'ange Jibril est venu.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, l'ange"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "est venu."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il lui a dit : lis !",
+      "dit": "Il lui a dit : lis !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Il a répondu : je ne sais pas lire.",
+      "dit": "Il a répondu : je ne sais pas lire."
+    },
+    {
+      "id": "08",
+      "ecrit": "Qu'a fait Jibril ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il lui a récité les premiers versets du Coran.",
+      "dit": "Il lui a récité les premiers versets du Coran."
+    },
+    {
+      "id": "10",
+      "ecrit": "Lis, au nom de ton Seigneur qui a créé !",
+      "dit": "Lis, au nom de ton Seigneur qui a créé !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Muhammad ﷺ est rentré chez Khadija, le cœur battant très fort.",
+      "dit": [
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est rentré chez"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          ", le cœur battant très fort."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Khadija l'a rassuré.",
+      "dit": [
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "l'a rassuré."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Tu es bon avec ta famille, tu aides les faibles, tu accueilles les invités.",
+      "dit": "Tu es bon avec ta famille, tu aides les faibles, tu accueilles les invités."
+    },
+    {
+      "id": "14",
+      "ecrit": "Allah ne t'humiliera jamais.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ne t'humiliera jamais."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Le Coran a commencé par un mot : lis !",
+      "dit": "Le Coran a commencé par un mot : lis !"
+    },
+    {
+      "id": "16",
+      "ecrit": "Quel est le premier mot du Coran qu'a reçu le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Quel est le premier mot du Coran qu'a reçu le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

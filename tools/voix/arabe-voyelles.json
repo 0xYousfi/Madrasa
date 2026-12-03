@@ -1,0 +1,141 @@
+{
+  "video": "arabe-voyelles",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans le Coran de la maison, Lina voit de petits traits autour des lettres. À quoi servent-ils ?",
+      "dit": "Dans le Coran de la maison, Lina voit de petits traits autour des lettres. À quoi servent-ils ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Les lettres arabes ont besoin de petits signes pour chanter : ce sont les voyelles.",
+      "dit": "Les lettres arabes ont besoin de petits signes pour chanter : ce sont les voyelles."
+    },
+    {
+      "id": "03",
+      "ecrit": "La fatha est un petit trait au-dessus.",
+      "dit": "La fatha est un petit trait au-dessus."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle fait « a » : بَ, ba !",
+      "dit": [
+        [
+          "fr",
+          "Elle fait a :"
+        ],
+        [
+          "enreg",
+          "syll_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "La kasra est un petit trait en dessous.",
+      "dit": "La kasra est un petit trait en dessous."
+    },
+    {
+      "id": "06",
+      "ecrit": "Elle fait « i » : بِ, bi !",
+      "dit": [
+        [
+          "fr",
+          "Elle fait i :"
+        ],
+        [
+          "enreg",
+          "syll_bi",
+          "bi"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "La damma est une petite boucle au-dessus, comme un petit و.",
+      "dit": [
+        [
+          "fr",
+          "La damma est une petite boucle au-dessus, comme un petit"
+        ],
+        [
+          "enreg",
+          "lettre_waw",
+          "waw"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Elle fait « ou » : بُ, bou !",
+      "dit": [
+        [
+          "fr",
+          "Elle fait ou :"
+        ],
+        [
+          "enreg",
+          "syll_bu",
+          "bou"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Sans voyelle, on ne sait pas comment dire la lettre.",
+      "dit": "Sans voyelle, on ne sait pas comment dire la lettre."
+    },
+    {
+      "id": "10",
+      "ecrit": "Avec elles, tu peux lire.",
+      "dit": "Avec elles, tu peux lire."
+    },
+    {
+      "id": "11",
+      "ecrit": "Essaie : تَ, تِ, تُ !",
+      "dit": [
+        [
+          "fr",
+          "Essaie :"
+        ],
+        [
+          "enreg",
+          "syll_ta_ti_tu",
+          "ta, ti, tou"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Fatha « a », kasra « i », damma « ou ».",
+      "dit": "Fatha a , kasra i , damma ou ."
+    },
+    {
+      "id": "13",
+      "ecrit": "Comment se lit بِ ?",
+      "dit": "Comment se lit بِ ?"
+    }
+  ]
+}

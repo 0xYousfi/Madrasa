@@ -1,0 +1,151 @@
+{
+  "video": "bon-caractere-ne-pas-se-moquer",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, des enfants rient des grosses lunettes de Théo. Ilyes a envie de rire aussi…",
+      "dit": "À la récré, des enfants rient des grosses lunettes de Théo. Ilyes a envie de rire aussi…"
+    },
+    {
+      "id": "02",
+      "ecrit": "'Abdallah ibn Mas'oud était un compagnon du Prophète ﷺ.",
+      "dit": [
+        [
+          "enreg",
+          "ibn_masud",
+          "Abdallah ibn Massoud"
+        ],
+        [
+          "fr",
+          "était un compagnon du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il avait des jambes très fines.",
+      "dit": "Il avait des jambes très fines."
+    },
+    {
+      "id": "04",
+      "ecrit": "Un jour, il est monté dans un arbre pour cueillir un siwak.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, il est monté dans un arbre pour cueillir un"
+        ],
+        [
+          "enreg",
+          "siwak",
+          "siwak"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "C'est une petite branche pour se brosser les dents.",
+      "dit": "C'est une petite branche pour se brosser les dents."
+    },
+    {
+      "id": "06",
+      "ecrit": "Le vent le faisait se balancer.",
+      "dit": "Le vent le faisait se balancer."
+    },
+    {
+      "id": "07",
+      "ecrit": "Des gens ont ri de ses jambes fines.",
+      "dit": "Des gens ont ri de ses jambes fines."
+    },
+    {
+      "id": "08",
+      "ecrit": "Qu'a dit le Prophète ﷺ, à ton avis ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a dit le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", à ton avis ?"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il a dit : auprès d'Allah, elles pèsent plus lourd que la montagne d'Ouhoud !",
+      "dit": [
+        [
+          "fr",
+          "Il a dit : auprès d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", elles pèsent plus lourd que la montagne d'"
+        ],
+        [
+          "enreg",
+          "uhud",
+          "Ouhoud"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Allah ne regarde pas nos corps : Il regarde nos cœurs et nos actions.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ne regarde pas nos corps : Il regarde nos cœurs et nos actions."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Et dans le Coran, Il dit : ne vous moquez pas les uns des autres.",
+      "dit": "Et dans le Coran, Il dit : ne vous moquez pas les uns des autres."
+    },
+    {
+      "id": "12",
+      "ecrit": "Je ne me moque de personne.",
+      "dit": "Je ne me moque de personne."
+    },
+    {
+      "id": "13",
+      "ecrit": "Des enfants rient des lunettes de Théo. Que fait Ilyes ?",
+      "dit": "Des enfants rient des lunettes de Théo. Que fait Ilyes ?"
+    }
+  ]
+}

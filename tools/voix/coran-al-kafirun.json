@@ -1,0 +1,193 @@
+{
+  "video": "coran-al-kafirun",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le voisin de Hamza n'a pas la même religion que lui. Ils jouent souvent ensemble au ballon.",
+      "dit": "Le voisin de Hamza n'a pas la même religion que lui. Ils jouent souvent ensemble au ballon."
+    },
+    {
+      "id": "02",
+      "ecrit": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "À La Mecque, des chefs de"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "sont venus voir le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu.",
+      "dit": "Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu."
+    },
+    {
+      "id": "04",
+      "ecrit": "Qu'allait-il répondre ?",
+      "dit": "Qu'allait-il répondre ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah a fait descendre la sourate al-Kafirun.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a fait descendre la sourate"
+        ],
+        [
+          "enreg",
+          "al_kafirun",
+          "al-Kafiroune"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "109001"
+        ],
+        [
+          "coran",
+          "109002"
+        ],
+        [
+          "coran",
+          "109003"
+        ],
+        [
+          "coran",
+          "109004"
+        ],
+        [
+          "coran",
+          "109005"
+        ],
+        [
+          "coran",
+          "109006"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Elle dit : je n'adore pas ce que vous adorez.",
+      "dit": "Elle dit : je n'adore pas ce que vous adorez."
+    },
+    {
+      "id": "07",
+      "ecrit": "Et elle finit par : à vous votre religion, et à moi ma religion.",
+      "dit": "Et elle finit par : à vous votre religion, et à moi ma religion."
+    },
+    {
+      "id": "08",
+      "ecrit": "On n'adore qu'Allah, sans mélange.",
+      "dit": [
+        [
+          "fr",
+          "On n'adore qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", sans mélange."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et avec tout le monde, on reste juste et bon.",
+      "dit": "Et avec tout le monde, on reste juste et bon."
+    },
+    {
+      "id": "10",
+      "ecrit": "Allah le dit aussi dans le Coran.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "le dit aussi dans le Coran."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Je n'adore qu'Allah, et je suis bon avec tous.",
+      "dit": [
+        [
+          "fr",
+          "Je n'adore qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", et je suis bon avec tous."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Que répond la sourate al-Kafirun au marché des chefs de Quraych ?",
+      "dit": [
+        [
+          "fr",
+          "Que répond la sourate"
+        ],
+        [
+          "enreg",
+          "al_kafirun",
+          "al-Kafiroune"
+        ],
+        [
+          "fr",
+          "au marché des chefs de"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

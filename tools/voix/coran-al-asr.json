@@ -1,0 +1,155 @@
+{
+  "video": "coran-al-asr",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Yanis a passé tout l'après-midi sur la tablette. Le soir, il se demande : qu'ai-je fait de ma journée ?",
+      "dit": "Yanis a passé tout l'après-midi sur la tablette. Le soir, il se demande : qu'ai-je fait de ma journée ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Al-'Asr est une petite sourate de trois versets.",
+      "dit": [
+        [
+          "enreg",
+          "al_asr",
+          "Al-Asr"
+        ],
+        [
+          "fr",
+          "est une petite sourate de trois versets."
+        ],
+        [
+          "coran",
+          "103001"
+        ],
+        [
+          "coran",
+          "103002"
+        ],
+        [
+          "coran",
+          "103003"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah commence par jurer par le temps.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "commence par jurer par le temps."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le temps est précieux : une minute passée ne revient jamais.",
+      "dit": "Le temps est précieux : une minute passée ne revient jamais."
+    },
+    {
+      "id": "05",
+      "ecrit": "Puis Allah dit que l'homme est perdant.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit que l'homme est perdant."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Tout le monde ?",
+      "dit": "Tout le monde ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "Non !",
+      "dit": "Non !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Sauf ceux qui ont quatre choses.",
+      "dit": "Sauf ceux qui ont quatre choses."
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils croient en Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ils croient en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ils font de bonnes actions.",
+      "dit": "Ils font de bonnes actions."
+    },
+    {
+      "id": "11",
+      "ecrit": "Ils se conseillent la vérité.",
+      "dit": "Ils se conseillent la vérité."
+    },
+    {
+      "id": "12",
+      "ecrit": "Et ils se conseillent la patience.",
+      "dit": "Et ils se conseillent la patience."
+    },
+    {
+      "id": "13",
+      "ecrit": "Quatre choses pour ne rien perdre de son temps !",
+      "dit": "Quatre choses pour ne rien perdre de son temps !"
+    },
+    {
+      "id": "14",
+      "ecrit": "Mon temps est précieux : je le remplis de bien.",
+      "dit": "Mon temps est précieux : je le remplis de bien."
+    },
+    {
+      "id": "15",
+      "ecrit": "Selon al-'Asr, qui ne perd pas son temps ?",
+      "dit": [
+        [
+          "fr",
+          "Selon al-"
+        ],
+        [
+          "enreg",
+          "asr",
+          "Asr"
+        ],
+        [
+          "fr",
+          ", qui ne perd pas son temps ?"
+        ]
+      ]
+    }
+  ]
+}

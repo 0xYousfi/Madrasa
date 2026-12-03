@@ -8,12 +8,14 @@ import skia
 import v_lettres as V
 from decors import appear, question_card, refrain
 from film import Film
-from kit import W, H, INK, blink_at, clamp01, ease, kid, paint, poly, pop, vgrad
+from kit import W, H, INK, blink_at, clamp01, ease, kid, mix, paint, poly, pop, vgrad
+from v_pousse_1 import question_mark
 from v_lettres import ORANGE, PECHE, draw_word, label, pair_letter, peach, repeat, shape, word_card, fig_lina
 
 # Chaque famille : la lettre sans point, et sa sœur avec ses points (pris dans la police).
-V.PAIR.update({'ra': ('ر', 'ر'), 'zay': ('ر', 'ز'), 'sin': ('س', 'س'), 'shin': ('س', 'ش')})
-NAMES = {'ra': 'ra', 'zay': 'zay', 'sin': 'sine', 'shin': 'chine'}
+V.PAIR.update({'ra': ('ر', 'ر'), 'zay': ('ر', 'ز'), 'sin': ('س', 'س'), 'shin': ('س', 'ش'),
+               'sad': ('ص', 'ص'), 'dad': ('ص', 'ض'), 'tta': ('ط', 'ط'), 'dha': ('ط', 'ظ')})
+NAMES = {'ra': 'ra', 'zay': 'zay', 'sin': 'sine', 'shin': 'chine', 'sad': 'sad', 'dad': 'dad', 'tta': 'ta', 'dha': 'dha'}
 
 
 def pomegranate(c, t):
@@ -107,8 +109,162 @@ def no_link(word, rid, who):
     return draw
 
 
+def box(c, t):
+    c.drawRect(skia.Rect(-80, -40, 80, 60), paint(0xB98E62))
+    poly(c, [(-90, -40), (90, -40), (70, -70), (-70, -70)], 0xD9A97A)
+    c.drawRect(skia.Rect(-10, -70, 10, 60), paint(0xE8705F))
+
+
+def frog(c, t):
+    j = abs(math.sin(t * 3)) * 16
+    c.save(); c.translate(0, -j)
+    c.drawOval(skia.Rect(-80, -40, 80, 60), paint(0x5FA36B))
+    for x in (-40, 40):
+        c.drawCircle(x, -44, 24, paint(0x5FA36B)); c.drawCircle(x, -46, 12, paint(0xFFFFFF)); c.drawCircle(x, -46, 6, paint(INK))
+    m = skia.Path(); m.addArc(skia.Rect(-40, -10, 40, 30), 20, 140)
+    c.drawPath(m, paint(INK, stroke=4))
+    c.restore()
+
+
+def drum(c, t):
+    c.drawRect(skia.Rect(-80, -30, 80, 60), paint(0xC0504D))
+    c.drawOval(skia.Rect(-80, -55, 80, -5), paint(0xF4E3C2))
+    for k in range(5):
+        c.drawLine(-80 + k * 40, -30, -60 + k * 40, 60, paint(0xF2C14E, stroke=4))
+    hit = abs(math.sin(t * 4))
+    c.drawLine(60, -120 + 30 * hit, 10, -40, paint(0x8B6B47, stroke=8))
+
+
+def envelope(c, t):
+    c.drawRect(skia.Rect(-100, -60, 100, 60), paint(0xFFFFFF))
+    c.drawRect(skia.Rect(-100, -60, 100, 60), paint(0xB8C2CC, stroke=4))
+    poly(c, [(-100, -60), (0, 10), (100, -60)], 0xE6EBEF)
+    c.drawLine(-100, -60, 0, 10, paint(0xB8C2CC, stroke=4)); c.drawLine(100, -60, 0, 10, paint(0xB8C2CC, stroke=4))
+
+
+def sit_livre(c, t, d, m):
+    """Un livre d'images ouvert : une grenouille, un tambour, une boîte ; Lina regarde."""
+    vgrad(c, 0xFFF6E6, 0xFBEBD0, 0, 430)
+    c.drawRect(skia.Rect(0, 430, W, H), paint(0xB5804D))
+    c.save(); c.translate(560, 440)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-380, -230, 380, 160), 16, 16), paint(0xFFFFFF))
+    c.drawLine(0, -230, 0, 160, paint(0xD9D0C0, stroke=4))
+    for k, (pic, x, y) in enumerate(((frog, -190, -60), (drum, 190, -60), (box, -190, 110))):
+        c.save(); c.translate(x, y); c.scale(0.7, 0.7); pic(c, t); c.restore()
+    c.restore()
+    kid(c, 1120, 680, 1.0, look=-0.8, blink=blink_at(t, 0.5), bob=math.sin(t * 2),
+        skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
+
+
+def heavy_families(c, t, d, m):
+    """Les lettres lourdes : la boucle et la dent (ص ض), la boucle et le bâton (ط ظ). Une grosse voix !"""
+    peach(c)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(700, 170, 1220, 720), 40, 40), paint(0xFFFFFF, 120))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60, 170, 640, 720), 40, 40), paint(0xFFFFFF, 120))
+    for k, (key, x) in enumerate((('sad', 1090), ('dad', 830), ('tta', 500), ('dha', 220))):
+        sc = pop(t, 0.3 + k * 0.4)
+        if sc <= 0:
+            continue
+        c.save(); c.translate(x, 420); c.scale(sc, sc); c.translate(-x, -420)
+        pair_letter(c, key, x, 470, 200)
+        c.restore()
+        label(c, NAMES[key], x, 650, 46)
+    for r in range(3):   # la grosse voix
+        rr = 40 + r * 26 + ((t * 40) % 26)
+        q = skia.Path(); q.addArc(skia.Rect(W / 2 - rr, 120 - rr, W / 2 + rr, 120 + rr), 200, 140)
+        c.drawPath(q, paint(ORANGE, int(160 * (1 - r / 3)), stroke=6))
+
+
+def plan_lourdes(film):
+    return [
+        ('01_situation', sit_livre, ['01'], 0.8, 0.8, dict(top=True)),
+        ('02_familles', heavy_families, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
+        ('03_sad', pair_word('sad', '03', '05', 'صُنْدُوق', box), ['03'], 0.6, 0.6, dict(top=True)),
+        ('04_sad_repeter', repeat('sad', '04'), ['04'], 0.4, 3.0, dict(top=True)),
+        ('05_sad_mot', pair_word('sad', '03', '05', 'صُنْدُوق', box), ['05'], 0.4, 1.0, dict(top=True)),
+        ('06_dad', pair_word('dad', '06', '08', 'ضِفْدَع', frog), ['06'], 0.6, 0.6, dict(top=True)),
+        ('07_dad_repeter', repeat('dad', '07'), ['07'], 0.4, 3.0, dict(top=True)),
+        ('08_dad_mot', pair_word('dad', '06', '08', 'ضِفْدَع', frog), ['08'], 0.4, 1.0, dict(top=True)),
+        ('09_ta', pair_word('tta', '09', '11', 'طَبْل', drum), ['09'], 0.6, 0.6, dict(top=True)),
+        ('10_ta_repeter', repeat('tta', '10'), ['10'], 0.4, 3.0, dict(top=True)),
+        ('11_ta_mot', pair_word('tta', '09', '11', 'طَبْل', drum), ['11'], 0.4, 1.0, dict(top=True)),
+        ('12_dha', pair_word('dha', '12', '14', 'ظَرْف', envelope), ['12'], 0.6, 0.6, dict(top=True)),
+        ('13_dha_repeter', repeat('dha', '13'), ['13'], 0.4, 3.0, dict(top=True)),
+        ('14_dha_mot', pair_word('dha', '12', '14', 'ظَرْف', envelope), ['14'], 0.4, 1.2, dict(top=True)),
+        ('15_retenir', lambda c, t, d, m: refrain(c, t, 'Une boucle et une dent, une boucle et un bâton.', color=ORANGE,
+                                                  bg=(PECHE, 0xFFF8F1), arabic='ص ض     ط ظ'), ['15'], 0.6, 1.8, dict(no_caption=True)),
+        ('16_question', lambda c, t, d, m: question_card(c, t, ['Quel mot veut dire', '« la grenouille » en arabe ?'], fig_lina),
+         ['16'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+    ]
+
+
+# ---------- Les voyelles ----------
+
+def sit_coran(c, t, d, m):
+    vgrad(c, 0xFFF6E6, 0xFBEBD0, 0, 430)
+    c.drawRect(skia.Rect(0, 430, W, H), paint(0xB5804D))
+    c.save(); c.translate(560, 420)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-300, -200, 300, 160), 14, 14), paint(0xFFFDF5))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-286, -186, 286, 146), 12, 12), paint(0xC9A24A, stroke=4))
+    draw_word(c, 'بِسْمِ اللَّهِ', 0, -40, 80, INK)
+    c.restore()
+    g = 0.6 + 0.4 * math.sin(t * 2)
+    c.drawCircle(700, 360, 90, paint(0x8B6B47, stroke=10))   # une loupe sur les petits signes
+    c.drawLine(764, 424, 840, 500, paint(0x8B6B47, stroke=16))
+    c.drawCircle(700, 360, 84, paint(0xFFFFFF, int(60 * g)))
+    kid(c, 1120, 680, 1.0, look=-0.8, blink=blink_at(t, 0.5), bob=math.sin(t * 2),
+        skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
+
+
+def vowel(word, sound, rid, x=W / 2, size=300):
+    """La lettre avec sa voyelle (en couleur), et le son en dessous."""
+    def draw(c, t, d, m):
+        peach(c)
+        a = appear(t, m, rid, 0.2)
+        draw_word(c, word, x, 440, size, INK, hi=ORANGE)
+        label(c, sound, x, 700, 70, a=int(255 * a))
+    return draw
+
+
+def mute_ba(c, t, d, m):
+    peach(c)
+    draw_word(c, 'ب', W / 2, 470, 300, mix(INK, 0xFFFFFF, 0.4))
+    question_mark(c, 860, 220, pop(t, 0.8))
+
+
+def three_rows(word_list, rid):
+    def draw(c, t, d, m):
+        peach(c)
+        for k, (w, s) in enumerate(word_list):
+            x = 980 - k * 340
+            a = appear(t, m, rid, 0.3 + k * 0.6)
+            draw_word(c, w, x, 430, 220, INK, hi=ORANGE)
+            label(c, s, x, 620, 60, a=int(255 * a))
+    return draw
+
+
+def plan_voyelles(film):
+    return [
+        ('01_situation', sit_coran, ['01'], 0.8, 0.8, dict(top=True)),
+        ('02_muette', mute_ba, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
+        ('03_fatha', vowel('بَ', 'ba', '04'), ['03', '04'], 0.6, 0.8, dict(top=True)),
+        ('04_kasra', vowel('بِ', 'bi', '06'), ['05', '06'], 0.6, 0.8, dict(top=True)),
+        ('05_damma', vowel('بُ', 'bou', '08'), ['07', '08'], 0.6, 0.8, dict(top=True)),
+        ('06_lire', three_rows([('بَ', 'ba'), ('بِ', 'bi'), ('بُ', 'bou')], '09'), ['09', '10'], 0.6, 0.8, dict(top=True)),
+        ('07_essaie', three_rows([('تَ', 'ta'), ('تِ', 'ti'), ('تُ', 'tou')], '11'), ['11'], 0.4, 3.0, dict(top=True)),
+        ('08_retenir', lambda c, t, d, m: refrain(c, t, 'Fatha « a », kasra « i », damma « ou ».', color=ORANGE,
+                                                  bg=(PECHE, 0xFFF8F1), arabic='بَ   بِ   بُ'), ['12'], 0.6, 1.8, dict(no_caption=True)),
+        ('09_question', lambda c, t, d, m: question_card(c, t, ['Comment se lit', 'بِ ?'], fig_lina),
+         ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+    ]
+
+
 def plan(video):
     film = Film(video)
+    if video == 'arabe-lettres-sad-dad-ta-dha':
+        return film, plan_lourdes(film)
+    if video == 'arabe-voyelles':
+        return film, plan_voyelles(film)
     P = [
         ('01_situation', sit_marche, ['01'], 0.8, 0.8, dict(top=True)),
         ('02_familles', two_families, ['02'], 0.6, 0.8, dict(iris=True, top=True)),

@@ -28,7 +28,7 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les ablutions dans l'ordre](jeu-ablutions.md) | Pratique | 16 / 20 | 19 / 20 | Ordre simplifié à valider par le comité |
 | [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | **18 / 20 (nouvelle chaîne)** | Avis du comité sur l'image forte (la place à l'ombre de la Kaaba) |
 | [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 19 / 20 | Un mauvais choix trop visible |
-| [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Histoire encore un peu longue (10 phrases) |
+| [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Réécrite le 4 décembre 2026 (style du chemin, valeur sulh) ; passage d'Ibn Hicham |
 | [Allah voit et entend tout](croire-allah-entend-voit.md) | Ma Foi | nouvelle chaîne (niveau 2) | 18 / 20 | Traduction de Ta-Ha 20:46 |
 | [An-Nas](coran-an-nas.md) | Coran | nouvelle chaîne (niveau 2) | 18 / 20 | **Récitation audio par une vraie voix** |
 | [Chez Halima](sira-chez-halima.md) | Sira | nouvelle chaîne (niveau 2) | 18 / 20 | Avis du comité sur le récit d'Ibn Ishaq |
@@ -54,6 +54,16 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les prophètes et les messagers](croire-prophetes-messagers.md) | Foi | nouvelle chaîne (niveau 3) | 19 / 20 | Nabi / rasoul non expliqué |
 | [Ibrahim et Ismaïl bâtissent la Kaaba](coran-ibrahim-kaaba.md) | Coran | nouvelle chaîne (niveau 3) | 19 / 20 | Traduction de 2:127 |
 | [Être juste](bon-caractere-etre-juste.md) | Bon Caractère | nouvelle chaîne (niveau 3) | 19 / 20 | Le don repris par le papa |
+| [Al-'Asr](coran-al-asr.md) | Coran | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | Traduction de 103:2 |
+| [Les lettres ص ض ط ظ](arabe-lettres-sad-dad-ta-dha.md) | Arabe | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | Prononciation de ض et ظ |
+| [Les 5 prières de la journée](pratique-cinq-prieres.md) | Pratique | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
+| [Ne pas se moquer](bon-caractere-ne-pas-se-moquer.md) | Bon Caractère | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | Hadith d'Ahmad (sahih li ghayrihi) |
+| [Le rêve de Youssouf](coran-reve-youssouf.md) | Coran | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | 117 mots, à lire lentement |
+| [La grotte de Hira : « Lis ! »](sira-grotte-hira.md) | Sira | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | L'étreinte de l'ange non racontée |
+| [L'invocation pour entrer et sortir de la maison](pratique-invocation-maison.md) | Pratique | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
+| [Les voyelles](arabe-voyelles.md) | Arabe | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
+| [Al-Kafirun](coran-al-kafirun.md) | Coran | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | Titre non traduit dans l'histoire |
+| [La fourmi et l'abeille](creation-fourmi-abeille.md) | Création | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
