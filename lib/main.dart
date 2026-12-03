@@ -7,6 +7,9 @@ import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
 import 'screens/parents_screen.dart';
 import 'screens/challenge_screen.dart';
+import 'screens/games/catch_game_screen.dart';
+import 'screens/games/games_room_screen.dart';
+import 'screens/games/memory_game_screen.dart';
 import 'screens/profiles_screen.dart';
 import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
@@ -62,6 +65,9 @@ class ExplorateursApp extends StatelessWidget {
             ),
         '/jeu': (_) => const AblutionsGameScreen(),
         '/parents': (_) => const ParentsScreen(),
+        '/jeux': (_) => const GamesRoomScreen(),
+        '/jeux/paires': (_) => const MemoryGameScreen(),
+        '/jeux/dattes': (_) => const CatchGameScreen(),
       },
       // Sur un grand écran (ordinateur), on garde la largeur d'une tablette.
       builder: (context, child) {

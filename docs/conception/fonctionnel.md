@@ -134,3 +134,10 @@ Demandé par le porteur du projet : « carte qui vit », animations dans la leç
   - fin de leçon : une feuille pousse, en moins de 2 s, et un toucher ferme la fête.
 - **Mon arbre :** l'arbre se balance au vent, et les feuilles gagnées depuis la dernière visite poussent sous les yeux de l'enfant.
 - **Écarté :** les animations qui bouclent sans fin, les sons à chaque animation, et tout ce qui couvre le chemin ou les boutons.
+
+## Les jeux de l'esprit (3 décembre 2026)
+
+Demandé par le porteur du projet : « approfondir les connaissances de l'enfant, son intelligence, ses réflexes et sa concentration ». Un agent dédié, le **Concepteur de jeux** (`agents/concepteur-jeux.md`), écrit le programme (`docs/jeux/programme.md`).
+
+- **Fait :** la salle de jeux, ouverte depuis la Bibliothèque (« Les jeux de l'esprit »), avec deux jeux : **Les paires** (mémoire) et **Attrape les dattes** (contrôle de soi). Chaque jeu a 5 niveaux ; la difficulté s'adapte à l'enfant (3 réussites → niveau au-dessus, 2 échecs → niveau en dessous), en partant de son âge. Record personnel, jamais de classement.
+- **À décider :** une pause-jeu sur le chemin toutes les 3 ou 4 leçons ; l'ordre des prochains jeux ; la courbe par compétence dans l'espace parents.

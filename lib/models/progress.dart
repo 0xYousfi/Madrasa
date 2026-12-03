@@ -11,7 +11,8 @@ class ProgressStore extends ChangeNotifier {
   static const _lastBase = 'progress.last';
   static const _datesBase = 'progress.dates';
   static const _treeSeenBase = 'arbre.vu';
-  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase];
+  static const _gamesBase = 'jeux';   // les jeux de l'esprit (models/game_stats.dart)
+  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
   static String claimKey(String lessonId) => 'mission-faite:$lessonId';

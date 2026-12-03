@@ -1,0 +1,44 @@
+# Les jeux de l'esprit : programme
+
+*Agent Concepteur de jeux, 3 décembre 2026. Instructions : `agents/concepteur-jeux.md`.*
+
+**Pourquoi.** Les leçons forment le cœur de l'enfant ; il manquait de quoi exercer son esprit : la mémoire, l'attention, la logique, le contrôle de soi et les nombres. Ces capacités (les « fonctions exécutives ») se développent beaucoup entre 3 et 10 ans, et s'entraînent par des jeux courts, réguliers, dont la difficulté monte (Diamond, 2013 ; Diamond et Lee, 2011).
+
+## Les compétences et leurs jeux
+
+| Compétence | Jeu | Statut |
+| --- | --- | --- |
+| Mémoire de travail | **Les paires** : retourner les cartes et retrouver les paires | **Construit** (`docs/jeux/paires.md`) |
+| Contrôle de soi | **Attrape les dattes** : toucher les dattes qui tombent, pas les cailloux | **Construit** (`docs/jeux/dattes.md`) |
+| Mémoire de travail | **La suite des lanternes** : répéter une suite de lanternes qui s'allument, de plus en plus longue | Proposé |
+| Attention | **L'intrus** : trouver l'objet qui n'est pas de la même famille | Proposé |
+| Attention | **Les différences** entre deux dessins | Proposé |
+| Logique | **La suite** : compléter une suite de formes ou de couleurs | Proposé |
+| Souplesse | **Le tri** : ranger par couleur, puis par forme quand la règle change | Proposé |
+| Nombres | **Compter et comparer** : combien de dattes ? Où y en a-t-il le plus ? | Proposé |
+
+## Les règles communes (pour tous les jeux)
+
+- **Une partie : 1 à 3 minutes.**
+- **Difficulté qui s'adapte** : 3 parties réussies de suite → niveau au-dessus ; 2 parties ratées de suite → niveau en dessous. Chaque jeu garde son propre niveau, par enfant.
+- **Niveau de départ selon l'âge du profil** : 3-5 ans au niveau 1, 6-7 ans au niveau 2, 8-10 ans au niveau 3 (chaque fiche peut préciser).
+- **Record personnel** à chaque niveau ; jamais de classement entre enfants.
+- **Pas de chronomètre affiché pour les 3-5 ans**, et la vitesse n'est jamais récompensée pour elle-même.
+- Les jeux comptent dans le **temps d'écran** réglé par le parent.
+
+## Où sont les jeux dans l'appli
+
+1. **La salle de jeux** (fait) : dans la Bibliothèque, une carte « Les jeux de l'esprit » ouvre la salle ; chaque jeu montre la compétence, le niveau de l'enfant et son record.
+2. **La pause-jeu sur le chemin** (à décider) : une étape de jeu toutes les 3 ou 4 leçons. Elle compte comme une étape terminée quand la partie est jouée (réussie ou non).
+3. **L'espace parents** (à faire) : une carte par compétence, avec le niveau atteint et une petite courbe des 30 derniers jours.
+
+## Décisions à prendre par le porteur du projet
+
+- [ ] **La pause-jeu sur le chemin** : oui (recommandé), et à quel rythme (toutes les 3 ou 4 leçons) ?
+- [ ] **L'ordre des prochains jeux** : je recommande la suite des lanternes (mémoire), puis l'intrus (attention), puis la suite logique.
+- [ ] **Un agent Évaluateur**, plus tard, pour régler la difficulté d'après les résultats réels des enfants ?
+
+## Références
+
+- Adele Diamond, « Executive Functions », *Annual Review of Psychology*, 64, 2013.
+- Adele Diamond et Kathleen Lee, « Interventions shown to aid executive function development in children 4 to 12 years old », *Science*, 333, 2011.

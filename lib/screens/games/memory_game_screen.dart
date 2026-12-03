@@ -1,0 +1,237 @@
+import 'dart:async';
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+
+import '../../models/game_stats.dart';
+import '../../theme.dart';
+import '../../widgets/game_shapes.dart';
+import 'game_common.dart';
+
+/// Les paires (docs/jeux/paires.md) : la mémoire de travail.
+class MemoryGameScreen extends StatefulWidget {
+  const MemoryGameScreen({super.key});
+
+  @override
+  State<MemoryGameScreen> createState() => _MemoryGameScreenState();
+}
+
+/// Niveaux : nombre de paires, colonnes, essais maximum pour réussir, couleurs proches.
+const _levels = <int, ({int pairs, int cols, int maxTries, bool close})>{
+  1: (pairs: 3, cols: 3, maxTries: 6, close: false),
+  2: (pairs: 4, cols: 4, maxTries: 8, close: false),
+  3: (pairs: 6, cols: 4, maxTries: 12, close: false),
+  4: (pairs: 8, cols: 4, maxTries: 16, close: false),
+  5: (pairs: 8, cols: 4, maxTries: 18, close: true),
+};
+
+const _colors = [
+  Color(0xFFE8705F), Color(0xFF4C7BD0), Color(0xFF3FA36B), Color(0xFFF5A524),
+  Color(0xFF8E6CC9), Color(0xFF0F6B63), Color(0xFFC0504D), Color(0xFF5B8DB8),
+];
+
+/// Couleurs proches (niveau 5) : il faut bien regarder.
+const _closeColors = [Color(0xFF3FA36B), Color(0xFF2E8B57), Color(0xFF4C7BD0), Color(0xFF3A66B8)];
+
+class _Card {
+  _Card(this.shape, this.color, this.pair);
+
+  final GameShape shape;
+  final Color color;
+  final int pair;
+  bool open = false;
+  bool found = false;
+}
+
+class _MemoryGameScreenState extends State<MemoryGameScreen> {
+  static const _info = 'paires';
+  late int _level;
+  late List<_Card> _cards;
+  final List<int> _shown = [];
+  int _tries = 0;
+  bool _busy = false;
+  ({int level, bool record, int change})? _result;
+  bool _ok = false;
+  Timer? _flipBack;
+
+  GameInfo get info => games.firstWhere((g) => g.id == _info);
+
+  @override
+  void initState() {
+    super.initState();
+    _deal();
+  }
+
+  @override
+  void dispose() {
+    _flipBack?.cancel();
+    super.dispose();
+  }
+
+  void _start() => setState(_deal);
+
+  /// Une nouvelle partie, au niveau actuel de l'enfant.
+  void _deal() {
+    _level = gameStats.levelOf(_info);
+    final cfg = _levels[_level]!;
+    final rnd = math.Random();
+    final pairs = <_Card>[];
+    final shapes = [...GameShape.values]..shuffle(rnd);
+    for (var p = 0; p < cfg.pairs; p++) {
+      final shape = cfg.close ? shapes[p % 4] : shapes[p % shapes.length];
+      final color = cfg.close ? _closeColors[(p ~/ 4 + p) % _closeColors.length] : _colors[p % _colors.length];
+      pairs
+        ..add(_Card(shape, color, p))
+        ..add(_Card(shape, color, p));
+    }
+    pairs.shuffle(rnd);
+    _flipBack?.cancel();
+    _cards = pairs;
+    _shown.clear();
+    _tries = 0;
+    _busy = false;
+    _result = null;
+  }
+
+  void _tap(int i) {
+    final card = _cards[i];
+    if (_busy || card.open || card.found || _result != null) return;
+    setState(() {
+      card.open = true;
+      _shown.add(i);
+    });
+    if (_shown.length < 2) return;
+    _tries++;
+    final a = _cards[_shown[0]];
+    final b = _cards[_shown[1]];
+    if (a.pair == b.pair) {
+      setState(() {
+        a.found = true;
+        b.found = true;
+        _shown.clear();
+      });
+      if (_cards.every((c) => c.found)) _finish();
+    } else {
+      _busy = true;
+      _flipBack = Timer(const Duration(milliseconds: 900), () {
+        if (!mounted) return;
+        setState(() {
+          a.open = false;
+          b.open = false;
+          _shown.clear();
+          _busy = false;
+        });
+      });
+    }
+  }
+
+  void _finish() {
+    final cfg = _levels[_level]!;
+    _ok = _tries <= cfg.maxTries;
+    final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, maxLevel: 5);
+    Future.delayed(const Duration(milliseconds: 700), () {
+      if (mounted) setState(() => _result = r);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final cfg = _levels[_level]!;
+    final r = _result;
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          children: [
+            GameHeader(info: info, level: _level),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 20),
+              child: Text('Retrouve les cartes jumelles.', style: bodyStyle(15, weight: FontWeight.w700, color: AppColors.muted)),
+            ),
+            const SizedBox(height: 8),
+            Text('Essais : $_tries', style: titleStyle(18, color: info.color)),
+            Expanded(
+              child: r != null
+                  ? GameEnd(
+                      title: _ok ? 'Bravo !' : 'Bien joué !',
+                      message: _ok
+                          ? 'Toutes les paires en $_tries essais.'
+                          : 'Toutes les paires en $_tries essais. Essaie de te souvenir où sont les cartes déjà vues.',
+                      record: r.record,
+                      change: r.change,
+                      onReplay: _start,
+                      color: info.color,
+                    )
+                  : Padding(
+                      padding: const EdgeInsets.all(16),
+                      child: Center(
+                        child: AspectRatio(
+                          aspectRatio: cfg.cols / (_cards.length / cfg.cols).ceil(),
+                          child: GridView.count(
+                            crossAxisCount: cfg.cols,
+                            mainAxisSpacing: 10,
+                            crossAxisSpacing: 10,
+                            physics: const NeverScrollableScrollPhysics(),
+                            children: [for (var i = 0; i < _cards.length; i++) _CardView(card: _cards[i], onTap: () => _tap(i))],
+                          ),
+                        ),
+                      ),
+                    ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _CardView extends StatelessWidget {
+  const _CardView({required this.card, required this.onTap});
+
+  final _Card card;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final open = card.open || card.found;
+    return Semantics(
+      button: true,
+      label: open ? 'Carte ouverte' : 'Carte cachée',
+      child: GestureDetector(
+        onTap: onTap,
+        child: TweenAnimationBuilder<double>(
+          tween: Tween(begin: 0, end: open ? 1 : 0),
+          duration: const Duration(milliseconds: 280),
+          builder: (context, v, _) {
+            final showFace = v > 0.5;
+            return Transform(
+              alignment: Alignment.center,
+              transform: Matrix4.identity()
+                ..setEntry(3, 2, 0.001)
+                ..rotateY(math.pi * v),
+              child: Transform(
+                alignment: Alignment.center,
+                transform: Matrix4.identity()..rotateY(showFace ? math.pi : 0),
+                child: AnimatedScale(
+                  scale: card.found ? 1.06 : 1,
+                  duration: const Duration(milliseconds: 250),
+                  curve: Curves.easeOutBack,
+                  child: Container(
+                    decoration: BoxDecoration(
+                      color: showFace ? Colors.white : const Color(0xFF5B3A9E),
+                      borderRadius: BorderRadius.circular(16),
+                      border: Border.all(
+                          color: card.found ? AppColors.green : const Color(0xFFDCD3EE), width: card.found ? 4 : 2),
+                    ),
+                    child: showFace
+                        ? CustomPaint(painter: ShapePainter(card.shape, card.color))
+                        : const Center(child: Icon(Icons.star_rounded, color: Color(0xFFB9A5E0), size: 28)),
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
