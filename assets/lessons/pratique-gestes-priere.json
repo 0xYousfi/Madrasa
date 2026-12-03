@@ -20,8 +20,8 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari, hadith de Malik ibn al-Huwayrith",
-      "note": "De jeunes hommes restés vingt nuits auprès du Prophète ﷺ ; à leur départ : « Priez comme vous m'avez vu prier. » Rapporté au discours indirect. Numéro (631) à vérifier par le comité."
+      "reference": "Sahih al-Bukhari 631, hadith de Malik ibn al-Huwayrith",
+      "note": "De jeunes hommes restés vingt nuits auprès du Prophète ﷺ ; à leur départ : « Priez comme vous m'avez vu prier. » Rapporté au discours indirect. Numéro 631 : vérifié sur sunnah.com."
     },
     {
       "type": "coran",
@@ -31,17 +31,17 @@
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Umar",
-      "note": "Il levait les mains en commençant la prière. Numéros (Bukhari 735, Muslim 390) à vérifier par le comité."
+      "note": "Il levait les mains en commençant la prière. Numéros — Bukhari 735 : vérifié sur sunnah.com ; Muslim 390 : à vérifier par le comité."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith d'Abu Hurayra",
-      "note": "« Le serviteur n'est jamais aussi proche de son Seigneur que lorsqu'il est prosterné. » Numéro (482) à vérifier par le comité."
+      "reference": "Sahih Muslim 482, hadith d'Abu Hurayra",
+      "note": "« Le serviteur n'est jamais aussi proche de son Seigneur que lorsqu'il est prosterné. » Numéro 482 : vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith de Sa'd ibn Abi Waqqas",
-      "note": "Il terminait la prière par le salam à droite puis à gauche. Numéro (582) à vérifier par le comité."
+      "reference": "Sahih Muslim 582, hadith de Sa'd ibn Abi Waqqas",
+      "note": "Il terminait la prière par le salam à droite puis à gauche. Numéro 582 : vérifié sur sunnah.com."
     }
   ],
   "question": {
