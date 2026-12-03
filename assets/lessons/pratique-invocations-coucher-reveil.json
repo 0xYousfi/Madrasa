@@ -1,0 +1,53 @@
+{
+  "id": "pratique-invocations-coucher-reveil",
+  "universe": "pratique",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Les invocations du coucher et du réveil",
+  "value": {
+    "name": "Dhikr",
+    "meaning": "se souvenir d'Allah en dormant et en se réveillant"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le soir, Nour se glisse dans son lit. Le matin, elle saute du lit d'un bond. Et entre les deux ?",
+    "illustration": "lit_matin_soir",
+    "illustration_alt": "Un lit avec un oreiller, une fenêtre à moitié nuit, à moitié matin"
+  },
+  "story": "Le Prophète ﷺ avait des gestes pour dormir. Le soir, il posait sa main sous sa joue. Puis il disait : **Bismika Allahoumma amoutou wa ahya**. C'est-à-dire : c'est avec Ton nom, ô Allah, que je meurs et que je vis. Le sommeil ressemble à une petite mort : on ne voit plus, on n'entend plus. Et le matin, Allah nous rend la vie ! Que disait-il en se réveillant ? **Al-hamdou lillahi lladhi ahyana**… Louange à Allah, qui nous a rendu la vie après le sommeil. **Le soir Bismika, le matin al-hamdou lillah !**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith de Hudhayfa",
+      "note": "En se couchant la nuit, il posait sa main sous sa joue et disait : « Bismika Allahumma amutu wa ahya » ; au réveil : « Al-hamdu lillahi lladhi ahyana ba'da ma amatana wa ilayhi n-nushur ». Numéro (6314) à vérifier par le comité ; traduction à valider."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate az-Zumar (39), verset 42",
+      "note": "Allah reprend les âmes au moment de leur mort, et celles qui ne meurent pas pendant leur sommeil. Appuie « le sommeil ressemble à une petite mort ». Sens selon le tafsir d'as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Que dit-on en se réveillant le matin ?",
+    "choices": [
+      {
+        "text": "Bismika Allahoumma amoutou wa ahya",
+        "correct": false,
+        "feedback": "Presque ! Celle-là, on la dit le soir, en se couchant. Et le matin ?"
+      },
+      {
+        "text": "Al-hamdou lillah, merci à Allah de nous avoir rendu la vie",
+        "correct": true,
+        "feedback": "Bravo ! Le matin, on remercie Allah de nous avoir réveillés."
+      },
+      {
+        "text": "Rien, on se lève vite",
+        "correct": false,
+        "feedback": "On est parfois pressé le matin ! Mais il y a une petite phrase pour remercier Allah. Laquelle ?"
+      }
+    ]
+  },
+  "mission": "Ce soir et demain matin, dis les deux invocations avec un parent.",
+  "parent_tip": "Dites-les avec lui deux soirs et deux matins de suite. La main sous la joue aide à se souvenir de la phrase du soir. La veillée du soir les reprend aussi."
+}

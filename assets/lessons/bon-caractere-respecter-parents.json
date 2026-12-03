@@ -1,0 +1,53 @@
+{
+  "id": "bon-caractere-respecter-parents",
+  "universe": "bon_caractere",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Respecter ses parents",
+  "value": {
+    "name": "Birr al-walidayn",
+    "meaning": "être bon avec ses parents"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Maman demande à Inès de ranger ses chaussures. Inès lève les yeux au ciel : « Pfff ! »",
+    "illustration": "chaussures_entree",
+    "illustration_alt": "Des petites chaussures en désordre dans l'entrée d'une maison"
+  },
+  "story": "Un jour, un homme est venu voir le Prophète ﷺ. Il a demandé : qui mérite le plus que je sois bon avec lui ? Que va répondre le Prophète ﷺ ? Il a dit : ta mère. Et ensuite ? Ta mère. Et ensuite ? Ta mère. Et ensuite ? Ton père. Trois fois la maman, puis le papa ! Dans le Coran, Allah demande aussi de ne pas dire « ouf » à ses parents. Même un petit soupir, on le garde pour soi. Alors, Inès, que vas-tu dire à maman ? **Ta mère, ta mère, ta mère, puis ton père.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra",
+      "note": "« Qui mérite le plus ma bonne compagnie ? — Ta mère. — Puis qui ? — Ta mère. — Puis qui ? — Ta mère. — Puis qui ? — Ton père. » Numéros (Bukhari 5971, Muslim 2548) à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Isra (17), versets 23-24",
+      "note": "Ne pas leur dire « ouf », ne pas les brusquer, leur parler avec respect. Sens selon le tafsir d'as-Sa'di : « ouf » est la plus petite parole d'agacement."
+    }
+  ],
+  "question": {
+    "prompt": "Inès a envie de dire « Pfff ! » à maman. Que dit le Coran ?",
+    "choices": [
+      {
+        "text": "On peut soupirer quand on est fatigué",
+        "correct": false,
+        "feedback": "On est tous fatigués parfois ! Mais le Coran parle même du tout petit « ouf ». Que dit-il ?"
+      },
+      {
+        "text": "Ne pas dire « ouf » à ses parents",
+        "correct": true,
+        "feedback": "Bravo ! Même un petit soupir, on le garde pour soi, et on répond avec douceur."
+      },
+      {
+        "text": "Il faut seulement obéir à papa",
+        "correct": false,
+        "feedback": "Papa compte, bien sûr. Mais souviens-toi : le Prophète ﷺ a parlé de la maman trois fois !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, quand papa ou maman te demande quelque chose, réponds « oui » sans soupirer.",
+  "parent_tip": "Remarquez à voix haute ses « oui » sans soupir, dès aujourd'hui. Et montrez l'exemple avec vos propres parents : il apprend surtout en vous regardant."
+}

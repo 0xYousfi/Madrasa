@@ -1,0 +1,54 @@
+{
+  "id": "coran-al-falaq",
+  "universe": "coran",
+  "order": 6,
+  "age_group": "6-7",
+  "title": "Al-Falaq",
+  "value": {
+    "name": "Tawakkul",
+    "meaning": "compter sur Allah quand on a peur"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur.",
+    "illustration": "couloir_nuit",
+    "illustration_alt": "Un couloir de maison la nuit, une petite lumière au bout"
+  },
+  "story": "Le Seigneur de l'aube, c'est Celui qui fait venir la lumière après la nuit. Dans **al-Falaq**, on Lui demande Sa protection contre tout mal. Contre le mal de la nuit, quand elle devient très noire. Et contre le mal de celui qui est jaloux. Un jour, le Prophète ﷺ a parlé à un compagnon, **'Uqba**. Il lui a dit : cette nuit, des versets sont descendus. On n'en a jamais vu de pareils ! Lesquels ? Al-Falaq et an-Nas. Alors, quand tu as peur du noir, récite al-Falaq. **Dans le noir, je demande la protection d'Allah.**",
+  "surah": 113,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Falaq (113), versets 1-5",
+      "note": "La protection du Seigneur de l'aube contre le mal de ce qu'Il a créé, de l'obscurité quand elle s'étend, de celles qui soufflent sur les nœuds, et de l'envieux. Sens selon le tafsir d'as-Sa'di. Le verset 4 n'est pas expliqué aux 6-7 ans. Traduction à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith de 'Uqba ibn 'Amir",
+      "note": "« N'as-tu pas vu des versets descendus cette nuit ? On n'en a jamais vu de pareils : Qul a'udhu bi rabbi l-falaq et Qul a'udhu bi rabbi n-nas. » Rapporté au discours indirect. Numéro (814) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Nour a peur du noir. Que peut-elle faire ?",
+    "choices": [
+      {
+        "text": "Crier très fort pour réveiller tout le monde",
+        "correct": false,
+        "feedback": "Elle peut appeler papa ou maman, bien sûr. Mais il y a aussi une sourate pour ça. Laquelle ?"
+      },
+      {
+        "text": "Réciter al-Falaq et demander la protection d'Allah",
+        "correct": true,
+        "feedback": "Oui ! On demande la protection du Seigneur de l'aube, et on avance."
+      },
+      {
+        "text": "Ne plus jamais sortir de son lit",
+        "correct": false,
+        "feedback": "Ce serait bien long ! Souviens-toi de la sourate du Seigneur de l'aube."
+      }
+    ]
+  },
+  "mission": "Ce soir, avant de dormir, récite al-Falaq avec un parent.",
+  "parent_tip": "S'il a peur du noir, récitez al-Falaq ensemble, puis laissez une petite lumière s'il en a besoin : la peur se respecte. Avec an-Nas et al-Ikhlas, il a maintenant les trois sourates du coucher."
+}

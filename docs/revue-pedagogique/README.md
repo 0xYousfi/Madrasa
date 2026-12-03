@@ -34,6 +34,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Chez Halima](sira-chez-halima.md) | Sira | nouvelle chaîne (niveau 2) | 18 / 20 | Avis du comité sur le récit d'Ibn Ishaq |
 | [Les lettres ج ح خ](arabe-lettres-jim-ha-kha.md) | Arabe | nouvelle chaîne (niveau 2) | 19 / 20 | **Voix arabophone pour ح et خ** |
 | [Les anges](croire-les-anges.md) | Ma Foi | nouvelle chaîne (niveau 2) | 19 / 20 | Traduction du hadith d'Abu Hurayra |
+| [Aider à la maison](bon-caractere-aider-maison.md) | Bon Caractère | nouvelle chaîne (niveau 2) | 19 / 20 | Hadith d'Ahmad (sandales) à confirmer |
+| [Les invocations du coucher et du réveil](pratique-invocations-coucher-reveil.md) | Pratique | nouvelle chaîne (niveau 2) | 18 / 20 | **Voix arabophone** pour les deux invocations |
+| [Nouh et l'arche](coran-nouh-arche.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Déluge raconté sans la noyade : à valider |
+| [Al-Falaq](coran-al-falaq.md) | Coran | nouvelle chaîne (niveau 2) | 19 / 20 | Verset 4 non expliqué : à valider |
+| [Respecter ses parents](bon-caractere-respecter-parents.md) | Bon Caractère | nouvelle chaîne (niveau 2) | 19 / 20 | Phrase à retenir tirée du hadith |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
