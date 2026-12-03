@@ -9,6 +9,7 @@ import '../widgets/mission_card.dart';
 import '../widgets/celebrations.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
+import '../widgets/journey_map.dart';
 import '../widgets/lesson_video.dart';
 import '../widgets/narrator.dart';
 import '../widgets/parents_panel.dart';
@@ -151,7 +152,7 @@ class _LessonViewState extends State<_LessonView> {
                   final newLeaf = !progressStore.done.contains(lesson.id);
                   progressStore.markDone(lesson.id);
                   await showLessonDone(context, color: universe.fg, newLeaf: newLeaf);
-                  if (context.mounted) Navigator.of(context).maybePop();
+                  if (context.mounted) backToPath(context);
                 }
               : null,
         ),

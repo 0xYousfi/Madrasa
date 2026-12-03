@@ -5,6 +5,7 @@ import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/journey_map.dart';
 
 /// Défi de fin de niveau : 8 questions au plus, tirées des leçons du niveau.
 /// L'enfant peut se tromper et réessayer, sans pénalité.
@@ -162,7 +163,7 @@ class _ChallengeScreenState extends State<ChallengeScreen> {
           style: bodyStyle(16, weight: FontWeight.w600, height: 1.45),
         ),
         const SizedBox(height: 28),
-        PillButton(label: 'Revenir à mon chemin', onPressed: () => Navigator.of(context).maybePop()),
+        PillButton(label: 'Revenir à mon chemin', onPressed: () => backToPath(context)),
       ],
     );
   }

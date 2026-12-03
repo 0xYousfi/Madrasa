@@ -63,4 +63,34 @@ void main() {
     expect(find.textContaining('Bravo'), findsNothing);
     expect(tester.takeException(), isNull);
   });
+
+  testWidgets('après une étape, retour à « Mon chemin » en refermant les écrans', (tester) async {
+    await tester.pumpWidget(MaterialApp(
+      initialRoute: '/',
+      routes: {
+        '/': (_) => const Text('Qui joue'),
+        '/carte': (_) => const Text('Mon chemin'),
+        '/univers': (_) => const Text('Univers'),
+        '/lecon': (context) => TextButton(onPressed: () => backToPath(context), child: const Text('Fini')),
+      },
+    ));
+    final nav = tester.state<NavigatorState>(find.byType(Navigator));
+    nav.pushNamed('/carte');
+    nav.pushNamed('/univers');
+    nav.pushNamed('/lecon');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Fini'));
+    await tester.pumpAndSettle();
+    expect(find.text('Mon chemin'), findsOneWidget);
+    expect(find.text('Univers'), findsNothing);
+    expect(nav.canPop(), isTrue); // « Qui joue ? » reste dessous
+
+    // Sans « Mon chemin » dans la pile, on l'ouvre.
+    nav.popUntil((r) => r.isFirst);
+    nav.pushNamed('/lecon');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Fini'));
+    await tester.pumpAndSettle();
+    expect(find.text('Mon chemin'), findsOneWidget);
+  });
 }

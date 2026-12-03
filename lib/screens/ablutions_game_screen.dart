@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../models/progress.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/journey_map.dart';
 
 /// Mini-jeu : toucher les étapes des ablutions dans le bon ordre.
 class AblutionsGameScreen extends StatefulWidget {
@@ -145,8 +146,12 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
                   child: PillButton(
                     label: 'Terminer',
                     onPressed: () {
-                      if (_finished) progressStore.markDone('jeu:ablutions');
-                      Navigator.of(context).maybePop();
+                      if (_finished) {
+                        progressStore.markDone('jeu:ablutions');
+                        backToPath(context);
+                      } else {
+                        Navigator.of(context).maybePop();
+                      }
                     },
                   ),
                 ),

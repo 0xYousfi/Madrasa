@@ -50,6 +50,18 @@ class MapSection {
   final bool teaser;
 }
 
+/// Après une étape terminée : retour à « Mon chemin » (l'accueil), où l'avatar
+/// marche jusqu'à l'étape suivante. Les écrans ouverts entre-temps sont refermés.
+void backToPath(BuildContext context) {
+  final nav = Navigator.of(context);
+  var found = false;
+  nav.popUntil((route) {
+    if (route.settings.name == '/carte') found = true;
+    return found || route.isFirst;
+  });
+  if (!found) nav.pushNamed('/carte');
+}
+
 /// Ouvre une étape selon son état : leçon, jeu ou défi.
 void openStop(BuildContext context, PathStep step, StopState state,
     {String lockedMessage = 'Termine d\'abord l\'étape précédente pour ouvrir celle-ci.'}) {
