@@ -1,0 +1,59 @@
+{
+  "id": "pratique-cinq-prieres",
+  "universe": "pratique",
+  "order": 10,
+  "age_group": "6-7",
+  "title": "Les 5 prières de la journée",
+  "value": {
+    "name": "Salat",
+    "meaning": "cinq rendez-vous avec Allah chaque jour"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demande-t-il.",
+    "illustration": "soleil_cinq_moments",
+    "illustration_alt": "Le soleil à cinq moments de la journée au-dessus d'une ville, de l'aube à la nuit"
+  },
+  "video": "pratique-cinq-prieres",
+  "story": "Chaque jour, le musulman prie cinq fois. Le **Fajr**, à l'aube. Le **Dhouhr**, vers midi. Le **'Asr**, l'après-midi. Le **Maghrib**, quand le soleil se couche. Et le **'Icha**, quand la nuit est tombée. Un jour, le Prophète ﷺ a posé une question à ses compagnons. Une rivière coule devant ta porte. Tu t'y laves cinq fois par jour. Restera-t-il de la saleté sur toi ? Qu'en penses-tu ? Ils ont dit : non, rien ! Il a dit : c'est comme les cinq prières : par elles, Allah efface les fautes. **Cinq prières, cinq rendez-vous avec Allah.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 528 et Sahih Muslim 667, hadith d'Abu Hurayra",
+      "note": "La rivière à la porte, où l'on se lave cinq fois par jour ; « C'est l'exemple des cinq prières : par elles, Allah efface les fautes. » Rapporté au discours indirect. Numéros vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 103",
+      "note": "La prière est prescrite aux croyants à des temps déterminés. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 495, hadith d'Abdallah ibn 'Amr",
+      "note": "« Ordonnez à vos enfants la prière à sept ans. » Jugé hasan sahih par al-Albani. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Quelle prière fait-on quand le soleil se couche ?",
+    "choices": [
+      {
+        "text": "Le Fajr",
+        "correct": false,
+        "feedback": "Le Fajr, c'est à l'aube, quand le jour se lève. Et au coucher du soleil ?"
+      },
+      {
+        "text": "Le Maghrib",
+        "correct": true,
+        "feedback": "Oui ! Le Maghrib, quand le soleil se couche."
+      },
+      {
+        "text": "Le Dhouhr",
+        "correct": false,
+        "feedback": "Le Dhouhr, c'est vers midi. Et quand le soleil se couche ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, à chaque prière, dis son nom à un parent : Fajr, Dhouhr, 'Asr, Maghrib ou 'Icha.",
+  "parent_tip": "Pour vous : 2, 4, 4, 3 et 4 rak'at. Le Prophète ﷺ a demandé d'ordonner la prière aux enfants à sept ans (Abu Dawud, hasan sahih selon al-Albani) : d'ici là, on l'apprend en douceur, sans contrainte."
+}
