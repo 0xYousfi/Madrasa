@@ -1,0 +1,19 @@
+{
+ "01": "[[[\"fr\", \"Au marché, Yasmine voit des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.\"]], []]",
+ "02": "[[[\"fr\", \"Voici quatre lettres, en deux familles.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_ra\", \"ra\"], [\"fr\", \"est une petite vague qui glisse vers le bas.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ra\", \"ra\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"rumman\", \"roummane\"], [\"fr\", \": la grenade !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_zay\", \"zay\"], [\"fr\", \"est pareille, avec un point au-dessus.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_zay\", \"zay\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"zaytun\", \"zaytoune\"], [\"fr\", \": l'olive !\"]], []]",
+ "09": "[[[\"fr\", \"Comme\"], [\"enreg\", \"lettre_dal\", \"dal\"], [\"fr\", \"et\"], [\"enreg\", \"lettre_dhal\", \"dhal\"], [\"fr\", \", elles ne se lient jamais à la lettre suivante.\"]], []]",
+ "10": "[[[\"fr\", \"Puis\"], [\"enreg\", \"lettre_sin\", \"sine\"], [\"fr\", \": trois petites dents.\"]], []]",
+ "11": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_sin\", \"sine\"], [\"fr\", \"!\"]], []]",
+ "12": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"samak\", \"samak\"], [\"fr\", \": le poisson !\"]], []]",
+ "13": "[[[\"fr\", \"Et\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \": les mêmes dents, avec trois points au-dessus.\"]], []]",
+ "14": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \"!\"]], []]",
+ "15": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"shams\", \"chams\"], [\"fr\", \": le soleil !\"]], []]",
+ "16": "[[[\"enreg\", \"lettre_ra\", \"ra\"], [\"enreg\", \"lettre_zay\", \"zay\"], [\"fr\", \": une vague ;\"], [\"enreg\", \"lettre_sin\", \"sine\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \": trois dents.\"]], []]",
+ "17": "[[[\"fr\", \"Quel mot veut dire le soleil en arabe ?\"]], []]"
+}
