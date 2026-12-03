@@ -162,7 +162,7 @@ class _Panel extends StatelessWidget {
 class _Story extends StatefulWidget {
   const _Story({required this.rounds});
 
-  /// Nombre de veillées qui tournent (voir [nightlyIndex]).
+  /// Nombre de veillées qui tournent.
   final int rounds;
 
   @override
@@ -210,8 +210,8 @@ class _StoryState extends State<_Story> {
       builder: (context, snap) {
         final all = snap.data;
         if (all == null || all.isEmpty) return const SizedBox(height: 80);
-        // Une histoire par soir, à tour de rôle (le jour de l'année).
-        final h = all[nightlyIndex(all.length, widget.rounds)];
+        // Une nouvelle histoire à chaque nouveau soir où l'enfant ouvre cette veillée.
+        final h = all[progressStore.nightlyItem('histoire') % all.length];
         final sources = [for (final s in h['sources'] as List) (s as Map<String, dynamic>)['reference'] as String];
         return _Panel(
           child: Padding(
@@ -259,8 +259,8 @@ class _StoryState extends State<_Story> {
 class _Quran extends StatefulWidget {
   const _Quran({required this.rounds});
 
-  /// Nombre de veillées qui tournent : un nouveau passage chaque soir, et toute la liste
-  /// parcourue les soirs où le Coran du soir revient de lui-même (voir [nightlyIndex]).
+  /// Nombre de veillées qui tournent. Le passage, lui, avance d'un cran à chaque nouveau soir
+  /// où l'enfant ouvre le Coran du soir : petite sourate, puis versets, puis petite sourate…
   final int rounds;
 
   @override
@@ -294,7 +294,7 @@ class _QuranState extends State<_Quran> {
         final data = snap.data;
         if (data == null) return const SizedBox(height: 80);
         final (soirs, fr) = data;
-        final s = soirs[nightlyIndex(soirs.length, widget.rounds)];
+        final s = soirs[progressStore.nightlyItem('coran') % soirs.length];
         final n = s['sourate'] as int;
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -511,8 +511,12 @@ class _BilanState extends State<_Bilan> {
     } catch (_) {}
   }
 
-  Widget _title(String text, String? audioKey) => Row(
+  Widget _title(String text, String? audioKey, {bool done = false}) => Row(
         children: [
+          if (done) const Padding(
+            padding: EdgeInsets.only(right: 6),
+            child: Icon(Icons.check_circle_rounded, color: _gold, size: 22),
+          ),
           Expanded(child: Text(text, style: titleStyle(19, color: _gold))),
           if (audioKey != null)
             IconButton(
@@ -548,20 +552,78 @@ class _BilanState extends State<_Bilan> {
         final (b, lesson) = data;
         return ListenableBuilder(
           listenable: progressStore,
-          builder: (context, _) => Column(
-            children: [
-              _journey(b, lesson),
-              _heart(b),
-              _block([
-                _title(b.section('parler')['titre'] as String,
-                    'question-${b.questions.indexOf(b.questionTonight)}'),
-                _text(b.questionTonight, size: 18),
-              ]),
-              _intention(b),
-            ],
-          ),
+          builder: (context, _) {
+            // Le bilan n'avance que quand il a été terminé : sinon, le même revient demain.
+            final n = progressStore.nightlyItem('bilan');
+            final done = progressStore.bilanDone();
+            final q = b.questionIndex(n);
+            return Column(
+              children: [
+                _progress(done),
+                _journey(b, lesson),
+                _heart(b, done.contains('coeur')),
+                _block([
+                  _title(b.section('parler')['titre'] as String, 'question-$q', done: done.contains('parler')),
+                  _text(b.questions[q], size: 18),
+                  const SizedBox(height: 10),
+                  if (done.contains('parler'))
+                    _text('On en a parlé. Merci !', size: 15, color: _gold)
+                  else
+                    Align(
+                      alignment: Alignment.centerLeft,
+                      child: FilledButton.icon(
+                        onPressed: () {
+                          HapticFeedback.mediumImpact();
+                          progressStore.bilanStep('parler');
+                        },
+                        icon: const Icon(Icons.forum_rounded),
+                        label: const Text('On en a parlé'),
+                        style: FilledButton.styleFrom(backgroundColor: _gold, foregroundColor: _night),
+                      ),
+                    ),
+                ]),
+                _intention(b, n),
+              ],
+            );
+          },
         );
       },
+    );
+  }
+
+  /// Trois étapes à faire : quand elles sont faites, le bilan est terminé et demain il change.
+  Widget _progress(Set<String> done) {
+    final finished = ProgressStore.bilanSteps.every(done.contains);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Column(
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (final step in ProgressStore.bilanSteps)
+                AnimatedContainer(
+                  duration: const Duration(milliseconds: 300),
+                  margin: const EdgeInsets.symmetric(horizontal: 5),
+                  width: done.contains(step) ? 34 : 14,
+                  height: 14,
+                  decoration: BoxDecoration(
+                    color: done.contains(step) ? _gold : _card,
+                    borderRadius: BorderRadius.circular(7),
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(
+            finished
+                ? 'Bilan terminé, bravo ! Demain soir, une nouvelle question t\'attend.'
+                : 'Mon cœur, on en parle, mon intention : termine les trois, et demain le bilan changera.',
+            textAlign: TextAlign.center,
+            style: bodyStyle(13, weight: FontWeight.w700, color: finished ? _gold : _soft),
+          ),
+        ],
+      ),
     );
   }
 
@@ -600,13 +662,17 @@ class _BilanState extends State<_Bilan> {
                 onPressed: () {
                   HapticFeedback.mediumImpact();
                   progressStore.claimMission(lesson.id);
+                  progressStore.bilanStep('journee');
                 },
                 icon: const Icon(Icons.check_rounded),
                 label: Text(j['oui'] as String),
                 style: FilledButton.styleFrom(backgroundColor: _gold, foregroundColor: _night),
               ),
               OutlinedButton(
-                onPressed: () => setState(() => _later = true),
+                onPressed: () {
+                  setState(() => _later = true);
+                  progressStore.bilanStep('journee');
+                },
                 style: OutlinedButton.styleFrom(foregroundColor: _soft, side: const BorderSide(color: _soft)),
                 child: Text(j['demain'] as String),
               ),
@@ -616,14 +682,14 @@ class _BilanState extends State<_Bilan> {
     ]);
   }
 
-  Widget _heart(BilanContent b) {
+  Widget _heart(BilanContent b, bool stepDone) {
     final c = b.section('coeur');
     Map<String, dynamic>? picked;
     for (final f in b.feelings) {
       if (f['id'] == _feeling) picked = f;
     }
     return _block([
-      _title(c['titre'] as String, 'coeur'),
+      _title(c['titre'] as String, 'coeur', done: stepDone),
       _text(c['question'] as String),
       const SizedBox(height: 10),
       Padding(
@@ -640,6 +706,7 @@ class _BilanState extends State<_Bilan> {
                   onTap: () {
                     HapticFeedback.selectionClick();
                     setState(() => _feeling = f['id'] as String);
+                    progressStore.bilanStep('coeur');
                     _say('coeur-${f['id']}');
                   },
                 ),
@@ -654,15 +721,15 @@ class _BilanState extends State<_Bilan> {
     ]);
   }
 
-  Widget _intention(BilanContent b) {
+  Widget _intention(BilanContent b, int n) {
     final s = b.section('intention');
     final chosen = progressStore.intentionChosenOn(DateTime.now());
     return _block([
-      _title(s['titre'] as String, chosen == null ? 'intention' : 'intention-merci'),
+      _title(s['titre'] as String, chosen == null ? 'intention' : 'intention-merci', done: chosen != null),
       _text(chosen == null ? s['question'] as String : s['merci'] as String,
           color: chosen == null ? Colors.white : _gold),
       const SizedBox(height: 10),
-      for (final i in b.intentionsTonight)
+      for (final i in b.intentionsFor(n))
         Padding(
           padding: const EdgeInsets.only(bottom: 8, right: 8),
           child: _IntentionChoice(
@@ -672,6 +739,7 @@ class _BilanState extends State<_Bilan> {
             onTap: () {
               HapticFeedback.mediumImpact();
               progressStore.chooseIntention(i['id'] as String);
+              progressStore.bilanStep('intention');
               _say('intention-merci');
             },
             onListen: () => _say('intention-${i['id']}'),

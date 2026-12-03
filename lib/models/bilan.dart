@@ -10,15 +10,6 @@ int nightOfYear([DateTime? now]) {
   return DateTime.utc(n.year, n.month, n.day).difference(DateTime.utc(n.year)).inDays;
 }
 
-/// Ce qui passe ce soir dans une liste de [length] éléments, quand sa veillée revient tous les
-/// [rounds] soirs : ça change **chaque soir** (même si l'enfant choisit cette veillée tous les soirs),
-/// et les soirs où elle revient d'elle-même, on parcourt toute la liste sans en sauter.
-int nightlyIndex(int length, int rounds, [DateTime? now]) {
-  final d = nightOfYear(now);
-  final r = rounds < 1 ? 1 : rounds;
-  return (d ~/ r + d % r) % length;
-}
-
 /// Le petit bilan du soir (assets/veillee.json, clé « bilan ») : ma journée, mon cœur,
 /// une question pour parler, et une bonne intention pour demain. Chaque texte a sa voix
 /// dans assets/audio/bilan/<clé>.mp3 (tools/voix/bilan.py).
@@ -46,15 +37,13 @@ class BilanContent {
     return null;
   }
 
-  /// Numéro du jour dans l'année : la question et les intentions proposées changent chaque soir.
-  static int get dayOfYear => nightOfYear();
+  /// La question du bilan numéro [n] (le bilan n'avance que quand il a été terminé).
+  int questionIndex(int n) => n % questions.length;
 
-  String get questionTonight => questions[dayOfYear % questions.length];
-
-  /// Trois intentions proposées ce soir, à tour de rôle.
-  List<Map<String, dynamic>> get intentionsTonight {
+  /// Les trois intentions proposées au bilan numéro [n], à tour de rôle.
+  List<Map<String, dynamic>> intentionsFor(int n) {
     final all = intentions;
-    final start = (dayOfYear * 3) % all.length;
+    final start = (n * 3) % all.length;
     return [for (var k = 0; k < 3; k++) all[(start + k) % all.length]];
   }
 

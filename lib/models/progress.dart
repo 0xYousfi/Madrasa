@@ -13,7 +13,10 @@ class ProgressStore extends ChangeNotifier {
   static const _treeSeenBase = 'arbre.vu';
   static const _gamesBase = 'jeux';   // les jeux de l'esprit (models/game_stats.dart)
   static const _intentionBase = 'intention';   // la bonne intention choisie au petit bilan du soir
-  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase];
+  static const _veilleeBase = 'veillee';   // où en est l'enfant dans le Coran, les histoires et le bilan du soir
+  static const _bases = [
+    _doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase, _veilleeBase,
+  ];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
   static String claimKey(String lessonId) => 'mission-faite:$lessonId';
@@ -82,6 +85,7 @@ class ProgressStore extends ChangeNotifier {
     _unlockAll = false;
     _last = null;
     _memIntention = null;
+    _memVeillee = null;
     try {
       _prefs ??= await SharedPreferences.getInstance();
       _done.addAll(_prefs!.getStringList(_k(_doneBase)) ?? const []);
@@ -228,7 +232,71 @@ class ProgressStore extends ChangeNotifier {
     if (i != null) _saveIntention({...i, 'fait': true});
   }
 
+  // ---------- La veillée : ce qui passe ce soir ----------
+
+  /// Les étapes du petit bilan à faire pour qu'il passe à la suite le lendemain.
+  static const bilanSteps = ['coeur', 'parler', 'intention'];
+
+  String? _memVeillee;
+
+  Map<String, dynamic> get _veillee {
+    final raw = _prefs?.getString(_k(_veilleeBase)) ?? _memVeillee;
+    if (raw == null) return {};
+    try {
+      return jsonDecode(raw) as Map<String, dynamic>;
+    } catch (_) {
+      return {};
+    }
+  }
+
+  void _saveVeillee(Map<String, dynamic> v, {bool notify = false}) {
+    _memVeillee = jsonEncode(v);
+    _prefs?.setString(_k(_veilleeBase), _memVeillee!);
+    if (notify) notifyListeners();
+  }
+
+  /// Le numéro de ce qui passe ce soir pour [kind] (« coran », « histoire », « bilan ») :
+  /// on avance d'un cran à chaque nouveau soir où l'enfant ouvre cette veillée. Le bilan,
+  /// lui, n'avance que s'il a été terminé (voir [bilanSteps]) : sinon, la même question revient.
+  /// Ne prévient pas les écouteurs (appelé pendant l'affichage).
+  int nightlyItem(String kind, [DateTime? now]) {
+    final today = _day(now ?? DateTime.now());
+    final all = _veillee;
+    final cur = (all[kind] as Map<String, dynamic>?) ?? const <String, dynamic>{};
+    final i = (cur['i'] as int?) ?? 0;
+    if (cur['jour'] == today) return i;
+    final advance = cur['jour'] != null && (kind != 'bilan' || cur['fait'] == true);
+    final next = advance ? i + 1 : i;
+    _saveVeillee({...all, kind: {'i': next, 'jour': today, 'fait': false, 'etapes': <String>[]}});
+    return next;
+  }
+
+  /// Les étapes du bilan déjà faites ce soir.
+  Set<String> bilanDone([DateTime? now]) {
+    final b = _veillee['bilan'] as Map<String, dynamic>?;
+    if (b == null || b['jour'] != _day(now ?? DateTime.now())) return {};
+    return {for (final e in (b['etapes'] as List? ?? const [])) e as String};
+  }
+
+  bool bilanFinished([DateTime? now]) {
+    final b = _veillee['bilan'] as Map<String, dynamic>?;
+    return b != null && b['jour'] == _day(now ?? DateTime.now()) && b['fait'] == true;
+  }
+
+  /// Une étape du bilan est faite ; quand toutes le sont, le bilan est terminé.
+  void bilanStep(String step, [DateTime? now]) {
+    nightlyItem('bilan', now);
+    final all = _veillee;
+    final b = Map<String, dynamic>.from(all['bilan'] as Map);
+    final steps = {for (final e in (b['etapes'] as List? ?? const [])) e as String, step};
+    b['etapes'] = steps.toList();
+    b['fait'] = bilanSteps.every(steps.contains);
+    _saveVeillee({...all, 'bilan': b}, notify: true);
+  }
+
   void reset() {
+    _prefs?.remove(_k(_veilleeBase));
+    _memVeillee = null;
     _prefs?.remove(_k(_intentionBase));
     _memIntention = null;
     _prefs?.remove(_k(_treeSeenBase));

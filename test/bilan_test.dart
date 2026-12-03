@@ -32,7 +32,7 @@ void main() {
     for (final x in [...b.feelings, ...b.intentions]) {
       expect(BilanContent.icon(x['icone'] as String?), isNot(BilanContent.icon(null)), reason: '${x['id']}');
     }
-    final tonight = b.intentionsTonight;
+    final tonight = b.intentionsFor(0);
     expect(tonight.length, 3);
     expect(tonight.map((x) => x['id']).toSet().length, 3);
   });
@@ -53,19 +53,36 @@ void main() {
     expect(p.intentionFor(DateTime(2026, 12, 4, 9)), isNull);
   });
 
-  test('le Coran et l\'histoire du soir changent chaque soir, et rien n\'est sauté', () {
-    for (final length in [5, 22]) {
-      var previous = -1;
-      final whenItComesBack = <int>{};
-      for (var d = 0; d < 365; d++) {
-        final night = DateTime(2026, 1, 1, 21).add(Duration(days: d));
-        final i = nightlyIndex(length, 4, night);
-        expect(i, isNot(previous), reason: 'longueur $length, soir $d');
-        previous = i;
-        if (nightOfYear(night) % 4 == 1) whenItComesBack.add(i);
-      }
-      expect(whenItComesBack.length, length, reason: 'longueur $length');
+  test('le Coran du soir avance à chaque nouveau soir où on l\'ouvre, sans rien sauter', () async {
+    SharedPreferences.setMockInitialValues({});
+    final p = ProgressStore();
+    await p.load(profileId: 'a');
+    final lundi = DateTime(2026, 12, 7, 20);
+    expect(p.nightlyItem('coran', lundi), 0);
+    expect(p.nightlyItem('coran', lundi.add(const Duration(hours: 1))), 0);
+    expect(p.nightlyItem('coran', lundi.add(const Duration(days: 1))), 1);
+    // Pas ouvert pendant trois soirs : on reprend au suivant, rien n'est sauté.
+    expect(p.nightlyItem('coran', lundi.add(const Duration(days: 5))), 2);
+  });
+
+  test("le bilan ne change pas tant qu'il n'est pas terminé", () async {
+    SharedPreferences.setMockInitialValues({});
+    final p = ProgressStore();
+    await p.load(profileId: 'a');
+    final soir = DateTime(2026, 12, 7, 20);
+    final demain = soir.add(const Duration(days: 1));
+    expect(p.nightlyItem('bilan', soir), 0);
+    p.bilanStep('coeur', soir);
+    p.bilanStep('parler', soir);
+    expect(p.bilanFinished(soir), isFalse);
+    expect(p.nightlyItem('bilan', demain), 0, reason: 'pas terminé : la même question revient');
+    for (final step in ProgressStore.bilanSteps) {
+      p.bilanStep(step, demain);
     }
+    expect(p.bilanFinished(demain), isTrue);
+    expect(p.bilanDone(demain), containsAll(ProgressStore.bilanSteps));
+    expect(p.nightlyItem('bilan', demain.add(const Duration(days: 1))), 1);
+    expect(p.bilanDone(demain.add(const Duration(days: 1))), isEmpty);
   });
 
   test("le passage à l'heure d'été ne fait sauter aucun soir", () {

@@ -154,3 +154,8 @@ Avant, le petit bilan montrait chaque soir les trois mêmes questions écrites :
 | **Mon intention pour demain** | Choisit une bonne action parmi trois (neuf à tour de rôle). | Le lendemain, un bandeau sur le chemin : « Ma bonne intention d'aujourd'hui », avec « C'est fait ! ». Sans reproche : s'il n'est pas touché, il disparaît le jour suivant. |
 
 Sources de l'intention : les actes ne valent que par les intentions (Bukhari et Muslim, 'Umar) ; la bonne intention est écrite même sans être faite (Bukhari et Muslim, Ibn 'Abbas). Le reste est du cadre. Stockage : une clé par profil (`p.<id>.intention`), effacée avec le profil.
+
+**Ce qui change, et quand** (par enfant, clé `p.<id>.veillee`) :
+
+- **Le Coran du soir** et **l'histoire du soir** avancent d'un cran à chaque nouveau soir où l'enfant les ouvre : rien n'est sauté s'il ne les ouvre pas pendant quelques jours. Le Coran alterne petite sourate et versets d'une grande sourate.
+- **Le petit bilan** ne change (question et intentions proposées) que s'il a été **terminé** : mon cœur, « On en a parlé », mon intention. Trois points dorés montrent où en est l'enfant. « Ma journée » ne bloque pas : certains soirs, il n'y a pas de leçon.
