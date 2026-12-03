@@ -53,9 +53,7 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
 
   /// La veillée de ce soir : à tour de rôle, une par jour.
   int _tonight(int count) {
-    final now = DateTime.now();
-    final day = now.difference(DateTime(now.year)).inDays;
-    return day % count;
+    return nightOfYear() % count;
   }
 
   @override
@@ -97,7 +95,7 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
                     style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
                 const SizedBox(height: 18),
                 switch (current['id']) {
-                  'histoire' => const _Story(),
+                  'histoire' => _Story(rounds: list.length),
                   'coran' => _Quran(rounds: list.length),
                   'bilan' => const _Bilan(),
                   _ => _Invocations(items: v.invocations),
@@ -162,7 +160,10 @@ class _Panel extends StatelessWidget {
 /// L'histoire du soir : une histoire écrite pour la nuit (pas une leçon), lue par la voix du narrateur.
 /// Une différente chaque soir où revient cette veillée. Contenu : assets/histoires_soir.json.
 class _Story extends StatefulWidget {
-  const _Story();
+  const _Story({required this.rounds});
+
+  /// Nombre de veillées qui tournent (voir [nightlyIndex]).
+  final int rounds;
 
   @override
   State<_Story> createState() => _StoryState();
@@ -210,8 +211,7 @@ class _StoryState extends State<_Story> {
         final all = snap.data;
         if (all == null || all.isEmpty) return const SizedBox(height: 80);
         // Une histoire par soir, à tour de rôle (le jour de l'année).
-        final now = DateTime.now();
-        final h = all[now.difference(DateTime(now.year)).inDays % all.length];
+        final h = all[nightlyIndex(all.length, widget.rounds)];
         final sources = [for (final s in h['sources'] as List) (s as Map<String, dynamic>)['reference'] as String];
         return _Panel(
           child: Padding(
@@ -259,8 +259,8 @@ class _StoryState extends State<_Story> {
 class _Quran extends StatefulWidget {
   const _Quran({required this.rounds});
 
-  /// Nombre de veillées qui tournent : le Coran du soir revient tous les [rounds] soirs,
-  /// et on passe alors au passage suivant.
+  /// Nombre de veillées qui tournent : un nouveau passage chaque soir, et toute la liste
+  /// parcourue les soirs où le Coran du soir revient de lui-même (voir [nightlyIndex]).
   final int rounds;
 
   @override
@@ -294,9 +294,7 @@ class _QuranState extends State<_Quran> {
         final data = snap.data;
         if (data == null) return const SizedBox(height: 80);
         final (soirs, fr) = data;
-        final now = DateTime.now();
-        final day = now.difference(DateTime(now.year)).inDays;
-        final s = soirs[(day ~/ max(widget.rounds, 1)) % soirs.length];
+        final s = soirs[nightlyIndex(soirs.length, widget.rounds)];
         final n = s['sourate'] as int;
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,

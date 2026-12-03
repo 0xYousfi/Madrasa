@@ -3,6 +3,22 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
+/// Numéro du soir dans l'année (0 le 1er janvier). Compté en dates UTC pour que le passage
+/// à l'heure d'été ne fasse pas sauter ou répéter un soir.
+int nightOfYear([DateTime? now]) {
+  final n = now ?? DateTime.now();
+  return DateTime.utc(n.year, n.month, n.day).difference(DateTime.utc(n.year)).inDays;
+}
+
+/// Ce qui passe ce soir dans une liste de [length] éléments, quand sa veillée revient tous les
+/// [rounds] soirs : ça change **chaque soir** (même si l'enfant choisit cette veillée tous les soirs),
+/// et les soirs où elle revient d'elle-même, on parcourt toute la liste sans en sauter.
+int nightlyIndex(int length, int rounds, [DateTime? now]) {
+  final d = nightOfYear(now);
+  final r = rounds < 1 ? 1 : rounds;
+  return (d ~/ r + d % r) % length;
+}
+
 /// Le petit bilan du soir (assets/veillee.json, clé « bilan ») : ma journée, mon cœur,
 /// une question pour parler, et une bonne intention pour demain. Chaque texte a sa voix
 /// dans assets/audio/bilan/<clé>.mp3 (tools/voix/bilan.py).
@@ -31,10 +47,7 @@ class BilanContent {
   }
 
   /// Numéro du jour dans l'année : la question et les intentions proposées changent chaque soir.
-  static int get dayOfYear {
-    final now = DateTime.now();
-    return now.difference(DateTime(now.year)).inDays;
-  }
+  static int get dayOfYear => nightOfYear();
 
   String get questionTonight => questions[dayOfYear % questions.length];
 

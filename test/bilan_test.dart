@@ -52,4 +52,24 @@ void main() {
     await p.load(profileId: 'b');
     expect(p.intentionFor(DateTime(2026, 12, 4, 9)), isNull);
   });
+
+  test('le Coran et l\'histoire du soir changent chaque soir, et rien n\'est sauté', () {
+    for (final length in [5, 22]) {
+      var previous = -1;
+      final whenItComesBack = <int>{};
+      for (var d = 0; d < 365; d++) {
+        final night = DateTime(2026, 1, 1, 21).add(Duration(days: d));
+        final i = nightlyIndex(length, 4, night);
+        expect(i, isNot(previous), reason: 'longueur $length, soir $d');
+        previous = i;
+        if (nightOfYear(night) % 4 == 1) whenItComesBack.add(i);
+      }
+      expect(whenItComesBack.length, length, reason: 'longueur $length');
+    }
+  });
+
+  test("le passage à l'heure d'été ne fait sauter aucun soir", () {
+    expect(nightOfYear(DateTime(2026, 3, 29, 0, 30)), nightOfYear(DateTime(2026, 3, 28, 23, 30)) + 1);
+    expect(nightOfYear(DateTime(2026, 1, 1)), 0);
+  });
 }
