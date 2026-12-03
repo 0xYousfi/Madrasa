@@ -52,8 +52,11 @@ class MapSection {
 
 /// Après une étape terminée : retour à « Mon chemin » (l'accueil), où l'avatar
 /// marche jusqu'à l'étape suivante. Les écrans ouverts entre-temps sont refermés.
-void backToPath(BuildContext context) {
-  final nav = Navigator.of(context);
+void backToPath(BuildContext context) => backToPathWith(Navigator.of(context));
+
+/// Comme [backToPath], avec un navigateur gardé avant une attente.
+void backToPathWith(NavigatorState nav) {
+  if (!nav.mounted) return;
   var found = false;
   nav.popUntil((route) {
     if (route.settings.name == '/carte') found = true;

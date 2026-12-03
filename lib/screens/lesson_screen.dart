@@ -16,17 +16,26 @@ import '../widgets/parents_panel.dart';
 import '../widgets/surah_card.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
-class LessonScreen extends StatelessWidget {
+class LessonScreen extends StatefulWidget {
   const LessonScreen({super.key, required this.lessonId});
 
   final String lessonId;
+
+  @override
+  State<LessonScreen> createState() => _LessonScreenState();
+}
+
+class _LessonScreenState extends State<LessonScreen> {
+  // Chargée une seule fois : quand une fenêtre s'ouvre par-dessus (la feuille qui pousse),
+  // l'écran se reconstruit, et la leçon ne doit pas se recharger (ni remonter en haut).
+  late final Future<Lesson?> _lesson = LessonRepository.byId(widget.lessonId);
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
         child: FutureBuilder<Lesson?>(
-          future: LessonRepository.byId(lessonId),
+          future: _lesson,
           builder: (context, snap) {
             if (snap.connectionState != ConnectionState.done) {
               return const Center(child: CircularProgressIndicator(color: AppColors.green));
@@ -149,10 +158,12 @@ class _LessonViewState extends State<_LessonView> {
           label: 'J\'ai compris !',
           onPressed: solved
               ? () async {
+                  // Le navigateur est gardé avant la petite fête : l'écran peut se reconstruire pendant.
+                  final nav = Navigator.of(context);
                   final newLeaf = !progressStore.done.contains(lesson.id);
-                  progressStore.markDone(lesson.id);
                   await showLessonDone(context, color: universe.fg, newLeaf: newLeaf);
-                  if (context.mounted) backToPath(context);
+                  progressStore.markDone(lesson.id);
+                  backToPathWith(nav);
                 }
               : null,
         ),
