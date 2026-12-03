@@ -15,6 +15,7 @@ Ne jamais modifier à la main les fichiers produits.
 import datetime
 import hashlib
 import json
+import re
 import pathlib
 import sys
 import time
@@ -26,14 +27,24 @@ AUDIO = ROOT / "assets" / "audio" / "quran"
 TRAD = QURAN / "traduction_fr"
 MANIFEST = ROOT / "docs" / "coran-sources.json"
 SOIR = ROOT / "assets" / "coran_du_soir.json"
+VEILLEE = ROOT / "assets" / "veillee.json"
 
 
 def passages() -> list[tuple[int, int, int]]:
-    """(sourate, premier verset, dernier verset) des passages du Coran du soir."""
-    if not SOIR.exists():
-        return []
-    d = json.loads(SOIR.read_text(encoding="utf-8"))
-    return [(p["sourate"], p["de"], p["a"]) for p in d["soirs"] if p["type"] == "passage"]
+    """(sourate, premier verset, dernier verset) des passages du Coran du soir, et des versets
+    récités dans les invocations du coucher (Ayat al-Kursi), pour que l'enfant puisse les écouter."""
+    out = []
+    if SOIR.exists():
+        d = json.loads(SOIR.read_text(encoding="utf-8"))
+        out += [(p["sourate"], p["de"], p["a"]) for p in d["soirs"] if p["type"] == "passage"]
+    if VEILLEE.exists():
+        d = json.loads(VEILLEE.read_text(encoding="utf-8"))
+        for it in d.get("invocations", []):
+            m = re.search(r"\((\d+)\), versets? (\d+)(?:-(\d+))?", it.get("verset", ""))
+            if m:
+                n, a = int(m.group(1)), int(m.group(2))
+                out.append((n, a, int(m.group(3) or a)))
+    return list(dict.fromkeys(out))
 
 RECITATION_DOSSIERS = ["Hudhaify_64kbps", "Hudhaify_128kbps", "Hudhaify_32kbps"]
 TRADUCTION_CLE = "french_hameedullah"

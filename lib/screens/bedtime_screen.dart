@@ -528,7 +528,11 @@ class _Invocations extends StatelessWidget {
                           padding: const EdgeInsets.only(top: 10),
                           child: SurahCard(number: n, color: _night, bg: const Color(0xFFE9EEFB)),
                         ),
-                    if (it['verset'] != null) _CitedVerse(reference: it['verset'] as String),
+                    if (it['verset'] != null)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 10),
+                        child: _CitedVerse(reference: it['verset'] as String),
+                      ),
                     const SizedBox(height: 8),
                     Text('Source : ${it['source']}', style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
                   ],
@@ -541,25 +545,55 @@ class _Invocations extends StatelessWidget {
   }
 }
 
-/// Le texte arabe d'un verset cité (même texte uthmani que les sourates de l'appli).
-class _CitedVerse extends StatelessWidget {
+/// Un verset cité dans les invocations (Ayat al-Kursi) : le texte, la traduction officielle
+/// et la récitation, pour l'enfant qui ne sait pas encore lire.
+class _CitedVerse extends StatefulWidget {
   const _CitedVerse({required this.reference});
 
   final String reference;
 
   @override
+  State<_CitedVerse> createState() => _CitedVerseState();
+}
+
+class _CitedVerseState extends State<_CitedVerse> {
+  late final Future<(CitedPassage?, Map<String, List<String>>)> _data = _load();
+
+  Future<(CitedPassage?, Map<String, List<String>>)> _load() async {
+    final p = (await CitedPassage.all())[widget.reference];
+    var fr = <String, List<String>>{};
+    try {
+      final t = jsonDecode(await rootBundle.loadString('assets/quran/traduction_fr/passages.json'))
+          as Map<String, dynamic>;
+      fr = {
+        for (final e in (t['passages'] as Map<String, dynamic>).entries) e.key: (e.value as List).cast<String>(),
+      };
+    } catch (_) {
+      // La traduction arrive avec GitHub Actions (tools/sources_coran.py).
+    }
+    return (p, fr);
+  }
+
+  /// « Sourate al-Baqara (2), verset 255 » → « Al-Baqara ».
+  String get _name {
+    final m = RegExp(r'^Sourate (.+?) \(').firstMatch(widget.reference);
+    final n = m?.group(1) ?? '';
+    return n.isEmpty ? 'Sourate' : n[0].toUpperCase() + n.substring(1);
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return FutureBuilder<Map<String, CitedPassage>>(
-      future: CitedPassage.all(),
+    return FutureBuilder(
+      future: _data,
       builder: (context, snap) {
-        final p = snap.data?[reference];
-        if (p == null) return const SizedBox.shrink();
-        return Container(
-          margin: const EdgeInsets.only(top: 10),
-          padding: const EdgeInsets.all(12),
-          decoration: BoxDecoration(color: const Color(0xFFE9EEFB), borderRadius: BorderRadius.circular(14)),
-          child: Text(p.verses.join(' '),
-              textDirection: TextDirection.rtl, textAlign: TextAlign.right, style: quranStyle(20)),
+        final data = snap.data;
+        final p = data?.$1;
+        if (data == null || p == null) return const SizedBox.shrink();
+        final to = p.from + p.verses.length - 1;
+        return _Passage(
+          key: ValueKey(widget.reference),
+          data: {'sourate': p.surah, 'de': p.from, 'a': to, 'nom': _name, 'nom_ar': p.nameAr, 'versets': p.verses},
+          translation: data.$2['${p.surah}:${p.from}-$to'],
         );
       },
     );

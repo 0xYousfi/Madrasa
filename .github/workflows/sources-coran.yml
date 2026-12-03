@@ -10,6 +10,7 @@ on:
       - 'tools/sources_coran.py'
       - 'assets/quran/*.json'
       - 'assets/coran_du_soir.json'
+      - 'assets/veillee.json'
       - '.github/workflows/sources-coran.yml'
 
 permissions:
