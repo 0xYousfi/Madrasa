@@ -60,3 +60,10 @@ Validé par le porteur du projet ; l'appli sera surtout utilisée sur téléphon
 - **Batterie et fluidité :** une seule horloge en boucle pour le décor, arrêtée après 40 s sans toucher l'écran et quand la carte est cachée (une leçon par-dessus). Le ciel est une couche à la taille de l'écran, isolée (`RepaintBoundary`), et non une image de toute la carte. Le chemin ne se redessine que s'il change.
 - **Accessibilité :** avec « réduire les animations » activé sur le téléphone, rien ne bouge.
 - Test : `test/journey_map_test.dart`.
+- **Deuxième vague :**
+  - `lib/widgets/sky.dart` : le ciel selon l'heure, les papillons et les lucioles ;
+  - `lib/widgets/celebrations.dart` : les étoiles, le balancement et la feuille de fin de leçon ;
+  - `GrowingTree(animated: true)` ;
+  - le nombre de feuilles vues est enregistré sous `p.<id>.arbre.vu`.
+  - Règles : même horloge pour le décor, vent de l'arbre arrêté après 30 s, rien ne bouge avec « réduire les animations ».
+  - Test : `test/animations_test.dart`.

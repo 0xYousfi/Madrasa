@@ -8,6 +8,7 @@ import '../models/curriculum.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import 'avatar.dart';
+import 'sky.dart';
 
 /// Un arrêt sur la carte.
 class MapStop {
@@ -113,7 +114,7 @@ class JourneyMap extends StatefulWidget {
   State<JourneyMap> createState() => _JourneyMapState();
 }
 
-const _ambientSeconds = 60.0;
+const _ambientSeconds = skySeconds;
 const _idleAfter = Duration(seconds: 40);
 const _avatarSize = 40.0;
 
@@ -129,6 +130,10 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
   late final AnimationController _move =
       AnimationController(vsync: this, duration: const Duration(milliseconds: 2200), value: 1)
         ..addStatusListener(_onMoveStatus);
+
+  /// L'arc-en-ciel (ou l'étoile filante la nuit) après une leçon.
+  late final AnimationController _reward =
+      AnimationController(vsync: this, duration: const Duration(seconds: 7));
 
   /// La pluie de feuilles d'un univers terminé.
   late final AnimationController _party =
@@ -169,6 +174,7 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
     _idle?.cancel();
     _ambient.dispose();
     _move.dispose();
+    _reward.dispose();
     _party.dispose();
     _controller.dispose();
     super.dispose();
@@ -265,6 +271,7 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
               duration: const Duration(milliseconds: 900), curve: Curves.easeInOut);
         }
         _move.forward(from: 0);
+        _reward.forward(from: 0);
       } else if (_partyUniverse != null) {
         _party.forward(from: 0);
       }
@@ -329,7 +336,8 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
           children: [
             // Le ciel : à la taille de l'écran, redessiné seul.
             RepaintBoundary(
-              child: CustomPaint(painter: _SkyPainter(ambient: _ambient, scroll: _controller)),
+              child: CustomPaint(
+                  painter: SkyPainter(ambient: _ambient, scroll: _controller, reward: _reward)),
             ),
             SingleChildScrollView(
               controller: _controller,
@@ -362,6 +370,7 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
                         ),
                     for (var i = 0; i < stops.length; i++)
                       ..._stop(stops[i], i, centers[i], width, popping: walking && i == walkTo),
+                    ..._critters(stops, centers, width),
                     if (widget.avatarId != null && home >= 0)
                       _avatar(centers, home, walking ? walkFrom : -1),
                   ],
@@ -385,6 +394,32 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
         ),
       );
     });
+  }
+
+  /// Deux papillons (des lucioles la nuit) près des dernières étapes finies.
+  List<Widget> _critters(List<MapStop> stops, List<Offset> centers, double width) {
+    if (_reduced) return const [];
+    final done = [
+      for (var i = stops.length - 1; i >= 0; i--)
+        if (stops[i].state == StopState.done) i,
+    ].take(2);
+    return [
+      for (final i in done)
+        Positioned(
+          left: (centers[i].dx < width / 2 ? centers[i].dx + 30 : centers[i].dx - 100)
+              .clamp(0.0, width - 70),
+          top: centers[i].dy - 70,
+          width: 70,
+          height: 60,
+          child: IgnorePointer(
+            child: RepaintBoundary(
+              child: CustomPaint(
+                painter: CritterPainter(ambient: _ambient, color: stops[i].color, seed: i),
+              ),
+            ),
+          ),
+        ),
+    ];
   }
 
   /// L'avatar, au-dessus de son étape ; pendant la marche, il suit le chemin en sautillant.
@@ -731,11 +766,29 @@ class _PathPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
+    // Un buisson à côté de chaque étape ; il fleurit quand l'étape est finie.
     final bush = Paint()..color = const Color(0xFF97C459).withValues(alpha: 0.5);
-    for (var i = 0; i < centers.length; i += 2) {
+    final petal = Paint()..color = Colors.white;
+    final heart = Paint()..color = AppColors.sun;
+    for (var i = 0; i < centers.length; i++) {
       final c = centers[i];
       final side = c.dx < size.width / 2 ? size.width - 30 : 30.0;
-      canvas.drawCircle(Offset(side, c.dy + 18), 12, bush);
+      final b = Offset(side, c.dy + 18);
+      canvas.drawCircle(b, 12, bush);
+      if (i.isOdd) canvas.drawCircle(b + const Offset(10, 6), 8, bush);
+      if (states[i] != StopState.done) continue;
+      final bloom = i == walkIndex
+          ? Curves.easeOutBack.transform(const Interval(0.0, 0.5).transform(walk.value))
+          : 1.0;
+      if (bloom <= 0) continue;
+      for (final f in const [Offset(-6, -6), Offset(7, -3), Offset(0, 6)]) {
+        final o = b + f;
+        for (var k = 0; k < 5; k++) {
+          final a = k * 2 * math.pi / 5;
+          canvas.drawCircle(o + Offset(math.cos(a), math.sin(a)) * 3.2 * bloom, 2.4 * bloom, petal);
+        }
+        canvas.drawCircle(o, 1.9 * bloom, heart);
+      }
     }
     Paint stroke(Color color) => Paint()
       ..color = color
@@ -788,70 +841,6 @@ class _HaloPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _HaloPainter old) => old.reduced != reduced;
-}
-
-/// Le ciel derrière la carte : trois nuages qui glissent et, de temps en temps,
-/// un oiseau. Les nuages suivent un peu le défilement (effet de profondeur).
-class _SkyPainter extends CustomPainter {
-  _SkyPainter({required this.ambient, required this.scroll})
-      : super(repaint: Listenable.merge([ambient, scroll]));
-
-  final Animation<double> ambient;
-  final ScrollController scroll;
-
-  // (hauteur relative, vitesse en px/s, décalage, taille)
-  static const _clouds = [
-    (0.12, 9.0, 0.0, 1.0),
-    (0.48, 6.0, 260.0, 0.8),
-    (0.80, 11.0, 520.0, 1.15),
-  ];
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final s = ambient.value * _ambientSeconds;
-    final offset = scroll.hasClients ? scroll.offset : 0.0;
-    final shade = Paint()..color = const Color(0x0F1D2B24);
-    final white = Paint()..color = Colors.white.withValues(alpha: 0.9);
-    for (final (y, speed, phase, k) in _clouds) {
-      final w = 90 * k;
-      final span = size.width + 2 * w;
-      final x = (s * speed + phase) % span - w;
-      final cy = (y * size.height + offset * 0.3) % (size.height + 80) - 40;
-      _cloud(canvas, Offset(x, cy + 3), k, shade);
-      _cloud(canvas, Offset(x, cy), k, white);
-    }
-    // Un oiseau traverse deux fois par minute, en 7 secondes.
-    for (final (start, leftToRight) in const [(8.0, true), (38.0, false)]) {
-      final p = (s - start) / 7;
-      if (p < 0 || p > 1) continue;
-      final x = leftToRight ? -20 + p * (size.width + 40) : size.width + 20 - p * (size.width + 40);
-      final y = size.height * 0.22 + math.sin(p * 6) * 10;
-      final flap = math.sin(s * 12) * 5;
-      final wing = Paint()
-        ..color = AppColors.ink.withValues(alpha: 0.5)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 2.2
-        ..strokeCap = StrokeCap.round;
-      canvas.drawPath(
-        Path()
-          ..moveTo(x - 9, y - flap)
-          ..quadraticBezierTo(x - 4, y - 5 - flap / 2, x, y)
-          ..quadraticBezierTo(x + 4, y - 5 - flap / 2, x + 9, y - flap),
-        wing,
-      );
-    }
-  }
-
-  void _cloud(Canvas canvas, Offset o, double k, Paint paint) {
-    canvas.drawRRect(
-        RRect.fromRectAndRadius(Rect.fromLTWH(o.dx, o.dy, 90 * k, 22 * k), Radius.circular(11 * k)),
-        paint);
-    canvas.drawCircle(o + Offset(30 * k, 2 * k), 16 * k, paint);
-    canvas.drawCircle(o + Offset(56 * k, 0), 21 * k, paint);
-  }
-
-  @override
-  bool shouldRepaint(covariant _SkyPainter old) => false;
 }
 
 /// Des feuilles (et quelques pétales) qui tombent en se balançant.

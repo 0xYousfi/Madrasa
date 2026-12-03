@@ -114,3 +114,23 @@
 - Applis : fiches App Store et Google Play de Deenee, Hakma, Rawa, Thurayya, NOOR, DeenBloom, NoorQuest ; comparatif Kahf Kids 2026 ; Common Sense Media sur Khan Academy Kids.
 - Motivation : méta-analyse sur la gamification et la motivation intrinsèque (Educational Technology Research and Development, 2023) ; Hadi Mogavi et al., *When Gamification Spoils Your Learning* (2022).
 - Loi : CNIL, recommandations 4 et 8 sur les droits numériques des mineurs.
+
+## Animations, deuxième vague (3 décembre 2026)
+
+Demandé par le porteur du projet : « carte qui vit », animations dans la leçon, « Mon arbre », et plus de choses dans le ciel. L'appli sera surtout utilisée sur téléphone.
+
+**Avis du Designer fonctionnel.** Chaque animation doit avoir un sens pour l'enfant : lui dire l'heure, lui montrer son progrès, ou fêter un effort. Rien ne le retient sur l'écran.
+- **Le ciel suit l'heure du téléphone.** L'aube est rose, le jour bleu, et le soleil avance d'est en ouest. Le soir est orangé. La nuit, on voit le croissant de lune (hilal) et des étoiles. L'enfant relie le ciel de l'appli au vrai ciel, et donc au rythme de la journée.
+- **Une récompense dans le ciel après une leçon.** Le jour, un arc-en-ciel apparaît pendant 7 s ; la nuit, une étoile filante passe.
+- **Des choses du ciel, peu à la fois, lentes :**
+  - trois nuages ;
+  - des oiseaux en V, deux passages par minute ;
+  - le jour, trois graines de pissenlit qui s'envolent (le rappel de la graine qui deviendra arbre) ;
+  - la nuit, une étoile filante par minute.
+- **La carte garde la trace de ce qui a été fait.** Le buisson de chaque étape finie fleurit (au moment de la marche de l'avatar), et deux papillons volettent près des dernières étapes finies (des lucioles la nuit).
+- **Dans la leçon :**
+  - bonne réponse : des étoiles jaillissent et le téléphone vibre un peu ;
+  - réponse à revoir : un léger balancement, jamais punitif ;
+  - fin de leçon : une feuille pousse, en moins de 2 s, et un toucher ferme la fête.
+- **Mon arbre :** l'arbre se balance au vent, et les feuilles gagnées depuis la dernière visite poussent sous les yeux de l'enfant.
+- **Écarté :** les animations qui bouclent sans fin, les sons à chaque animation, et tout ce qui couvre le chemin ou les boutons.

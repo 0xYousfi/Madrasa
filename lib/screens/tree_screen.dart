@@ -30,6 +30,12 @@ class TreeScreen extends StatelessWidget {
               builder: (context, _) {
                 final p = profileStore.active;
                 final stats = TreeStats.of(levels, progressStore.done);
+                // Les feuilles gagnées depuis la dernière visite poussent sous ses yeux.
+                final seen = progressStore.treeSeen ?? 0;
+                if (seen != stats.leaves) {
+                  WidgetsBinding.instance
+                      .addPostFrameCallback((_) => progressStore.setTreeSeen(stats.leaves));
+                }
                 // Le défi contre soi-même : ce qui a poussé ces 7 derniers jours.
                 final week = TreeStats.of(levels,
                         progressStore.doneSince(DateTime.now().subtract(const Duration(days: 6))))
@@ -75,7 +81,11 @@ class TreeScreen extends StatelessWidget {
                         children: [
                           Align(
                             alignment: Alignment.bottomCenter,
-                            child: GrowingTree(stats: stats, size: const Size(310, 310)),
+                            child: GrowingTree(
+                                stats: stats,
+                                size: const Size(310, 310),
+                                animated: true,
+                                seenLeaves: seen),
                           ),
                           if (week > 0)
                             Positioned(

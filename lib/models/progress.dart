@@ -10,7 +10,8 @@ class ProgressStore extends ChangeNotifier {
   static const _unlockBase = 'progress.unlockAll';
   static const _lastBase = 'progress.last';
   static const _datesBase = 'progress.dates';
-  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase];
+  static const _treeSeenBase = 'arbre.vu';
+  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
   static String claimKey(String lessonId) => 'mission-faite:$lessonId';
@@ -177,7 +178,14 @@ class ProgressStore extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Nombre de feuilles que l'enfant a déjà vues sur « Mon arbre »
+  /// (les nouvelles poussent sous ses yeux). Null : jamais ouvert.
+  int? get treeSeen => _prefs?.getInt(_k(_treeSeenBase));
+
+  void setTreeSeen(int leaves) => _prefs?.setInt(_k(_treeSeenBase), leaves);
+
   void reset() {
+    _prefs?.remove(_k(_treeSeenBase));
     _done.clear();
     _dates.clear();
     _last = null;

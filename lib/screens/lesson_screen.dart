@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/mission_card.dart';
+import '../widgets/celebrations.dart';
 import '../widgets/common.dart';
 import '../widgets/illustrations.dart';
 import '../widgets/lesson_video.dart';
@@ -107,12 +109,25 @@ class _LessonViewState extends State<_LessonView> {
         Text(lesson.question, style: titleStyle(20)),
         const SizedBox(height: 10),
         for (var i = 0; i < lesson.choices.length; i++) ...[
-          _ChoiceButton(
-            label: lesson.choices[i].text,
-            state: picked != i
-                ? _ChoiceState.idle
-                : (lesson.choices[i].correct ? _ChoiceState.right : _ChoiceState.wrong),
-            onTap: () => setState(() => _picked = i),
+          Wiggle(
+            active: picked == i && !lesson.choices[i].correct,
+            child: StarBurst(
+              active: picked == i && lesson.choices[i].correct,
+              child: _ChoiceButton(
+                label: lesson.choices[i].text,
+                state: picked != i
+                    ? _ChoiceState.idle
+                    : (lesson.choices[i].correct ? _ChoiceState.right : _ChoiceState.wrong),
+                onTap: () {
+                  if (picked != i) {
+                    lesson.choices[i].correct
+                        ? HapticFeedback.mediumImpact()
+                        : HapticFeedback.selectionClick();
+                  }
+                  setState(() => _picked = i);
+                },
+              ),
+            ),
           ),
           const SizedBox(height: 10),
         ],
@@ -132,9 +147,11 @@ class _LessonViewState extends State<_LessonView> {
         PillButton(
           label: 'J\'ai compris !',
           onPressed: solved
-              ? () {
+              ? () async {
+                  final newLeaf = !progressStore.done.contains(lesson.id);
                   progressStore.markDone(lesson.id);
-                  Navigator.of(context).maybePop();
+                  await showLessonDone(context, color: universe.fg, newLeaf: newLeaf);
+                  if (context.mounted) Navigator.of(context).maybePop();
                 }
               : null,
         ),
