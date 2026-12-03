@@ -147,7 +147,7 @@ class SkyPainter extends CustomPainter {
     final start = Offset(size.width * 0.15, 30);
     final end = Offset(size.width * 0.65, size.height * 0.2);
     final head = Offset.lerp(start, end, t)!;
-    final tail = Offset.lerp(start, end, math.max(0, t - 0.25))!;
+    final tail = Offset.lerp(start, end, math.max(0.0, t - 0.25))!;
     final fade = t < 0.8 ? 1.0 : (1 - t) / 0.2;
     canvas.drawLine(
       tail,

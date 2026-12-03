@@ -137,7 +137,7 @@ class _TreePainter extends CustomPainter {
             const Radius.circular(6)),
         Paint()..color = const Color(0xFF8B6B47));
     // Le vent : la couronne se balance doucement autour du tronc.
-    final w = (wind?.value ?? 0) * 2 * pi;
+    final w = (wind?.value ?? 0.0) * 2 * pi;
     canvas.translate(160, 300);
     canvas.rotate(sin(w) * 0.018);
     canvas.translate(-160, -300);
