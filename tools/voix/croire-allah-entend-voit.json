@@ -1,0 +1,244 @@
+{
+  "video": "croire-allah-entend-voit",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le soir, sous sa couverture, Lina parle à Allah tout bas. Si bas que maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »",
+      "dit": [
+        [
+          "fr",
+          "Le soir, sous sa couverture, Lina parle à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "tout bas. Si bas que maman n'entend rien. Est-ce qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "m'entend quand je chuchote ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Oui, Lina : Allah entend tout, même un murmure.",
+      "dit": [
+        [
+          "fr",
+          "Oui, Lina :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "entend tout, même un murmure."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Coran dit qu'Allah connaît le secret, et même ce qui est plus caché.",
+      "dit": [
+        [
+          "fr",
+          "Le Coran dit qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "connaît le secret, et même ce qui est plus caché."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il y a très longtemps, Allah a envoyé deux frères prophètes, Moussa et Haroun.",
+      "dit": [
+        [
+          "fr",
+          "Il y a très longtemps,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé deux frères prophètes,"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "haroun",
+          "Haroun"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils devaient aller parler à Pharaon, un roi très dur.",
+      "dit": "Ils devaient aller parler à Pharaon, un roi très dur."
+    },
+    {
+      "id": "06",
+      "ecrit": "Ils ont dit à Allah qu'ils avaient peur.",
+      "dit": [
+        [
+          "fr",
+          "Ils ont dit à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qu'ils avaient peur."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Que va leur répondre Allah ?",
+      "dit": [
+        [
+          "fr",
+          "Que va leur répondre"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Allah leur a dit de ne pas avoir peur.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur a dit de ne pas avoir peur."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il est avec eux : Il entend et Il voit.",
+      "dit": "Il est avec eux : Il entend et Il voit."
+    },
+    {
+      "id": "10",
+      "ecrit": "Alors ils sont allés parler à Pharaon.",
+      "dit": "Alors ils sont allés parler à Pharaon."
+    },
+    {
+      "id": "11",
+      "ecrit": "Toi aussi, quand tu parles à Allah, même tout bas, Il t'entend.",
+      "dit": [
+        [
+          "fr",
+          "Toi aussi, quand tu parles à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", même tout bas, Il t'entend."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et quand tu fais le bien en cachette, Il le voit.",
+      "dit": "Et quand tu fais le bien en cachette, Il le voit."
+    },
+    {
+      "id": "13",
+      "ecrit": "Allah m'entend, même quand je parle tout bas.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "m'entend, même quand je parle tout bas."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Lina parle à Allah tout bas. Est-ce qu'Allah l'entend ?",
+      "dit": [
+        [
+          "fr",
+          "Lina parle à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "tout bas. Est-ce qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'entend ?"
+        ]
+      ]
+    }
+  ]
+}

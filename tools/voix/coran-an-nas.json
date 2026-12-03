@@ -1,0 +1,188 @@
+{
+  "video": "coran-an-nas",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sami voit le dernier gâteau de sa sœur sur la table. Une petite voix dans sa tête chuchote : « Prends-le, personne ne verra. »",
+      "dit": "Sami voit le dernier gâteau de sa sœur sur la table. Une petite voix dans sa tête chuchote : Prends-le, personne ne verra."
+    },
+    {
+      "id": "02",
+      "ecrit": "Cette petite voix qui pousse à mal faire, le Coran l'appelle le chuchoteur.",
+      "dit": "Cette petite voix qui pousse à mal faire, le Coran l'appelle le chuchoteur."
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah nous a donné une sourate pour nous protéger : an-Nas.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous a donné une sourate pour nous protéger :"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "114001"
+        ],
+        [
+          "coran",
+          "114002"
+        ],
+        [
+          "coran",
+          "114003"
+        ],
+        [
+          "coran",
+          "114004"
+        ],
+        [
+          "coran",
+          "114005"
+        ],
+        [
+          "coran",
+          "114006"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle demande la protection d'Allah, le Seigneur des hommes.",
+      "dit": [
+        [
+          "fr",
+          "Elle demande la protection d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", le Seigneur des hommes."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Contre quoi ? Contre le chuchoteur, qui souffle de mauvaises idées dans les cœurs.",
+      "dit": "Contre quoi ? Contre le chuchoteur, qui souffle de mauvaises idées dans les cœurs."
+    },
+    {
+      "id": "06",
+      "ecrit": "Et quand on se souvient d'Allah, il recule !",
+      "dit": [
+        [
+          "fr",
+          "Et quand on se souvient d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", il recule !"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Que faisait le Prophète ﷺ chaque soir, au lit ?",
+      "dit": [
+        [
+          "fr",
+          "Que faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "chaque soir, au lit ?"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il joignait ses mains et soufflait dedans.",
+      "dit": "Il joignait ses mains et soufflait dedans."
+    },
+    {
+      "id": "09",
+      "ecrit": "Il récitait les trois dernières sourates, dont an-Nas.",
+      "dit": [
+        [
+          "fr",
+          "Il récitait les trois dernières sourates, dont"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis il passait ses mains sur son corps. Il le faisait trois fois.",
+      "dit": "Puis il passait ses mains sur son corps. Il le faisait trois fois."
+    },
+    {
+      "id": "11",
+      "ecrit": "Avec an-Nas, je demande la protection d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Avec"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          ", je demande la protection d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Une petite voix te pousse à mal faire. Que peux-tu faire ?",
+      "dit": "Une petite voix te pousse à mal faire. Que peux-tu faire ?"
+    }
+  ]
+}

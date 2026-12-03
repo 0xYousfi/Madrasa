@@ -1,0 +1,143 @@
+{
+  "video": "sira-chez-halima",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À l'anniversaire, tout le monde veut jouer avec Léo : il a apporté sa console. Ayoub, lui, reste seul. Inès hésite.",
+      "dit": "À l'anniversaire, tout le monde veut jouer avec Léo : il a apporté sa console. Ayoub, lui, reste seul. Inès hésite."
+    },
+    {
+      "id": "02",
+      "ecrit": "Autrefois, à La Mecque, on confiait les bébés à des nourrices du désert.",
+      "dit": "Autrefois, à La Mecque, on confiait les bébés à des nourrices du désert."
+    },
+    {
+      "id": "03",
+      "ecrit": "Une année de sécheresse, des femmes de la tribu des Banu Sa'd arrivent.",
+      "dit": [
+        [
+          "fr",
+          "Une année de sécheresse, des femmes de la tribu des"
+        ],
+        [
+          "enreg",
+          "banu_sad",
+          "Banou Saad"
+        ],
+        [
+          "fr",
+          "arrivent."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Parmi elles, Halima.",
+      "dit": [
+        [
+          "fr",
+          "Parmi elles,"
+        ],
+        [
+          "enreg",
+          "halima",
+          "Halima"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Les nourrices espèrent des cadeaux du père de chaque bébé.",
+      "dit": "Les nourrices espèrent des cadeaux du père de chaque bébé."
+    },
+    {
+      "id": "06",
+      "ecrit": "Mais le petit Muhammad ﷺ est orphelin : son père est mort.",
+      "dit": [
+        [
+          "fr",
+          "Mais le petit"
+        ],
+        [
+          "enreg",
+          "muhammad_saw",
+          "Mouhammad, salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est orphelin : son père est mort."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Alors, aucune ne le prend.",
+      "dit": "Alors, aucune ne le prend."
+    },
+    {
+      "id": "08",
+      "ecrit": "Halima, elle, n'a trouvé aucun autre bébé.",
+      "dit": [
+        [
+          "enreg",
+          "halima",
+          "Halima"
+        ],
+        [
+          "fr",
+          ", elle, n'a trouvé aucun autre bébé."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Que va-t-elle faire ?",
+      "dit": "Que va-t-elle faire ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "Elle dit à son mari qu'elle va prendre cet orphelin.",
+      "dit": "Elle dit à son mari qu'elle va prendre cet orphelin."
+    },
+    {
+      "id": "11",
+      "ecrit": "Et tout change !",
+      "dit": "Et tout change !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Sa vieille chamelle, qui n'avait plus de lait, se remplit de lait.",
+      "dit": "Sa vieille chamelle, qui n'avait plus de lait, se remplit de lait."
+    },
+    {
+      "id": "13",
+      "ecrit": "Son ânesse, si lente à l'aller, dépasse toutes les autres au retour.",
+      "dit": "Son ânesse, si lente à l'aller, dépasse toutes les autres au retour."
+    },
+    {
+      "id": "14",
+      "ecrit": "Halima a choisi l'orphelin : la baraka est venue.",
+      "dit": [
+        [
+          "enreg",
+          "halima",
+          "Halima"
+        ],
+        [
+          "fr",
+          "a choisi l'orphelin : la baraka est venue."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Personne ne prend le petit orphelin. Que fait Halima ?",
+      "dit": "Personne ne prend le petit orphelin. Que fait Halima ?"
+    }
+  ]
+}

@@ -9,7 +9,7 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `allah` | Allah (اللَّه) | presque toutes |
 | `saw` | ṣalla Llāhu ʿalayhi wa sallam (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) | presque toutes |
 | `muhammad` | Muḥammad (مُحَمَّد) | naissance |
-| `muhammad_saw` | Muḥammad, ṣalla Llāhu ʿalayhi wa sallam | orphelin, naissance |
+| `muhammad_saw` | Muḥammad, ṣalla Llāhu ʿalayhi wa sallam | orphelin, naissance, Chez Halima |
 | `alhamdulillah` | al-ḥamdu lillāh (الْحَمْدُ لِلَّه) | Allah m'a créé |
 | `bismillah` | bismillāh (بِسْمِ اللَّه) | Bismillah |
 | `bismillah_complet` | bismillāhi r-raḥmāni r-raḥīm | Bismillah |
@@ -36,6 +36,19 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `umar` | ʿUmar (عُمَر) | Invocation du repas |
 | `ash_arites` | al-Ashʿariyyūn (الأَشْعَرِيُّون), les Ash'arites | Partager |
 | `bismika_allahumma` | bismika Llāhumma amūtu wa aḥyā (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا) | Veillée du soir |
+| `moussa` | Mūsā (مُوسَى) | Allah voit et entend tout |
+| `haroun` | Hārūn (هَارُون) | Allah voit et entend tout |
+| `an_nas` | an-Nās (النَّاس), le nom de la sourate | An-Nas |
+| `jibril` | Jibrīl (جِبْرِيل) | Les anges |
+| `asr` | al-ʿaṣr (الْعَصْر), la prière de l'après-midi | Les anges |
+| `banu_sad` | Banū Saʿd (بَنُو سَعْد) | Chez Halima |
+| `halima` | Ḥalīma (حَلِيمَة) | Chez Halima |
+| `lettre_jim` | jīm (جِيم), le son de la lettre : « dj » | Lettres ج ح خ |
+| `lettre_ha` | ḥāʾ (حَاء), le son de la lettre : un « h » soufflé du milieu de la gorge | Lettres ج ح خ |
+| `lettre_kha` | khāʾ (خَاء), le son de la lettre : « kh », qui frotte dans la gorge | Lettres ج ح خ |
+| `jamal` | jamal (جَمَل), le chameau | Lettres ج ح خ |
+| `halib` | ḥalīb (حَلِيب), le lait | Lettres ج ح خ |
+| `khubz` | khubz (خُبْز), le pain | Lettres ج ح خ |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

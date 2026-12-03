@@ -1,4 +1,4 @@
-"""Les lettres ا ب ت ث — un petit cours en vidéo, d'après docs/storyboards/arabe-*.md.
+"""Les lettres ا ب ت ث, puis ج ح خ — un petit cours en vidéo, d'après docs/storyboards/arabe-*.md.
 La lettre est l'héroïne : on la voit, on l'entend, on la trace, on la répète, on la retrouve dans des mots.
 Lettres dessinées avec la police Amiri ; les points sont posés à la main pour pouvoir les animer.
 Usage : python3 v_lettres.py <id de la leçon> [frames|render]"""
@@ -101,6 +101,8 @@ def dot_places(bounds, n, where, size):
 def letter(c, key, cx, base, size, color=ORANGE, reveal=1.0, dots=None, dot_a=None, ghost=False, a=255):
     """Dessine la lettre : reveal 0 → 1 (tracé de droite à gauche, ou de haut en bas pour l'alif) ;
     dots = nombre de points visibles ; dot_a = [opacité de chaque point] (sinon pleins)."""
+    if key in HOOK:
+        return hook_letter(c, key, cx, base, size, color, reveal, dots, dot_a, ghost, a)
     p, w = glyph_path(DOTLESS[key], size)
     b = p.computeTightBounds()
     c.save()
@@ -585,6 +587,156 @@ def figure(key):
     return f
 
 
+# ---------- La famille du crochet : ج ح خ ----------
+
+HOOK = {'jim': 'ج', 'ha': 'ح', 'kha': 'خ'}
+_HOOK_DOT = {}
+
+
+def hook_dot(key, size):
+    """Le point de ج ou خ, pris dans la police elle-même : la lettre moins le crochet ح."""
+    if key == 'ha':
+        return None
+    k = (key, size)
+    if k not in _HOOK_DOT:
+        pj, _ = glyph_path(HOOK[key], size)
+        ph, _ = glyph_path('ح', size)
+        _HOOK_DOT[k] = skia.Op(pj, ph, skia.PathOp.kDifference_PathOp)
+    return _HOOK_DOT[k]
+
+
+def hook_letter(c, key, cx, base, size, color=ORANGE, reveal=1.0, dots=None, dot_a=None, ghost=False, a=255,
+                drop=0.0):
+    """Le crochet ح (tracé de droite à gauche), puis le point de ج ou de خ ; drop : le point tombe d'en haut."""
+    p, _ = glyph_path('ح', size)
+    b = p.computeTightBounds()
+    c.save()
+    c.translate(cx - (b.left() + b.right()) / 2, base)
+    if ghost:
+        c.drawPath(p, paint(color, 50))
+    if reveal > 0:
+        c.save()
+        if reveal < 1:
+            c.clipRect(skia.Rect(lerp(b.right() + 10, b.left() - 10, reveal), b.top() - 200, b.right() + 40, b.bottom() + 40))
+        c.drawPath(p, paint(color, a))
+        c.restore()
+    d = hook_dot(key, size)
+    if d is not None and (dots is None or dots > 0):
+        da = 1.0 if dot_a is None else dot_a[0]
+        if da > 0:
+            c.save(); c.translate(0, -drop)
+            c.drawPath(d, paint(color, int(a * da)))
+            c.restore()
+    c.restore()
+    return b
+
+
+def sit_affiche(c, t, d, m):
+    """Une affiche au mur avec ج ح خ ; Lina la regarde ; les points clignotent l'un après l'autre."""
+    vgrad(c, 0xF6EEDD, 0xEEDFC4, 0, 500)
+    c.drawRect(skia.Rect(0, 500, W, H), paint(0xD9C3A0))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(300, 70, 1060, 400), 16, 16), paint(0xFFFDF5))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(300, 70, 1060, 400), 16, 16), paint(0xE2B45A, stroke=8))
+    on = int(t * 1.2) % 3 if t > m['01'][0] + (m['01'][1] - m['01'][0]) * 0.6 else -1
+    for k, key in enumerate(('jim', 'ha', 'kha')):   # de droite à gauche
+        hook_letter(c, key, 900 - k * 220, 270, 150, ORANGE if on in (-1, k) else 0xD9B79A)
+    kid(c, 1120, 660, 1.0, look=-0.8, blink=blink_at(t, 0.5), bob=math.sin(t * 2),
+        skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
+
+
+def hook_intro(c, t, d, m):
+    """Le crochet apparaît, tout seul, et se balance un peu."""
+    peach(c)
+    sc = pop(t, 0.3, 0.5)
+    if sc > 0:
+        c.save(); c.translate(W / 2, 360); c.scale(sc, sc); c.rotate(3 * math.sin(t * 1.4)); c.translate(-W / 2, -360)
+        hook_letter(c, 'ha', W / 2, 330, 330, dots=0)
+        c.restore()
+    for k in range(3):   # trois petites places vides : la famille
+        x = 900 - k * 280
+        a = clamp01((t - 1.6 - k * 0.3) / 0.4)
+        c.drawCircle(x, 650, 12, paint(ORANGE, int(120 * a)))
+
+
+def hook_word(key, rid, rid_word, word, picture, name):
+    """La lettre à gauche (son point arrive), son nom ; puis le mot et son dessin à droite."""
+    def draw(c, t, d, m):
+        peach(c)
+        t0 = m[rid][0] if rid in m else -10.0
+        fall = clamp01((t - t0 - 0.4) / 0.8)
+        hook_letter(c, key, 340, 360, 300, dot_a=[clamp01(fall * 3)], drop=(1 - ease(fall)) * 260)
+        label(c, name, 340, 660, 60, a=int(255 * clamp01((t - t0) / 0.5)))
+        if key == 'ha':   # le souffle doux
+            for k in range(4):
+                f = ((t * 0.6 + k / 4) % 1)
+                c.drawLine(520 + f * 120, 300 + k * 24, 560 + f * 120, 300 + k * 24, paint(0x7EC4E8, int(200 * (1 - f)), stroke=5))
+        if rid_word in m:
+            word_card(word, rid_word, picture, cx=900, size=130)(c, t, d, m)
+    return draw
+
+
+def camel_icon(c, t):
+    col = 0xC99A6B
+    for lx in (-40, -22, 28, 44):
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(lx - 5, -10, lx + 5, 50), 5, 5), paint(0xA97E55))
+    c.drawOval(skia.Rect(-62, -50, 66, 0), paint(col))
+    c.drawOval(skia.Rect(-30, -78, 30, -30), paint(col))
+    p = skia.Path()
+    p.moveTo(52, -36); p.cubicTo(80, -60, 74, -90, 90, -96); p.lineTo(112, -92); p.lineTo(112, -80)
+    p.cubicTo(98, -80, 92, -52, 66, -10); p.close()
+    c.drawPath(p, paint(col))
+    c.drawCircle(102, -90, 3, paint(INK))
+
+
+def milk_glass(c, t):
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-40, -80, 40, 60), 10, 10), paint(0xDDEBF2))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-34, -50, 34, 54), 8, 8), paint(0xFFFFFF))
+    c.drawOval(skia.Rect(-34, -58, 34, -42), paint(0xF7F7F7))
+
+
+def bread(c, t):
+    c.drawOval(skia.Rect(-100, -50, 100, 50), paint(0xD99A52))
+    c.drawOval(skia.Rect(-80, -40, 80, 30), paint(0xE8B470))
+    for k in range(3):
+        c.drawLine(-40 + k * 40, -22, -20 + k * 40, 8, paint(0xC07A3A, stroke=5))
+
+
+def trace_hooks(c, t, d, m):
+    """« Traçons-les » : les trois crochets se tracent ensemble, puis les points se posent."""
+    peach(c)
+    for y in (250, 470):
+        c.drawLine(100, y, W - 100, y, paint(0xF0C9A8, stroke=3))
+    t0, t1 = m['12']
+    body = ease(clamp01((t - t0 - 0.2) / max((t1 - t0) * 0.55, 1)))
+    for k, key in enumerate(('jim', 'ha', 'kha')):
+        x = 960 - k * 320
+        dot = pop(t, t0 + (t1 - t0) * 0.6 + k * 0.5)
+        hook_letter(c, key, x, 380, 230, reveal=body, dots=1, dot_a=[min(1, dot) if body >= 1 else 0], ghost=True)
+    if body < 1:
+        pencil(c, lerp(1060, 860, body) - 0 * body, 330)
+
+
+def hook_family(c, t, d, m):
+    """Les trois lettres côte à côte ; chacune s'allume quand on la nomme ; le point clignote."""
+    peach(c)
+    t0, t1 = m['13']
+    for k, key in enumerate(('jim', 'ha', 'kha')):
+        x = 960 - k * 320
+        sc = pop(t, 0.3 + k * 0.4)
+        if sc <= 0:
+            continue
+        g = 0.5 + 0.5 * math.sin(t * 5 + k)
+        c.save(); c.translate(x, 360); c.scale(sc, sc); c.translate(-x, -360)
+        hook_letter(c, key, x, 360, 240, dot_a=[0.55 + 0.45 * g])
+        c.restore()
+        label(c, ('jim', 'ha', 'kha')[k], x, 640, 50)
+
+
+def fig_lina(c, t):
+    kid(c, 640, 680, 1.05, look=0.2, blink=blink_at(t, 0.4), bob=math.sin(t * 2),
+        skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
+
+
 # ---------- Les plans de chaque lettre ----------
 
 def plan(video):
@@ -619,6 +771,25 @@ def plan(video):
             ('09_question', Q(['Quel mot commence par la lettre ب ?', 'Regarde bien à droite !'], 'ba'), ['10'], 0.5, 2.2,
              dict(no_caption=True, fade_out=0.8)),
         ]
+    elif video == 'arabe-lettres-jim-ha-kha':
+        P = [
+            ('01_situation', sit_affiche, ['01'], 0.8, 0.8, dict(top=True)),
+            ('02_crochet', hook_intro, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
+            ('03_jim', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'jim'), ['03'], 0.6, 0.6, dict(top=True)),
+            ('04_jim_repeter', repeat('jim', '04'), ['04'], 0.4, 3.0, dict(top=True)),
+            ('05_jim_mot', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'jim'), ['05'], 0.4, 1.2, dict(top=True)),
+            ('06_ha', hook_word('ha', '06', '08', 'حَلِيب', milk_glass, 'ha'), ['06'], 0.6, 0.6, dict(top=True)),
+            ('07_ha_repeter', repeat('ha', '07'), ['07'], 0.4, 3.0, dict(top=True)),
+            ('08_ha_mot', hook_word('ha', '06', '08', 'حَلِيب', milk_glass, 'ha'), ['08'], 0.4, 1.2, dict(top=True)),
+            ('09_kha', hook_word('kha', '09', '11', 'خُبْز', bread, 'kha'), ['09'], 0.6, 0.6, dict(top=True)),
+            ('10_kha_repeter', repeat('kha', '10'), ['10'], 0.4, 3.0, dict(top=True)),
+            ('11_kha_mot', hook_word('kha', '09', '11', 'خُبْز', bread, 'kha'), ['11'], 0.4, 1.2, dict(top=True)),
+            ('12_tracer', trace_hooks, ['12'], 0.6, 1.2, dict(top=True)),
+            ('13_famille', hook_family, ['13'], 0.6, 1.2, dict(top=True)),
+            ('14_retenir', R('ج dans le ventre, ح rien, خ dessus !'), ['14'], 0.6, 1.8, dict(no_caption=True)),
+            ('15_question', lambda c, t, d, m: question_card(c, t, ['Quelle lettre a', 'un point au-dessus ?'], fig_lina),
+             ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+        ]
     elif video == 'arabe-lettre-ta':
         P = [
             ('01_situation', sit_dattes, ['01'], 0.8, 0.8, dict(top=True)),
@@ -651,5 +822,13 @@ def plan(video):
 
 if __name__ == '__main__' and len(sys.argv) > 2:
     film, PLAN = plan(sys.argv[1])
-    film.build(PLAN)
+    scenes = film.build(PLAN)
+    if sys.argv[2] == 'frames':
+        import os
+        from kit import save_png
+        os.makedirs('/tmp/vid/frames', exist_ok=True)
+        for s in scenes:
+            for f in (0.3, 0.85):
+                save_png(s, s.duration * f, f'/tmp/vid/frames/{film.video}_{s.name}_{f}.png')
+        sys.exit()
     film.render(f'/tmp/vid/out_{film.video}', f'/tmp/vid/{film.video}.mp4')

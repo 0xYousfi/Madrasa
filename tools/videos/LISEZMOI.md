@@ -9,6 +9,7 @@ Chaque vidéo est **dessinée par du code**, en style BD animée vectorielle, d'
 - `v_croire_allah_createur.py`, `v_pratique_bismillah.py`, `v_bon_caractere_salam.py`, `v_coran_al_fatiha.py`, `v_sira_naissance.py` : les 5 vidéos suivantes du niveau La graine.
 - `v_croire_allah_unique.py`, `v_coran_al_ikhlas.py`, `v_bon_caractere_merci.py`, `v_pratique_proprete.py` : la série suivante.
 - `v_lettres.py` : les leçons de lettres (ا ب ت ث), en petit cours : voir la lettre, la tracer, la répéter (« À toi ! », avec un silence pour l'enfant), la retrouver dans des mots. `python3 v_lettres.py <id de la leçon> render`.
+- `v_pousse_1.py` : niveau 2, série 1 : Allah voit et entend tout, An-Nas, Les anges, Chez Halima. `python3 v_pousse_1.py <id de la leçon> frames|render`. Les lettres ج ح خ sont dans `v_lettres.py` (le point est pris dans la police : la lettre moins le crochet ح).
 - `v_graine_fin.py` : Adam, l'invocation du repas, Partager, Le soleil et la lune. `python3 v_graine_fin.py <id de la leçon> render`.
 
 **Règle absolue :** aucun visage, aucune silhouette, aucune main d'un prophète, d'un compagnon ou d'une personne pieuse. On montre les lieux et les objets. Seuls les enfants d'aujourd'hui (Adam, Sami, Nour…) sont dessinés.

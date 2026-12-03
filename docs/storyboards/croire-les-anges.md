@@ -24,4 +24,4 @@
 ## Points à vérifier
 - [ ] **Aucune représentation des anges** : seulement la lumière et le ciel.
 - [ ] **Agent Sources :** l'adhan et la ville sont un décor d'aujourd'hui, sans lien avec un fait précis.
-- [ ] **Audio :** adhan par une vraie voix (enregistrement libre de droits à trouver).
+- [ ] **Audio :** adhan par une vraie voix (enregistrement libre de droits à trouver). La vidéo provisoire n'en a pas.

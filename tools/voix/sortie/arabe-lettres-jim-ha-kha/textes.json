@@ -1,0 +1,17 @@
+{
+ "01": "[[[\"fr\", \"Sur une affiche, Lina voit trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !\"]], []]",
+ "02": "[[[\"fr\", \"Voici une famille de trois lettres, en forme de crochet.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_jim\", \"djim\"], [\"fr\", \"a un point dans son ventre.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_jim\", \"djim\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"jamal\", \"djamal\"], [\"fr\", \": le chameau !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_ha\", \"ha\"], [\"fr\", \"n'a pas de point. Son son est un souffle doux, du milieu de la gorge.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ha\", \"ha\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"halib\", \"halib\"], [\"fr\", \": le lait.\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_kha\", \"kha\"], [\"fr\", \"a un point au-dessus. Son son frotte un peu dans la gorge.\"]], []]",
+ "10": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_kha\", \"kha\"], [\"fr\", \"!\"]], []]",
+ "11": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"khubz\", \"khoubz\"], [\"fr\", \": le pain.\"]], []]",
+ "12": "[[[\"fr\", \"Traçons-les : le crochet, puis le point.\"]], []]",
+ "13": "[[[\"fr\", \"Une seule forme, et le point change de place.\"]], []]",
+ "14": "[[[\"enreg\", \"lettre_jim\", \"djim\"], [\"fr\", \"dans le ventre,\"], [\"enreg\", \"lettre_ha\", \"ha\"], [\"fr\", \"rien,\"], [\"enreg\", \"lettre_kha\", \"kha\"], [\"fr\", \"dessus !\"]], []]",
+ "15": "[[[\"fr\", \"Quelle lettre a un point au-dessus ?\"]], []]"
+}

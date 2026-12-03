@@ -1,0 +1,160 @@
+{
+  "video": "croire-les-anges",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Yanis demande à maman : « Les anges, ils existent vraiment ? On ne les voit jamais ! »",
+      "dit": "Yanis demande à maman : Les anges, ils existent vraiment ? On ne les voit jamais !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Oui, les anges existent, même si on ne les voit pas.",
+      "dit": "Oui, les anges existent, même si on ne les voit pas."
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Prophète ﷺ a dit qu'Allah les a créés de lumière.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "les a créés de lumière."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Croire aux anges fait partie de notre foi.",
+      "dit": "Croire aux anges fait partie de notre foi."
+    },
+    {
+      "id": "05",
+      "ecrit": "Le plus connu s'appelle Jibril : il apportait le Coran au Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Le plus connu s'appelle"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibrile"
+        ],
+        [
+          "fr",
+          ": il apportait le Coran au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "D'autres anges viennent près de nous, la nuit et le jour.",
+      "dit": "D'autres anges viennent près de nous, la nuit et le jour."
+    },
+    {
+      "id": "07",
+      "ecrit": "Ils se relaient à la prière de l'aube, et à celle du 'asr.",
+      "dit": [
+        [
+          "fr",
+          "Ils se relaient à la prière de l'aube, et à celle du"
+        ],
+        [
+          "enreg",
+          "asr",
+          "asr"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Puis ils remontent vers Allah.",
+      "dit": [
+        [
+          "fr",
+          "Puis ils remontent vers"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah, qui sait tout, leur demande comment ils ont laissé Ses serviteurs.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", qui sait tout, leur demande comment ils ont laissé Ses serviteurs."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Que vont-ils répondre ?",
+      "dit": "Que vont-ils répondre ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "En partant, ils les ont laissés en prière.",
+      "dit": "En partant, ils les ont laissés en prière."
+    },
+    {
+      "id": "12",
+      "ecrit": "En arrivant, ils les ont trouvés en prière.",
+      "dit": "En arrivant, ils les ont trouvés en prière."
+    },
+    {
+      "id": "13",
+      "ecrit": "Que les anges me trouvent en prière !",
+      "dit": "Que les anges me trouvent en prière !"
+    },
+    {
+      "id": "14",
+      "ecrit": "Comment les anges trouvent-ils les croyants, quand ils arrivent et quand ils partent ?",
+      "dit": "Comment les anges trouvent-ils les croyants, quand ils arrivent et quand ils partent ?"
+    }
+  ]
+}

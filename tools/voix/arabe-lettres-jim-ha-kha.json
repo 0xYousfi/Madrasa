@@ -1,0 +1,227 @@
+{
+  "video": "arabe-lettres-jim-ha-kha",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sur une affiche, Lina voit trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !",
+      "dit": "Sur une affiche, Lina voit trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici une famille de trois lettres, en forme de crochet.",
+      "dit": "Voici une famille de trois lettres, en forme de crochet."
+    },
+    {
+      "id": "03",
+      "ecrit": "ج (jim) a un point dans son ventre.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_jim",
+          "djim"
+        ],
+        [
+          "fr",
+          "a un point dans son ventre."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : jim !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_jim",
+          "djim"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans جَمَل (jamal) : le chameau !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "jamal",
+          "djamal"
+        ],
+        [
+          "fr",
+          ": le chameau !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ح (ha) n'a pas de point. Son son est un souffle doux, du milieu de la gorge.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ha",
+          "ha"
+        ],
+        [
+          "fr",
+          "n'a pas de point. Son son est un souffle doux, du milieu de la gorge."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : ha !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ha",
+          "ha"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans حَلِيب (halib) : le lait.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "halib",
+          "halib"
+        ],
+        [
+          "fr",
+          ": le lait."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "خ (kha) a un point au-dessus. Son son frotte un peu dans la gorge.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_kha",
+          "kha"
+        ],
+        [
+          "fr",
+          "a un point au-dessus. Son son frotte un peu dans la gorge."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Répète après moi : kha !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_kha",
+          "kha"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "11",
+      "ecrit": "Comme dans خُبْز (khubz) : le pain.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "khubz",
+          "khoubz"
+        ],
+        [
+          "fr",
+          ": le pain."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Traçons-les : le crochet, puis le point.",
+      "dit": "Traçons-les : le crochet, puis le point.",
+      "cadre": true
+    },
+    {
+      "id": "13",
+      "ecrit": "Une seule forme, et le point change de place.",
+      "dit": "Une seule forme, et le point change de place."
+    },
+    {
+      "id": "14",
+      "ecrit": "ج dans le ventre, ح rien, خ dessus !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_jim",
+          "djim"
+        ],
+        [
+          "fr",
+          "dans le ventre,"
+        ],
+        [
+          "enreg",
+          "lettre_ha",
+          "ha"
+        ],
+        [
+          "fr",
+          "rien,"
+        ],
+        [
+          "enreg",
+          "lettre_kha",
+          "kha"
+        ],
+        [
+          "fr",
+          "dessus !"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Quelle lettre a un point au-dessus ?",
+      "dit": "Quelle lettre a un point au-dessus ?"
+    }
+  ]
+}
