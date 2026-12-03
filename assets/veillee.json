@@ -1,5 +1,5 @@
 {
-  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Les questions du petit bilan sont du cadre (sans contenu religieux sourcé). « L'histoire du soir » raconte une des histoires écrites pour la nuit (assets/histoires_soir.json), à tour de rôle ; ce n'est jamais une leçon rejouée.",
+  "note": "La veillée des Explorateurs (Histoire du soir). Brouillon : les invocations sont à vérifier par l'agent Sources puis à valider par le comité. Le « sens » est une formulation simple pour les enfants, à valider. Le petit bilan est du cadre, sauf les hadiths de l'intention (voir bilan.note). « L'histoire du soir » raconte une des histoires écrites pour la nuit (assets/histoires_soir.json), à tour de rôle ; ce n'est jamais une leçon rejouée.",
   "status": "brouillon",
   "validated_by": null,
   "veillees": [
@@ -16,7 +16,7 @@
     {
       "id": "bilan",
       "titre": "Le petit bilan",
-      "intro": "Ce soir, on parle avec papa ou maman. Pose l'écran, et réponds à voix haute."
+      "intro": "Ce soir, on fait le point avec papa ou maman : ma journée, mon cœur, et ma bonne intention pour demain."
     },
     {
       "id": "invocations",
@@ -24,11 +24,120 @@
       "intro": "Ce soir, on apprend ce que le Prophète ﷺ faisait avant de dormir."
     }
   ],
-  "bilan": [
-    "Pour quoi veux-tu dire « al-hamdu lillah » ce soir ?",
-    "Quelle bonne action as-tu faite aujourd'hui ?",
-    "À qui veux-tu demander pardon, ou à qui veux-tu pardonner ?"
-  ],
+  "bilan": {
+    "note": "Le petit bilan : du cadre (questions de parole, sans contenu religieux sourcé), sauf les deux hadiths de l'intention, à vérifier par l'agent Sources puis à valider par le comité. Chaque texte est lu par la voix de l'appli (assets/audio/bilan/, fabriqué par tools/voix/bilan.py).",
+    "journee": {
+      "titre": "Ma journée",
+      "question": "Raconte ta leçon à papa ou maman. Et ta mission, l'as-tu faite ?",
+      "oui": "Oui, je l'ai faite !",
+      "demain": "Demain, inch'Allah",
+      "bravo": "Bravo ! Papa ou maman pourra la valider : une fleur poussera sur ton arbre.",
+      "plus_tard": "D'accord : demain, tu pourras la faire.",
+      "aucune": "Raconte ta journée à papa ou maman : ce que tu as fait, ce que tu as aimé."
+    },
+    "coeur": {
+      "titre": "Mon cœur ce soir",
+      "question": "Et ton cœur, ce soir ? Touche le visage qui te ressemble."
+    },
+    "coeurs": [
+      {
+        "id": "content",
+        "nom": "Content",
+        "icone": "content",
+        "couleur": "F4C542",
+        "phrase": "Tu es content ? Dis « al-hamdu lillah » : merci, Allah ! Puis raconte ce qui t'a rendu heureux."
+      },
+      {
+        "id": "fatigue",
+        "nom": "Fatigué",
+        "icone": "fatigue",
+        "couleur": "A99BE0",
+        "phrase": "Tu es fatigué ? Ton corps a bien travaillé aujourd'hui. C'est l'heure de bien dormir."
+      },
+      {
+        "id": "triste",
+        "nom": "Triste",
+        "icone": "triste",
+        "couleur": "6FA8DC",
+        "phrase": "Tu es triste ? Raconte à papa ou maman ce qui s'est passé. Tu peux aussi le dire à Allah : Il entend tout."
+      },
+      {
+        "id": "fache",
+        "nom": "Fâché",
+        "icone": "fache",
+        "couleur": "E8705F",
+        "phrase": "Tu es fâché ? Respire doucement, puis raconte. Demain, on peut pardonner, ou demander pardon."
+      }
+    ],
+    "parler": {
+      "titre": "On en parle"
+    },
+    "questions": [
+      "Quelle est la plus belle chose de ta journée ?",
+      "Quelle bonne action as-tu faite aujourd'hui ?",
+      "Qu'as-tu appris de nouveau aujourd'hui ?",
+      "Pour quoi veux-tu dire « al-hamdu lillah » ce soir ?",
+      "Qui as-tu aidé aujourd'hui ?",
+      "À qui veux-tu demander pardon, ou à qui veux-tu pardonner ?",
+      "Qui t'a fait plaisir aujourd'hui ?",
+      "Qu'est-ce qui était difficile aujourd'hui ?",
+      "Qu'as-tu partagé aujourd'hui ?",
+      "Que ferais-tu autrement, si tu pouvais refaire ta journée ?"
+    ],
+    "intention": {
+      "titre": "Mon intention pour demain",
+      "question": "Choisis une bonne action pour demain.",
+      "merci": "C'est noté ! Demain, ta bonne intention t'attendra sur ton chemin. Et même si tu oublies, Allah écrit déjà ta bonne intention.",
+      "sources": "« Les actes ne valent que par les intentions » : Sahih al-Bukhari et Sahih Muslim, hadith de 'Umar. Celui qui a l'intention d'une bonne action, Allah la lui écrit, même s'il ne la fait pas : Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Abbas. Numéros (Bukhari 1, Muslim 1907 ; Bukhari 6491, Muslim 131) à vérifier par le comité."
+    },
+    "intentions": [
+      {
+        "id": "table",
+        "texte": "Aider à mettre la table",
+        "icone": "table"
+      },
+      {
+        "id": "bismillah",
+        "texte": "Dire « bismillah » avant de manger",
+        "icone": "repas"
+      },
+      {
+        "id": "sourire",
+        "texte": "Sourire à quelqu'un",
+        "icone": "sourire"
+      },
+      {
+        "id": "salam",
+        "texte": "Dire « salam » en arrivant",
+        "icone": "salam"
+      },
+      {
+        "id": "ranger",
+        "texte": "Ranger mes jouets",
+        "icone": "jouets"
+      },
+      {
+        "id": "merci",
+        "texte": "Dire merci à papa ou maman",
+        "icone": "coeur"
+      },
+      {
+        "id": "partager",
+        "texte": "Partager quelque chose",
+        "icone": "partager"
+      },
+      {
+        "id": "invocation",
+        "texte": "Faire une invocation pour quelqu'un",
+        "icone": "invocation"
+      },
+      {
+        "id": "eau",
+        "texte": "Ne pas gaspiller l'eau",
+        "icone": "eau"
+      }
+    ]
+  },
   "invocations": [
     {
       "id": "trois-sourates",

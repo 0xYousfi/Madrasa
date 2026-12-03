@@ -9,6 +9,7 @@ import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/avatar.dart';
+import '../widgets/intention_banner.dart';
 import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
 import 'parent_gate.dart';
@@ -60,7 +61,9 @@ class HomeScreen extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(horizontal: 20),
                       child: _LevelProgress(view: views[currentIndex]),
                     ),
-                    const SizedBox(height: 8),
+                    const SizedBox(height: 6),
+                    const IntentionBanner(),
+                    const SizedBox(height: 2),
                     Expanded(
                       child: JourneyMap(
                         walkedColor: AppColors.green,

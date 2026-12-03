@@ -12,7 +12,8 @@ class ProgressStore extends ChangeNotifier {
   static const _datesBase = 'progress.dates';
   static const _treeSeenBase = 'arbre.vu';
   static const _gamesBase = 'jeux';   // les jeux de l'esprit (models/game_stats.dart)
-  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase];
+  static const _intentionBase = 'intention';   // la bonne intention choisie au petit bilan du soir
+  static const _bases = [_doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
   static String claimKey(String lessonId) => 'mission-faite:$lessonId';
@@ -80,6 +81,7 @@ class ProgressStore extends ChangeNotifier {
     _dates.clear();
     _unlockAll = false;
     _last = null;
+    _memIntention = null;
     try {
       _prefs ??= await SharedPreferences.getInstance();
       _done.addAll(_prefs!.getStringList(_k(_doneBase)) ?? const []);
@@ -185,7 +187,50 @@ class ProgressStore extends ChangeNotifier {
 
   void setTreeSeen(int leaves) => _prefs?.setInt(_k(_treeSeenBase), leaves);
 
+  // ---------- La bonne intention du soir ----------
+
+  /// {"jour": AAAA-MM-JJ du soir où elle a été choisie, "id": …, "fait": bool}
+  Map<String, dynamic>? get _intention {
+    final raw = _prefs?.getString(_k(_intentionBase)) ?? _memIntention;
+    if (raw == null) return null;
+    try {
+      return jsonDecode(raw) as Map<String, dynamic>;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  String? _memIntention;
+
+  void _saveIntention(Map<String, dynamic> v) {
+    _memIntention = jsonEncode(v);
+    _prefs?.setString(_k(_intentionBase), _memIntention!);
+    notifyListeners();
+  }
+
+  /// L'enfant choisit ce soir sa bonne intention pour demain.
+  void chooseIntention(String id, {DateTime? now}) =>
+      _saveIntention({'jour': _day(now ?? DateTime.now()), 'id': id, 'fait': false});
+
+  /// L'intention choisie ce soir (pour la montrer encore au bilan).
+  String? intentionChosenOn(DateTime day) {
+    final i = _intention;
+    return i != null && i['jour'] == _day(day) ? i['id'] as String? : null;
+  }
+
+  /// L'intention du jour : celle choisie hier soir.
+  String? intentionFor(DateTime today) => intentionChosenOn(today.subtract(const Duration(days: 1)));
+
+  bool get intentionDone => _intention?['fait'] == true;
+
+  void markIntentionDone() {
+    final i = _intention;
+    if (i != null) _saveIntention({...i, 'fait': true});
+  }
+
   void reset() {
+    _prefs?.remove(_k(_intentionBase));
+    _memIntention = null;
     _prefs?.remove(_k(_treeSeenBase));
     _done.clear();
     _dates.clear();

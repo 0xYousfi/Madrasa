@@ -29,6 +29,7 @@ flutter:
     - assets/histoires_soir.json
     - assets/coran_du_soir.json
     - assets/audio/soir/
+    - assets/audio/bilan/
     - assets/quran/
     - assets/quran/traduction_fr/
     - assets/quran/cites/

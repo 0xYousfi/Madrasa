@@ -141,3 +141,16 @@ Demandé par le porteur du projet : « approfondir les connaissances de l'enfant
 
 - **Fait :** la salle de jeux, ouverte depuis la Bibliothèque (« Les jeux de l'esprit »), avec deux jeux : **Les paires** (mémoire) et **Attrape les dattes** (contrôle de soi). Chaque jeu a 5 niveaux ; la difficulté s'adapte à l'enfant (3 réussites → niveau au-dessus, 2 échecs → niveau en dessous), en partant de son âge. Record personnel, jamais de classement.
 - **À décider :** une pause-jeu sur le chemin toutes les 3 ou 4 leçons ; l'ordre des prochains jeux ; la courbe par compétence dans l'espace parents.
+
+## Le petit bilan du soir (3 décembre 2026)
+
+Avant, le petit bilan montrait chaque soir les trois mêmes questions écrites : rien pour le petit qui ne lit pas, aucun lien avec sa journée, rien qui reste. Il a maintenant quatre moments, tous lus par la voix (bouton haut-parleur) :
+
+| Moment | Ce que fait l'enfant | Ce qui en reste |
+| --- | --- | --- |
+| **Ma journée** | Retrouve la leçon du jour (ou une des 3 derniers jours dont la mission attend) et sa mission ; répond « Oui, je l'ai faite ! » ou « Demain, inch'Allah ». | « Oui » = la mission passe en attente du parent, comme depuis la leçon. Sans leçon : « Raconte ta journée ». |
+| **Mon cœur ce soir** | Touche un des quatre visages (content, fatigué, triste, fâché) ; une phrase invite à en parler. | Rien n'est enregistré (moins de données possible). |
+| **On en parle** | Une question pour parler avec le parent, différente chaque soir (dix questions). | — |
+| **Mon intention pour demain** | Choisit une bonne action parmi trois (neuf à tour de rôle). | Le lendemain, un bandeau sur le chemin : « Ma bonne intention d'aujourd'hui », avec « C'est fait ! ». Sans reproche : s'il n'est pas touché, il disparaît le jour suivant. |
+
+Sources de l'intention : les actes ne valent que par les intentions (Bukhari et Muslim, 'Umar) ; la bonne intention est écrite même sans être faite (Bukhari et Muslim, Ibn 'Abbas). Le reste est du cadre. Stockage : une clé par profil (`p.<id>.intention`), effacée avec le profil.
