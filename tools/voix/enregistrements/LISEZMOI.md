@@ -35,7 +35,7 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `shaytan` | ash-Shayṭān (الشَّيْطَان) | Adam |
 | `umar` | ʿUmar (عُمَر) | Invocation du repas |
 | `ash_arites` | al-Ashʿariyyūn (الأَشْعَرِيُّون), les Ash'arites | Partager |
-| `bismika_allahumma` | bismika Llāhumma amūtu wa aḥyā (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا) | Veillée du soir |
+| `bismika_allahumma` | bismika Llāhumma amūtu wa aḥyā (بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا) | Veillée du soir, invocations du coucher |
 | `moussa` | Mūsā (مُوسَى) | Allah voit et entend tout |
 | `haroun` | Hārūn (هَارُون) | Allah voit et entend tout |
 | `an_nas` | an-Nās (النَّاس), le nom de la sourate | An-Nas |
@@ -49,6 +49,17 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `jamal` | jamal (جَمَل), le chameau | Lettres ج ح خ |
 | `halib` | ḥalīb (حَلِيب), le lait | Lettres ج ح خ |
 | `khubz` | khubz (خُبْز), le pain | Lettres ج ح خ |
+| `aicha` | ʿĀʾisha (عَائِشَة) | Aider à la maison |
+| `alhamdulillah_ahyana` | al-ḥamdu lillāhi lladhī aḥyānā (الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا) | Invocations du coucher et du réveil |
+| `nouh` | Nūḥ (نُوح) | Nouh et l'arche |
+| `uqba` | ʿUqba (عُقْبَة) | Al-Falaq |
+| `al_falaq` | al-Falaq (الْفَلَق), le nom de la sourate | Al-Falaq |
+| `chahada` | ash-shahāda (الشَّهَادَة) | Les 5 piliers |
+| `zakat` | az-zakāt (الزَّكَاة) | Les 5 piliers |
+| `lettre_dal` | dāl (دَال), le son de la lettre : « d » | Lettres د ذ |
+| `lettre_dhal` | dhāl (ذَال), le son de la lettre : « dh », la langue entre les dents, avec la voix | Lettres د ذ |
+| `dubb` | dubb (دُبّ), l'ours | Lettres د ذ |
+| `dhahab` | dhahab (ذَهَب), l'or | Lettres د ذ |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

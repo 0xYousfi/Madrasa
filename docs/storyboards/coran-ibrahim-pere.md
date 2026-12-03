@@ -22,3 +22,4 @@
     ## Points à vérifier
     - [ ] **Aucun personnage** : ni Ibrahim, ni son père ; la flamme dit la colère et le calme.
 - [ ] Les statues sont montrées de loin, sans visage détaillé.
+- [x] **Réalisation :** les statues sont devenues des blocs de pierre taillée, sans forme humaine.

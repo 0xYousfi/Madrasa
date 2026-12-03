@@ -23,3 +23,4 @@
     ## Points à vérifier
     - [ ] Aucun personnage de l'histoire sainte.
 - [ ] Les animaux sont des exemples (le texte dit « toute chose vivante »).
+- [x] **Réalisation :** le robinet se ferme à la fin, sans parole, avant la phrase à retenir.

@@ -1,0 +1,175 @@
+{
+  "video": "coran-al-falaq",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur.",
+      "dit": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Seigneur de l'aube, c'est Celui qui fait venir la lumière après la nuit.",
+      "dit": "Le Seigneur de l'aube, c'est Celui qui fait venir la lumière après la nuit."
+    },
+    {
+      "id": "03",
+      "ecrit": "Dans al-Falaq, on Lui demande Sa protection contre tout mal.",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "al_falaq",
+          "al-Falak"
+        ],
+        [
+          "fr",
+          ", on Lui demande Sa protection contre tout mal."
+        ],
+        [
+          "coran",
+          "113001"
+        ],
+        [
+          "coran",
+          "113002"
+        ],
+        [
+          "coran",
+          "113003"
+        ],
+        [
+          "coran",
+          "113004"
+        ],
+        [
+          "coran",
+          "113005"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Contre le mal de la nuit, quand elle devient très noire.",
+      "dit": "Contre le mal de la nuit, quand elle devient très noire."
+    },
+    {
+      "id": "05",
+      "ecrit": "Et contre le mal de celui qui est jaloux.",
+      "dit": "Et contre le mal de celui qui est jaloux."
+    },
+    {
+      "id": "06",
+      "ecrit": "Un jour, le Prophète ﷺ a parlé à un compagnon, 'Uqba.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a parlé à un compagnon,"
+        ],
+        [
+          "enreg",
+          "uqba",
+          "Oukba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il lui a dit : cette nuit, des versets sont descendus.",
+      "dit": "Il lui a dit : cette nuit, des versets sont descendus."
+    },
+    {
+      "id": "08",
+      "ecrit": "On n'en a jamais vu de pareils !",
+      "dit": "On n'en a jamais vu de pareils !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Lesquels ?",
+      "dit": "Lesquels ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "Al-Falaq et an-Nas.",
+      "dit": [
+        [
+          "enreg",
+          "al_falaq",
+          "Al-Falak"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Alors, quand tu as peur du noir, récite al-Falaq.",
+      "dit": [
+        [
+          "fr",
+          "Alors, quand tu as peur du noir, récite"
+        ],
+        [
+          "enreg",
+          "al_falaq",
+          "al-Falak"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Dans le noir, je demande la protection d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Dans le noir, je demande la protection d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Nour a peur du noir. Que peut-elle faire ?",
+      "dit": "Nour a peur du noir. Que peut-elle faire ?"
+    }
+  ]
+}

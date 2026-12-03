@@ -1,0 +1,170 @@
+{
+  "video": "coran-nouh-arche",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Yanis apprend à faire du vélo. Il tombe, et ses cousins rigolent. Il a envie de tout arrêter.",
+      "dit": "Yanis apprend à faire du vélo. Il tombe, et ses cousins rigolent. Il a envie de tout arrêter."
+    },
+    {
+      "id": "02",
+      "ecrit": "Il y a très longtemps, Allah a envoyé le prophète Nouh à son peuple.",
+      "dit": [
+        [
+          "fr",
+          "Il y a très longtemps,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé le prophète"
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          "à son peuple."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Pendant très, très longtemps, il les a appelés à adorer Allah seul.",
+      "dit": [
+        [
+          "fr",
+          "Pendant très, très longtemps, il les a appelés à adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Mais peu de gens l'ont écouté.",
+      "dit": "Mais peu de gens l'ont écouté."
+    },
+    {
+      "id": "05",
+      "ecrit": "Un jour, Allah lui a demandé de construire un grand bateau : l'arche.",
+      "dit": [
+        [
+          "fr",
+          "Un jour,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a demandé de construire un grand bateau : l'arche."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Chaque fois que des gens passaient, ils se moquaient de lui.",
+      "dit": "Chaque fois que des gens passaient, ils se moquaient de lui."
+    },
+    {
+      "id": "07",
+      "ecrit": "Que va faire Nouh ?",
+      "dit": [
+        [
+          "fr",
+          "Que va faire"
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il a continué à construire l'arche.",
+      "dit": "Il a continué à construire l'arche."
+    },
+    {
+      "id": "09",
+      "ecrit": "Puis l'eau est venue, du ciel et de la terre.",
+      "dit": "Puis l'eau est venue, du ciel et de la terre."
+    },
+    {
+      "id": "10",
+      "ecrit": "Nouh est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux.",
+      "dit": [
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          "est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Allah les a sauvés.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "les a sauvés."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Même si on se moque, je continue.",
+      "dit": "Même si on se moque, je continue."
+    },
+    {
+      "id": "13",
+      "ecrit": "Que fait Nouh quand les gens se moquent de lui ?",
+      "dit": [
+        [
+          "fr",
+          "Que fait"
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          "quand les gens se moquent de lui ?"
+        ]
+      ]
+    }
+  ]
+}

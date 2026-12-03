@@ -1,0 +1,150 @@
+{
+  "video": "bon-caractere-aider-maison",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Après le repas, maman débarrasse la table. Sami file jouer : « Ce n'est pas mon travail ! »",
+      "dit": "Après le repas, maman débarrasse la table. Sami file jouer : Ce n'est pas mon travail !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Sais-tu ce que faisait le Prophète ﷺ à la maison ?",
+      "dit": [
+        [
+          "fr",
+          "Sais-tu ce que faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à la maison ?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Un jour, quelqu'un a posé la question à 'Aïcha, sa femme.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, quelqu'un a posé la question à"
+        ],
+        [
+          "enreg",
+          "aicha",
+          "Aïcha"
+        ],
+        [
+          "fr",
+          ", sa femme."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle a répondu : il aidait sa famille.",
+      "dit": "Elle a répondu : il aidait sa famille."
+    },
+    {
+      "id": "05",
+      "ecrit": "Et quand venait l'heure de la prière, il sortait prier.",
+      "dit": "Et quand venait l'heure de la prière, il sortait prier."
+    },
+    {
+      "id": "06",
+      "ecrit": "Dans un autre récit, 'Aïcha raconte qu'il réparait lui-même ses sandales.",
+      "dit": [
+        [
+          "fr",
+          "Dans un autre récit,"
+        ],
+        [
+          "enreg",
+          "aicha",
+          "Aïcha"
+        ],
+        [
+          "fr",
+          "raconte qu'il réparait lui-même ses sandales."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il recousait aussi ses vêtements.",
+      "dit": "Il recousait aussi ses vêtements."
+    },
+    {
+      "id": "08",
+      "ecrit": "Il était le Messager d'Allah…",
+      "dit": [
+        [
+          "fr",
+          "Il était le Messager d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "…"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "et il aidait à la maison !",
+      "dit": "et il aidait à la maison !"
+    },
+    {
+      "id": "10",
+      "ecrit": "Alors, Sami, que vas-tu faire ?",
+      "dit": "Alors, Sami, que vas-tu faire ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "À la maison, j'aide comme le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "À la maison, j'aide comme le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Que faisait le Prophète ﷺ à la maison ?",
+      "dit": [
+        [
+          "fr",
+          "Que faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à la maison ?"
+        ]
+      ]
+    }
+  ]
+}

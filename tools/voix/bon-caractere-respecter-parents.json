@@ -1,0 +1,133 @@
+{
+  "video": "bon-caractere-respecter-parents",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Maman demande à Inès de ranger ses chaussures. Inès lève les yeux au ciel : « Pfff ! »",
+      "dit": "Maman demande à Inès de ranger ses chaussures. Inès lève les yeux au ciel : Pfff !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, un homme est venu voir le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, un homme est venu voir le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il a demandé : qui mérite le plus que je sois bon avec lui ?",
+      "dit": "Il a demandé : qui mérite le plus que je sois bon avec lui ?"
+    },
+    {
+      "id": "04",
+      "ecrit": "Que va répondre le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Que va répondre le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Il a dit : ta mère.",
+      "dit": "Il a dit : ta mère."
+    },
+    {
+      "id": "06",
+      "ecrit": "Et ensuite ?",
+      "dit": "Et ensuite ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "Ta mère.",
+      "dit": "Ta mère."
+    },
+    {
+      "id": "08",
+      "ecrit": "Et ensuite ?",
+      "dit": "Et ensuite ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Ta mère.",
+      "dit": "Ta mère."
+    },
+    {
+      "id": "10",
+      "ecrit": "Et ensuite ?",
+      "dit": "Et ensuite ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Ton père.",
+      "dit": "Ton père."
+    },
+    {
+      "id": "12",
+      "ecrit": "Trois fois la maman, puis le papa !",
+      "dit": "Trois fois la maman, puis le papa !"
+    },
+    {
+      "id": "13",
+      "ecrit": "Dans le Coran, Allah demande aussi de ne pas dire « ouf » à ses parents.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "demande aussi de ne pas dire ouf à ses parents."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Même un petit soupir, on le garde pour soi.",
+      "dit": "Même un petit soupir, on le garde pour soi."
+    },
+    {
+      "id": "15",
+      "ecrit": "Alors, Inès, que vas-tu dire à maman ?",
+      "dit": "Alors, Inès, que vas-tu dire à maman ?"
+    },
+    {
+      "id": "16",
+      "ecrit": "Ta mère, ta mère, ta mère, puis ton père.",
+      "dit": "Ta mère, ta mère, ta mère, puis ton père."
+    },
+    {
+      "id": "17",
+      "ecrit": "Inès a envie de dire « Pfff ! » à maman. Que dit le Coran ?",
+      "dit": "Inès a envie de dire Pfff ! à maman. Que dit le Coran ?"
+    }
+  ]
+}

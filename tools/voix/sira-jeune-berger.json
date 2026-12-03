@@ -1,0 +1,127 @@
+{
+  "video": "sira-jeune-berger",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir.",
+      "dit": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir."
+    },
+    {
+      "id": "02",
+      "ecrit": "Sais-tu quel a été le premier travail du Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Sais-tu quel a été le premier travail du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Tout petit, chez Halima, il sortait avec son frère de lait.",
+      "dit": [
+        [
+          "fr",
+          "Tout petit, chez"
+        ],
+        [
+          "enreg",
+          "halima",
+          "Halima"
+        ],
+        [
+          "fr",
+          ", il sortait avec son frère de lait."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Ils gardaient les agneaux, derrière les tentes.",
+      "dit": "Ils gardaient les agneaux, derrière les tentes."
+    },
+    {
+      "id": "05",
+      "ecrit": "Plus grand, à La Mecque, il gardait les moutons des gens.",
+      "dit": "Plus grand, à La Mecque, il gardait les moutons des gens."
+    },
+    {
+      "id": "06",
+      "ecrit": "On lui donnait quelques pièces en échange.",
+      "dit": "On lui donnait quelques pièces en échange."
+    },
+    {
+      "id": "07",
+      "ecrit": "Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, il a dit : tous les prophètes envoyés par"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ont gardé des moutons."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ses compagnons ont demandé : et toi ?",
+      "dit": "Ses compagnons ont demandé : et toi ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Que va-t-il répondre ?",
+      "dit": "Que va-t-il répondre ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "Il a dit : oui, moi aussi.",
+      "dit": "Il a dit : oui, moi aussi."
+    },
+    {
+      "id": "11",
+      "ecrit": "Un berger veille sur chaque mouton, même le plus lent.",
+      "dit": "Un berger veille sur chaque mouton, même le plus lent."
+    },
+    {
+      "id": "12",
+      "ecrit": "Je prends soin de ce qu'on me confie.",
+      "dit": "Je prends soin de ce qu'on me confie."
+    },
+    {
+      "id": "13",
+      "ecrit": "Quel travail faisait le Prophète ﷺ quand il était jeune ?",
+      "dit": [
+        [
+          "fr",
+          "Quel travail faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "quand il était jeune ?"
+        ]
+      ]
+    }
+  ]
+}

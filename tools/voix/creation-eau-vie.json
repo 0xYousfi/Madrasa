@@ -1,0 +1,114 @@
+{
+  "video": "creation-eau-vie",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Yanis se brosse les dents… et le robinet coule, coule, coule, tout le temps.",
+      "dit": "Yanis se brosse les dents… et le robinet coule, coule, coule, tout le temps."
+    },
+    {
+      "id": "02",
+      "ecrit": "As-tu déjà vu un jardin après la pluie ?",
+      "dit": "As-tu déjà vu un jardin après la pluie ?"
+    },
+    {
+      "id": "03",
+      "ecrit": "Tout redevient vert !",
+      "dit": "Tout redevient vert !"
+    },
+    {
+      "id": "04",
+      "ecrit": "Dans le Coran, Allah dit qu'Il a fait de l'eau toute chose vivante.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit qu'Il a fait de l'eau toute chose vivante."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Les plantes, les animaux, et toi aussi : tous ont besoin d'eau.",
+      "dit": "Les plantes, les animaux, et toi aussi : tous ont besoin d'eau."
+    },
+    {
+      "id": "06",
+      "ecrit": "Allah fait descendre la pluie du ciel.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "fait descendre la pluie du ciel."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Avec elle, on boit, et les plantes poussent.",
+      "dit": "Avec elle, on boit, et les plantes poussent."
+    },
+    {
+      "id": "08",
+      "ecrit": "Allah dit aussi : regarde comment Il redonne vie à la terre sèche.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit aussi : regarde comment Il redonne vie à la terre sèche."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Et le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il faisait ses ablutions avec très peu d'eau.",
+      "dit": "Il faisait ses ablutions avec très peu d'eau."
+    },
+    {
+      "id": "11",
+      "ecrit": "L'eau est un cadeau : je ne la gaspille pas.",
+      "dit": "L'eau est un cadeau : je ne la gaspille pas."
+    },
+    {
+      "id": "12",
+      "ecrit": "Pourquoi faut-il faire attention à l'eau ?",
+      "dit": "Pourquoi faut-il faire attention à l'eau ?"
+    }
+  ]
+}

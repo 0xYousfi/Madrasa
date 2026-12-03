@@ -1,4 +1,4 @@
-"""Les lettres ا ب ت ث, puis ج ح خ — un petit cours en vidéo, d'après docs/storyboards/arabe-*.md.
+"""Les lettres ا ب ت ث, puis ج ح خ et د ذ — un petit cours en vidéo, d'après docs/storyboards/arabe-*.md.
 La lettre est l'héroïne : on la voit, on l'entend, on la trace, on la répète, on la retrouve dans des mots.
 Lettres dessinées avec la police Amiri ; les points sont posés à la main pour pouvoir les animer.
 Usage : python3 v_lettres.py <id de la leçon> [frames|render]"""
@@ -103,6 +103,8 @@ def letter(c, key, cx, base, size, color=ORANGE, reveal=1.0, dots=None, dot_a=No
     dots = nombre de points visibles ; dot_a = [opacité de chaque point] (sinon pleins)."""
     if key in HOOK:
         return hook_letter(c, key, cx, base, size, color, reveal, dots, dot_a, ghost, a)
+    if key in PAIR:
+        return pair_letter(c, key, cx, base, size, color, reveal, dot_a, ghost, a)
     p, w = glyph_path(DOTLESS[key], size)
     b = p.computeTightBounds()
     c.save()
@@ -737,6 +739,160 @@ def fig_lina(c, t):
         skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
 
 
+# ---------- Le petit coin : د ذ ----------
+
+PAIR = {'dal': ('د', 'د'), 'dhal': ('د', 'ذ')}
+_PAIR_DOT = {}
+
+
+def pair_dot(key, size):
+    """Le point de ذ, pris dans la police : ذ moins د."""
+    base, full = PAIR[key]
+    if base == full:
+        return None
+    k = (key, size)
+    if k not in _PAIR_DOT:
+        pf, _ = glyph_path(full, size)
+        pb, _ = glyph_path(base, size)
+        _PAIR_DOT[k] = skia.Op(pf, pb, skia.PathOp.kDifference_PathOp)
+    return _PAIR_DOT[k]
+
+
+def pair_letter(c, key, cx, base, size, color=ORANGE, reveal=1.0, dot_a=None, ghost=False, a=255, drop=0.0):
+    p, _ = glyph_path(PAIR[key][0], size)
+    b = p.computeTightBounds()
+    c.save()
+    c.translate(cx - (b.left() + b.right()) / 2, base)
+    if ghost:
+        c.drawPath(p, paint(color, 50))
+    if reveal > 0:
+        c.save()
+        if reveal < 1:
+            c.clipRect(skia.Rect(lerp(b.right() + 10, b.left() - 10, reveal), b.top() - 200, b.right() + 40, b.bottom() + 40))
+        c.drawPath(p, paint(color, a))
+        c.restore()
+    d = pair_dot(key, size)
+    if d is not None:
+        da = 1.0 if dot_a is None else dot_a[0]
+        if da > 0:
+            c.save(); c.translate(0, -drop)
+            c.drawPath(d, paint(color, int(a * da)))
+            c.restore()
+    c.restore()
+    return b
+
+
+def sit_chocolats(c, t, d, m):
+    """Une boîte de chocolats, un mot arabe en lettres d'or ; Lina la regarde."""
+    vgrad(c, 0xFFF6E6, 0xFBEBD0, 0, 420)
+    c.drawRect(skia.Rect(0, 420, W, H), paint(0xB5804D))
+    z = 1 + 0.08 * ease(t / d)
+    c.save(); c.translate(560, 450); c.scale(z, z)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-280, -150, 280, 120), 20, 20), paint(0x5A2E1E))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-262, -132, 262, 102), 14, 14), paint(0xC9A24A, stroke=5))
+    g = 0.6 + 0.4 * math.sin(t * 3)
+    draw_word(c, 'ذَهَب', 0, 10, 130, mix(0xC9A24A, 0xFFE08A, g))
+    c.restore()
+    kid(c, 1080, 660, 1.0, look=-0.8, blink=blink_at(t, 0.5), bob=math.sin(t * 2),
+        skin=0xC99A73, hair=0x2B1D14, shirt=0x8E6CC9, pants=0x4A3F7A, hair_style='long')
+
+
+def pair_intro(c, t, d, m):
+    peach(c)
+    sc = pop(t, 0.3, 0.5)
+    if sc > 0:
+        c.save(); c.translate(W / 2, 360); c.scale(sc, sc); c.translate(-W / 2, -360)
+        pair_letter(c, 'dal', W / 2, 430, 380)
+        c.restore()
+    for k in range(2):
+        a = clamp01((t - 1.4 - k * 0.3) / 0.4)
+        c.drawCircle(760 - k * 280, 660, 12, paint(ORANGE, int(120 * a)))
+
+
+def pair_word(key, rid, rid_word, word, picture, name):
+    def draw(c, t, d, m):
+        peach(c)
+        t0 = m[rid][0] if rid in m else -10.0
+        fall = clamp01((t - t0 - 0.4) / 0.8)
+        pair_letter(c, key, 340, 430, 330, dot_a=[clamp01(fall * 3)], drop=(1 - ease(fall)) * 260)
+        label(c, name, 340, 660, 60, a=int(255 * clamp01((t - t0) / 0.5)))
+        if rid_word in m:
+            word_card(word, rid_word, picture, cx=900, size=130)(c, t, d, m)
+    return draw
+
+
+def mouth_dhal(c, t, d, m):
+    """Comme pour ث : la langue entre les dents ; puis la voix (des ondes dans la gorge)."""
+    peach(c)
+    c.save(); c.translate(520, 360)
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-260, -170, 120, 170), 120, 120), paint(0xF4C9B8))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-230, -60, 110, 60), 50, 50), paint(0x8E3B46))
+    for k in range(3):
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60 - k * 34, -62, 88 - k * 34, -18), 8, 8), paint(0xFFFFFF))
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(60 - k * 34, 18, 88 - k * 34, 62), 8, 8), paint(0xFFFFFF))
+    out = appear(t, m, '07', 0.5)
+    tip = 70 + 50 * out
+    p = skia.Path()
+    p.moveTo(-200, 40); p.cubicTo(-120, -20, 0, -14, tip, -4); p.cubicTo(tip + 14, 0, tip + 14, 8, tip, 12)
+    p.cubicTo(0, 24, -120, 50, -200, 50); p.close()
+    c.drawPath(p, paint(0xE36F7E))
+    c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-262, -172, 122, 172), 120, 120), paint(0xC98E7A, stroke=6))
+    voice = appear(t, m, '08')
+    if voice > 0:   # la voix : des ondes qui vibrent dans la gorge
+        for r in range(3):
+            rr = 20 + r * 18 + ((t * 40) % 18)
+            q = skia.Path()
+            q.addArc(skia.Rect(-200 - rr, 120 - rr, -200 + rr, 120 + rr), 200, 140)
+            c.drawPath(q, paint(ORANGE, int(220 * voice * (1 - rr / 80)), stroke=5))
+    c.restore()
+    letter(c, 'dhal', 1050, 330, 170)
+
+
+def bear(c, t):
+    c.drawCircle(-46, -56, 22, paint(0x8B5A3C)); c.drawCircle(46, -56, 22, paint(0x8B5A3C))
+    c.drawCircle(0, 0, 70, paint(0x9C6B48))
+    c.drawOval(skia.Rect(-30, 6, 30, 46), paint(0xD9B08A))
+    c.drawCircle(-24, -14, 7, paint(INK)); c.drawCircle(24, -14, 7, paint(INK))
+    c.drawOval(skia.Rect(-10, 12, 10, 24), paint(INK))
+
+
+def gold(c, t):
+    for k, (x, y) in enumerate(((-60, 20), (60, 20), (0, -30))):
+        poly(c, [(x - 60, y + 30), (x + 60, y + 30), (x + 44, y - 20), (x - 44, y - 20)], 0xE5B93C)
+        poly(c, [(x - 44, y - 20), (x + 44, y - 20), (x + 34, y - 8), (x - 34, y - 8)], 0xF7D774)
+    g = 0.5 + 0.5 * math.sin(t * 5)
+    c.drawCircle(70, -60, 6 * g + 2, paint(0xFFFFFF))
+
+
+def no_link(c, t, d, m):
+    """ذَهَب : après ذ, la lettre suivante ne s'y accroche pas ; un petit espace s'allume."""
+    peach(c)
+    gl, w = shape('ذَهَب', 220)
+    draw_word(c, 'ذَهَب', W / 2, 430, 220, INK, hi=ORANGE)
+    a = appear(t, m, '11', 0.8)
+    if a > 0:
+        xs = [(x, x + adv) for g, x, yy, cl, adv in gl if cl == 0 and adv > 0]
+        if xs:
+            x0 = W / 2 - w / 2 + min(xa for xa, xb in xs)
+            g = 0.5 + 0.5 * math.sin(t * 5)
+            c.drawLine(x0 - 6, 230, x0 - 6, 470, paint(0x2F7D5B, int(255 * a * g), stroke=6))
+            label(c, 'pas d\'attache !', W / 2, 620, 46, 0x2F7D5B, a=int(255 * a))
+
+
+def pair_family(c, t, d, m):
+    peach(c)
+    for k, key in enumerate(('dal', 'dhal')):
+        x = 820 - k * 400
+        sc = pop(t, 0.3 + k * 0.4)
+        if sc <= 0:
+            continue
+        g = 0.5 + 0.5 * math.sin(t * 5 + k)
+        c.save(); c.translate(x, 360); c.scale(sc, sc); c.translate(-x, -360)
+        pair_letter(c, key, x, 430, 300, dot_a=[0.55 + 0.45 * g])
+        c.restore()
+        label(c, key, x, 660, 50)
+
+
 # ---------- Les plans de chaque lettre ----------
 
 def plan(video):
@@ -789,6 +945,23 @@ def plan(video):
             ('14_retenir', R('ج dans le ventre, ح rien, خ dessus !'), ['14'], 0.6, 1.8, dict(no_caption=True)),
             ('15_question', lambda c, t, d, m: question_card(c, t, ['Quelle lettre a', 'un point au-dessus ?'], fig_lina),
              ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+        ]
+    elif video == 'arabe-lettres-dal-dhal':
+        P = [
+            ('01_situation', sit_chocolats, ['01'], 0.8, 0.8, dict(top=True)),
+            ('02_coin', pair_intro, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
+            ('03_dal', pair_word('dal', '03', '05', 'دُبّ', bear, 'dal'), ['03'], 0.6, 0.6, dict(top=True)),
+            ('04_dal_repeter', repeat('dal', '04'), ['04'], 0.4, 3.0, dict(top=True)),
+            ('05_dal_mot', pair_word('dal', '03', '05', 'دُبّ', bear, 'dal'), ['05'], 0.4, 1.2, dict(top=True)),
+            ('06_dhal', pair_word('dhal', '06', '10', 'ذَهَب', gold, 'dhal'), ['06'], 0.6, 0.6, dict(top=True)),
+            ('07_bouche', mouth_dhal, ['07', '08'], 0.4, 1.0, dict(top=True)),
+            ('08_dhal_repeter', repeat('dhal', '09'), ['09'], 0.4, 3.0, dict(top=True)),
+            ('09_dhal_mot', pair_word('dhal', '06', '10', 'ذَهَب', gold, 'dhal'), ['10'], 0.4, 1.2, dict(top=True)),
+            ('10_attache', no_link, ['11'], 0.6, 1.4, dict(top=True)),
+            ('11_famille', pair_family, [], 0.6, 2.0, dict(top=True)),
+            ('12_retenir', R('د sans point, ذ avec un point !'), ['12'], 0.6, 1.8, dict(no_caption=True)),
+            ('13_question', lambda c, t, d, m: question_card(c, t, ['Quel mot veut dire', '« l\'or » en arabe ?'], fig_lina),
+             ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
         ]
     elif video == 'arabe-lettre-ta':
         P = [

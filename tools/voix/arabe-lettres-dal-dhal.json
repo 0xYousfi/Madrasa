@@ -1,0 +1,182 @@
+{
+  "video": "arabe-lettres-dal-dhal",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !",
+      "dit": "Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici deux nouvelles lettres, en forme de petit coin.",
+      "dit": "Voici deux nouvelles lettres, en forme de petit coin."
+    },
+    {
+      "id": "03",
+      "ecrit": "د (dal) n'a pas de point.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          "n'a pas de point."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : dal !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans دُبّ (doubb) : l'ours !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "dubb",
+          "doubb"
+        ],
+        [
+          "fr",
+          ": l'ours !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ذ (dhal) a un point au-dessus.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_dhal",
+          "dhal"
+        ],
+        [
+          "fr",
+          "a un point au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Pour la dire, mets le bout de la langue entre les dents, comme pour ث.",
+      "dit": [
+        [
+          "fr",
+          "Pour la dire, mets le bout de la langue entre les dents, comme pour"
+        ],
+        [
+          "enreg",
+          "lettre_tha",
+          "tha"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Mais cette fois, avec la voix !",
+      "dit": "Mais cette fois, avec la voix !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Répète après moi : dhal !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_dhal",
+          "dhal"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "10",
+      "ecrit": "Comme dans ذَهَب (dhahab) : l'or.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "dhahab",
+          "dhahab"
+        ],
+        [
+          "fr",
+          ": l'or."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Un secret : elles ne se lient jamais à la lettre suivante.",
+      "dit": "Un secret : elles ne se lient jamais à la lettre suivante."
+    },
+    {
+      "id": "12",
+      "ecrit": "د sans point, ذ avec un point !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          "sans point,"
+        ],
+        [
+          "enreg",
+          "lettre_dhal",
+          "dhal"
+        ],
+        [
+          "fr",
+          "avec un point !"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Quel mot veut dire « l'or » en arabe ?",
+      "dit": "Quel mot veut dire l'or en arabe ?"
+    }
+  ]
+}

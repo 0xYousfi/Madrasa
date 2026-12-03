@@ -23,3 +23,4 @@
     ## Points à vérifier
     - [ ] **Aucune main** : le geste de la main sous la joue est dit par la voix, pas montré.
 - [ ] **Texte arabe** des invocations : à faire vérifier, tiré du hadith (pas du Coran).
+- [ ] **Réalisation :** le texte arabe des deux invocations est écrit à l'écran (tiré du hadith) : à faire relire.

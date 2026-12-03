@@ -1,0 +1,160 @@
+{
+  "video": "pratique-invocations-coucher-reveil",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le soir, Nour se glisse dans son lit. Le matin, elle saute du lit d'un bond. Et entre les deux ?",
+      "dit": "Le soir, Nour se glisse dans son lit. Le matin, elle saute du lit d'un bond. Et entre les deux ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ avait des gestes pour dormir.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "avait des gestes pour dormir."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Le soir, il posait sa main sous sa joue.",
+      "dit": "Le soir, il posait sa main sous sa joue."
+    },
+    {
+      "id": "04",
+      "ecrit": "Puis il disait : Bismika Allahoumma amoutou wa ahya.",
+      "dit": [
+        [
+          "fr",
+          "Puis il disait :"
+        ],
+        [
+          "enreg",
+          "bismika_allahumma",
+          "Bismika Allahoumma amoutou wa ahya"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "C'est-à-dire : c'est avec Ton nom, ô Allah, que je meurs et que je vis.",
+      "dit": [
+        [
+          "fr",
+          "C'est-à-dire : c'est avec Ton nom, ô"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", que je meurs et que je vis."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le sommeil ressemble à une petite mort : on ne voit plus, on n'entend plus.",
+      "dit": "Le sommeil ressemble à une petite mort : on ne voit plus, on n'entend plus."
+    },
+    {
+      "id": "07",
+      "ecrit": "Et le matin, Allah nous rend la vie !",
+      "dit": [
+        [
+          "fr",
+          "Et le matin,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous rend la vie !"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Que disait-il en se réveillant ?",
+      "dit": "Que disait-il en se réveillant ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Al-hamdou lillahi lladhi ahyana…",
+      "dit": [
+        [
+          "enreg",
+          "alhamdulillah_ahyana",
+          "Al-hamdou lillahi lladhi ahyana"
+        ],
+        [
+          "fr",
+          "…"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Louange à Allah, qui nous a rendu la vie après le sommeil.",
+      "dit": [
+        [
+          "fr",
+          "Louange à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", qui nous a rendu la vie après le sommeil."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Le soir Bismika, le matin al-hamdou lillah !",
+      "dit": [
+        [
+          "fr",
+          "Le soir Bismika, le matin"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Que dit-on en se réveillant le matin ?",
+      "dit": "Que dit-on en se réveillant le matin ?"
+    }
+  ]
+}

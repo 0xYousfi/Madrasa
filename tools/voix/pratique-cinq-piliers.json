@@ -1,0 +1,145 @@
+{
+  "video": "pratique-cinq-piliers",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sami construit une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !",
+      "dit": "Sami construit une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Une maison tient debout grâce à ses piliers.",
+      "dit": "Une maison tient debout grâce à ses piliers."
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Prophète ﷺ a dit que l'islam est bâti sur cinq.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que l'islam est bâti sur cinq."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le premier : dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager.",
+      "dit": [
+        [
+          "fr",
+          "Le premier : dire qu'il n'y a de dieu qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", et que"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "fr",
+          "est Son messager."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "C'est la chahada.",
+      "dit": [
+        [
+          "fr",
+          "C'est la"
+        ],
+        [
+          "enreg",
+          "chahada",
+          "chahada"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le deuxième : la prière.",
+      "dit": "Le deuxième : la prière."
+    },
+    {
+      "id": "07",
+      "ecrit": "Le troisième : la zakat, donner aux pauvres une part de ses biens.",
+      "dit": [
+        [
+          "fr",
+          "Le troisième : la"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          ", donner aux pauvres une part de ses biens."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent.",
+      "dit": "Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent."
+    },
+    {
+      "id": "09",
+      "ecrit": "Le cinquième : le jeûne du mois de Ramadan.",
+      "dit": "Le cinquième : le jeûne du mois de Ramadan."
+    },
+    {
+      "id": "10",
+      "ecrit": "Toi, tu les apprends déjà, petit à petit !",
+      "dit": "Toi, tu les apprends déjà, petit à petit !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Chahada, prière, zakat, pèlerinage, jeûne.",
+      "dit": [
+        [
+          "fr",
+          "Chahada, prière,"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          ", pèlerinage, jeûne."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Lequel de ces gestes est un pilier de l'islam ?",
+      "dit": "Lequel de ces gestes est un pilier de l'islam ?"
+    }
+  ]
+}

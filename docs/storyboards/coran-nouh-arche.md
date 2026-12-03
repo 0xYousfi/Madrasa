@@ -25,3 +25,4 @@
     - [ ] **Aucun personnage** : ni Nouh, ni les croyants, ni les moqueurs ; les moqueries sont seulement entendues.
 - [ ] **Agent Sources :** les animaux montrés sont des exemples, le Coran dit « un couple de chaque espèce » sans les nommer.
 - [ ] La noyade n'est pas montrée : l'eau monte, puis l'arche flotte au calme.
+- [x] **Réalisation :** les rires sont montrés par de petites bulles, sans personne ; il n'y a pas de bruitage (marteau, pluie) : seulement la voix et le vent.

@@ -1,0 +1,142 @@
+{
+  "video": "coran-ibrahim-pere",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier.",
+      "dit": "Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier."
+    },
+    {
+      "id": "02",
+      "ecrit": "Il y a très longtemps, le père d'Ibrahim adorait des statues.",
+      "dit": [
+        [
+          "fr",
+          "Il y a très longtemps, le père d'"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "adorait des statues."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ibrahim voulait l'aider à connaître Allah.",
+      "dit": [
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "voulait l'aider à connaître"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Comment allait-il lui parler ?",
+      "dit": "Comment allait-il lui parler ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "Avec douceur.",
+      "dit": "Avec douceur."
+    },
+    {
+      "id": "06",
+      "ecrit": "Plusieurs fois, il lui a dit : ô mon père.",
+      "dit": "Plusieurs fois, il lui a dit : ô mon père."
+    },
+    {
+      "id": "07",
+      "ecrit": "Pourquoi adores-tu ce qui n'entend pas et ne voit pas ?",
+      "dit": "Pourquoi adores-tu ce qui n'entend pas et ne voit pas ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Mais son père s'est fâché très fort.",
+      "dit": "Mais son père s'est fâché très fort."
+    },
+    {
+      "id": "09",
+      "ecrit": "Il lui a dit de partir.",
+      "dit": "Il lui a dit de partir."
+    },
+    {
+      "id": "10",
+      "ecrit": "Que va répondre Ibrahim ?",
+      "dit": [
+        [
+          "fr",
+          "Que va répondre"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Il lui a dit : la paix sur toi.",
+      "dit": "Il lui a dit : la paix sur toi."
+    },
+    {
+      "id": "12",
+      "ecrit": "Il n'a pas crié.",
+      "dit": "Il n'a pas crié."
+    },
+    {
+      "id": "13",
+      "ecrit": "Il est resté doux.",
+      "dit": "Il est resté doux."
+    },
+    {
+      "id": "14",
+      "ecrit": "Même fâché, je parle avec douceur.",
+      "dit": "Même fâché, je parle avec douceur."
+    },
+    {
+      "id": "15",
+      "ecrit": "Comment Ibrahim parle-t-il à son père, même quand celui-ci se fâche ?",
+      "dit": [
+        [
+          "fr",
+          "Comment"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "parle-t-il à son père, même quand celui-ci se fâche ?"
+        ]
+      ]
+    }
+  ]
+}
