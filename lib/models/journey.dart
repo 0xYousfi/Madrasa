@@ -97,6 +97,14 @@ List<LevelView> computeJourney(List<Level> levels, Set<String> done, {bool unloc
   return views;
 }
 
+/// Le niveau où en est l'enfant : le premier qu'il n'a pas terminé (défi réussi et feu vert).
+/// Même quand le parent a tout débloqué pour l'essayer, c'est bien son niveau à lui qui
+/// s'affiche, pas le dernier niveau ouvert.
+int currentLevelIndex(List<LevelView> views) {
+  final i = views.indexWhere((v) => v.status != LevelStatus.complete);
+  return i < 0 ? views.length - 1 : i;
+}
+
 /// Nombre de niveaux visibles sur la carte : les niveaux ouverts, pas ceux d'après.
 /// Comme dans un jeu, l'enfant découvre le chemin au fur et à mesure.
 int visibleLevelCount(List<LevelView> views) {

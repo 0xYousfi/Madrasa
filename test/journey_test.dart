@@ -140,6 +140,14 @@ void main() {
       expect(sira.map((s) => s.$2).toList(), [StopState.done]);
     });
 
+    test('l\'en-tête montre le niveau de l\'enfant, même quand tout est débloqué', () {
+      expect(currentLevelIndex(computeJourney(levels, {})), 0);
+      expect(currentLevelIndex(computeJourney(levels, {}, unlockAll: true)), 0);
+      expect(currentLevelIndex(computeJourney(levels, {'a', 'defi:n1'})), 0);
+      expect(currentLevelIndex(computeJourney(levels, {'a', 'defi:n1', 'feu:n1'})), 1);
+      expect(currentLevelIndex(computeJourney(levels, {'a', 'defi:n1', 'feu:n1', 'c', 'defi:n2', 'feu:n2'})), 1);
+    });
+
     test('la carte cache les niveaux fermés', () {
       expect(visibleLevelCount(computeJourney(levels, {})), 1);
       expect(visibleLevelCount(computeJourney(levels, {'a', 'defi:n1'})), 1);

@@ -44,8 +44,7 @@ class HomeScreen extends StatelessWidget {
               builder: (context, _) {
                 final views = computeJourney(levels, progressStore.done,
                     unlockAll: progressStore.unlockAll);
-                final found = views.lastIndexWhere((v) => v.status != LevelStatus.locked);
-                final currentIndex = found < 0 ? 0 : found;
+                final currentIndex = currentLevelIndex(views);
                 final visible = visibleLevelCount(views);
                 return Column(
                   children: [
