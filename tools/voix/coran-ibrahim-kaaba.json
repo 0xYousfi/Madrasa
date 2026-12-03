@@ -1,0 +1,216 @@
+{
+  "video": "coran-ibrahim-kaaba",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Avec son papa, Elias range le garage. Il porte les cartons un par un, et il a très chaud !",
+      "dit": "Avec son papa, Elias range le garage. Il porte les cartons un par un, et il a très chaud !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la Kaaba.",
+      "dit": [
+        [
+          "fr",
+          "Autrefois,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a montré à"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "où bâtir Sa maison : la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ibrahim et son fils Ismaïl se sont mis au travail.",
+      "dit": [
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "et son fils"
+        ],
+        [
+          "enreg",
+          "ismail",
+          "Ismaïl"
+        ],
+        [
+          "fr",
+          "se sont mis au travail."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Ismaïl apportait les pierres.",
+      "dit": [
+        [
+          "enreg",
+          "ismail",
+          "Ismaïl"
+        ],
+        [
+          "fr",
+          "apportait les pierres."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ibrahim les posait, une par une.",
+      "dit": [
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "les posait, une par une."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer.",
+      "dit": [
+        [
+          "fr",
+          "Quand le mur est devenu haut,"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "est monté sur une pierre pour continuer."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et pendant qu'ils travaillaient, que disaient-ils ?",
+      "dit": "Et pendant qu'ils travaillaient, que disaient-ils ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Notre Seigneur, accepte cela de notre part !",
+      "dit": "Notre Seigneur, accepte cela de notre part !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Tu es Celui qui entend, Celui qui sait.",
+      "dit": "Tu es Celui qui entend, Celui qui sait."
+    },
+    {
+      "id": "10",
+      "ecrit": "Ils ne voulaient pas de bravos.",
+      "dit": "Ils ne voulaient pas de bravos."
+    },
+    {
+      "id": "11",
+      "ecrit": "Ils voulaient qu'Allah accepte leur travail.",
+      "dit": [
+        [
+          "fr",
+          "Ils voulaient qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "accepte leur travail."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Je fais de mon mieux, et je demande à Allah d'accepter.",
+      "dit": [
+        [
+          "fr",
+          "Je fais de mon mieux, et je demande à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "d'accepter."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ?",
+      "dit": [
+        [
+          "fr",
+          "Que demandaient"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "ismail",
+          "Ismaïl"
+        ],
+        [
+          "fr",
+          "en bâtissant la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

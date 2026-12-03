@@ -1,0 +1,307 @@
+{
+  "video": "arabe-lettres-ra-zay-sin-shin",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au marché, Yasmine voit des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.",
+      "dit": "Au marché, Yasmine voit des olives et des grenades. Sur les étiquettes, il y a des mots en arabe."
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici quatre lettres, en deux familles.",
+      "dit": "Voici quatre lettres, en deux familles."
+    },
+    {
+      "id": "03",
+      "ecrit": "ر (ra) est une petite vague qui glisse vers le bas.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ra",
+          "ra"
+        ],
+        [
+          "fr",
+          "est une petite vague qui glisse vers le bas."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : ra !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ra",
+          "ra"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans رُمَّان (roummane) : la grenade !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "rumman",
+          "roummane"
+        ],
+        [
+          "fr",
+          ": la grenade !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ز (zay) est pareille, avec un point au-dessus.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_zay",
+          "zay"
+        ],
+        [
+          "fr",
+          "est pareille, avec un point au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : zay !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_zay",
+          "zay"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans زَيْتُون (zaytoune) : l'olive !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "zaytun",
+          "zaytoune"
+        ],
+        [
+          "fr",
+          ": l'olive !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Comme د et ذ, elles ne se lient jamais à la lettre suivante.",
+      "dit": [
+        [
+          "fr",
+          "Comme"
+        ],
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "lettre_dhal",
+          "dhal"
+        ],
+        [
+          "fr",
+          ", elles ne se lient jamais à la lettre suivante."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis س (sine) : trois petites dents.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "lettre_sin",
+          "sine"
+        ],
+        [
+          "fr",
+          ": trois petites dents."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Répète après moi : sine !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_sin",
+          "sine"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "12",
+      "ecrit": "Comme dans سَمَك (samak) : le poisson !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "samak",
+          "samak"
+        ],
+        [
+          "fr",
+          ": le poisson !"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Et ش (chine) : les mêmes dents, avec trois points au-dessus.",
+      "dit": [
+        [
+          "fr",
+          "Et"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          ": les mêmes dents, avec trois points au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Répète après moi : chine !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ],
+      "cadre": true
+    },
+    {
+      "id": "15",
+      "ecrit": "Comme dans شَمْس (chams) : le soleil !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "shams",
+          "chams"
+        ],
+        [
+          "fr",
+          ": le soleil !"
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "ر ز : une vague ; س ش : trois dents.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ra",
+          "ra"
+        ],
+        [
+          "enreg",
+          "lettre_zay",
+          "zay"
+        ],
+        [
+          "fr",
+          ": une vague ;"
+        ],
+        [
+          "enreg",
+          "lettre_sin",
+          "sine"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          ": trois dents."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Quel mot veut dire « le soleil » en arabe ?",
+      "dit": "Quel mot veut dire le soleil en arabe ?"
+    }
+  ]
+}

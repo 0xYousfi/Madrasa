@@ -49,6 +49,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Al-Kawthar](coran-al-kawthar.md) | Coran | nouvelle chaîne (niveau 3) | 19 / 20 | Versets 2 (sacrifice) et 3 non expliqués |
 | [Garder ce qu'on nous confie](bon-caractere-garder-secret.md) | Bon Caractère | nouvelle chaîne (niveau 3) | 19 / 20 | **Phrase de protection de l'enfant** |
 | [Le mariage avec Khadija](sira-khadija.md) | Sira | nouvelle chaîne (niveau 3) | 18 / 20 | Demande en mariage simplifiée |
+| [Les lettres ر ز س ش](arabe-lettres-ra-zay-sin-shin.md) | Arabe | nouvelle chaîne (niveau 3) | 18 / 20 | Quatre lettres à la fois |
+| [Les gestes de la prière](pratique-gestes-priere.md) | Pratique | nouvelle chaîne (niveau 3) | 18 / 20 | Gestes faits par un enfant d'aujourd'hui dans la vidéo |
+| [Les prophètes et les messagers](croire-prophetes-messagers.md) | Foi | nouvelle chaîne (niveau 3) | 19 / 20 | Nabi / rasoul non expliqué |
+| [Ibrahim et Ismaïl bâtissent la Kaaba](coran-ibrahim-kaaba.md) | Coran | nouvelle chaîne (niveau 3) | 19 / 20 | Traduction de 2:127 |
+| [Être juste](bon-caractere-etre-juste.md) | Bon Caractère | nouvelle chaîne (niveau 3) | 19 / 20 | Le don repris par le papa |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

@@ -11,6 +11,7 @@ Chaque vidéo est **dessinée par du code**, en style BD animée vectorielle, d'
 - `v_lettres.py` : les leçons de lettres (ا ب ت ث), en petit cours : voir la lettre, la tracer, la répéter (« À toi ! », avec un silence pour l'enfant), la retrouver dans des mots. `python3 v_lettres.py <id de la leçon> render`.
 - `v_pousse_1.py` : niveau 2, série 1 : Allah voit et entend tout, An-Nas, Les anges, Chez Halima. `python3 v_pousse_1.py <id de la leçon> frames|render`. Les lettres ج ح خ sont dans `v_lettres.py` (le point est pris dans la police : la lettre moins le crochet ح).
 - `v_pousse_2.py` : niveau 2, séries 2 et 3 (Aider à la maison, Les invocations du coucher et du réveil, Nouh et l'arche, Al-Falaq, Respecter ses parents, Le jeune berger, Les 5 piliers, Ibrahim et son père, L'eau qui donne la vie). Les lettres د ذ sont dans `v_lettres.py`.
+- `v_jeune_arbre_2.py` : niveau 3, série 2 (Les gestes de la prière, Les prophètes et les messagers, Ibrahim et Ismaïl bâtissent la Kaaba, Être juste). Les lettres ر ز س ش sont dans `v_lettres_2.py`.
 - `v_jeune_arbre_1.py` : niveau 3, série 1 (Les livres révélés, L'adhan, Al-Kawthar, Garder ce qu'on nous confie, Le mariage avec Khadija). `python3 v_jeune_arbre_1.py <id de la leçon> frames|render`.
 - `v_graine_fin.py` : Adam, l'invocation du repas, Partager, Le soleil et la lune. `python3 v_graine_fin.py <id de la leçon> render`.
 

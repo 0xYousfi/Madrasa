@@ -1,0 +1,238 @@
+{
+  "video": "croire-prophetes-messagers",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Lina compte sur ses doigts les prophètes qu'elle connaît : Adam, Nouh, Ibrahim… Mais combien y en a-t-il ?",
+      "dit": [
+        [
+          "fr",
+          "Lina compte sur ses doigts les prophètes qu'elle connaît :"
+        ],
+        [
+          "enreg",
+          "adam",
+          "Adam"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "… Mais combien y en a-t-il ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Allah a envoyé des messagers à beaucoup de peuples.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé des messagers à beaucoup de peuples."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Chacun disait la même chose : adorez Allah, Lui seul.",
+      "dit": [
+        [
+          "fr",
+          "Chacun disait la même chose : adorez"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", Lui seul."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il y a eu Adam, Nouh, Ibrahim, Moussa, 'Issa, et beaucoup d'autres.",
+      "dit": [
+        [
+          "fr",
+          "Il y a eu"
+        ],
+        [
+          "enreg",
+          "adam",
+          "Adam"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "issa",
+          "Issa"
+        ],
+        [
+          "fr",
+          ", et beaucoup d'autres."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah nous a raconté l'histoire de certains, pas de tous.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous a raconté l'histoire de certains, pas de tous."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le dernier, c'est Muhammad ﷺ : après lui, plus de prophète.",
+      "dit": [
+        [
+          "fr",
+          "Le dernier, c'est"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ": après lui, plus de prophète."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Le Prophète ﷺ a dit : les prophètes sont des frères, et leur religion est une.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : les prophètes sont des frères, et leur religion est une."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Nous les aimons, et nous croyons en eux tous.",
+      "dit": "Nous les aimons, et nous croyons en eux tous."
+    },
+    {
+      "id": "09",
+      "ecrit": "Après leur nom, on ajoute : 'alayhi s-salam, que la paix soit sur lui.",
+      "dit": [
+        [
+          "fr",
+          "Après leur nom, on ajoute :"
+        ],
+        [
+          "enreg",
+          "alayhi_salam",
+          "alayhi s-salam"
+        ],
+        [
+          "fr",
+          ", que la paix soit sur lui."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Des prophètes frères, un seul message : adorer Allah.",
+      "dit": [
+        [
+          "fr",
+          "Des prophètes frères, un seul message : adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Qui est le dernier des prophètes ?",
+      "dit": "Qui est le dernier des prophètes ?"
+    }
+  ]
+}

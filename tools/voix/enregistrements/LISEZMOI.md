@@ -72,6 +72,20 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `anas` | Anas (أَنَس) | Garder ce qu'on nous confie |
 | `khadija` | Khadīja (خَدِيجَة) | Le mariage avec Khadija |
 | `maysara` | Maysara (مَيْسَرَة) | Le mariage avec Khadija |
+| `lettre_ra` | la lettre ra (ر) | Lettres ر ز س ش |
+| `lettre_zay` | la lettre zay (ز) | Lettres ر ز س ش |
+| `lettre_sin` | la lettre sin (س) | Lettres ر ز س ش |
+| `lettre_shin` | la lettre shin (ش) | Lettres ر ز س ش |
+| `rumman` | rummān (رُمَّان), la grenade | Lettres ر ز س ش |
+| `zaytun` | zaytūn (زَيْتُون), l'olive | Lettres ر ز س ش |
+| `samak` | samak (سَمَك), le poisson | Lettres ر ز س ش |
+| `shams` | shams (شَمْس), le soleil | Lettres ر ز س ش |
+| `ruku` | ar-rukūʿ (الرُّكُوع) | Les gestes de la prière |
+| `sujud` | as-sujūd (السُّجُود) | Les gestes de la prière |
+| `adam` | Ādam (آدَم) | Les prophètes et les messagers |
+| `alayhi_salam` | ʿalayhi s-salām (عَلَيْهِ السَّلَام) | Les prophètes et les messagers |
+| `ismail` | Ismāʿīl (إِسْمَاعِيل) | Ibrahim et Ismaïl bâtissent la Kaaba |
+| `an_numan` | an-Nuʿmān (النُّعْمَان) | Être juste |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

@@ -1,0 +1,183 @@
+{
+  "video": "pratique-gestes-priere",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !",
+      "dit": "À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Des jeunes étaient venus apprendre auprès du Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Des jeunes étaient venus apprendre auprès du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Avant leur départ, il leur a dit : priez comme vous m'avez vu prier.",
+      "dit": "Avant leur départ, il leur a dit : priez comme vous m'avez vu prier."
+    },
+    {
+      "id": "04",
+      "ecrit": "Alors, comment priait-il ?",
+      "dit": "Alors, comment priait-il ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "On se tourne vers la Kaaba, debout.",
+      "dit": [
+        [
+          "fr",
+          "On se tourne vers la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          ", debout."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "On lève les mains et on dit : Allahou akbar.",
+      "dit": [
+        [
+          "fr",
+          "On lève les mains et on dit :"
+        ],
+        [
+          "enreg",
+          "allahu_akbar",
+          "Allahou akbar"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "On s'incline, les mains sur les genoux : c'est le roukou'.",
+      "dit": [
+        [
+          "fr",
+          "On s'incline, les mains sur les genoux : c'est le"
+        ],
+        [
+          "enreg",
+          "ruku",
+          "roukou"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "On se relève.",
+      "dit": "On se relève."
+    },
+    {
+      "id": "09",
+      "ecrit": "Puis on pose le front par terre : c'est le soujoud.",
+      "dit": [
+        [
+          "fr",
+          "Puis on pose le front par terre : c'est le"
+        ],
+        [
+          "enreg",
+          "sujud",
+          "soujoud"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Le Prophète ﷺ a dit que là, on est le plus proche d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que là, on est le plus proche d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "On s'assoit.",
+      "dit": "On s'assoit."
+    },
+    {
+      "id": "12",
+      "ecrit": "À la fin, on dit le salam à droite, puis à gauche.",
+      "dit": "À la fin, on dit le salam à droite, puis à gauche."
+    },
+    {
+      "id": "13",
+      "ecrit": "Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Debout, incliné, prosterné, assis : je prie comme le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Comment s'appelle le geste où l'on pose le front par terre ?",
+      "dit": "Comment s'appelle le geste où l'on pose le front par terre ?"
+    }
+  ]
+}
