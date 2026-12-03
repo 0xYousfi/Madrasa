@@ -9,7 +9,7 @@
 | Veillée | Ce qu'on y fait | Contenu |
 | --- | --- | --- |
 | L'histoire du soir | Une histoire écrite pour la nuit, lue par la voix, une différente à chaque fois | `assets/histoires_soir.json` (5 histoires, brouillon) |
-| Le Coran du soir | Une sourate déjà apprise, verset par verset, récitée par al-Hudhaify | Sourates de l'appli |
+| Le Coran du soir | Une petite sourate ou quelques versets d'une grande sourate, à tour de rôle, avec la récitation, la traduction officielle et le message | `assets/coran_du_soir.json` (22 soirs, brouillon) ; vérification : `docs/verification/coran-du-soir.md` |
 | Le petit bilan | Trois questions à vivre avec le parent, l'écran posé | Cadre (sans source) |
 | Les invocations du coucher | Les trois dernières sourates dans les mains ; Ayat al-Kursi | À vérifier (voir `docs/verification/veillee.md`) |
 

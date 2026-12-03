@@ -1,0 +1,222 @@
+{
+  "note": "Le Coran du soir : une petite sourate ou quelques versets d'une grande sourate, à tour de rôle, avec leur message pour l'enfant. Jamais al-Ikhlas, al-Falaq, an-Nas ni Ayat al-Kursi : ils sont déjà dans les invocations du coucher. Les messages résument le sens selon le tafsir d'as-Sa'di, sans le citer : à vérifier par le comité. Le texte arabe est ajouté par tools/coran_du_soir.py ; la récitation et la traduction officielle par tools/sources_coran.py.",
+  "status": "brouillon",
+  "validated_by": null,
+  "soirs": [
+    {
+      "type": "sourate",
+      "sourate": 93,
+      "message": "Allah jure par la lumière du matin et par la nuit calme : Il n'a pas abandonné Son Prophète ﷺ. Il l'a trouvé orphelin, et lui a donné un abri. Alors on est doux avec l'orphelin, et avec celui qui demande.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 2,
+      "nom": "Al-Baqara",
+      "de": 186,
+      "a": 186,
+      "message": "Allah dit qu'Il est tout proche. Il répond à celui qui L'appelle. Ce soir, avant de dormir, tu peux Lui demander ce que tu veux.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "البقرة",
+      "versets": [
+        "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌۖ أُجِيبُ دَعۡوَةَ ٱلدَّاعِ إِذَا دَعَانِۖ فَلۡيَسۡتَجِيبُواْ لِي وَلۡيُؤۡمِنُواْ بِي لَعَلَّهُمۡ يَرۡشُدُونَ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 94,
+      "message": "Allah a ouvert le cœur du Prophète ﷺ et allégé sa charge. Puis Il dit, deux fois : avec la difficulté, il y a une facilité. Quand quelque chose est dur, on se souvient de cette promesse.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 31,
+      "nom": "Luqman",
+      "de": 16,
+      "a": 17,
+      "message": "Luqman, un homme sage, conseille son fils. Même une chose aussi petite qu'un grain de moutarde, Allah la connaît. Fais la prière, encourage le bien, et sois patient.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "لقمان",
+      "versets": [
+        "يَٰبُنَيَّ إِنَّهَآ إِن تَكُ مِثۡقَالَ حَبَّةٖ مِّنۡ خَرۡدَلٖ فَتَكُن فِي صَخۡرَةٍ أَوۡ فِي ٱلسَّمَٰوَٰتِ أَوۡ فِي ٱلۡأَرۡضِ يَأۡتِ بِهَا ٱللَّهُۚ إِنَّ ٱللَّهَ لَطِيفٌ خَبِيرٞ",
+        "يَٰبُنَيَّ أَقِمِ ٱلصَّلَوٰةَ وَأۡمُرۡ بِٱلۡمَعۡرُوفِ وَٱنۡهَ عَنِ ٱلۡمُنكَرِ وَٱصۡبِرۡ عَلَىٰ مَآ أَصَابَكَۖ إِنَّ ذَٰلِكَ مِنۡ عَزۡمِ ٱلۡأُمُورِ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 97,
+      "message": "Le Coran est descendu pendant une nuit bénie : la Nuit du Destin. Elle vaut mieux que mille mois. Cette nuit-là, les anges descendent, et c'est la paix jusqu'à l'aube.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 17,
+      "nom": "Al-Isra",
+      "de": 23,
+      "a": 24,
+      "message": "Allah demande d'être bon avec ses parents. On ne leur dit même pas « ouf ». Et on demande à Allah de leur faire miséricorde, comme ils nous ont élevés quand on était petits.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "الإسراء",
+      "versets": [
+        "۞وَقَضَىٰ رَبُّكَ أَلَّا تَعۡبُدُوٓاْ إِلَّآ إِيَّاهُ وَبِٱلۡوَٰلِدَيۡنِ إِحۡسَٰنًاۚ إِمَّا يَبۡلُغَنَّ عِندَكَ ٱلۡكِبَرَ أَحَدُهُمَآ أَوۡ كِلَاهُمَا فَلَا تَقُل لَّهُمَآ أُفّٖ وَلَا تَنۡهَرۡهُمَا وَقُل لَّهُمَا قَوۡلٗا كَرِيمٗا",
+        "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرٗا"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 103,
+      "message": "Allah jure par le temps. Ceux qui gagnent, ce sont ceux qui croient et font le bien. Ils se conseillent la vérité, et la patience. Chaque jour compte !",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 20,
+      "nom": "Ta-Ha",
+      "de": 25,
+      "a": 28,
+      "message": "Avant d'aller parler à Pharaon, Moussa a demandé à Allah d'ouvrir son cœur, de lui faciliter sa tâche, et de l'aider à bien parler. Tu peux faire la même invocation avant une chose difficile.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "طه",
+      "versets": [
+        "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي",
+        "وَيَسِّرۡ لِيٓ أَمۡرِي",
+        "وَٱحۡلُلۡ عُقۡدَةٗ مِّن لِّسَانِي",
+        "يَفۡقَهُواْ قَوۡلِي"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 95,
+      "message": "Allah jure par la figue, l'olive, et la ville sûre. Il a créé l'homme de la plus belle façon. Ceux qui croient et font le bien auront une récompense qui ne s'arrête jamais.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 25,
+      "nom": "Al-Furqan",
+      "de": 63,
+      "a": 64,
+      "message": "Les serviteurs du Tout Miséricordieux marchent humblement. Quand quelqu'un leur parle mal, ils répondent par des paroles de paix. Et la nuit, ils prient leur Seigneur.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "الفرقان",
+      "versets": [
+        "وَعِبَادُ ٱلرَّحۡمَٰنِ ٱلَّذِينَ يَمۡشُونَ عَلَى ٱلۡأَرۡضِ هَوۡنٗا وَإِذَا خَاطَبَهُمُ ٱلۡجَٰهِلُونَ قَالُواْ سَلَٰمٗا",
+        "وَٱلَّذِينَ يَبِيتُونَ لِرَبِّهِمۡ سُجَّدٗا وَقِيَٰمٗا"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 108,
+      "message": "Allah a donné au Prophète ﷺ al-Kawthar, un très grand bien. C'est aussi le nom d'une rivière du Paradis. Alors on prie pour Allah, et on Le remercie.",
+      "source": "Sens selon le tafsir d'as-Sa'di ; la rivière du Paradis : Sahih Muslim, hadith d'Anas."
+    },
+    {
+      "type": "passage",
+      "sourate": 31,
+      "nom": "Luqman",
+      "de": 18,
+      "a": 19,
+      "message": "Luqman dit encore à son fils : ne sois pas fier, ne marche pas avec orgueil. Marche tranquillement, et ne crie pas : parle doucement.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "لقمان",
+      "versets": [
+        "وَلَا تُصَعِّرۡ خَدَّكَ لِلنَّاسِ وَلَا تَمۡشِ فِي ٱلۡأَرۡضِ مَرَحًاۖ إِنَّ ٱللَّهَ لَا يُحِبُّ كُلَّ مُخۡتَالٖ فَخُورٖ",
+        "وَٱقۡصِدۡ فِي مَشۡيِكَ وَٱغۡضُضۡ مِن صَوۡتِكَۚ إِنَّ أَنكَرَ ٱلۡأَصۡوَٰتِ لَصَوۡتُ ٱلۡحَمِيرِ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 106,
+      "message": "Allah rappelle à la tribu de Quraych Ses bienfaits : les voyages d'hiver et d'été, la nourriture contre la faim, la sécurité contre la peur. Alors on adore le Seigneur de la Kaaba, et on Le remercie.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 21,
+      "nom": "Al-Anbiya",
+      "de": 87,
+      "a": 88,
+      "message": "Dans l'obscurité, Younous a invoqué Allah : il n'y a de dieu que Toi, gloire à Toi. Allah a entendu son appel et l'a sauvé. Et Allah dit qu'Il sauve ainsi les croyants.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "الأنبياء",
+      "versets": [
+        "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبٗا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّـٰلِمِينَ",
+        "فَٱسۡتَجَبۡنَا لَهُۥ وَنَجَّيۡنَٰهُ مِنَ ٱلۡغَمِّۚ وَكَذَٰلِكَ نُـۨجِي ٱلۡمُؤۡمِنِينَ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 110,
+      "message": "Quand l'aide d'Allah arrive, et que les gens entrent dans l'islam en foule, on remercie Allah, et on Lui demande pardon. Même dans la joie, on se souvient d'Allah.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 55,
+      "nom": "Ar-Rahman",
+      "de": 1,
+      "a": 4,
+      "message": "Le Tout Miséricordieux a enseigné le Coran. Il a créé l'homme, et lui a appris à parler clairement. Chaque mot que tu sais dire est un cadeau d'Allah.",
+      "source": "Sens selon le tafsir d'as-Sa'di.",
+      "nom_ar": "الرحمن",
+      "versets": [
+        "ٱلرَّحۡمَٰنُ",
+        "عَلَّمَ ٱلۡقُرۡءَانَ",
+        "خَلَقَ ٱلۡإِنسَٰنَ",
+        "عَلَّمَهُ ٱلۡبَيَانَ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 107,
+      "message": "Cette sourate parle de ceux qui repoussent l'orphelin et n'encouragent pas à nourrir le pauvre. Elle nous apprend le contraire : être doux avec l'orphelin, prier avec soin, et prêter les petites choses.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 3,
+      "nom": "Al-'Imran",
+      "de": 190,
+      "a": 190,
+      "message": "Dans la création du ciel et de la terre, et dans la nuit qui suit le jour, il y a des signes pour ceux qui réfléchissent. Ce soir, regarde le ciel par la fenêtre.",
+      "source": "Sens selon le tafsir d'as-Sa'di. Le Prophète ﷺ récitait ces versets en se levant la nuit, en regardant le ciel : Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Abbas.",
+      "nom_ar": "آل عمران",
+      "versets": [
+        "إِنَّ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ وَٱخۡتِلَٰفِ ٱلَّيۡلِ وَٱلنَّهَارِ لَأٓيَٰتٖ لِّأُوْلِي ٱلۡأَلۡبَٰبِ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 105,
+      "message": "Une grande armée, avec un éléphant, voulait détruire la Kaaba. Allah a envoyé des oiseaux, et l'armée n'a rien pu faire. Allah protège Sa Maison.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "passage",
+      "sourate": 2,
+      "nom": "Al-Baqara",
+      "de": 285,
+      "a": 286,
+      "message": "Les croyants disent : nous avons entendu, et nous obéissons. Allah ne demande à personne plus qu'il ne peut. Le Prophète ﷺ a dit que ces deux versets, récités la nuit, suffisent à celui qui les récite.",
+      "source": "Sens selon le tafsir d'as-Sa'di. Le mérite de ces deux versets la nuit : Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Mas'ud al-Ansari.",
+      "nom_ar": "البقرة",
+      "versets": [
+        "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَـٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدٖ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+        "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرٗا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ"
+      ]
+    },
+    {
+      "type": "sourate",
+      "sourate": 109,
+      "message": "Cette sourate dit clairement : je n'adore qu'Allah, et rien d'autre. Chacun a sa religion, et la nôtre, c'est l'islam.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "sourate",
+      "sourate": 1,
+      "message": "On loue Allah, le Seigneur de tout ce qui existe, le Tout Miséricordieux. On Lui demande de nous guider sur le droit chemin. On la récite dans chaque prière.",
+      "source": "Sens selon le tafsir d'as-Sa'di."
+    }
+  ],
+  "texte_arabe": "Texte uthmani de The Noble Qur'an Encyclopedia (quranenc.com), repris du paquet quran-json 3.1.2 (licence CC-BY-SA 4.0). Ne pas modifier à la main."
+}

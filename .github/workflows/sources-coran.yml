@@ -9,6 +9,7 @@ on:
     paths:
       - 'tools/sources_coran.py'
       - 'assets/quran/*.json'
+      - 'assets/coran_du_soir.json'
       - '.github/workflows/sources-coran.yml'
 
 permissions:

@@ -9,6 +9,8 @@ Ne jamais modifier à la main les fichiers produits.
   par verset d'everyayah.com, copiés dans assets/audio/quran/ (hébergés avec l'appli).
 - Traduction : « french_hameedullah » de quranenc.com (traduction de Muhammad Hamidullah
   publiée par le Complexe du Roi Fahd, Médine), avec son numéro de version.
+- Les passages de grandes sourates du « Coran du soir » (assets/coran_du_soir.json) :
+  la récitation de leurs versets, et leur traduction dans assets/quran/traduction_fr/passages.json.
 """
 import datetime
 import hashlib
@@ -23,6 +25,15 @@ QURAN = ROOT / "assets" / "quran"
 AUDIO = ROOT / "assets" / "audio" / "quran"
 TRAD = QURAN / "traduction_fr"
 MANIFEST = ROOT / "docs" / "coran-sources.json"
+SOIR = ROOT / "assets" / "coran_du_soir.json"
+
+
+def passages() -> list[tuple[int, int, int]]:
+    """(sourate, premier verset, dernier verset) des passages du Coran du soir."""
+    if not SOIR.exists():
+        return []
+    d = json.loads(SOIR.read_text(encoding="utf-8"))
+    return [(p["sourate"], p["de"], p["a"]) for p in d["soirs"] if p["type"] == "passage"]
 
 RECITATION_DOSSIERS = ["Hudhaify_64kbps", "Hudhaify_128kbps", "Hudhaify_32kbps"]
 TRADUCTION_CLE = "french_hameedullah"
@@ -63,6 +74,7 @@ def recitation(s: dict[int, int], manifest: dict) -> None:
     AUDIO.mkdir(parents=True, exist_ok=True)
     fichiers = {}
     versets = {(1, 1)} | {(n, v) for n, total in s.items() for v in range(1, total + 1)}
+    versets |= {(n, v) for n, a, b in passages() for v in range(a, b + 1)}
     for n, v in sorted(versets):
         nom = f"{n:03d}{v:03d}.mp3"
         chemin = AUDIO / nom
@@ -123,6 +135,16 @@ def traduction(s: dict[int, int], manifest: dict) -> None:
             "notes": [r.get("footnotes") or "" for r in res],
         }
         (TRAD / f"{n}.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Les passages du Coran du soir : seulement leurs versets.
+    extraits = {}
+    for n, a, b in passages():
+        res = sorted(json.loads(get(f"https://quranenc.com/api/v1/translation/sura/{TRADUCTION_CLE}/{n}"))["result"],
+                     key=lambda r: int(r["aya"]))
+        extraits[f"{n}:{a}-{b}"] = [r["translation"] for r in res[a - 1:b]]
+        time.sleep(0.2)
+    if extraits:
+        (TRAD / "passages.json").write_text(json.dumps({"source": source, "passages": extraits},
+                                                       ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     manifest["traduction"] = {"cle": TRADUCTION_CLE, "titre": titre,
                               "version": version or "non publiée par QuranEnc",
                               "releve": releve, "empreinte": empreinte,
