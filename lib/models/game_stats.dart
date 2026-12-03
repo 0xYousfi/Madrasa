@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 
@@ -53,10 +54,29 @@ class GameStats extends ChangeNotifier {
 
   AgeBand get _age => profileStore.active?.age ?? AgeBand.moyens;
 
-  /// Le niveau actuel de l'enfant à ce jeu.
+  /// Le plancher donné par le chemin : un palier toutes les 8 leçons faites.
+  /// Plus l'enfant avance sur le chemin, plus les jeux commencent haut.
+  static int pathFloor(Set<String> done, int maxLevel) {
+    final lessons = done.where((k) => !k.contains(':')).length;
+    return (1 + lessons ~/ 8).clamp(1, maxLevel);
+  }
+
+  /// Le niveau actuel de l'enfant à ce jeu : son niveau adaptatif, relevé une fois
+  /// à chaque nouveau palier du chemin (ensuite, il peut redescendre s'il peine).
   int levelOf(String game, {int maxLevel = 5}) {
-    final g = _all()[game] as Map<String, dynamic>?;
-    final l = (g?['level'] as int?) ?? startLevel(_age);
+    final all = _all();
+    final g = Map<String, dynamic>.from((all[game] as Map<String, dynamic>?) ?? {});
+    var l = (g['level'] as int?) ?? startLevel(_age);
+    final floor = pathFloor(progressStore.done, maxLevel);
+    if (floor > ((g['floor'] as int?) ?? 0)) {
+      l = math.max(l, floor);
+      g
+        ..['level'] = l
+        ..['floor'] = floor;
+      all[game] = g;
+      // Enregistré sans prévenir les écrans : on est peut-être en train de les dessiner.
+      progressStore.prefs?.setString(ProgressStore.keyFor(progressStore.profileId, base), jsonEncode(all));
+    }
     return l.clamp(1, maxLevel);
   }
 

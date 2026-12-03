@@ -20,7 +20,7 @@ class GamesRoomScreen extends StatelessWidget {
             children: [
               const ScreenHeader(overline: 'MON ESPRIT', title: 'Les jeux de l\'esprit', overlineColor: Color(0xFF5B3A9E)),
               const SizedBox(height: 6),
-              Text('Des petits jeux pour entraîner ta mémoire et ta concentration. Ils deviennent plus difficiles quand tu progresses.',
+              Text('Des petits jeux pour entraîner ta mémoire, ta concentration et ta logique. Ils deviennent plus difficiles quand tu avances sur ton chemin.',
                   style: bodyStyle(14, weight: FontWeight.w600, color: AppColors.muted, height: 1.4)),
               const SizedBox(height: 16),
               for (final g in games) ...[

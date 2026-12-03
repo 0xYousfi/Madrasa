@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -6,6 +8,9 @@ import 'package:explorateurs/models/game_stats.dart';
 import 'package:explorateurs/models/profiles.dart';
 import 'package:explorateurs/models/progress.dart';
 import 'package:explorateurs/screens/games/catch_game_screen.dart';
+import 'package:explorateurs/screens/games/cube_game_screen.dart';
+import 'package:explorateurs/screens/games/maze_game_screen.dart';
+import 'package:explorateurs/screens/games/tower_game_screen.dart';
 import 'package:explorateurs/screens/games/games_room_screen.dart';
 import 'package:explorateurs/screens/games/memory_game_screen.dart';
 
@@ -82,10 +87,60 @@ void main() {
       await progressStore.load(profileId: 'enfant2');
     });
 
-    testWidgets('la salle de jeux montre les deux jeux', (tester) async {
+    testWidgets('la salle de jeux montre les cinq jeux', (tester) async {
+      tester.view.physicalSize = const Size(400, 1400);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       await tester.pumpWidget(const MaterialApp(home: GamesRoomScreen()));
-      expect(find.text('Les paires'), findsOneWidget);
-      expect(find.text('Attrape les dattes'), findsOneWidget);
+      for (final t in ['Les paires', 'Attrape les dattes', 'La tour de cubes', 'Le cube des formes', 'Le labyrinthe en relief']) {
+        expect(find.text(t), findsOneWidget, reason: t);
+      }
+    });
+
+    testWidgets('la tour de cubes : on répond, on passe à la suivante', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(const MaterialApp(home: TowerGameScreen()));
+      expect(find.text('Combien de cubes ?'), findsOneWidget);
+      await tester.drag(find.byType(CustomPaint).last, const Offset(120, 0));
+      await tester.pump();
+      await tester.tap(find.textContaining(RegExp(r'^\d+$')).first);
+      await tester.pump(const Duration(seconds: 3));
+      expect(find.text('Suivant'), findsOneWidget);
+      await tester.tap(find.text('Suivant'));
+      await tester.pump();
+      expect(find.text('Tour 2 sur 5'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('le cube des formes : le cube tourne pour montrer la réponse', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(const MaterialApp(home: CubeGameScreen()));
+      await tester.pump(const Duration(seconds: 5)); // un éventuel tour de présentation
+      expect(find.text('Quelle face sera devant ?'), findsOneWidget);
+      await tester.tap(find.byType(InkWell).last);
+      for (var i = 0; i < 6; i++) {
+        await tester.pump(const Duration(milliseconds: 500));
+      }
+      expect(find.text('Suivant'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('le labyrinthe : la datte glisse', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(const MaterialApp(home: MazeGameScreen()));
+      expect(find.text('Mène la datte au panier !'), findsOneWidget);
+      for (final d in ['gauche', 'haut', 'droite', 'bas']) {
+        if (find.text('Suivant').evaluate().isNotEmpty) break;
+        await tester.tap(find.text(d));
+        await tester.pump(const Duration(seconds: 2));
+      }
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('les paires : les cartes se retournent', (tester) async {
@@ -115,6 +170,59 @@ void main() {
       }
       expect(find.textContaining('dans ton panier'), findsOneWidget);
       expect(tester.takeException(), isNull);
+    });
+  });
+
+  group('le labyrinthe : chaque plateau a une solution de la bonne longueur', () {
+    for (var level = 1; level <= 5; level++) {
+      test('niveau $level', () {
+        final rnd = math.Random(level);
+        const cfgs = {
+          1: (n: 4, minMoves: 1, maxMoves: 2, walls: 3),
+          2: (n: 5, minMoves: 2, maxMoves: 3, walls: 5),
+          3: (n: 5, minMoves: 3, maxMoves: 4, walls: 7),
+          4: (n: 6, minMoves: 4, maxMoves: 5, walls: 10),
+          5: (n: 7, minMoves: 5, maxMoves: 7, walls: 14),
+        };
+        for (var k = 0; k < 10; k++) {
+          final b = Board.generate(rnd, cfgs[level]!);
+          final m = b.minMoves();
+          expect(m, isNotNull);
+          expect(m! <= cfgs[level]!.maxMoves, isTrue);
+        }
+      });
+    }
+
+    test('la datte s\'arrête au mur', () {
+      final b = Board(4, {(2, 0)}, (0, 0), (3, 3));
+      final s = b.slide((0, 0), Dir.droite);
+      expect(s.end, (1, 0));
+      expect(b.slide((0, 0), Dir.bas).end, (0, 3));
+      expect(b.minMoves(), 2); // en bas, puis à droite (elle passe sur le panier)
+    });
+  });
+
+  group('le chemin fait monter le niveau des jeux', () {
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      await progressStore.load(profileId: 'enfant3');
+    });
+
+    test('un palier toutes les 8 leçons', () {
+      expect(GameStats.pathFloor(<String>{}, 5), 1);
+      expect(GameStats.pathFloor({for (var i = 0; i < 8; i++) 'lecon$i'}, 5), 2);
+      expect(GameStats.pathFloor({for (var i = 0; i < 8; i++) 'lecon$i', 'pause:a', 'defi:b'}, 5), 2);
+      expect(GameStats.pathFloor({for (var i = 0; i < 40; i++) 'lecon$i'}, 5), 5);
+    });
+
+    test('après 16 leçons, un jeu commence au moins au niveau 3, puis peut redescendre', () {
+      for (var i = 0; i < 16; i++) {
+        progressStore.markDone('lecon$i');
+      }
+      expect(gameStats.levelOf('cubes'), 3);
+      gameStats.recordGame('cubes', level: 3, ok: false, score: 1);
+      gameStats.recordGame('cubes', level: 3, ok: false, score: 1);
+      expect(gameStats.levelOf('cubes'), 2);
     });
   });
 }

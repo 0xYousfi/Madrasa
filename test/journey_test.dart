@@ -196,7 +196,7 @@ void main() {
       expect(pauses, isNotEmpty);
       expect(pauses.map((s) => s.pause).toSet().length, pauses.length);
       for (final s in pauses) {
-        expect(['paires', 'dattes'], contains(s.game), reason: s.title);
+        expect(['paires', 'dattes', 'cubes', 'cube', 'labyrinthe'], contains(s.game), reason: s.title);
       }
     });
   });

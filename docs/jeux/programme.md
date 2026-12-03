@@ -10,6 +10,9 @@
 | --- | --- | --- |
 | Mémoire de travail | **Les paires** : retourner les cartes et retrouver les paires | **Construit** (`docs/jeux/paires.md`) |
 | Contrôle de soi | **Attrape les dattes** : toucher les dattes qui tombent, pas les cailloux | **Construit** (`docs/jeux/dattes.md`) |
+| Nombres et vision dans l'espace (3D) | **La tour de cubes** : compter les cubes, même cachés, en tournant la tour ; chiffres arabes | **Construit** (`docs/jeux/cubes.md`) |
+| Rotation mentale (3D) | **Le cube des formes** : quelle face sera devant après les quarts de tour ? lettres arabes | **Construit** (`docs/jeux/cube.md`) |
+| Logique et planification (3D) | **Le labyrinthe en relief** : la datte glisse jusqu'au mur, la mener au panier ; les directions | **Construit** (`docs/jeux/labyrinthe.md`) |
 | Mémoire de travail | **La suite des lanternes** : répéter une suite de lanternes qui s'allument, de plus en plus longue | Proposé |
 | Attention | **L'intrus** : trouver l'objet qui n'est pas de la même famille | Proposé |
 | Attention | **Les différences** entre deux dessins | Proposé |
@@ -22,6 +25,9 @@
 - **Une partie : 1 à 3 minutes.**
 - **Difficulté qui s'adapte** : 3 parties réussies de suite → niveau au-dessus ; 2 parties ratées de suite → niveau en dessous. Chaque jeu garde son propre niveau, par enfant.
 - **Niveau de départ selon l'âge du profil** : 3-5 ans au niveau 1, 6-7 ans au niveau 2, 8-10 ans au niveau 3 (chaque fiche peut préciser).
+- **Le niveau monte avec le chemin** (décidé le 3 décembre 2026) : un palier toutes les 8 leçons faites (8 leçons : niveau 2 au moins ; 16 : niveau 3…). Le niveau est relevé une fois à chaque palier, puis il continue de s'adapter à l'enfant.
+- **Deux buts** : chaque jeu entraîne une compétence **et** fait apprendre quelque chose de vrai (compter, les chiffres et les lettres arabes, les formes, les directions).
+- **La 3D** : légère, dessinée dans le code (perspective, relief, objets qui tournent), sans moteur 3D ni fichier à télécharger.
 - **Record personnel** à chaque niveau ; jamais de classement entre enfants.
 - **Pas de chronomètre affiché pour les 3-5 ans**, et la vitesse n'est jamais récompensée pour elle-même.
 - Les jeux comptent dans le **temps d'écran** réglé par le parent.
@@ -29,13 +35,13 @@
 ## Où sont les jeux dans l'appli
 
 1. **La salle de jeux** (fait) : dans la Bibliothèque, une carte « Les jeux de l'esprit » ouvre la salle ; chaque jeu montre la compétence, le niveau de l'enfant et son record.
-2. **La pause-jeu sur le chemin** (fait, décidé le 3 décembre 2026) : une étape de jeu toutes les 4 leçons (4 dans la graine, 3 dans la pousse, en plus du jeu des ablutions). Elle compte comme faite quand la partie est jouée, réussie ou non. Pour un enfant déjà plus loin sur le chemin, une pause ajoutée derrière lui reste ouverte et ne le bloque pas.
+2. **La pause-jeu sur le chemin** (fait, décidé le 3 décembre 2026) : une étape de jeu toutes les 4 leçons (4 dans la graine, 3 dans la pousse, en plus du jeu des ablutions) ; les cinq jeux y passent à tour de rôle. Elle compte comme faite quand la partie est jouée, réussie ou non. Pour un enfant déjà plus loin sur le chemin, une pause ajoutée derrière lui reste ouverte et ne le bloque pas.
 3. **L'espace parents** (à faire) : une carte par compétence, avec le niveau atteint et une petite courbe des 30 derniers jours.
 
 ## Décisions à prendre par le porteur du projet
 
 - [x] **La pause-jeu sur le chemin** : oui, toutes les 4 leçons.
-- [ ] **Les jeux en 3D** (demandés) : 3D légère dessinée dans le code ; lequel en premier ?
+- [x] **Les jeux en 3D** : les trois construits (tour de cubes, cube des formes, labyrinthe en relief).
 - [ ] **L'ordre des prochains jeux** : je recommande la suite des lanternes (mémoire), puis l'intrus (attention), puis la suite logique.
 - [ ] **Un agent Évaluateur**, plus tard, pour régler la difficulté d'après les résultats réels des enfants ?
 

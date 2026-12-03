@@ -50,6 +50,36 @@ final games = <GameInfo>[
     lowerIsBetter: false,
     recordLabel: (n) => '$n dattes',
   ),
+  GameInfo(
+    id: 'cubes',
+    title: 'La tour de cubes',
+    skill: 'Nombres et espace',
+    route: '/jeux/cubes',
+    icon: Icons.view_in_ar_rounded,
+    color: const Color(0xFF0F6B63),
+    lowerIsBetter: false,
+    recordLabel: (n) => '$n tours sur 5',
+  ),
+  GameInfo(
+    id: 'cube',
+    title: 'Le cube des formes',
+    skill: 'Tourner dans sa tête',
+    route: '/jeux/cube',
+    icon: Icons.threed_rotation_rounded,
+    color: const Color(0xFFB4232A),
+    lowerIsBetter: false,
+    recordLabel: (n) => '$n cubes sur 5',
+  ),
+  GameInfo(
+    id: 'labyrinthe',
+    title: 'Le labyrinthe en relief',
+    skill: 'Logique',
+    route: '/jeux/labyrinthe',
+    icon: Icons.route_rounded,
+    color: const Color(0xFF1F6F4A),
+    lowerIsBetter: false,
+    recordLabel: (n) => '$n labyrinthes sur 3',
+  ),
 ];
 
 /// L'en-tête d'un jeu : retour, titre, compétence et niveau.
