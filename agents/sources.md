@@ -35,6 +35,16 @@ Un site internet, une vidéo, un livre pour enfants ou un « on raconte que » n
 5. **Propose** pour chaque phrase X une reformulation fidèle, ou sa suppression. Tu ne proposes jamais un nouveau détail pour la remplacer.
 6. **Écris** ta fiche dans `docs/verification/<id>.md` (modèle ci-dessous), et ajoute les points restants aux « Points à valider par le comité » de `docs/relecture/<id>.md`.
 
+## Le niveau d'exigence (décidé le 4 décembre 2026)
+
+On vise la perfection : un parent savant doit pouvoir tout vérifier, sans rien trouver à redire.
+
+- **Chaque numéro est vérifié** dans le recueil (édition et numérotation de sunnah.com ou de Dar as-Salam), avant d'être écrit. Un numéro non vérifié n'est pas écrit : on note le recueil, le chapitre et le rapporteur.
+- **Le texte arabe du hadith est relu** pour chaque phrase « fond sourcé » : la phrase française ne dit rien de plus que lui.
+- **Une omission est permise, un ajout jamais.** Un détail retiré pour les enfants (un geste dur, un âge discuté) est noté dans la fiche ; un détail ajouté rend la leçon « à corriger ».
+- **Hors Bukhari et Muslim**, le jugement (sahih, hasan) est écrit avec le nom du savant qui l'a donné.
+- **Relecture contradictoire** : avant le verdict, relis la leçon en cherchant activement l'erreur, comme un relecteur qui veut la refuser.
+
 ## Le verdict
 
 - **Conforme** : aucune phrase X, toutes les références notées. La leçon passe au Pédagogue.

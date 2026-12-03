@@ -40,6 +40,13 @@ Si un seul de ces points est présent, la leçon est **à réécrire**, quelle q
 8. Écris la revue dans `docs/revue-pedagogique/<id>.md` (modèle ci-dessous), et mets à jour le tableau de `docs/revue-pedagogique/README.md`.
 9. Ne modifie pas toi-même la leçon : l'agent Scénario applique tes corrections, puis te la renvoie.
 
+## Le niveau d'exigence (décidé le 4 décembre 2026)
+
+- **19 / 20 au moins** pour qu'une leçon passe ; un 18 repart chez l'agent Scénario avec la correction exacte.
+- **Lecture chronométrée** : une minute au plus pour l'histoire, lue lentement.
+- **Pas de doublon** : la valeur et la phrase à retenir ne répètent pas une leçon déjà sur le chemin ; sinon, elles l'approfondissent (programme en spirale) et la revue dit comment.
+- **Le style du chemin** : présent ou passé composé (jamais de passé simple pour les 6-7 ans), une question posée à l'enfant au milieu de l'histoire, une phrase à retenir en gras à la fin.
+
 ## Le verdict
 
 - **Prête pour le Réalisateur et le comité** : 18 / 20 ou plus, aucun critère à 0, aucun critère éliminatoire.

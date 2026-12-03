@@ -115,6 +115,8 @@ Suis exactement `docs/format-lecon.md`. Pour chaque leçon :
 - [ ] Chaque mauvaise réponse est tentante, et son retour aide à réfléchir.
 - [ ] Mission datée (« aujourd'hui », « ce soir », « demain ») et observable par le parent.
 
+- [ ] **Exigence (4 décembre 2026)** : chaque référence relue dans le recueil, aucun ajout au texte source, pas de doublon avec une leçon du chemin, présent ou passé composé, une question au milieu de l'histoire.
+
 ## Fiche de relecture (modèle)
 
 ```markdown
