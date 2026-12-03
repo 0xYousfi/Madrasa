@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../../models/game_stats.dart';
+import '../../models/progress.dart';
 import '../../theme.dart';
 import '../../widgets/game_shapes.dart';
 import 'game_common.dart';
@@ -60,6 +61,16 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
   void initState() {
     super.initState();
     _deal();
+  }
+
+  /// Pause-jeu du chemin qui a ouvert ce jeu (null : depuis la salle de jeux).
+  String? _pause;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final arg = ModalRoute.of(context)?.settings.arguments;
+    if (arg is String) _pause = arg;
   }
 
   @override
@@ -128,6 +139,8 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
   void _finish() {
     final cfg = _levels[_level]!;
     _ok = _tries <= cfg.maxTries;
+    // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
+    if (_pause != null) progressStore.markDone('pause:$_pause');
     final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, maxLevel: 5);
     Future.delayed(const Duration(milliseconds: 700), () {
       if (mounted) setState(() => _result = r);
@@ -160,6 +173,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
                       change: r.change,
                       onReplay: _start,
                       color: info.color,
+                      fromPath: _pause != null,
                     )
                   : Padding(
                       padding: const EdgeInsets.all(16),

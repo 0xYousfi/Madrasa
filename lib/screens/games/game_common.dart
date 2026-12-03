@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../theme.dart';
 import '../../widgets/common.dart';
+import '../../widgets/journey_map.dart';
 
 /// Les jeux de l'esprit construits (docs/jeux/programme.md).
 class GameInfo {
@@ -91,7 +92,11 @@ class GameEnd extends StatelessWidget {
     required this.change,
     required this.onReplay,
     required this.color,
+    this.fromPath = false,
   });
+
+  /// Partie lancée depuis une pause-jeu du chemin : on y retourne ensuite.
+  final bool fromPath;
 
   final String title;
   final String message;
@@ -126,12 +131,21 @@ class GameEnd extends StatelessWidget {
                     style: bodyStyle(14, weight: FontWeight.w800, color: AppColors.green)),
               ],
               const SizedBox(height: 18),
-              PillButton(label: 'Rejouer', onPressed: onReplay, background: color),
-              const SizedBox(height: 8),
-              TextButton(
-                onPressed: () => Navigator.of(context).maybePop(),
-                child: Text('Revenir à la salle de jeux', style: bodyStyle(15, weight: FontWeight.w800, color: color)),
-              ),
+              if (fromPath) ...[
+                PillButton(label: 'Continuer mon chemin', onPressed: () => backToPath(context), background: color),
+                const SizedBox(height: 8),
+                TextButton(
+                  onPressed: onReplay,
+                  child: Text('Rejouer', style: bodyStyle(15, weight: FontWeight.w800, color: color)),
+                ),
+              ] else ...[
+                PillButton(label: 'Rejouer', onPressed: onReplay, background: color),
+                const SizedBox(height: 8),
+                TextButton(
+                  onPressed: () => Navigator.of(context).maybePop(),
+                  child: Text('Revenir à la salle de jeux', style: bodyStyle(15, weight: FontWeight.w800, color: color)),
+                ),
+              ],
             ],
           ),
         ),

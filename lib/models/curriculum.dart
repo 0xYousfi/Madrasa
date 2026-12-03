@@ -6,6 +6,7 @@ class PathStep {
     this.universe,
     this.lessonId,
     this.game,
+    this.pause,
     this.challengeLevel,
   });
 
@@ -16,6 +17,11 @@ class PathStep {
   final String? lessonId;
   final String? game;
 
+  /// Pause-jeu sur le chemin (un jeu de l'esprit) : son identifiant, unique sur le chemin.
+  final String? pause;
+
+  bool get isPause => pause != null;
+
   /// Pour un défi de fin de niveau : l'identifiant du niveau.
   final String? challengeLevel;
 
@@ -24,7 +30,9 @@ class PathStep {
   /// Clé enregistrée dans la progression, ou null si l'étape n'est pas encore écrite.
   String? get key =>
       lessonId ??
-      (game != null ? 'jeu:$game' : (challengeLevel != null ? 'defi:$challengeLevel' : null));
+      (pause != null
+          ? 'pause:$pause'
+          : (game != null ? 'jeu:$game' : (challengeLevel != null ? 'defi:$challengeLevel' : null)));
 
   bool get isAvailable => key != null;
 
@@ -33,6 +41,7 @@ class PathStep {
         universe: j['universe'] as String?,
         lessonId: j['lesson'] as String?,
         game: j['game'] as String?,
+        pause: j['pause'] as String?,
       );
 }
 
@@ -45,11 +54,17 @@ List<StopState> computeStepStates(List<PathStep> steps, Set<String> done,
     {bool unlockAll = false}) {
   var currentGiven = false;
   final states = <StopState>[];
-  for (final s in steps) {
+  // Une pause-jeu ajoutée sur un bout de chemin déjà parcouru ne bloque pas l'enfant :
+  // elle reste ouverte, et l'enfant continue là où il en était.
+  final lastDone = steps.lastIndexWhere((s) => !s.isPause && s.isAvailable && done.contains(s.key));
+  for (var i = 0; i < steps.length; i++) {
+    final s = steps[i];
     if (!s.isAvailable) {
       states.add(StopState.soon);
     } else if (done.contains(s.key)) {
       states.add(StopState.done);
+    } else if (s.isPause && i < lastDone) {
+      states.add(StopState.open);
     } else if (!currentGiven) {
       currentGiven = true;
       states.add(StopState.current);

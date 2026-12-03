@@ -32,8 +32,8 @@ void main() {
     test('la carte complète : 5 niveaux, de la graine à l\'arbre qui donne des fruits', () {
       expect(levels.map((l) => l.id).toList(),
           ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits']);
-      final total = levels.fold<int>(0, (n, l) => n + l.steps.length);
-      expect(total, 111, reason: '106 étapes + 5 défis, comme dans Notion');
+      final total = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => !s.isPause).length);
+      expect(total, 111, reason: '106 étapes + 5 défis, comme dans Notion (sans les pauses-jeu)');
     });
 
     test('identifiants de niveaux uniques', () {
@@ -43,7 +43,7 @@ void main() {
 
     test('chaque étape (hors défi) a un univers connu', () {
       for (final l in levels) {
-        for (final s in l.steps.take(l.steps.length - 1)) {
+        for (final s in l.steps.take(l.steps.length - 1).where((s) => !s.isPause)) {
           expect(universes, contains(s.universe), reason: s.title);
         }
       }
@@ -171,6 +171,33 @@ void main() {
 
     test('un petit niveau garde toutes ses questions', () {
       expect(pickForChallenge(['a', 'b', 'c'], (_) => 'sira'), ['a', 'b', 'c']);
+    });
+  });
+
+  group('les pauses-jeu', () {
+    const a = PathStep(title: 'A', universe: 'sira', lessonId: 'a');
+    const p = PathStep(title: 'Pause', game: 'paires', pause: 'n1');
+    const b = PathStep(title: 'B', universe: 'coran', lessonId: 'b');
+    const c = PathStep(title: 'C', universe: 'arabe', lessonId: 'c');
+
+    test('une pause-jeu sur le chemin se fait à son tour', () {
+      expect(computeStepStates([a, p, b], {'a'}), [StopState.done, StopState.current, StopState.locked]);
+      expect(computeStepStates([a, p, b], {'a', 'pause:n1'}), [StopState.done, StopState.done, StopState.current]);
+    });
+
+    test('une pause ajoutée sur un bout de chemin déjà parcouru ne bloque pas', () {
+      expect(computeStepStates([a, p, b, c], {'a', 'b'}),
+          [StopState.done, StopState.open, StopState.done, StopState.current]);
+    });
+
+    test('identifiants des pauses uniques, et jeux connus', () async {
+      final levels = await parsePath(File('assets/path.json').readAsStringSync());
+      final pauses = [for (final l in levels) ...l.steps.where((s) => s.isPause)];
+      expect(pauses, isNotEmpty);
+      expect(pauses.map((s) => s.pause).toSet().length, pauses.length);
+      for (final s in pauses) {
+        expect(['paires', 'dattes'], contains(s.game), reason: s.title);
+      }
     });
   });
 }

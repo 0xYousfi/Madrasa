@@ -14,7 +14,7 @@ Les chercheurs regroupent sous ce nom trois capacités qui se développent forte
 | **Contrôle de soi** (inhibition) | Retenir un geste automatique ; rester concentré malgré ce qui distrait | Attraper les dattes, pas les cailloux ; feu vert / feu rouge |
 | **Souplesse** | Changer de règle, voir autrement | Trier par couleur, puis par forme |
 
-S'y ajoutent l'**attention** (trouver, comparer), la **logique** (suites, classements, labyrinthes) et le **sens des nombres** (compter, comparer, additionner).
+S'y ajoutent l'**attention** (trouver, comparer), la **logique** (suites, classements, labyrinthes), le **sens des nombres** (compter, comparer, additionner) et la **vision dans l'espace** (tourner un objet dans sa tête, se repérer).
 
 Ce qui marche, d'après les études d'intervention (Diamond et Lee, *Science*, 2011) : **s'entraîner un peu tous les jours**, avec une **difficulté qui monte** au fur et à mesure, sur des activités que l'enfant **aime**. Un exercice trop facile n'apprend rien ; un exercice trop dur décourage.
 
@@ -31,11 +31,20 @@ Ce qui marche, d'après les études d'intervention (Diamond et Lee, *Science*, 2
 9. **Le parent voit les progrès** : pour chaque compétence, le niveau atteint et une petite courbe des 30 derniers jours.
 10. **Rien ne rend dépendant** : pas de série qu'on « perd », pas de notification, pas de partie qui se relance toute seule. Les jeux comptent dans le temps d'écran.
 
+## Apprendre en jouant
+
+Un jeu de l'esprit a toujours **deux buts** : entraîner une compétence (mémoire, attention, logique, contrôle de soi, nombres, vision dans l'espace) **et** faire apprendre quelque chose de vrai (compter, les formes, les lettres arabes déjà vues, les animaux et les plantes de la création, les objets du quotidien). Écris les deux dans la fiche.
+
+## La 3D
+
+Les jeux peuvent être en 3D, mais une **3D légère, dessinée dans le code** (perspective, objets qui tournent, profondeur, relief), sans moteur 3D ni modèles à télécharger : l'appli doit rester légère et fluide sur un téléphone d'entrée de gamme, et fonctionner sur le site. La 3D doit servir la compétence (tourner un objet dans sa tête, compter des cubes cachés, se repérer dans un labyrinthe), jamais seulement faire joli.
+
 ## Pour chaque jeu, tu écris une fiche
 
 Dans `docs/jeux/<id>.md` :
 
 - **La compétence** entraînée, et pourquoi ce jeu l'entraîne.
+- **Ce que l'enfant apprend** en jouant (une connaissance vraie).
 - **Le déroulé** d'une partie, en 3 à 5 lignes.
 - **Les niveaux** (au moins 3) : ce qui change, et ce qui compte comme une partie réussie.
 - **Le niveau de départ** par tranche d'âge (3-5, 6-7, 8-10 ans).

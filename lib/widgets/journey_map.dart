@@ -85,6 +85,8 @@ void openStop(BuildContext context, PathStep step, StopState state,
     case StopState.open:
       if (step.lessonId != null) {
         Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
+      } else if (step.isPause) {
+        Navigator.of(context).pushNamed('/jeux/${step.game}', arguments: step.pause);
       } else if (step.game == 'ablutions') {
         Navigator.of(context).pushNamed('/jeu');
       } else if (step.challengeLevel != null) {
@@ -688,6 +690,7 @@ class _StopButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final color = stop.color;
     final challenge = stop.step.isChallenge;
+    final pause = stop.step.isPause;
     final (Color fill, Color border, Color iconColor, IconData icon) = switch (stop.state) {
       StopState.done => (
           AppColors.green,
@@ -699,13 +702,13 @@ class _StopButton extends StatelessWidget {
           AppColors.sun,
           Colors.white,
           AppColors.sunText,
-          challenge ? Icons.emoji_events_rounded : Icons.play_arrow_rounded
+          challenge ? Icons.emoji_events_rounded : (pause ? Icons.extension_rounded : Icons.play_arrow_rounded)
         ),
       StopState.open => (
           Colors.white,
           color,
           color,
-          challenge ? Icons.emoji_events_outlined : Icons.play_arrow_rounded
+          challenge ? Icons.emoji_events_outlined : (pause ? Icons.extension_rounded : Icons.play_arrow_rounded)
         ),
       StopState.locked => (
           Colors.white,

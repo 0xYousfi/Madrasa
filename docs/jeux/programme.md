@@ -29,12 +29,13 @@
 ## Où sont les jeux dans l'appli
 
 1. **La salle de jeux** (fait) : dans la Bibliothèque, une carte « Les jeux de l'esprit » ouvre la salle ; chaque jeu montre la compétence, le niveau de l'enfant et son record.
-2. **La pause-jeu sur le chemin** (à décider) : une étape de jeu toutes les 3 ou 4 leçons. Elle compte comme une étape terminée quand la partie est jouée (réussie ou non).
+2. **La pause-jeu sur le chemin** (fait, décidé le 3 décembre 2026) : une étape de jeu toutes les 4 leçons (4 dans la graine, 3 dans la pousse, en plus du jeu des ablutions). Elle compte comme faite quand la partie est jouée, réussie ou non. Pour un enfant déjà plus loin sur le chemin, une pause ajoutée derrière lui reste ouverte et ne le bloque pas.
 3. **L'espace parents** (à faire) : une carte par compétence, avec le niveau atteint et une petite courbe des 30 derniers jours.
 
 ## Décisions à prendre par le porteur du projet
 
-- [ ] **La pause-jeu sur le chemin** : oui (recommandé), et à quel rythme (toutes les 3 ou 4 leçons) ?
+- [x] **La pause-jeu sur le chemin** : oui, toutes les 4 leçons.
+- [ ] **Les jeux en 3D** (demandés) : 3D légère dessinée dans le code ; lequel en premier ?
 - [ ] **L'ordre des prochains jeux** : je recommande la suite des lanternes (mémoire), puis l'intrus (attention), puis la suite logique.
 - [ ] **Un agent Évaluateur**, plus tard, pour régler la difficulté d'après les résultats réels des enfants ?
 

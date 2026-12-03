@@ -5,6 +5,7 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 
 import '../../models/game_stats.dart';
+import '../../models/progress.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 import '../../widgets/game_shapes.dart';
@@ -62,6 +63,16 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
   void initState() {
     super.initState();
     _level = gameStats.levelOf(_id);
+  }
+
+  /// Pause-jeu du chemin qui a ouvert ce jeu (null : depuis la salle de jeux).
+  String? _pause;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final arg = ModalRoute.of(context)?.settings.arguments;
+    if (arg is String) _pause = arg;
   }
 
   @override
@@ -139,6 +150,8 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
   void _finish() {
     final dates = _items.where((i) => !i.stone).length;
     _ok = _caught >= (dates * 0.8).ceil() && _stonesHit <= 2;
+    // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
+    if (_pause != null) progressStore.markDone('pause:$_pause');
     final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _caught, maxLevel: 5);
     setState(() {
       _playing = false;
@@ -167,6 +180,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
                       change: r.change,
                       onReplay: _start,
                       color: info.color,
+                      fromPath: _pause != null,
                     )
                   : !_playing
                       ? _Intro(onStart: _start, color: info.color)
