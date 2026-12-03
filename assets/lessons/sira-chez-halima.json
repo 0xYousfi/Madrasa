@@ -1,0 +1,53 @@
+{
+  "id": "sira-chez-halima",
+  "universe": "sira",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "Chez Halima",
+  "value": {
+    "name": "Baraka",
+    "meaning": "le bien qu'Allah met dans une chose"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "À l'anniversaire, tout le monde veut jouer avec Léo : il a apporté sa console. Ayoub, lui, reste seul. Inès hésite.",
+    "illustration": "desert_tentes",
+    "illustration_alt": "Des tentes dans le désert, une chamelle et une ânesse, sans personne"
+  },
+  "story": "Autrefois, à La Mecque, on confiait les bébés à des nourrices du désert. Une année de sécheresse, des femmes de la tribu des Banu Sa'd arrivent. Parmi elles, **Halima**. Les nourrices espèrent des cadeaux du père de chaque bébé. Mais le petit Muhammad ﷺ est orphelin : son père est mort. Alors, aucune ne le prend. Halima, elle, n'a trouvé aucun autre bébé. Que va-t-elle faire ? Elle dit à son mari qu'elle va prendre cet orphelin. Et tout change ! Sa vieille chamelle, qui n'avait plus de lait, se remplit de lait. Son ânesse, si lente à l'aller, dépasse toutes les autres au retour. **Halima a choisi l'orphelin : la baraka est venue.**",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham, récit de Halima as-Sa'diyya (rapporté par Ibn Ishaq)",
+      "note": "L'année de sécheresse ; les femmes des Banu Sa'd venues chercher des nourrissons ; aucune ne prend l'orphelin parce qu'elles espéraient du père ; Halima, sans autre bébé, dit à son mari qu'elle va le prendre ; la vieille chamelle pleine de lait ; l'ânesse qui dépasse le convoi au retour. Paroles au discours indirect."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri, chapitre « Chez les Banu Sa'd »",
+      "note": "La coutume de confier les bébés aux nourrices du désert, et le même récit de Halima."
+    }
+  ],
+  "question": {
+    "prompt": "Personne ne prend le petit orphelin. Que fait Halima ?",
+    "choices": [
+      {
+        "text": "Elle repart chez elle sans bébé",
+        "correct": false,
+        "feedback": "Elle aurait pu… mais ce n'est pas ce qu'elle a fait ! Écoute encore ce qu'elle dit à son mari."
+      },
+      {
+        "text": "Elle choisit de prendre l'orphelin",
+        "correct": true,
+        "feedback": "Oui ! Halima a pris celui que personne ne voulait. Et la baraka est venue chez elle."
+      },
+      {
+        "text": "Elle attend qu'une autre femme le prenne",
+        "correct": false,
+        "feedback": "Les autres ne voulaient pas de lui. Alors, qu'a décidé Halima ?"
+      }
+    ]
+  },
+  "mission": "Demain, invite à jouer un enfant qui est resté seul, puis raconte-le à un parent.",
+  "parent_tip": "Demandez : « Pourquoi les autres nourrices n'ont-elles pas pris le bébé ? » Puis : « Et toi, comment choisis-tu tes amis de jeu ? » La suite de l'histoire de Halima viendra avec « Le jeune berger »."
+}

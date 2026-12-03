@@ -1,0 +1,58 @@
+{
+  "id": "croire-allah-entend-voit",
+  "universe": "croire",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "Allah voit et entend tout",
+  "value": {
+    "name": "As-Sami', al-Basir",
+    "meaning": "Allah entend et voit tout"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Le soir, sous sa couverture, Lina parle à Allah tout bas. Si bas que maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »",
+    "illustration": "chambre_nuit",
+    "illustration_alt": "Une chambre d'enfant le soir, un lit avec une couverture et une petite lampe"
+  },
+  "story": "Oui, Lina : Allah entend tout, même un murmure. Le Coran dit qu'Allah connaît le secret, et même ce qui est plus caché. Il y a très longtemps, Allah a envoyé deux frères prophètes, **Moussa** et **Haroun**. Ils devaient aller parler à Pharaon, un roi très dur. Ils ont dit à Allah qu'ils avaient peur. Que va leur répondre Allah ? Allah leur a dit de ne pas avoir peur. Il est avec eux : Il entend et Il voit. Alors ils sont allés parler à Pharaon. Toi aussi, quand tu parles à Allah, même tout bas, Il t'entend. Et quand tu fais le bien en cachette, Il le voit. **Allah m'entend, même quand je parle tout bas.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Ta-Ha (20), verset 7",
+      "note": "Allah connaît le secret et ce qui est encore plus caché. Sens selon le tafsir d'as-Sa'di (le secret confié tout bas, et ce qui reste dans le cœur sans être dit). Traduction à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Ta-Ha (20), versets 42-49",
+      "note": "Moussa et son frère Haroun envoyés à Pharaon (v. 42-43) ; ils disent leur crainte (v. 45) ; « Ne craignez rien, Je suis avec vous : J'entends et Je vois » (v. 46) ; ils vont lui parler (v. 47-49). Rapporté au discours indirect ; traduction à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Maryam (19), verset 53",
+      "note": "Haroun, frère de Moussa, est prophète."
+    }
+  ],
+  "question": {
+    "prompt": "Lina parle à Allah tout bas. Est-ce qu'Allah l'entend ?",
+    "choices": [
+      {
+        "text": "Non, il faut parler fort pour qu'Allah entende",
+        "correct": false,
+        "feedback": "On peut parler à Allah à voix haute, mais ce n'est pas obligé. Souviens-toi : Il connaît même le secret !"
+      },
+      {
+        "text": "Oui, Allah entend même ce qu'on dit tout bas",
+        "correct": true,
+        "feedback": "Bravo ! Allah entend tout, même un murmure, comme Il entendait Moussa et Haroun."
+      },
+      {
+        "text": "Seulement si elle est à la mosquée",
+        "correct": false,
+        "feedback": "La mosquée est un bel endroit pour prier. Mais Lina est dans son lit… Allah l'entend-Il là aussi ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, au lit, dis tout bas à Allah merci pour une chose de ta journée.",
+  "parent_tip": "Présentez-le comme une douceur, jamais comme une menace : pas « Allah te voit, attention ! », mais « Allah a vu que tu as aidé ta sœur ». Demain matin, demandez-lui pour quoi il a dit merci."
+}

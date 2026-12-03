@@ -1,0 +1,54 @@
+{
+  "id": "coran-an-nas",
+  "universe": "coran",
+  "order": 4,
+  "age_group": "6-7",
+  "title": "An-Nas",
+  "value": {
+    "name": "Isti'adha",
+    "meaning": "demander la protection d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sami voit le dernier gâteau de sa sœur sur la table. Une petite voix dans sa tête chuchote : « Prends-le, personne ne verra. »",
+    "illustration": "gateau_table",
+    "illustration_alt": "Une table de cuisine avec une assiette et un seul gâteau"
+  },
+  "story": "Cette petite voix qui pousse à mal faire, le Coran l'appelle le chuchoteur. Allah nous a donné une sourate pour nous protéger : **an-Nas**. Elle demande la protection d'Allah, le Seigneur des hommes. Contre quoi ? Contre le chuchoteur, qui souffle de mauvaises idées dans les cœurs. Et quand on se souvient d'Allah, il recule ! Que faisait le Prophète ﷺ chaque soir, au lit ? Il joignait ses mains et soufflait dedans. Il récitait les trois dernières sourates, dont an-Nas. Puis il passait ses mains sur son corps. Il le faisait trois fois. **Avec an-Nas, je demande la protection d'Allah.**",
+  "surah": 114,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nas (114), versets 1-6",
+      "note": "La protection du Seigneur des hommes contre le mal du chuchoteur (al-waswas al-khannas) qui souffle dans les cœurs. Sens selon le tafsir d'as-Sa'di : al-khannas recule quand on se souvient d'Allah. Traduction à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith de 'Aïcha (Livre des mérites du Coran)",
+      "note": "Chaque nuit, en se couchant, le Prophète ﷺ joignait ses mains, soufflait dedans, récitait al-Ikhlas, al-Falaq et an-Nas, puis les passait sur ce qu'il pouvait de son corps, en commençant par la tête et le visage, trois fois. Numéro (5017) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Une petite voix te pousse à mal faire. Que peux-tu faire ?",
+    "choices": [
+      {
+        "text": "Faire vite, avant que quelqu'un voie",
+        "correct": false,
+        "feedback": "C'est justement ce que veut le chuchoteur ! Souviens-toi : que fait-il quand on pense à Allah ?"
+      },
+      {
+        "text": "Me souvenir d'Allah et Lui demander Sa protection",
+        "correct": true,
+        "feedback": "Oui ! On se souvient d'Allah, on récite an-Nas, et le chuchoteur recule."
+      },
+      {
+        "text": "Attendre que la voix parte toute seule",
+        "correct": false,
+        "feedback": "Attendre, c'est mieux que d'obéir. Mais il y a plus fort : à qui peut-on demander de l'aide ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, au lit, récite an-Nas avec un parent.",
+  "parent_tip": "Montrez-lui le geste du Prophète ﷺ au coucher : les mains jointes, un léger souffle, les trois sourates, puis les mains passées sur le corps. Il connaît déjà al-Ikhlas ; al-Falaq viendra bientôt sur son chemin."
+}

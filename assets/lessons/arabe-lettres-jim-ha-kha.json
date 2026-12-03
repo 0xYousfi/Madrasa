@@ -1,0 +1,48 @@
+{
+  "id": "arabe-lettres-jim-ha-kha",
+  "universe": "arabe",
+  "order": 5,
+  "age_group": "6-7",
+  "title": "Les lettres ج ح خ",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Sur une affiche, Lina voit trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !",
+    "illustration": "lettres_jim_ha_kha",
+    "illustration_alt": "Les lettres arabes jim, ha et kha écrites en grand, côte à côte"
+  },
+  "story": "Voici une famille de trois lettres, en forme de crochet. **ج** (jim) a un point dans son ventre. Comme dans **جَمَل** (jamal) : le chameau ! **ح** (ha) n'a pas de point. Son son est un souffle doux, du milieu de la gorge. Comme dans **حَلِيب** (halib) : le lait. **خ** (kha) a un point au-dessus. Son son frotte un peu dans la gorge. Comme dans **خُبْز** (khubz) : le pain. Une seule forme, et le point change de place. **ج dans le ventre, ح rien, خ dessus !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres jim, ha et kha, et trois mots courants (jamal, halib, khubz). Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quelle lettre a un point au-dessus ?",
+    "choices": [
+      {
+        "text": "ج",
+        "correct": false,
+        "feedback": "ج (jim) a bien un point, mais dans son ventre. Cherche celle où le point est en haut !"
+      },
+      {
+        "text": "ح",
+        "correct": false,
+        "feedback": "ح (ha) n'a pas de point du tout. Regarde ses deux sœurs !"
+      },
+      {
+        "text": "خ",
+        "correct": true,
+        "feedback": "Bravo ! خ (kha), comme dans خُبْز, le pain : le point est au-dessus."
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, trace ج, ح et خ, et montre à un parent où est le point de chacune.",
+  "parent_tip": "Jouez à « Où est le point ? » : dites « chameau », « lait » ou « pain », et il montre la lettre du début. Au repas, nommez ensemble le pain et le lait en arabe."
+}

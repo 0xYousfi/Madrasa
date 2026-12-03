@@ -2,7 +2,7 @@
 
 Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille de `docs/charte-pedagogique.md`.
 
-## Tableau de bord (1er décembre 2026)
+## Tableau de bord (3 décembre 2026)
 
 | Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
 | --- | --- | --- | --- | --- |
@@ -29,6 +29,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | **18 / 20 (nouvelle chaîne)** | Avis du comité sur l'image forte (la place à l'ombre de la Kaaba) |
 | [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 19 / 20 | Un mauvais choix trop visible |
 | [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Histoire encore un peu longue (10 phrases) |
+| [Allah voit et entend tout](croire-allah-entend-voit.md) | Ma Foi | nouvelle chaîne (niveau 2) | 18 / 20 | Traduction de Ta-Ha 20:46 |
+| [An-Nas](coran-an-nas.md) | Coran | nouvelle chaîne (niveau 2) | 18 / 20 | **Récitation audio par une vraie voix** |
+| [Chez Halima](sira-chez-halima.md) | Sira | nouvelle chaîne (niveau 2) | 18 / 20 | Avis du comité sur le récit d'Ibn Ishaq |
+| [Les lettres ج ح خ](arabe-lettres-jim-ha-kha.md) | Arabe | nouvelle chaîne (niveau 2) | 19 / 20 | **Voix arabophone pour ح et خ** |
+| [Les anges](croire-les-anges.md) | Ma Foi | nouvelle chaîne (niveau 2) | 19 / 20 | Traduction du hadith d'Abu Hurayra |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

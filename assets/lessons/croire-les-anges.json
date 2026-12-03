@@ -1,0 +1,63 @@
+{
+  "id": "croire-les-anges",
+  "universe": "croire",
+  "order": 4,
+  "age_group": "6-7",
+  "title": "Les anges",
+  "value": {
+    "name": "Iman bil-ghayb",
+    "meaning": "croire à ce qu'on ne voit pas"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Yanis demande à maman : « Les anges, ils existent vraiment ? On ne les voit jamais ! »",
+    "illustration": "ciel_aube",
+    "illustration_alt": "Le ciel à l'aube au-dessus des toits d'une ville, sans personne"
+  },
+  "story": "Oui, les anges existent, même si on ne les voit pas. Le Prophète ﷺ a dit qu'Allah les a créés de lumière. Croire aux anges fait partie de notre foi. Le plus connu s'appelle **Jibril** : il apportait le Coran au Prophète ﷺ. D'autres anges viennent près de nous, la nuit et le jour. Ils se relaient à la prière de l'aube, et à celle du 'asr. Puis ils remontent vers Allah. Allah, qui sait tout, leur demande comment ils ont laissé Ses serviteurs. Que vont-ils répondre ? En partant, ils les ont laissés en prière. En arrivant, ils les ont trouvés en prière. **Que les anges me trouvent en prière !**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith de 'Aïcha",
+      "note": "Les anges ont été créés de lumière. Rapporté au discours indirect. Numéro (2996) à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith de 'Umar (hadith de Jibril)",
+      "note": "La foi, c'est croire en Allah, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier et au destin. Voir aussi sourate al-Baqara (2), verset 285."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 97",
+      "note": "Jibril a fait descendre le Coran sur le cœur du Prophète ﷺ. Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra",
+      "note": "Des anges se relaient parmi vous la nuit et le jour, et se rassemblent à la prière de l'aube et à celle du 'asr ; Allah, qui les connaît mieux qu'eux, demande comment ils ont laissé Ses serviteurs ; ils répondent : nous les avons laissés en prière et nous les avons trouvés en prière. Rapporté au discours indirect. Numéros (Bukhari 555, Muslim 632) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Comment les anges trouvent-ils les croyants, quand ils arrivent et quand ils partent ?",
+    "choices": [
+      {
+        "text": "En train de dormir",
+        "correct": false,
+        "feedback": "À l'aube, beaucoup dorment encore… mais les anges racontent autre chose. Que faisaient les croyants ?"
+      },
+      {
+        "text": "En train de prier",
+        "correct": true,
+        "feedback": "Oui ! Les anges les ont trouvés en prière, et les ont laissés en prière."
+      },
+      {
+        "text": "En train de jouer",
+        "correct": false,
+        "feedback": "Jouer, c'est bien aussi ! Mais à l'heure de l'aube et du 'asr, que font les croyants ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, à l'heure du 'asr, prie à côté d'un parent.",
+  "parent_tip": "S'il demande à quoi ressemblent les anges, répondez simplement : on ne les voit pas, mais Allah et Son Prophète ﷺ nous ont parlé d'eux. Évitez les images de dessins animés. Au 'asr, glissez-lui : « Les anges sont là, en ce moment. »"
+}
