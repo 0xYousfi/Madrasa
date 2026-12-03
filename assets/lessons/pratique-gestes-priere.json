@@ -1,0 +1,69 @@
+{
+  "id": "pratique-gestes-priere",
+  "universe": "pratique",
+  "order": 9,
+  "age_group": "6-7",
+  "title": "Les gestes de la prière",
+  "value": {
+    "name": "Salat",
+    "meaning": "prier comme le Prophète ﷺ priait"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !",
+    "illustration": "tapis_priere_rangs",
+    "illustration_alt": "Des tapis de prière alignés dans une mosquée lumineuse, sans personne"
+  },
+  "video": "pratique-gestes-priere",
+  "story": "Des jeunes étaient venus apprendre auprès du Prophète ﷺ. Avant leur départ, il leur a dit : priez comme vous m'avez vu prier. Alors, comment priait-il ? On se tourne vers la Kaaba, debout. On lève les mains et on dit : **Allahou akbar**. On s'incline, les mains sur les genoux : c'est le **roukou'**. On se relève. Puis on pose le front par terre : c'est le **soujoud**. Le Prophète ﷺ a dit que là, on est le plus proche d'Allah. On s'assoit. À la fin, on dit le salam à droite, puis à gauche. **Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith de Malik ibn al-Huwayrith",
+      "note": "De jeunes hommes restés vingt nuits auprès du Prophète ﷺ ; à leur départ : « Priez comme vous m'avez vu prier. » Rapporté au discours indirect. Numéro (631) à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 144",
+      "note": "Se tourner vers la Mosquée sacrée (la Kaaba). Sens selon le tafsir d'as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Umar",
+      "note": "Il levait les mains en commençant la prière. Numéros (Bukhari 735, Muslim 390) à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith d'Abu Hurayra",
+      "note": "« Le serviteur n'est jamais aussi proche de son Seigneur que lorsqu'il est prosterné. » Numéro (482) à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim, hadith de Sa'd ibn Abi Waqqas",
+      "note": "Il terminait la prière par le salam à droite puis à gauche. Numéro (582) à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Comment s'appelle le geste où l'on pose le front par terre ?",
+    "choices": [
+      {
+        "text": "Le roukou'",
+        "correct": false,
+        "feedback": "Le roukou', c'est quand on s'incline, les mains sur les genoux. Et le front par terre ?"
+      },
+      {
+        "text": "Le soujoud",
+        "correct": true,
+        "feedback": "Oui ! Le soujoud : là, on est le plus proche d'Allah."
+      },
+      {
+        "text": "Le salam",
+        "correct": false,
+        "feedback": "Le salam, c'est à la fin, en tournant la tête. Et le front par terre ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, prie à côté d'un parent, et fais les mêmes gestes que lui.",
+  "parent_tip": "Faites les gestes lentement et laissez-le vous imiter, sans corriger chaque détail. À cet âge, on apprend d'abord les gestes et « Allahou akbar » ; les paroles viendront ensuite."
+}
