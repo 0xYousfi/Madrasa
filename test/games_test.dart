@@ -106,7 +106,10 @@ void main() {
       await tester.drag(find.byType(CustomPaint).last, const Offset(120, 0));
       await tester.pump();
       await tester.tap(find.textContaining(RegExp(r'^\d+$')).first);
+      // Si la réponse est fausse, la tour fait un tour complet avant « Suivant ».
+      await tester.pump();
       await tester.pump(const Duration(seconds: 3));
+      await tester.pump();
       expect(find.text('Suivant'), findsOneWidget);
       await tester.tap(find.text('Suivant'));
       await tester.pump();
