@@ -1,0 +1,54 @@
+{
+  "id": "creation-fourmi-abeille",
+  "universe": "creation",
+  "order": 3,
+  "age_group": "6-7",
+  "title": "La fourmi et l'abeille",
+  "value": {
+    "name": "Naf'",
+    "meaning": "penser aux autres et être utile"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "Au parc, Inès regarde une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.",
+    "illustration": "fourmi_abeille",
+    "illustration_alt": "Une file de fourmis sur le sol et une abeille sur une fleur, en gros plan"
+  },
+  "video": "creation-fourmi-abeille",
+  "story": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite **fourmi** l'a vue arriver. Elle a dit aux autres : rentrez vite chez vous, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'**abeille** ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, de toutes les couleurs. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. **Comme la fourmi et l'abeille, je pense aux autres.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Naml (27), versets 18-19",
+      "note": "La fourmi prévient les autres : « Entrez dans vos demeures, que Soulaymane et ses armées ne vous écrasent pas sans s'en rendre compte » ; il sourit, amusé de ses paroles, et remercie Allah. Sens selon le tafsir d'as-Sa'di (Allah lui avait appris le langage des animaux, 27:16)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nahl (16), versets 68-69",
+      "note": "Allah inspire à l'abeille de prendre des demeures dans les montagnes, les arbres et ce que les gens construisent ; de son ventre sort une boisson aux couleurs variées, guérison pour les gens. Sens selon le tafsir d'as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait la petite fourmi en voyant l'armée arriver ?",
+    "choices": [
+      {
+        "text": "Elle a prévenu les autres fourmis",
+        "correct": true,
+        "feedback": "Oui ! Elle a pensé aux autres avant elle."
+      },
+      {
+        "text": "Elle a fait du miel",
+        "correct": false,
+        "feedback": "Le miel, c'est l'abeille ! Et la fourmi ?"
+      },
+      {
+        "text": "Elle s'est cachée toute seule",
+        "correct": false,
+        "feedback": "Elle ne s'est pas cachée seule : elle a pensé aux autres. Qu'a-t-elle fait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, observe des fourmis ou une abeille (de loin !), et fais une chose utile pour quelqu'un.",
+  "parent_tip": "Goûtez une cuillère de miel ensemble en disant « al-hamdou lillah ». Montrez que les sourates an-Naml (27) et an-Nahl (16) portent le nom de ces petites bêtes."
+}
