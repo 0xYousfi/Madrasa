@@ -157,7 +157,7 @@ class _ChallengeScreenState extends State<ChallengeScreen> {
         Text('Bravo, défi réussi !', textAlign: TextAlign.center, style: titleStyle(26)),
         const SizedBox(height: 10),
         Text(
-          'Tu as terminé « ${data.level.title} ». Montre ton défi à papa ou maman : '
+          'Tu as terminé « ${data.level.title} ». Montre ton défi à Papa ou Maman : '
           'quand ils auront donné leur feu vert, le niveau suivant s\'ouvrira.',
           textAlign: TextAlign.center,
           style: bodyStyle(16, weight: FontWeight.w600, height: 1.45),

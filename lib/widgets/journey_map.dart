@@ -55,7 +55,7 @@ class MapSection {
   final String? subtitle;
   final IconData? icon;
 
-  /// Message sous la bannière (ex. « Feu vert de papa ou maman nécessaire »).
+  /// Message sous la bannière (ex. « Feu vert de Papa ou Maman nécessaire »).
   final String? note;
   final bool locked;
 

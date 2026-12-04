@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 /// État partagé de l'appli (en mémoire pour la maquette ;
 /// plus tard il sera enregistré sur le serveur).
 class AppState extends ChangeNotifier {
-  String childName = 'Adam';
+  String childName = '';
   int level = 2;
   int leaves = 14;
   int flowers = 3;

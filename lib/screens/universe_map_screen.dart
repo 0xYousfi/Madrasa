@@ -49,6 +49,8 @@ class LibraryScreen extends StatelessWidget {
                     const MissionCard(),
                     const SizedBox(height: 12),
                     const _GamesCard(),
+                    const SizedBox(height: 12),
+                    const _FriseCard(),
                     const SizedBox(height: 16),
                     Text('Mes univers', style: titleStyle(20)),
                     const SizedBox(height: 4),
@@ -61,6 +63,45 @@ class LibraryScreen extends StatelessWidget {
               },
             );
           },
+        ),
+      ),
+    );
+  }
+}
+
+/// L'entrée de la frise du temps : l'histoire du commencement jusqu'à aujourd'hui.
+class _FriseCard extends StatelessWidget {
+  const _FriseCard();
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      borderRadius: BorderRadius.circular(20),
+      onTap: () => Navigator.of(context).pushNamed('/frise'),
+      child: SoftCard(
+        color: const Color(0xFFE3F1EF),
+        borderColor: const Color(0xFFBFDDD8),
+        child: Row(
+          children: [
+            Container(
+              width: 60,
+              height: 60,
+              decoration: const BoxDecoration(color: AppColors.teal, shape: BoxShape.circle),
+              child: const Icon(Icons.timeline_rounded, color: Colors.white, size: 32),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('La frise du temps', style: titleStyle(19)),
+                  Text('Du commencement jusqu\'à toi, aujourd\'hui.',
+                      style: bodyStyle(13, weight: FontWeight.w600, color: AppColors.muted)),
+                ],
+              ),
+            ),
+            const Icon(Icons.chevron_right_rounded, color: AppColors.teal, size: 32),
+          ],
         ),
       ),
     );

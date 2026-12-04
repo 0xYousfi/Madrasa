@@ -122,7 +122,7 @@ class _AblutionsGameScreenState extends State<AblutionsGameScreen> {
               ),
             if (_finished)
               const FeedbackBanner(
-                text: 'Bravo ! Maintenant, fais tes ablutions pour de vrai avec papa ou maman.',
+                text: 'Bravo ! Maintenant, fais tes ablutions pour de vrai avec Papa ou Maman.',
                 positive: true,
               ),
             const SizedBox(height: 16),

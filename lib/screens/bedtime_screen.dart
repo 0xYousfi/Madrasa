@@ -7,6 +7,8 @@ import 'package:flutter/services.dart' show HapticFeedback, rootBundle;
 
 import '../app_state.dart';
 import '../models/bilan.dart';
+import '../models/frise.dart';
+import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/quran.dart';
@@ -68,7 +70,10 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
             final v = snap.data;
             if (v == null) return const Center(child: CircularProgressIndicator(color: _soft));
             final list = v.veillees;
-            final index = _picked ?? _tonight(list.length);
+            // Depuis « Ce soir, Papi raconte » sur le chemin, on arrive directement à l'histoire.
+            final wanted = ModalRoute.of(context)?.settings.arguments;
+            final asked = wanted is String ? list.indexWhere((x) => x['id'] == wanted) : -1;
+            final index = _picked ?? (asked >= 0 ? asked : _tonight(list.length));
             final current = list[index];
             return ListView(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
@@ -179,6 +184,10 @@ class _StoryState extends State<_Story> {
     return [for (final h in raw['histoires'] as List) h as Map<String, dynamic>];
   }
 
+  late final Future<(Frise, List<String>)> _frise = Future.wait([Frise.load(), JourneyRepository.levels()])
+      .then((r) => (r[0] as Frise, [for (final l in r[1] as List<Level>) ...l.lessonIds]));
+  late final Future<List<Object>> _all = Future.wait<Object>([_stories, _frise]);
+
   @override
   void initState() {
     super.initState();
@@ -205,13 +214,23 @@ class _StoryState extends State<_Story> {
 
   @override
   Widget build(BuildContext context) {
-    return FutureBuilder<List<Map<String, dynamic>>>(
-      future: _stories,
+    return FutureBuilder<List<Object>>(
+      future: _all,
       builder: (context, snap) {
-        final all = snap.data;
-        if (all == null || all.isEmpty) return const SizedBox(height: 80);
-        // Une nouvelle histoire à chaque nouveau soir où l'enfant ouvre cette veillée.
-        final h = all[progressStore.nightlyItem('histoire') % all.length];
+        final data = snap.data;
+        if (data == null) return const SizedBox(height: 80);
+        final all = data[0] as List<Map<String, dynamic>>;
+        final (frise, pathLessons) = data[1] as (Frise, List<String>);
+        if (all.isEmpty) return const SizedBox(height: 80);
+        // Papi raconte d'abord les épisodes de la frise que l'enfant a vécus sur son chemin,
+        // dans l'ordre, un par soir (docs/histoire/famille.md).
+        final byId = {for (final h in all) h['id'] as String: h};
+        final papiId = progressStore.papiStory(
+            [for (final id in frise.papiQueue(pathLessons, progressStore.done)) if (byId.containsKey(id)) id]);
+        // Sinon, une histoire « bonus », une nouvelle à chaque soir où l'enfant ouvre cette veillée.
+        final bonus = [for (final h in all) if (!frise.storyIds.contains(h['id'])) h];
+        final pool = bonus.isEmpty ? all : bonus;
+        final h = papiId != null ? byId[papiId]! : pool[progressStore.nightlyItem('histoire') % pool.length];
         final sources = [for (final s in h['sources'] as List) (s as Map<String, dynamic>)['reference'] as String];
         return _Panel(
           child: Padding(
@@ -219,6 +238,16 @@ class _StoryState extends State<_Story> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                if (papiId != null) ...[
+                  Row(
+                    children: [
+                      const Icon(Icons.auto_stories_rounded, size: 18, color: _gold),
+                      const SizedBox(width: 6),
+                      Text('Ce soir, Papi raconte', style: bodyStyle(14, weight: FontWeight.w800, color: _gold)),
+                    ],
+                  ),
+                  const SizedBox(height: 4),
+                ],
                 Text(h['titre'] as String, style: titleStyle(21, color: Colors.white)),
                 const SizedBox(height: 12),
                 SizedBox(
@@ -461,7 +490,7 @@ class _PassageState extends State<_Passage> {
   }
 }
 
-/// Le petit bilan, avec papa ou maman : ma journée (la leçon et sa mission), mon cœur ce soir,
+/// Le petit bilan, avec Papa ou Maman : ma journée (la leçon et sa mission), mon cœur ce soir,
 /// une question pour parler (une différente chaque soir), et une bonne intention pour demain,
 /// qui attendra l'enfant sur son chemin. Chaque texte se fait entendre : le petit ne lit pas encore.
 class _Bilan extends StatefulWidget {
@@ -1007,7 +1036,7 @@ class _GoodNightState extends State<_GoodNight> {
             children: [
               const Icon(Icons.nightlight_round, color: _gold, size: 64),
               const SizedBox(height: 16),
-              Text('Bonne nuit, ${appState.childName} !', style: titleStyle(26, color: _gold)),
+              Text(appState.childName.isEmpty ? 'Bonne nuit !' : 'Bonne nuit, ${appState.childName} !', style: titleStyle(26, color: _gold)),
             ],
           ),
         ),

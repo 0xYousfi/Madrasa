@@ -282,6 +282,40 @@ class ProgressStore extends ChangeNotifier {
     return next;
   }
 
+  /// L'histoire que Papi raconte ce soir : la première de [queue] (les épisodes déjà vécus,
+  /// dans l'ordre du chemin) qu'il n'a pas encore racontée. Elle reste la même toute la soirée ;
+  /// null quand il a déjà tout raconté (on lit alors une histoire bonus).
+  String? papiStory(List<String> queue, [DateTime? now]) {
+    final today = _day(now ?? DateTime.now());
+    final all = _veillee;
+    final cur = (all['papi'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
+    final told = {for (final e in (cur['racontees'] as List? ?? const [])) e as String};
+    if (cur['jour'] == today) return cur['id'] as String?;
+    String? next;
+    for (final id in queue) {
+      if (!told.contains(id)) {
+        next = id;
+        break;
+      }
+    }
+    _saveVeillee({
+      ...all,
+      'papi': {'jour': today, 'id': next, 'racontees': [...told, if (next != null) next]},
+    });
+    return next;
+  }
+
+  /// Ce que Papi racontera ce soir, sans rien enregistrer (pour l'annoncer sur le chemin).
+  String? papiNext(List<String> queue, [DateTime? now]) {
+    final cur = (_veillee['papi'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
+    if (cur['jour'] == _day(now ?? DateTime.now())) return cur['id'] as String?;
+    final told = {for (final e in (cur['racontees'] as List? ?? const [])) e as String};
+    for (final id in queue) {
+      if (!told.contains(id)) return id;
+    }
+    return null;
+  }
+
   /// Les étapes du bilan déjà faites ce soir.
   Set<String> bilanDone([DateTime? now]) {
     final b = _veillee['bilan'] as Map<String, dynamic>?;

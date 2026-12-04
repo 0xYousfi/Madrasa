@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../models/curriculum.dart';
+import '../models/frise.dart';
 import '../models/journey.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
@@ -58,8 +59,9 @@ class HomeScreen extends StatelessWidget {
                     ),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 20),
-                      child: _LevelProgress(view: views[currentIndex]),
+                      child: _LevelProgress(view: views[currentIndex], number: currentIndex + 1),
                     ),
+                    _PapiTonight(pathLessons: [for (final l in levels) ...l.lessonIds]),
                     const SizedBox(height: 6),
                     const IntentionBanner(),
                     const SizedBox(height: 2),
@@ -93,7 +95,7 @@ class HomeScreen extends StatelessWidget {
       locked: true,
       teaser: true,
       note: previous.status == LevelStatus.waitingParent
-          ? 'Feu vert de papa ou maman nécessaire'
+          ? 'Feu vert de Papa ou Maman nécessaire'
           : 'Réussis le défi pour le découvrir',
       stops: const [],
     );
@@ -104,9 +106,9 @@ class HomeScreen extends StatelessWidget {
     final previous = i > 0 ? views[i - 1] : null;
     final String? note = switch (v.status) {
       LevelStatus.locked when previous?.status == LevelStatus.waitingParent =>
-        'Feu vert de papa ou maman nécessaire',
+        'Feu vert de Papa ou Maman nécessaire',
       LevelStatus.locked => 'Termine le niveau précédent',
-      LevelStatus.waitingParent => 'Défi réussi ! Demande le feu vert à papa ou maman',
+      LevelStatus.waitingParent => 'Défi réussi ! Demande le feu vert à Papa ou Maman',
       _ => null,
     };
     return MapSection(
@@ -174,7 +176,7 @@ class _Header extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('Salam $name !', maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(24)),
+              Text(name.isEmpty ? 'Salam !' : 'Salam $name !', maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(24)),
               Text('Niveau $levelNumber · $levelTitle',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -241,15 +243,16 @@ class _RoundIcon extends StatelessWidget {
 
 /// La progression dans le niveau en cours.
 class _LevelProgress extends StatelessWidget {
-  const _LevelProgress({required this.view});
+  const _LevelProgress({required this.view, required this.number});
 
   final LevelView view;
+  final int number;
 
   @override
   Widget build(BuildContext context) {
     final p = countProgress(view.level.steps, progressStore.done);
     final text = switch (view.status) {
-      LevelStatus.waitingParent => 'Défi réussi ! Papa ou maman doit donner le feu vert.',
+      LevelStatus.waitingParent => 'Défi réussi ! Papa ou Maman doit donner le feu vert.',
       LevelStatus.complete => 'Niveau terminé, bravo !',
       _ => p.available == 0
           ? 'Les étapes de ce niveau arrivent bientôt.'
@@ -265,6 +268,18 @@ class _LevelProgress extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
+                if (view.level.chapterTitle != null) ...[
+                  Text('CHAPITRE $number · ${view.level.chapterTitle!.toUpperCase()}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: bodyStyle(11, weight: FontWeight.w800, color: AppColors.green)),
+                  if (view.level.chapterText != null)
+                    Text(view.level.chapterText!,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: bodyStyle(14, weight: FontWeight.w700, height: 1.3)),
+                  const SizedBox(height: 4),
+                ],
                 Text(text, style: bodyStyle(13)),
                 const SizedBox(height: 6),
                 Semantics(
@@ -280,6 +295,65 @@ class _LevelProgress extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// « Ce soir, Papi raconte… » : l'épisode de la frise qui attend l'enfant à la veillée.
+/// Rien ne s'affiche tant que Papi n'a pas d'histoire nouvelle à raconter.
+class _PapiTonight extends StatelessWidget {
+  const _PapiTonight({required this.pathLessons});
+
+  final List<String> pathLessons;
+
+  static final Future<(Frise, Map<String, String>)> _data =
+      Future.wait([Frise.load(), Frise.storyTitles()]).then((r) => (r[0] as Frise, r[1] as Map<String, String>));
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<(Frise, Map<String, String>)>(
+      future: _data,
+      builder: (context, snap) {
+        final data = snap.data;
+        if (data == null) return const SizedBox.shrink();
+        final (frise, titles) = data;
+        final next = progressStore.papiNext(frise.papiQueue(pathLessons, progressStore.done));
+        final title = next == null ? null : titles[next];
+        if (title == null) return const SizedBox.shrink();
+        return Padding(
+          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+          child: Semantics(
+            button: true,
+            label: 'Ce soir, Papi raconte : $title',
+            child: Material(
+              color: AppColors.sunBg,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+                side: const BorderSide(color: AppColors.sunLine),
+              ),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: () => Navigator.of(context).pushNamed('/soir', arguments: 'histoire'),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                  child: Row(
+                    children: [
+                      const Icon(Icons.auto_stories_rounded, size: 20, color: AppColors.sunInk),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: Text('Ce soir, Papi raconte : $title',
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: bodyStyle(13, weight: FontWeight.w700, color: AppColors.sunText)),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
     );
   }
 }

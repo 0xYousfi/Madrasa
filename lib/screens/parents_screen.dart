@@ -157,6 +157,8 @@ class _ParentsScreenState extends State<ParentsScreen> {
                 else ...[
                   _MissionsCard(store: _store, profile: viewed, border: _border),
                   const SizedBox(height: 12),
+                  _FamilyCard(border: _border, name: viewed.name),
+                  const SizedBox(height: 12),
                   _LevelsCard(border: _border, store: _store),
                   const SizedBox(height: 12),
                   SoftCard(
@@ -562,6 +564,37 @@ class _LabeledLine extends StatelessWidget {
         children: [
           TextSpan(text: label, style: bodyStyle(14, weight: FontWeight.w800, height: 1.4)),
           TextSpan(text: text),
+        ],
+      ),
+    );
+  }
+}
+
+
+/// L'histoire de la famille (docs/histoire/famille.md), expliquée au parent.
+class _FamilyCard extends StatelessWidget {
+  const _FamilyCard({required this.border, required this.name});
+
+  final Color border;
+  final String name;
+
+  @override
+  Widget build(BuildContext context) {
+    return SoftCard(
+      borderColor: border,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text('L\'histoire de votre famille', style: titleStyle(18)),
+          const SizedBox(height: 6),
+          Text(
+            'Dans les leçons, $name est le héros : la voix lui dit « tu », et son prénom s\'affiche à l\'écran. '
+            'Une petite famille revient partout : Maman, Papa, Papi qui raconte les histoires du soir, '
+            'parfois Mamie. Personne n\'est jamais dessiné, et aucune leçon ne suppose que l\'enfant vit '
+            'avec ses deux parents. Les histoires des prophètes et de la vie du Prophète ﷺ avancent dans '
+            'l\'ordre du temps : votre enfant peut les suivre sur la frise, dans la bibliothèque.',
+            style: bodyStyle(14, weight: FontWeight.w600, color: AppColors.muted, height: 1.45),
+          ),
         ],
       ),
     );

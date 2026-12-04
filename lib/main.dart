@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'screens/frise_screen.dart';
 import 'screens/ablutions_game_screen.dart';
 import 'screens/add_profile_screen.dart';
 import 'screens/bedtime_screen.dart';
@@ -67,6 +68,7 @@ class ExplorateursApp extends StatelessWidget {
               universeId: ModalRoute.of(context)?.settings.arguments as String? ?? 'sira',
             ),
         '/bibliotheque': (_) => const LibraryScreen(),
+        '/frise': (_) => const FriseScreen(),
         '/defi': (context) => ChallengeScreen(
               levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),

@@ -12,11 +12,17 @@ class Level {
     required this.title,
     required this.subtitle,
     required this.steps,
+    this.chapterTitle,
+    this.chapterText,
   });
 
   final String id;
   final String title;
   final String subtitle;
+
+  /// Le chapitre de l'histoire de l'enfant que raconte ce niveau (docs/histoire/famille.md).
+  final String? chapterTitle;
+  final String? chapterText;
 
   /// Les étapes du niveau, le défi en dernier.
   final List<PathStep> steps;
@@ -45,6 +51,8 @@ class Level {
       title: j['title'] as String,
       subtitle: j['subtitle'] as String,
       steps: steps,
+      chapterTitle: (j['chapter'] as Map<String, dynamic>?)?['title'] as String?,
+      chapterText: (j['chapter'] as Map<String, dynamic>?)?['text'] as String?,
     );
   }
 }

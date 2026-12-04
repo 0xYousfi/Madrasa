@@ -63,7 +63,7 @@ class _AddProfileScreenState extends State<AddProfileScreen> {
                 filled: true,
                 fillColor: Colors.white,
                 counterText: '',
-                hintText: 'Par exemple : Sami',
+                hintText: 'Son prénom ou son surnom',
                 border: OutlineInputBorder(borderRadius: BorderRadius.circular(18)),
                 enabledBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(18),

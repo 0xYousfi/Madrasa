@@ -173,3 +173,14 @@ Règle retenue : **on n'avance que sur le chemin ; la bibliothèque sert à revo
 | Pas encore atteinte | — | « Cette étape s'ouvrira quand tu l'atteindras sur ton chemin. » |
 
 Le défi d'un niveau ne se revoit pas depuis la bibliothèque.
+
+## L'histoire de la famille dans l'appli (4 décembre 2026)
+
+Voir `docs/histoire/famille.md` et `docs/chemin.md`.
+
+- **Le chapitre du niveau.** Sur la carte, la carte de progression commence par « Chapitre N · titre » et une phrase qui relie l'histoire et la vie de l'enfant (`chapter` dans `assets/path.json`).
+- **« Ce soir, Papi raconte… ».** Sous la progression, un bandeau annonce l'histoire que Papi racontera, quand l'enfant a vécu un nouvel épisode de la frise. Le toucher ouvre la veillée directement sur l'histoire.
+- **La veillée.** Les soirs d'histoire, Papi raconte d'abord les épisodes vécus, dans l'ordre du chemin, un par soir, sans répéter. Quand il a tout raconté, l'appli lit une histoire « bonus » (les histoires du soir sans épisode). Chaque profil a son propre Papi.
+- **La frise du temps** (bibliothèque) : les deux récits, les prophètes et la vie du Prophète ﷺ. Un épisode s'allume quand sa leçon est faite (on peut la revoir), le suivant s'annonce, les autres restent « à découvrir ». Au bout : « Aujourd'hui, c'est toi, avec ta famille ». Données : `assets/frise.json`.
+- **Le prénom.** `{enfant}` dans une leçon devient le prénom du profil (ou « Toi »). Plus de prénom inventé dans l'appli ; « Papa » et « Maman » prennent une majuscule.
+- **Espace parents.** Une carte « L'histoire de votre famille » explique tout cela au parent.

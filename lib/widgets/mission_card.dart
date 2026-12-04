@@ -69,7 +69,7 @@ class MissionBody extends StatelessWidget {
               )
             else if (claimed)
               const FeedbackBanner(
-                text: 'Super ! Papa ou maman va valider ta mission.',
+                text: 'Super ! Papa ou Maman va valider ta mission.',
                 positive: false,
               )
             else
@@ -206,7 +206,7 @@ class _MissionDialog extends StatelessWidget {
         if (validated)
           const FeedbackBanner(text: 'Mission validée ! Une fleur a éclos sur ton arbre.', positive: true)
         else if (claimed)
-          const FeedbackBanner(text: 'Super ! Papa ou maman va la valider dans l\'espace parents.', positive: false)
+          const FeedbackBanner(text: 'Super ! Papa ou Maman va la valider dans l\'espace parents.', positive: false)
         else
           PillButton(
             label: 'Je l\'ai faite !',
@@ -219,7 +219,7 @@ class _MissionDialog extends StatelessWidget {
   }
 }
 
-/// Les trois étapes de la mission : je la fais, je dis « c'est fait », papa ou maman valide.
+/// Les trois étapes de la mission : je la fais, je dis « c'est fait », Papa ou Maman valide.
 class _Steps extends StatelessWidget {
   const _Steps({required this.step});
 
@@ -228,7 +228,7 @@ class _Steps extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const labels = ['Je la fais', 'Je dis : c\'est fait', 'Papa ou maman valide : une fleur'];
+    const labels = ['Je la fais', 'Je dis : c\'est fait', 'Papa ou Maman valide : une fleur'];
     const icons = [Icons.directions_run_rounded, Icons.record_voice_over_rounded, Icons.local_florist_rounded];
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,

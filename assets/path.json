@@ -4,6 +4,7 @@
       "id": "graine",
       "title": "La graine",
       "subtitle": "Je découvre Allah et mes premiers gestes",
+      "chapter": { "title": "Au commencement", "text": "Allah a tout créé. Et toi, tu découvres le monde avec ta famille." },
       "challenge": "Le défi de la graine",
       "steps": [
         { "title": "Allah, mon Créateur", "universe": "croire", "lesson": "croire-allah-createur" },
@@ -34,6 +35,7 @@
       "id": "pousse",
       "title": "La pousse",
       "subtitle": "J'apprends à bien faire",
+      "chapter": { "title": "Les premiers prophètes", "text": "Nouh, Ibrahim, puis le petit orphelin de La Mecque. Et toi, tu apprends à bien faire." },
       "challenge": "Le défi de la pousse",
       "steps": [
         { "title": "Allah voit et entend tout", "universe": "croire", "lesson": "croire-allah-entend-voit" },
@@ -64,6 +66,7 @@
       "id": "jeune-arbre",
       "title": "Le jeune arbre",
       "subtitle": "Je deviens digne de confiance",
+      "chapter": { "title": "La confiance", "text": "Le Prophète ﷺ reçoit les premiers versets du Coran. Et toi, on commence à te faire confiance." },
       "challenge": "Le défi du jeune arbre",
       "steps": [
         { "title": "Les livres révélés", "universe": "croire", "lesson": "croire-les-livres" },
@@ -96,6 +99,7 @@
       "id": "arbre-fleurs",
       "title": "L'arbre en fleurs",
       "subtitle": "J'apprends la patience et le pardon",
+      "chapter": { "title": "La patience", "text": "Youssouf, Ayyoub, Moussa, et le Prophète ﷺ à Taïf. Et toi, tu apprends la patience et le pardon." },
       "challenge": "Le défi de l'arbre en fleurs",
       "steps": [
         { "title": "Les beaux noms d'Allah : ar-Rahman, ar-Rahim", "universe": "croire" },
@@ -128,6 +132,7 @@
       "id": "arbre-fruits",
       "title": "L'arbre qui donne des fruits",
       "subtitle": "Je fais grandir le bien autour de moi",
+      "chapter": { "title": "Le bien qui grandit", "text": "De La Mecque à Médine, le bien grandit. Et toi, tu le fais grandir autour de toi." },
       "challenge": "Le défi de l'arbre",
       "steps": [
         { "title": "Les 6 piliers de la foi", "universe": "croire" },
