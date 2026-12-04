@@ -5,8 +5,8 @@
       "id": "prophetes",
       "titre": "Les prophètes",
       "episodes": [
-        { "id": "creation", "titre": "Allah crée les cieux et la terre", "lecon": "croire-allah-createur", "histoire": null },
-        { "id": "adam", "titre": "Adam, le premier homme", "lecon": "coran-adam", "histoire": null },
+        { "id": "creation", "titre": "Allah crée les cieux et la terre", "lecon": "croire-allah-createur", "histoire": "papi-creation" },
+        { "id": "adam", "titre": "Adam, le premier homme", "lecon": "coran-adam", "histoire": "papi-adam" },
         { "id": "nouh", "titre": "Nouh et l'arche", "lecon": "coran-nouh-arche", "histoire": null },
         { "id": "ibrahim-pere", "titre": "Ibrahim et son père", "lecon": "coran-ibrahim-pere", "histoire": null },
         { "id": "kaaba", "titre": "Ibrahim et Ismaïl bâtissent la Kaaba", "lecon": "coran-ibrahim-kaaba", "histoire": null },
@@ -23,8 +23,8 @@
       "id": "sira",
       "titre": "La vie du Prophète ﷺ",
       "episodes": [
-        { "id": "naissance", "titre": "La naissance du Prophète ﷺ", "lecon": "sira-naissance", "histoire": null },
-        { "id": "halima", "titre": "Chez Halima", "lecon": "sira-chez-halima", "histoire": null },
+        { "id": "naissance", "titre": "La naissance du Prophète ﷺ", "lecon": "sira-naissance", "histoire": "papi-naissance" },
+        { "id": "halima", "titre": "Chez Halima", "lecon": "sira-chez-halima", "histoire": "papi-halima" },
         { "id": "orphelin", "titre": "L'orphelin de La Mecque", "lecon": "sira-01-orphelin", "histoire": null },
         { "id": "berger", "titre": "Le jeune berger", "lecon": "sira-jeune-berger", "histoire": null },
         { "id": "al-amin", "titre": "Al-Amin, le digne de confiance", "lecon": "sira-04-al-amin", "histoire": null },

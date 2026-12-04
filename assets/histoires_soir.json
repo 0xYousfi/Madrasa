@@ -19,7 +19,11 @@
         "Allah a protégé ces jeunes gens pendant tout leur sommeil. Ce soir aussi, avant de dormir, on se confie à Lui."
       ],
       "sources": [
-        {"type": "coran", "reference": "Sourate al-Kahf (18), versets 9-26", "note": "Les jeunes gens croyants, la caverne, l'invocation (v. 10), le sommeil (v. 11), le soleil (v. 17), retournés à droite et à gauche, le chien (v. 18), le réveil et la pièce d'argent (v. 19), trois cents ans et neuf (v. 25-26). Sens selon as-Sa'di. Le nombre des jeunes gens n'est pas donné (v. 22)."}
+        {
+          "type": "coran",
+          "reference": "Sourate al-Kahf (18), versets 9-26",
+          "note": "Les jeunes gens croyants, la caverne, l'invocation (v. 10), le sommeil (v. 11), le soleil (v. 17), retournés à droite et à gauche, le chien (v. 18), le réveil et la pièce d'argent (v. 19), trois cents ans et neuf (v. 25-26). Sens selon as-Sa'di. Le nombre des jeunes gens n'est pas donné (v. 22)."
+        }
       ]
     },
     {
@@ -37,7 +41,11 @@
         "Un peu d'eau pour un chien qui avait soif, et Allah a pardonné. Ce soir, pense à un petit geste doux que tu pourrais faire demain."
       ],
       "sources": [
-        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra", "note": "L'homme assoiffé, le puits, le chien qui halète et mange la terre humide, la chaussure de cuir tenue avec la bouche ; Allah le remercie et lui pardonne ; « pour chaque être vivant, une récompense ». Numéros à vérifier par le comité."}
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra",
+          "note": "L'homme assoiffé, le puits, le chien qui halète et mange la terre humide, la chaussure de cuir tenue avec la bouche ; Allah le remercie et lui pardonne ; « pour chaque être vivant, une récompense ». Numéros à vérifier par le comité."
+        }
       ]
     },
     {
@@ -52,7 +60,11 @@
         "Ce qui comptait pour un enfant comptait aussi pour lui. Ce soir, raconte à papa ou maman ce qui compte pour toi."
       ],
       "sources": [
-        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik", "note": "Le Prophète ﷺ, le meilleur des gens par le caractère ; le petit frère d'Anas, Abu 'Umayr ; « Ô Abu 'Umayr, qu'a fait le nughayr ? », un petit oiseau avec lequel il jouait. Numéros à vérifier par le comité."}
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik",
+          "note": "Le Prophète ﷺ, le meilleur des gens par le caractère ; le petit frère d'Anas, Abu 'Umayr ; « Ô Abu 'Umayr, qu'a fait le nughayr ? », un petit oiseau avec lequel il jouait. Numéros à vérifier par le comité."
+        }
       ]
     },
     {
@@ -68,7 +80,11 @@
         "Même pendant la prière, le Prophète ﷺ a été doux avec un petit enfant. Ce soir, raconte un moment où quelqu'un a été doux avec toi."
       ],
       "sources": [
-        {"type": "hadith", "reference": "Sunan an-Nasa'i et Musnad Ahmad, hadith de Shaddad ibn al-Had", "note": "Le Prophète ﷺ porte al-Hasan ou al-Husayn, le pose, prolonge une prosternation ; l'enfant sur son dos ; « je n'ai pas voulu le presser ». Jugement du hadith (sahih selon al-Albani) et numéros à confirmer par le comité."}
+        {
+          "type": "hadith",
+          "reference": "Sunan an-Nasa'i et Musnad Ahmad, hadith de Shaddad ibn al-Had",
+          "note": "Le Prophète ﷺ porte al-Hasan ou al-Husayn, le pose, prolonge une prosternation ; l'enfant sur son dos ; « je n'ai pas voulu le presser ». Jugement du hadith (sahih selon al-Albani) et numéros à confirmer par le comité."
+        }
       ]
     },
     {
@@ -87,7 +103,160 @@
         "Allah entend quand on Lui demande. Ce soir, demande-Lui quelque chose, et remercie-Le pour la pluie, pour le soleil, et pour tout le reste."
       ],
       "sources": [
-        {"type": "hadith", "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik", "note": "Le vendredi, l'homme qui entre pendant le sermon, les mains levées, le nuage comme un bouclier derrière le mont Sal', six jours sans soleil, le vendredi suivant, « autour de nous et non sur nous ». Numéros à vérifier par le comité."}
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik",
+          "note": "Le vendredi, l'homme qui entre pendant le sermon, les mains levées, le nuage comme un bouclier derrière le mont Sal', six jours sans soleil, le vendredi suivant, « autour de nous et non sur nous ». Numéros à vérifier par le comité."
+        }
+      ]
+    },
+    {
+      "id": "papi-creation",
+      "titre": "Au tout début",
+      "paragraphes": [
+        "Papi s'installe dans son fauteuil. Il te fait une place tout près de lui. « Ce soir, je te raconte le tout début. »",
+        "Au tout début, il n'y avait rien. Rien, sauf Allah. C'est le Prophète ﷺ qui l'a expliqué à des voyageurs venus du Yémen.",
+        "Puis Allah a créé les cieux et la terre, en six jours.",
+        "Il a étendu la terre. Il y a posé des montagnes, et Il y a fait couler des rivières.",
+        "Avec l'eau, Allah a fait toute chose vivante : les plantes, les animaux, et toi aussi.",
+        "Il a créé la nuit et le jour, le soleil et la lune. Chacun vogue dans son orbite, comme un poisson nage dans l'eau.",
+        "Créer tout cela n'a pas fatigué Allah. Pas même un tout petit peu.",
+        "Et tout ce qui est dans les cieux et sur la terre glorifie Allah. Les oiseaux aussi, quand ils déploient leurs ailes dans le ciel.",
+        "Papi te sourit : « Tout ce que tu as vu aujourd'hui, c'est Allah qui l'a créé. » Et ensemble, tout doucement, vous dites : Subhan Allah."
+      ],
+      "sources": [
+        {
+          "type": "hadith",
+          "reference": "Sahih al-Bukhari 3191",
+          "note": "Hadith de 'Imran ibn Husayn : des gens du Yémen interrogent le Prophète ﷺ sur le commencement ; il répond qu'il y avait Allah et rien d'autre, puis il parle de la création des cieux et de la terre. Rapporté au discours indirect. Numéro vérifié sur sunnah.com (livre 59, hadith 2)."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-A'raf (7), verset 54",
+          "note": "Allah a créé les cieux et la terre en six jours (sens selon as-Sa'di)."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate ar-Ra'd (13), verset 3",
+          "note": "Il a étendu la terre, y a placé des montagnes et des rivières."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-Anbiya' (21), versets 30 et 33",
+          "note": "De l'eau, Allah a fait toute chose vivante (v. 30) ; la nuit, le jour, le soleil et la lune, chacun voguant dans une orbite (v. 33). « Comme un poisson » est une image du cadre, déjà employée dans la leçon creation-soleil-lune."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate Qaf (50), verset 38",
+          "note": "Aucune fatigue n'a touché Allah en créant les cieux et la terre."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-Isra' (17), verset 44 ; sourate an-Nur (24), verset 41",
+          "note": "Tout ce qui est dans les cieux et la terre glorifie Allah ; les oiseaux, ailes déployées (24:41)."
+        }
+      ]
+    },
+    {
+      "id": "papi-adam",
+      "titre": "Adam, le premier homme",
+      "paragraphes": [
+        "Papi pose sa tasse de thé. « Tu sais qui était le tout premier homme ? Viens, je te raconte. »",
+        "Allah a annoncé aux anges qu'Il allait placer des hommes sur la terre. Ils y vivraient, les uns après les autres.",
+        "Puis Allah a créé Adam, avec de l'argile. Et Il lui a donné la vie.",
+        "Allah a appris à Adam le nom de toutes les choses. Les anges, eux, ne les connaissaient pas. Alors Adam les leur a dits.",
+        "Allah a demandé aux anges de se prosterner devant Adam. Tous l'ont fait, sauf Iblis, qui était plein d'orgueil.",
+        "Adam et son épouse ont habité le Paradis. Ils pouvaient manger de tout, sauf d'un seul arbre.",
+        "Mais le Shaytan leur a murmuré de mauvaises idées. Et ils ont mangé de l'arbre.",
+        "Ils ont regretté. Ils ont demandé pardon à Allah. Et Allah leur a pardonné : Il accepte le repentir, Il est le Très Miséricordieux.",
+        "Puis Adam et son épouse sont descendus sur la terre. Tous les gens du monde viennent d'eux.",
+        "« Tu vois, dit Papi, Adam s'est trompé, et il a demandé pardon. Quand tu te trompes, fais comme lui. »"
+      ],
+      "sources": [
+        {
+          "type": "coran",
+          "reference": "Sourate al-Baqara (2), versets 30-37",
+          "note": "L'annonce aux anges du khalifa sur la terre, des gens qui se succèdent (v. 30, sens selon as-Sa'di) ; les noms appris à Adam, que les anges ne connaissaient pas (v. 31-33) ; la prosternation, sauf Iblis, par orgueil (v. 34) ; le Paradis et l'arbre (v. 35) ; la descente sur la terre (v. 36) ; Allah accepte son repentir, at-Tawwab, ar-Rahim (v. 37)."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-Hijr (15), versets 26-29",
+          "note": "L'homme créé d'argile ; Allah lui insuffle de Son esprit, dit ici « Il lui a donné la vie »."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-A'raf (7), versets 20-23",
+          "note": "Le Shaytan leur murmure ; ils mangent de l'arbre ; ils demandent pardon. Leur invocation n'est pas citée : elle est rapportée au discours indirect."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate an-Nisa' (4), verset 1",
+          "note": "D'un seul être et de son épouse, Allah a répandu beaucoup d'hommes et de femmes."
+        }
+      ]
+    },
+    {
+      "id": "papi-naissance",
+      "titre": "Le bébé né un lundi",
+      "paragraphes": [
+        "Papi ouvre son grand livre. « Ce soir, je te raconte la naissance d'un bébé très spécial. »",
+        "Il y a très longtemps, une ville se trouvait au milieu des montagnes : La Mecque. Au cœur de la ville se trouvait la Kaaba, la maison d'Allah.",
+        "Cette année-là, une armée est venue avec des éléphants pour détruire la Kaaba. Mais Allah l'a protégée. On l'appelle l'année de l'éléphant.",
+        "Dans une famille respectée, les Banu Hachim, une maman attendait son bébé. Elle s'appelait Amina.",
+        "Le papa du bébé, Abdallah, était mort avant sa naissance.",
+        "Un lundi, le bébé est né. Son grand-père, Abd al-Muttalib, lui a choisi un nom : Muhammad. Ce nom veut dire : celui qu'on loue beaucoup.",
+        "Bien plus tard, le Prophète ﷺ jeûnait le lundi. On lui a demandé pourquoi. Il a répondu que c'était le jour de sa naissance.",
+        "« Ce bébé, dit Papi, c'est notre Prophète ﷺ. Une autre fois, je te raconterai chez qui il a grandi. »"
+      ],
+      "sources": [
+        {
+          "type": "sira",
+          "reference": "Sira d'Ibn Hicham",
+          "note": "Naissance à La Mecque, l'année de l'éléphant, chez les Banou Hachim ; sa mère Amina ; son père Abdallah mort avant sa naissance ; son grand-père Abd al-Muttalib lui donne le nom de Muhammad. Passages exacts à vérifier par le comité (mêmes points que la leçon sira-naissance)."
+        },
+        {
+          "type": "sira",
+          "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+          "note": "Même récit. Chapitre et page à vérifier par le comité."
+        },
+        {
+          "type": "coran",
+          "reference": "Sourate al-Fil (105)",
+          "note": "Allah protège la Kaaba de l'armée venue avec les éléphants (le but de l'armée, détruire la Kaaba, selon le tafsir d'as-Sa'di). Le récit détaillé est gardé pour le niveau 4."
+        },
+        {
+          "type": "hadith",
+          "reference": "Sahih Muslim 1162 b",
+          "note": "Hadith d'Abu Qatada : interrogé sur le jeûne du lundi, il répond que c'est le jour où il est né. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
+        }
+      ]
+    },
+    {
+      "id": "papi-halima",
+      "titre": "Chez Halima",
+      "paragraphes": [
+        "Papi se penche vers toi. « Tu te souviens du bébé né un lundi, à La Mecque ? Voici la suite. »",
+        "À cette époque, à La Mecque, on confiait les bébés à des nourrices du désert. Là-bas, les enfants grandissaient forts.",
+        "Une année de sécheresse, des femmes de la tribu des Banu Sa'd sont arrivées. Parmi elles, Halima, avec son mari et son petit bébé.",
+        "Halima n'avait presque plus de lait. Son bébé pleurait de faim toute la nuit.",
+        "Les nourrices espéraient des cadeaux du père de chaque bébé. Mais Muhammad ﷺ était orphelin. Alors, aucune ne l'a pris.",
+        "Halima, elle, n'a trouvé aucun autre bébé. Elle a dit à son mari qu'elle allait prendre cet orphelin.",
+        "Et tout a changé ! Halima a eu assez de lait pour les deux bébés. Ils ont bu, puis ils se sont endormis.",
+        "Leur vieille chamelle, qui n'avait plus de lait, en était pleine. Et leur ânesse, si lente à l'aller, dépassait toutes les autres au retour.",
+        "Tant que l'enfant a vécu chez eux, Allah leur a donné beaucoup de bien.",
+        "« Halima a choisi celui que personne ne voulait, dit Papi. Et Allah lui a donné la baraka. Bonne nuit. »"
+      ],
+      "sources": [
+        {
+          "type": "sira",
+          "reference": "Sira d'Ibn Hicham, récit de Halima as-Sa'diyya (rapporté par Ibn Ishaq)",
+          "note": "L'année de sécheresse ; les femmes des Banu Sa'd ; Halima avec son mari et son nourrisson qui pleurait de faim, faute de lait ; aucune ne prend l'orphelin parce qu'elles espéraient du père ; Halima le prend ; son lait suffit aux deux enfants qui dorment ; la vieille chamelle pleine de lait ; l'ânesse qui dépasse le convoi ; le bien qu'ils voient tout le temps qu'il reste chez eux. Paroles au discours indirect. Passages exacts à vérifier par le comité."
+        },
+        {
+          "type": "sira",
+          "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri, chapitre « Chez les Banu Sa'd »",
+          "note": "La coutume des nourrices du désert, pour que les enfants grandissent forts ; le même récit de Halima."
+        }
       ]
     }
   ]
