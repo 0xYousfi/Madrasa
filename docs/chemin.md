@@ -10,13 +10,30 @@ La carte complète (titres, objectifs, valeurs, missions et sources de chaque é
 
 | Niveau | Ce que l'enfant apprend | Étapes |
 | --- | --- | --- |
-| **La graine** · Je découvre Allah et mes premiers gestes | Allah m'a créé, Bismillah, salam, merci, al-Fatiha, al-Ikhlas, Adam, la naissance du Prophète ﷺ et l'orphelin, les lettres ا ب ت ث | 18 + défi |
-| **La pousse** · J'apprends à bien faire | Les anges, les ablutions, les 5 piliers, la vérité, respecter ses parents, an-Nas, al-Falaq, Nouh, Ibrahim, Halima, le berger, al-Amin, ج ح خ د ذ | 19 + défi |
+| **La graine** · Je découvre Allah et mes premiers gestes | Allah m'a créé, Bismillah, salam, merci, al-Fatiha, al-Ikhlas, Adam, la naissance du Prophète ﷺ et Halima, les lettres ا ب ت ث | 18 + défi |
+| **La pousse** · J'apprends à bien faire | Les anges, les ablutions, les 5 piliers, la vérité, respecter ses parents, an-Nas, al-Falaq, Nouh, Ibrahim, l'orphelin, le berger, al-Amin, ج ح خ د ذ | 19 + défi |
 | **Le jeune arbre** · Je deviens digne de confiance | Les livres et les messagers, l'adhan, la prière, l'amana, la justice, al-Kawthar, al-'Asr, al-Kafirun, la Kaaba, Youssouf, Khadija, la Pierre noire, Hira, de ر à ظ, les voyelles | 21 + défi |
-| **L'arbre en fleurs** · J'apprends la patience et le pardon | Les beaux noms d'Allah, le Paradis, le Ramadan, l'Aïd, la sadaqa, le vendredi, la colère, le pardon, an-Nasr, al-Fil, al-Masad, Quraych, Younous, Ayyoub, Taïf, de ع à ي, soukoun et chadda | 24 + défi |
-| **L'arbre qui donne des fruits** · Je fais grandir le bien autour de moi | Les 6 piliers de la foi, le destin, la zakat, le Hajj, les voisins, les animaux, l'humilité, al-Ma'un, al-Humaza, at-Takathur, Moussa, Souleymane, Issa, Luqman, la Hijra, Médine, le grand pardon, les compagnons, lire et parler | 24 + défi |
+| **L'arbre en fleurs** · J'apprends la patience et le pardon | Les beaux noms d'Allah, le Paradis, le Ramadan, l'Aïd, la sadaqa, le vendredi, la colère, le pardon, an-Nasr, al-Fil, al-Masad, Quraych, Ayyoub, Moussa, Taïf, de ع à ي, soukoun et chadda | 24 + défi |
+| **L'arbre qui donne des fruits** · Je fais grandir le bien autour de moi | Les 6 piliers de la foi, le destin, la zakat, le Hajj, les voisins, les animaux, l'humilité, al-Ma'un, al-Humaza, at-Takathur, Souleymane, Younous, Issa, Luqman, la Hijra, Médine, le grand pardon, les compagnons, lire et parler | 24 + défi |
 
 Les 8 matières de la carte sont rangées dans 7 univers : Ma Foi (croire), Ma Pratique, Le Bon Caractère, Le Coran et les Prophètes (mémorisation et histoires des prophètes), Le Chemin du Prophète ﷺ (Sira), Mon Arabe, La Création d'Allah.
+
+## Deux récits dans l'ordre du temps (décidé le 4 décembre 2026)
+
+Le chemin suit l'enfant qui grandit. Mais deux univers racontent une histoire, et cette histoire avance dans l'ordre, d'un niveau à l'autre :
+
+| Niveau | Les prophètes (univers Coran) | La vie du Prophète ﷺ (Sira) |
+| --- | --- | --- |
+| 1 · La graine | La création, Adam | La naissance, Halima |
+| 2 · La pousse | Nouh, Ibrahim et son père | L'orphelin, le berger, al-Amin |
+| 3 · Le jeune arbre | Ibrahim et la Kaaba, le rêve de Youssouf | Khadija, la Pierre noire, Hira |
+| 4 · L'arbre en fleurs | Youssouf pardonne, Ayyoub, Moussa | Les premiers musulmans, les moqueries, Taïf |
+| 5 · L'arbre qui donne des fruits | Souleymane, Younous, Issa et Maryam | La Hijra, Médine, le grand pardon, les compagnons |
+
+- **Pourquoi deux récits et pas un seul.** Une chronologie stricte (tous les prophètes, puis la Sira) priverait les petits du Prophète ﷺ jusqu'au niveau 4. Elle donnerait aussi des épisodes d'adulte aux 3-5 ans. Ici, le Prophète ﷺ grandit dans la Sira pendant que l'enfant grandit sur le chemin.
+- **Les autres univers** (foi, pratique, bon caractère, arabe, sourates courtes) suivent l'âge de l'enfant, pas l'histoire.
+- **À vérifier par l'agent Sources :** le Coran ne date pas Ayyoub ni Younous. Leur place suit les historiens (Ibn Kathir, *Qisas al-Anbiya*) et doit être confirmée avant d'écrire ces leçons.
+- **Une famille revient partout :** Papa, Maman, Papi qui raconte, parfois Mamie. Voir `docs/histoire/famille.md`.
 
 ## Les règles du chemin
 

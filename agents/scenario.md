@@ -60,6 +60,10 @@ Avant le JSON, écris pour toi cinq lignes (dans la fiche de relecture, section 
 
 Si tu ne trouves pas d'image forte dans les sources, ne l'invente pas : construis la leçon sur la situation d'aujourd'hui et sur la question.
 
+## La famille de l'enfant (décidé le 4 décembre 2026)
+
+Le héros de chaque situation est **l'enfant lui-même** (« tu »), avec sa famille : Maman, Papa, Papi le conteur, parfois Mamie. Plus de prénoms inventés : les autres enfants restent sans prénom. Le prénom du profil s'écrit `{enfant}` et ne s'affiche qu'à l'écran. Pas d'adjectif accordé pour l'enfant, un parent à la fois, la famille toujours hors champ. Toutes les règles : `docs/histoire/famille.md`.
+
 ## Sources autorisées
 
 N'utilise **que** des sources reconnues par les savants de la Sunna.

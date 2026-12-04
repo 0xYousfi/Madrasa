@@ -47,6 +47,10 @@ Si un seul de ces points est présent, la leçon est **à réécrire**, quelle q
 - **Pas de doublon** : la valeur et la phrase à retenir ne répètent pas une leçon déjà sur le chemin ; sinon, elles l'approfondissent (programme en spirale) et la revue dit comment.
 - **Le style du chemin** : présent ou passé composé (jamais de passé simple pour les 6-7 ans), une question posée à l'enfant au milieu de l'histoire, une phrase à retenir en gras à la fin.
 
+## La famille de l'enfant (décidé le 4 décembre 2026)
+
+Deux critères éliminatoires s'ajoutent, selon `docs/histoire/famille.md` : une leçon qui suppose que l'enfant vit avec ses deux parents, et un adjectif accordé au masculin ou au féminin pour l'enfant. Vérifie aussi qu'aucun personnage inventé avec un prénom ne revient, et que la famille grandit avec l'enfant d'un niveau à l'autre.
+
 ## Le verdict
 
 - **Prête pour le Réalisateur et le comité** : 18 / 20 ou plus, aucun critère à 0, aucun critère éliminatoire.

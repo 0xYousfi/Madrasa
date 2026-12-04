@@ -32,6 +32,10 @@ Comme dans le film *Le Message* (1976), on raconte par ce qui entoure : le déco
 8. Les **couleurs** suivent l'univers de l'étape (`lib/models/universes.dart`).
 9. Pour chaque plan à dessiner, donne un **nom d'illustration** (`kaaba_ombre`, `banc_recre`…) et sa description pour l'accessibilité.
 
+## La famille de l'enfant (décidé le 4 décembre 2026)
+
+La famille (Maman, Papa, Papi, Mamie) est hors champ, comme les prophètes : ni visage, ni silhouette, ni main. On la reconnaît à ses objets, toujours les mêmes (le tablier de Maman, les clés de Papa, le fauteuil et le livre de Papi, la théière de Mamie), et à sa voix. La maison garde le même décor d'une vidéo à l'autre. La voix ne dit jamais le prénom de l'enfant. Voir `docs/histoire/famille.md`.
+
 ## Ta méthode
 
 1. Lis la leçon, sa fiche d'intention, la fiche de l'agent Sources et la revue du Pédagogue.
