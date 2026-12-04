@@ -1,5 +1,5 @@
 {
- "01": "[[[\"fr\", \"Au goûter, maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Adam reconnaît la petite barque !\"]], []]",
+ "01": "[[[\"fr\", \"Au goûter, Maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Tu reconnais la petite barque !\"]], []]",
  "02": "[[[\"fr\", \"Voici la lettre\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \", qui se lit\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \". Elle ressemble à\"], [\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \": la même petite barque.\"]], []]",
  "03": "[[[\"fr\", \"Mais regarde bien les points !\"], [\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \"a un point en dessous.\"], [\"enreg\", \"lettre_ta\", \"ta\"], [\"fr\", \"a deux points au-dessus.\"]], []]",
  "04": "[[[\"fr\", \"Traçons-la : la barque… puis un, deux points, au-dessus.\"]], []]",
