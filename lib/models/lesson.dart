@@ -2,6 +2,24 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import 'profiles.dart';
+
+/// Remplace `{enfant}` par le prénom de l'enfant actif, ou par « toi ».
+///
+/// Les leçons l'écrivent seulement en apostrophe, devant « tu »
+/// (« {enfant}, tu dessines… ») : la phrase reste juste avec « Toi, tu… ».
+/// Voir docs/histoire/famille.md.
+String forChild(String text, [String? name]) {
+  if (!text.contains('{enfant}')) return text;
+  final n = (name ?? profileStore.active?.name ?? '').trim();
+  return text.replaceAllMapped(RegExp(r'\{enfant\}'), (m) {
+    if (n.isNotEmpty) return n;
+    final before = text.substring(0, m.start).trimRight();
+    final starts = before.isEmpty || RegExp(r'[.!?…«]$').hasMatch(before);
+    return starts ? 'Toi' : 'toi';
+  });
+}
+
 /// Une source citée par une leçon (Coran, hadith, Sira…).
 class LessonSource {
   const LessonSource({required this.type, required this.reference, this.note});
@@ -30,16 +48,19 @@ class LessonValue {
 
 /// Un choix de réponse à la question de la leçon.
 class LessonChoice {
-  const LessonChoice({required this.text, required this.correct, required this.feedback});
+  const LessonChoice({required this.rawText, required this.correct, required this.rawFeedback});
 
-  final String text;
+  final String rawText;
   final bool correct;
-  final String feedback;
+  final String rawFeedback;
+
+  String get text => forChild(rawText);
+  String get feedback => forChild(rawFeedback);
 
   factory LessonChoice.fromJson(Map<String, dynamic> j) => LessonChoice(
-        text: j['text'] as String,
+        rawText: j['text'] as String,
         correct: j['correct'] as bool,
-        feedback: j['feedback'] as String,
+        rawFeedback: j['feedback'] as String,
       );
 }
 
@@ -54,15 +75,15 @@ class Lesson {
     required this.value,
     required this.status,
     required this.validatedBy,
-    required this.situation,
+    required this.rawSituation,
     required this.illustration,
     required this.illustrationAlt,
-    required this.story,
+    required this.rawStory,
     required this.sources,
-    required this.question,
+    required this.rawQuestion,
     required this.choices,
-    required this.mission,
-    required this.parentTip,
+    required this.rawMission,
+    required this.rawParentTip,
     this.surah,
     this.video,
   });
@@ -75,15 +96,20 @@ class Lesson {
   final LessonValue value;
   final String status;
   final String? validatedBy;
-  final String situation;
+  final String rawSituation;
+  String get situation => forChild(rawSituation);
   final String illustration;
   final String illustrationAlt;
-  final String story;
+  final String rawStory;
+  String get story => forChild(rawStory);
   final List<LessonSource> sources;
-  final String question;
+  final String rawQuestion;
+  String get question => forChild(rawQuestion);
   final List<LessonChoice> choices;
-  final String mission;
-  final String parentTip;
+  final String rawMission;
+  String get mission => forChild(rawMission);
+  final String rawParentTip;
+  String get parentTip => forChild(rawParentTip);
 
   /// Numéro de la sourate à afficher et à écouter (leçons de Coran), sinon null.
   final int? surah;
@@ -105,19 +131,19 @@ class Lesson {
       value: LessonValue.fromJson(j['value'] as Map<String, dynamic>),
       status: j['status'] as String,
       validatedBy: j['validated_by'] as String?,
-      situation: situation['text'] as String,
+      rawSituation: situation['text'] as String,
       illustration: situation['illustration'] as String,
       illustrationAlt: situation['illustration_alt'] as String,
-      story: j['story'] as String,
+      rawStory: j['story'] as String,
       sources: (j['sources'] as List)
           .map((s) => LessonSource.fromJson(s as Map<String, dynamic>))
           .toList(),
-      question: question['prompt'] as String,
+      rawQuestion: question['prompt'] as String,
       choices: (question['choices'] as List)
           .map((c) => LessonChoice.fromJson(c as Map<String, dynamic>))
           .toList(),
-      mission: j['mission'] as String,
-      parentTip: j['parent_tip'] as String,
+      rawMission: j['mission'] as String,
+      rawParentTip: j['parent_tip'] as String,
       surah: j['surah'] as int?,
       video: j['video'] as String?,
     );

@@ -1,5 +1,5 @@
 {
- "01": "[[[\"fr\", \"En jouant, Nour renverse son verre de jus sur le tapis. Une grosse tache ! Elle a peur et court se cacher dans sa chambre.\"]], []]",
+ "01": "[[[\"fr\", \"En jouant, tu renverses ton verre de jus sur le tapis. Une grosse tache ! Tu as peur. Tu cours te cacher dans ta chambre.\"]], []]",
  "02": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a créé Adam, le premier homme.\"]], []]",
  "03": "[[[\"fr\", \"Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas !\"]], []]",
  "04": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a installé Adam et sa femme dans un magnifique jardin.\"]], []]",
@@ -9,5 +9,6 @@
  "08": "[[[\"fr\", \"Ils ont reconnu leur erreur et ont demandé pardon à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
  "09": "[[[\"fr\", \"Et\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a accepté son repentir, car Il accueille celui qui revient vers Lui.\"]], []]",
  "10": "[[[\"fr\", \"Je me trompe, je dis pardon.\"]], []]",
- "11": "[[[\"fr\", \"Nour a renversé son jus. Que peut-elle faire, comme Adam ?\"]], []]"
+ "11": "[[[\"fr\", \"Tu as renversé ton jus. Que peux-tu faire, comme Adam ?\"]], []]",
+ "01b": "[[[\"fr\", \"Le soir, Papi s'assoit près de toi. Il te raconte une histoire.\"]], []]"
 }

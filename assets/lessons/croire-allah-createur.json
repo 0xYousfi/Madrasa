@@ -11,12 +11,12 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : « Qui a fait tout ça ? »",
+    "text": "{enfant}, tu dessines ta maison. Tu ajoutes le soleil et un arbre. Puis tu t'arrêtes, le crayon en l'air : « Qui a fait tout ça ? »",
     "illustration": "dessin_famille",
-    "illustration_alt": "Un dessin d'enfant : une maison, un arbre, le soleil et une famille"
+    "illustration_alt": "Un dessin d'enfant : une maison, un arbre et le soleil"
   },
   "video": "croire-allah-createur",
-  "story": "Il y a longtemps, tu n'existais pas encore. Personne ne connaissait ton nom. Puis Allah t'a créé. Dans le Coran, Allah dit qu'Il est le Créateur de toute chose. Le soleil, les arbres, papa, maman : c'est Allah qui les a créés. Et toi aussi ! Quand tu es né, tu ne savais rien. Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur. Pourquoi ? Le Coran le dit : pour que tu Le remercies. Alors, comment dit-on merci à Allah ? On dit : Al-hamdu lillah ! **Allah m'a créé : Al-hamdu lillah !**",
+  "story": "Il y a longtemps, tu n'existais pas encore. Personne ne connaissait ton nom. Puis Allah t'a donné la vie. Dans le Coran, Allah dit qu'Il est le Créateur de toute chose. Le soleil, les arbres, ta famille : c'est Allah qui les a créés. Et toi aussi ! À ta naissance, tu ne savais rien. Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur. Pourquoi ? Le Coran le dit : pour que tu Le remercies. Alors, comment dit-on merci à Allah ? On dit : Al-hamdu lillah ! **Allah m'a donné la vie : Al-hamdu lillah !**",
   "sources": [
     {
       "type": "coran",
@@ -40,7 +40,7 @@
     }
   ],
   "question": {
-    "prompt": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?",
+    "prompt": "{enfant}, tu veux remercier Allah pour tes yeux. Que peux-tu dire ?",
     "choices": [
       {
         "text": "Bismillah",
@@ -50,12 +50,12 @@
       {
         "text": "Al-hamdu lillah",
         "correct": true,
-        "feedback": "Oui ! Al-hamdu lillah, c'est le merci qu'on dit à Allah. Adam est content."
+        "feedback": "Oui ! Al-hamdu lillah, c'est le merci qu'on dit à Allah."
       },
       {
-        "text": "Merci maman",
+        "text": "Merci Maman",
         "correct": false,
-        "feedback": "C'est bien de remercier maman ! Mais qui a créé les yeux d'Adam ?"
+        "feedback": "C'est bien de remercier Maman ! Mais qui a créé tes yeux ?"
       }
     ]
   },

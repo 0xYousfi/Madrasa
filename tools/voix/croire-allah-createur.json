@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : « Qui a fait tout ça ? »",
-      "dit": "Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : Qui a fait tout ça ?"
+      "ecrit": "Tu dessines ta maison. Tu ajoutes le soleil et un arbre. Puis tu t'arrêtes, le crayon en l'air : « Qui a fait tout ça ? »",
+      "dit": "Tu dessines ta maison. Tu ajoutes le soleil et un arbre. Puis tu t'arrêtes, le crayon en l'air : « Qui a fait tout ça ? »"
     },
     {
       "id": "02",
@@ -19,7 +19,7 @@
     },
     {
       "id": "04",
-      "ecrit": "Puis Allah t'a créé.",
+      "ecrit": "Puis Allah t'a donné la vie.",
       "dit": [
         [
           "fr",
@@ -32,7 +32,7 @@
         ],
         [
           "fr",
-          "t'a créé."
+          "t'a donné la vie."
         ]
       ]
     },
@@ -57,11 +57,11 @@
     },
     {
       "id": "06",
-      "ecrit": "Le soleil, les arbres, papa, maman : c'est Allah qui les a créés.",
+      "ecrit": "Le soleil, les arbres, ta famille : c'est Allah qui les a créés.",
       "dit": [
         [
           "fr",
-          "Le soleil, les arbres, papa, maman : c'est"
+          "Le soleil, les arbres, ta famille : c'est"
         ],
         [
           "enreg",
@@ -81,8 +81,8 @@
     },
     {
       "id": "08",
-      "ecrit": "Quand tu es né, tu ne savais rien.",
-      "dit": "Quand tu es né, tu ne savais rien."
+      "ecrit": "À ta naissance, tu ne savais rien.",
+      "dit": "À ta naissance, tu ne savais rien."
     },
     {
       "id": "09",
@@ -139,7 +139,7 @@
     },
     {
       "id": "14",
-      "ecrit": "Allah m'a créé : Al-hamdu lillah !",
+      "ecrit": "Allah m'a donné la vie : Al-hamdu lillah !",
       "dit": [
         [
           "enreg",
@@ -148,7 +148,7 @@
         ],
         [
           "fr",
-          "m'a créé :"
+          "m'a donné la vie :"
         ],
         [
           "enreg",
@@ -163,8 +163,22 @@
     },
     {
       "id": "15",
-      "ecrit": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?",
-      "dit": "Adam veut remercier Allah pour ses yeux. Que peut-il dire ?"
+      "ecrit": "Tu veux remercier Allah pour tes yeux. Que peux-tu dire ?",
+      "dit": [
+        [
+          "fr",
+          "Tu veux remercier"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "pour tes yeux. Que peux-tu dire ?"
+        ]
+      ]
     }
   ]
 }

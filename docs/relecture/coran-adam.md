@@ -14,10 +14,10 @@ Tawba : reconnaître son erreur et demander pardon.
 
 ## Texte de la leçon
 - **Valeur :** Tawba, reconnaître son erreur et demander pardon.
-- **Situation :** En jouant, Nour renverse son verre de jus sur le tapis. Une grosse tache ! Elle a peur et court se cacher dans sa chambre.
-- **Histoire :** Allah a créé Adam, le premier homme. Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas ! Allah a installé Adam et sa femme dans un magnifique jardin. Ils pouvaient manger de tout, sauf d'un seul arbre. Mais le Shaytan leur a soufflé une mauvaise idée. Ils ont mangé de l'arbre. Qu'ont-ils fait ensuite ? Ils ont reconnu leur erreur et ont demandé pardon à Allah. Et Allah a accepté son repentir, car Il accueille celui qui revient vers Lui. Je me trompe, je dis pardon.
-- **Question :** « Nour a renversé son jus. Que peut-elle faire, comme Adam ? »
-  - Rester cachée dans sa chambre (faux)
+- **Situation :** {enfant}, en jouant, tu renverses ton verre de jus sur le tapis. Une grosse tache ! Tu as peur. Tu cours te cacher dans ta chambre.
+- **Histoire :** Le soir, Papi s'assoit près de toi. Il te raconte une histoire. Allah a créé Adam, le premier homme. Il lui a appris le nom de toutes les choses. Même les anges ne les connaissaient pas ! Allah a installé Adam et sa femme dans un magnifique jardin. Ils pouvaient manger de tout, sauf d'un seul arbre. Mais le Shaytan leur a soufflé une mauvaise idée. Ils ont mangé de l'arbre. Qu'ont-ils fait ensuite ? Ils ont reconnu leur erreur et ont demandé pardon à Allah. Et Allah a accepté son repentir, car Il accueille celui qui revient vers Lui. Je me trompe, je dis pardon.
+- **Question :** « Tu as renversé ton jus. Que peux-tu faire, comme Adam ? »
+  - Rester dans ta chambre (faux)
   - **Dire pardon et aider à nettoyer (bonne réponse)**
   - Faire comme si rien ne s'était passé (faux)
 - **Mission :** Si tu te trompes aujourd'hui, dis pardon et « Astaghfirullah ».

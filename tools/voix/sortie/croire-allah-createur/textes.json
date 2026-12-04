@@ -1,17 +1,17 @@
 {
- "01": "[[[\"fr\", \"Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : Qui a fait tout ça ?\"]], []]",
+ "01": "[[[\"fr\", \"Tu dessines ta maison. Tu ajoutes le soleil et un arbre. Puis tu t'arrêtes, le crayon en l'air : « Qui a fait tout ça ? »\"]], []]",
  "02": "[[[\"fr\", \"Il y a longtemps, tu n'existais pas encore.\"]], []]",
  "03": "[[[\"fr\", \"Personne ne connaissait ton nom.\"]], []]",
- "04": "[[[\"fr\", \"Puis\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"t'a créé.\"]], []]",
+ "04": "[[[\"fr\", \"Puis\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"t'a donné la vie.\"]], []]",
  "05": "[[[\"fr\", \"Dans le Coran,\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"dit qu'Il est le Créateur de toute chose.\"]], []]",
- "06": "[[[\"fr\", \"Le soleil, les arbres, papa, maman : c'est\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"qui les a créés.\"]], []]",
+ "06": "[[[\"fr\", \"Le soleil, les arbres, ta famille : c'est\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"qui les a créés.\"]], []]",
  "07": "[[[\"fr\", \"Et toi aussi !\"]], []]",
- "08": "[[[\"fr\", \"Quand tu es né, tu ne savais rien.\"]], []]",
+ "08": "[[[\"fr\", \"À ta naissance, tu ne savais rien.\"]], []]",
  "09": "[[[\"fr\", \"Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur.\"]], []]",
  "10": "[[[\"fr\", \"Pourquoi ?\"]], []]",
  "11": "[[[\"fr\", \"Le Coran le dit : pour que tu Le remercies.\"]], []]",
  "12": "[[[\"fr\", \"Alors, comment dit-on merci à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"?\"]], []]",
  "13": "[[[\"fr\", \"On dit :\"], [\"enreg\", \"alhamdulillah\", \"Al-hamdou lillah\"], [\"fr\", \"!\"]], []]",
- "14": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"m'a créé :\"], [\"enreg\", \"alhamdulillah\", \"Al-hamdou lillah\"], [\"fr\", \"!\"]], []]",
- "15": "[[[\"fr\", \"Adam veut remercier Allah pour ses yeux. Que peut-il dire ?\"]], []]"
+ "14": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"m'a donné la vie :\"], [\"enreg\", \"alhamdulillah\", \"Al-hamdou lillah\"], [\"fr\", \"!\"]], []]",
+ "15": "[[[\"fr\", \"Tu veux remercier\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"pour tes yeux. Que peux-tu dire ?\"]], []]"
 }

@@ -23,3 +23,7 @@
 
 ## Points à vérifier
 - [ ] **Comité :** au plan 2, la page blanche illustre « tu n'existais pas encore » : image acceptable ?
+
+## Pilote « la famille de l'enfant » (4 décembre 2026)
+
+Les plans avec des personnages (Adam, Nour, papa) sont remplacés par des plans sans personne : la caméra voit ce que l'enfant voit, et la famille se reconnaît à ses objets. Voir `docs/histoire/famille.md` et `tools/videos/v_famille.py`, qui fabrique désormais cette vidéo.

@@ -14,15 +14,15 @@ Shukr : remercier Allah pour ce qu'Il nous a donné.
 
 ## Texte de la leçon
 - **Valeur :** Shukr, remercier Allah pour ce qu'Il nous a donné.
-- **Situation :** Adam dessine sa famille : papa, maman, Nour et lui. Il ajoute le soleil et un arbre. Puis il s'arrête, le crayon en l'air : « Qui a fait tout ça ? »
-- **Histoire :** Il y a longtemps, tu n'existais pas encore. Personne ne connaissait ton nom. Puis Allah t'a créé. Dans le Coran, Allah dit qu'Il est le Créateur de toute chose. Le soleil, les arbres, papa, maman : c'est Allah qui les a créés. Et toi aussi ! Quand tu es né, tu ne savais rien. Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur. Pourquoi ? Le Coran le dit : pour que tu Le remercies. Alors, comment dit-on merci à Allah ? On dit : Al-hamdu lillah ! Allah m'a créé : Al-hamdu lillah !
-- **Question :** « Adam veut remercier Allah pour ses yeux. Que peut-il dire ? »
+- **Situation :** {enfant}, tu dessines ta maison. Tu ajoutes le soleil et un arbre. Puis tu t'arrêtes, le crayon en l'air : « Qui a fait tout ça ? »
+- **Histoire :** Il y a longtemps, tu n'existais pas encore. Personne ne connaissait ton nom. Puis Allah t'a donné la vie. Dans le Coran, Allah dit qu'Il est le Créateur de toute chose. Le soleil, les arbres, ta famille : c'est Allah qui les a créés. Et toi aussi ! À ta naissance, tu ne savais rien. Allah t'a donné des oreilles pour entendre, des yeux pour voir, et un cœur. Pourquoi ? Le Coran le dit : pour que tu Le remercies. Alors, comment dit-on merci à Allah ? On dit : Al-hamdu lillah ! Allah m'a donné la vie : Al-hamdu lillah !
+- **Question :** « {enfant}, tu veux remercier Allah pour tes yeux. Que peux-tu dire ? »
   - Bismillah (faux)
   - **Al-hamdu lillah (bonne réponse)**
-  - Merci maman (faux)
+  - Merci Maman (faux)
 - **Mission :** Ce soir, cite trois choses qu'Allah t'a données et dis « Al-hamdu lillah » pour chacune.
 - **Conseil aux parents :** Au coucher, comptez ensemble sur les doigts trois cadeaux d'Allah (les yeux, la famille, la maison…). Demain matin, demandez-lui de vous en citer un nouveau.
-- **Illustration :** Un dessin d'enfant : une maison, un arbre, le soleil et une famille (aucun personnage).
+- **Illustration :** Un dessin d'enfant : une maison, un arbre et le soleil (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

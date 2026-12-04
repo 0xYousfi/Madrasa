@@ -8,7 +8,7 @@ Le chemin raconte **l'histoire de l'enfant qui grandit, avec sa famille**. Les p
 
 | Qui | Son rôle | Où on l'entend |
 | --- | --- | --- |
-| **Toi**, l'enfant | Le héros. La voix lui dit « tu ». Son prénom s'affiche à l'écran (profil), jamais dit par la voix. | Toutes les situations |
+| **Toi**, l'enfant | Le héros. La voix lui dit « tu ». Son prénom s'affiche à l'écran (profil), jamais dit par la voix enregistrée. Dans les vidéos, la caméra voit ce qu'il voit : on ne le dessine pas. | Toutes les situations |
 | **Maman** | Le quotidien : la maison, les repas, les questions, la tendresse. | Situations, missions |
 | **Papa** | Le quotidien : la mosquée, les sorties, les responsabilités confiées. | Situations, missions |
 | **Papi** | Le conteur. C'est lui qui raconte les histoires des prophètes, le soir et parfois dans les leçons. | Histoires du soir, passages « Papi raconte » |
@@ -25,7 +25,7 @@ Les mots « Maman », « Papa », « Papi » et « Mamie » sont fixes : une seu
 3. **Les parents sont des modèles imparfaits et tendres.** Ils posent des questions, se trompent parfois, demandent pardon, rient. Jamais de parent qui gronde durement ou qui fait peur.
 4. **Papi raconte, mais ne change rien.** Ce qu'il raconte des prophètes et du Prophète ﷺ suit exactement les sources : c'est le « fond ». Seules ses phrases d'accueil sont libres (« Viens t'asseoir près de moi… »). Papi ne prête jamais de pensée ni de parole au Prophète ﷺ sans texte.
 5. **« Tu », sans accord.** L'enfant peut être une fille ou un garçon. On écrit avec des verbes, pas avec des adjectifs accordés : « Tu restes seul » devient « Personne ne joue avec toi » ; « Tu es content » devient « Ton cœur sourit ».
-6. **Le prénom de l'enfant** apparaît à l'écran seulement (« Salam Yanis ! », titre d'une situation). Dans le texte d'une leçon, on écrit `{enfant}` : l'appli le remplace par le prénom du profil, ou par « toi » s'il n'y en a pas.
+6. **Le prénom de l'enfant** apparaît à l'écran seulement. Dans le texte d'une leçon, on écrit `{enfant}`, **toujours en apostrophe suivie d'une virgule** (« {enfant}, tu dessines ta maison. ») : l'appli met le prénom du profil, ou « Toi » s'il n'y en a pas, et la phrase reste juste. La voix des vidéos dit la même phrase sans le prénom. Un test vérifie la virgule (`test/famille_test.dart`).
 7. **La famille grandit avec l'enfant.** Au niveau 1, Maman et Papa font avec lui. Au niveau 3, ils lui confient des choses (un secret, une responsabilité). Au niveau 5, c'est l'enfant qui aide sa famille et les autres.
 8. **Toujours la règle de trois** (voir `agents/scenario.md`) : au plus trois personnes nommées dans une histoire, en comptant la famille.
 
@@ -46,6 +46,20 @@ Les mots « Maman », « Papa », « Papi » et « Mamie » sont fixes : une seu
 - **Pédagogue :** nouveau point éliminatoire : une leçon qui suppose que l'enfant a ses deux parents à la maison, ou un adjectif accordé au masculin ou au féminin pour l'enfant.
 - **Réalisateur :** la famille se montre par ses objets et sa voix. Le décor de la maison est le même d'une vidéo à l'autre (la cuisine, le salon, le fauteuil de Papi), pour que l'enfant s'y retrouve.
 
-## Le pilote
+## Le pilote (4 décembre 2026)
 
-Avant de tout réécrire, trois leçons du niveau 1 passent à la famille, pour tester : voir la fiche de chaque leçon dans `docs/relecture/`.
+Avant de tout réécrire, trois leçons du niveau 1 passent à la famille. Le fond (Coran, hadith) ne change pas ; seuls le cadre, la question et les retours changent.
+
+| Leçon | Avant | Avec la famille |
+| --- | --- | --- |
+| `croire-allah-createur` | Adam dessine papa, maman, Nour et lui | Tu dessines ta maison, le soleil, un arbre. « Le soleil, les arbres, ta famille : c'est Allah qui les a créés. » Phrase à retenir : **Allah m'a donné la vie : Al-hamdu lillah !** (sans accord). |
+| `pratique-invocation-repas` | Adam pioche les frites, Nour rit, papa sourit | Tu pioches les frites, même devant Papa. Papa sourit : « Je connais une histoire… » (on voit sa tasse, pas lui). |
+| `coran-adam` | Nour renverse son jus et se cache | Tu renverses ton jus et tu te caches. **Le soir, Papi s'assoit près de toi et raconte** (son fauteuil, son livre, la lampe). Maman te fait un câlin dans le bon retour. |
+
+Les trois vidéos sont refaites sans aucun personnage dessiné (`tools/videos/v_famille.py`) : la feuille et le crayon, la tasse de Papa, le fauteuil de Papi, le torchon qui efface la tache. Les autres plans sont repris tels quels.
+
+**Points pour le comité et le porteur du projet**
+
+- Le titre de l'étape reste « Allah m'a créé » : à garder (il est court et parlé) ou à changer ?
+- « Allah t'a donné la vie » remplace « Allah t'a créé » pour éviter l'accord ; le sens reste celui des versets cités (Allah est le Créateur, Il donne la vie).
+- Après le test du pilote : étendre la famille aux autres leçons du niveau 1, puis aux histoires du soir racontées par Papi.

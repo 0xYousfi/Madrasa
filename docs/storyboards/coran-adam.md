@@ -27,3 +27,7 @@
 - [ ] **Comité :** le jardin (*al-Janna*) dessiné : un décor simple, sans prétendre montrer le Paradis tel qu'il est.
 - [ ] **Réalisateur (vidéo, 2 décembre) :** au plan 2, sur « le nom de toutes les choses », de petites images apparaissent (soleil, arbre, poisson, oiseau, fleur, montagne) : des exemples de choses, sans prétendre lesquelles Adam a apprises.
 - [ ] **Voix :** « Shaytan » est à enregistrer (`shaytan`).
+
+## Pilote « la famille de l'enfant » (4 décembre 2026)
+
+Les plans avec des personnages (Adam, Nour, papa) sont remplacés par des plans sans personne : la caméra voit ce que l'enfant voit, et la famille se reconnaît à ses objets. Voir `docs/histoire/famille.md` et `tools/videos/v_famille.py`, qui fabrique désormais cette vidéo.
