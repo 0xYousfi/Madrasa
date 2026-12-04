@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Au goûter, maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Adam reconnaît la petite barque !
+- **Situation :** {enfant}, au goûter, Maman pose des dattes sur la table. Sur la boîte, il y a un mot en arabe. Tu reconnais la petite barque !
 - **Histoire :** Voici la lettre ت, qui se lit ta. Elle ressemble à ب : la même petite barque. Mais regarde bien les points ! ب a un point en dessous. ت a deux points au-dessus. On la trouve au début de تَمْر (tamr), la datte. Et au début de تِين (tin), la figue. Une sourate du Coran porte même ce nom : at-Tin ! Deux points dessus : c'est ت !
 - **Question :** « Quel mot commence par la lettre ت ? Regarde bien la première lettre, à droite. »
   - بَيْت (faux)

@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire.",
-      "dit": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire."
+      "ecrit": "Le matin, tu entres dans la cuisine en te frottant les yeux. Papa prépare le petit-déjeuner. Tu t'assois sans rien dire.",
+      "dit": "Le matin, tu entres dans la cuisine en te frottant les yeux. Papa prépare le petit-déjeuner. Tu t'assois sans rien dire."
     },
     {
       "id": "02",
@@ -135,11 +135,11 @@
     },
     {
       "id": "12",
-      "ecrit": "Papa dit à Nour : « As-salamu 'alaykum ! » Que peut-elle répondre ?",
+      "ecrit": "Papa te dit : « As-salamu 'alaykum ! » Que peux-tu répondre ?",
       "dit": [
         [
           "fr",
-          "Papa dit à Nour :"
+          "Papa te dit :"
         ],
         [
           "enreg",
@@ -148,7 +148,7 @@
         ],
         [
           "fr",
-          "Que peut-elle répondre ?"
+          "Que peux-tu répondre ?"
         ]
       ]
     }

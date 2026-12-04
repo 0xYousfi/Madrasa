@@ -14,7 +14,7 @@ Mahabba : aimer et connaître le Prophète ﷺ.
 
 ## Texte de la leçon
 - **Valeur :** Mahabba, aimer et connaître le Prophète ﷺ.
-- **Situation :** Nour regarde des photos d'elle bébé. « Où je suis née, moi ? » Maman lui raconte, puis ajoute : « Et le Prophète ﷺ, tu sais où il est né ? »
+- **Situation :** {enfant}, tu regardes tes photos de bébé avec Maman. Elle te raconte le jour de ta naissance. Puis elle te demande : « Et le Prophète ﷺ, où est-il né ? »
 - **Histoire :** Il y a très longtemps, il y avait une ville entourée de montagnes : La Mecque. Au milieu de la ville se trouvait la Kaaba, la maison d'Allah. Cette année-là, Allah avait protégé la Kaaba d'une armée venue avec des éléphants. On l'appelle l'année de l'éléphant. Un lundi, un bébé est né dans une famille respectée de La Mecque. Sa maman s'appelait Amina. Son grand-père lui a choisi un nom : Muhammad. Ce nom veut dire : celui qu'on loue beaucoup. Plus tard, le Prophète ﷺ jeûnait le lundi. Il a expliqué que c'était le jour où il était né. Un lundi, à La Mecque : Muhammad ﷺ !
 - **Question :** « Quel jour de la semaine est né le Prophète ﷺ ? »
   - Le vendredi (faux)

@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau.",
-      "dit": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau."
+      "ecrit": "Tu rentres du parc, les mains pleines de terre. Sur la table, le goûter t'attend. Ta main part déjà vers un gâteau.",
+      "dit": "Tu rentres du parc, les mains pleines de terre. Sur la table, le goûter t'attend. Ta main part déjà vers un gâteau."
     },
     {
       "id": "02",
@@ -129,8 +129,8 @@
     },
     {
       "id": "12",
-      "ecrit": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?",
-      "dit": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?"
+      "ecrit": "Tes mains sont pleines de terre, et le goûter est prêt. Que fais-tu ?",
+      "dit": "Tes mains sont pleines de terre, et le goûter est prêt. Que fais-tu ?"
     }
   ]
 }

@@ -26,3 +26,7 @@
 ## Points à vérifier
 - [ ] **Comité :** le décor du palais de la reine (plan 4) est neutre ; le Coran ne le décrit pas ici, à part son trône mentionné plus loin dans la sourate.
 - [ ] **Comité :** la lettre au roi (plan 5) montre un sceau : le hadith mentionne le sceau du Prophète ﷺ, mais garder un sceau sans inscription lisible.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> pratique-bismillah render` (voir `docs/histoire/famille.md`).

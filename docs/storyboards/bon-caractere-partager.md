@@ -24,3 +24,7 @@
 - [ ] **Agent Sources :** la nourriture posée sur le tissu (dattes, pain, farine) est un choix de décor : le hadith ne précise pas ce qu'ils avaient.
 - [ ] **Réalisateur (vidéo, 2 décembre) :** le tissu forme quatre tas égaux, chacun avec une datte, un pain et un peu de farine (choix de décor).
 - [ ] **Voix :** « Ash'arites » est à enregistrer (`ash_arites`).
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> bon-caractere-partager render` (voir `docs/histoire/famille.md`).

@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Adam joue à compter en arabe avec papa : wahid, ithnan… Au chiffre trois, papa écrit le mot. Adam voit trois points !
+- **Situation :** {enfant}, tu joues à compter en arabe avec Papa : wahid, ithnan… Au chiffre trois, Papa écrit le mot. Tu vois trois points !
 - **Histoire :** Voici la lettre ث, qui se lit tha. Pour la dire, mets le bout de la langue entre les dents, et souffle. C'est encore la petite barque, avec trois points au-dessus. Et devine quel mot commence par ث ? ثَلَاثَة (thalatha) : trois ! Trois points, pour le mot trois. Maintenant, tu connais toute la famille de la barque. ب : un point dessous. ت : deux points dessus. ث : trois points dessus. ب un point, ت deux, ث trois !
 - **Question :** « Quel mot veut dire « trois » en arabe ? »
   - تَمْر (faux)

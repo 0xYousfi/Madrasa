@@ -24,3 +24,7 @@
 ## Points à vérifier
 - [ ] **Comité :** au plan 6, aucun élément ne doit être compris comme une image d'Allah (pas de lumière au centre, pas de rayon) : seulement le ciel et la terre.
 - [ ] **Comité :** la caméra « à la place d'Ibrahim » (vue subjective) : acceptable ?
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> croire-allah-unique render` (voir `docs/histoire/famille.md`).

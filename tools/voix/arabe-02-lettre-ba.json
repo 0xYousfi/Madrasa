@@ -4,11 +4,11 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Avant de manger, Nour dit « Bismillah ». Adam se demande : comment ce mot s'écrit-il en arabe ?",
+      "ecrit": "Avant de manger, tu dis « Bismillah ». Tu te demandes : comment ce mot s'écrit-il en arabe ?",
       "dit": [
         [
           "fr",
-          "Avant de manger, Nour dit"
+          "Avant de manger, tu dis"
         ],
         [
           "enreg",
@@ -17,7 +17,7 @@
         ],
         [
           "fr",
-          ". Adam se demande : comment ce mot s'écrit-il en arabe ?"
+          ". Tu te demandes : comment ce mot s'écrit-il en arabe ?"
         ]
       ]
     },

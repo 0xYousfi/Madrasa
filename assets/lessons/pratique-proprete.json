@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau.",
+    "text": "{enfant}, tu rentres du parc, les mains pleines de terre. Sur la table, le goûter t'attend. Ta main part déjà vers un gâteau.",
     "illustration": "mains_terre",
     "illustration_alt": "Des petites mains pleines de terre, à côté d'une assiette de gâteaux"
   },
@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ?",
+    "prompt": "Tes mains sont pleines de terre, et le goûter est prêt. Que fais-tu ?",
     "choices": [
       {
-        "text": "Il s'essuie les mains sur son pantalon",
+        "text": "Je m'essuie les mains sur mon pantalon",
         "correct": false,
         "feedback": "Le pantalon devient sale, et les mains ne sont pas vraiment propres. Que faut-il pour bien les laver ?"
       },
       {
-        "text": "Il se lave les mains avec de l'eau et du savon",
+        "text": "Je me lave les mains avec de l'eau et du savon",
         "correct": true,
-        "feedback": "Bravo ! Des mains propres : c'est ce qu'Allah aime. Bon goûter, Adam !"
+        "feedback": "Bravo ! Des mains propres : c'est ce qu'Allah aime. Bon goûter !"
       },
       {
-        "text": "Il mange vite, avant que maman le voie",
+        "text": "Je mange vite, avant que Maman me voie",
         "correct": false,
-        "feedback": "Même si maman ne voit pas, la terre reste sur les mains. Que pourrait faire Adam ?"
+        "feedback": "Même si Maman ne voit pas, la terre reste sur les mains. Que pourrais-tu faire ?"
       }
     ]
   },

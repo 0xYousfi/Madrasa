@@ -4,11 +4,11 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Adam joue à compter en arabe avec papa : wahid, ithnan… Au chiffre trois, papa écrit le mot. Adam voit trois points !",
+      "ecrit": "Tu joues à compter en arabe avec Papa : wahid, ithnan… Au chiffre trois, Papa écrit le mot. Tu vois trois points !",
       "dit": [
         [
           "fr",
-          "Adam joue à compter en arabe avec papa :"
+          "Tu joues à compter en arabe avec Papa :"
         ],
         [
           "enreg",
@@ -17,7 +17,7 @@
         ],
         [
           "fr",
-          "Au chiffre trois, papa écrit le mot. Adam voit trois points !"
+          "Au chiffre trois, Papa écrit le mot. Tu vois trois points !"
         ]
       ]
     },

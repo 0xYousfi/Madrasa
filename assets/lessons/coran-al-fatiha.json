@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Adam regarde papa prier. Debout, papa murmure des mots. Après la prière, Adam demande : « Qu'est-ce que tu disais, papa ? »",
+    "text": "{enfant}, tu regardes Papa prier. Debout, il murmure des mots. Après la prière, tu lui demandes : « Qu'est-ce que tu disais, Papa ? »",
     "illustration": "tapis_priere",
     "illustration_alt": "Un tapis de prière dans un salon calme, la lumière du soir par la fenêtre"
   },
@@ -55,6 +55,6 @@
       }
     ]
   },
-  "mission": "Ce soir, récite al-Fatiha avec papa ou maman avant de dormir, verset par verset.",
+  "mission": "Ce soir, récite al-Fatiha avec Papa ou Maman avant de dormir, verset par verset.",
   "parent_tip": "Récitez un verset, l'enfant le répète. Rappelez-lui que, dans la prière, Allah répond à chaque verset. Un verset de plus chaque soir suffit."
 }

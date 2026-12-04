@@ -23,3 +23,7 @@
 - [ ] **Voix :** lecture de ت, تَمْر et تِين par une voix arabophone.
 - [ ] **Réalisateur (2 décembre) :** ajout de deux plans de cours *(cadre)* entre les plans 3 et 4 : « Traçons-la : la barque… puis un, deux points, au-dessus. » (le crayon trace) et « Répète après moi : ta ! » (silence de 2,5 s pour que l'enfant répète). À relire par l'agent Sources.
 - [ ] **Voix :** pas de récitation d'at-Tin (95:1) dans la vidéo : la sourate 95 n'est pas encore dans `assets/audio/quran/`.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> arabe-lettre-ta render` (voir `docs/histoire/famille.md`).

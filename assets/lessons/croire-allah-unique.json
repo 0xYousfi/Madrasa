@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le soir, Adam est sur le balcon avec papa. Une étoile brille très fort. « Elle est belle, hein ? » dit papa.",
+    "text": "{enfant}, le soir, tu es sur le balcon avec Papa. Une étoile brille très fort. « Elle est belle, hein ? » dit Papa.",
     "illustration": "balcon_etoile",
     "illustration_alt": "Un balcon le soir, et une étoile brillante dans le ciel"
   },

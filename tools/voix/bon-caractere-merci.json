@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir.",
-      "dit": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir."
+      "ecrit": "Mamie arrive avec un gâteau au chocolat. Elle l'a fait pour toi ! Tu prends une grosse part et tu cours jouer. Mamie te regarde partir.",
+      "dit": "Mamie arrive avec un gâteau au chocolat. Elle l'a fait pour toi ! Tu prends une grosse part et tu cours jouer. Mamie te regarde partir."
     },
     {
       "id": "02",
@@ -171,8 +171,8 @@
     },
     {
       "id": "11",
-      "ecrit": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?",
-      "dit": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?"
+      "ecrit": "Mamie a fait un gâteau pour toi. Que peux-tu dire ?",
+      "dit": "Mamie a fait un gâteau pour toi. Que peux-tu dire ?"
     }
   ]
 }

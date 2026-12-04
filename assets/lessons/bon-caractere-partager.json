@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures.",
+    "text": "{enfant}, à la récré, tu ouvres ton paquet de quatre biscuits au chocolat. À côté de toi, un copain n'a pas de goûter aujourd'hui. Il regarde ses chaussures.",
     "illustration": "biscuits_recre",
     "illustration_alt": "Un paquet ouvert de quatre biscuits au chocolat sur un banc de cour d'école"
   },
@@ -30,12 +30,12 @@
     }
   ],
   "question": {
-    "prompt": "Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ?",
+    "prompt": "Tu as quatre biscuits, et ton copain n'a rien. Que peux-tu faire ?",
     "choices": [
       {
-        "text": "Les manger tous : ce sont les siens",
+        "text": "Les manger tous : ce sont les miens",
         "correct": false,
-        "feedback": "C'est vrai, ils sont à lui. Mais que feraient les Ash'arites à sa place ?"
+        "feedback": "C'est vrai, ils sont à toi. Mais que feraient les Ash'arites à ta place ?"
       },
       {
         "text": "En donner un, le plus petit",
@@ -43,9 +43,9 @@
         "feedback": "C'est déjà gentil ! Mais les Ash'arites partageaient comment ? À parts…"
       },
       {
-        "text": "En donner deux à Sami",
+        "text": "En donner deux à mon copain",
         "correct": true,
-        "feedback": "Bravo ! À parts égales, comme les Ash'arites. Sami sourit enfin."
+        "feedback": "Bravo ! À parts égales, comme les Ash'arites. Ton copain sourit enfin."
       }
     ]
   },

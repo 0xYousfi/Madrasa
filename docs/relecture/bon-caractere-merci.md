@@ -14,10 +14,10 @@ Shukr : remercier les gens et remercier Allah.
 
 ## Texte de la leçon
 - **Valeur :** Shukr, remercier les gens et remercier Allah.
-- **Situation :** Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir.
+- **Situation :** {enfant}, Mamie arrive avec un gâteau au chocolat. Elle l'a fait pour toi ! Tu prends une grosse part et tu cours jouer. Mamie te regarde partir.
 - **Histoire :** Le Prophète ﷺ a dit : qui ne remercie pas les gens ne remercie pas Allah. Dire merci aux gens, c'est donc aussi une façon de remercier Allah ! Et le Prophète ﷺ nous a appris un merci très spécial : Jazak Allahu khayran. Cela veut dire : qu'Allah te récompense par le bien. Avec ce merci, on demande à Allah de récompenser la personne. C'est un merci qui va jusqu'au ciel ! Et quand on remercie Allah, Il promet dans le Coran de nous donner encore plus. Merci aux gens, merci à Allah.
-- **Question :** « Mamie a fait un gâteau pour Nour. Que peut dire Nour ? »
-  - Rien, elle a déjà dit merci hier (faux)
+- **Question :** « Mamie a fait un gâteau pour toi. Que peux-tu dire ? »
+  - Rien, j'ai déjà dit merci hier (faux)
   - **« Jazak Allahu khayran, Mamie ! » (bonne réponse)**
   - « Il est plus petit que la dernière fois » (faux)
 - **Mission :** Aujourd'hui, dis « Jazak Allahu khayran » à trois personnes qui t'aident.

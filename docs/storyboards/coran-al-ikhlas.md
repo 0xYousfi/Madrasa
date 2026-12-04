@@ -25,3 +25,7 @@
 ## Points à vérifier
 - [ ] **Agent Sources :** le campement à l'aube et la piste vers Médine sont des décors neutres ; le hadith ne décrit ni le lieu ni l'heure.
 - [ ] **Audio :** récitation d'al-Ikhlas par un vrai récitant.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> coran-al-ikhlas render` (voir `docs/histoire/famille.md`).

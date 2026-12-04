@@ -7,7 +7,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Adam regarde son grand-père lire le Coran. Il voit plein de lettres. Il se demande : par laquelle commence-t-on ?
+- **Situation :** {enfant}, tu regardes Papi lire le Coran. Tu vois plein de lettres. Tu te demandes : par laquelle commence-t-on ?
 - **Histoire :** La première lettre de l'alphabet arabe est ا, l'alif. C'est un simple trait, tout droit, comme un bâton. En arabe, on lit de droite à gauche : la première lettre est à droite. L'alif est la première lettre du nom Allah (الله). On la trouve aussi au début de أَسَد (assad), le lion.
 - **Question :** « Quel mot commence par la lettre ا ? Regarde bien la première lettre, à droite. »
   - بَاب (faux)

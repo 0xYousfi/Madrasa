@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Mamie arrive avec un gâteau au chocolat qu'elle a fait pour Nour. Nour prend une grosse part et court jouer. Mamie la regarde partir.",
+    "text": "{enfant}, Mamie arrive avec un gâteau au chocolat. Elle l'a fait pour toi ! Tu prends une grosse part et tu cours jouer. Mamie te regarde partir.",
     "illustration": "gateau_mamie",
     "illustration_alt": "Un gâteau au chocolat sur une table, une part déjà coupée"
   },
@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Mamie a fait un gâteau pour Nour. Que peut dire Nour ?",
+    "prompt": "Mamie a fait un gâteau pour toi. Que peux-tu dire ?",
     "choices": [
       {
-        "text": "Rien, elle a déjà dit merci hier",
+        "text": "Rien, j'ai déjà dit merci hier",
         "correct": false,
         "feedback": "Hier, c'était pour autre chose. Aujourd'hui, Mamie a fait un nouveau gâteau. Que dire ?"
       },
       {
         "text": "« Jazak Allahu khayran, Mamie ! »",
         "correct": true,
-        "feedback": "Bravo ! Nour remercie Mamie et demande à Allah de la récompenser. Mamie est toute contente."
+        "feedback": "Bravo ! Tu remercies Mamie et tu demandes à Allah de la récompenser. Mamie est toute contente."
       },
       {
         "text": "« Il est plus petit que la dernière fois »",
         "correct": false,
-        "feedback": "Ce n'est pas gentil pour Mamie, qui l'a fait avec amour. Que pourrait dire Nour ?"
+        "feedback": "Ce n'est pas gentil pour Mamie, qui l'a fait avec amour. Que pourrais-tu dire ?"
       }
     ]
   },

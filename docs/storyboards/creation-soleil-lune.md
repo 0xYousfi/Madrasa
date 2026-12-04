@@ -23,3 +23,7 @@
 ## Points à vérifier
 - [ ] **Agent Sources :** la branche de palmier (plan 4) illustre la comparaison du verset 36:39 ; elle est dessinée comme un objet, sans arbre complet.
 - [ ] **Réalisateur (vidéo, 2 décembre) :** au plan 5, deux lignes (ellipses) montrent que le soleil et la lune ont chacun leur chemin ; c'est un schéma, pas une carte du ciel. Un petit poisson illustre « comme un poisson dans l'eau ». Au plan 4, une rangée de petites lunes montre les étapes nuit après nuit.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> creation-soleil-lune render` (voir `docs/histoire/famille.md`).

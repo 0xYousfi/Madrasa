@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Nour reçoit une lettre de sa mamie. Sur l'enveloppe, il y a des mots en arabe. Nour les montre à papa : « Qu'est-ce que c'est ? »",
-      "dit": "Nour reçoit une lettre de sa mamie. Sur l'enveloppe, il y a des mots en arabe. Nour les montre à papa : Qu'est-ce que c'est ?"
+      "ecrit": "Une lettre de Mamie arrive pour toi. Sur l'enveloppe, il y a des mots en arabe. Tu les montres à Papa : « Qu'est-ce que c'est ? »",
+      "dit": "Une lettre de Mamie arrive pour toi. Sur l'enveloppe, il y a des mots en arabe. Tu les montres à Papa : Qu'est-ce que c'est ?"
     },
     {
       "id": "02",
@@ -191,8 +191,8 @@
     },
     {
       "id": "14",
-      "ecrit": "Nour va manger son goûter. Que dit-elle d'abord ?",
-      "dit": "Nour va manger son goûter. Que dit-elle d'abord ?"
+      "ecrit": "Tu vas manger ton goûter. Que dis-tu d'abord ?",
+      "dit": "Tu vas manger ton goûter. Que dis-tu d'abord ?"
     }
   ]
 }

@@ -14,7 +14,7 @@ Baraka : le bien qu'Allah met dans une chose.
 
 ## Texte de la leçon
 - **Valeur :** Baraka, le bien qu'Allah met dans une chose.
-- **Situation :** À l'anniversaire, tout le monde veut jouer avec Léo : il a apporté sa console. Ayoub, lui, reste seul. Inès hésite.
+- **Situation :** {enfant}, à un anniversaire, tous veulent jouer avec un garçon et sa console. Un autre enfant, lui, reste tout seul. Tu hésites.
 - **Histoire :** Autrefois, à La Mecque, on confiait les bébés à des nourrices du désert. Une année de sécheresse, des femmes de la tribu des Banu Sa'd arrivent. Parmi elles, Halima. Les nourrices espèrent des cadeaux du père de chaque bébé. Mais le petit Muhammad ﷺ est orphelin : son père est mort. Alors, aucune ne le prend. Halima, elle, n'a trouvé aucun autre bébé. Que va-t-elle faire ? Elle dit à son mari qu'elle va prendre cet orphelin. Et tout change ! Sa vieille chamelle, qui n'avait plus de lait, se remplit de lait. Son ânesse, si lente à l'aller, dépasse toutes les autres au retour. Halima a choisi l'orphelin : la baraka est venue.
 - **Question :** « Personne ne prend le petit orphelin. Que fait Halima ? »
   - Elle repart chez elle sans bébé (faux)

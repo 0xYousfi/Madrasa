@@ -7,7 +7,7 @@ Reconnaître la lettre ب : son nom, son son, sa forme (une barque avec un point
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Avant de manger, Nour dit « Bismillah ». Adam se demande : comment ce mot s'écrit-il en arabe ?
+- **Situation :** {enfant}, avant de manger, tu dis « Bismillah ». Tu te demandes : comment ce mot s'écrit-il en arabe ?
 - **Histoire :** Voici la lettre ب, qui se lit ba. Elle ressemble à une petite barque, avec un point en dessous. En arabe, on lit de droite à gauche : la première lettre est à droite. ب est la toute première lettre de Bismillah (بِسْمِ اللَّهِ), « au nom d'Allah ». On la trouve aussi dans بَاب (bab), la porte, et dans بَيْت (bayt), la maison.
 - **Question :** « Quel mot commence par la lettre ب ? Regarde bien la première lettre, à droite. »
   - مَاء (faux)

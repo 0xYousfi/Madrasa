@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures.",
-      "dit": "À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures."
+      "ecrit": "À la récré, tu ouvres ton paquet de quatre biscuits au chocolat. À côté de toi, un copain n'a pas de goûter aujourd'hui. Il regarde ses chaussures.",
+      "dit": "À la récré, tu ouvres ton paquet de quatre biscuits au chocolat. À côté de toi, un copain n'a pas de goûter aujourd'hui. Il regarde ses chaussures."
     },
     {
       "id": "02",
@@ -96,8 +96,8 @@
     },
     {
       "id": "11",
-      "ecrit": "Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ?",
-      "dit": "Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ?"
+      "ecrit": "Tu as quatre biscuits, et ton copain n'a rien. Que peux-tu faire ?",
+      "dit": "Tu as quatre biscuits, et ton copain n'a rien. Que peux-tu faire ?"
     }
   ]
 }

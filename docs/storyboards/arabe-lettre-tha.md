@@ -26,3 +26,7 @@
 - [ ] **Voix :** son de ث et lecture de ثَلَاثَة par une voix arabophone.
 - [ ] **Réalisateur (2 décembre) :** ajout de deux plans de cours *(cadre)* : « Répète après moi : tha ! » après le schéma de la langue (silence de 2,5 s), et « Traçons-la : la barque… puis un, deux, trois points. » après le plan 3. À relire par l'agent Sources.
 - [ ] **Voix :** sans enregistrement, la voix française dit « ta » au lieu de ث. L'enregistrement `lettre_tha` est indispensable avant de montrer la vidéo aux enfants.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> arabe-lettre-tha render` (voir `docs/histoire/famille.md`).

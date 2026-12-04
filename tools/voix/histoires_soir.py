@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Voix (provisoire, Piper fr_FR-siwis-medium) des histoires du soir : assets/audio/soir/<id>.mp3.
 
-Usage : python3 tools/voix/histoires_soir.py voix.onnx   (il faut `piper` et `ffmpeg`)
+Usage : python3 tools/voix/histoires_soir.py voix.onnx [id…]   (il faut `piper` et `ffmpeg`)
 Plus lente que la voix des leçons (c'est l'heure de dormir), avec un silence entre les paragraphes.
 Les mots arabes ne sont pas encore enregistrés par une vraie voix : la voix française les dit.
 """
@@ -22,10 +22,12 @@ def dit(texte: str) -> str:
     return " ".join(t.split())
 
 
-def main(modele: str) -> int:
+def main(modele: str, seulement=()) -> int:
     data = json.loads((ROOT / "assets" / "histoires_soir.json").read_text(encoding="utf-8"))
     OUT.mkdir(parents=True, exist_ok=True)
     for h in data["histoires"]:
+        if seulement and h["id"] not in seulement:
+            continue
         with tempfile.TemporaryDirectory() as tmp:
             morceaux = []
             for i, p in enumerate([h["titre"]] + h["paragraphes"]):
@@ -53,4 +55,5 @@ def main(modele: str) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    # python3 tools/voix/histoires_soir.py voix.onnx [id…] : seulement ces histoires
+    sys.exit(main(sys.argv[1], set(sys.argv[2:])))

@@ -16,6 +16,7 @@ Chaque vidéo est **dessinée par du code**, en style BD animée vectorielle, d'
 - `v_jeune_arbre_1.py` : niveau 3, série 1 (Les livres révélés, L'adhan, Al-Kawthar, Garder ce qu'on nous confie, Le mariage avec Khadija). `python3 v_jeune_arbre_1.py <id de la leçon> frames|render`.
 - `v_graine_fin.py` : Adam, l'invocation du repas, Partager, Le soleil et la lune. `python3 v_graine_fin.py <id de la leçon> render`.
 - `v_famille.py` : le pilote « la famille de l'enfant » (docs/histoire/famille.md). Il refait `croire-allah-createur`, `coran-adam` et `pratique-invocation-repas` sans personnage dessiné, en reprenant les autres plans. `python3 v_famille.py <id> frames|render`.
+- `v_famille_auto.py` : refait une vidéo existante « en famille » : mêmes plans, plus aucun personnage dessiné, nouvelles questions. `python3 v_famille_auto.py <script> <id> frames|render` (par exemple `v_lettres arabe-lettre-ta`).
 
 **Règle absolue :** aucun visage, aucune silhouette, aucune main d'un prophète, d'un compagnon ou d'une personne pieuse. On montre les lieux et les objets. Seuls les enfants d'aujourd'hui (Adam, Sami, Nour…) sont dessinés.
 

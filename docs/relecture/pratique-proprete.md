@@ -14,12 +14,12 @@ Tahara : être propre, parce qu'Allah aime ceux qui se purifient.
 
 ## Texte de la leçon
 - **Valeur :** Tahara, être propre, parce qu'Allah aime ceux qui se purifient.
-- **Situation :** Adam rentre du parc, les mains pleines de terre. Sur la table, le goûter l'attend. Il tend déjà la main vers un gâteau.
+- **Situation :** {enfant}, tu rentres du parc, les mains pleines de terre. Sur la table, le goûter t'attend. Ta main part déjà vers un gâteau.
 - **Histoire :** Sais-tu ce qu'Allah aime ? Dans le Coran, Allah dit qu'Il aime ceux qui se purifient. Être propre, c'est donc quelque chose qu'Allah aime ! Le Prophète ﷺ a même dit que la purification est la moitié de la foi. Il utilisait souvent le siwak, un petit bâton pour se nettoyer les dents. Il a dit qu'il l'aurait demandé à chaque prière. Mais il ne voulait pas que ce soit trop difficile pour nous. Au réveil, il demandait de se laver les mains avant de les plonger dans l'eau. Des mains propres, des dents propres : c'est la Sunna ! Je suis propre, et Allah aime ça.
-- **Question :** « Adam a les mains pleines de terre, et le goûter est prêt. Que fait-il ? »
-  - Il s'essuie les mains sur son pantalon (faux)
-  - **Il se lave les mains avec de l'eau et du savon (bonne réponse)**
-  - Il mange vite, avant que maman le voie (faux)
+- **Question :** « Tes mains sont pleines de terre, et le goûter est prêt. Que fais-tu ? »
+  - Je m'essuie les mains sur mon pantalon (faux)
+  - **Je me lave les mains avec de l'eau et du savon (bonne réponse)**
+  - Je mange vite, avant que Maman me voie (faux)
 - **Mission :** Aujourd'hui, lave-toi les mains avant chaque repas, sans qu'on te le rappelle.
 - **Conseil aux parents :** Ce soir, brossez-vous les dents ensemble devant le miroir et rappelez que le Prophète ﷺ utilisait souvent le siwak. Si vous en avez un, montrez-le-lui.
 - **Illustration :** Des petites mains pleines de terre, à côté d'une assiette de gâteaux (aucun personnage).

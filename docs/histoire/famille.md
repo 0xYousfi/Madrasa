@@ -8,7 +8,7 @@ Le chemin raconte **l'histoire de l'enfant qui grandit, avec sa famille**. Les p
 
 | Qui | Son rôle | Où on l'entend |
 | --- | --- | --- |
-| **Toi**, l'enfant | Le héros. La voix lui dit « tu ». Son prénom s'affiche à l'écran (profil), jamais dit par la voix enregistrée. Dans les vidéos, la caméra voit ce qu'il voit : on ne le dessine pas. | Toutes les situations |
+| **Toi**, l'enfant | Le héros. La voix lui dit « tu ». Son prénom s'affiche à l'écran (profil), jamais dit par la voix enregistrée. Dans les vidéos, la caméra voit ce qu'il voit : on ne le dessine pas (tout au plus ses mains, vues de ses yeux, quand le geste compte : se laver les mains, tracer une lettre). | Toutes les situations |
 | **Maman** | Le quotidien : la maison, les repas, les questions, la tendresse. | Situations, missions |
 | **Papa** | Le quotidien : la mosquée, les sorties, les responsabilités confiées. | Situations, missions |
 | **Papi** | Le conteur. C'est lui qui raconte les histoires des prophètes, le soir et parfois dans les leçons. | Histoires du soir, passages « Papi raconte » |
@@ -63,3 +63,11 @@ Les trois vidéos sont refaites sans aucun personnage dessiné (`tools/videos/v_
 - Le titre de l'étape devient « Allah, mon Créateur » (décidé le 4 décembre 2026) : l'enfant parle, sans accord.
 - « Allah t'a donné la vie » remplace « Allah t'a créé » pour éviter l'accord ; le sens reste celui des versets cités (Allah est le Créateur, Il donne la vie).
 - Après le test du pilote : étendre la famille aux autres leçons du niveau 1, puis aux histoires du soir racontées par Papi.
+
+## Le niveau 1 en famille (4 décembre 2026)
+
+Les 18 leçons de La graine sont passées à la famille : l'enfant est le héros (« tu »), avec Papa (le plus souvent), Maman, Papi qui lit le Coran et Mamie (la lettre, le gâteau). Les autres enfants n'ont plus de prénom (« un copain », « un autre enfant »). Le fond des leçons n'a pas changé.
+
+- **Vidéos :** les 15 autres vidéos sont refaites avec `tools/videos/v_famille_auto.py` : mêmes plans, sans personnage dessiné, nouvelles voix et nouvelles questions.
+- **Papi raconte :** quatre histoires du soir pour les épisodes du niveau 1 (au tout début, Adam, le bébé né un lundi, chez Halima), vérifiées dans `docs/verification/histoires-du-soir.md`.
+- **Test :** `test/famille_test.dart` vérifie qu'aucune leçon du niveau 1 n'a plus d'enfant inventé.

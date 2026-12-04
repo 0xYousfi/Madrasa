@@ -14,12 +14,12 @@ Salam : répandre la paix autour de soi.
 
 ## Texte de la leçon
 - **Valeur :** Salam, répandre la paix autour de soi.
-- **Situation :** Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire.
+- **Situation :** {enfant}, le matin, tu entres dans la cuisine en te frottant les yeux. Papa prépare le petit-déjeuner. Tu t'assois sans rien dire.
 - **Histoire :** Sais-tu qui a dit le tout premier salam ? C'est Adam, le premier homme. Allah lui a dit d'aller saluer un groupe d'anges. Adam a dit : As-salamu 'alaykum, que la paix soit sur vous. Les anges ont répondu : As-salamu 'alayka wa rahmatullah. Ils ont ajouté un cadeau : la miséricorde d'Allah ! Depuis, c'est le salut d'Adam et de tous ses enfants. Dans le Coran, Allah nous demande de répondre aussi bien, ou encore mieux. Et le Prophète ﷺ a dit que le salam fait grandir l'amour entre nous. Je dis salam, je réponds encore mieux.
-- **Question :** « Papa dit à Nour : « As-salamu 'alaykum ! » Que peut-elle répondre ? »
-  - Bonjour papa (faux)
+- **Question :** « Papa te dit : « As-salamu 'alaykum ! » Que peux-tu répondre ? »
+  - Bonjour Papa (faux)
   - **Wa 'alaykum s-salam wa rahmatullah (bonne réponse)**
-  - Rien, elle a encore sommeil (faux)
+  - Rien, j'ai encore sommeil (faux)
 - **Mission :** Aujourd'hui, dis « As-salamu 'alaykum » à chaque personne de ta famille que tu retrouves.
 - **Conseil aux parents :** Faites un jeu : le premier qui dit salam en entrant dans une pièce gagne un sourire. Répondez toujours avec « wa rahmatullah » pour montrer l'exemple.
 - **Illustration :** Une cuisine le matin : une table avec des bols, une fenêtre ensoleillée (aucun personnage).

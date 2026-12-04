@@ -4,16 +4,16 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Nour regarde des photos d'elle bébé. « Où je suis née, moi ? »",
-      "dit": "Nour regarde des photos d'elle bébé. Où je suis née, moi ?"
+      "ecrit": "Tu regardes tes photos de bébé avec Maman. Elle te raconte le jour de ta naissance.",
+      "dit": "Tu regardes tes photos de bébé avec Maman. Elle te raconte le jour de ta naissance."
     },
     {
       "id": "02",
-      "ecrit": "Maman lui raconte, puis ajoute : « Et le Prophète ﷺ, tu sais où il est né ? »",
+      "ecrit": "Puis elle te demande : « Et le Prophète ﷺ, où est-il né ? »",
       "dit": [
         [
           "fr",
-          "Maman lui raconte, puis ajoute : Et le Prophète,"
+          "Puis elle te demande : Et le Prophète,"
         ],
         [
           "enreg",
@@ -22,7 +22,7 @@
         ],
         [
           "fr",
-          ", tu sais où il est né ?"
+          ", où est-il né ?"
         ]
       ]
     },

@@ -25,7 +25,12 @@ void main() {
 
   // Les leçons déjà passées à la famille (docs/histoire/famille.md) : la liste grandit
   // série après série, jusqu'à ce que toutes les leçons y soient.
-  const enFamille = {'croire-allah-createur', 'pratique-invocation-repas', 'coran-adam'};
+  const enFamille = {
+    'croire-allah-createur', 'pratique-invocation-repas', 'coran-adam', 'pratique-bismillah',
+    'arabe-01-lettre-alif', 'bon-caractere-salam', 'coran-al-fatiha', 'sira-naissance', 'arabe-02-lettre-ba',
+    'pratique-proprete', 'bon-caractere-merci', 'croire-allah-unique', 'coran-al-ikhlas',
+    'bon-caractere-partager', 'arabe-lettre-ta', 'creation-soleil-lune', 'sira-chez-halima', 'arabe-lettre-tha',
+  };
   const inventes = ['Adam', 'Nour', 'Sami', 'Lina', 'Inès', 'Yanis', 'Rayan', 'Ayoub', 'Yasmine', 'Elias', 'Ilyes', 'Léo'];
 
   test('les leçons en famille n\'ont plus d\'enfant inventé', () {
@@ -36,10 +41,12 @@ void main() {
         jsonEncode(d['question']),
         d['mission'],
       ].join(' ');
+      final situation = (d['situation'] as Map<String, dynamic>)['text'] as String;
       for (final n in inventes) {
-        // « Adam », le prophète, peut être nommé dans la question de sa leçon.
-        if (n == 'Adam' && id == 'coran-adam') continue;
-        expect(RegExp('\\b$n\\b').hasMatch(cadre), isFalse, reason: '$id : $n');
+        // « Adam », le prophète, peut être nommé dans la question et les retours : on ne
+        // cherche l'enfant inventé « Adam » que dans la situation.
+        final texte = n == 'Adam' ? situation : cadre;
+        expect(RegExp('\\b$n\\b').hasMatch(texte), isFalse, reason: '$id : $n');
       }
     }
   });

@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le matin, Nour entre dans la cuisine en se frottant les yeux. Papa prépare le petit-déjeuner. Elle s'assoit sans rien dire.",
+    "text": "{enfant}, le matin, tu entres dans la cuisine en te frottant les yeux. Papa prépare le petit-déjeuner. Tu t'assois sans rien dire.",
     "illustration": "cuisine_matin",
     "illustration_alt": "Une cuisine le matin : une table avec des bols, une fenêtre ensoleillée"
   },
@@ -35,12 +35,12 @@
     }
   ],
   "question": {
-    "prompt": "Papa dit à Nour : « As-salamu 'alaykum ! » Que peut-elle répondre ?",
+    "prompt": "Papa te dit : « As-salamu 'alaykum ! » Que peux-tu répondre ?",
     "choices": [
       {
-        "text": "Bonjour papa",
+        "text": "Bonjour Papa",
         "correct": false,
-        "feedback": "C'est gentil ! Mais papa a dit salam. Comment répondre aussi bien, ou mieux ?"
+        "feedback": "C'est gentil ! Mais Papa a dit salam. Comment répondre aussi bien, ou mieux ?"
       },
       {
         "text": "Wa 'alaykum s-salam wa rahmatullah",
@@ -48,9 +48,9 @@
         "feedback": "Bravo ! Comme les anges avec Adam, tu réponds encore mieux. Papa sourit."
       },
       {
-        "text": "Rien, elle a encore sommeil",
+        "text": "Rien, j'ai encore sommeil",
         "correct": false,
-        "feedback": "On a tous sommeil le matin ! Mais un petit salam réveille le cœur. Que peut-elle dire ?"
+        "feedback": "On a tous sommeil le matin ! Mais un petit salam réveille le cœur. Que peux-tu dire ?"
       }
     ]
   },

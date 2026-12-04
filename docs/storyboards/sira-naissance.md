@@ -25,3 +25,7 @@
 ## Points à vérifier
 - [ ] **Agent Sources :** l'armée de l'éléphant n'est pas montrée (plan 4) : seulement des collines paisibles.
 - [ ] **Comité :** l'aube au plan 5 est un décor neutre ; la Sira ne précise pas l'heure de la naissance de façon certaine.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> sira-naissance render` (voir `docs/histoire/famille.md`).

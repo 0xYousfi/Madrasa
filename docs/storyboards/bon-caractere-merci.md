@@ -22,3 +22,7 @@
 
 ## Points à vérifier
 - [ ] **Comité :** l'image du merci « qui va jusqu'au ciel » (plan 4) : la caméra qui monte ne doit pas suggérer un lieu où se trouverait Allah ; c'est le merci qui « monte », pas une représentation.
+
+## En famille (4 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Les personnages ne sont plus dessinés : mêmes plans, mêmes décors, la caméra voit ce que l'enfant voit. Vidéo refaite avec `python3 tools/videos/v_famille_auto.py <script> bon-caractere-merci render` (voir `docs/histoire/famille.md`).

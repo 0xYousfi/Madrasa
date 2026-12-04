@@ -14,12 +14,12 @@ Ithar : aimer pour les autres ce qu'on aime pour soi.
 
 ## Texte de la leçon
 - **Valeur :** Ithar, aimer pour les autres ce qu'on aime pour soi.
-- **Situation :** À la récré, Adam ouvre son paquet de quatre biscuits au chocolat. À côté de lui, Sami n'a pas de goûter aujourd'hui. Il regarde ses chaussures.
+- **Situation :** {enfant}, à la récré, tu ouvres ton paquet de quatre biscuits au chocolat. À côté de toi, un copain n'a pas de goûter aujourd'hui. Il regarde ses chaussures.
 - **Histoire :** Le Prophète ﷺ a dit une parole très forte. Pour vraiment croire, il faut aimer pour son frère ce qu'on aime pour soi. Il connaissait une tribu qui vivait cette parole : les Ash'arites. Quand ils manquaient de nourriture, ils faisaient quelque chose de beau. Chacun apportait ce qu'il avait sur un seul tissu. Puis ils partageaient tout, à parts égales. Que va dire le Prophète ﷺ ? Il a dit : ils sont de moi, et je suis d'eux. Ce que j'aime, je le partage.
-- **Question :** « Adam a quatre biscuits, et Sami n'a rien. Que peut faire Adam ? »
-  - Les manger tous : ce sont les siens (faux)
+- **Question :** « Tu as quatre biscuits, et ton copain n'a rien. Que peux-tu faire ? »
+  - Les manger tous : ce sont les miens (faux)
   - En donner un, le plus petit (faux)
-  - **En donner deux à Sami (bonne réponse)**
+  - **En donner deux à mon copain (bonne réponse)**
 - **Mission :** Aujourd'hui, partage quelque chose que tu aimes avec quelqu'un, à parts égales.
 - **Conseil aux parents :** Au goûter, laissez-le faire les parts pour toute la famille. Félicitez-le s'il garde pour lui la même part que les autres.
 - **Illustration :** Un paquet ouvert de quatre biscuits au chocolat sur un banc de cour d'école (aucun personnage).
