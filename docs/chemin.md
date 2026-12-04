@@ -10,7 +10,7 @@ La carte complète (titres, objectifs, valeurs, missions et sources de chaque é
 
 | Niveau | Ce que l'enfant apprend | Étapes |
 | --- | --- | --- |
-| **La graine** · Je découvre Allah et mes premiers gestes | Allah m'a créé, Bismillah, salam, merci, al-Fatiha, al-Ikhlas, Adam, la naissance du Prophète ﷺ et Halima, les lettres ا ب ت ث | 18 + défi |
+| **La graine** · Je découvre Allah et mes premiers gestes | Allah, mon Créateur, Bismillah, salam, merci, al-Fatiha, al-Ikhlas, Adam, la naissance du Prophète ﷺ et Halima, les lettres ا ب ت ث | 18 + défi |
 | **La pousse** · J'apprends à bien faire | Les anges, les ablutions, les 5 piliers, la vérité, respecter ses parents, an-Nas, al-Falaq, Nouh, Ibrahim, l'orphelin, le berger, al-Amin, ج ح خ د ذ | 19 + défi |
 | **Le jeune arbre** · Je deviens digne de confiance | Les livres et les messagers, l'adhan, la prière, l'amana, la justice, al-Kawthar, al-'Asr, al-Kafirun, la Kaaba, Youssouf, Khadija, la Pierre noire, Hira, de ر à ظ, les voyelles | 21 + défi |
 | **L'arbre en fleurs** · J'apprends la patience et le pardon | Les beaux noms d'Allah, le Paradis, le Ramadan, l'Aïd, la sadaqa, le vendredi, la colère, le pardon, an-Nasr, al-Fil, al-Masad, Quraych, Ayyoub, Moussa, Taïf, de ع à ي, soukoun et chadda | 24 + défi |

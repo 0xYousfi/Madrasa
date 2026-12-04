@@ -1,4 +1,4 @@
-# Revue pédagogique : Allah m'a créé (Ma Foi, 6-7 ans)
+# Revue pédagogique : Allah, mon Créateur (Ma Foi, 6-7 ans)
 
 **Note : 18 / 20** · prête pour le Réalisateur et le comité
 

@@ -6,7 +6,7 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 
 | Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
 | --- | --- | --- | --- | --- |
-| [Allah m'a créé](croire-allah-createur.md) | Ma Foi | nouvelle chaîne | 18 / 20 | Avis du comité : « Al-hamdu lillah, c'est le merci qu'on dit à Allah » |
+| [Allah, mon Créateur](croire-allah-createur.md) | Ma Foi | nouvelle chaîne | 18 / 20 | Avis du comité : « Al-hamdu lillah, c'est le merci qu'on dit à Allah » |
 | [Dire « Bismillah »](pratique-bismillah.md) | Pratique | nouvelle chaîne | 18 / 20 | Mission « dessin ou devoirs » à confirmer |
 | [Dire « Salam »](bon-caractere-salam.md) | Bon Caractère | nouvelle chaîne | 19 / 20 | Numéros du hadith d'Adam |
 | [Al-Fatiha](coran-al-fatiha.md) | Coran | nouvelle chaîne | 18 / 20 | **Récitation audio par une vraie voix** |

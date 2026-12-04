@@ -6,7 +6,7 @@
       "subtitle": "Je découvre Allah et mes premiers gestes",
       "challenge": "Le défi de la graine",
       "steps": [
-        { "title": "Allah m'a créé", "universe": "croire", "lesson": "croire-allah-createur" },
+        { "title": "Allah, mon Créateur", "universe": "croire", "lesson": "croire-allah-createur" },
         { "title": "Dire « Bismillah »", "universe": "pratique", "lesson": "pratique-bismillah" },
         { "title": "La lettre ا (alif)", "universe": "arabe", "lesson": "arabe-01-lettre-alif" },
         { "title": "Dire « Salam »", "universe": "bon_caractere", "lesson": "bon-caractere-salam" },

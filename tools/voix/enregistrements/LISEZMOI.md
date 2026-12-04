@@ -10,7 +10,7 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `saw` | ṣalla Llāhu ʿalayhi wa sallam (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) | presque toutes |
 | `muhammad` | Muḥammad (مُحَمَّد) | naissance |
 | `muhammad_saw` | Muḥammad, ṣalla Llāhu ʿalayhi wa sallam | orphelin, naissance, Chez Halima |
-| `alhamdulillah` | al-ḥamdu lillāh (الْحَمْدُ لِلَّه) | Allah m'a créé |
+| `alhamdulillah` | al-ḥamdu lillāh (الْحَمْدُ لِلَّه) | Allah, mon Créateur |
 | `bismillah` | bismillāh (بِسْمِ اللَّه) | Bismillah |
 | `bismillah_complet` | bismillāhi r-raḥmāni r-raḥīm | Bismillah |
 | `salam_alaykum` | as-salāmu ʿalaykum (السَّلَامُ عَلَيْكُمْ) | Salam |

@@ -1,4 +1,4 @@
-# Storyboard : Allah m'a créé
+# Storyboard : Allah, mon Créateur
 
 **Durée :** 1 min 40 · **Image forte :** plan 4 · **Couleurs :** Ma Foi (or `#8A6100`, jaune pâle `#FFF4D1`)
 

@@ -1,4 +1,4 @@
-# Vérification des sources : Allah m'a créé
+# Vérification des sources : Allah, mon Créateur
 
 **Verdict : conforme** · 13 phrases d'histoire : 9 fond sourcé, 4 cadre, 0 sans source
 

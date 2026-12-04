@@ -60,6 +60,6 @@ Les trois vidéos sont refaites sans aucun personnage dessiné (`tools/videos/v_
 
 **Points pour le comité et le porteur du projet**
 
-- Le titre de l'étape reste « Allah m'a créé » : à garder (il est court et parlé) ou à changer ?
+- Le titre de l'étape devient « Allah, mon Créateur » (décidé le 4 décembre 2026) : l'enfant parle, sans accord.
 - « Allah t'a donné la vie » remplace « Allah t'a créé » pour éviter l'accord ; le sens reste celui des versets cités (Allah est le Créateur, Il donne la vie).
 - Après le test du pilote : étendre la famille aux autres leçons du niveau 1, puis aux histoires du soir racontées par Papi.
