@@ -1,5 +1,5 @@
 {
- "01": "[[[\"fr\", \"Nour reçoit une lettre de sa mamie. Sur l'enveloppe, il y a des mots en arabe. Nour les montre à papa : Qu'est-ce que c'est ?\"]], []]",
+ "01": "[[[\"fr\", \"Une lettre de Mamie arrive pour toi. Sur l'enveloppe, il y a des mots en arabe. Tu les montres à Papa : Qu'est-ce que c'est ?\"]], []]",
  "02": "[[[\"fr\", \"Papa lit :\"], [\"enreg\", \"bismillah_complet\", \"Bismillah, ar-Rahmane, ar-Rahim.\"]], []]",
  "03": "[[[\"fr\", \"Cela veut dire : au nom d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \", le Tout Miséricordieux, le Très Miséricordieux.\"]], []]",
  "04": "[[[\"fr\", \"Le Coran commence par ces mots.\"]], []]",
@@ -12,5 +12,5 @@
  "11": "[[[\"fr\", \"Avant de manger, le Prophète,\"], [\"enreg\", \"saw\", \"salla Llahou alayhi wa sallam\"], [\"fr\", \", a appris à un petit garçon à dire\"], [\"enreg\", \"bismillah\", \"Bismillah\"], [\"fr\", \".\"]], []]",
  "12": "[[[\"enreg\", \"bismillah\", \"Bismillah\"], [\"fr\", \", c'est comme ouvrir une porte avec le nom d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
  "13": "[[[\"fr\", \"Je commence avec\"], [\"enreg\", \"bismillah\", \"Bismillah\"], [\"fr\", \".\"]], []]",
- "14": "[[[\"fr\", \"Nour va manger son goûter. Que dit-elle d'abord ?\"]], []]"
+ "14": "[[[\"fr\", \"Tu vas manger ton goûter. Que dis-tu d'abord ?\"]], []]"
 }
