@@ -18,6 +18,8 @@ void main() {
     }
   });
 
+  // Les histoires de Papi racontent plus longuement un épisode déjà vécu sur le chemin
+  // (docs/histoire/famille.md), mais sous un titre à elles.
   test('aucune histoire du soir ne rejoue une leçon', () {
     final lecons = {
       for (final f in Directory('assets/lessons').listSync().whereType<File>())
