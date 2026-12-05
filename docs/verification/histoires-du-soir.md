@@ -42,3 +42,17 @@
 | Celui à qui on peut tout confier (`al-amin`) | Ibn Hicham (le surnom al-Amin, les dépôts, Ali qui reste pour les rendre à l'Hégire) ; 4:58 | « Nous ne t'avons jamais entendu mentir » (la colline de Safa) : non retenu tant que le numéro n'est pas vérifié | Passages exacts d'Ibn Hicham |
 
 **Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-nouh papi-ibrahim papi-orphelin papi-berger papi-al-amin`.
+
+## Papi raconte : les épisodes du niveau 3 (5 décembre 2026)
+
+*Agent Sources. Même méthode : première et dernière phrase de cadre, le reste en fond sourcé.*
+
+| Histoire (épisode) | Fond sourcé | Retiré ou adouci | Point pour le comité |
+| --- | --- | --- | --- |
+| Le puits de Zamzam et la maison d'Allah (`kaaba`) | **Bukhari 3364** (Hajar et Ismaïl dans la vallée, « Allah ne nous abandonnera pas », Safa et Marwa sept fois, l'ange et Zamzam, puis la construction) ; 2:127, 2:158, 22:26 | Le détail de l'ange qui creuse avec son talon ou son aile ; les Jurhum | Rien de nouveau : numéro déjà vérifié |
+| Youssouf, le puits et la belle patience (`youssouf-reve`) | 12:4 et 8-21 (la jalousie, le puits, l'inspiration d'Allah, le mensonge, « une belle patience », les voyageurs, l'Égypte) | La chemise tachée d'un faux sang ; la vente pour quelques dirhams | L'histoire s'arrête à l'Égypte : la suite (le pardon) est au niveau 4 |
+| Khadija et le voyage au Cham (`khadija`) | Ibn Hicham (le commerce, la réputation de véracité, Maysara, le mariage à vingt-cinq ans) ; **Bukhari 3818** (il parlait d'elle très souvent, vérifié sur sunnah.com) | La jalousie de 'Aïcha dans le hadith | Passage exact d'Ibn Hicham |
+| Le tissu qui a ramené la paix (`pierre-noire`) | Ibn Hicham (chaque tribu un pan de mur, la dispute de plusieurs nuits, le plus âgé, al-Amin, le vêtement aux quatre bords) | Le serment des tribus aux mains trempées dans le sang ; le nom d'Abu Umayya | Passage exact d'Ibn Hicham |
+| La nuit où le Coran a commencé (`hira`) | **Bukhari 3** (Hira, « lis ! », les premiers versets, « couvrez-moi », les paroles de Khadija, Waraqa et l'ange de Moussa) ; **Bukhari 3902** (quarante ans) ; Ibn Hicham (Khadija la première à croire) | L'étreinte de l'ange (trois fois) | La phrase « Khadija a été la première à croire en lui » |
+
+**Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-kaaba papi-youssouf papi-khadija papi-pierre-noire papi-hira`.

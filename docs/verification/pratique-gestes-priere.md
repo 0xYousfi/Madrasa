@@ -19,7 +19,7 @@
 | 9 | Le Prophète ﷺ a dit que là, on est le plus proche d'Allah. | F | Muslim, Abu Hurayra |
 | 10 | On s'assoit. | F | Description de la prière |
 | 11 | À la fin, on dit le salam à droite, puis à gauche. | F | Muslim, Sa'd ibn Abi Waqqas |
-| 12 | Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ. | C | Phrase à retenir |
+| 12 | Je me lève, je m'incline, je me prosterne : je prie comme le Prophète ﷺ. | C | Phrase à retenir |
 
     **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
