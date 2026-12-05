@@ -20,7 +20,7 @@
 | 10 | Il lui a dit : la paix sur toi. | F | Maryam (19), 47 |
 | 11 | Il n'a pas crié. | C | Constat du narrateur, appuyé sur 19:47 |
 | 12 | Il est resté doux. | C | Même constat |
-| 13 | Même fâché, je parle avec douceur. | C | Phrase à retenir |
+| 13 | Même en colère, je parle avec douceur. | C | Phrase à retenir |
 
     **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 

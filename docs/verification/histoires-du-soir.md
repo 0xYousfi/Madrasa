@@ -28,3 +28,17 @@
 | Halima, la nourrice du désert (`halima`) | Ibn Hicham, récit de Halima rapporté par Ibn Ishaq (sécheresse, Banu Sa'd, le bébé qui pleure de faim, aucune ne prend l'orphelin, le lait suffit aux deux, la chamelle, l'ânesse, le bien tant qu'il reste chez eux) ; le Nectar cacheté (la coutume des nourrices du désert) | Les paroles de Halima au discours indirect ; l'ouverture de la poitrine (gardée pour plus tard) ; « l'air pur » (raison non retenue) | Passages exacts d'Ibn Hicham |
 
 **Voix :** provisoire (Piper), comme les autres histoires du soir : `python3 tools/voix/histoires_soir.py voix.onnx papi-creation papi-adam papi-naissance papi-halima`.
+
+## Papi raconte : les épisodes du niveau 2 (5 décembre 2026)
+
+*Agent Sources. Même méthode : première et dernière phrase de cadre, le reste en fond sourcé.*
+
+| Histoire (épisode) | Fond sourcé | Retiré ou adouci | Point pour le comité |
+| --- | --- | --- | --- |
+| Le grand bateau de Nouh (`nouh`) | 71:2-9 et 23 (l'appel jour et nuit, en public et en secret ; les doigts dans les oreilles, les vêtements sur la tête ; les idoles) ; 29:14 ; 11:37-44 (le bateau, les moqueries, un couple de chaque espèce, la famille et les croyants peu nombreux, « au nom d'Allah », al-Judi) ; 54:11-12 | Le fils de Nouh qui se noie (11:42-43) : gardé pour plus tard ; « des vagues comme des montagnes » rendu par « de grandes vagues » | Rien de nouveau par rapport à la leçon |
+| Ibrahim regarde les étoiles (`ibrahim-pere`) | 6:74-79 (l'étoile, la lune, le soleil qui disparaissent ; Ibrahim se tourne vers le Créateur) ; 19:42-47 (« ô mon père », « paix sur toi ») | La lecture d'as-Sa'di est suivie : Ibrahim argumente face à son peuple, il ne doute pas. « Je demanderai pardon pour toi » (19:47) n'est pas repris, pour ne pas ouvrir la question de 9:114. | La phrase « Ibrahim voulait montrer une chose à son peuple » (lecture d'as-Sa'di) |
+| Le petit garçon et son grand-père (`orphelin`) | Ibn Hicham (le voyage à Yathrib, la mort d'Amina à al-Abwa' à six ans, Abd al-Muttalib et le tapis à l'ombre de la Kaaba, sa mort quand l'enfant a huit ans, Abou Talib) ; 93:6 ; **Bukhari 6005** (Sahl ibn Sa'd, vérifié sur sunnah.com) | La parole du grand-père (« il aura une grande destinée ») : seule l'idée « laissez-le » est gardée | Passages exacts d'Ibn Hicham ; la mort d'Amina dite en une phrase |
+| Le premier travail du Prophète ﷺ (`berger`) | Ibn Hicham (les agneaux derrière les tentes, avec son frère de lait) ; **Bukhari 2262** (Abu Hurayra, vérifié sur sunnah.com) | La journée du berger est du cadre, sans contenu religieux | Le voyage en Syrie avec Abou Talib (Bahira) : non retenu, à discuter pour plus tard |
+| Celui à qui on peut tout confier (`al-amin`) | Ibn Hicham (le surnom al-Amin, les dépôts, Ali qui reste pour les rendre à l'Hégire) ; 4:58 | « Nous ne t'avons jamais entendu mentir » (la colline de Safa) : non retenu tant que le numéro n'est pas vérifié | Passages exacts d'Ibn Hicham |
+
+**Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-nouh papi-ibrahim papi-orphelin papi-berger papi-al-amin`.
