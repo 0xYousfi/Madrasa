@@ -23,3 +23,7 @@
     ## Points à vérifier
     - [ ] Aucun personnage de l'histoire sainte : la Médine de nuit est un décor.
 - [ ] Le couloir n'est jamais effrayant : pas d'ombres inquiétantes, une lumière au bout.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

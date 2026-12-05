@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Yasmine a cassé le vase de maman en jouant au ballon. Elle a peur d'être grondée…",
+    "text": "{enfant}, tu as cassé le vase de Maman en jouant au ballon. Tu as peur qu'elle te gronde…",
     "illustration": "vase_casse",
     "illustration_alt": "Un salon : un vase cassé par terre près d'une table"
   },
@@ -29,25 +29,25 @@
     }
   ],
   "question": {
-    "prompt": "Que doit faire Yasmine ?",
+    "prompt": "Que dois-tu faire ?",
     "choices": [
       {
         "text": "Cacher les morceaux sous le canapé",
         "correct": false,
-        "feedback": "Hmm… et si maman marchait sur un morceau ? Réfléchis encore !"
+        "feedback": "Hmm… et si Maman marchait sur un morceau ? Réfléchis encore !"
       },
       {
         "text": "Dire que c'est le chat qui l'a cassé",
         "correct": false,
-        "feedback": "Accuser le chat, c'est un mensonge. Et si maman le grondait à ta place ? Réfléchis encore !"
+        "feedback": "Accuser le chat, c'est un mensonge. Et si Maman le grondait à ta place ? Réfléchis encore !"
       },
       {
-        "text": "Aller voir maman et lui dire la vérité",
+        "text": "Aller voir Maman et lui dire la vérité",
         "correct": true,
-        "feedback": "Bravo ! Dire la vérité, c'est être courageux. Maman pardonne, et Yasmine se sent légère."
+        "feedback": "Bravo ! Dire la vérité, c'est être courageux. Maman pardonne, et ton cœur devient tout léger."
       }
     ]
   },
-  "mission": "Ce soir, raconte à papa ou maman une fois où tu as dit la vérité alors que c'était difficile.",
+  "mission": "Ce soir, raconte à Papa ou Maman une fois où tu as dit la vérité alors que c'était difficile.",
   "parent_tip": "Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison."
 }

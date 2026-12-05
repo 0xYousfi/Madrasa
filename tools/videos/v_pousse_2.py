@@ -702,7 +702,7 @@ def plan_ibrahim(film):
         ('04_vent', lambda c, t, d, m: oil_lamp(c, t, d, m, wind=clamp01(t / 0.8)), ['08', '09'], 0.4, 0.6, dict(top=True)),
         ('05_paix', lambda c, t, d, m: oil_lamp(c, t, d, m, wind=1 - ease(clamp01((t - m['11'][0]) / 1.5))),
          ['10', '11', '12', '13'], 1.6, 1.4, dict(top=True)),
-        ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Même fâché, je parle avec douceur.', color=VIOLET, bg=(LAV, 0xF8F4FF)),
+        ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Même en colère, je parle avec douceur.', color=VIOLET, bg=(LAV, 0xF8F4FF)),
          ['14'], 0.6, 1.8, dict(no_caption=True)),
         ('07_question', lambda c, t, d, m: question_card(c, t, ['Comment Ibrahim parle-t-il', 'à son père ?'], fig(INES)),
          ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),

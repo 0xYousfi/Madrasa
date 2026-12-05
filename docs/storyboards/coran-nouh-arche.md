@@ -26,3 +26,7 @@
 - [ ] **Agent Sources :** les animaux montrés sont des exemples, le Coran dit « un couple de chaque espèce » sans les nommer.
 - [ ] La noyade n'est pas montrée : l'eau monte, puis l'arche flotte au calme.
 - [x] **Réalisation :** les rires sont montrés par de petites bulles, sans personne ; il n'y a pas de bruitage (marteau, pluie) : seulement la voix et le vent.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

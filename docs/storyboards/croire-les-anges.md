@@ -25,3 +25,7 @@
 - [ ] **Aucune représentation des anges** : seulement la lumière et le ciel.
 - [ ] **Agent Sources :** l'adhan et la ville sont un décor d'aujourd'hui, sans lien avec un fait précis.
 - [ ] **Audio :** adhan par une vraie voix (enregistrement libre de droits à trouver). La vidéo provisoire n'en a pas.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

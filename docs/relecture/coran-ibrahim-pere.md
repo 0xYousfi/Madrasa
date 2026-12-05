@@ -14,8 +14,8 @@ Rifq : parler avec douceur.
 
 ## Texte de la leçon
 - **Valeur :** Rifq, parler avec douceur.
-- **Situation :** Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier.
-- **Histoire :** Il y a très longtemps, le père d'Ibrahim adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : ô mon père. Pourquoi adores-tu ce qui n'entend pas et ne voit pas ? Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : la paix sur toi. Il n'a pas crié. Il est resté doux. Même fâché, je parle avec douceur.
+- **Situation :** {enfant}, ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier.
+- **Histoire :** Il y a très longtemps, le père d'Ibrahim adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : ô mon père. Pourquoi adores-tu ce qui n'entend pas et ne voit pas ? Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : la paix sur toi. Il n'a pas crié. Il est resté doux. Même en colère, je parle avec douceur.
 - **Question :** « Comment Ibrahim parle-t-il à son père, même quand celui-ci se fâche ? »
   - Il crie plus fort que lui (faux)
   - **Il parle avec douceur et lui souhaite la paix (bonne réponse)**

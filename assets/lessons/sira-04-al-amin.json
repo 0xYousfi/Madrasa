@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le voisin de Nour part en vacances. Il confie sa clé à la famille de Nour, pour arroser ses plantes.",
+    "text": "{enfant}, le voisin part en vacances. Il confie sa clé à ta famille, pour arroser ses plantes. Papa te la donne : « C'est toi qui t'en occupes. »",
     "illustration": "coffre_cle",
     "illustration_alt": "Un coffre en bois fermé et une grande clé posée devant"
   },
@@ -34,7 +34,7 @@
     }
   ],
   "question": {
-    "prompt": "Que doit faire Nour avec la clé du voisin ?",
+    "prompt": "Que dois-tu faire avec la clé du voisin ?",
     "choices": [
       {
         "text": "Entrer chez le voisin pour jouer avec ses affaires",
@@ -44,15 +44,15 @@
       {
         "text": "La prêter à une copine qui veut visiter",
         "correct": false,
-        "feedback": "Le voisin a confié la clé à la famille de Nour, pas à quelqu'un d'autre. Essaie encore !"
+        "feedback": "Le voisin a confié la clé à ta famille, pas à quelqu'un d'autre. Essaie encore !"
       },
       {
         "text": "Arroser les plantes, puis rendre la clé au voisin",
         "correct": true,
-        "feedback": "Bravo ! Comme al-Amin, Nour garde bien ce qu'on lui confie et le rend. Le voisin sera content."
+        "feedback": "Bravo ! Comme al-Amin, tu gardes bien ce qu'on te confie et tu le rends. Le voisin sera content."
       }
     ]
   },
-  "mission": "Aujourd'hui, demande à papa ou maman de te confier une petite mission, et fais-la jusqu'au bout.",
+  "mission": "Aujourd'hui, demande à Papa ou Maman de te confier une petite mission, et fais-la jusqu'au bout.",
   "parent_tip": "Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet), puis remerciez-le en lui disant : « Tu es digne de confiance, comme al-Amin. »"
 }

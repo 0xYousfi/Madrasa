@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Avant la prière, papa se lave les mains, le visage, les bras et les pieds. Adam le regarde et demande : pourquoi ?",
+    "text": "Avant la prière, Papa se lave les mains, le visage, les bras et les pieds. {enfant}, tu le regardes et tu demandes : pourquoi ?",
     "illustration": "eau_robinet",
     "illustration_alt": "Un robinet d'où coule de l'eau, une serviette et un tapis de prière"
   },
@@ -48,6 +48,6 @@
       }
     ]
   },
-  "mission": "Aujourd'hui, regarde papa ou maman faire les ablutions et nomme chaque partie qui est lavée.",
+  "mission": "Aujourd'hui, regarde Papa ou Maman faire les ablutions et nomme chaque partie qui est lavée.",
   "parent_tip": "Faites les ablutions côte à côte : il nomme chaque étape à voix haute avant de la faire. Ensuite, il pourra jouer au jeu des ablutions."
 }

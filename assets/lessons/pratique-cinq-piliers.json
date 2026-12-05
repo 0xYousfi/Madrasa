@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Sami construit une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !",
+    "text": "{enfant}, avec Papa, tu construis une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !",
     "illustration": "cabane_piliers",
     "illustration_alt": "Une cabane de bâtons tombée dans un jardin"
   },

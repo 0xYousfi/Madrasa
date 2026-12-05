@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Audio :** د, ذ, دُبّ et ذَهَب par une voix arabophone.
 - [ ] Vidéo avec `tools/videos/v_lettres.py`.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

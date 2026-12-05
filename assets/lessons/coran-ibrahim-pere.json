@@ -11,12 +11,12 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier.",
+    "text": "{enfant}, ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier.",
     "illustration": "jeu_plateau",
     "illustration_alt": "Un jeu de société posé sur un tapis, des pions renversés"
   },
   "video": "coran-ibrahim-pere",
-  "story": "Il y a très longtemps, le père d'**Ibrahim** adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : ô mon père. Pourquoi adores-tu ce qui n'entend pas et ne voit pas ? Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : la paix sur toi. Il n'a pas crié. Il est resté doux. **Même fâché, je parle avec douceur.**",
+  "story": "Il y a très longtemps, le père d'**Ibrahim** adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : ô mon père. Pourquoi adores-tu ce qui n'entend pas et ne voit pas ? Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : la paix sur toi. Il n'a pas crié. Il est resté doux. **Même en colère, je parle avec douceur.**",
   "sources": [
     {
       "type": "coran",

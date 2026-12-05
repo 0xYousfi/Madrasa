@@ -14,7 +14,7 @@ Islam : les fondations de notre religion.
 
 ## Texte de la leçon
 - **Valeur :** Islam, les fondations de notre religion.
-- **Situation :** Sami construit une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !
+- **Situation :** {enfant}, avec Papa, tu construis une cabane avec des bâtons. Au premier coup de vent, elle tombe : il manquait des piliers !
 - **Histoire :** Une maison tient debout grâce à ses piliers. Le Prophète ﷺ a dit que l'islam est bâti sur cinq. Le premier : dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager. C'est la chahada. Le deuxième : la prière. Le troisième : la zakat, donner aux pauvres une part de ses biens. Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent. Le cinquième : le jeûne du mois de Ramadan. Toi, tu les apprends déjà, petit à petit ! Chahada, prière, zakat, pèlerinage, jeûne.
 - **Question :** « Lequel de ces gestes est un pilier de l'islam ? »
   - Dire « salam » (faux)

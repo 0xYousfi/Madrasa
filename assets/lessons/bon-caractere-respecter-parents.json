@@ -11,12 +11,12 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Maman demande à Inès de ranger ses chaussures. Inès lève les yeux au ciel : « Pfff ! »",
+    "text": "{enfant}, Maman te demande de ranger tes chaussures. Tu lèves les yeux au ciel : « Pfff ! »",
     "illustration": "chaussures_entree",
     "illustration_alt": "Des petites chaussures en désordre dans l'entrée d'une maison"
   },
   "video": "bon-caractere-respecter-parents",
-  "story": "Un jour, un homme est venu voir le Prophète ﷺ. Il a demandé : qui mérite le plus que je sois bon avec lui ? Que va répondre le Prophète ﷺ ? Il a dit : ta mère. Et ensuite ? Ta mère. Et ensuite ? Ta mère. Et ensuite ? Ton père. Trois fois la maman, puis le papa ! Dans le Coran, Allah demande aussi de ne pas dire « ouf » à ses parents. Même un petit soupir, on le garde pour soi. Alors, Inès, que vas-tu dire à maman ? **Ta mère, ta mère, ta mère, puis ton père.**",
+  "story": "Un jour, un homme est venu voir le Prophète ﷺ. Il a demandé : qui mérite le plus que je sois bon avec lui ? Que va répondre le Prophète ﷺ ? Il a dit : ta mère. Et ensuite ? Ta mère. Et ensuite ? Ta mère. Et ensuite ? Ton père. Trois fois la maman, puis le papa ! Dans le Coran, Allah demande aussi de ne pas dire « ouf » à ses parents. Même un petit soupir, on le garde pour soi. Alors, que vas-tu dire à Maman ? **Ta mère, ta mère, ta mère, puis ton père.**",
   "sources": [
     {
       "type": "hadith",
@@ -30,7 +30,7 @@
     }
   ],
   "question": {
-    "prompt": "Inès a envie de dire « Pfff ! » à maman. Que dit le Coran ?",
+    "prompt": "Tu as envie de dire « Pfff ! » à Maman. Que dit le Coran ?",
     "choices": [
       {
         "text": "On peut soupirer quand on est fatigué",
@@ -43,12 +43,12 @@
         "feedback": "Bravo ! Même un petit soupir, on le garde pour soi, et on répond avec douceur."
       },
       {
-        "text": "Il faut seulement obéir à papa",
+        "text": "Il faut seulement obéir à Papa",
         "correct": false,
-        "feedback": "Papa compte, bien sûr. Mais souviens-toi : le Prophète ﷺ a parlé de la maman trois fois !"
+        "feedback": "Papa compte, bien sûr. Mais souviens-toi : le Prophète ﷺ a parlé de la Maman trois fois !"
       }
     ]
   },
-  "mission": "Aujourd'hui, quand papa ou maman te demande quelque chose, réponds « oui » sans soupirer.",
+  "mission": "Aujourd'hui, quand Papa ou Maman te demande quelque chose, réponds « oui » sans soupirer.",
   "parent_tip": "Remarquez à voix haute ses « oui » sans soupir, dès aujourd'hui. Et montrez l'exemple avec vos propres parents : il apprend surtout en vous regardant."
 }

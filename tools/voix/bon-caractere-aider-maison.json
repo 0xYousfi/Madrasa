@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Après le repas, maman débarrasse la table. Sami file jouer : « Ce n'est pas mon travail ! »",
-      "dit": "Après le repas, maman débarrasse la table. Sami file jouer : Ce n'est pas mon travail !"
+      "ecrit": "Après le repas, Maman débarrasse la table. Toi, tu files jouer : « Ce n'est pas mon travail ! »",
+      "dit": "Après le repas, Maman débarrasse la table. Toi, tu files jouer : Ce n'est pas mon travail !"
     },
     {
       "id": "02",
@@ -105,8 +105,8 @@
     },
     {
       "id": "10",
-      "ecrit": "Alors, Sami, que vas-tu faire ?",
-      "dit": "Alors, Sami, que vas-tu faire ?"
+      "ecrit": "Alors, que vas-tu faire ?",
+      "dit": "Alors, que vas-tu faire ?"
     },
     {
       "id": "11",

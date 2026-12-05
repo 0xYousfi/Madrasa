@@ -25,3 +25,7 @@
 ## Points à vérifier
 - [ ] **Agent Sources :** le palais au bord du fleuve est un décor neutre (l'Égypte) ; aucun visage, ni Moussa, ni Haroun, ni Pharaon.
 - [ ] Les bâtons de marche sont un décor général, pas le bâton de Moussa (pas de miracle montré).
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

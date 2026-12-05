@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier.",
-      "dit": "Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier."
+      "ecrit": "Ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier.",
+      "dit": "Ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier."
     },
     {
       "id": "02",
@@ -116,8 +116,8 @@
     },
     {
       "id": "14",
-      "ecrit": "Même fâché, je parle avec douceur.",
-      "dit": "Même fâché, je parle avec douceur."
+      "ecrit": "Même en colère, je parle avec douceur.",
+      "dit": "Même en colère, je parle avec douceur."
     },
     {
       "id": "15",

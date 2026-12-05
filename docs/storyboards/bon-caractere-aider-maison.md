@@ -23,3 +23,7 @@
     ## Points à vérifier
     - [ ] **Agent Sources :** la sandale et le vêtement sont des objets, pas une représentation du Prophète ﷺ ; aucune main ne les tient.
 - [ ] La maison de Médine et la mosquée au loin sont des décors généraux.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

@@ -24,3 +24,7 @@
     - [ ] Aucun personnage de l'histoire sainte.
 - [ ] Les animaux sont des exemples (le texte dit « toute chose vivante »).
 - [x] **Réalisation :** le robinet se ferme à la fin, sans parole, avant la phrase à retenir.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

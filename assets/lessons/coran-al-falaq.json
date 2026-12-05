@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur.",
+    "text": "{enfant}, le soir, tu dois traverser le couloir tout noir pour aller boire. Tu as un peu peur.",
     "illustration": "couloir_nuit",
     "illustration_alt": "Un couloir de maison la nuit, une petite lumière au bout"
   },
@@ -31,12 +31,12 @@
     }
   ],
   "question": {
-    "prompt": "Nour a peur du noir. Que peut-elle faire ?",
+    "prompt": "Tu as peur du noir. Que peux-tu faire ?",
     "choices": [
       {
         "text": "Crier très fort pour réveiller tout le monde",
         "correct": false,
-        "feedback": "Elle peut appeler papa ou maman, bien sûr. Mais il y a aussi une sourate pour ça. Laquelle ?"
+        "feedback": "Tu peux appeler Papa ou Maman, bien sûr. Mais il y a aussi une sourate pour ça. Laquelle ?"
       },
       {
         "text": "Réciter al-Falaq et demander la protection d'Allah",
@@ -44,7 +44,7 @@
         "feedback": "Oui ! On demande la protection du Seigneur de l'aube, et on avance."
       },
       {
-        "text": "Ne plus jamais sortir de son lit",
+        "text": "Ne plus jamais sortir de mon lit",
         "correct": false,
         "feedback": "Ce serait bien long ! Souviens-toi de la sourate du Seigneur de l'aube."
       }

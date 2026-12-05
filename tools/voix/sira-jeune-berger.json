@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir.",
-      "dit": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir."
+      "ecrit": "La maîtresse te confie le poisson rouge de la classe, pour le week-end. Tu as peur d'oublier de le nourrir.",
+      "dit": "La maîtresse te confie le poisson rouge de la classe, pour le week-end. Tu as peur d'oublier de le nourrir."
     },
     {
       "id": "02",

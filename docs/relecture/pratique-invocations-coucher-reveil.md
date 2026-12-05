@@ -14,7 +14,7 @@ Dhikr : se souvenir d'Allah en dormant et en se réveillant.
 
 ## Texte de la leçon
 - **Valeur :** Dhikr, se souvenir d'Allah en dormant et en se réveillant.
-- **Situation :** Le soir, Nour se glisse dans son lit. Le matin, elle saute du lit d'un bond. Et entre les deux ?
+- **Situation :** {enfant}, le soir, tu te glisses dans ton lit. Le matin, tu sautes du lit d'un bond. Et entre les deux ?
 - **Histoire :** Le Prophète ﷺ avait des gestes pour dormir. Le soir, il posait sa main sous sa joue. Puis il disait : Bismika Allahoumma amoutou wa ahya. C'est-à-dire : c'est avec Ton nom, ô Allah, que je meurs et que je vis. Le sommeil ressemble à une petite mort : on ne voit plus, on n'entend plus. Et le matin, Allah nous rend la vie ! Que disait-il en se réveillant ? Al-hamdou lillahi lladhi ahyana… Louange à Allah, qui nous a rendu la vie après le sommeil. Le soir Bismika, le matin al-hamdou lillah !
 - **Question :** « Que dit-on en se réveillant le matin ? »
   - Bismika Allahoumma amoutou wa ahya (faux)

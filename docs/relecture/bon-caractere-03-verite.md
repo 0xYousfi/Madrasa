@@ -7,13 +7,13 @@ Dire la vérité même quand c'est difficile, à l'exemple du Prophète ﷺ surn
 
 ## Texte de la leçon
 - **Valeur :** Sidq, dire la vérité.
-- **Situation :** Yasmine a cassé le vase de maman en jouant au ballon. Elle a peur d'être grondée…
+- **Situation :** {enfant}, tu as cassé le vase de Maman en jouant au ballon. Tu as peur qu'elle te gronde…
 - **Histoire :** Le Prophète ﷺ était surnommé al-Amin, « le digne de confiance ». Il disait toujours la vérité, même quand c'était difficile. Il a enseigné que dire la vérité mène vers le bien.
-- **Question :** « Que doit faire Yasmine ? »
+- **Question :** « Que dois-tu faire ? »
   - Cacher les morceaux sous le canapé (faux)
   - Dire que c'est le chat qui l'a cassé (faux)
-  - **Aller voir maman et lui dire la vérité (bonne réponse)**
-- **Mission :** Ce soir, raconte à papa ou maman une fois où tu as dit la vérité alors que c'était difficile.
+  - **Aller voir Maman et lui dire la vérité (bonne réponse)**
+- **Mission :** Ce soir, raconte à Papa ou Maman une fois où tu as dit la vérité alors que c'était difficile.
 - **Conseil aux parents :** Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison.
 - **Illustration :** Un salon : un vase cassé par terre près d'une table (aucun personnage).
 

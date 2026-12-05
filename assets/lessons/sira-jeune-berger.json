@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "La maîtresse confie à Ayoub le poisson rouge de la classe, pour le week-end. Il a peur d'oublier de le nourrir.",
+    "text": "{enfant}, la maîtresse te confie le poisson rouge de la classe, pour le week-end. Tu as peur d'oublier de le nourrir.",
     "illustration": "moutons_colline",
     "illustration_alt": "Des moutons sur une colline près de La Mecque, sans personne"
   },
@@ -49,6 +49,6 @@
       }
     ]
   },
-  "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou le petit frère avec maman.",
+  "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou les courses avec Papa.",
   "parent_tip": "Confiez-lui une vraie responsabilité pour la semaine (une plante, un animal, une tâche), et faites le point avec lui chaque soir. C'est la suite de l'histoire de Halima."
 }

@@ -71,3 +71,11 @@ Les 18 leçons de La graine sont passées à la famille : l'enfant est le héros
 - **Vidéos :** les 15 autres vidéos sont refaites avec `tools/videos/v_famille_auto.py` : mêmes plans, sans personnage dessiné, nouvelles voix et nouvelles questions.
 - **Papi raconte :** quatre histoires du soir pour les épisodes du niveau 1 (au tout début, Adam, le bébé né un lundi, chez Halima), vérifiées dans `docs/verification/histoires-du-soir.md`.
 - **Test :** `test/famille_test.dart` vérifie qu'aucune leçon du niveau 1 n'a plus d'enfant inventé.
+
+## Le niveau 2 en famille (5 décembre 2026)
+
+Les 18 leçons de La pousse sont passées à la famille. Plus de grand frère ni de petite sœur : l'enfant réel n'en a peut-être pas. Ils sont remplacés par un cousin, ou le gâteau gardé pour Papa. Les phrases à retenir n'ont pas d'accord non plus : « Même fâché » est devenu « Même en colère, je parle avec douceur ».
+
+- **Vidéos :** 15 vidéos refaites (`v_famille_auto.py`, et `orphelin.py` pour l'orphelin). Exception assumée : dans « L'orphelin », **le nouveau** reste dessiné, car il est le sujet de la scène ; c'est l'enfant qui regarde (« tu ») qui n'est plus dessiné, la caméra s'approche du banc à sa place. Les mains qui comptent les piliers restent (le geste compte).
+- **Sans vidéo :** `bon-caractere-03-verite`, `pratique-01-pourquoi-ablutions` et `sira-04-al-amin` n'ont que le texte, réécrit.
+- **Papi raconte :** cinq histoires (le grand bateau de Nouh, Ibrahim regarde les étoiles, le petit garçon et son grand-père, le premier travail du Prophète ﷺ, celui à qui on peut tout confier).

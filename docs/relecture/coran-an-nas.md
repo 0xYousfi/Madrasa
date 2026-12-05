@@ -14,7 +14,7 @@ Isti'adha : demander la protection d'Allah.
 
 ## Texte de la leçon
 - **Valeur :** Isti'adha, demander la protection d'Allah.
-- **Situation :** Sami voit le dernier gâteau de sa sœur sur la table. Une petite voix dans sa tête chuchote : « Prends-le, personne ne verra. »
+- **Situation :** {enfant}, tu vois le dernier gâteau sur la table. Maman l'a gardé pour Papa. Une petite voix dans ta tête chuchote : « Prends-le, personne ne verra. »
 - **Histoire :** Cette petite voix qui pousse à mal faire, le Coran l'appelle le chuchoteur. Allah nous a donné une sourate pour nous protéger : an-Nas. Elle demande la protection d'Allah, le Seigneur des hommes. Contre quoi ? Contre le chuchoteur, qui souffle de mauvaises idées dans les cœurs. Et quand on se souvient d'Allah, il recule ! Que faisait le Prophète ﷺ chaque soir, au lit ? Il joignait ses mains et soufflait dedans. Il récitait les trois dernières sourates, dont an-Nas. Puis il passait ses mains sur son corps. Il le faisait trois fois. Avec an-Nas, je demande la protection d'Allah.
 - **Question :** « Une petite voix te pousse à mal faire. Que peux-tu faire ? »
   - Faire vite, avant que quelqu'un voie (faux)

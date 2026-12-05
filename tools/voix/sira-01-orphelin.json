@@ -4,18 +4,18 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Lundi matin, une chaise vide se remplit dans la classe d'Adam.",
-      "dit": "Lundi matin… une chaise vide se remplit, dans la classe d'Adam."
+      "ecrit": "Lundi matin, une chaise vide se remplit dans ta classe.",
+      "dit": "Lundi matin… une chaise vide se remplit, dans ta classe."
     },
     {
       "id": "02",
-      "ecrit": "C'est Sami, le nouveau.",
-      "dit": "C'est Sami. Le nouveau."
+      "ecrit": "C'est un nouveau.",
+      "dit": "C'est un nouveau."
     },
     {
       "id": "03",
-      "ecrit": "À la récré, Sami s'assoit tout seul sur un banc.",
-      "dit": "À la récré, Sami s'assoit… tout seul, sur un banc."
+      "ecrit": "À la récré, il s'assoit tout seul sur un banc.",
+      "dit": "À la récré, il s'assoit… tout seul, sur un banc."
     },
     {
       "id": "04",
@@ -172,8 +172,8 @@
     },
     {
       "id": "15",
-      "ecrit": "Sami n'est pas orphelin.",
-      "dit": "Sami n'est pas orphelin."
+      "ecrit": "Le nouveau n'est pas orphelin.",
+      "dit": "Le nouveau n'est pas orphelin."
     },
     {
       "id": "16",
@@ -187,8 +187,8 @@
     },
     {
       "id": "18",
-      "ecrit": "Sami est seul sur son banc. Que peut faire Adam ?",
-      "dit": "Sami est seul sur son banc. Que peut faire Adam ?"
+      "ecrit": "Le nouveau est seul sur son banc. Que peux-tu faire ?",
+      "dit": "Le nouveau est seul sur son banc. Que peux-tu faire ?"
     }
   ]
 }

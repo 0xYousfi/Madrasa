@@ -1,6 +1,8 @@
 """L'orphelin de La Mecque : la vidéo (version 2, plus vivante, calée sur la voix).
 D'après docs/storyboards/sira-01-orphelin.md. Aucune personne de l'histoire n'est montrée :
-seulement les lieux et les objets. Seuls Adam et Sami, enfants d'aujourd'hui, sont dessinés.
+seulement les lieux et les objets. Seuls les enfants de la classe sont dessinés, dont le nouveau ;
+l'enfant qui regarde (« tu ») reste hors champ : la caméra s'approche du banc à sa place
+(docs/histoire/famille.md).
 
 Usage : python3 orphelin.py frames|render <dossier des voix>   (voix : <id>.wav, facultatif)
 """
@@ -123,10 +125,7 @@ def schoolyard(c, t, zoom=1.0, focus=(990, 400), adam=False, adam_step=0.0, sami
     kid(c, 990, 440, 0.62, sitting=True, look=-0.6 - 0.4 * sami_up, mood='sad', head_down=0.8 * (1 - sami_up),
         blink=blink_at(t, 0.7), swing=t * 2.2, bob=math.sin(t * 1.8), **SAMI)
     c.restore()
-    if adam:
-        x = 250 + 70 * ease(adam_step)
-        kid(c, x, 800, 1.7, back=True, walk=(adam_step * 7) if 0 < adam_step < 1 else None,
-            bob=math.sin(t * 2) * 2, **ADAM)
+    # « Tu » vas vers le banc : c'est la caméra qui s'approche (l'enfant reste hors champ).
 
 
 def mecca(c, t, pan=0.0, warm=0.0):
@@ -292,7 +291,7 @@ def question(c, t):
     c.drawRect(skia.Rect(776, 400, 790, 470), paint(0x7A5E3E))
     kid(c, 640, 470, 0.95, sitting=True, look=-0.4, mood='sad', head_down=0.6, blink=blink_at(t, 0.4),
         swing=t * 2, bob=math.sin(t * 1.8), **SAMI)
-    for i, ln in enumerate(('Sami est seul sur son banc.', 'Que peut faire Adam ?')):
+    for i, ln in enumerate(('Le nouveau est seul sur son banc.', 'Que peux-tu faire ?')):
         sc = pop(t, 0.3 + i * 0.9)
         if sc <= 0:
             continue

@@ -4,11 +4,11 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Le soir, sous sa couverture, Lina parle à Allah tout bas. Si bas que maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »",
+      "ecrit": "Le soir, sous ta couverture, tu parles à Allah tout bas. Si bas que Maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »",
       "dit": [
         [
           "fr",
-          "Le soir, sous sa couverture, Lina parle à"
+          "Le soir, sous ta couverture, tu parles à"
         ],
         [
           "enreg",
@@ -17,7 +17,7 @@
         ],
         [
           "fr",
-          "tout bas. Si bas que maman n'entend rien. Est-ce qu'"
+          "tout bas. Si bas que Maman n'entend rien. Est-ce qu'"
         ],
         [
           "enreg",
@@ -32,11 +32,11 @@
     },
     {
       "id": "02",
-      "ecrit": "Oui, Lina : Allah entend tout, même un murmure.",
+      "ecrit": "Oui : Allah entend tout, même un murmure.",
       "dit": [
         [
           "fr",
-          "Oui, Lina :"
+          "Oui :"
         ],
         [
           "enreg",
@@ -214,11 +214,11 @@
     },
     {
       "id": "14",
-      "ecrit": "Lina parle à Allah tout bas. Est-ce qu'Allah l'entend ?",
+      "ecrit": "Tu parles à Allah tout bas. Est-ce qu'Allah t'entend ?",
       "dit": [
         [
           "fr",
-          "Lina parle à"
+          "Tu parles à"
         ],
         [
           "enreg",
@@ -236,7 +236,7 @@
         ],
         [
           "fr",
-          "l'entend ?"
+          "t'entend ?"
         ]
       ]
     }

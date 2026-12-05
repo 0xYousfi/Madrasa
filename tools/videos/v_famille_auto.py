@@ -24,6 +24,9 @@ NEW_Q = {
     'pratique-proprete': ['Tes mains sont pleines de terre,', 'et le goûter est prêt.', 'Que fais-tu ?'],
     'bon-caractere-merci': ['Mamie a fait un gâteau pour toi.', 'Que peux-tu dire ?'],
     'bon-caractere-partager': ['Tu as quatre biscuits,', "et ton copain n'a rien.", 'Que peux-tu faire ?'],
+    'croire-allah-entend-voit': ['Tu parles à Allah tout bas.', "Est-ce qu'Allah t'entend ?"],
+    'coran-al-falaq': ['Tu as peur du noir.', 'Que peux-tu faire ?'],
+    'bon-caractere-respecter-parents': ['Tu as envie de dire « Pfff ! ».', 'Que dit le Coran ?'],
 }
 VIDEO = None
 _question_card = decors.question_card

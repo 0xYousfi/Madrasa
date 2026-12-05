@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur.",
-      "dit": "Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur."
+      "ecrit": "Le soir, tu dois traverser le couloir tout noir pour aller boire. Tu as un peu peur.",
+      "dit": "Le soir, tu dois traverser le couloir tout noir pour aller boire. Tu as un peu peur."
     },
     {
       "id": "02",
@@ -168,8 +168,8 @@
     },
     {
       "id": "13",
-      "ecrit": "Nour a peur du noir. Que peut-elle faire ?",
-      "dit": "Nour a peur du noir. Que peut-elle faire ?"
+      "ecrit": "Tu as peur du noir. Que peux-tu faire ?",
+      "dit": "Tu as peur du noir. Que peux-tu faire ?"
     }
   ]
 }

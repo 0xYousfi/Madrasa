@@ -14,10 +14,10 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** Rahma, prendre soin de celui qui est seul.
-- **Situation :** Lundi matin, une chaise vide se remplit dans la classe d'Adam. C'est Sami, le nouveau. À la récré, Sami s'assoit tout seul sur un banc.
-- **Histoire :** À La Mecque, il y a très longtemps, est né Muhammad ﷺ. Son papa était mort avant sa naissance. À six ans, il a perdu sa maman. Mais Allah ne l'a pas laissé seul. Son grand-père, Abd al-Muttalib, l'a pris avec lui. À l'ombre de la Kaaba, le grand-père avait une place spéciale. Ses grands fils s'asseyaient autour, jamais dessus. Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui. Plus tard, son oncle Abou Talib l'a aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un abri. Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis. Sami n'est pas orphelin. Mais aujourd'hui, il est seul. Celui qui est seul, je vais vers lui.
-- **Question :** « Sami est seul sur son banc. Que peut faire Adam ? »
-  - Attendre que Sami vienne lui parler (faux)
+- **Situation :** {enfant}, lundi matin, une chaise vide se remplit dans ta classe. C'est un nouveau. À la récré, il s'assoit tout seul sur un banc.
+- **Histoire :** À La Mecque, il y a très longtemps, est né Muhammad ﷺ. Son papa était mort avant sa naissance. À six ans, il a perdu sa maman. Mais Allah ne l'a pas laissé seul. Son grand-père, Abd al-Muttalib, l'a pris avec lui. À l'ombre de la Kaaba, le grand-père avait une place spéciale. Ses grands fils s'asseyaient autour, jamais dessus. Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui. Plus tard, son oncle Abou Talib l'a aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé orphelin et lui a donné un abri. Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis. Le nouveau n'est pas orphelin. Mais aujourd'hui, il est seul. Celui qui est seul, je vais vers lui.
+- **Question :** « Le nouveau est seul sur son banc. Que peux-tu faire ? »
+  - Attendre qu'il vienne me parler (faux)
   - **Aller vers lui et l'inviter à jouer (bonne réponse)**
   - Dire à la maîtresse de s'occuper de lui (faux)
 - **Mission :** Demain à la récré, cherche un enfant seul et propose-lui de jouer avec toi.

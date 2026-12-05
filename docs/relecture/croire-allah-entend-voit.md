@@ -14,12 +14,12 @@ As-Sami', al-Basir : Allah entend et voit tout.
 
 ## Texte de la leçon
 - **Valeur :** As-Sami', al-Basir, Allah entend et voit tout.
-- **Situation :** Le soir, sous sa couverture, Lina parle à Allah tout bas. Si bas que maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »
-- **Histoire :** Oui, Lina : Allah entend tout, même un murmure. Le Coran dit qu'Allah connaît le secret, et même ce qui est plus caché. Il y a très longtemps, Allah a envoyé deux frères prophètes, Moussa et Haroun. Ils devaient aller parler à Pharaon, un roi très dur. Ils ont dit à Allah qu'ils avaient peur. Que va leur répondre Allah ? Allah leur a dit de ne pas avoir peur. Il est avec eux : Il entend et Il voit. Alors ils sont allés parler à Pharaon. Toi aussi, quand tu parles à Allah, même tout bas, Il t'entend. Et quand tu fais le bien en cachette, Il le voit. Allah m'entend, même quand je parle tout bas.
-- **Question :** « Lina parle à Allah tout bas. Est-ce qu'Allah l'entend ? »
+- **Situation :** {enfant}, le soir, sous ta couverture, tu parles à Allah tout bas. Si bas que Maman n'entend rien. « Est-ce qu'Allah m'entend quand je chuchote ? »
+- **Histoire :** Oui : Allah entend tout, même un murmure. Le Coran dit qu'Allah connaît le secret, et même ce qui est plus caché. Il y a très longtemps, Allah a envoyé deux frères prophètes, Moussa et Haroun. Ils devaient aller parler à Pharaon, un roi très dur. Ils ont dit à Allah qu'ils avaient peur. Que va leur répondre Allah ? Allah leur a dit de ne pas avoir peur. Il est avec eux : Il entend et Il voit. Alors ils sont allés parler à Pharaon. Toi aussi, quand tu parles à Allah, même tout bas, Il t'entend. Et quand tu fais le bien en cachette, Il le voit. Allah m'entend, même quand je parle tout bas.
+- **Question :** « Tu parles à Allah tout bas. Est-ce qu'Allah t'entend ? »
   - Non, il faut parler fort pour qu'Allah entende (faux)
   - **Oui, Allah entend même ce qu'on dit tout bas (bonne réponse)**
-  - Seulement si elle est à la mosquée (faux)
+  - Seulement si je suis à la mosquée (faux)
 - **Mission :** Ce soir, au lit, dis tout bas à Allah merci pour une chose de ta journée.
 - **Conseil aux parents :** Présentez-le comme une douceur, jamais comme une menace : pas « Allah te voit, attention ! », mais « Allah a vu que tu as aidé ta sœur ». Demain matin, demandez-lui pour quoi il a dit merci.
 - **Illustration :** Une chambre d'enfant le soir, un lit avec une couverture et une petite lampe (aucun personnage).

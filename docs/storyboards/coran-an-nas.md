@@ -22,3 +22,7 @@
 ## Points à vérifier
 - [x] **Plan 5 :** les mains jointes ont été retirées à la réalisation (elles auraient pu passer pour celles du Prophète ﷺ). On montre l'oreiller, la lampe et les trois sourates.
 - [ ] Le chuchoteur n'a aucune forme : seulement une ombre qui s'efface et un son.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

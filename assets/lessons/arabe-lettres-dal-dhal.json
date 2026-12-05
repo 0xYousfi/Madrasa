@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !",
+    "text": "Mamie t'offre une boîte de chocolats. {enfant}, tu vois dessus un mot arabe en lettres d'or. Tu reconnais presque toutes les lettres !",
     "illustration": "lettres_dal_dhal",
     "illustration_alt": "Les lettres arabes dal et dhal écrites en grand, côte à côte"
   },

@@ -20,3 +20,7 @@
 
     ## Points à vérifier
     - [ ] Des symboles, aucun personnage : le doigt levé et la main qui donne sont des mains d'enfant d'aujourd'hui.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.

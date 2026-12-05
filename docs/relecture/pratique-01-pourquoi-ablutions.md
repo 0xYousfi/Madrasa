@@ -7,13 +7,13 @@ Tahara : être propre devant Allah.
 
 ## Texte de la leçon
 - **Valeur :** Tahara, être propre devant Allah.
-- **Situation :** Avant la prière, papa se lave les mains, le visage, les bras et les pieds. Adam le regarde et demande : pourquoi ?
+- **Situation :** Avant la prière, Papa se lave les mains, le visage, les bras et les pieds. {enfant}, tu le regardes et tu demandes : pourquoi ?
 - **Histoire :** Avant de prier, on fait les ablutions : en arabe, le wudu'. On se lave avec de l'eau, dans un ordre précis. Allah l'a enseigné dans le Coran, dans la sourate al-Ma'ida. Ainsi, on se présente propre devant Allah. Le Prophète ﷺ a enseigné que les petites fautes partent avec l'eau des ablutions.
 - **Question :** « Pourquoi fait-on les ablutions avant la prière ? »
   - Parce qu'il fait chaud (faux)
   - **Pour être propre devant Allah, comme Il l'a demandé (bonne réponse)**
   - Pour s'amuser avec l'eau (faux)
-- **Mission :** Aujourd'hui, regarde papa ou maman faire les ablutions et nomme chaque partie qui est lavée.
+- **Mission :** Aujourd'hui, regarde Papa ou Maman faire les ablutions et nomme chaque partie qui est lavée.
 - **Conseil aux parents :** Faites les ablutions côte à côte : il nomme chaque étape à voix haute avant de la faire. Ensuite, il pourra jouer au jeu des ablutions.
 - **Illustration :** Un robinet d'où coule de l'eau, une serviette et un tapis de prière (aucun personnage).
 

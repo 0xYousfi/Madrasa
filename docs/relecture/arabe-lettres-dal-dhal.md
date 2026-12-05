@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Sur une boîte de chocolats, Lina voit un mot arabe en lettres d'or. Elle reconnaît presque toutes les lettres !
+- **Situation :** Mamie t'offre une boîte de chocolats. {enfant}, tu vois dessus un mot arabe en lettres d'or. Tu reconnais presque toutes les lettres !
 - **Histoire :** Voici deux nouvelles lettres, en forme de petit coin. د (dal) n'a pas de point. Comme dans دُبّ (doubb) : l'ours ! ذ (dhal) a un point au-dessus. Pour la dire, mets le bout de la langue entre les dents, comme pour ث. Mais cette fois, avec la voix ! Comme dans ذَهَب (dhahab) : l'or. Un secret : elles ne se lient jamais à la lettre suivante. د sans point, ذ avec un point !
 - **Question :** « Quel mot veut dire « l'or » en arabe ? »
   - دُبّ (faux)

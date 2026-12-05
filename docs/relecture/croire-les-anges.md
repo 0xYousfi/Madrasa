@@ -14,7 +14,7 @@ Iman bil-ghayb : croire à ce qu'on ne voit pas.
 
 ## Texte de la leçon
 - **Valeur :** Iman bil-ghayb, croire à ce qu'on ne voit pas.
-- **Situation :** Yanis demande à maman : « Les anges, ils existent vraiment ? On ne les voit jamais ! »
+- **Situation :** {enfant}, tu demandes à Maman : « Les anges, ils existent vraiment ? On ne les voit jamais ! »
 - **Histoire :** Oui, les anges existent, même si on ne les voit pas. Le Prophète ﷺ a dit qu'Allah les a créés de lumière. Croire aux anges fait partie de notre foi. Le plus connu s'appelle Jibril : il apportait le Coran au Prophète ﷺ. D'autres anges viennent près de nous, la nuit et le jour. Ils se relaient à la prière de l'aube, et à celle du 'asr. Puis ils remontent vers Allah. Allah, qui sait tout, leur demande comment ils ont laissé Ses serviteurs. Que vont-ils répondre ? En partant, ils les ont laissés en prière. En arrivant, ils les ont trouvés en prière. Que les anges me trouvent en prière !
 - **Question :** « Comment les anges trouvent-ils les croyants, quand ils arrivent et quand ils partent ? »
   - En train de dormir (faux)

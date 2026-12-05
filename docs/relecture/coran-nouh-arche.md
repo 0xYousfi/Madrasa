@@ -14,7 +14,7 @@ Sabr : continuer avec patience.
 
 ## Texte de la leçon
 - **Valeur :** Sabr, continuer avec patience.
-- **Situation :** Yanis apprend à faire du vélo. Il tombe, et ses cousins rigolent. Il a envie de tout arrêter.
+- **Situation :** {enfant}, tu apprends à faire du vélo avec Papa. Tu tombes, et tes cousins rigolent. Tu as envie de tout arrêter.
 - **Histoire :** Il y a très longtemps, Allah a envoyé le prophète Nouh à son peuple. Pendant très, très longtemps, il les a appelés à adorer Allah seul. Mais peu de gens l'ont écouté. Un jour, Allah lui a demandé de construire un grand bateau : l'arche. Chaque fois que des gens passaient, ils se moquaient de lui. Que va faire Nouh ? Il a continué à construire l'arche. Puis l'eau est venue, du ciel et de la terre. Nouh est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux. Allah les a sauvés. Même si on se moque, je continue.
 - **Question :** « Que fait Nouh quand les gens se moquent de lui ? »
   - Il arrête de construire l'arche (faux)

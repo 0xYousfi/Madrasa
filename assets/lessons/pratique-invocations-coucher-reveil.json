@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le soir, Nour se glisse dans son lit. Le matin, elle saute du lit d'un bond. Et entre les deux ?",
+    "text": "{enfant}, le soir, tu te glisses dans ton lit. Le matin, tu sautes du lit d'un bond. Et entre les deux ?",
     "illustration": "lit_matin_soir",
     "illustration_alt": "Un lit avec un oreiller, une fenêtre à moitié nuit, à moitié matin"
   },

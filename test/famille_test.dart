@@ -30,6 +30,11 @@ void main() {
     'arabe-01-lettre-alif', 'bon-caractere-salam', 'coran-al-fatiha', 'sira-naissance', 'arabe-02-lettre-ba',
     'pratique-proprete', 'bon-caractere-merci', 'croire-allah-unique', 'coran-al-ikhlas',
     'bon-caractere-partager', 'arabe-lettre-ta', 'creation-soleil-lune', 'sira-chez-halima', 'arabe-lettre-tha',
+    'coran-an-nas', 'bon-caractere-03-verite', 'sira-01-orphelin', 'arabe-lettres-jim-ha-kha',
+    'croire-allah-entend-voit', 'pratique-01-pourquoi-ablutions', 'croire-les-anges',
+    'bon-caractere-aider-maison', 'pratique-invocations-coucher-reveil', 'coran-nouh-arche', 'coran-al-falaq',
+    'bon-caractere-respecter-parents', 'sira-jeune-berger', 'pratique-cinq-piliers', 'arabe-lettres-dal-dhal',
+    'coran-ibrahim-pere', 'sira-04-al-amin', 'creation-eau-vie',
   };
   const inventes = ['Adam', 'Nour', 'Sami', 'Lina', 'Inès', 'Yanis', 'Rayan', 'Ayoub', 'Yasmine', 'Elias', 'Ilyes', 'Léo'];
 

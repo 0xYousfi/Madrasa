@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Yanis se brosse les dents… et le robinet coule, coule, coule, tout le temps.",
+    "text": "{enfant}, tu te brosses les dents… et le robinet coule, coule, coule, tout le temps.",
     "illustration": "robinet_coule",
     "illustration_alt": "Un lavabo, une brosse à dents et un robinet ouvert"
   },

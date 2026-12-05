@@ -35,3 +35,7 @@ En attendant, la leçon garde l'illustration `la_mecque_nuit`.
 - [ ] **Comité :** la forme de la « place » au plan 5 (tapis ou couche, *firash*), qui reste vide : aucune silhouette.
 - [ ] **Comité :** au plan 7, le ciel est un décor, pas un symbole de la Révélation.
 - [ ] **Voix :** une voix chaleureuse et posée, pas de musique. Les silences de 2 s sont dans le texte dit : à respecter à l'enregistrement.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné, sauf exception notée dans `docs/histoire/famille.md` : la caméra voit ce que l'enfant voit.
