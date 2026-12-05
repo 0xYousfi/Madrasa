@@ -1,5 +1,5 @@
 {
- "01": "[[[\"fr\", \"Le soir, Nour doit traverser le couloir tout noir pour aller boire. Elle a un peu peur.\"]], []]",
+ "01": "[[[\"fr\", \"Le soir, tu dois traverser le couloir tout noir pour aller boire. Tu as un peu peur.\"]], []]",
  "02": "[[[\"fr\", \"Le Seigneur de l'aube, c'est Celui qui fait venir la lumière après la nuit.\"]], []]",
  "03": "[[[\"fr\", \"Dans\"], [\"enreg\", \"al_falaq\", \"al-Falak\"], [\"fr\", \", on Lui demande Sa protection contre tout mal.\"], [\"coran\", \"113001\"], [\"coran\", \"113002\"], [\"coran\", \"113003\"], [\"coran\", \"113004\"], [\"coran\", \"113005\"]], []]",
  "04": "[[[\"fr\", \"Contre le mal de la nuit, quand elle devient très noire.\"]], []]",
@@ -11,5 +11,5 @@
  "10": "[[[\"enreg\", \"al_falaq\", \"Al-Falak\"], [\"fr\", \"et\"], [\"enreg\", \"an_nas\", \"an-Nass\"], [\"fr\", \".\"]], []]",
  "11": "[[[\"fr\", \"Alors, quand tu as peur du noir, récite\"], [\"enreg\", \"al_falaq\", \"al-Falak\"], [\"fr\", \".\"]], []]",
  "12": "[[[\"fr\", \"Dans le noir, je demande la protection d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
- "13": "[[[\"fr\", \"Nour a peur du noir. Que peut-elle faire ?\"]], []]"
+ "13": "[[[\"fr\", \"Tu as peur du noir. Que peux-tu faire ?\"]], []]"
 }

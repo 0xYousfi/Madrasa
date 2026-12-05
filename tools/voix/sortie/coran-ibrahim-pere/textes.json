@@ -1,5 +1,5 @@
 {
- "01": "[[[\"fr\", \"Inès et son grand frère ne sont pas d'accord sur les règles du jeu. Inès a envie de crier.\"]], []]",
+ "01": "[[[\"fr\", \"Ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier.\"]], []]",
  "02": "[[[\"fr\", \"Il y a très longtemps, le père d'\"], [\"enreg\", \"ibrahim\", \"Ibrahim\"], [\"fr\", \"adorait des statues.\"]], []]",
  "03": "[[[\"enreg\", \"ibrahim\", \"Ibrahim\"], [\"fr\", \"voulait l'aider à connaître\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
  "04": "[[[\"fr\", \"Comment allait-il lui parler ?\"]], []]",
@@ -12,6 +12,6 @@
  "11": "[[[\"fr\", \"Il lui a dit : la paix sur toi.\"]], []]",
  "12": "[[[\"fr\", \"Il n'a pas crié.\"]], []]",
  "13": "[[[\"fr\", \"Il est resté doux.\"]], []]",
- "14": "[[[\"fr\", \"Même fâché, je parle avec douceur.\"]], []]",
+ "14": "[[[\"fr\", \"Même en colère, je parle avec douceur.\"]], []]",
  "15": "[[[\"fr\", \"Comment\"], [\"enreg\", \"ibrahim\", \"Ibrahim\"], [\"fr\", \"parle-t-il à son père, même quand celui-ci se fâche ?\"]], []]"
 }
