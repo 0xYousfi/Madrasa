@@ -94,8 +94,19 @@ Les tests `test/chemin_grandit_test.dart` jouent ces cas : un niveau ajouté au 
 ## La suite de l'architecture (proposée le 5 décembre 2026)
 
 1. **Fait :** les règles du chemin, les identifiants éternels, les budgets de taille (`test/identifiants_test.dart`), les règles de maintenance de l'Architecte.
-2. Découper les fichiers trop longs, en commençant par la veillée (`bedtime_screen.dart`) et la carte (`journey_map.dart`).
+2. **Fait (en partie) :** découper les fichiers trop longs. La veillée et la carte sont découpées ; restent l'espace parents et trois jeux (la liste est dans `test/identifiants_test.dart`).
 3. Le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
 4. Les médias hors de git, sur un stockage avec CDN (proposé : Cloudflare R2, sans frais de bande passante), et un dépôt allégé.
 5. Le contenu téléchargé à distance : un nouveau niveau sans nouvelle version sur l'App Store.
 6. Un compte parent facultatif pour sauvegarder et synchroniser, hébergé en Europe (proposé : Supabase), quand de vraies familles le demandent.
+
+## Le découpage de la veillée et de la carte (5 décembre 2026)
+
+Premier chantier de maintenance (règle 3 de l'Architecte : 400 lignes au plus par fichier). Le comportement ne change pas : seul le rangement change. Chaque écran reste **une seule bibliothèque Dart** (un seul `import` pour les autres écrans), découpée en parties (`part`) d'un seul sujet chacune.
+
+| Avant | Après |
+| --- | --- |
+| `lib/screens/bedtime_screen.dart` (1 100 lignes) | `bedtime_screen.dart` (l'écran et le choix de la veillée, 170 lignes) et `bedtime/` : `histoire.dart` (Papi et les histoires bonus), `coran.dart` (le Coran du soir), `bilan.dart` (le petit bilan), `invocations.dart` (les invocations et Ayat al-Kursi), `bonne_nuit.dart` (la fin et le décor) |
+| `lib/widgets/journey_map.dart` (970 lignes) | `journey_map.dart` (les imports, 20 lignes) et `map/` : `arrets.dart` (les arrêts et l'ouverture d'une étape), `carte.dart` (la carte animée), `morceaux.dart` (les petites bêtes, l'avatar, chaque arrêt), `bannieres.dart` (les bannières et les boutons), `dessins.dart` (le chemin, le halo, les feuilles) |
+
+**Pour retrouver quelque chose :** un sujet, un fichier. Une règle (qui décide quoi) ne va jamais dans ces fichiers d'écran : elle va dans `lib/models/`, avec son test.

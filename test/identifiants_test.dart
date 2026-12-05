@@ -80,8 +80,7 @@ void main() {
 
     test('aucun fichier de code ne dépasse 400 lignes (sauf ceux à découper, listés)', () {
       // À découper : la liste ne doit que rétrécir (agents/architecte.md, règle 3).
-      const aDecouper = {'lib/screens/bedtime_screen.dart', 'lib/widgets/journey_map.dart',
-          'lib/screens/parents_screen.dart', 'lib/screens/games/catch_game_screen.dart',
+      const aDecouper = {'lib/screens/parents_screen.dart', 'lib/screens/games/catch_game_screen.dart',
           'lib/screens/games/cube_game_screen.dart', 'lib/screens/home_screen.dart',
           'lib/screens/universe_map_screen.dart', 'lib/screens/games/maze_game_screen.dart'};
       for (final f in Directory('lib').listSync(recursive: true).whereType<File>()) {

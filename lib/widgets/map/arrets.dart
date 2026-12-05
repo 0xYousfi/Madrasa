@@ -1,0 +1,121 @@
+part of '../journey_map.dart';
+
+// Les arrêts du chemin, et ce qui se passe quand on en touche un (ouvrir, revoir, revenir au chemin).
+
+/// Un arrêt sur la carte.
+class MapStop {
+  const MapStop({
+    required this.step,
+    required this.state,
+    required this.color,
+    required this.onTap,
+    this.hint,
+  });
+
+  final PathStep step;
+  final StopState state;
+  final Color color;
+  final VoidCallback onTap;
+
+  /// Le petit texte sous le titre, s'il faut autre chose que « Commencer », « Terminé »…
+  final String? hint;
+}
+
+/// Une étape ouverte depuis la bibliothèque, pour la **revoir** : rien ne change sur le chemin,
+/// et l'enfant revient à la bibliothèque à la fin. Passée en argument de la route.
+class Review {
+  const Review(this.id);
+
+  final String id;
+}
+
+/// Un groupe d'arrêts précédé d'une bannière (un niveau). Sans titre : pas de bannière.
+class MapSection {
+  const MapSection({
+    required this.stops,
+    this.title,
+    this.subtitle,
+    this.icon,
+    this.note,
+    this.locked = false,
+    this.teaser = false,
+  });
+
+  final List<MapStop> stops;
+  final String? title;
+  final String? subtitle;
+  final IconData? icon;
+
+  /// Message sous la bannière (ex. « Feu vert de Papa ou Maman nécessaire »).
+  final String? note;
+  final bool locked;
+
+  /// Aperçu du niveau suivant, caché dans les nuages : son nom, sans ses étapes.
+  final bool teaser;
+}
+
+/// Après une étape terminée : retour à « Mon chemin » (l'accueil), où l'avatar
+/// marche jusqu'à l'étape suivante. Les écrans ouverts entre-temps sont refermés.
+void backToPath(BuildContext context) => backToPathWith(Navigator.of(context));
+
+/// Comme [backToPath], avec un navigateur gardé avant une attente.
+void backToPathWith(NavigatorState nav) {
+  if (!nav.mounted) return;
+  var found = false;
+  nav.popUntil((route) {
+    if (route.settings.name == '/carte') found = true;
+    return found || route.isFirst;
+  });
+  if (!found) nav.pushNamed('/carte');
+}
+
+/// Ouvre une étape selon son état : leçon, jeu ou défi.
+///
+/// Depuis la bibliothèque ([review]) : une étape terminée s'ouvre pour la revoir ; l'étape
+/// où en est l'enfant l'attend sur son chemin (on n'avance que sur le chemin).
+void openStop(BuildContext context, PathStep step, StopState state,
+    {String lockedMessage = 'Termine d\'abord l\'étape précédente pour ouvrir celle-ci.', bool review = false}) {
+  final messenger = ScaffoldMessenger.of(context);
+  void say(String text) {
+    messenger
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(text)));
+  }
+
+  if (review && (state == StopState.current || state == StopState.open)) {
+    say('Cette étape t\'attend sur ton chemin : on y va !');
+    backToPath(context);
+    return;
+  }
+  if (review && state == StopState.done) {
+    final nav = Navigator.of(context);
+    if (step.lessonId != null) {
+      nav.pushNamed('/lecon', arguments: Review(step.lessonId!));
+    } else if (step.isPause) {
+      nav.pushNamed('/jeux/${step.game}');   // sans pause-jeu : la partie ne compte pas sur le chemin
+    } else if (step.game == 'ablutions') {
+      nav.pushNamed('/jeu', arguments: const Review('ablutions'));
+    } else if (step.challengeLevel != null) {
+      say('Le défi se revoit sur ton chemin.');
+    }
+    return;
+  }
+  switch (state) {
+    case StopState.soon:
+      say('Cette étape arrive bientôt.');
+    case StopState.locked:
+      say(lockedMessage);
+    case StopState.done:
+    case StopState.current:
+    case StopState.open:
+      if (step.lessonId != null) {
+        Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
+      } else if (step.isPause) {
+        Navigator.of(context).pushNamed('/jeux/${step.game}', arguments: step.pause);
+      } else if (step.game == 'ablutions') {
+        Navigator.of(context).pushNamed('/jeu');
+      } else if (step.challengeLevel != null) {
+        Navigator.of(context).pushNamed('/defi', arguments: step.challengeLevel);
+      }
+  }
+}
