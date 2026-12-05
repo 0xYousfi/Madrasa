@@ -1,6 +1,6 @@
 {
- "01": "[[[\"fr\", \"Le soir, sous sa couverture, Lina parle à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"tout bas. Si bas que maman n'entend rien. Est-ce qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"m'entend quand je chuchote ?\"]], []]",
- "02": "[[[\"fr\", \"Oui, Lina :\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"entend tout, même un murmure.\"]], []]",
+ "01": "[[[\"fr\", \"Le soir, sous ta couverture, tu parles à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"tout bas. Si bas que Maman n'entend rien. Est-ce qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"m'entend quand je chuchote ?\"]], []]",
+ "02": "[[[\"fr\", \"Oui :\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"entend tout, même un murmure.\"]], []]",
  "03": "[[[\"fr\", \"Le Coran dit qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"connaît le secret, et même ce qui est plus caché.\"]], []]",
  "04": "[[[\"fr\", \"Il y a très longtemps,\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a envoyé deux frères prophètes,\"], [\"enreg\", \"moussa\", \"Moussa\"], [\"fr\", \"et\"], [\"enreg\", \"haroun\", \"Haroun\"], [\"fr\", \".\"]], []]",
  "05": "[[[\"fr\", \"Ils devaient aller parler à Pharaon, un roi très dur.\"]], []]",
@@ -12,5 +12,5 @@
  "11": "[[[\"fr\", \"Toi aussi, quand tu parles à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \", même tout bas, Il t'entend.\"]], []]",
  "12": "[[[\"fr\", \"Et quand tu fais le bien en cachette, Il le voit.\"]], []]",
  "13": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"m'entend, même quand je parle tout bas.\"]], []]",
- "14": "[[[\"fr\", \"Lina parle à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"tout bas. Est-ce qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"l'entend ?\"]], []]"
+ "14": "[[[\"fr\", \"Tu parles à\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"tout bas. Est-ce qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"t'entend ?\"]], []]"
 }
