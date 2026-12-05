@@ -43,8 +43,7 @@ class HomeScreen extends StatelessWidget {
             return ListenableBuilder(
               listenable: Listenable.merge([appState, progressStore]),
               builder: (context, _) {
-                final views = computeJourney(levels, progressStore.done,
-                    unlockAll: progressStore.unlockAll);
+                final views = journeyOf(levels, progressStore);
                 final currentIndex = currentLevelIndex(views);
                 final visible = visibleLevelCount(views);
                 return Column(

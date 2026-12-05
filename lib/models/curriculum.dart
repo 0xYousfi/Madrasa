@@ -54,8 +54,9 @@ List<StopState> computeStepStates(List<PathStep> steps, Set<String> done,
     {bool unlockAll = false}) {
   var currentGiven = false;
   final states = <StopState>[];
-  // Une pause-jeu ajoutée sur un bout de chemin déjà parcouru ne bloque pas l'enfant :
-  // elle reste ouverte, et l'enfant continue là où il en était.
+  // Une étape (leçon ou pause-jeu) ajoutée sur un bout de chemin déjà parcouru ne bloque pas
+  // l'enfant : elle reste ouverte, et l'enfant continue là où il en était
+  // (docs/conception/technique.md, « Faire grandir le chemin »).
   final lastDone = steps.lastIndexWhere((s) => !s.isPause && s.isAvailable && done.contains(s.key));
   for (var i = 0; i < steps.length; i++) {
     final s = steps[i];
@@ -63,7 +64,7 @@ List<StopState> computeStepStates(List<PathStep> steps, Set<String> done,
       states.add(StopState.soon);
     } else if (done.contains(s.key)) {
       states.add(StopState.done);
-    } else if (s.isPause && i < lastDone) {
+    } else if (i < lastDone) {
       states.add(StopState.open);
     } else if (!currentGiven) {
       currentGiven = true;

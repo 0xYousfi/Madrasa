@@ -67,3 +67,35 @@ Validé par le porteur du projet ; l'appli sera surtout utilisée sur téléphon
   - le nombre de feuilles vues est enregistré sous `p.<id>.arbre.vu`.
   - Règles : même horloge pour le décor, vent de l'arbre arrêté après 30 s, rien ne bouge avec « réduire les animations ».
   - Test : `test/animations_test.dart`.
+
+## Faire grandir le chemin (5 décembre 2026)
+
+Le chemin doit pouvoir grandir pendant des années : des niveaux ajoutés au début (un prélude pour les 3-4 ans), au milieu ou à la fin, des étapes ajoutées dans un niveau, sans jamais faire perdre sa place à un enfant.
+
+**Les règles**
+
+1. **Des identifiants éternels.** Un niveau, une leçon, une pause-jeu, un épisode de la frise, une histoire du soir ont un identifiant (`graine`, `sira-khadija`, `graine-1`…). La progression est enregistrée avec ces identifiants, jamais avec une position. On ne les renomme jamais, on ne les réutilise jamais : `test/identifiants_publies.txt`.
+2. **L'ordre vient de la place dans `assets/path.json`.** Les numéros (« Chapitre 3 ») se calculent ; ils peuvent changer, ce n'est pas grave.
+3. **Ce qui a été ouvert ne se referme jamais.** Chaque profil retient les niveaux qu'il a ouverts lui-même (`progress.opened`), pas ceux que le parent a débloqués pour essayer (`journeyOf` dans `lib/models/journey.dart`).
+4. **Un niveau ajouté derrière l'enfant est « à découvrir ».** Il est ouvert, mais il ne bloque rien, et l'en-tête continue de montrer le niveau de l'enfant (`LevelView.behind`). Un nouvel enfant, lui, le fait dans l'ordre.
+5. **Une étape ajoutée sur un bout de chemin déjà parcouru reste ouverte**, sans bloquer : l'enfant continue là où il en était (`computeStepStates`).
+6. **Un niveau ajouté à la fin** s'ouvre comme les autres, après le défi et le feu vert du niveau d'avant.
+
+**Comment ajouter**
+
+| Je veux ajouter… | Je touche | Je ne touche pas |
+| --- | --- | --- |
+| Une leçon | `assets/lessons/<id>.json`, `assets/lessons/index.json`, sa place dans `assets/path.json`, `test/identifiants_publies.txt` | le code |
+| Un niveau (début, milieu, fin) | un bloc dans `assets/path.json` (avec son `chapter`), `test/identifiants_publies.txt` | le code |
+| Un épisode de la frise, une histoire de Papi | `assets/frise.json`, `assets/histoires_soir.json` et son audio | le code |
+
+Les tests `test/chemin_grandit_test.dart` jouent ces cas : un niveau ajouté au début, au milieu et à la fin, une étape ajoutée au début d'un niveau déjà commencé.
+
+## La suite de l'architecture (proposée le 5 décembre 2026)
+
+1. **Fait :** les règles du chemin, les identifiants éternels, les budgets de taille (`test/identifiants_test.dart`), les règles de maintenance de l'Architecte.
+2. Découper les fichiers trop longs, en commençant par la veillée (`bedtime_screen.dart`) et la carte (`journey_map.dart`).
+3. Le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
+4. Les médias hors de git, sur un stockage avec CDN (proposé : Cloudflare R2, sans frais de bande passante), et un dépôt allégé.
+5. Le contenu téléchargé à distance : un nouveau niveau sans nouvelle version sur l'App Store.
+6. Un compte parent facultatif pour sauvegarder et synchroniser, hébergé en Europe (proposé : Supabase), quand de vraies familles le demandent.

@@ -357,7 +357,7 @@ class _LevelsCard extends StatelessWidget {
       builder: (context, snap) {
         final levels = snap.data;
         if (levels == null) return const SizedBox.shrink();
-        final views = computeJourney(levels, store.done, unlockAll: store.unlockAll);
+        final views = journeyOf(levels, store);
         return SoftCard(
           borderColor: border,
           child: Column(

@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/services.dart' show rootBundle;
 
 import 'curriculum.dart';
+import 'progress.dart';
 
 /// Un niveau du chemin unique (la graine, la pousse…), terminé par un défi.
 class Level {
@@ -72,20 +73,29 @@ enum LevelStatus {
 }
 
 class LevelView {
-  const LevelView(this.level, this.states, this.status);
+  const LevelView(this.level, this.states, this.status, {this.behind = false});
 
   final Level level;
   final List<StopState> states;
   final LevelStatus status;
+
+  /// Niveau ajouté au chemin avant celui où l'enfant est déjà arrivé (« à découvrir ») :
+  /// il est ouvert, mais il ne bloque rien et ce n'est pas le niveau de l'enfant.
+  final bool behind;
 }
 
 /// Calcule l'état de chaque étape du chemin.
 /// Un niveau s'ouvre quand le précédent est terminé : défi réussi ET feu vert du parent.
-List<LevelView> computeJourney(List<Level> levels, Set<String> done, {bool unlockAll = false}) {
+/// [opened] : les niveaux que l'enfant a déjà ouverts une fois. Un niveau ouvert ne se
+/// referme jamais, même si on ajoute plus tard un niveau avant lui (docs/conception/technique.md,
+/// « Faire grandir le chemin »).
+List<LevelView> computeJourney(List<Level> levels, Set<String> done,
+    {bool unlockAll = false, Set<String> opened = const {}}) {
   final views = <LevelView>[];
   var previousComplete = true;
-  for (final level in levels) {
-    final unlocked = previousComplete || unlockAll;
+  for (var i = 0; i < levels.length; i++) {
+    final level = levels[i];
+    final unlocked = previousComplete || unlockAll || opened.contains(level.id);
     final states = unlocked
         ? computeStepStates(level.steps, done, unlockAll: unlockAll)
         : [for (final s in level.steps) s.isAvailable ? StopState.locked : StopState.soon];
@@ -99,17 +109,32 @@ List<LevelView> computeJourney(List<Level> levels, Set<String> done, {bool unloc
     } else {
       status = LevelStatus.waitingParent;
     }
-    views.add(LevelView(level, states, status));
+    final behind = status != LevelStatus.complete &&
+        levels.skip(i + 1).any((later) => opened.contains(later.id));
+    views.add(LevelView(level, states, status, behind: behind));
     previousComplete = status == LevelStatus.complete;
   }
   return views;
 }
 
-/// Le niveau où en est l'enfant : le premier qu'il n'a pas terminé (défi réussi et feu vert).
+/// Le chemin d'un enfant, tel qu'il le voit. Retient au passage les niveaux qu'il a ouverts
+/// lui-même (jamais ceux que le parent a débloqués pour essayer), pour qu'ils restent ouverts.
+List<LevelView> journeyOf(List<Level> levels, ProgressStore store) {
+  final opened = store.openedLevels;
+  final mine = computeJourney(levels, store.done, opened: opened);
+  store.rememberOpened([
+    for (final v in mine)
+      if (v.status != LevelStatus.locked) v.level.id,
+  ]);
+  return computeJourney(levels, store.done, unlockAll: store.unlockAll, opened: store.openedLevels);
+}
+
+/// Le niveau où en est l'enfant : le premier qu'il n'a pas terminé (défi réussi et feu vert),
+/// sans compter les niveaux « à découvrir » ajoutés avant lui.
 /// Même quand le parent a tout débloqué pour l'essayer, c'est bien son niveau à lui qui
 /// s'affiche, pas le dernier niveau ouvert.
 int currentLevelIndex(List<LevelView> views) {
-  final i = views.indexWhere((v) => v.status != LevelStatus.complete);
+  final i = views.indexWhere((v) => v.status != LevelStatus.complete && !v.behind);
   return i < 0 ? views.length - 1 : i;
 }
 

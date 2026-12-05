@@ -14,8 +14,10 @@ class ProgressStore extends ChangeNotifier {
   static const _gamesBase = 'jeux';   // les jeux de l'esprit (models/game_stats.dart)
   static const _intentionBase = 'intention';   // la bonne intention choisie au petit bilan du soir
   static const _veilleeBase = 'veillee';   // où en est l'enfant dans le Coran, les histoires et le bilan du soir
+  static const _openedBase = 'progress.opened';   // les niveaux déjà ouverts : ils ne se referment jamais
   static const _bases = [
     _doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase, _veilleeBase,
+    _openedBase,
   ];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
@@ -59,6 +61,7 @@ class ProgressStore extends ChangeNotifier {
       (prefs.getStringList(keyFor(profileId, _doneBase)) ?? const <String>[]).toSet();
 
   final Set<String> _done = {};
+  final Set<String> _opened = {};
 
   /// Date (AAAA-MM-JJ) à laquelle chaque étape a été terminée, pour « cette semaine ».
   final Map<String, String> _dates = {};
@@ -68,6 +71,16 @@ class ProgressStore extends ChangeNotifier {
   SharedPreferences? _prefs;
 
   Set<String> get done => Set.unmodifiable(_done);
+
+  /// Les niveaux que l'enfant a déjà ouverts (voir `journeyOf` dans journey.dart).
+  Set<String> get openedLevels => Set.unmodifiable(_opened);
+
+  /// Retient des niveaux ouverts. Rien ne se redessine : c'est une mémoire, pas un changement.
+  void rememberOpened(Iterable<String> levelIds) {
+    final before = _opened.length;
+    _opened.addAll(levelIds);
+    if (_opened.length != before) _prefs?.setStringList(_k(_openedBase), _opened.toList());
+  }
   bool get unlockAll => _unlockAll;
   String? get profileId => _profileId;
   SharedPreferences? get prefs => _prefs;
@@ -81,6 +94,7 @@ class ProgressStore extends ChangeNotifier {
   Future<void> load({String? profileId}) async {
     _profileId = profileId;
     _done.clear();
+    _opened.clear();
     _dates.clear();
     _unlockAll = false;
     _last = null;
@@ -89,6 +103,7 @@ class ProgressStore extends ChangeNotifier {
     try {
       _prefs ??= await SharedPreferences.getInstance();
       _done.addAll(_prefs!.getStringList(_k(_doneBase)) ?? const []);
+      _opened.addAll(_prefs!.getStringList(_k(_openedBase)) ?? const []);
       final dates = _prefs!.getString(_k(_datesBase));
       if (dates != null) {
         _dates.addAll((jsonDecode(dates) as Map<String, dynamic>).map((k, v) => MapEntry(k, v as String)));

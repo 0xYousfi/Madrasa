@@ -32,8 +32,7 @@ class LibraryScreen extends StatelessWidget {
             return ListenableBuilder(
               listenable: Listenable.merge([appState, progressStore]),
               builder: (context, _) {
-                final views = computeJourney(levels, progressStore.done,
-                    unlockAll: progressStore.unlockAll);
+                final views = journeyOf(levels, progressStore);
                 final stops = {for (final u in universes) u.id: libraryStops(views, u.id)};
                 return ListView(
                   padding: const EdgeInsets.fromLTRB(20, 18, 20, 24),
@@ -325,8 +324,7 @@ class UniverseMapScreen extends StatelessWidget {
               final stops = levels == null
                   ? const <(PathStep, StopState)>[]
                   : libraryStops(
-                      computeJourney(levels, progressStore.done,
-                          unlockAll: progressStore.unlockAll),
+                      journeyOf(levels, progressStore),
                       universeId);
               return Column(
                 children: [
