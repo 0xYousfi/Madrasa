@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demande-t-il.",
-      "dit": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. C'est quoi, ces heures ? demande-t-il."
+      "ecrit": "Sur le frigo, tu vois un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demandes-tu à Maman.",
+      "dit": "Sur le frigo, tu vois un papier avec cinq heures écrites. C'est quoi, ces heures ? demandes-tu à Maman."
     },
     {
       "id": "02",

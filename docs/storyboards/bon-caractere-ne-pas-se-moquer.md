@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Ibn Mas'oud n'est pas montré**, pas même ses jambes : l'arbre qui bouge suffit.
 - [ ] Les rieurs ne sont pas montrés.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

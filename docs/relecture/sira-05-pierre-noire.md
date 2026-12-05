@@ -14,9 +14,9 @@ Sulh : trouver une idée qui rend la paix à tous.
 
 ## Texte de la leçon
 - **Valeur :** Sulh, trouver une idée qui rend la paix à tous.
-- **Situation :** À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…
+- **Situation :** {enfant}, à la récré, tes copains et toi, vous vous disputez. Tout le monde veut être capitaine, et personne ne veut céder…
 - **Histoire :** Le Prophète ﷺ avait trente-cinq ans. Les gens de La Mecque reconstruisaient la Kaaba. Arrivés à la Pierre noire, ils se sont disputés. Chaque tribu voulait l'honneur de la remettre à sa place. Une tribu, c'est une très grande famille. La dispute devenait grave. Alors le plus âgé a proposé : le premier qui entrera choisira. Qui est entré ? Muhammad ﷺ ! Tous ont dit : c'est al-Amin, nous sommes d'accord ! Il a posé la pierre sur un tissu. Chaque tribu a tenu un bord. Ensemble, ils l'ont soulevée, puis il l'a placée lui-même. Une bonne idée peut rendre la paix à tous.
-- **Question :** « Comment Ilyes peut-il régler la dispute ? »
+- **Question :** « Comment peux-tu régler la dispute ? »
   - Crier plus fort que les autres (faux)
   - **Proposer que chacun soit capitaine à son tour (bonne réponse)**
   - Partir et ne plus jouer (faux)

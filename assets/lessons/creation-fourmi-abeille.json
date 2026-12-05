@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Au parc, Inès regarde une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.",
+    "text": "{enfant}, au parc avec Mamie, tu regardes une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.",
     "illustration": "fourmi_abeille",
     "illustration_alt": "Une file de fourmis sur le sol et une abeille sur une fleur, en gros plan"
   },

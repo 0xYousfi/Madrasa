@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Sami partage des bonbons entre ses deux petites sœurs. Il a envie d'en donner plus à l'une qu'à l'autre…",
-      "dit": "Sami partage des bonbons entre ses deux petites sœurs. Il a envie d'en donner plus à l'une qu'à l'autre…"
+      "ecrit": "Tu partages des bonbons entre tes deux cousines. Tu as envie d'en donner plus à l'une qu'à l'autre…",
+      "dit": "Tu partages des bonbons entre tes deux cousines. Tu as envie d'en donner plus à l'une qu'à l'autre…"
     },
     {
       "id": "02",
@@ -121,8 +121,8 @@
     },
     {
       "id": "14",
-      "ecrit": "Sami a six bonbons et deux sœurs. Que fait-il pour être juste ?",
-      "dit": "Sami a six bonbons et deux sœurs. Que fait-il pour être juste ?"
+      "ecrit": "Tu as six bonbons et deux cousines. Que fais-tu pour être juste ?",
+      "dit": "Tu as six bonbons et deux cousines. Que fais-tu pour être juste ?"
     }
   ]
 }

@@ -79,3 +79,11 @@ Les 18 leçons de La pousse sont passées à la famille. Plus de grand frère ni
 - **Vidéos :** 15 vidéos refaites (`v_famille_auto.py`, et `orphelin.py` pour l'orphelin). Exception assumée : dans « L'orphelin », **le nouveau** reste dessiné, car il est le sujet de la scène ; c'est l'enfant qui regarde (« tu ») qui n'est plus dessiné, la caméra s'approche du banc à sa place. Les mains qui comptent les piliers restent (le geste compte).
 - **Sans vidéo :** `bon-caractere-03-verite`, `pratique-01-pourquoi-ablutions` et `sira-04-al-amin` n'ont que le texte, réécrit.
 - **Papi raconte :** cinq histoires (le grand bateau de Nouh, Ibrahim regarde les étoiles, le petit garçon et son grand-père, le premier travail du Prophète ﷺ, celui à qui on peut tout confier).
+
+## Le niveau 3 en famille (5 décembre 2026)
+
+Les 21 leçons du Jeune arbre sont passées à la famille : on fait confiance à l'enfant (le porte-monnaie de Mamie, le secret d'une copine, le garage avec Papa, le Coran de Papi). Les autres enfants n'ont plus de prénom (« ta copine », « un camarade », « tes cousines »). La phrase des gestes de la prière perd ses accords : « Je me lève, je m'incline, je me prosterne : je prie comme le Prophète ﷺ ».
+
+- **Vidéos :** les 21 vidéos refaites sans personnage (`v_famille_auto.py`).
+- **Papi raconte :** cinq histoires (le puits de Zamzam et la maison d'Allah, Youssouf et la belle patience, Khadija et le voyage au Cham, le tissu qui a ramené la paix, la nuit où le Coran a commencé). Avec les niveaux 1 et 2, Papi a 14 histoires, une par épisode vécu sur le chemin.
+- **Test :** `test/famille_test.dart` vérifie maintenant toutes les leçons des niveaux 1 à 3.

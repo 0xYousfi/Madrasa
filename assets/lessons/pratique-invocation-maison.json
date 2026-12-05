@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Elias rentre de l'école en courant. Il ouvre la porte, lance son cartable, et file dans sa chambre !",
+    "text": "{enfant}, tu rentres de l'école en courant. Tu ouvres la porte, tu lances ton cartable, et tu files dans ta chambre !",
     "illustration": "porte_maison",
     "illustration_alt": "La porte d'entrée d'une maison, entrouverte, avec un paillasson et des chaussures rangées"
   },

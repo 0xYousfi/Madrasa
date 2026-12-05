@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Ni le Prophète ﷺ, ni an-Nu'man, ni son père ne sont montrés** : la maison, la boîte, la cour.
 - [ ] Sami est un enfant d'aujourd'hui.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

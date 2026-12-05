@@ -21,3 +21,7 @@
     ## Points à vérifier
     - [ ] **Aucun prophète montré** : des lanternes avec leurs noms.
 - [ ] La dernière lanterne n'a ni forme humaine ni visage.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

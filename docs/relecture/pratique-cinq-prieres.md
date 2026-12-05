@@ -14,7 +14,7 @@ Salat : cinq rendez-vous avec Allah chaque jour.
 
 ## Texte de la leçon
 - **Valeur :** Salat, cinq rendez-vous avec Allah chaque jour.
-- **Situation :** Sur le frigo, Rayan voit un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demande-t-il.
+- **Situation :** {enfant}, sur le frigo, tu vois un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demandes-tu à Maman.
 - **Histoire :** Chaque jour, le musulman prie cinq fois. Le Fajr, à l'aube. Le Dhouhr, vers midi. Le 'Asr, l'après-midi. Le Maghrib, quand le soleil se couche. Et le 'Icha, quand la nuit est tombée. Un jour, le Prophète ﷺ a posé une question à ses compagnons. Une rivière coule devant ta porte. Tu t'y laves cinq fois par jour. Restera-t-il de la saleté sur toi ? Qu'en penses-tu ? Ils ont dit : non, rien ! Il a dit : c'est comme les cinq prières : par elles, Allah efface les fautes. Cinq prières, cinq rendez-vous avec Allah.
 - **Question :** « Quelle prière fait-on quand le soleil se couche ? »
   - Le Fajr (faux)

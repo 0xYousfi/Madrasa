@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Le voisin de Hamza n'a pas la même religion que lui. Ils jouent souvent ensemble au ballon.",
+    "text": "{enfant}, ton voisin n'a pas la même religion que toi. Vous jouez souvent ensemble au ballon.",
     "illustration": "deux_chemins",
     "illustration_alt": "Deux chemins qui partent d'un même jardin fleuri, sous un ciel clair"
   },

@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Le Prophète ﷺ n'est pas montré** ; les chefs de Quraych non plus.
 - [ ] Les idoles sont floues et lointaines, sans détail.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

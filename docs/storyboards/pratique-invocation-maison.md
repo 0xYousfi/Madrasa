@@ -21,3 +21,7 @@
     ## Points à vérifier
     - [ ] Le Chaytane n'est pas dessiné.
 - [ ] Elias est un enfant d'aujourd'hui.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

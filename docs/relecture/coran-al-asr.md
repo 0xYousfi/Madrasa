@@ -14,7 +14,7 @@ Waqt : remplir son temps de bien.
 
 ## Texte de la leçon
 - **Valeur :** Waqt, remplir son temps de bien.
-- **Situation :** Yanis a passé tout l'après-midi sur la tablette. Le soir, il se demande : qu'ai-je fait de ma journée ?
+- **Situation :** {enfant}, tu as passé tout l'après-midi sur la tablette. Le soir, tu te demandes : qu'ai-je fait de ma journée ?
 - **Histoire :** Al-'Asr est une petite sourate de trois versets. Allah commence par jurer par le temps. Le temps est précieux : une minute passée ne revient jamais. Puis Allah dit que l'homme est perdant. Tout le monde ? Non ! Sauf ceux qui ont quatre choses. Ils croient en Allah. Ils font de bonnes actions. Ils se conseillent la vérité. Et ils se conseillent la patience. Quatre choses pour ne rien perdre de son temps ! Mon temps est précieux : je le remplis de bien.
 - **Question :** « Selon al-'Asr, qui ne perd pas son temps ? »
   - Celui qui joue toute la journée (faux)

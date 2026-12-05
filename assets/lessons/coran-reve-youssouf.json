@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Au réveil, Inès a envie de raconter son rêve. Elle a rêvé qu'elle volait au-dessus de sa ville !",
+    "text": "{enfant}, au réveil, tu as envie de raconter ton rêve à Maman. Tu as rêvé que tu volais au-dessus de ta ville !",
     "illustration": "onze_etoiles",
     "illustration_alt": "Un ciel de nuit avec onze étoiles, la lune et le lever du soleil"
   },

@@ -114,7 +114,7 @@ def plan_gestes(film):
         ('01_mosquee', mosque_rows, ['01'], 0.8, 0.8, dict(top=True)),
         ('02_medine', lambda c, t, d, m: medina(c, t, mosque=True, door=0.0), ['02', '03', '04'], 0.6, 0.6, dict(top=True)),
         ('03_gestes', prayer, ['05', '06', '07', '08', '09', '10', '11', '12'], 0.6, 1.4, dict(top=True)),
-        ('04_retenir', lambda c, t, d, m: refrain(c, t, 'Debout, incliné, prosterné, assis.', color=PRAT, bg=PRAT_BG,
+        ('04_retenir', lambda c, t, d, m: refrain(c, t, 'Je me lève, je m\'incline, je me prosterne.', color=PRAT, bg=PRAT_BG,
                                                   arabic='اللَّهُ أَكْبَرُ'), ['13'], 0.6, 1.8, dict(no_caption=True)),
         ('05_question', lambda c, t, d, m: question_card(c, t, ['Comment s\'appelle le geste où', 'l\'on pose le front par terre ?'],
                                                          fig(RAYAN)), ['14'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),

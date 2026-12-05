@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Sur le frigo, Rayan voit un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demande-t-il.",
+    "text": "{enfant}, sur le frigo, tu vois un papier avec cinq heures écrites. « C'est quoi, ces heures ? » demandes-tu à Maman.",
     "illustration": "soleil_cinq_moments",
     "illustration_alt": "Le soleil à cinq moments de la journée au-dessus d'une ville, de l'aube à la nuit"
   },

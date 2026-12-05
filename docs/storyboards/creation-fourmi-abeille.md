@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Soulaymane et son armée ne sont pas montrés** : la poussière au loin, une lumière.
 - [ ] Aucun soldat dessiné.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

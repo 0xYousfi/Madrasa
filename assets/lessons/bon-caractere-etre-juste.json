@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Sami partage des bonbons entre ses deux petites sœurs. Il a envie d'en donner plus à l'une qu'à l'autre…",
+    "text": "{enfant}, tu partages des bonbons entre tes deux cousines. Tu as envie d'en donner plus à l'une qu'à l'autre…",
     "illustration": "bonbons_partage",
     "illustration_alt": "Six bonbons colorés répartis en deux petits tas égaux sur une table"
   },
@@ -30,7 +30,7 @@
     }
   ],
   "question": {
-    "prompt": "Sami a six bonbons et deux sœurs. Que fait-il pour être juste ?",
+    "prompt": "Tu as six bonbons et deux cousines. Que fais-tu pour être juste ?",
     "choices": [
       {
         "text": "Cinq pour l'une, un pour l'autre",
@@ -43,9 +43,9 @@
         "feedback": "Oui ! Chacune a la même part : c'est juste."
       },
       {
-        "text": "Il les garde tous",
+        "text": "Je les garde tous",
         "correct": false,
-        "feedback": "Il voulait partager ! Comment faire pour que ce soit juste ?"
+        "feedback": "Tu voulais partager ! Comment faire pour que ce soit juste ?"
       }
     ]
   },

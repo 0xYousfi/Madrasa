@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?",
-      "dit": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?"
+      "ecrit": "Tu ouvres ton premier livre de lecture. Tu as un peu peur : sauras-tu lire tous ces mots ?",
+      "dit": "Tu ouvres ton premier livre de lecture. Tu as un peu peur : sauras-tu lire tous ces mots ?"
     },
     {
       "id": "02",

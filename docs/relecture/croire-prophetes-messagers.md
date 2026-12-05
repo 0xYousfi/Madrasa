@@ -14,7 +14,7 @@ Iman : croire en tous les prophètes d'Allah.
 
 ## Texte de la leçon
 - **Valeur :** Iman, croire en tous les prophètes d'Allah.
-- **Situation :** Lina compte sur ses doigts les prophètes qu'elle connaît : Adam, Nouh, Ibrahim… Mais combien y en a-t-il ?
+- **Situation :** {enfant}, tu comptes sur tes doigts les prophètes que tu connais : Adam, Nouh, Ibrahim… Mais combien y en a-t-il ?
 - **Histoire :** Allah a envoyé des messagers à beaucoup de peuples. Chacun disait la même chose : adorez Allah, Lui seul. Il y a eu Adam, Nouh, Ibrahim, Moussa, 'Issa, et beaucoup d'autres. Allah nous a raconté l'histoire de certains, pas de tous. Le dernier, c'est Muhammad ﷺ : après lui, plus de prophète. Le Prophète ﷺ a dit : les prophètes sont des frères, et leur religion est une. Nous les aimons, et nous croyons en eux tous. Après leur nom, on ajoute : 'alayhi s-salam, que la paix soit sur lui. Des prophètes frères, un seul message : adorer Allah.
 - **Question :** « Qui est le dernier des prophètes ? »
   - Ibrahim (faux)

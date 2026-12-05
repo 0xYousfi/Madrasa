@@ -14,7 +14,7 @@ Dhikr : se souvenir d'Allah à chaque porte.
 
 ## Texte de la leçon
 - **Valeur :** Dhikr, se souvenir d'Allah à chaque porte.
-- **Situation :** Elias rentre de l'école en courant. Il ouvre la porte, lance son cartable, et file dans sa chambre !
+- **Situation :** {enfant}, tu rentres de l'école en courant. Tu ouvres la porte, tu lances ton cartable, et tu files dans ta chambre !
 - **Histoire :** Quand on rentre à la maison, que dit-on ? Le Prophète ﷺ nous a appris à dire le nom d'Allah en entrant. Alors, a-t-il dit, le Chaytane ne trouve pas de place pour la nuit chez nous ! Puis on salue ceux qui sont là : as-salamou 'alaykoum. Et quand on sort ? On dit : Bismillah, tawakkaltou 'ala Allah. Au nom d'Allah, je compte sur Allah. Le Prophète ﷺ a dit qu'on lui répond alors : tu es guidé et protégé. Une porte, un nom : Allah, en entrant comme en sortant. J'entre avec Bismillah, je sors avec Bismillah.
 - **Question :** « Que dit-on en sortant de la maison ? »
   - Rien, on part vite (faux)

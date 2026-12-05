@@ -14,7 +14,7 @@ Ikhlas : faire de son mieux pour qu'Allah accepte.
 
 ## Texte de la leçon
 - **Valeur :** Ikhlas, faire de son mieux pour qu'Allah accepte.
-- **Situation :** Avec son papa, Elias range le garage. Il porte les cartons un par un, et il a très chaud !
+- **Situation :** {enfant}, avec Papa, tu ranges le garage. Tu portes les cartons un par un, et tu as très chaud !
 - **Histoire :** Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la Kaaba. Ibrahim et son fils Ismaïl se sont mis au travail. Ismaïl apportait les pierres. Ibrahim les posait, une par une. Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer. Et pendant qu'ils travaillaient, que disaient-ils ? Notre Seigneur, accepte cela de notre part ! Tu es Celui qui entend, Celui qui sait. Ils ne voulaient pas de bravos. Ils voulaient qu'Allah accepte leur travail. Je fais de mon mieux, et je demande à Allah d'accepter.
 - **Question :** « Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ? »
   - Que tout le monde les applaudisse (faux)

@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Le Paradis n'est pas décrit au-delà du texte** : un fleuve et des arbres, présentés comme une image.
 - [ ] Aucun personnage dans la mosquée.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

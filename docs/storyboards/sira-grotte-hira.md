@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Ni le Prophète ﷺ, ni Jibril, ni Khadija ne sont montrés** : la grotte, la lumière, la maison.
 - [ ] Jibril n'a ni forme ni ailes dessinées : seulement de la lumière.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

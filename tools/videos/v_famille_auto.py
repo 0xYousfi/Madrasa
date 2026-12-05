@@ -27,6 +27,10 @@ NEW_Q = {
     'croire-allah-entend-voit': ['Tu parles à Allah tout bas.', "Est-ce qu'Allah t'entend ?"],
     'coran-al-falaq': ['Tu as peur du noir.', 'Que peux-tu faire ?'],
     'bon-caractere-respecter-parents': ['Tu as envie de dire « Pfff ! ».', 'Que dit le Coran ?'],
+    'bon-caractere-garder-secret': ['Les copains veulent connaître', 'la surprise de ta copine.', 'Que fais-tu ?'],
+    'bon-caractere-etre-juste': ['Tu as six bonbons et deux cousines.', 'Que fais-tu pour être juste ?'],
+    'sira-05-pierre-noire': ['Comment peux-tu', 'régler la dispute ?'],
+    'bon-caractere-ne-pas-se-moquer': ["Des enfants rient des lunettes", "d'un camarade. Que fais-tu ?"],
 }
 VIDEO = None
 _question_card = decors.question_card

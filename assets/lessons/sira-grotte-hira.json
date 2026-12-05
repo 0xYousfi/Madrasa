@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "Sami ouvre son premier livre de lecture. Il a un peu peur : saura-t-il lire tous ces mots ?",
+    "text": "{enfant}, tu ouvres ton premier livre de lecture. Tu as un peu peur : sauras-tu lire tous ces mots ?",
     "illustration": "grotte_hira",
     "illustration_alt": "L'entrée d'une petite grotte au sommet d'une montagne, au-dessus de La Mecque, la nuit"
   },

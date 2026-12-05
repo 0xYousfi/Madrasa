@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Dans un livre d'images en arabe, Lina voit une grenouille, un tambour et une boîte.
+- **Situation :** {enfant}, dans un livre d'images arabe, tu vois une grenouille, un tambour, une boîte.
 - **Histoire :** Voici quatre lettres « lourdes » : on les dit avec une grosse voix, la bouche bien ronde. ص (sad) a une petite boucle et une dent. Comme dans صُنْدُوق (soundouq) : la boîte ! ض (dad) est pareille, avec un point au-dessus. Comme dans ضِفْدَع (difda') : la grenouille ! Puis ط (ta) : une boucle et un bâton. Comme dans طَبْل (tabl) : le tambour ! Et ظ (dha) : la même, avec un point. Comme dans ظَرْف (dharf) : l'enveloppe ! Une boucle et une dent, une boucle et un bâton.
 - **Question :** « Quel mot veut dire « la grenouille » en arabe ? »
   - صُنْدُوق (faux)

@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, lire les lettres avec leurs voyelles.
-- **Situation :** Dans le Coran de la maison, Lina voit de petits traits autour des lettres. À quoi servent-ils ?
+- **Situation :** {enfant}, dans le Coran de Papi, tu vois de petits traits autour des lettres. À quoi servent-ils ?
 - **Histoire :** Les lettres arabes ont besoin de petits signes pour chanter : ce sont les voyelles. La fatha est un petit trait au-dessus. Elle fait « a » : بَ, ba ! La kasra est un petit trait en dessous. Elle fait « i » : بِ, bi ! La damma est une petite boucle au-dessus, comme un petit و. Elle fait « ou » : بُ, bou ! Sans voyelle, on ne sait pas comment dire la lettre. Avec elles, tu peux lire. Essaie : تَ, تِ, تُ ! Fatha « a », kasra « i », damma « ou ».
 - **Question :** « Comment se lit بِ ? »
   - ba (faux)

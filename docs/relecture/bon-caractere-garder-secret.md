@@ -14,12 +14,12 @@ Amana : garder un secret qu'on nous confie.
 
 ## Texte de la leçon
 - **Valeur :** Amana, garder un secret qu'on nous confie.
-- **Situation :** Maya a confié un secret à Inès : elle prépare une surprise pour sa maman. À la récré, les autres veulent savoir.
-- **Histoire :** Anas était un enfant qui aidait le Prophète ﷺ, à Médine. Un jour, il jouait avec d'autres enfants. Le Prophète ﷺ est arrivé, et leur a dit salam. Puis il a envoyé Anas faire une course. Anas est rentré en retard chez sa maman. Elle lui a demandé : qu'est-ce qui t'a retenu ? Une course pour le Prophète ﷺ. Et c'était quoi ? Qu'aurais-tu répondu ? Anas a dit : c'est un secret. Sa maman a dit : alors ne le dis à personne. Et Anas ne l'a jamais dit. Mais un secret qui fait peur ou mal, on le dit à papa ou maman. Un secret qu'on me confie, je le garde.
-- **Question :** « Les copains veulent connaître la surprise de Maya. Que fait Inès ? »
-  - Elle la raconte à tout le monde (faux)
-  - **Elle garde le secret, comme Anas (bonne réponse)**
-  - Elle en raconte juste un petit bout (faux)
+- **Situation :** {enfant}, ta copine t'a confié un secret : elle prépare une surprise pour sa Maman. À la récré, les autres veulent savoir.
+- **Histoire :** Anas était un enfant qui aidait le Prophète ﷺ, à Médine. Un jour, il jouait avec d'autres enfants. Le Prophète ﷺ est arrivé, et leur a dit salam. Puis il a envoyé Anas faire une course. Anas est rentré en retard chez sa maman. Elle lui a demandé : qu'est-ce qui t'a retenu ? Une course pour le Prophète ﷺ. Et c'était quoi ? Qu'aurais-tu répondu ? Anas a dit : c'est un secret. Sa maman a dit : alors ne le dis à personne. Et Anas ne l'a jamais dit. Mais un secret qui fait peur ou mal, on le dit à Papa ou Maman. Un secret qu'on me confie, je le garde.
+- **Question :** « Les copains veulent connaître la surprise de ta copine. Que fais-tu ? »
+  - Je la raconte à tout le monde (faux)
+  - **Je garde le secret, comme Anas (bonne réponse)**
+  - J'en raconte juste un petit bout (faux)
 - **Mission :** Aujourd'hui, si on te confie un secret joyeux ou un objet, garde-le bien.
 - **Conseil aux parents :** Faites la différence avec lui : un secret joyeux (une surprise) se garde ; un secret qui rend triste, qui fait peur, ou qu'un adulte demande de cacher aux parents se dit toujours à papa ou maman. Personne n'a le droit de lui demander de vous cacher quelque chose.
 - **Illustration :** Une petite boîte fermée avec un ruban, posée sur un banc d'école (aucun personnage).

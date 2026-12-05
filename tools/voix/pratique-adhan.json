@@ -4,11 +4,11 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Chez sa grand-mère, Rayan entend une voix qui s'élève : « Allahou akbar ! » Il se demande ce que c'est.",
+      "ecrit": "Chez Mamie, tu entends une voix qui s'élève : « Allahou akbar ! » Tu te demandes ce que c'est.",
       "dit": [
         [
           "fr",
-          "Chez sa grand-mère, Rayan entend une voix qui s'élève :"
+          "Chez Mamie, tu entends une voix qui s'élève :"
         ],
         [
           "enreg",
@@ -17,7 +17,7 @@
         ],
         [
           "fr",
-          "! Il se demande ce que c'est."
+          "! Tu te demandes ce que c'est."
         ]
       ]
     },

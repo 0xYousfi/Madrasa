@@ -23,20 +23,18 @@ void main() {
     });
   });
 
-  // Les leçons déjà passées à la famille (docs/histoire/famille.md) : la liste grandit
-  // série après série, jusqu'à ce que toutes les leçons y soient.
-  const enFamille = {
-    'croire-allah-createur', 'pratique-invocation-repas', 'coran-adam', 'pratique-bismillah',
-    'arabe-01-lettre-alif', 'bon-caractere-salam', 'coran-al-fatiha', 'sira-naissance', 'arabe-02-lettre-ba',
-    'pratique-proprete', 'bon-caractere-merci', 'croire-allah-unique', 'coran-al-ikhlas',
-    'bon-caractere-partager', 'arabe-lettre-ta', 'creation-soleil-lune', 'sira-chez-halima', 'arabe-lettre-tha',
-    'coran-an-nas', 'bon-caractere-03-verite', 'sira-01-orphelin', 'arabe-lettres-jim-ha-kha',
-    'croire-allah-entend-voit', 'pratique-01-pourquoi-ablutions', 'croire-les-anges',
-    'bon-caractere-aider-maison', 'pratique-invocations-coucher-reveil', 'coran-nouh-arche', 'coran-al-falaq',
-    'bon-caractere-respecter-parents', 'sira-jeune-berger', 'pratique-cinq-piliers', 'arabe-lettres-dal-dhal',
-    'coran-ibrahim-pere', 'sira-04-al-amin', 'creation-eau-vie',
+  // Les leçons déjà passées à la famille (docs/histoire/famille.md) : celles des niveaux 1 à 3.
+  // Les niveaux 4 et 5 s'écriront directement en famille.
+  final path = jsonDecode(File('assets/path.json').readAsStringSync()) as Map<String, dynamic>;
+  final enFamille = {
+    for (final level in (path['levels'] as List).take(3))
+      for (final step in (level as Map<String, dynamic>)['steps'] as List)
+        if ((step as Map<String, dynamic>)['lesson'] != null) step['lesson'] as String,
   };
-  const inventes = ['Adam', 'Nour', 'Sami', 'Lina', 'Inès', 'Yanis', 'Rayan', 'Ayoub', 'Yasmine', 'Elias', 'Ilyes', 'Léo'];
+  const inventes = [
+    'Adam', 'Nour', 'Sami', 'Lina', 'Inès', 'Yanis', 'Rayan', 'Ayoub', 'Yasmine', 'Elias', 'Ilyes', 'Léo',
+    'Maya', 'Hamza', 'Sofia', 'Théo',
+  ];
 
   test('les leçons en famille n\'ont plus d\'enfant inventé', () {
     for (final id in enFamille) {
@@ -50,8 +48,10 @@ void main() {
       for (final n in inventes) {
         // « Adam », le prophète, peut être nommé dans la question et les retours : on ne
         // cherche l'enfant inventé « Adam » que dans la situation.
+        // (« Adam, Nouh, Ibrahim… » : la liste des prophètes n'est pas un enfant.)
         final texte = n == 'Adam' ? situation : cadre;
-        expect(RegExp('\\b$n\\b').hasMatch(texte), isFalse, reason: '$id : $n');
+        final motif = n == 'Adam' ? r'\bAdam\b(?!, Nouh)' : '\\b$n\\b';
+        expect(RegExp(motif).hasMatch(texte), isFalse, reason: '$id : $n');
       }
     }
   });

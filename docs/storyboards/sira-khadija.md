@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Ni Khadija, ni le Prophète ﷺ, ni Maysara ne sont montrés** : marché, caravane, maison.
 - [ ] La caravane est vue de très loin : aucun cavalier distinct.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "À la récré, des enfants rient des grosses lunettes de Théo. Ilyes a envie de rire aussi…",
-      "dit": "À la récré, des enfants rient des grosses lunettes de Théo. Ilyes a envie de rire aussi…"
+      "ecrit": "À la récré, des enfants rient des grosses lunettes d'un camarade. Tu as envie de rire aussi…",
+      "dit": "À la récré, des enfants rient des grosses lunettes d'un camarade. Tu as envie de rire aussi…"
     },
     {
       "id": "02",
@@ -144,8 +144,8 @@
     },
     {
       "id": "13",
-      "ecrit": "Des enfants rient des lunettes de Théo. Que fait Ilyes ?",
-      "dit": "Des enfants rient des lunettes de Théo. Que fait Ilyes ?"
+      "ecrit": "Des enfants rient des lunettes d'un camarade. Que fais-tu ?",
+      "dit": "Des enfants rient des lunettes d'un camarade. Que fais-tu ?"
     }
   ]
 }

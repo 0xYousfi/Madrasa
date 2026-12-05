@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…",
+    "text": "{enfant}, à la récré, tes copains et toi, vous vous disputez. Tout le monde veut être capitaine, et personne ne veut céder…",
     "illustration": "tissu_pierre",
     "illustration_alt": "Une grande pierre noire posée au milieu d'un tissu, devant la Kaaba en construction"
   },
@@ -30,7 +30,7 @@
     }
   ],
   "question": {
-    "prompt": "Comment Ilyes peut-il régler la dispute ?",
+    "prompt": "Comment peux-tu régler la dispute ?",
     "choices": [
       {
         "text": "Crier plus fort que les autres",

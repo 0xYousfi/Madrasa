@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !",
-      "dit": "À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !"
+      "ecrit": "À la mosquée avec Papa, tu regardes les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !",
+      "dit": "À la mosquée avec Papa, tu regardes les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !"
     },
     {
       "id": "02",
@@ -157,11 +157,11 @@
     },
     {
       "id": "13",
-      "ecrit": "Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ.",
+      "ecrit": "Je me lève, je m'incline, je me prosterne : je prie comme le Prophète ﷺ.",
       "dit": [
         [
           "fr",
-          "Debout, incliné, prosterné, assis : je prie comme le Prophète"
+          "Je me lève, je m'incline, je me prosterne : je prie comme le Prophète"
         ],
         [
           "enreg",

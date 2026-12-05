@@ -14,7 +14,7 @@ Naf' : penser aux autres et être utile.
 
 ## Texte de la leçon
 - **Valeur :** Naf', penser aux autres et être utile.
-- **Situation :** Au parc, Inès regarde une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.
+- **Situation :** {enfant}, au parc avec Mamie, tu regardes une file de fourmis porter des miettes. Au-dessus, une abeille butine une fleur.
 - **Histoire :** Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite fourmi l'a vue arriver. Elle a dit aux autres : rentrez vite chez vous, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'abeille ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, de toutes les couleurs. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. Comme la fourmi et l'abeille, je pense aux autres.
 - **Question :** « Qu'a fait la petite fourmi en voyant l'armée arriver ? »
   - **Elle a prévenu les autres fourmis (bonne réponse)**

@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
 
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
-- **Situation :** Au marché, Yasmine voit des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.
+- **Situation :** {enfant}, au marché avec Papa, tu vois des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.
 - **Histoire :** Voici quatre lettres, en deux familles. ر (ra) est une petite vague qui glisse vers le bas. Comme dans رُمَّان (roummane) : la grenade ! ز (zay) est pareille, avec un point au-dessus. Comme dans زَيْتُون (zaytoune) : l'olive ! Comme د et ذ, elles ne se lient jamais à la lettre suivante. Puis س (sine) : trois petites dents. Comme dans سَمَك (samak) : le poisson ! Et ش (chine) : les mêmes dents, avec trois points au-dessus. Comme dans شَمْس (chams) : le soleil ! ر ز : une vague ; س ش : trois dents.
 - **Question :** « Quel mot veut dire « le soleil » en arabe ? »
   - سَمَك (faux)

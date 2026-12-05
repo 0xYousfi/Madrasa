@@ -14,7 +14,7 @@ Amana : être digne de confiance.
 
 ## Texte de la leçon
 - **Valeur :** Amana, être digne de confiance.
-- **Situation :** Mamie confie son porte-monnaie à Sofia pour acheter le pain. Sofia rapporte toute la monnaie, jusqu'au dernier centime.
+- **Situation :** {enfant}, Mamie te confie son porte-monnaie pour acheter le pain. Tu rapportes toute la monnaie, jusqu'au dernier centime.
 - **Histoire :** À La Mecque vivait une femme respectée et riche : Khadija. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était Muhammad ﷺ. Elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. La confiance se gagne en étant honnête.
 - **Question :** « Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ? »
   - Parce qu'il était le plus fort (faux)

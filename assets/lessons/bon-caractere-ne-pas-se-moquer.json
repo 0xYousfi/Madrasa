@@ -11,7 +11,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "À la récré, des enfants rient des grosses lunettes de Théo. Ilyes a envie de rire aussi…",
+    "text": "{enfant}, à la récré, des enfants rient des grosses lunettes d'un camarade. Tu as envie de rire aussi…",
     "illustration": "arbre_arak",
     "illustration_alt": "Un arbre d'arak au bord d'un chemin, ses branches qui bougent dans le vent"
   },
@@ -35,20 +35,20 @@
     }
   ],
   "question": {
-    "prompt": "Des enfants rient des lunettes de Théo. Que fait Ilyes ?",
+    "prompt": "Des enfants rient des lunettes d'un camarade. Que fais-tu ?",
     "choices": [
       {
-        "text": "Il rit avec eux",
+        "text": "Je ris avec eux",
         "correct": false,
-        "feedback": "Théo serait triste. Que dit le Coran sur la moquerie ?"
+        "feedback": "Ton camarade serait triste. Que dit le Coran sur la moquerie ?"
       },
       {
-        "text": "Il ne rit pas, et il va jouer avec Théo",
+        "text": "Je ne ris pas, et je vais jouer avec lui",
         "correct": true,
         "feedback": "Oui ! Pour Allah, ce qui compte, c'est le cœur."
       },
       {
-        "text": "Il trouve un surnom drôle pour Théo",
+        "text": "Je trouve un surnom drôle pour lui",
         "correct": false,
         "feedback": "Un surnom qui blesse, c'est aussi de la moquerie. Cherche encore !"
       }

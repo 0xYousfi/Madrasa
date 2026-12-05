@@ -9,13 +9,13 @@ Salat : prier comme le Prophète ﷺ priait.
 - Valeur : salat, prier comme le Prophète ﷺ priait.
 - Ce que l'enfant ressent : qu'il peut déjà faire les gestes de la prière, comme les grands.
 - Image forte : le front posé par terre, au plus près d'Allah (Muslim).
-- Phrase à retenir : « Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ. »
+- Phrase à retenir : « Je me lève, je m'incline, je me prosterne : je prie comme le Prophète ﷺ. »
 - Geste : prier à côté d'un parent et faire les mêmes gestes.
 
 ## Texte de la leçon
 - **Valeur :** Salat, prier comme le Prophète ﷺ priait.
-- **Situation :** À la mosquée, Rayan regarde les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !
-- **Histoire :** Des jeunes étaient venus apprendre auprès du Prophète ﷺ. Avant leur départ, il leur a dit : priez comme vous m'avez vu prier. Alors, comment priait-il ? On se tourne vers la Kaaba, debout. On lève les mains et on dit : Allahou akbar. On s'incline, les mains sur les genoux : c'est le roukou'. On se relève. Puis on pose le front par terre : c'est le soujoud. Le Prophète ﷺ a dit que là, on est le plus proche d'Allah. On s'assoit. À la fin, on dit le salam à droite, puis à gauche. Debout, incliné, prosterné, assis : je prie comme le Prophète ﷺ.
+- **Situation :** {enfant}, à la mosquée avec Papa, tu regardes les gens prier en rangs. Tout le monde fait les mêmes gestes, en même temps !
+- **Histoire :** Des jeunes étaient venus apprendre auprès du Prophète ﷺ. Avant leur départ, il leur a dit : priez comme vous m'avez vu prier. Alors, comment priait-il ? On se tourne vers la Kaaba, debout. On lève les mains et on dit : Allahou akbar. On s'incline, les mains sur les genoux : c'est le roukou'. On se relève. Puis on pose le front par terre : c'est le soujoud. Le Prophète ﷺ a dit que là, on est le plus proche d'Allah. On s'assoit. À la fin, on dit le salam à droite, puis à gauche. Je me lève, je m'incline, je me prosterne : je prie comme le Prophète ﷺ.
 - **Question :** « Comment s'appelle le geste où l'on pose le front par terre ? »
   - Le roukou' (faux)
   - **Le soujoud (bonne réponse)**

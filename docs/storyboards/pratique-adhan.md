@@ -22,3 +22,7 @@
     ## Points à vérifier
     - [ ] **Bilal n'est pas montré** : seulement le toit et la lumière.
 - [ ] Adhan : un enregistrement libre de droits, à choisir par le comité.
+
+## En famille (5 décembre 2026)
+
+La situation est maintenant vécue par l'enfant (« tu ») avec sa famille. Plus aucun personnage dessiné : la caméra voit ce que l'enfant voit (`docs/histoire/famille.md`).

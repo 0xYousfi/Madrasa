@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…",
-      "dit": "À la récré, Ilyes et ses copains se disputent. Tout le monde veut être capitaine, et personne ne veut céder…"
+      "ecrit": "À la récré, tes copains et toi, vous vous disputez. Tout le monde veut être capitaine, et personne ne veut céder…",
+      "dit": "À la récré, tes copains et toi, vous vous disputez. Tout le monde veut être capitaine, et personne ne veut céder…"
     },
     {
       "id": "02",
@@ -136,8 +136,8 @@
     },
     {
       "id": "16",
-      "ecrit": "Comment Ilyes peut-il régler la dispute ?",
-      "dit": "Comment Ilyes peut-il régler la dispute ?"
+      "ecrit": "Comment peux-tu régler la dispute ?",
+      "dit": "Comment peux-tu régler la dispute ?"
     }
   ]
 }
