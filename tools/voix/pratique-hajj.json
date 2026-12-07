@@ -1,0 +1,253 @@
+{
+  "video": "pratique-hajj",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Mamie revient de La Mecque. Elle t'offre une petite bouteille d'eau de Zamzam.",
+      "dit": "Mamie revient de La Mecque. Elle t'offre une petite bouteille d'eau de Zamzam."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Hajj est le cinquième pilier de l'islam.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "hajj",
+          "Hajj"
+        ],
+        [
+          "fr",
+          "est le cinquième pilier de l'islam."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Une fois dans sa vie, celui qui le peut va à La Mecque.",
+      "dit": "Une fois dans sa vie, celui qui le peut va à La Mecque."
+    },
+    {
+      "id": "04",
+      "ecrit": "Des musulmans arrivent du monde entier !",
+      "dit": "Des musulmans arrivent du monde entier !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah l'avait annoncé à Ibrahim : ils viendront de partout.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'avait annoncé à"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          ": ils viendront de partout."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Les hommes portent deux tissus blancs : tout le monde se ressemble.",
+      "dit": "Les hommes portent deux tissus blancs : tout le monde se ressemble."
+    },
+    {
+      "id": "07",
+      "ecrit": "Ils disent : Labbayka Llahoumma labbayk !",
+      "dit": [
+        [
+          "fr",
+          "Ils disent :"
+        ],
+        [
+          "enreg",
+          "talbiya",
+          "Labbaïka Llahoumma labbaïk"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Me voici, ô Allah, me voici !",
+      "dit": [
+        [
+          "fr",
+          "Me voici, ô"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", me voici !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils tournent sept fois autour de la Kaaba.",
+      "dit": [
+        [
+          "fr",
+          "Ils tournent sept fois autour de la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ils marchent entre Safa et Marwa, comme Hajar.",
+      "dit": [
+        [
+          "fr",
+          "Ils marchent entre"
+        ],
+        [
+          "enreg",
+          "safa_marwa",
+          "Safa et Marwa"
+        ],
+        [
+          "fr",
+          ", comme"
+        ],
+        [
+          "enreg",
+          "hajar",
+          "Hajar"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Ils se tiennent à Arafat, et ils invoquent Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ils se tiennent à"
+        ],
+        [
+          "enreg",
+          "arafat",
+          "Arafat"
+        ],
+        [
+          "fr",
+          ", et ils invoquent"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : la récompense d'un"
+        ],
+        [
+          "enreg",
+          "hajj",
+          "hajj"
+        ],
+        [
+          "fr",
+          "accepté, c'est le Paradis."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Labbayka Llahoumma labbayk : me voici, ô Allah !",
+      "dit": [
+        [
+          "enreg",
+          "talbiya",
+          "Labbaïka Llahoumma labbaïk"
+        ],
+        [
+          "fr",
+          ": me voici, ô"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Que disent les pèlerins pendant le Hajj ?",
+      "dit": [
+        [
+          "fr",
+          "Que disent les pèlerins pendant le"
+        ],
+        [
+          "enreg",
+          "hajj",
+          "Hajj"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
