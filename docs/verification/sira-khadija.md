@@ -1,14 +1,14 @@
 # Vérification des sources : Le mariage avec Khadija
 
-    **Verdict : conforme, sous réserve du comité** · 13 phrases d'histoire : 11 fond sourcé, 2 cadre, 0 sans source
+**Verdict : conforme, sous réserve du comité** · 13 phrases d'histoire : 11 fond sourcé, 2 cadre, 0 sans source
 
-    ## Première passe
-    Retirés avant écriture : les récits merveilleux du voyage (le moine, les anges qui font de l'ombre), et toute émotion prêtée à Khadija ou au Prophète ﷺ.
+## Première passe
+Retirés avant écriture : les récits merveilleux du voyage (le moine, les anges qui font de l'ombre), et toute émotion prêtée à Khadija ou au Prophète ﷺ.
 
-    ## Phrase par phrase
-    | # | Phrase | Case | Source ou justification |
-    | --- | --- | --- | --- |
-    | 1 | À La Mecque vivait une femme respectée et riche : Khadija. | F | Ibn Hicham, récit d'Ibn Ishaq |
+## Phrase par phrase
+| # | Phrase | Case | Source ou justification |
+| --- | --- | --- | --- |
+| 1 | À La Mecque vivait une femme respectée et riche : Khadija. | F | Ibn Hicham, récit d'Ibn Ishaq |
 | 2 | Elle faisait du commerce, et envoyait ses marchandises très loin. | F | Même récit |
 | 3 | Elle a entendu parler d'un jeune homme. | F | Même récit |
 | 4 | Il disait la vérité, et on pouvait lui faire confiance. | F | Même récit (sa véracité, sa loyauté, son noble caractère) |
@@ -22,10 +22,10 @@
 | 12 | Il avait vingt-cinq ans. | F | Même récit ; le Nectar cacheté |
 | 13 | La confiance se gagne en étant honnête. | C | Phrase à retenir |
 
-    **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
+**Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
-    ## Références à vérifier par le comité
-    - [ ] L'âge de Khadija (quarante ans chez Ibn Ishaq) n'est pas donné.
+## Références à vérifier par le comité
+- [ ] L'âge de Khadija (quarante ans chez Ibn Ishaq) n'est pas donné.
 - [ ] « Elle lui a proposé de se marier » : chez Ibn Hicham, elle lui envoie quelqu'un pour le lui proposer ; simplifié.
 - [ ] « Le commerce a très bien marché » pour le gain doublé rapporté par Ibn Ishaq ; les récits de Maysara (le moine, l'ombre) ne sont pas racontés.
 - [ ] Passages exacts d'Ibn Hicham et du Nectar cacheté à vérifier.

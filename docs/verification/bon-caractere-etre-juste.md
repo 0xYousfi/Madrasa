@@ -1,14 +1,14 @@
 # Vérification des sources : Être juste
 
-    **Verdict : conforme, sous réserve du comité** · 12 phrases d'histoire : 8 fond sourcé, 4 cadre, 0 sans source
+**Verdict : conforme, sous réserve du comité** · 12 phrases d'histoire : 8 fond sourcé, 4 cadre, 0 sans source
 
-    ## Première passe
-    Retiré avant écriture : « le Prophète ﷺ s'est fâché » (absent des versions consultées).
+## Première passe
+Retiré avant écriture : « le Prophète ﷺ s'est fâché » (absent des versions consultées).
 
-    ## Phrase par phrase
-    | # | Phrase | Case | Source ou justification |
-    | --- | --- | --- | --- |
-    | 1 | An-Nou'mane était un petit garçon, à Médine. | F | Bukhari et Muslim, an-Nu'man ibn Bachir |
+## Phrase par phrase
+| # | Phrase | Case | Source ou justification |
+| --- | --- | --- | --- |
+| 1 | An-Nou'mane était un petit garçon, à Médine. | F | Bukhari et Muslim, an-Nu'man ibn Bachir |
 | 2 | Un jour, son papa lui a fait un cadeau. | F | Même hadith |
 | 3 | Sa maman a voulu que le Prophète ﷺ en soit témoin. | F | Même hadith |
 | 4 | Alors le papa est allé le voir. | F | Même hadith |
@@ -21,9 +21,9 @@
 | 11 | Même avec ceux qu'on aime un peu plus. | C | Leçon du narrateur |
 | 12 | Je suis juste avec chacun. | C | Phrase à retenir |
 
-    **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
+**Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
-    ## Références à vérifier par le comité
-    - [ ] « Craignez Allah » n'est pas redit aux 6-7 ans. D'accord ?
+## Références à vérifier par le comité
+- [ ] « Craignez Allah » n'est pas redit aux 6-7 ans. D'accord ?
 - [ ] « Son papa a repris son cadeau » : l'histoire montre un adulte qui corrige une erreur. Formulation à valider pour ne pas gêner les parents.
 - [ ] Numéros (Bukhari 2587, Muslim 1623).

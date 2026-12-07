@@ -1,14 +1,14 @@
 # Vérification des sources : Respecter ses parents
 
-    **Verdict : conforme, sous réserve du comité** · 15 phrases d'histoire : 11 fond sourcé, 4 cadre, 0 sans source
+**Verdict : conforme, sous réserve du comité** · 15 phrases d'histoire : 11 fond sourcé, 4 cadre, 0 sans source
 
-    ## Première passe
-    Retiré avant écriture : le hadith d'Ibn Mas'ud sur les actes les plus aimés d'Allah, dont la troisième partie demande une explication qui dépasse 6-7 ans.
+## Première passe
+Retiré avant écriture : le hadith d'Ibn Mas'ud sur les actes les plus aimés d'Allah, dont la troisième partie demande une explication qui dépasse 6-7 ans.
 
-    ## Phrase par phrase
-    | # | Phrase | Case | Source ou justification |
-    | --- | --- | --- | --- |
-    | 1 | Un jour, un homme est venu voir le Prophète ﷺ. | F | Bukhari et Muslim, hadith d'Abu Hurayra |
+## Phrase par phrase
+| # | Phrase | Case | Source ou justification |
+| --- | --- | --- | --- |
+| 1 | Un jour, un homme est venu voir le Prophète ﷺ. | F | Bukhari et Muslim, hadith d'Abu Hurayra |
 | 2 | Il a demandé : qui mérite le plus que je sois bon avec lui ? | F | Même hadith (« ma bonne compagnie ») |
 | 3 | Que va répondre le Prophète ﷺ ? | C | Suspense du narrateur |
 | 4 | Il a dit : ta mère. | F | Même hadith |
@@ -24,10 +24,10 @@
 | 14 | Alors, Inès, que vas-tu dire à maman ? | C | Retour à l'enfant |
 | 15 | Ta mère, ta mère, ta mère, puis ton père. | F | Phrase à retenir, reprise du hadith |
 
-    **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
+**Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
-    ## Références à vérifier par le comité
-    - [ ] La phrase à retenir reprend les mots du hadith, sans guillemets : acceptable ?
+## Références à vérifier par le comité
+- [ ] La phrase à retenir reprend les mots du hadith, sans guillemets : acceptable ?
 - [ ] Numéros du hadith d'Abu Hurayra (Bukhari 5971, Muslim 2548).
 - [ ] « Même un petit soupir, on le garde pour soi » : explication de « ouf » selon as-Sa'di.
 - [ ] Situation sensible : pour un enfant qui vit avec un seul parent, le conseil aux parents pourrait le rappeler.

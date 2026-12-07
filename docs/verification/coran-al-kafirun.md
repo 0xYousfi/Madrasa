@@ -1,14 +1,14 @@
 # Vérification des sources : Al-Kafirun
 
-    **Verdict : conforme, sous réserve du comité** · 10 phrases d'histoire : 7 fond sourcé, 3 cadre, 0 sans source
+**Verdict : conforme, sous réserve du comité** · 10 phrases d'histoire : 7 fond sourcé, 3 cadre, 0 sans source
 
-    ## Première passe
-    Retiré avant écriture : « une année toi, une année nous » (détail d'une autre version, hors Ibn Hicham).
+## Première passe
+Retiré avant écriture : « une année toi, une année nous » (détail d'une autre version, hors Ibn Hicham).
 
-    ## Phrase par phrase
-    | # | Phrase | Case | Source ou justification |
-    | --- | --- | --- | --- |
-    | 1 | À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. | F | Ibn Hicham |
+## Phrase par phrase
+| # | Phrase | Case | Source ou justification |
+| --- | --- | --- | --- |
+| 1 | À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. | F | Ibn Hicham |
 | 2 | Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. | F | Ibn Hicham |
 | 3 | Qu'allait-il répondre ? | C | Question du narrateur |
 | 4 | Allah a fait descendre la sourate al-Kafirun. | F | Ibn Hicham ; al-Kafirun (109) |
@@ -19,9 +19,9 @@
 | 9 | Allah le dit aussi dans le Coran. | C | Renvoi au verset |
 | 10 | Je n'adore qu'Allah, et je suis bon avec tous. | C | Phrase à retenir |
 
-    **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
+**Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
-    ## Références à vérifier par le comité
-    - [ ] Le titre « al-Kafirun » n'est pas traduit dans l'histoire (pour éviter un mot dur pour les camarades) ; à valider.
+## Références à vérifier par le comité
+- [ ] Le titre « al-Kafirun » n'est pas traduit dans l'histoire (pour éviter un mot dur pour les camarades) ; à valider.
 - [ ] Al-Mumtahana (60), 8 pour la bonté envers les non-musulmans qui ne nous combattent pas.
 - [ ] Passage d'Ibn Hicham à vérifier.

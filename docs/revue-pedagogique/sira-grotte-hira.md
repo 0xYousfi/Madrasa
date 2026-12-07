@@ -1,19 +1,19 @@
 # Revue pédagogique : La grotte de Hira : « Lis ! » (Sira, 6-7 ans)
 
-    **Note : 19 / 20** · prête pour le Réalisateur et le comité
+**Note : 19 / 20** · prête pour le Réalisateur et le comité
 
-    **Objectif de la leçon :** Iqra', le Coran a commencé par « Lis ! ».
+**Objectif de la leçon :** Iqra', le Coran a commencé par « Lis ! ».
 
-    ## Vérifications
-    - Critères éliminatoires : aucun (agent Sources : conforme)
-    - Phrases : 15 mots au plus · Histoire : 111 mots · Phrase à retenir : en gras
-    - Lecture à voix haute : environ 50 s
-    - Test de l'enfant : « Dans la grotte de Hira, Jibril a dit : lis ! C'est le premier mot du Coran. Khadija l'a rassuré. »
+## Vérifications
+- Critères éliminatoires : aucun (agent Sources : conforme)
+- Phrases : 15 mots au plus · Histoire : 111 mots · Phrase à retenir : en gras
+- Lecture à voix haute : environ 50 s
+- Test de l'enfant : « Dans la grotte de Hira, Jibril a dit : lis ! C'est le premier mot du Coran. Khadija l'a rassuré. »
 
-    ## Grille
-    | # | Critère | Note | Pourquoi |
-    | --- | --- | --- | --- |
-    | 1 | Objectif unique | 2 | Un message : le Coran commence par « Lis ! ». |
+## Grille
+| # | Critère | Note | Pourquoi |
+| --- | --- | --- | --- |
+| 1 | Objectif unique | 2 | Un message : le Coran commence par « Lis ! ». |
 | 2 | Actif | 2 | Les mauvais choix sont des mots plausibles. |
 | 3 | Sans distraction | 2 | Waraqa et la pause de la révélation sont gardés. |
 | 4 | Porteur de sens | 2 | Le premier livre de Sami. |
@@ -24,8 +24,8 @@
 | 9 | Pas à pas | 2 | Suit Khadija et la Pierre noire. |
 | 10 | Cohérence islamique | 2 | Rien de bloquant. |
 
-    ## Améliorations proposées
-    1. **Clarté** : lire lentement les paroles de Khadija (trois qualités).
+## Améliorations proposées
+1. **Clarté** : lire lentement les paroles de Khadija (trois qualités).
 
 ## Points forts
 - Le lien Khadija : la femme digne de confiance qui console.

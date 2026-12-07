@@ -1,14 +1,14 @@
 # Vérification des sources : La grotte de Hira : « Lis ! »
 
-    **Verdict : conforme, sous réserve du comité** · 14 phrases d'histoire : 12 fond sourcé, 2 cadre, 0 sans source
+**Verdict : conforme, sous réserve du comité** · 14 phrases d'histoire : 12 fond sourcé, 2 cadre, 0 sans source
 
-    ## Première passe
-    Retiré avant écriture : « il avait peur dans la grotte » (le hadith dit qu'il est rentré le cœur tremblant, pas qu'il avait peur dans la grotte).
+## Première passe
+Retiré avant écriture : « il avait peur dans la grotte » (le hadith dit qu'il est rentré le cœur tremblant, pas qu'il avait peur dans la grotte).
 
-    ## Phrase par phrase
-    | # | Phrase | Case | Source ou justification |
-    | --- | --- | --- | --- |
-    | 1 | Près de La Mecque, en haut d'une montagne, il y a une petite grotte : Hira. | F | Bukhari 3 (Hira, près de La Mecque) |
+## Phrase par phrase
+| # | Phrase | Case | Source ou justification |
+| --- | --- | --- | --- |
+| 1 | Près de La Mecque, en haut d'une montagne, il y a une petite grotte : Hira. | F | Bukhari 3 (Hira, près de La Mecque) |
 | 2 | Muhammad ﷺ aimait y aller seul, pour adorer Allah pendant plusieurs nuits. | F | Bukhari 3 |
 | 3 | Il avait quarante ans. | F | Bukhari 3902 |
 | 4 | Un jour, l'ange Jibril est venu. | F | Bukhari 3 |
@@ -23,9 +23,9 @@
 | 13 | Allah ne t'humiliera jamais. | F | Bukhari 3 |
 | 14 | Le Coran a commencé par un mot : lis ! | C | Phrase à retenir |
 
-    **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
+**Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
-    ## Références à vérifier par le comité
-    - [ ] L'ange qui serre le Prophète ﷺ trois fois n'est pas raconté (omission, pour ne pas inquiéter).
+## Références à vérifier par le comité
+- [ ] L'ange qui serre le Prophète ﷺ trois fois n'est pas raconté (omission, pour ne pas inquiéter).
 - [ ] Waraqa ibn Nawfal n'est pas raconté.
 - [ ] Les paroles de Khadija sont abrégées (quatre qualités sur cinq).
