@@ -1,0 +1,14 @@
+{
+ "01": "[[[\"fr\", \"Papi écrit un petit mot arabe sur un papier. Il te dit : à toi de le lire !\"]], []]",
+ "02": "[[[\"fr\", \"Tu connais les lettres, et tu connais les voyelles.\"]], []]",
+ "03": "[[[\"fr\", \"Maintenant, on les colle !\"]], []]",
+ "04": "[[[\"enreg\", \"syll_ka\", \"ka\"], [\"fr\", \",\"], [\"enreg\", \"syll_ta\", \"ta\"], [\"fr\", \",\"], [\"enreg\", \"syll_ba\", \"ba\"], [\"fr\", \".\"]], []]",
+ "05": "[[[\"fr\", \"Ensemble :\"], [\"enreg\", \"kataba\", \"kataba\"], [\"fr\", \": il a écrit !\"]], []]",
+ "06": "[[[\"fr\", \"Les lettres se tiennent par la main, et changent un peu de forme.\"]], []]",
+ "07": "[[[\"enreg\", \"syll_ja\", \"dja\"], [\"fr\", \",\"], [\"enreg\", \"syll_la\", \"la\"], [\"fr\", \",\"], [\"enreg\", \"syll_sa\", \"sa\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"Ensemble :\"], [\"enreg\", \"jalasa\", \"djalassa\"], [\"fr\", \": il s'est assis !\"]], []]",
+ "09": "[[[\"enreg\", \"syll_dha\", \"dha\"], [\"fr\", \",\"], [\"enreg\", \"syll_ha\", \"ha\"], [\"fr\", \",\"], [\"enreg\", \"syll_ba\", \"ba\"], [\"fr\", \".\"]], []]",
+ "10": "[[[\"fr\", \"Ensemble :\"], [\"enreg\", \"dhahaba\", \"dhahaba\"], [\"fr\", \": il est parti !\"]], []]",
+ "11": "[[[\"fr\", \"Syllabe par syllabe, je lis l'arabe !\"]], []]",
+ "12": "[[[\"fr\", \"Que veut dire\"], [\"enreg\", \"kataba\", \"kataba\"], [\"fr\", \"?\"]], []]"
+}

@@ -1,0 +1,206 @@
+{
+  "video": "arabe-syllabes",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papi écrit un petit mot arabe sur un papier. Il te dit : à toi de le lire !",
+      "dit": "Papi écrit un petit mot arabe sur un papier. Il te dit : à toi de le lire !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais les lettres, et tu connais les voyelles.",
+      "dit": "Tu connais les lettres, et tu connais les voyelles."
+    },
+    {
+      "id": "03",
+      "ecrit": "Maintenant, on les colle !",
+      "dit": "Maintenant, on les colle !"
+    },
+    {
+      "id": "04",
+      "ecrit": "ka, ta, ba.",
+      "dit": [
+        [
+          "enreg",
+          "syll_ka",
+          "ka"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_ta",
+          "ta"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ensemble : kataba : il a écrit !",
+      "dit": [
+        [
+          "fr",
+          "Ensemble :"
+        ],
+        [
+          "enreg",
+          "kataba",
+          "kataba"
+        ],
+        [
+          "fr",
+          ": il a écrit !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Les lettres se tiennent par la main, et changent un peu de forme.",
+      "dit": "Les lettres se tiennent par la main, et changent un peu de forme."
+    },
+    {
+      "id": "07",
+      "ecrit": "dja, la, sa.",
+      "dit": [
+        [
+          "enreg",
+          "syll_ja",
+          "dja"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_la",
+          "la"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_sa",
+          "sa"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ensemble : djalasa : il s'est assis !",
+      "dit": [
+        [
+          "fr",
+          "Ensemble :"
+        ],
+        [
+          "enreg",
+          "jalasa",
+          "djalassa"
+        ],
+        [
+          "fr",
+          ": il s'est assis !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "dha, ha, ba.",
+      "dit": [
+        [
+          "enreg",
+          "syll_dha",
+          "dha"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_ha",
+          "ha"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ensemble : dhahaba : il est parti !",
+      "dit": [
+        [
+          "fr",
+          "Ensemble :"
+        ],
+        [
+          "enreg",
+          "dhahaba",
+          "dhahaba"
+        ],
+        [
+          "fr",
+          ": il est parti !"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Syllabe par syllabe, je lis l'arabe !",
+      "dit": "Syllabe par syllabe, je lis l'arabe !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Que veut dire kataba ?",
+      "dit": [
+        [
+          "fr",
+          "Que veut dire"
+        ],
+        [
+          "enreg",
+          "kataba",
+          "kataba"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
