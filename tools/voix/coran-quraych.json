@@ -1,0 +1,190 @@
+{
+  "video": "coran-quraych",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le frigo est plein, et la maison est bien chaude. As-tu déjà dit merci pour ça ?",
+      "dit": "Le frigo est plein, et la maison est bien chaude. As-tu déjà dit merci pour ça ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Les Qouraych habitaient La Mecque, près de la Kaaba.",
+      "dit": [
+        [
+          "fr",
+          "Les"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "habitaient La Mecque, près de la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Chaque hiver, leurs caravanes partaient vers le Yémen.",
+      "dit": "Chaque hiver, leurs caravanes partaient vers le Yémen."
+    },
+    {
+      "id": "04",
+      "ecrit": "Chaque été, elles partaient vers le Cham.",
+      "dit": "Chaque été, elles partaient vers le Cham."
+    },
+    {
+      "id": "05",
+      "ecrit": "Elles rapportaient de la nourriture et des marchandises.",
+      "dit": "Elles rapportaient de la nourriture et des marchandises."
+    },
+    {
+      "id": "06",
+      "ecrit": "Allah les nourrissait, et Il les protégeait de la peur.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "les nourrissait, et Il les protégeait de la peur."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Dans la sourate Quraych, Allah leur rappelle ces cadeaux.",
+      "dit": [
+        [
+          "fr",
+          "Dans la sourate"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur rappelle ces cadeaux."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et Il leur dit : adorez donc le Seigneur de cette Maison !",
+      "dit": "Et Il leur dit : adorez donc le Seigneur de cette Maison !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Elle a quatre versets.",
+      "dit": [
+        [
+          "fr",
+          "Elle a quatre versets."
+        ],
+        [
+          "coran",
+          "106001"
+        ],
+        [
+          "coran",
+          "106002"
+        ],
+        [
+          "coran",
+          "106003"
+        ],
+        [
+          "coran",
+          "106004"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Dans le Coran, elle vient juste après al-Fil.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran, elle vient juste après"
+        ],
+        [
+          "enreg",
+          "al_fil",
+          "al-Fil"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Allah me nourrit et me protège : je L'adore et je Le remercie.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "me nourrit et me protège : je L'adore et je Le remercie."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Que demande Allah aux Qouraych dans cette sourate ?",
+      "dit": [
+        [
+          "fr",
+          "Que demande"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aux"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "dans cette sourate ?"
+        ]
+      ]
+    }
+  ]
+}
