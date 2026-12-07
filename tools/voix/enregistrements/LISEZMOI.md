@@ -172,6 +172,9 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `qul` | qul (قُلْ), dis ! | Le soukoun et la chadda |
 | `umm` | umm (أُمّ), maman | Le soukoun et la chadda |
 | `al_ikhlas` | al-Ikhlāṣ (الْإِخْلَاص), le nom de la sourate | Le soukoun et la chadda |
+| `al_maun` | al-Māʿūn (الْمَاعُون), le nom de la sourate | Al-Ma'un |
+| `abu_dharr` | Abū Dharr | Bien traiter ses voisins |
+| `thawr` | Thawr (ثَوْر), la grotte | La Hijra |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

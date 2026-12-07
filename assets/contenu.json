@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 26866824,
+ "taille_totale": 26884191,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -926,8 +926,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3754,
-   "empreinte": "bc89377ce62ff640"
+   "taille": 3762,
+   "empreinte": "c20cf881241bad23"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -1060,6 +1060,11 @@
    "empreinte": "6c3c326a89ebbd11"
   },
   {
+   "chemin": "assets/lessons/bon-caractere-voisins.json",
+   "taille": 2720,
+   "empreinte": "d6c7a49462ffeb6f"
+  },
+  {
    "chemin": "assets/lessons/coran-adam.json",
    "taille": 2681,
    "empreinte": "d9bb84216618d30f"
@@ -1103,6 +1108,11 @@
    "chemin": "assets/lessons/coran-al-masad.json",
    "taille": 3313,
    "empreinte": "28854a1108eabca4"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-maun.json",
+   "taille": 2387,
+   "empreinte": "2ebb9d543810b170"
   },
   {
    "chemin": "assets/lessons/coran-an-nas.json",
@@ -1215,9 +1225,14 @@
    "empreinte": "89de921613f5ca1c"
   },
   {
+   "chemin": "assets/lessons/croire-six-piliers.json",
+   "taille": 2813,
+   "empreinte": "9054a26b161df87b"
+  },
+  {
    "chemin": "assets/lessons/index.json",
-   "taille": 2451,
-   "empreinte": "2ff8f878ba5657f1"
+   "taille": 2582,
+   "empreinte": "3e8df941f1022f5d"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1290,6 +1305,11 @@
    "empreinte": "6d267fa39e912ed3"
   },
   {
+   "chemin": "assets/lessons/pratique-zakat.json",
+   "taille": 3176,
+   "empreinte": "6a8d15212238db3f"
+  },
+  {
    "chemin": "assets/lessons/sira-01-orphelin.json",
    "taille": 3749,
    "empreinte": "08d5c642a70792ed"
@@ -1313,6 +1333,11 @@
    "chemin": "assets/lessons/sira-grotte-hira.json",
    "taille": 3149,
    "empreinte": "8927ebeb201f1a52"
+  },
+  {
+   "chemin": "assets/lessons/sira-hijra.json",
+   "taille": 3273,
+   "empreinte": "bfa089c49d999ff7"
   },
   {
    "chemin": "assets/lessons/sira-jeune-berger.json",
@@ -1346,8 +1371,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 13037,
-   "empreinte": "022da6ae59d172d9"
+   "taille": 13283,
+   "empreinte": "2fa751a8b9f63bf7"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1441,8 +1466,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 68376,
-   "empreinte": "a66eb8b1dab9f05b"
+   "taille": 70989,
+   "empreinte": "9a8f53a79536b091"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

@@ -1,0 +1,64 @@
+{
+  "id": "sira-hijra",
+  "video": "sira-hijra",
+  "universe": "sira",
+  "order": 12,
+  "age_group": "6-7",
+  "title": "La Hijra vers Médine",
+  "value": {
+    "name": "Tawakkul",
+    "meaning": "se savoir avec Allah, même dans le danger"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
+    "illustration": "grotte_thawr",
+    "illustration_alt": "L'entrée d'une grotte dans la montagne, sous un ciel étoilé"
+  },
+  "story": "À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ. Allah lui a permis de partir à Médine. Il est parti la nuit, avec son ami Abou Bakr. Ils se sont cachés dans une grotte, la grotte de Thawr. Les Qouraych les cherchaient partout ! Ils sont arrivés juste au-dessus de la grotte. Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront ! Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ? Ne sois pas triste, Allah est avec nous. Puis ils sont arrivés à Médine. Les gens de Médine étaient fous de joie ! **Quand Allah est avec moi, je n'ai rien à craindre.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate at-Tawba (9), verset 40",
+      "note": "Le second de deux, quand ils étaient dans la grotte ; « Ne t'attriste pas, Allah est avec nous. » Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3653, hadith d'Abu Bakr",
+      "note": "Dans la grotte : « Si l'un d'eux regardait sous ses pieds, il nous verrait » ; « Que penses-tu de deux dont Allah est le troisième ? » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3925, hadith d'al-Bara' ibn 'Azib",
+      "note": "Je n'ai jamais vu les gens de Médine aussi joyeux qu'à l'arrivée du Prophète ﷺ. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham ; Ar-Rahiq al-Makhtoum",
+      "note": "Le complot de Qouraych, la permission d'émigrer, le départ de nuit avec Abou Bakr, la grotte de Thawr. L'araignée et les colombes (récit faible) ne sont pas racontées. Passages exacts à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a dit le Prophète ﷺ à Abou Bakr dans la grotte ?",
+    "choices": [
+      {
+        "text": "Cours vite !",
+        "correct": false,
+        "feedback": "Ils sont restés cachés, calmes. Qu'a-t-il dit ?"
+      },
+      {
+        "text": "Ne sois pas triste, Allah est avec nous",
+        "correct": true,
+        "feedback": "Oui ! Avec Allah, ils n'étaient pas seuls."
+      },
+      {
+        "text": "Rentrons à La Mecque",
+        "correct": false,
+        "feedback": "Non, ils allaient à Médine ! Qu'a-t-il dit ?"
+      }
+    ]
+  },
+  "mission": "Quand quelque chose de nouveau te fait peur, dis : Allah est avec moi.",
+  "parent_tip": "La Hijra marque le début du calendrier musulman : profitez du nouvel an de l'Hégire pour la raconter. Les histoires de l'araignée et des colombes sur la grotte ne sont pas authentiques : on ne les raconte pas ici."
+}

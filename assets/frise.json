@@ -34,7 +34,7 @@
         { "id": "premiers-musulmans", "titre": "Les premiers musulmans", "lecon": "sira-premiers-musulmans", "histoire": "papi-bilal" },
         { "id": "moqueries", "titre": "La patience face aux moqueries", "lecon": "sira-moqueries", "histoire": "papi-termites" },
         { "id": "taif", "titre": "Le voyage à Taïf et le pardon", "lecon": "sira-taif", "histoire": "papi-taif" },
-        { "id": "hijra", "titre": "La Hijra vers Médine", "lecon": null, "histoire": null },
+        { "id": "hijra", "titre": "La Hijra vers Médine", "lecon": "sira-hijra", "histoire": null },
         { "id": "medine", "titre": "La mosquée de Médine et la fraternité", "lecon": null, "histoire": null },
         { "id": "grand-pardon", "titre": "Le grand pardon de La Mecque", "lecon": null, "histoire": null },
         { "id": "compagnons", "titre": "Les compagnons", "lecon": null, "histoire": null }

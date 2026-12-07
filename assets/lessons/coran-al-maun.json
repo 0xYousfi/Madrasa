@@ -1,0 +1,50 @@
+{
+  "id": "coran-al-maun",
+  "video": "coran-al-maun",
+  "universe": "coran",
+  "order": 20,
+  "age_group": "6-7",
+  "title": "Al-Ma'un",
+  "value": {
+    "name": "Ihsan",
+    "meaning": "aider, même pour une toute petite chose"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, ton voisin de table a oublié sa gomme. Toi, tu en as deux.",
+    "illustration": "petits_objets",
+    "illustration_alt": "Un seau, une marmite et une salière posés sur une étagère"
+  },
+  "story": "Al-Ma'un est une sourate de sept versets. Elle parle de gens qui oublient les autres. Ils repoussent l'orphelin. Ils n'encouragent pas à nourrir le pauvre. Ils prient pour être vus, pas pour Allah. Et ils refusent même de prêter les petites choses ! Al-Ma'un, ce sont justement ces petites aides : un seau, une marmite, un peu de sel. Allah aime les cœurs généreux, même pour les petites choses. **Je prête et j'aide, même pour une toute petite chose.**",
+  "surah": 107,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ma'un (107), versets 1-7",
+      "note": "Celui qui repousse l'orphelin, n'encourage pas à nourrir le pauvre ; ceux qui négligent leur prière, qui font les choses pour être vus, et qui refusent l'ustensile (al-ma'un). Selon as-Sa'di : al-ma'un, ce qu'on se prête d'habitude, comme le seau, la marmite, la hache. « Malheur » n'est pas traduit pour les 6-7 ans. Traduction officielle à choisir par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que veut dire al-Ma'un ?",
+    "choices": [
+      {
+        "text": "Les petites choses qu'on se prête",
+        "correct": true,
+        "feedback": "Oui ! Un seau, une marmite, une gomme : on les prête volontiers."
+      },
+      {
+        "text": "Un grand trésor",
+        "correct": false,
+        "feedback": "Pas un trésor : quelque chose de tout petit ! Quoi ?"
+      },
+      {
+        "text": "Une montagne",
+        "correct": false,
+        "feedback": "Rien d'aussi grand ! Pense aux petites aides."
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, prête quelque chose à quelqu'un : un crayon, une gomme, un jouet.",
+  "parent_tip": "La sourate relie la prière et la générosité : on ne prie pas pour être vu, et on aide les autres. Montrez l'exemple avec les voisins : prêter du sel ou un outil, c'est vivre al-Ma'un."
+}

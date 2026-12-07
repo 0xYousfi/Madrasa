@@ -1,0 +1,54 @@
+{
+  "id": "croire-six-piliers",
+  "video": "croire-six-piliers",
+  "universe": "croire",
+  "order": 9,
+  "age_group": "6-7",
+  "title": "Les 6 piliers de la foi",
+  "value": {
+    "name": "Iman",
+    "meaning": "croire aux six piliers, comme une maison solide"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, avec Papa, tu construis une cabane. Il dit : sans ses piliers, elle tomberait !",
+    "illustration": "six_piliers",
+    "illustration_alt": "Une petite maison posée sur six piliers de lumière"
+  },
+  "story": "Un jour, les compagnons étaient assis avec le Prophète ﷺ. Un homme est arrivé, aux habits très blancs et aux cheveux très noirs. Personne ne le connaissait ! Il s'est assis tout près du Prophète ﷺ et lui a posé des questions. Il a demandé : qu'est-ce que la foi ? Le Prophète ﷺ a répondu : croire en Allah, en Ses anges, en Ses livres. En Ses messagers, au Jour dernier, et au destin, le bien comme le mal. Après le départ de l'homme, le Prophète ﷺ a dit : c'était Jibril. Il est venu vous apprendre votre religion. **Six piliers, comme une maison solide : c'est ma foi.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 8, hadith de 'Umar ibn al-Khattab",
+      "note": "Le hadith de Jibril : un homme aux habits très blancs et aux cheveux très noirs, que personne ne connaissait, interroge le Prophète ﷺ sur l'islam, la foi (croire en Allah, Ses anges, Ses livres, Ses messagers, le Jour dernier et le destin, son bien et son mal) et l'ihsan ; « C'était Jibril, venu vous apprendre votre religion. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 285",
+      "note": "Le Messager et les croyants croient en Allah, en Ses anges, en Ses livres et en Ses messagers. Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Combien y a-t-il de piliers de la foi ?",
+    "choices": [
+      {
+        "text": "Cinq",
+        "correct": false,
+        "feedback": "Cinq, ce sont les piliers de l'islam ! Et la foi ?"
+      },
+      {
+        "text": "Six",
+        "correct": true,
+        "feedback": "Oui ! Allah, les anges, les livres, les messagers, le Jour dernier et le destin."
+      },
+      {
+        "text": "Trois",
+        "correct": false,
+        "feedback": "Il en manque ! Compte avec la réponse du Prophète ﷺ."
+      }
+    ]
+  },
+  "mission": "Ce soir, compte les six piliers sur tes doigts avec Papa ou Maman.",
+  "parent_tip": "Votre enfant connaît déjà presque tous les piliers : Allah (niveau 1), les anges (niveau 2), les livres et les messagers (niveau 3). Le destin arrive dans ce niveau. Ne confondez pas avec les cinq piliers de l'islam : jouez à « islam ou foi ? »."
+}

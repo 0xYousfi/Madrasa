@@ -154,3 +154,9 @@ histoire:papi-moussa
 histoire:papi-bilal
 histoire:papi-termites
 histoire:papi-taif
+lecon:croire-six-piliers
+lecon:pratique-zakat
+lecon:coran-al-maun
+lecon:bon-caractere-voisins
+lecon:sira-hijra
+pause:arbre-fruits-1

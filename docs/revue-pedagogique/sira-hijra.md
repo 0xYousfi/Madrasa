@@ -1,0 +1,32 @@
+# Revue pédagogique : La Hijra vers Médine (Sira, 6-7 ans)
+
+**Note : 19 / 20** · prête pour le Réalisateur et le comité
+
+**Objectif de la leçon :** Tawakkul, se savoir avec Allah, même dans le danger.
+
+## Vérifications
+- Critères éliminatoires : aucun (agent Sources : conforme)
+- Phrases : 14 mots au plus · Histoire : 112 mots · Phrase à retenir : en gras
+- Lecture à voix haute : environ 50 s
+- Test de l'enfant : « Dans la grotte, le Prophète ﷺ a dit : ne sois pas triste, Allah est avec nous. »
+
+## Grille
+| # | Critère | Note | Pourquoi |
+| --- | --- | --- | --- |
+| 1 | Objectif unique | 2 | Un message : Allah est avec nous. |
+| 2 | Actif | 2 | La question reprend la parole du Prophète ﷺ. |
+| 3 | Sans distraction | 2 | Un épisode. |
+| 4 | Porteur de sens | 2 | Le déménagement : vécu. |
+| 5 | Geste concret | 2 | Mission face à la nouveauté. |
+| 6 | Social | 2 | Le parent écarte les récits faibles. |
+| 7 | Adapté à l'âge | 2 | 112 mots. |
+| 8 | Douceur | 2 | Rassurant. |
+| 9 | Pas à pas | 2 | Suit Taïf. |
+| 10 | Cohérence islamique | 1 | Traduction à choisir. |
+
+## Améliorations proposées
+1. **Douceur** : les poursuivants restent des bruits de pas, sans armes.
+
+## Points forts
+- « Deux, quand Allah est le troisième » : une phrase qui console.
+- La joie de Médine à la fin.

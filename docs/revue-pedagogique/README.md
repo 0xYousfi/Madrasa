@@ -88,6 +88,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Moussa et Pharaon](coran-moussa-pharaon.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de 26:62 |
 | [Le soukoun et la chadda](arabe-soukoun-chadda.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
 | [Mon corps, un cadeau d'Allah](creation-mon-corps.md) | Création | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Conseil sur l'intimité du corps |
+| [Les 6 piliers de la foi](croire-six-piliers.md) | Ma Foi | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Formulation du destin |
+| [La zakat](pratique-zakat.md) | Pratique | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Cadre nisab et hawl |
+| [Al-Ma'un](coran-al-maun.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de la sourate 107 |
+| [Bien traiter ses voisins](bon-caractere-voisins.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [La Hijra vers Médine](sira-hijra.md) | Sira | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 9:40 |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
