@@ -1,0 +1,117 @@
+{
+  "video": "coran-al-humaza",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, un enfant imite un copain en grimaçant. Tout le monde rigole, sauf le copain.",
+      "dit": "À la récré, un enfant imite un copain en grimaçant. Tout le monde rigole, sauf le copain."
+    },
+    {
+      "id": "02",
+      "ecrit": "Al-Humaza est une sourate de neuf versets.",
+      "dit": [
+        [
+          "enreg",
+          "al_humaza",
+          "Al-Houmaza"
+        ],
+        [
+          "fr",
+          "est une sourate de neuf versets."
+        ],
+        [
+          "coran",
+          "104001"
+        ],
+        [
+          "coran",
+          "104002"
+        ],
+        [
+          "coran",
+          "104003"
+        ],
+        [
+          "coran",
+          "104004"
+        ],
+        [
+          "coran",
+          "104005"
+        ],
+        [
+          "coran",
+          "104006"
+        ],
+        [
+          "coran",
+          "104007"
+        ],
+        [
+          "coran",
+          "104008"
+        ],
+        [
+          "coran",
+          "104009"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Elle parle de celui qui se moque des gens.",
+      "dit": "Elle parle de celui qui se moque des gens."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il les critique avec des mots, ou avec des grimaces.",
+      "dit": "Il les critique avec des mots, ou avec des grimaces."
+    },
+    {
+      "id": "05",
+      "ecrit": "Elle parle aussi de celui qui compte et recompte son argent.",
+      "dit": "Elle parle aussi de celui qui compte et recompte son argent."
+    },
+    {
+      "id": "06",
+      "ecrit": "Il croit que son argent le gardera pour toujours.",
+      "dit": "Il croit que son argent le gardera pour toujours."
+    },
+    {
+      "id": "07",
+      "ecrit": "Mais non !",
+      "dit": "Mais non !"
+    },
+    {
+      "id": "08",
+      "ecrit": "L'argent ne garde personne pour toujours.",
+      "dit": "L'argent ne garde personne pour toujours."
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah n'aime pas qu'on blesse les autres, ni qu'on aime trop l'argent.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "n'aime pas qu'on blesse les autres, ni qu'on aime trop l'argent."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Je ne me moque de personne, et je n'aime pas l'argent plus que tout.",
+      "dit": "Je ne me moque de personne, et je n'aime pas l'argent plus que tout."
+    },
+    {
+      "id": "11",
+      "ecrit": "De qui parle la sourate al-Humaza ?",
+      "dit": "De qui parle la sourate al-Humaza ?"
+    }
+  ]
+}
