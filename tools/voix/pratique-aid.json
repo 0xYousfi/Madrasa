@@ -1,0 +1,215 @@
+{
+  "video": "pratique-aid",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ce matin, tu mets tes plus beaux habits. Avant de sortir, Papa te donne trois dattes. Pourquoi trois ?",
+      "dit": "Ce matin, tu mets tes plus beaux habits. Avant de sortir, Papa te donne trois dattes. Pourquoi trois ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Quand le Prophète ﷺ est arrivé à Médine, les gens avaient deux jours de jeux.",
+      "dit": [
+        [
+          "fr",
+          "Quand le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est arrivé à Médine, les gens avaient deux jours de jeux."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il a dit qu'Allah les avait remplacés par deux jours meilleurs.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "les avait remplacés par deux jours meilleurs."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Ce sont nos deux fêtes : l'Aïd al-Fitr et l'Aïd al-Adha.",
+      "dit": [
+        [
+          "fr",
+          "Ce sont nos deux fêtes : l'"
+        ],
+        [
+          "enreg",
+          "aid_al_fitr",
+          "Aïd al-Fitr"
+        ],
+        [
+          "fr",
+          "et l'"
+        ],
+        [
+          "enreg",
+          "aid_al_adha",
+          "Aïd al-Adha"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "L'Aïd al-Fitr arrive juste après le Ramadan.",
+      "dit": [
+        [
+          "fr",
+          "L'"
+        ],
+        [
+          "enreg",
+          "aid_al_fitr",
+          "Aïd al-Fitr"
+        ],
+        [
+          "fr",
+          "arrive juste après le"
+        ],
+        [
+          "enreg",
+          "ramadan",
+          "Ramadane"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le matin de cet Aïd, le Prophète ﷺ mangeait des dattes avant de sortir.",
+      "dit": [
+        [
+          "fr",
+          "Le matin de cet Aïd, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "mangeait des dattes avant de sortir."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il en mangeait un nombre impair : une, trois, cinq…",
+      "dit": "Il en mangeait un nombre impair : une, trois, cinq…"
+    },
+    {
+      "id": "08",
+      "ecrit": "Puis on va tous ensemble à la prière de l'Aïd.",
+      "dit": "Puis on va tous ensemble à la prière de l'Aïd."
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ revenait par un autre chemin qu'à l'aller.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "revenait par un autre chemin qu'à l'aller."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ce jour-là, on joue et on se réjouit en famille.",
+      "dit": "Ce jour-là, on joue et on se réjouit en famille."
+    },
+    {
+      "id": "11",
+      "ecrit": "Le Prophète ﷺ a dit : chaque peuple a sa fête, et voici notre fête.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : chaque peuple a sa fête, et voici notre fête."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "L'Aïd, c'est notre fête, un cadeau d'Allah !",
+      "dit": [
+        [
+          "fr",
+          "L'Aïd, c'est notre fête, un cadeau d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Combien de fêtes de l'Aïd Allah nous a-t-Il données ?",
+      "dit": [
+        [
+          "fr",
+          "Combien de fêtes de l'Aïd"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous a-t-Il données ?"
+        ]
+      ]
+    }
+  ]
+}
