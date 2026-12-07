@@ -1,0 +1,210 @@
+{
+  "video": "pratique-zakat",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papa fait des calculs sur un papier. Il dit : c'est le moment de la zakat.",
+      "dit": [
+        [
+          "fr",
+          "Papa fait des calculs sur un papier. Il dit : c'est le moment de la"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "La zakat est le troisième pilier de l'islam.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "est le troisième pilier de l'islam."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Quand un adulte a assez d'argent, il en donne une petite part chaque année.",
+      "dit": "Quand un adulte a assez d'argent, il en donne une petite part chaque année."
+    },
+    {
+      "id": "04",
+      "ecrit": "Ce n'est pas un cadeau qu'on choisit : c'est un devoir, demandé par Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ce n'est pas un cadeau qu'on choisit : c'est un devoir, demandé par"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Dans le Coran, Allah dit que la zakat purifie.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit que la"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "purifie."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Elle rend l'argent propre, et le cœur aussi !",
+      "dit": "Elle rend l'argent propre, et le cœur aussi !"
+    },
+    {
+      "id": "07",
+      "ecrit": "La zakat va aux pauvres et à ceux qui en ont besoin.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "va aux pauvres et à ceux qui en ont besoin."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Coran les nomme un par un.",
+      "dit": "Le Coran les nomme un par un."
+    },
+    {
+      "id": "09",
+      "ecrit": "La sadaqa, on la donne quand on veut.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          ", on la donne quand on veut."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "La zakat, on la donne chaque année, à son heure.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          ", on la donne chaque année, à son heure."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "La zakat purifie mon cœur et aide les autres.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "purifie mon cœur et aide les autres."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Qu'est-ce qui différencie la zakat de la sadaqa ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'est-ce qui différencie la"
+        ],
+        [
+          "enreg",
+          "zakat",
+          "zakat"
+        ],
+        [
+          "fr",
+          "de la"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
