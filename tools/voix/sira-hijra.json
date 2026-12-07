@@ -1,0 +1,235 @@
+{
+  "video": "sira-hijra",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
+      "dit": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur."
+    },
+    {
+      "id": "02",
+      "ecrit": "À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "À La Mecque, les"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "voulaient faire du mal au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah lui a permis de partir à Médine.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a permis de partir à Médine."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il est parti la nuit, avec son ami Abou Bakr.",
+      "dit": [
+        [
+          "fr",
+          "Il est parti la nuit, avec son ami"
+        ],
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils se sont cachés dans une grotte, la grotte de Thawr.",
+      "dit": [
+        [
+          "fr",
+          "Ils se sont cachés dans une grotte, la grotte de"
+        ],
+        [
+          "enreg",
+          "thawr",
+          "Thaour"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Les Qouraych les cherchaient partout !",
+      "dit": [
+        [
+          "fr",
+          "Les"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "les cherchaient partout !"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Ils sont arrivés juste au-dessus de la grotte.",
+      "dit": "Ils sont arrivés juste au-dessus de la grotte."
+    },
+    {
+      "id": "08",
+      "ecrit": "Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront !",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "a dit : s'ils regardent sous leurs pieds, ils nous verront !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ?",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a répondu : que penses-tu de deux, quand"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est le troisième ?"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ne sois pas triste, Allah est avec nous.",
+      "dit": [
+        [
+          "fr",
+          "Ne sois pas triste,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est avec nous."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Puis ils sont arrivés à Médine.",
+      "dit": "Puis ils sont arrivés à Médine."
+    },
+    {
+      "id": "12",
+      "ecrit": "Les gens de Médine étaient fous de joie !",
+      "dit": "Les gens de Médine étaient fous de joie !"
+    },
+    {
+      "id": "13",
+      "ecrit": "Quand Allah est avec moi, je n'ai rien à craindre.",
+      "dit": [
+        [
+          "fr",
+          "Quand"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est avec moi, je n'ai rien à craindre."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Qu'a dit le Prophète ﷺ à Abou Bakr dans la grotte ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a dit le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à"
+        ],
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "dans la grotte ?"
+        ]
+      ]
+    }
+  ]
+}
