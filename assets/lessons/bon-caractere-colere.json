@@ -1,0 +1,64 @@
+{
+  "id": "bon-caractere-colere",
+  "video": "bon-caractere-colere",
+  "universe": "bon_caractere",
+  "order": 10,
+  "age_group": "6-7",
+  "title": "Calmer sa colère",
+  "value": {
+    "name": "Hilm",
+    "meaning": "rester maître de soi quand la colère monte"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, ton cousin a cassé ta tour de briques. Tes joues deviennent toutes rouges. Tu as envie de crier et de tout casser !",
+    "illustration": "tour_briques",
+    "illustration_alt": "Une tour de briques de couleur écroulée sur un tapis"
+  },
+  "story": "Un jour, un homme est venu voir le Prophète ﷺ. Il lui a dit : donne-moi un conseil. Le Prophète ﷺ a répondu : ne te mets pas en colère. L'homme a redemandé, plusieurs fois. Et chaque fois, la même réponse : ne te mets pas en colère. Le Prophète ﷺ a aussi expliqué qui est le vrai fort. Ce n'est pas celui qui gagne à la bagarre. C'est celui qui se maîtrise quand il est en colère. Et quand la colère monte, que faire ? On dit : a'oudhou billahi mina ch-chaytani r-rajim. Et si on est debout, on s'assoit. **Le vrai fort, c'est celui qui garde son calme.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6116, hadith d'Abu Hurayra",
+      "note": "Un homme demande un conseil : « Ne te mets pas en colère. » Il répète sa demande plusieurs fois, et la réponse est la même. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6114, hadith d'Abu Hurayra",
+      "note": "Le fort n'est pas celui qui terrasse les autres à la lutte ; le fort est celui qui se maîtrise dans la colère. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6115, hadith de Sulayman ibn Surad",
+      "note": "Deux hommes se disputent, l'un rouge de colère ; le Prophète ﷺ connaît une parole qui calmerait sa colère : demander la protection d'Allah contre le Chaytane. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 4782, hadith d'Abu Dharr",
+      "note": "Si l'un de vous se met en colère debout, qu'il s'asseye ; si la colère part, tant mieux, sinon qu'il s'allonge. Jugé sahih par al-Albani. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Ton cousin a cassé ta tour, et la colère monte. Que fais-tu ?",
+    "choices": [
+      {
+        "text": "Je casse sa tour aussi",
+        "correct": false,
+        "feedback": "Casser à ton tour ajoute de la colère à la colère. Que conseille le Prophète ﷺ ?"
+      },
+      {
+        "text": "Je dis a'oudhou billah, et je m'assois",
+        "correct": true,
+        "feedback": "Bravo ! Comme l'a appris le Prophète ﷺ : la colère redescend, et tu restes fort."
+      },
+      {
+        "text": "Je crie le plus fort possible",
+        "correct": false,
+        "feedback": "Crier ne calme pas la colère, ça la fait grandir. Quelle parole peut t'aider ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, si la colère monte : assieds-toi, respire, et dis a'oudhou billah. Puis raconte-le à Papa ou Maman.",
+  "parent_tip": "Montrez l'exemple : quand vous sentez la colère venir, dites à voix haute a'oudhou billah et asseyez-vous. Le soir, au petit bilan, demandez : « As-tu été un vrai fort aujourd'hui ? » La colère n'est pas une faute ; ce qu'on en fait, oui."
+}

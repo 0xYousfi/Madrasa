@@ -396,7 +396,7 @@ def book(c, t, d, m):
 
 
 def mountain_night(c, t, d, m, cave_light=0.0, word=0.0):
-    vgrad(c, 0x0E1A3A, 0x2F4A80, 0, 520)
+    vgrad(c, 0x0E1A3A, 0x2F4A80)
     stars(c, t, n=60, ymax=400)
     poly(c, [(80, 720), (560, 200), (700, 260), (1180, 720)], 0x3A3550)
     poly(c, [(560, 200), (640, 250), (560, 260)], 0x4A4566)

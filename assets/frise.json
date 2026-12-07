@@ -31,7 +31,7 @@
         { "id": "khadija", "titre": "Le mariage avec Khadija", "lecon": "sira-khadija", "histoire": "papi-khadija" },
         { "id": "pierre-noire", "titre": "La Pierre noire", "lecon": "sira-05-pierre-noire", "histoire": "papi-pierre-noire" },
         { "id": "hira", "titre": "La grotte de Hira : « Lis ! »", "lecon": "sira-grotte-hira", "histoire": "papi-hira" },
-        { "id": "premiers-musulmans", "titre": "Les premiers musulmans", "lecon": null, "histoire": null },
+        { "id": "premiers-musulmans", "titre": "Les premiers musulmans", "lecon": "sira-premiers-musulmans", "histoire": null },
         { "id": "moqueries", "titre": "La patience face aux moqueries", "lecon": null, "histoire": null },
         { "id": "taif", "titre": "Le voyage à Taïf et le pardon", "lecon": null, "histoire": null },
         { "id": "hijra", "titre": "La Hijra vers Médine", "lecon": null, "histoire": null },

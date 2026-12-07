@@ -64,6 +64,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les voyelles](arabe-voyelles.md) | Arabe | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
 | [Al-Kafirun](coran-al-kafirun.md) | Coran | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | Titre non traduit dans l'histoire |
 | [La fourmi et l'abeille](creation-fourmi-abeille.md) | Création | nouvelle chaîne (niveau 3, exigence renforcée) | 19 / 20 | — |
+| [Les beaux noms d'Allah : ar-Rahman, ar-Rahim](croire-rahman-rahim.md) | Ma Foi | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
+| [Le jeûne du Ramadan](pratique-ramadan.md) | Pratique | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Formulation du jeûne des enfants |
+| [An-Nasr](coran-an-nasr.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 110 |
+| [Calmer sa colère](bon-caractere-colere.md) | Bon caractère | nouvelle chaîne (niveau 4, en famille) | 20 / 20 | — |
+| [Les premiers musulmans](sira-premiers-musulmans.md) | Sira | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Ordre des premiers croyants (Ibn Hicham) |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

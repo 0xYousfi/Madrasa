@@ -120,3 +120,9 @@ histoire:papi-youssouf
 histoire:papi-khadija
 histoire:papi-pierre-noire
 histoire:papi-hira
+lecon:croire-rahman-rahim
+lecon:pratique-ramadan
+lecon:coran-an-nasr
+lecon:bon-caractere-colere
+lecon:sira-premiers-musulmans
+pause:arbre-fleurs-1

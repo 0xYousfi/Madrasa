@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 22661533,
+ "taille_totale": 22678266,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -896,8 +896,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3603,
-   "empreinte": "94c0e0fda312e413"
+   "taille": 3624,
+   "empreinte": "901accfe23aa0872"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -958,6 +958,11 @@
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
    "taille": 2691,
    "empreinte": "b9aa6c91a6e605b2"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-colere.json",
+   "taille": 3526,
+   "empreinte": "1cb93177eb4c2858"
   },
   {
    "chemin": "assets/lessons/bon-caractere-etre-juste.json",
@@ -1035,6 +1040,11 @@
    "empreinte": "ee6d19ca0f4ccea8"
   },
   {
+   "chemin": "assets/lessons/coran-an-nasr.json",
+   "taille": 2844,
+   "empreinte": "83eb5c141ebed311"
+  },
+  {
    "chemin": "assets/lessons/coran-ibrahim-kaaba.json",
    "taille": 3075,
    "empreinte": "411f64e4c966d28a"
@@ -1100,9 +1110,14 @@
    "empreinte": "4abe77ee1560429c"
   },
   {
+   "chemin": "assets/lessons/croire-rahman-rahim.json",
+   "taille": 3236,
+   "empreinte": "96a0118aa8bbbd7f"
+  },
+  {
    "chemin": "assets/lessons/index.json",
-   "taille": 1756,
-   "empreinte": "2501f08923cc4008"
+   "taille": 1902,
+   "empreinte": "690428fd2b7df5f5"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1155,6 +1170,11 @@
    "empreinte": "206489f482ba3348"
   },
   {
+   "chemin": "assets/lessons/pratique-ramadan.json",
+   "taille": 3681,
+   "empreinte": "ba288cbbbf96e416"
+  },
+  {
    "chemin": "assets/lessons/sira-01-orphelin.json",
    "taille": 3749,
    "empreinte": "08d5c642a70792ed"
@@ -1195,9 +1215,14 @@
    "empreinte": "ce411e83b456afb0"
   },
   {
+   "chemin": "assets/lessons/sira-premiers-musulmans.json",
+   "taille": 3018,
+   "empreinte": "2f02fd01d58b404d"
+  },
+  {
    "chemin": "assets/path.json",
-   "taille": 11872,
-   "empreinte": "42ecc745e0d5c878"
+   "taille": 12133,
+   "empreinte": "4d529b97d44d02ab"
   },
   {
    "chemin": "assets/quran/1.json",

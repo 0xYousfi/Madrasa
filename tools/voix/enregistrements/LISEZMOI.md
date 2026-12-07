@@ -115,6 +115,20 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `syll_bu` | bu (بُ) | Les voyelles |
 | `syll_ta_ti_tu` | ta, ti, tu (تَ تِ تُ) | Les voyelles |
 | `lettre_waw` | la lettre wāw (و) | Les voyelles |
+| `bismillah_complet` | Bismillahi r-Rahmani r-Rahim | Ar-Rahman, ar-Rahim |
+| `rahman_rahim` | ar-Rahman, ar-Rahim | Ar-Rahman, ar-Rahim |
+| `ar_rahman` | ar-Rahman | Ar-Rahman, ar-Rahim |
+| `ar_rahim` | ar-Rahim | Ar-Rahman, ar-Rahim |
+| `ramadan` | Ramadan | Le jeûne du Ramadan |
+| `iftar` | iftar | Le jeûne du Ramadan |
+| `an_nasr` | an-Nasr | An-Nasr |
+| `subhan_astaghfirullah` | Subhana Llahi wa bihamdihi, astaghfirou Llaha wa atoubou ilayh | An-Nasr |
+| `audhu_billah_complet` | A'oudhou billahi mina ch-chaytani r-rajim | Calmer sa colère |
+| `audhu_billah` | A'oudhou billah | Calmer sa colère |
+| `abu_bakr` | Abou Bakr | Les premiers musulmans |
+| `al_arqam` | al-Arqam | Les premiers musulmans |
+| `zayd` | Zayd | Les premiers musulmans |
+| `ali` | Ali | Les premiers musulmans |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

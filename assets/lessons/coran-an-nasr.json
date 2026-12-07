@@ -1,0 +1,55 @@
+{
+  "id": "coran-an-nasr",
+  "video": "coran-an-nasr",
+  "universe": "coran",
+  "order": 13,
+  "age_group": "6-7",
+  "title": "An-Nasr",
+  "value": {
+    "name": "Chukr",
+    "meaning": "remercier Allah quand on réussit"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu as gagné la course de la fête de l'école. Tout le monde t'applaudit. Tu as envie de dire : c'est grâce à moi !",
+    "illustration": "porte_ouverte_foule",
+    "illustration_alt": "Les portes de La Mecque grandes ouvertes, et des chemins qui arrivent de partout"
+  },
+  "story": "An-Nasr est une petite sourate de trois versets. Son nom veut dire : **la victoire**. Allah y annonce que Son aide et la victoire vont venir. Les gens vont entrer dans l'islam en foule ! Et que doit faire le Prophète ﷺ à ce moment-là ? Se vanter ? Non. Allah lui dit de Le glorifier, de Le louer et de Lui demander pardon. Le Prophète ﷺ disait alors souvent : Subhan Allahi wa bihamdihi, astaghfirou Allaha wa atoubou ilayh. **Quand je réussis, je dis : al-hamdu lillah !**",
+  "surah": 110,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nasr (110), versets 1-3",
+      "note": "L'aide d'Allah et la victoire ; les gens qui entrent en foule dans la religion d'Allah ; glorifier son Seigneur, Le louer et Lui demander pardon. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 484 d, hadith de 'Aïcha",
+      "note": "Il disait très souvent « Subhan Allahi wa bihamdihi, astaghfirou Allaha wa atoubou ilayh », et il a expliqué que c'était le signe annoncé : « Quand vient l'aide d'Allah et la victoire… ». Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Quand Allah donne la victoire, que faut-il faire ?",
+    "choices": [
+      {
+        "text": "Se vanter devant tout le monde",
+        "correct": false,
+        "feedback": "Se vanter, c'est oublier qui a aidé. Que demande la sourate ?"
+      },
+      {
+        "text": "Remercier Allah et Le glorifier",
+        "correct": true,
+        "feedback": "Oui ! On glorifie Allah, on Le loue et on Lui demande pardon."
+      },
+      {
+        "text": "Oublier Allah, puisqu'on a gagné",
+        "correct": false,
+        "feedback": "On a gagné grâce à l'aide d'Allah ! Que demande la sourate ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, à chaque réussite, même petite, dis : al-hamdu lillah ! Et récite an-Nasr avec Papa ou Maman.",
+  "parent_tip": "Trois versets : on l'apprend vite. Traduction de l'invocation (Muslim 484) : « Gloire et louange à Allah ; je demande pardon à Allah et je me repens à Lui. » Après une réussite de votre enfant, félicitez-le, puis dites ensemble : al-hamdu lillah."
+}
