@@ -1,0 +1,54 @@
+{
+  "id": "arabe-mots-coran",
+  "video": "arabe-mots-coran",
+  "universe": "arabe",
+  "order": 15,
+  "age_group": "6-7",
+  "title": "Lire des mots du Coran",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire le Coran, lettre par lettre"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papi récite la sourate an-Nas. Tu suis du doigt dans son Coran.",
+    "illustration": "mots_an_nas",
+    "illustration_alt": "Trois mots de la sourate an-Nas écrits en grand"
+  },
+  "story": "Tu connais les lettres, les voyelles, le soukoun et la chadda. Alors tu peux lire des mots du Coran ! **قُلْ** : qoul : dis ! **رَبِّ** : rab-bi : Seigneur. Tu vois la chadda ? Le ba est doublé. **مَلِكِ** : ma-li-ki : Roi. Ces trois mots sont dans la sourate an-Nas ! **Lettre par lettre, je lis le Coran !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nas (114), versets 1-2",
+      "note": "Les mots قُلْ, رَبِّ et مَلِكِ, lus dans le texte de la sourate. Lecture assistée pour 6-7 ans."
+    },
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe",
+      "note": "Leçon de langue : lire des mots du Coran avec voyelles, soukoun et chadda. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Dans رَبِّ, quelle lettre est doublée ?",
+    "choices": [
+      {
+        "text": "Le ra",
+        "correct": false,
+        "feedback": "Regarde bien : où est la chadda ?"
+      },
+      {
+        "text": "Le ba",
+        "correct": true,
+        "feedback": "Bravo ! La chadda est sur le ba : rab-bi."
+      },
+      {
+        "text": "Aucune",
+        "correct": false,
+        "feedback": "Il y a une chadda ! Sur quelle lettre ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, montre du doigt ces trois mots dans la sourate an-Nas, dans le Coran de la maison.",
+  "parent_tip": "Ouvrez le mushaf à la dernière page et laissez votre enfant chercher les trois mots. Ne cherchez pas la vitesse : la joie de lire seul compte plus que tout. Le mot « an-Nas » utilise l'alif long, qui viendra plus tard."
+}

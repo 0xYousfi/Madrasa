@@ -191,6 +191,14 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `hajar` | Hājar | Le Hajj |
 | `arafat` | ʿArafāt | Le Hajj |
 | `qaddara_allah` | Qaddara Llāhu wa mā shāʾa faʿal | Le destin |
+| `dua_younous` | Lā ilāha illā anta subḥānaka innī kuntu mina ẓ-ẓālimīn | Younous dans la baleine |
+| `al_humaza` | al-Humaza (الْهُمَزَة), le nom de la sourate | Al-Humaza |
+| `yunus` | Yūnus (يُونُس) | Younous dans la baleine |
+| `abd_ar_rahman` | ʿAbd ar-Raḥmān | La mosquée de Médine |
+| `sad` | Saʿd | La mosquée de Médine |
+| `salam` | salām | Aider les pauvres |
+| `rabbi` | rabbi (رَبِّ) | Lire des mots du Coran |
+| `maliki` | maliki (مَلِكِ) | Lire des mots du Coran |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

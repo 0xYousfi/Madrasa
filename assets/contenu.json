@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 26903433,
+ "taille_totale": 26921276,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -926,8 +926,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3783,
-   "empreinte": "7f9614a593700632"
+   "taille": 3811,
+   "empreinte": "b69564bbefbd0cef"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -990,6 +990,11 @@
    "empreinte": "b8188b7aa7c6afa3"
   },
   {
+   "chemin": "assets/lessons/arabe-mots-coran.json",
+   "taille": 2164,
+   "empreinte": "b81b2eb5ac0253e1"
+  },
+  {
    "chemin": "assets/lessons/arabe-soukoun-chadda.json",
    "taille": 2325,
    "empreinte": "8786de34a0d3dc21"
@@ -1013,6 +1018,11 @@
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
    "taille": 2691,
    "empreinte": "b9aa6c91a6e605b2"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-aider-pauvres.json",
+   "taille": 3053,
+   "empreinte": "3a199e41e7091091"
   },
   {
    "chemin": "assets/lessons/bon-caractere-animaux-nature.json",
@@ -1100,6 +1110,11 @@
    "empreinte": "f0920cd40986ec04"
   },
   {
+   "chemin": "assets/lessons/coran-al-humaza.json",
+   "taille": 2496,
+   "empreinte": "a1036a54b0be9569"
+  },
+  {
    "chemin": "assets/lessons/coran-al-ikhlas.json",
    "taille": 3000,
    "empreinte": "db34a0602154e959"
@@ -1173,6 +1188,11 @@
    "chemin": "assets/lessons/coran-souleymane-fourmi.json",
    "taille": 2896,
    "empreinte": "f6d90ab154796601"
+  },
+  {
+   "chemin": "assets/lessons/coran-younous.json",
+   "taille": 3295,
+   "empreinte": "9b0c3291e21d0043"
   },
   {
    "chemin": "assets/lessons/coran-youssouf-pardonne.json",
@@ -1251,8 +1271,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 2728,
-   "empreinte": "9aa5589b56eba3b8"
+   "taille": 2873,
+   "empreinte": "7f642e37d539a015"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1380,6 +1400,11 @@
    "empreinte": "13aec11863c969d2"
   },
   {
+   "chemin": "assets/lessons/sira-mosquee-medine.json",
+   "taille": 3046,
+   "empreinte": "3d996c10a265f8fd"
+  },
+  {
    "chemin": "assets/lessons/sira-naissance.json",
    "taille": 3142,
    "empreinte": "ce411e83b456afb0"
@@ -1396,8 +1421,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 13553,
-   "empreinte": "08fc6b1272f54e43"
+   "taille": 13805,
+   "empreinte": "123a09fe13f24303"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1491,8 +1516,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 74536,
-   "empreinte": "d9309b34840eab1e"
+   "taille": 77900,
+   "empreinte": "508b44730048877f"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

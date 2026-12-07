@@ -166,3 +166,9 @@ lecon:croire-destin
 lecon:bon-caractere-animaux-nature
 lecon:pratique-hajj
 pause:arbre-fruits-2
+lecon:coran-al-humaza
+lecon:sira-mosquee-medine
+lecon:coran-younous
+lecon:bon-caractere-aider-pauvres
+lecon:arabe-mots-coran
+pause:arbre-fruits-3

@@ -98,6 +98,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Le destin](croire-destin.md) | Ma Foi | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Formulation du destin |
 | [Prendre soin des animaux et de la nature](bon-caractere-animaux-nature.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
 | [Le Hajj](pratique-hajj.md) | Pratique | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Cadre des rites |
+| [Al-Humaza](coran-al-humaza.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de la sourate 104 |
+| [La mosquée de Médine et la fraternité](sira-mosquee-medine.md) | Sira | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [Younous dans la baleine](coran-younous.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 21:87 |
+| [Aider les pauvres](bon-caractere-aider-pauvres.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 76:8-9 |
+| [Lire des mots du Coran](arabe-mots-coran.md) | Arabe | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

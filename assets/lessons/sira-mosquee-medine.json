@@ -1,0 +1,59 @@
+{
+  "id": "sira-mosquee-medine",
+  "video": "sira-mosquee-medine",
+  "universe": "sira",
+  "order": 13,
+  "age_group": "6-7",
+  "title": "La mosquée de Médine et la fraternité",
+  "value": {
+    "name": "Ukhuwwa",
+    "meaning": "la fraternité : partager et s'entraider"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, un nouvel élève arrive dans ta classe. Il ne connaît personne.",
+    "illustration": "mosquee_palmiers",
+    "illustration_alt": "Une mosquée simple aux colonnes de troncs de palmiers"
+  },
+  "story": "En arrivant à Médine, le Prophète ﷺ a choisi un terrain pour construire une mosquée. Ses propriétaires n'ont pas voulu d'argent : ils espéraient la récompense d'Allah. Tout le monde a travaillé ensemble. Les colonnes étaient des troncs de palmiers ! Puis le Prophète ﷺ a fait des frères. Chaque musulman venu de La Mecque avait un frère à Médine. 'Abd ar-Rahman est devenu le frère de Sa'd. Sa'd lui a proposé la moitié de tout ce qu'il avait ! 'Abd ar-Rahman a répondu : merci, montre-moi seulement le marché. Il a travaillé, et il s'est débrouillé. **Les musulmans sont frères : on partage et on s'entraide.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 428, hadith d'Anas ibn Malik",
+      "note": "À Médine, il choisit l'enclos des Banou an-Najjar pour la mosquée ; ils refusent le prix : « Nous n'en demandons le prix qu'à Allah » ; les troncs de palmiers sont placés du côté de la qibla. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2049, hadith d'Anas ibn Malik",
+      "note": "Il fait de 'Abd ar-Rahman ibn 'Awf le frère de Sa'd ibn ar-Rabi' ; Sa'd lui propose la moitié de ses biens ; « Montre-moi le marché » ; il commerce. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "La fraternité entre Muhajirun et Ansar. Chapitre à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a proposé Sa'd à son frère 'Abd ar-Rahman ?",
+    "choices": [
+      {
+        "text": "La moitié de ce qu'il avait",
+        "correct": true,
+        "feedback": "Oui ! Un vrai frère partage."
+      },
+      {
+        "text": "De repartir à La Mecque",
+        "correct": false,
+        "feedback": "Au contraire, il voulait l'aider à rester. Qu'a-t-il proposé ?"
+      },
+      {
+        "text": "Rien du tout",
+        "correct": false,
+        "feedback": "Sa'd était très généreux ! Qu'a-t-il proposé ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, va vers quelqu'un qui est seul, et propose-lui de jouer avec toi.",
+  "parent_tip": "La fraternité de Médine montre deux belles choses : la générosité de Sa'd, et la dignité de 'Abd ar-Rahman qui préfère travailler. Parlez des nouveaux élèves ou des nouveaux voisins : comment les accueillir comme les gens de Médine ?"
+}

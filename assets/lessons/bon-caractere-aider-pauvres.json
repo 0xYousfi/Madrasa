@@ -1,0 +1,59 @@
+{
+  "id": "bon-caractere-aider-pauvres",
+  "video": "bon-caractere-aider-pauvres",
+  "universe": "bon_caractere",
+  "order": 15,
+  "age_group": "6-7",
+  "title": "Aider les pauvres",
+  "value": {
+    "name": "It'am",
+    "meaning": "nourrir et aider ceux qui en ont besoin, pour Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, avec Maman, tu remplis un sac de courses. C'est pour une famille qui en a besoin.",
+    "illustration": "sac_courses",
+    "illustration_alt": "Un sac de courses rempli de pâtes, de riz et de fruits"
+  },
+  "story": "Le Coran décrit des gens très bons. Ils donnent à manger au pauvre, à l'orphelin. Pourtant, eux aussi aiment cette nourriture ! Et ils disent : nous vous nourrissons pour Allah. Nous ne voulons ni récompense, ni merci ! Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ? Il a répondu : donner à manger, et saluer tout le monde. Il a dit aussi : Allah aide celui qui aide son frère. Alors chaque sac, chaque repas partagé, chaque salam compte. **J'aide les pauvres pour Allah, sans attendre de merci.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Insan (76), versets 8-9",
+      "note": "Ils donnent la nourriture, malgré leur amour pour elle, au pauvre, à l'orphelin et au captif : « Nous vous nourrissons pour le visage d'Allah ; nous ne voulons de vous ni récompense ni remerciement. » Le captif n'est pas cité aux 6-7 ans. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 12, hadith de 'Abdullah ibn 'Amr",
+      "note": "Quel islam est le meilleur ? « Nourrir, et saluer ceux que tu connais et ceux que tu ne connais pas. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2699, hadith d'Abu Hurayra",
+      "note": "Allah aide Son serviteur tant que le serviteur aide son frère. Numéro vérifié (sunnah.com, recherche)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi les gens du Coran donnent-ils à manger aux pauvres ?",
+    "choices": [
+      {
+        "text": "Pour qu'on les remercie",
+        "correct": false,
+        "feedback": "Ils disent justement : ni récompense, ni merci ! Pour qui le font-ils ?"
+      },
+      {
+        "text": "Pour Allah",
+        "correct": true,
+        "feedback": "Oui ! Ils le font pour Allah, sans rien attendre en retour."
+      },
+      {
+        "text": "Parce qu'ils n'aiment pas cette nourriture",
+        "correct": false,
+        "feedback": "Au contraire, ils l'aiment aussi ! Pour qui la donnent-ils ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, choisis avec Papa ou Maman un aliment que tu aimes, et donne-le à quelqu'un qui en a besoin.",
+  "parent_tip": "Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré leur amour pour elle » : donner ce qu'on aime, pas ce dont on ne veut plus."
+}

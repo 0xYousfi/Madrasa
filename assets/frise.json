@@ -15,7 +15,7 @@
         { "id": "ayyoub", "titre": "Ayyoub le patient", "lecon": "coran-ayyoub", "histoire": "papi-ayyoub" },
         { "id": "moussa", "titre": "Moussa et Pharaon", "lecon": "coran-moussa-pharaon", "histoire": "papi-moussa" },
         { "id": "souleymane", "titre": "Souleymane et la fourmi", "lecon": "coran-souleymane-fourmi", "histoire": null },
-        { "id": "younous", "titre": "Younous dans la baleine", "lecon": null, "histoire": null },
+        { "id": "younous", "titre": "Younous dans la baleine", "lecon": "coran-younous", "histoire": null },
         { "id": "issa", "titre": "Issa et sa mère Maryam", "lecon": null, "histoire": null }
       ]
     },
@@ -35,7 +35,7 @@
         { "id": "moqueries", "titre": "La patience face aux moqueries", "lecon": "sira-moqueries", "histoire": "papi-termites" },
         { "id": "taif", "titre": "Le voyage à Taïf et le pardon", "lecon": "sira-taif", "histoire": "papi-taif" },
         { "id": "hijra", "titre": "La Hijra vers Médine", "lecon": "sira-hijra", "histoire": null },
-        { "id": "medine", "titre": "La mosquée de Médine et la fraternité", "lecon": null, "histoire": null },
+        { "id": "medine", "titre": "La mosquée de Médine et la fraternité", "lecon": "sira-mosquee-medine", "histoire": null },
         { "id": "grand-pardon", "titre": "Le grand pardon de La Mecque", "lecon": null, "histoire": null },
         { "id": "compagnons", "titre": "Les compagnons", "lecon": null, "histoire": null }
       ]

@@ -1,0 +1,59 @@
+{
+  "id": "coran-younous",
+  "video": "coran-younous",
+  "universe": "coran",
+  "order": 23,
+  "age_group": "6-7",
+  "title": "Younous dans la baleine",
+  "value": {
+    "name": "Du'a",
+    "meaning": "invoquer Allah, même dans le noir"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, la lumière s'éteint d'un coup pendant l'orage. Il fait tout noir dans la chambre.",
+    "illustration": "baleine_nuit",
+    "illustration_alt": "Une grande baleine sous la mer, la nuit, avec une petite lumière"
+  },
+  "story": "Younous était un prophète. Il appelait les gens de sa ville à croire en Allah. Mais ils refusaient. Alors Younous est parti, fâché, sans attendre l'ordre d'Allah. Il est monté sur un bateau trop chargé. On a tiré au sort, et Younous a dû aller dans la mer. Un énorme poisson l'a avalé ! Dans le noir, Younous a invoqué Allah. Il a dit : la ilaha illa anta, soubhanaka, inni kountou mina dh-dhalimin. Allah l'a entendu, et Il l'a sauvé. Le poisson l'a déposé sur la plage. Puis Younous est retourné vers les siens, et ils ont cru. **Même dans le noir, Allah entend mon invocation.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Anbiya (21), versets 87-88",
+      "note": "Dhun-Noun s'en va, irrité ; dans les ténèbres il invoque : « Pas de divinité à part Toi, gloire à Toi, j'ai été parmi les injustes » ; Nous l'avons exaucé et sauvé de l'angoisse. Selon as-Sa'di : parti sans attendre la permission d'Allah. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate as-Saffat (37), versets 139-148",
+      "note": "Le bateau chargé, le tirage au sort, le poisson qui l'avale, sa glorification qui le sauve, le rivage nu, l'arbre de courge, son envoi vers cent mille personnes ou plus, qui crurent. Sens selon as-Sa'di. La maladie sur le rivage n'est pas détaillée."
+    },
+    {
+      "type": "hadith",
+      "reference": "Jami' at-Tirmidhi 3505, hadith de Sa'd ibn Abi Waqqas",
+      "note": "L'invocation de Dhun-Noun dans le ventre du poisson ; aucun musulman ne l'invoque pour une chose sans qu'Allah lui réponde. Jugé sahih par al-Albani. Numéro vérifié (sunnah.com, recherche). Pour le conseil aux parents."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait Younous dans le ventre du poisson ?",
+    "choices": [
+      {
+        "text": "Il a dormi",
+        "correct": false,
+        "feedback": "Il a fait quelque chose de bien plus fort ! Quoi ?"
+      },
+      {
+        "text": "Il a invoqué Allah",
+        "correct": true,
+        "feedback": "Oui ! Même dans le noir, Allah l'a entendu et l'a sauvé."
+      },
+      {
+        "text": "Il a crié contre le poisson",
+        "correct": false,
+        "feedback": "Il ne s'est pas fâché contre le poisson. Vers qui s'est-il tourné ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, apprends l'invocation de Younous avec Papa ou Maman : la ilaha illa anta, soubhanaka.",
+  "parent_tip": "Le Prophète ﷺ a dit qu'aucun musulman n'invoque avec les mots de Younous sans qu'Allah lui réponde (at-Tirmidhi 3505, sahih). Apprenez-la pour les moments de peur. La « baleine » est un grand poisson dans le Coran : le mot exact est « hout »."
+}
