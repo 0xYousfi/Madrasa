@@ -1,0 +1,135 @@
+{
+  "video": "bon-caractere-voisins",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Maman fait une grande soupe. Elle remplit un bol de plus. Pour qui ?",
+      "dit": "Maman fait une grande soupe. Elle remplit un bol de plus. Pour qui ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ a dit que Jibril lui parlait souvent des voisins.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "lui parlait souvent des voisins."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il insistait tellement !",
+      "dit": "Il insistait tellement !"
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Prophète ﷺ a cru que les voisins allaient même hériter.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a cru que les voisins allaient même hériter."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Il a dit aussi : le croyant ne fait pas de mal à son voisin.",
+      "dit": "Il a dit aussi : le croyant ne fait pas de mal à son voisin."
+    },
+    {
+      "id": "06",
+      "ecrit": "Il a conseillé à Abou Dharr : quand tu fais une soupe, ajoute de l'eau.",
+      "dit": [
+        [
+          "fr",
+          "Il a conseillé à"
+        ],
+        [
+          "enreg",
+          "abu_dharr",
+          "Abou Dharr"
+        ],
+        [
+          "fr",
+          ": quand tu fais une soupe, ajoute de l'eau."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Puis offre-en à tes voisins !",
+      "dit": "Puis offre-en à tes voisins !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Un bol de soupe, un bonjour, du calme le soir : voilà un bon voisin !",
+      "dit": "Un bol de soupe, un bonjour, du calme le soir : voilà un bon voisin !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Avec mes voisins, je fais le bien, comme le Prophète ﷺ l'a demandé.",
+      "dit": [
+        [
+          "fr",
+          "Avec mes voisins, je fais le bien, comme le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "l'a demandé."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Que conseille le Prophète ﷺ quand on fait une soupe ?",
+      "dit": [
+        [
+          "fr",
+          "Que conseille le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "quand on fait une soupe ?"
+        ]
+      ]
+    }
+  ]
+}
