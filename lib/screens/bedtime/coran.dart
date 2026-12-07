@@ -20,11 +20,11 @@ class _QuranState extends State<_Quran> {
   late final Future<(List<Map<String, dynamic>>, Map<String, List<String>>)> _data = _load();
 
   static Future<(List<Map<String, dynamic>>, Map<String, List<String>>)> _load() async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/coran_du_soir.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(await Contenu.texte('assets/coran_du_soir.json')) as Map<String, dynamic>;
     final soirs = [for (final s in raw['soirs'] as List) s as Map<String, dynamic>];
     var fr = <String, List<String>>{};
     try {
-      final t = jsonDecode(await rootBundle.loadString('assets/quran/traduction_fr/passages.json'))
+      final t = jsonDecode(await Contenu.texte('assets/quran/traduction_fr/passages.json'))
           as Map<String, dynamic>;
       fr = {
         for (final e in (t['passages'] as Map<String, dynamic>).entries) e.key: (e.value as List).cast<String>(),
@@ -107,7 +107,7 @@ class _PassageState extends State<_Passage> {
   /// La récitation des passages arrive avec GitHub Actions : on ne montre le bouton que si elle est là.
   Future<void> _checkAudio() async {
     try {
-      await rootBundle.load('assets/${QuranAudio.asset(_n, _from)}');
+      await Contenu.octets('assets/${QuranAudio.asset(_n, _from)}');
       if (mounted) setState(() => _hasAudio = true);
     } catch (_) {}
   }
@@ -120,7 +120,7 @@ class _PassageState extends State<_Passage> {
 
   Future<void> _play(int v) async {
     setState(() => _playing = v);
-    await _player.play(AssetSource(QuranAudio.asset(_n, v)));
+    await _player.play(Contenu.audio('assets/${QuranAudio.asset(_n, v)}'));
   }
 
   void _next() {

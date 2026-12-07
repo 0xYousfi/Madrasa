@@ -1,10 +1,10 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import 'curriculum.dart';
 import 'progress.dart';
+import '../content/contenu.dart';
 
 /// Un niveau du chemin unique (la graine, la pousse…), terminé par un défi.
 class Level {
@@ -199,7 +199,7 @@ class JourneyRepository {
   static Future<List<Level>>? _cache;
 
   static Future<List<Level>> levels() =>
-      _cache ??= rootBundle.loadString('assets/path.json').then(parsePath);
+      _cache ??= Contenu.texte('assets/path.json').then(parsePath);
 
   static Future<Level?> level(String id) async {
     for (final l in await levels()) {

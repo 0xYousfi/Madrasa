@@ -29,6 +29,10 @@ jobs:
       - name: Compléter le projet
         run: flutter create --project-name explorateurs --platforms=web,android,ios .
 
+      # Le manifeste du pack de contenu (tools/contenu.py), à jour avec le contenu de ce commit.
+      - name: Fabriquer le manifeste du contenu
+        run: python3 tools/contenu.py "${GITHUB_SHA::8}"
+
       - name: Installer les dépendances
         run: flutter pub get
 

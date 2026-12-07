@@ -95,7 +95,7 @@ Les tests `test/chemin_grandit_test.dart` jouent ces cas : un niveau ajouté au 
 
 1. **Fait :** les règles du chemin, les identifiants éternels, les budgets de taille (`test/identifiants_test.dart`), les règles de maintenance de l'Architecte.
 2. **Fait :** découper les fichiers trop longs. Plus aucun fichier de code ne dépasse 400 lignes.
-3. Le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
+3. **Fait :** le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
 4. Les médias hors de git, sur un stockage avec CDN (proposé : Cloudflare R2, sans frais de bande passante), et un dépôt allégé.
 5. Le contenu téléchargé à distance : un nouveau niveau sans nouvelle version sur l'App Store.
 6. Un compte parent facultatif pour sauvegarder et synchroniser, hébergé en Europe (proposé : Supabase), quand de vraies familles le demandent.
@@ -119,3 +119,24 @@ Premier chantier de maintenance (règle 3 de l'Architecte : 400 lignes au plus p
 | `home_screen.dart` | `home/progression.dart` (le chapitre, Papi raconte), `home/navigation.dart` (la barre du bas) |
 | `universe_map_screen.dart` (la bibliothèque) | `library/univers.dart` (la carte d'un univers) |
 | `games/catch_game_screen.dart`, `cube_game_screen.dart`, `maze_game_screen.dart` | `catch_game/dessins.dart`, `cube_game/dessins.dart`, `maze_game/dessins.dart` (les dessins de chaque jeu) |
+
+## Le pack de contenu (7 décembre 2026)
+
+Étape 3 de l'architecture. Rien ne change pour l'enfant : on prépare le jour où le contenu sera servi à distance, et où les vidéos quitteront git.
+
+**Deux points d'entrée, et seulement deux**
+
+| Quoi | Le point d'entrée | Ce qu'il cache |
+| --- | --- | --- |
+| Le contenu (leçons, chemin, frise, histoires, veillée, Coran, audio, vidéos) | `Contenu` (`lib/content/contenu.dart`) | d'où vient le fichier : aujourd'hui les fichiers embarqués (`SourceEmbarquee`), demain un pack téléchargé et gardé en cache |
+| La progression de l'enfant | `ProgressStore` (`lib/models/progress.dart`) | où elle est enregistrée : aujourd'hui sur l'appareil, demain aussi dans le compte parent |
+
+Aucun écran, aucun modèle ne lit plus `rootBundle` ni `AssetSource` directement : tout passe par `Contenu.texte`, `Contenu.octets`, `Contenu.audio` et `Contenu.media`. L'adresse des vidéos est écrite **une seule fois** (`Contenu.baseMedias`) : le jour du passage au CDN, c'est la seule ligne à changer.
+
+**Le manifeste (`assets/contenu.json`)**
+
+- Il donne la **version** du contenu, son **schéma** (1) et la liste de **tous ses fichiers** (chemin, taille, empreinte) : 279 fichiers, 22,7 Mo aujourd'hui.
+- Il est fabriqué par `python3 tools/contenu.py` ; GitHub Actions le refabrique avant chaque construction, avec le numéro du commit comme version.
+- `test/contenu_test.dart` vérifie qu'il est complet, que chaque fichier existe avec sa taille, et que tout est déclaré dans `pubspec.yaml`.
+
+**La suite (étape 4) :** les vidéos et les voix sur un stockage avec CDN ; la source « pack téléchargé » qui lit le même manifeste, ne télécharge que les fichiers dont l'empreinte a changé, et garde la version embarquée en secours hors ligne.

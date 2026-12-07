@@ -3,12 +3,11 @@ import 'package:flutter/material.dart';
 import 'package:video_player/video_player.dart';
 
 import '../theme.dart';
+import '../content/contenu.dart';
 
 /// Adresse d'un fichier de `web/videos/`, publié avec le site (hébergé sur GitHub Pages).
 /// Sur le web, l'adresse est relative au site ; sur téléphone, c'est l'adresse complète.
-Uri videoUri(String file) => kIsWeb
-    ? Uri.base.resolve('videos/$file')
-    : Uri.parse('https://0xyousfi.github.io/Madrasa/videos/$file');
+Uri videoUri(String file) => Contenu.media(file);
 
 /// La vidéo d'une leçon. Rien ne se charge avant que l'enfant touche ▶ :
 /// on affiche d'abord une image légère, et la vidéo n'est téléchargée qu'à ce moment-là.

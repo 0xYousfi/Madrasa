@@ -25,6 +25,7 @@ flutter:
   assets:
     - assets/lessons/
     - assets/path.json
+    - assets/contenu.json
     - assets/frise.json
     - assets/veillee.json
     - assets/histoires_soir.json

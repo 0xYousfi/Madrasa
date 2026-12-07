@@ -1,6 +1,6 @@
 import 'dart:convert';
+import '../content/contenu.dart';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 /// Une sourate, lue depuis `assets/quran/<numéro>.json`.
 /// Le texte uthmani vient de The Noble Qur'an Encyclopedia : ne jamais le modifier à la main.
@@ -49,9 +49,9 @@ class Surah {
 
   static Future<Surah> _load(int number) async {
     // Le texte et la traduction sont demandés en même temps.
-    final text = rootBundle.loadString('assets/quran/$number.json');
-    final translation = rootBundle
-        .loadString('assets/quran/traduction_fr/$number.json')
+    final text = Contenu.texte('assets/quran/$number.json');
+    final translation = Contenu
+        .texte('assets/quran/traduction_fr/$number.json')
         .then<String?>((s) => s, onError: (Object _) => null);
     final raw = jsonDecode(await text) as Map<String, dynamic>;
     final frRaw = await translation;
@@ -91,7 +91,7 @@ class CitedPassage {
   static Future<Map<String, CitedPassage>>? _cache;
 
   static Future<Map<String, CitedPassage>> _load() async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/quran/cites/versets.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(await Contenu.texte('assets/quran/cites/versets.json')) as Map<String, dynamic>;
     final refs = raw['references'] as Map<String, dynamic>;
     return {
       for (final e in refs.entries)

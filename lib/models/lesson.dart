@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 import 'profiles.dart';
+import '../content/contenu.dart';
 
 /// Remplace `{enfant}` par le prénom de l'enfant actif, ou par « toi ».
 ///
@@ -159,8 +159,8 @@ class LessonRepository {
   /// Toutes les leçons, chargées en même temps (et non l'une après l'autre) :
   /// sur le web, chaque fichier est une requête au serveur.
   static Future<List<Lesson>> _load() async {
-    final index = jsonDecode(await rootBundle.loadString('assets/lessons/index.json')) as List;
-    final raws = await Future.wait([for (final file in index) rootBundle.loadString('assets/lessons/$file')]);
+    final index = jsonDecode(await Contenu.texte('assets/lessons/index.json')) as List;
+    final raws = await Future.wait([for (final file in index) Contenu.texte('assets/lessons/$file')]);
     final lessons = [for (final raw in raws) Lesson.fromJson(jsonDecode(raw) as Map<String, dynamic>)];
     lessons.sort((a, b) {
       final byUniverse = a.universe.compareTo(b.universe);
@@ -175,7 +175,7 @@ class LessonRepository {
     if (_cache == null) {
       all();
       try {
-        return Lesson.fromJson(jsonDecode(await rootBundle.loadString('assets/lessons/$id.json')) as Map<String, dynamic>);
+        return Lesson.fromJson(jsonDecode(await Contenu.texte('assets/lessons/$id.json')) as Map<String, dynamic>);
       } catch (_) {
         // Fichier introuvable : on cherche dans la liste complète.
       }

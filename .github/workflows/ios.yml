@@ -26,6 +26,10 @@ jobs:
       - name: Nom affiché sur l'iPhone
         run: /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Explorateurs" ios/Runner/Info.plist
 
+      # Le manifeste du pack de contenu (tools/contenu.py), à jour avec le contenu de ce commit.
+      - name: Fabriquer le manifeste du contenu
+        run: python3 tools/contenu.py "${GITHUB_SHA::8}"
+
       - name: Installer les dépendances
         run: flutter pub get
 

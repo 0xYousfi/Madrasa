@@ -20,7 +20,7 @@ class _StoryState extends State<_Story> {
   bool _playing = false;
 
   static Future<List<Map<String, dynamic>>> _load() async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/histoires_soir.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(await Contenu.texte('assets/histoires_soir.json')) as Map<String, dynamic>;
     return [for (final h in raw['histoires'] as List) h as Map<String, dynamic>];
   }
 
@@ -48,7 +48,7 @@ class _StoryState extends State<_Story> {
       setState(() => _playing = false);
     } else {
       setState(() => _playing = true);
-      await _player.play(AssetSource('audio/soir/$id.mp3'));
+      await _player.play(Contenu.audio('assets/audio/soir/$id.mp3'));
     }
   }
 

@@ -5,6 +5,7 @@ import 'package:flutter/services.dart' show HapticFeedback;
 import '../models/bilan.dart';
 import '../models/progress.dart';
 import '../theme.dart';
+import '../content/contenu.dart';
 
 /// Sur le chemin, le lendemain du petit bilan : la bonne intention choisie hier soir.
 /// Jamais de reproche : si l'enfant ne la fait pas, le bandeau disparaît simplement demain.
@@ -27,7 +28,7 @@ class _IntentionBannerState extends State<IntentionBanner> {
   Future<void> _say(String key) async {
     try {
       await _player.stop();
-      await _player.play(AssetSource(BilanContent.audio(key)));
+      await _player.play(Contenu.audio('assets/${BilanContent.audio(key)}'));
     } catch (_) {}
   }
 

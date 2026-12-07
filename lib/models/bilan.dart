@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
+import '../content/contenu.dart';
 
 /// Numéro du soir dans l'année (0 le 1er janvier). Compté en dates UTC pour que le passage
 /// à l'heure d'été ne fasse pas sauter ou répéter un soir.
@@ -20,7 +20,7 @@ class BilanContent {
 
   static Future<BilanContent>? _cache;
   static Future<BilanContent> load() => _cache ??= () async {
-        final raw = jsonDecode(await rootBundle.loadString('assets/veillee.json')) as Map<String, dynamic>;
+        final raw = jsonDecode(await Contenu.texte('assets/veillee.json')) as Map<String, dynamic>;
         return BilanContent(raw['bilan'] as Map<String, dynamic>);
       }();
 

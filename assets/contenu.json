@@ -1,0 +1,1403 @@
+{
+ "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
+ "version": "2026-12-07",
+ "schema": 1,
+ "taille_totale": 22661533,
+ "fichiers": [
+  {
+   "chemin": "assets/audio/bilan/coeur-content.mp3",
+   "taille": 44426,
+   "empreinte": "3e1820f30532359c"
+  },
+  {
+   "chemin": "assets/audio/bilan/coeur-fache.mp3",
+   "taille": 48344,
+   "empreinte": "5d315cb77139ff3e"
+  },
+  {
+   "chemin": "assets/audio/bilan/coeur-fatigue.mp3",
+   "taille": 38940,
+   "empreinte": "e81c41c7870bf6a0"
+  },
+  {
+   "chemin": "assets/audio/bilan/coeur-triste.mp3",
+   "taille": 45993,
+   "empreinte": "d1c9ba871b716c6d"
+  },
+  {
+   "chemin": "assets/audio/bilan/coeur.mp3",
+   "taille": 27969,
+   "empreinte": "9121bb3d0006615a"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-bismillah.mp3",
+   "taille": 15587,
+   "empreinte": "ed39490944c14230"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-eau.mp3",
+   "taille": 11825,
+   "empreinte": "5924d4dc71e3af8e"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-invocation.mp3",
+   "taille": 15117,
+   "empreinte": "63051dfdb4600eba"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-merci.mp3",
+   "taille": 14646,
+   "empreinte": "6e1e9d71db45a9f1"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-partager.mp3",
+   "taille": 13706,
+   "empreinte": "32a23d846e9a96e2"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-ranger.mp3",
+   "taille": 10885,
+   "empreinte": "8a5315c8a9db19eb"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-salam.mp3",
+   "taille": 13392,
+   "empreinte": "df4d3d53a4278cde"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-sourire.mp3",
+   "taille": 10885,
+   "empreinte": "722a4e5f5765c5fd"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-table.mp3",
+   "taille": 13706,
+   "empreinte": "a98ec0f318c26235"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention.mp3",
+   "taille": 14803,
+   "empreinte": "d6fb1730d126f95a"
+  },
+  {
+   "chemin": "assets/audio/bilan/journee-aucune.mp3",
+   "taille": 29066,
+   "empreinte": "57ca86911cfe2e2b"
+  },
+  {
+   "chemin": "assets/audio/bilan/journee.mp3",
+   "taille": 30947,
+   "empreinte": "69b8010211379b4f"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-0.mp3",
+   "taille": 15430,
+   "empreinte": "c96a1b7ad692e517"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-1.mp3",
+   "taille": 14333,
+   "empreinte": "6e7b71ecb2169306"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-2.mp3",
+   "taille": 14019,
+   "empreinte": "2d245270688f1df4"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-3.mp3",
+   "taille": 19975,
+   "empreinte": "3681fbcd53e56bd7"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-4.mp3",
+   "taille": 11198,
+   "empreinte": "98b13bd628042734"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-5.mp3",
+   "taille": 23894,
+   "empreinte": "63174e57851ff1ba"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-6.mp3",
+   "taille": 12766,
+   "empreinte": "b105960614060859"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-7.mp3",
+   "taille": 15430,
+   "empreinte": "4b38384d476bd395"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-8.mp3",
+   "taille": 13392,
+   "empreinte": "7e0d69db44af6c15"
+  },
+  {
+   "chemin": "assets/audio/bilan/question-9.mp3",
+   "taille": 23110,
+   "empreinte": "3c8c4f108931390f"
+  },
+  {
+   "chemin": "assets/audio/quran/001001.mp3",
+   "taille": 57259,
+   "empreinte": "821e7216e8177a90"
+  },
+  {
+   "chemin": "assets/audio/quran/001002.mp3",
+   "taille": 52870,
+   "empreinte": "cffc91236c10df73"
+  },
+  {
+   "chemin": "assets/audio/quran/001003.mp3",
+   "taille": 48482,
+   "empreinte": "e3a691729f8369cc"
+  },
+  {
+   "chemin": "assets/audio/quran/001004.mp3",
+   "taille": 47228,
+   "empreinte": "7c735aac68da6410"
+  },
+  {
+   "chemin": "assets/audio/quran/001005.mp3",
+   "taille": 58722,
+   "empreinte": "c8f2a97439c6dcd4"
+  },
+  {
+   "chemin": "assets/audio/quran/001006.mp3",
+   "taille": 48273,
+   "empreinte": "41d51d0e3bdb8fab"
+  },
+  {
+   "chemin": "assets/audio/quran/001007.mp3",
+   "taille": 123088,
+   "empreinte": "9e9b5b53377c2c3d"
+  },
+  {
+   "chemin": "assets/audio/quran/002186.mp3",
+   "taille": 165719,
+   "empreinte": "2674c41c6cf520df"
+  },
+  {
+   "chemin": "assets/audio/quran/002255.mp3",
+   "taille": 473755,
+   "empreinte": "d931f2109c32f5a4"
+  },
+  {
+   "chemin": "assets/audio/quran/002285.mp3",
+   "taille": 262686,
+   "empreinte": "5fa26ad37f16925d"
+  },
+  {
+   "chemin": "assets/audio/quran/002286.mp3",
+   "taille": 431750,
+   "empreinte": "fe5d7a1fa22e1960"
+  },
+  {
+   "chemin": "assets/audio/quran/003190.mp3",
+   "taille": 104279,
+   "empreinte": "2d953ed546df054a"
+  },
+  {
+   "chemin": "assets/audio/quran/017023.mp3",
+   "taille": 332067,
+   "empreinte": "6c26cf4444fc2adc"
+  },
+  {
+   "chemin": "assets/audio/quran/017024.mp3",
+   "taille": 80038,
+   "empreinte": "2ecb2152815a035b"
+  },
+  {
+   "chemin": "assets/audio/quran/020025.mp3",
+   "taille": 31136,
+   "empreinte": "9162f02047ff39e3"
+  },
+  {
+   "chemin": "assets/audio/quran/020026.mp3",
+   "taille": 43048,
+   "empreinte": "4ba7e9bde79d5a2c"
+  },
+  {
+   "chemin": "assets/audio/quran/020027.mp3",
+   "taille": 40123,
+   "empreinte": "558b3a8c207f6768"
+  },
+  {
+   "chemin": "assets/audio/quran/020028.mp3",
+   "taille": 26330,
+   "empreinte": "8d523c91d85653cd"
+  },
+  {
+   "chemin": "assets/audio/quran/021087.mp3",
+   "taille": 241997,
+   "empreinte": "084ebfd418c1e2a0"
+  },
+  {
+   "chemin": "assets/audio/quran/021088.mp3",
+   "taille": 95502,
+   "empreinte": "37eec5d11519f2d9"
+  },
+  {
+   "chemin": "assets/audio/quran/025063.mp3",
+   "taille": 101145,
+   "empreinte": "1d6e37c1cb562bad"
+  },
+  {
+   "chemin": "assets/audio/quran/025064.mp3",
+   "taille": 54333,
+   "empreinte": "2a9117510df88338"
+  },
+  {
+   "chemin": "assets/audio/quran/031016.mp3",
+   "taille": 248475,
+   "empreinte": "b04880d62681fff8"
+  },
+  {
+   "chemin": "assets/audio/quran/031017.mp3",
+   "taille": 163212,
+   "empreinte": "1b17861a5825cf65"
+  },
+  {
+   "chemin": "assets/audio/quran/031018.mp3",
+   "taille": 134999,
+   "empreinte": "be77477d2ed76189"
+  },
+  {
+   "chemin": "assets/audio/quran/031019.mp3",
+   "taille": 110758,
+   "empreinte": "cc6f3e826bae82e2"
+  },
+  {
+   "chemin": "assets/audio/quran/055001.mp3",
+   "taille": 37406,
+   "empreinte": "dfacb23ae2fa5bb2"
+  },
+  {
+   "chemin": "assets/audio/quran/055002.mp3",
+   "taille": 44720,
+   "empreinte": "1e781744c11f402d"
+  },
+  {
+   "chemin": "assets/audio/quran/055003.mp3",
+   "taille": 41585,
+   "empreinte": "d2e1bb366c663b34"
+  },
+  {
+   "chemin": "assets/audio/quran/055004.mp3",
+   "taille": 40959,
+   "empreinte": "a6c72ae96e3c8dc3"
+  },
+  {
+   "chemin": "assets/audio/quran/093001.mp3",
+   "taille": 19225,
+   "empreinte": "910e5249c801eab9"
+  },
+  {
+   "chemin": "assets/audio/quran/093002.mp3",
+   "taille": 27793,
+   "empreinte": "8a002bc62a62ba29"
+  },
+  {
+   "chemin": "assets/audio/quran/093003.mp3",
+   "taille": 37615,
+   "empreinte": "e8587047d610a7f9"
+  },
+  {
+   "chemin": "assets/audio/quran/093004.mp3",
+   "taille": 40541,
+   "empreinte": "00777242a8a60e30"
+  },
+  {
+   "chemin": "assets/audio/quran/093005.mp3",
+   "taille": 38869,
+   "empreinte": "c4ecdb8353a2e00e"
+  },
+  {
+   "chemin": "assets/audio/quran/093006.mp3",
+   "taille": 41585,
+   "empreinte": "d85fd94e1f89484e"
+  },
+  {
+   "chemin": "assets/audio/quran/093007.mp3",
+   "taille": 70425,
+   "empreinte": "7fb78bd0162701c2"
+  },
+  {
+   "chemin": "assets/audio/quran/093008.mp3",
+   "taille": 58095,
+   "empreinte": "041f23df0003bbfe"
+  },
+  {
+   "chemin": "assets/audio/quran/093009.mp3",
+   "taille": 39496,
+   "empreinte": "a89394f45fd2e401"
+  },
+  {
+   "chemin": "assets/audio/quran/093010.mp3",
+   "taille": 51199,
+   "empreinte": "35105a9a30609629"
+  },
+  {
+   "chemin": "assets/audio/quran/093011.mp3",
+   "taille": 43884,
+   "empreinte": "90a34b4b462e6e4d"
+  },
+  {
+   "chemin": "assets/audio/quran/094001.mp3",
+   "taille": 29674,
+   "empreinte": "62138e40ad1b6013"
+  },
+  {
+   "chemin": "assets/audio/quran/094002.mp3",
+   "taille": 38242,
+   "empreinte": "ba2b5fe0fab56f25"
+  },
+  {
+   "chemin": "assets/audio/quran/094003.mp3",
+   "taille": 55796,
+   "empreinte": "050b6a2f913e75c5"
+  },
+  {
+   "chemin": "assets/audio/quran/094004.mp3",
+   "taille": 28629,
+   "empreinte": "21ca247d6b4f60e5"
+  },
+  {
+   "chemin": "assets/audio/quran/094005.mp3",
+   "taille": 36779,
+   "empreinte": "03afc5cec5b11ac7"
+  },
+  {
+   "chemin": "assets/audio/quran/094006.mp3",
+   "taille": 34062,
+   "empreinte": "5732440ad0cc684b"
+  },
+  {
+   "chemin": "assets/audio/quran/094007.mp3",
+   "taille": 39078,
+   "empreinte": "2db3b3ae59350196"
+  },
+  {
+   "chemin": "assets/audio/quran/094008.mp3",
+   "taille": 28211,
+   "empreinte": "69ef144bd38eb42a"
+  },
+  {
+   "chemin": "assets/audio/quran/095001.mp3",
+   "taille": 38033,
+   "empreinte": "10654dfca02e6c99"
+  },
+  {
+   "chemin": "assets/audio/quran/095002.mp3",
+   "taille": 34480,
+   "empreinte": "02dd65a2213177bf"
+  },
+  {
+   "chemin": "assets/audio/quran/095003.mp3",
+   "taille": 36988,
+   "empreinte": "025058235e6304ee"
+  },
+  {
+   "chemin": "assets/audio/quran/095004.mp3",
+   "taille": 76276,
+   "empreinte": "1d109fcda16b4a3a"
+  },
+  {
+   "chemin": "assets/audio/quran/095005.mp3",
+   "taille": 54751,
+   "empreinte": "db5d308f9f7fa995"
+  },
+  {
+   "chemin": "assets/audio/quran/095006.mp3",
+   "taille": 75231,
+   "empreinte": "7bb9989cb473914a"
+  },
+  {
+   "chemin": "assets/audio/quran/095007.mp3",
+   "taille": 44929,
+   "empreinte": "934b9af3b3a89580"
+  },
+  {
+   "chemin": "assets/audio/quran/095008.mp3",
+   "taille": 50572,
+   "empreinte": "7580bd6709a37a0b"
+  },
+  {
+   "chemin": "assets/audio/quran/097001.mp3",
+   "taille": 67499,
+   "empreinte": "f209c8c809ac2355"
+  },
+  {
+   "chemin": "assets/audio/quran/097002.mp3",
+   "taille": 51199,
+   "empreinte": "54de3ad11270e856"
+  },
+  {
+   "chemin": "assets/audio/quran/097003.mp3",
+   "taille": 45556,
+   "empreinte": "bb699fb4c48b369b"
+  },
+  {
+   "chemin": "assets/audio/quran/097004.mp3",
+   "taille": 89233,
+   "empreinte": "bab735837c782f9c"
+  },
+  {
+   "chemin": "assets/audio/quran/097005.mp3",
+   "taille": 40541,
+   "empreinte": "7d8f1bc1b33cd42c"
+  },
+  {
+   "chemin": "assets/audio/quran/102001.mp3",
+   "taille": 28838,
+   "empreinte": "93cc497cad81cb75"
+  },
+  {
+   "chemin": "assets/audio/quran/102002.mp3",
+   "taille": 32599,
+   "empreinte": "d98241925670761d"
+  },
+  {
+   "chemin": "assets/audio/quran/102003.mp3",
+   "taille": 36152,
+   "empreinte": "c629fc7d8b9c723f"
+  },
+  {
+   "chemin": "assets/audio/quran/102004.mp3",
+   "taille": 54333,
+   "empreinte": "308034887c95b179"
+  },
+  {
+   "chemin": "assets/audio/quran/102005.mp3",
+   "taille": 46183,
+   "empreinte": "b3ede473f98d0f32"
+  },
+  {
+   "chemin": "assets/audio/quran/102006.mp3",
+   "taille": 42212,
+   "empreinte": "4d0e9f00bf7148b8"
+  },
+  {
+   "chemin": "assets/audio/quran/102007.mp3",
+   "taille": 58304,
+   "empreinte": "8ac12bdcb429ca18"
+  },
+  {
+   "chemin": "assets/audio/quran/102008.mp3",
+   "taille": 74186,
+   "empreinte": "da0439b94d5b513f"
+  },
+  {
+   "chemin": "assets/audio/quran/103001.mp3",
+   "taille": 16299,
+   "empreinte": "3d04d392c7fbec90"
+  },
+  {
+   "chemin": "assets/audio/quran/103002.mp3",
+   "taille": 46183,
+   "empreinte": "5732bc3b1cd3680f"
+  },
+  {
+   "chemin": "assets/audio/quran/103003.mp3",
+   "taille": 80665,
+   "empreinte": "e57e1b272fde82ca"
+  },
+  {
+   "chemin": "assets/audio/quran/104001.mp3",
+   "taille": 35525,
+   "empreinte": "c00cb8e577828420"
+  },
+  {
+   "chemin": "assets/audio/quran/104002.mp3",
+   "taille": 44720,
+   "empreinte": "d65d01e16562d4ce"
+  },
+  {
+   "chemin": "assets/audio/quran/104003.mp3",
+   "taille": 55169,
+   "empreinte": "eee442780c2a3020"
+  },
+  {
+   "chemin": "assets/audio/quran/104004.mp3",
+   "taille": 45556,
+   "empreinte": "85278dde389cda8d"
+  },
+  {
+   "chemin": "assets/audio/quran/104005.mp3",
+   "taille": 44511,
+   "empreinte": "2c8f10372d0ff9ac"
+  },
+  {
+   "chemin": "assets/audio/quran/104006.mp3",
+   "taille": 30928,
+   "empreinte": "27eeb13ac146569d"
+  },
+  {
+   "chemin": "assets/audio/quran/104007.mp3",
+   "taille": 35525,
+   "empreinte": "c53780e166ec5dfa"
+  },
+  {
+   "chemin": "assets/audio/quran/104008.mp3",
+   "taille": 44720,
+   "empreinte": "9b0c737721d26757"
+  },
+  {
+   "chemin": "assets/audio/quran/104009.mp3",
+   "taille": 36152,
+   "empreinte": "22d9017ea7ad22cd"
+  },
+  {
+   "chemin": "assets/audio/quran/105001.mp3",
+   "taille": 54751,
+   "empreinte": "76971e8233109e3e"
+  },
+  {
+   "chemin": "assets/audio/quran/105002.mp3",
+   "taille": 45765,
+   "empreinte": "670085cd18530ee5"
+  },
+  {
+   "chemin": "assets/audio/quran/105003.mp3",
+   "taille": 48064,
+   "empreinte": "5f56db91e274b030"
+  },
+  {
+   "chemin": "assets/audio/quran/105004.mp3",
+   "taille": 65409,
+   "empreinte": "8d783daf4b4f150c"
+  },
+  {
+   "chemin": "assets/audio/quran/105005.mp3",
+   "taille": 47437,
+   "empreinte": "b0fa971a93e43e56"
+  },
+  {
+   "chemin": "assets/audio/quran/106001.mp3",
+   "taille": 35316,
+   "empreinte": "b2749ddc451b74ed"
+  },
+  {
+   "chemin": "assets/audio/quran/106002.mp3",
+   "taille": 60812,
+   "empreinte": "ad50e03d3445ab38"
+  },
+  {
+   "chemin": "assets/audio/quran/106003.mp3",
+   "taille": 45765,
+   "empreinte": "eb15a7c4b3643d36"
+  },
+  {
+   "chemin": "assets/audio/quran/106004.mp3",
+   "taille": 106578,
+   "empreinte": "73936bd71223947f"
+  },
+  {
+   "chemin": "assets/audio/quran/107001.mp3",
+   "taille": 48273,
+   "empreinte": "f01a6285a5d74696"
+  },
+  {
+   "chemin": "assets/audio/quran/107002.mp3",
+   "taille": 45765,
+   "empreinte": "c3d63f6830b8f942"
+  },
+  {
+   "chemin": "assets/audio/quran/107003.mp3",
+   "taille": 49736,
+   "empreinte": "7db95d21832b1118"
+  },
+  {
+   "chemin": "assets/audio/quran/107004.mp3",
+   "taille": 41168,
+   "empreinte": "37212ddcc5989560"
+  },
+  {
+   "chemin": "assets/audio/quran/107005.mp3",
+   "taille": 54542,
+   "empreinte": "729225173553876c"
+  },
+  {
+   "chemin": "assets/audio/quran/107006.mp3",
+   "taille": 49318,
+   "empreinte": "9c8afce2b4fd6432"
+  },
+  {
+   "chemin": "assets/audio/quran/107007.mp3",
+   "taille": 35107,
+   "empreinte": "6b437a3c8071bb9d"
+  },
+  {
+   "chemin": "assets/audio/quran/108001.mp3",
+   "taille": 54542,
+   "empreinte": "37d32fad8b05267c"
+  },
+  {
+   "chemin": "assets/audio/quran/108002.mp3",
+   "taille": 31136,
+   "empreinte": "428559493a7053f0"
+  },
+  {
+   "chemin": "assets/audio/quran/108003.mp3",
+   "taille": 42212,
+   "empreinte": "3a0a2fe6ccc51312"
+  },
+  {
+   "chemin": "assets/audio/quran/109001.mp3",
+   "taille": 55169,
+   "empreinte": "b25e40f8752001e4"
+  },
+  {
+   "chemin": "assets/audio/quran/109002.mp3",
+   "taille": 49736,
+   "empreinte": "316c65456a6af3d2"
+  },
+  {
+   "chemin": "assets/audio/quran/109003.mp3",
+   "taille": 75649,
+   "empreinte": "0cbe1b4ee4c4315e"
+  },
+  {
+   "chemin": "assets/audio/quran/109004.mp3",
+   "taille": 54333,
+   "empreinte": "9bd7780da188ccab"
+  },
+  {
+   "chemin": "assets/audio/quran/109005.mp3",
+   "taille": 75231,
+   "empreinte": "0b92546f329500fd"
+  },
+  {
+   "chemin": "assets/audio/quran/109006.mp3",
+   "taille": 43675,
+   "empreinte": "20f2c37ead920b7b"
+  },
+  {
+   "chemin": "assets/audio/quran/110001.mp3",
+   "taille": 53079,
+   "empreinte": "36678a605b8c10c5"
+  },
+  {
+   "chemin": "assets/audio/quran/110002.mp3",
+   "taille": 62901,
+   "empreinte": "10bc5b48aa070d89"
+  },
+  {
+   "chemin": "assets/audio/quran/110003.mp3",
+   "taille": 77948,
+   "empreinte": "39f45069611a5721"
+  },
+  {
+   "chemin": "assets/audio/quran/111001.mp3",
+   "taille": 59349,
+   "empreinte": "4b1a72399cb6eff3"
+  },
+  {
+   "chemin": "assets/audio/quran/111002.mp3",
+   "taille": 50781,
+   "empreinte": "76a05eef371f991c"
+  },
+  {
+   "chemin": "assets/audio/quran/111003.mp3",
+   "taille": 43048,
+   "empreinte": "989de216f597f44b"
+  },
+  {
+   "chemin": "assets/audio/quran/111004.mp3",
+   "taille": 42421,
+   "empreinte": "5115464c651547b6"
+  },
+  {
+   "chemin": "assets/audio/quran/111005.mp3",
+   "taille": 48064,
+   "empreinte": "64071288c84c8921"
+  },
+  {
+   "chemin": "assets/audio/quran/112001.mp3",
+   "taille": 28420,
+   "empreinte": "497287eec9fe6844"
+  },
+  {
+   "chemin": "assets/audio/quran/112002.mp3",
+   "taille": 26121,
+   "empreinte": "14543a7781156ff5"
+  },
+  {
+   "chemin": "assets/audio/quran/112003.mp3",
+   "taille": 29256,
+   "empreinte": "7bdcdf22b91cb4e2"
+  },
+  {
+   "chemin": "assets/audio/quran/112004.mp3",
+   "taille": 36988,
+   "empreinte": "f1bb56454d43ef34"
+  },
+  {
+   "chemin": "assets/audio/quran/113001.mp3",
+   "taille": 33017,
+   "empreinte": "11e4bd7f2c413f5b"
+  },
+  {
+   "chemin": "assets/audio/quran/113002.mp3",
+   "taille": 32181,
+   "empreinte": "d6a85257f1037d92"
+  },
+  {
+   "chemin": "assets/audio/quran/113003.mp3",
+   "taille": 42212,
+   "empreinte": "1450b59b5b76e409"
+  },
+  {
+   "chemin": "assets/audio/quran/113004.mp3",
+   "taille": 49945,
+   "empreinte": "23f378d8aa4544bc"
+  },
+  {
+   "chemin": "assets/audio/quran/113005.mp3",
+   "taille": 42839,
+   "empreinte": "ffb07d33dac8a1f4"
+  },
+  {
+   "chemin": "assets/audio/quran/114001.mp3",
+   "taille": 45974,
+   "empreinte": "adc9433a67335bc9"
+  },
+  {
+   "chemin": "assets/audio/quran/114002.mp3",
+   "taille": 34898,
+   "empreinte": "24abe9506362c95b"
+  },
+  {
+   "chemin": "assets/audio/quran/114003.mp3",
+   "taille": 38242,
+   "empreinte": "dab4257e9c95f38e"
+  },
+  {
+   "chemin": "assets/audio/quran/114004.mp3",
+   "taille": 54751,
+   "empreinte": "4b0b5ff4cf586803"
+  },
+  {
+   "chemin": "assets/audio/quran/114005.mp3",
+   "taille": 52034,
+   "empreinte": "4338cdc62c77417c"
+  },
+  {
+   "chemin": "assets/audio/quran/114006.mp3",
+   "taille": 56214,
+   "empreinte": "09954d7f45def645"
+  },
+  {
+   "chemin": "assets/audio/quran/LISEZMOI.md",
+   "taille": 126,
+   "empreinte": "e72b4d5e3158364c"
+  },
+  {
+   "chemin": "assets/audio/soir/abu-umayr.mp3",
+   "taille": 475054,
+   "empreinte": "e5d7108077f0a1e1"
+  },
+  {
+   "chemin": "assets/audio/soir/chien-assoiffe.mp3",
+   "taille": 643910,
+   "empreinte": "0bc534054c87b2a1"
+  },
+  {
+   "chemin": "assets/audio/soir/dormants-caverne.mp3",
+   "taille": 844112,
+   "empreinte": "90ce0aadcbb889f6"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-adam.mp3",
+   "taille": 732099,
+   "empreinte": "ec148542ee5a53da"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-al-amin.mp3",
+   "taille": 566796,
+   "empreinte": "93930607da962b4b"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-berger.mp3",
+   "taille": 556974,
+   "empreinte": "0c3c2a5415585597"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-creation.mp3",
+   "taille": 656866,
+   "empreinte": "b3728627b984055f"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-halima.mp3",
+   "taille": 781209,
+   "empreinte": "64d107439bf406ab"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-hira.mp3",
+   "taille": 719142,
+   "empreinte": "b257062124d84524"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-ibrahim.mp3",
+   "taille": 732517,
+   "empreinte": "f662c4a25c065eb7"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-kaaba.mp3",
+   "taille": 761774,
+   "empreinte": "52ef509bdbdd7c1f"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-khadija.mp3",
+   "taille": 716635,
+   "empreinte": "0bdd56a323b21618"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-naissance.mp3",
+   "taille": 678391,
+   "empreinte": "7e9ad3148a7643d4"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-nouh.mp3",
+   "taille": 776403,
+   "empreinte": "d5eb95518bacfdee"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-orphelin.mp3",
+   "taille": 829484,
+   "empreinte": "b9c251eb23d09e7a"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-pierre-noire.mp3",
+   "taille": 635968,
+   "empreinte": "eeb43565ec97891a"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-youssouf.mp3",
+   "taille": 667106,
+   "empreinte": "cb06554a97d20bd8"
+  },
+  {
+   "chemin": "assets/audio/soir/petit-fils-priere.mp3",
+   "taille": 740667,
+   "empreinte": "14b234dcedc84a10"
+  },
+  {
+   "chemin": "assets/audio/soir/pluie-vendredi.mp3",
+   "taille": 805451,
+   "empreinte": "76c6283cbb08cc97"
+  },
+  {
+   "chemin": "assets/coran_du_soir.json",
+   "taille": 13653,
+   "empreinte": "a402f375cc06f28e"
+  },
+  {
+   "chemin": "assets/frise.json",
+   "taille": 3603,
+   "empreinte": "94c0e0fda312e413"
+  },
+  {
+   "chemin": "assets/histoires_soir.json",
+   "taille": 39719,
+   "empreinte": "9c57c50c53fdcfa0"
+  },
+  {
+   "chemin": "assets/lessons/arabe-01-lettre-alif.json",
+   "taille": 2011,
+   "empreinte": "8a53fb65da772512"
+  },
+  {
+   "chemin": "assets/lessons/arabe-02-lettre-ba.json",
+   "taille": 2269,
+   "empreinte": "a978bb64b500cfad"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettre-ta.json",
+   "taille": 2223,
+   "empreinte": "04f5452030150d63"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettre-tha.json",
+   "taille": 2170,
+   "empreinte": "52031e89e1459a23"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-dal-dhal.json",
+   "taille": 2183,
+   "empreinte": "925a81d731cb2ba2"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-jim-ha-kha.json",
+   "taille": 2254,
+   "empreinte": "083a215110f89fc9"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-ra-zay-sin-shin.json",
+   "taille": 2417,
+   "empreinte": "93bb5b6d6bac981c"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-sad-dad-ta-dha.json",
+   "taille": 2360,
+   "empreinte": "b8188b7aa7c6afa3"
+  },
+  {
+   "chemin": "assets/lessons/arabe-voyelles.json",
+   "taille": 2113,
+   "empreinte": "dfeb14a0269e3f39"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-03-verite.json",
+   "taille": 2140,
+   "empreinte": "0a8e6c1d1bdb11e6"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-aider-maison.json",
+   "taille": 2691,
+   "empreinte": "b9aa6c91a6e605b2"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-etre-juste.json",
+   "taille": 2763,
+   "empreinte": "acc1c5e5c6542bc5"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-garder-secret.json",
+   "taille": 3278,
+   "empreinte": "71c627933d1a21af"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-merci.json",
+   "taille": 2982,
+   "empreinte": "626ccda1de1b8484"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-ne-pas-se-moquer.json",
+   "taille": 3259,
+   "empreinte": "b17af87a5ca05150"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-partager.json",
+   "taille": 2739,
+   "empreinte": "60172c68a1595ed6"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-respecter-parents.json",
+   "taille": 2765,
+   "empreinte": "6b637f55437daeb5"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-salam.json",
+   "taille": 2975,
+   "empreinte": "6c3c326a89ebbd11"
+  },
+  {
+   "chemin": "assets/lessons/coran-adam.json",
+   "taille": 2681,
+   "empreinte": "d9bb84216618d30f"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-asr.json",
+   "taille": 2432,
+   "empreinte": "9be0c9376109909f"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-falaq.json",
+   "taille": 2845,
+   "empreinte": "a62f9a6fac8986a7"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-fatiha.json",
+   "taille": 2920,
+   "empreinte": "3f62eccef510bd30"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-ikhlas.json",
+   "taille": 3000,
+   "empreinte": "db34a0602154e959"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-kafirun.json",
+   "taille": 3140,
+   "empreinte": "27517d81dd982cea"
+  },
+  {
+   "chemin": "assets/lessons/coran-al-kawthar.json",
+   "taille": 2919,
+   "empreinte": "69495bc3e00d5bb3"
+  },
+  {
+   "chemin": "assets/lessons/coran-an-nas.json",
+   "taille": 3066,
+   "empreinte": "ee6d19ca0f4ccea8"
+  },
+  {
+   "chemin": "assets/lessons/coran-ibrahim-kaaba.json",
+   "taille": 3075,
+   "empreinte": "411f64e4c966d28a"
+  },
+  {
+   "chemin": "assets/lessons/coran-ibrahim-pere.json",
+   "taille": 2401,
+   "empreinte": "bd7bb575decf338c"
+  },
+  {
+   "chemin": "assets/lessons/coran-nouh-arche.json",
+   "taille": 2866,
+   "empreinte": "bf9f91618b911988"
+  },
+  {
+   "chemin": "assets/lessons/coran-reve-youssouf.json",
+   "taille": 3283,
+   "empreinte": "900eae4bcb53d785"
+  },
+  {
+   "chemin": "assets/lessons/creation-eau-vie.json",
+   "taille": 2853,
+   "empreinte": "f77429a7bb20dec3"
+  },
+  {
+   "chemin": "assets/lessons/creation-fourmi-abeille.json",
+   "taille": 2925,
+   "empreinte": "81f460f277743ea9"
+  },
+  {
+   "chemin": "assets/lessons/creation-soleil-lune.json",
+   "taille": 2554,
+   "empreinte": "7d67c38dcaee3325"
+  },
+  {
+   "chemin": "assets/lessons/croire-allah-createur.json",
+   "taille": 2984,
+   "empreinte": "8de1844920e4bca6"
+  },
+  {
+   "chemin": "assets/lessons/croire-allah-entend-voit.json",
+   "taille": 3239,
+   "empreinte": "2dbeed69d62f945c"
+  },
+  {
+   "chemin": "assets/lessons/croire-allah-unique.json",
+   "taille": 3062,
+   "empreinte": "72f1d98c5cb781fa"
+  },
+  {
+   "chemin": "assets/lessons/croire-les-anges.json",
+   "taille": 3492,
+   "empreinte": "357ee42d449e5585"
+  },
+  {
+   "chemin": "assets/lessons/croire-les-livres.json",
+   "taille": 3265,
+   "empreinte": "4a171b1cb49acaaa"
+  },
+  {
+   "chemin": "assets/lessons/croire-prophetes-messagers.json",
+   "taille": 3375,
+   "empreinte": "4abe77ee1560429c"
+  },
+  {
+   "chemin": "assets/lessons/index.json",
+   "taille": 1756,
+   "empreinte": "2501f08923cc4008"
+  },
+  {
+   "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
+   "taille": 2404,
+   "empreinte": "b7e8c8f47f330999"
+  },
+  {
+   "chemin": "assets/lessons/pratique-adhan.json",
+   "taille": 3213,
+   "empreinte": "1acf0b0b635a34ff"
+  },
+  {
+   "chemin": "assets/lessons/pratique-bismillah.json",
+   "taille": 3224,
+   "empreinte": "bde99986b4b9ad31"
+  },
+  {
+   "chemin": "assets/lessons/pratique-cinq-piliers.json",
+   "taille": 2573,
+   "empreinte": "d74e8bac12de48bb"
+  },
+  {
+   "chemin": "assets/lessons/pratique-cinq-prieres.json",
+   "taille": 2951,
+   "empreinte": "02305e7f00da18b3"
+  },
+  {
+   "chemin": "assets/lessons/pratique-gestes-priere.json",
+   "taille": 3415,
+   "empreinte": "5848e81b5a3ec76a"
+  },
+  {
+   "chemin": "assets/lessons/pratique-invocation-maison.json",
+   "taille": 3054,
+   "empreinte": "368698eba0fb8476"
+  },
+  {
+   "chemin": "assets/lessons/pratique-invocation-repas.json",
+   "taille": 2849,
+   "empreinte": "aabd0ae675ab0d31"
+  },
+  {
+   "chemin": "assets/lessons/pratique-invocations-coucher-reveil.json",
+   "taille": 2826,
+   "empreinte": "7fdace54c11d3269"
+  },
+  {
+   "chemin": "assets/lessons/pratique-proprete.json",
+   "taille": 3210,
+   "empreinte": "206489f482ba3348"
+  },
+  {
+   "chemin": "assets/lessons/sira-01-orphelin.json",
+   "taille": 3749,
+   "empreinte": "08d5c642a70792ed"
+  },
+  {
+   "chemin": "assets/lessons/sira-04-al-amin.json",
+   "taille": 2823,
+   "empreinte": "85d120c00bc54d2b"
+  },
+  {
+   "chemin": "assets/lessons/sira-05-pierre-noire.json",
+   "taille": 3072,
+   "empreinte": "21846f9c34099ac6"
+  },
+  {
+   "chemin": "assets/lessons/sira-chez-halima.json",
+   "taille": 3069,
+   "empreinte": "0b4ea21e3132cd94"
+  },
+  {
+   "chemin": "assets/lessons/sira-grotte-hira.json",
+   "taille": 3149,
+   "empreinte": "8927ebeb201f1a52"
+  },
+  {
+   "chemin": "assets/lessons/sira-jeune-berger.json",
+   "taille": 2733,
+   "empreinte": "d735b98bbbe5cd39"
+  },
+  {
+   "chemin": "assets/lessons/sira-khadija.json",
+   "taille": 3029,
+   "empreinte": "4edc60434a78d347"
+  },
+  {
+   "chemin": "assets/lessons/sira-naissance.json",
+   "taille": 3142,
+   "empreinte": "ce411e83b456afb0"
+  },
+  {
+   "chemin": "assets/path.json",
+   "taille": 11872,
+   "empreinte": "42ecc745e0d5c878"
+  },
+  {
+   "chemin": "assets/quran/1.json",
+   "taille": 858,
+   "empreinte": "28dde7fbb3c91767"
+  },
+  {
+   "chemin": "assets/quran/102.json",
+   "taille": 908,
+   "empreinte": "34727ee508b22044"
+  },
+  {
+   "chemin": "assets/quran/103.json",
+   "taille": 645,
+   "empreinte": "ac3d26209dc58a09"
+  },
+  {
+   "chemin": "assets/quran/104.json",
+   "taille": 976,
+   "empreinte": "a8d50eb9be13eff7"
+  },
+  {
+   "chemin": "assets/quran/105.json",
+   "taille": 767,
+   "empreinte": "a4f6de4de4f01fd7"
+  },
+  {
+   "chemin": "assets/quran/106.json",
+   "taille": 677,
+   "empreinte": "f1f8712be4d240ee"
+  },
+  {
+   "chemin": "assets/quran/107.json",
+   "taille": 843,
+   "empreinte": "8695f485c58cdb38"
+  },
+  {
+   "chemin": "assets/quran/108.json",
+   "taille": 546,
+   "empreinte": "eda097cb290bfaa8"
+  },
+  {
+   "chemin": "assets/quran/109.json",
+   "taille": 787,
+   "empreinte": "4217de4509ccea64"
+  },
+  {
+   "chemin": "assets/quran/110.json",
+   "taille": 684,
+   "empreinte": "0e516d61db458c0e"
+  },
+  {
+   "chemin": "assets/quran/111.json",
+   "taille": 713,
+   "empreinte": "b92a6407fa95cc93"
+  },
+  {
+   "chemin": "assets/quran/112.json",
+   "taille": 571,
+   "empreinte": "6b1bfcf308c56e70"
+  },
+  {
+   "chemin": "assets/quran/113.json",
+   "taille": 673,
+   "empreinte": "c4cd548a3e59c428"
+  },
+  {
+   "chemin": "assets/quran/114.json",
+   "taille": 691,
+   "empreinte": "54a1d060f062592d"
+  },
+  {
+   "chemin": "assets/quran/93.json",
+   "taille": 1039,
+   "empreinte": "18ce6ed44f1c414d"
+  },
+  {
+   "chemin": "assets/quran/94.json",
+   "taille": 762,
+   "empreinte": "f265abd15fca2590"
+  },
+  {
+   "chemin": "assets/quran/95.json",
+   "taille": 970,
+   "empreinte": "43267ffb2e4d7d1a"
+  },
+  {
+   "chemin": "assets/quran/97.json",
+   "taille": 810,
+   "empreinte": "7aed11d9b46c1e25"
+  },
+  {
+   "chemin": "assets/quran/cites/versets.json",
+   "taille": 49385,
+   "empreinte": "3cee5e4000a55429"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/1.json",
+   "taille": 1722,
+   "empreinte": "796e522a9640280f"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/102.json",
+   "taille": 1039,
+   "empreinte": "942ca570a1156c24"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/103.json",
+   "taille": 635,
+   "empreinte": "91acd6da1da9e45f"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/104.json",
+   "taille": 929,
+   "empreinte": "b89285eb00264977"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/105.json",
+   "taille": 1989,
+   "empreinte": "9e26c349500a67c1"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/106.json",
+   "taille": 856,
+   "empreinte": "875b60a5e6527464"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/107.json",
+   "taille": 829,
+   "empreinte": "4101d2c8c3f87a1c"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/108.json",
+   "taille": 588,
+   "empreinte": "7a66f0328051ae47"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/109.json",
+   "taille": 758,
+   "empreinte": "61fab0a0e9a5474d"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/110.json",
+   "taille": 697,
+   "empreinte": "ce8de6bdc18a2f3d"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/111.json",
+   "taille": 1070,
+   "empreinte": "5c65a52750003539"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/112.json",
+   "taille": 639,
+   "empreinte": "308fbd62ea1d4720"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/113.json",
+   "taille": 825,
+   "empreinte": "4e3a98340cba1c96"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/114.json",
+   "taille": 761,
+   "empreinte": "f40e53f2cc49ec7c"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/93.json",
+   "taille": 1225,
+   "empreinte": "1793c39836f86a93"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/94.json",
+   "taille": 1046,
+   "empreinte": "1fd199ce39729dac"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/95.json",
+   "taille": 1369,
+   "empreinte": "2734827e8cbd6a5f"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/97.json",
+   "taille": 870,
+   "empreinte": "df95b8ebe4063e6e"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/LISEZMOI.md",
+   "taille": 139,
+   "empreinte": "5f6ff0f3425beee5"
+  },
+  {
+   "chemin": "assets/quran/traduction_fr/passages.json",
+   "taille": 4599,
+   "empreinte": "e6ad2499d0060172"
+  },
+  {
+   "chemin": "assets/veillee.json",
+   "taille": 6756,
+   "empreinte": "30a9be88f0a840ad"
+  }
+ ]
+}

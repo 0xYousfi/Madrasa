@@ -66,7 +66,7 @@ class _CitedVerseState extends State<_CitedVerse> {
     final p = (await CitedPassage.all())[widget.reference];
     var fr = <String, List<String>>{};
     try {
-      final t = jsonDecode(await rootBundle.loadString('assets/quran/traduction_fr/passages.json'))
+      final t = jsonDecode(await Contenu.texte('assets/quran/traduction_fr/passages.json'))
           as Map<String, dynamic>;
       fr = {
         for (final e in (t['passages'] as Map<String, dynamic>).entries) e.key: (e.value as List).cast<String>(),

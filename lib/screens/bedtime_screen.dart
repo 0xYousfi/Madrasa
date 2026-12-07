@@ -3,7 +3,7 @@ import 'dart:math';
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show HapticFeedback, rootBundle;
+import 'package:flutter/services.dart' show HapticFeedback;
 
 import '../app_state.dart';
 import '../models/bilan.dart';
@@ -14,6 +14,7 @@ import '../models/progress.dart';
 import '../models/quran.dart';
 import '../theme.dart';
 import '../widgets/surah_card.dart';
+import '../content/contenu.dart';
 
 part 'bedtime/histoire.dart';
 part 'bedtime/coran.dart';
@@ -55,7 +56,7 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
   bool _goodNight = false;
 
   Future<_Veillee> _load() async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/veillee.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(await Contenu.texte('assets/veillee.json')) as Map<String, dynamic>;
     return _Veillee(raw);
   }
 

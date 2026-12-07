@@ -1,6 +1,6 @@
 import 'dart:convert';
+import '../content/contenu.dart';
 
-import 'package:flutter/services.dart' show rootBundle;
 
 /// Un épisode de la frise du temps (un prophète, un moment de la vie du Prophète ﷺ).
 class Episode {
@@ -53,14 +53,14 @@ class Frise {
 
   /// Le titre de chaque histoire du soir, par identifiant.
   static Future<Map<String, String>> storyTitles() async {
-    final raw = jsonDecode(await rootBundle.loadString('assets/histoires_soir.json')) as Map<String, dynamic>;
+    final raw = jsonDecode(await Contenu.texte('assets/histoires_soir.json')) as Map<String, dynamic>;
     return {
       for (final h in raw['histoires'] as List) (h as Map<String, dynamic>)['id'] as String: h['titre'] as String,
     };
   }
 
   static Future<Frise>? _cache;
-  static Future<Frise> load() => _cache ??= rootBundle.loadString('assets/frise.json').then(Frise.parse);
+  static Future<Frise> load() => _cache ??= Contenu.texte('assets/frise.json').then(Frise.parse);
 
   /// Les histoires que Papi peut raconter : celles des épisodes déjà vécus sur le chemin,
   /// dans l'ordre où l'enfant les a rencontrés ([pathLessons] : les leçons dans l'ordre du chemin).

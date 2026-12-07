@@ -48,7 +48,7 @@ class _BilanState extends State<_Bilan> {
   Future<void> _say(String key) async {
     try {
       await _player.stop();
-      await _player.play(AssetSource(BilanContent.audio(key)));
+      await _player.play(Contenu.audio('assets/${BilanContent.audio(key)}'));
     } catch (_) {}
   }
 
