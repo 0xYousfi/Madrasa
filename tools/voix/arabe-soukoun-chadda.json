@@ -1,0 +1,191 @@
+{
+  "video": "arabe-soukoun-chadda",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans ton Coran, tu vois un petit rond et un petit w. Qu'est-ce que c'est ?",
+      "dit": "Dans ton Coran, tu vois un petit rond et un petit w. Qu'est-ce que c'est ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais déjà les trois voyelles : fatha, kasra et damma.",
+      "dit": "Tu connais déjà les trois voyelles : fatha, kasra et damma."
+    },
+    {
+      "id": "03",
+      "ecrit": "Voici deux nouveaux signes.",
+      "dit": "Voici deux nouveaux signes."
+    },
+    {
+      "id": "04",
+      "ecrit": "Le soukoun : un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "sukun",
+          "soukoune"
+        ],
+        [
+          "fr",
+          ": un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans qoul : dis !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "qul",
+          "koul"
+        ],
+        [
+          "fr",
+          ": dis !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "C'est le premier mot de la sourate al-Ikhlas.",
+      "dit": [
+        [
+          "fr",
+          "C'est le premier mot de la sourate"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "La chadda : un petit w au-dessus de la lettre. La lettre se dit deux fois, bien appuyée.",
+      "dit": [
+        [
+          "fr",
+          "La"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          ": un petit w au-dessus de la lettre. La lettre se dit deux fois, bien appuyée."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans oumm : maman !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "umm",
+          "oumm"
+        ],
+        [
+          "fr",
+          ": maman !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et dans Mouhammad, le mim est doublé.",
+      "dit": [
+        [
+          "fr",
+          "Et dans"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "fr",
+          ", le"
+        ],
+        [
+          "enreg",
+          "lettre_mim",
+          "mime"
+        ],
+        [
+          "fr",
+          "est doublé."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Le soukoun se repose, la chadda appuie !",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "sukun",
+          "soukoune"
+        ],
+        [
+          "fr",
+          "se repose, la"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          "appuie !"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Que fait la chadda sur une lettre ?",
+      "dit": [
+        [
+          "fr",
+          "Que fait la"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          "sur une lettre ?"
+        ]
+      ]
+    }
+  ]
+}
