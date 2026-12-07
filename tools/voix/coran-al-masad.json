@@ -1,0 +1,216 @@
+{
+  "video": "coran-al-masad",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À l'école, un grand se vante. Il dit : mon père est le directeur !",
+      "dit": "À l'école, un grand se vante. Il dit : mon père est le directeur !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, le Prophète ﷺ est monté sur la colline d'as-Safa.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est monté sur la colline d'"
+        ],
+        [
+          "enreg",
+          "as_safa",
+          "as-Safa"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il a appelé tous les gens de La Mecque.",
+      "dit": "Il a appelé tous les gens de La Mecque."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il leur a demandé : si je vous disais qu'une armée arrive, me croiriez-vous ?",
+      "dit": "Il leur a demandé : si je vous disais qu'une armée arrive, me croiriez-vous ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils ont répondu : oui, tu n'as jamais menti !",
+      "dit": "Ils ont répondu : oui, tu n'as jamais menti !"
+    },
+    {
+      "id": "06",
+      "ecrit": "Alors il les a appelés à croire en Allah.",
+      "dit": [
+        [
+          "fr",
+          "Alors il les a appelés à croire en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Mais son oncle, Abou Lahab, a dit une parole méchante.",
+      "dit": [
+        [
+          "fr",
+          "Mais son oncle,"
+        ],
+        [
+          "enreg",
+          "abu_lahab",
+          "Abou Lahab"
+        ],
+        [
+          "fr",
+          ", a dit une parole méchante."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Puis il est parti.",
+      "dit": "Puis il est parti."
+    },
+    {
+      "id": "09",
+      "ecrit": "Alors Allah a révélé la sourate al-Masad.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a révélé la sourate"
+        ],
+        [
+          "enreg",
+          "al_masad",
+          "al-Massad"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "111001"
+        ],
+        [
+          "coran",
+          "111002"
+        ],
+        [
+          "coran",
+          "111003"
+        ],
+        [
+          "coran",
+          "111004"
+        ],
+        [
+          "coran",
+          "111005"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Elle annonce qu'Abou Lahab ne gagnera rien à combattre la vérité.",
+      "dit": [
+        [
+          "fr",
+          "Elle annonce qu'"
+        ],
+        [
+          "enreg",
+          "abu_lahab",
+          "Abou Lahab"
+        ],
+        [
+          "fr",
+          "ne gagnera rien à combattre la vérité."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Être l'oncle du Prophète ﷺ ne l'a pas aidé.",
+      "dit": [
+        [
+          "fr",
+          "Être l'oncle du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "ne l'a pas aidé."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Ce qui compte, c'est la foi et les bonnes actions.",
+      "dit": "Ce qui compte, c'est la foi et les bonnes actions."
+    },
+    {
+      "id": "13",
+      "ecrit": "Pourquoi Abou Lahab n'a-t-il rien gagné, même s'il était l'oncle du Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi"
+        ],
+        [
+          "enreg",
+          "abu_lahab",
+          "Abou Lahab"
+        ],
+        [
+          "fr",
+          "n'a-t-il rien gagné, même s'il était l'oncle du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
