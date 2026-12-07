@@ -1,0 +1,175 @@
+{
+  "video": "sira-mosquee-medine",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Un nouvel élève arrive dans ta classe. Il ne connaît personne.",
+      "dit": "Un nouvel élève arrive dans ta classe. Il ne connaît personne."
+    },
+    {
+      "id": "02",
+      "ecrit": "En arrivant à Médine, le Prophète ﷺ a choisi un terrain pour construire une mosquée.",
+      "dit": [
+        [
+          "fr",
+          "En arrivant à Médine, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a choisi un terrain pour construire une mosquée."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ses propriétaires n'ont pas voulu d'argent : ils espéraient la récompense d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ses propriétaires n'ont pas voulu d'argent : ils espéraient la récompense d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Tout le monde a travaillé ensemble.",
+      "dit": "Tout le monde a travaillé ensemble."
+    },
+    {
+      "id": "05",
+      "ecrit": "Les colonnes étaient des troncs de palmiers !",
+      "dit": "Les colonnes étaient des troncs de palmiers !"
+    },
+    {
+      "id": "06",
+      "ecrit": "Puis le Prophète ﷺ a fait des frères.",
+      "dit": [
+        [
+          "fr",
+          "Puis le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a fait des frères."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Chaque musulman venu de La Mecque avait un frère à Médine.",
+      "dit": "Chaque musulman venu de La Mecque avait un frère à Médine."
+    },
+    {
+      "id": "08",
+      "ecrit": "'Abd ar-Rahman est devenu le frère de Sa'd.",
+      "dit": [
+        [
+          "enreg",
+          "abd_ar_rahman",
+          "Abd ar-Rahmane"
+        ],
+        [
+          "fr",
+          "est devenu le frère de"
+        ],
+        [
+          "enreg",
+          "sad",
+          "Saad"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Sa'd lui a proposé la moitié de tout ce qu'il avait !",
+      "dit": [
+        [
+          "enreg",
+          "sad",
+          "Saad"
+        ],
+        [
+          "fr",
+          "lui a proposé la moitié de tout ce qu'il avait !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "'Abd ar-Rahman a répondu : merci, montre-moi seulement le marché.",
+      "dit": [
+        [
+          "enreg",
+          "abd_ar_rahman",
+          "Abd ar-Rahmane"
+        ],
+        [
+          "fr",
+          "a répondu : merci, montre-moi seulement le marché."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Il a travaillé, et il s'est débrouillé.",
+      "dit": "Il a travaillé, et il s'est débrouillé."
+    },
+    {
+      "id": "12",
+      "ecrit": "Les musulmans sont frères : on partage et on s'entraide.",
+      "dit": "Les musulmans sont frères : on partage et on s'entraide."
+    },
+    {
+      "id": "13",
+      "ecrit": "Qu'a proposé Sa'd à son frère 'Abd ar-Rahman ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a proposé"
+        ],
+        [
+          "enreg",
+          "sad",
+          "Saad"
+        ],
+        [
+          "fr",
+          "à son frère"
+        ],
+        [
+          "enreg",
+          "abd_ar_rahman",
+          "Abd ar-Rahmane"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
