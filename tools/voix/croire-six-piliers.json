@@ -1,0 +1,140 @@
+{
+  "video": "croire-six-piliers",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Avec Papa, tu construis une cabane. Il dit : sans ses piliers, elle tomberait !",
+      "dit": "Avec Papa, tu construis une cabane. Il dit : sans ses piliers, elle tomberait !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, les compagnons étaient assis avec le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, les compagnons étaient assis avec le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Un homme est arrivé, aux habits très blancs et aux cheveux très noirs.",
+      "dit": "Un homme est arrivé, aux habits très blancs et aux cheveux très noirs."
+    },
+    {
+      "id": "04",
+      "ecrit": "Personne ne le connaissait !",
+      "dit": "Personne ne le connaissait !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Il s'est assis tout près du Prophète ﷺ et lui a posé des questions.",
+      "dit": [
+        [
+          "fr",
+          "Il s'est assis tout près du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "et lui a posé des questions."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il a demandé : qu'est-ce que la foi ?",
+      "dit": "Il a demandé : qu'est-ce que la foi ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "Le Prophète ﷺ a répondu : croire en Allah, en Ses anges, en Ses livres.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a répondu : croire en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", en Ses anges, en Ses livres."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "En Ses messagers, au Jour dernier, et au destin, le bien comme le mal.",
+      "dit": "En Ses messagers, au Jour dernier, et au destin, le bien comme le mal."
+    },
+    {
+      "id": "09",
+      "ecrit": "Après le départ de l'homme, le Prophète ﷺ a dit : c'était Jibril.",
+      "dit": [
+        [
+          "fr",
+          "Après le départ de l'homme, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : c'était"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il est venu vous apprendre votre religion.",
+      "dit": "Il est venu vous apprendre votre religion."
+    },
+    {
+      "id": "11",
+      "ecrit": "Six piliers, comme une maison solide : c'est ma foi.",
+      "dit": "Six piliers, comme une maison solide : c'est ma foi."
+    },
+    {
+      "id": "12",
+      "ecrit": "Combien y a-t-il de piliers de la foi ?",
+      "dit": "Combien y a-t-il de piliers de la foi ?"
+    }
+  ]
+}
