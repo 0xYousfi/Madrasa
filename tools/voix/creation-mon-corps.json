@@ -1,0 +1,151 @@
+{
+  "video": "creation-mon-corps",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu cours dans le parc. Ton cœur bat vite, tes jambes vont vite. Comment tout ça marche ?",
+      "dit": "Tu cours dans le parc. Ton cœur bat vite, tes jambes vont vite. Comment tout ça marche ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Allah a créé l'être humain dans la plus belle forme.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a créé l'être humain dans la plus belle forme."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il t'a donné deux yeux pour voir le ciel.",
+      "dit": "Il t'a donné deux yeux pour voir le ciel."
+    },
+    {
+      "id": "04",
+      "ecrit": "Une langue et deux lèvres pour parler.",
+      "dit": "Une langue et deux lèvres pour parler."
+    },
+    {
+      "id": "05",
+      "ecrit": "Des oreilles pour entendre, et un cœur pour comprendre.",
+      "dit": "Des oreilles pour entendre, et un cœur pour comprendre."
+    },
+    {
+      "id": "06",
+      "ecrit": "Dans le Coran, Allah dit : Il vous a donné l'ouïe, la vue et le cœur.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit : Il vous a donné l'ouïe, la vue et le cœur."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "C'est pour que vous soyez reconnaissants !",
+      "dit": "C'est pour que vous soyez reconnaissants !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Ton corps est un cadeau, et un dépôt confié par Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ton corps est un cadeau, et un dépôt confié par"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ a dit : ton corps a un droit sur toi.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : ton corps a un droit sur toi."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Alors on en prend soin : on dort, on mange bien, on se lave.",
+      "dit": "Alors on en prend soin : on dort, on mange bien, on se lave."
+    },
+    {
+      "id": "11",
+      "ecrit": "Et on l'utilise pour faire le bien.",
+      "dit": "Et on l'utilise pour faire le bien."
+    },
+    {
+      "id": "12",
+      "ecrit": "Mon corps est un cadeau d'Allah : j'en prends soin.",
+      "dit": [
+        [
+          "fr",
+          "Mon corps est un cadeau d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ": j'en prends soin."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous a-t-Il donné l'ouïe, la vue et le cœur ?"
+        ]
+      ]
+    }
+  ]
+}
