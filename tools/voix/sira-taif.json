@@ -1,0 +1,239 @@
+{
+  "video": "sira-taif",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au foot, une équipe t'a dit : tu ne joues pas avec nous ! Tu rentres le cœur gros.",
+      "dit": "Au foot, une équipe t'a dit : tu ne joues pas avec nous ! Tu rentres le cœur gros."
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, le Prophète ﷺ est allé à Taïf, une ville près de La Mecque.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est allé à"
+        ],
+        [
+          "enreg",
+          "taif",
+          "Taïf"
+        ],
+        [
+          "fr",
+          ", une ville près de La Mecque."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il voulait appeler ses habitants à croire en Allah.",
+      "dit": [
+        [
+          "fr",
+          "Il voulait appeler ses habitants à croire en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Mais leur chef a refusé, et les gens l'ont chassé de la ville.",
+      "dit": "Mais leur chef a refusé, et les gens l'ont chassé de la ville."
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Prophète ﷺ est reparti, très triste.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est reparti, très triste."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Alors un nuage est apparu, avec l'ange Jibril.",
+      "dit": [
+        [
+          "fr",
+          "Alors un nuage est apparu, avec l'ange"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "L'ange des montagnes était là aussi.",
+      "dit": "L'ange des montagnes était là aussi."
+    },
+    {
+      "id": "08",
+      "ecrit": "Il a proposé de punir les gens de Taïf.",
+      "dit": [
+        [
+          "fr",
+          "Il a proposé de punir les gens de"
+        ],
+        [
+          "enreg",
+          "taif",
+          "Taïf"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ a dit non.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit non."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il a dit : j'espère que leurs enfants adoreront Allah seul.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit : j'espère que leurs enfants adoreront"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Il a pardonné, et il a pensé aux enfants de Taïf !",
+      "dit": [
+        [
+          "fr",
+          "Il a pardonné, et il a pensé aux enfants de"
+        ],
+        [
+          "enreg",
+          "taif",
+          "Taïf"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et plus tard, les gens de Taïf sont devenus musulmans.",
+      "dit": [
+        [
+          "fr",
+          "Et plus tard, les gens de"
+        ],
+        [
+          "enreg",
+          "taif",
+          "Taïf"
+        ],
+        [
+          "fr",
+          "sont devenus musulmans."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Comme le Prophète ﷺ, je pardonne et j'espère le bien.",
+      "dit": [
+        [
+          "fr",
+          "Comme le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", je pardonne et j'espère le bien."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Qu'a répondu le Prophète ﷺ à l'ange des montagnes ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a répondu le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à l'ange des montagnes ?"
+        ]
+      ]
+    }
+  ]
+}
