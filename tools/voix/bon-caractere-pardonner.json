@@ -4,8 +4,8 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore.",
-      "dit": "Dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore."
+      "ecrit": "Dans la file, un copain te bouscule. Ton goûter tombe par terre. Il s'excuse, mais tu boudes encore.",
+      "dit": "Dans la file, un copain te bouscule. Ton goûter tombe par terre. Il s'excuse, mais tu boudes encore."
     },
     {
       "id": "02",
