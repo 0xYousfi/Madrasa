@@ -1,0 +1,202 @@
+{
+  "video": "coran-ayyoub",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu as la varicelle. Tu dois rester à la maison toute la semaine. Et ça gratte !",
+      "dit": "Tu as la varicelle. Tu dois rester à la maison toute la semaine. Et ça gratte !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Ayyoub était un prophète.",
+      "dit": [
+        [
+          "enreg",
+          "ayyub",
+          "Ayyoub"
+        ],
+        [
+          "fr",
+          "était un prophète."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah lui avait donné une famille et beaucoup de biens.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui avait donné une famille et beaucoup de biens."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Puis Ayyoub est tombé très malade, pendant longtemps.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "ayyub",
+          "Ayyoub"
+        ],
+        [
+          "fr",
+          "est tombé très malade, pendant longtemps."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Il a perdu beaucoup de choses.",
+      "dit": "Il a perdu beaucoup de choses."
+    },
+    {
+      "id": "06",
+      "ecrit": "Mais il est resté patient.",
+      "dit": "Mais il est resté patient."
+    },
+    {
+      "id": "07",
+      "ecrit": "Il a invoqué Allah : le mal m'a touché, et Tu es le plus miséricordieux.",
+      "dit": [
+        [
+          "fr",
+          "Il a invoqué"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ": le mal m'a touché, et Tu es le plus miséricordieux."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Allah a répondu à son appel.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a répondu à son appel."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il lui a dit de frapper le sol avec son pied.",
+      "dit": "Il lui a dit de frapper le sol avec son pied."
+    },
+    {
+      "id": "10",
+      "ecrit": "Une source d'eau fraîche a jailli !",
+      "dit": "Une source d'eau fraîche a jailli !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Ayyoub s'y est lavé, il en a bu, et il a guéri.",
+      "dit": [
+        [
+          "enreg",
+          "ayyub",
+          "Ayyoub"
+        ],
+        [
+          "fr",
+          "s'y est lavé, il en a bu, et il a guéri."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Allah lui a rendu sa famille, et encore plus.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a rendu sa famille, et encore plus."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Allah dit de lui : Nous l'avons trouvé patient.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit de lui : Nous l'avons trouvé patient."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Quel bon serviteur !",
+      "dit": "Quel bon serviteur !"
+    },
+    {
+      "id": "15",
+      "ecrit": "Quand c'est difficile, je patiente et je parle à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Quand c'est difficile, je patiente et je parle à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Qu'a fait Ayyoub quand il était malade ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait"
+        ],
+        [
+          "enreg",
+          "ayyub",
+          "Ayyoub"
+        ],
+        [
+          "fr",
+          "quand il était malade ?"
+        ]
+      ]
+    }
+  ]
+}
