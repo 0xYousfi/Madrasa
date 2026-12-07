@@ -175,6 +175,22 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `al_maun` | al-Māʿūn (الْمَاعُون), le nom de la sourate | Al-Ma'un |
 | `abu_dharr` | Abū Dharr | Bien traiter ses voisins |
 | `thawr` | Thawr (ثَوْر), la grotte | La Hijra |
+| `syll_ka` | ka (كَ) | Lire des syllabes |
+| `syll_ta` | ta (تَ) | Lire des syllabes |
+| `syll_ja` | ja (جَ) | Lire des syllabes |
+| `syll_la` | la (لَ) | Lire des syllabes |
+| `syll_sa` | sa (سَ) | Lire des syllabes |
+| `syll_dha` | dha (ذَ) | Lire des syllabes |
+| `syll_ha` | ha (هَ) | Lire des syllabes |
+| `kataba` | kataba (كَتَبَ), il a écrit | Lire des syllabes |
+| `jalasa` | jalasa (جَلَسَ), il s'est assis | Lire des syllabes |
+| `dhahaba` | dhahaba (ذَهَبَ), il est parti | Lire des syllabes |
+| `talbiya` | Labbayka Llāhumma labbayk | Le Hajj |
+| `hajj` | al-Ḥajj (الْحَجّ) | Le Hajj |
+| `safa_marwa` | aṣ-Ṣafā et al-Marwa | Le Hajj |
+| `hajar` | Hājar | Le Hajj |
+| `arafat` | ʿArafāt | Le Hajj |
+| `qaddara_allah` | Qaddara Llāhu wa mā shāʾa faʿal | Le destin |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

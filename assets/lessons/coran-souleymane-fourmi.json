@@ -1,0 +1,49 @@
+{
+  "id": "coran-souleymane-fourmi",
+  "video": "coran-souleymane-fourmi",
+  "universe": "coran",
+  "order": 21,
+  "age_group": "6-7",
+  "title": "Souleymane et la fourmi",
+  "value": {
+    "name": "Chukr",
+    "meaning": "remercier Allah et faire attention aux plus petits"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, en jouant au ballon, tu as failli marcher sur une coccinelle. Ouf, elle s'envole !",
+    "illustration": "vallee_fourmis",
+    "illustration_alt": "Une vallée avec des fourmilières, et des oiseaux dans le ciel"
+  },
+  "story": "Souleymane était un prophète et un grand roi. Allah lui avait appris le langage des oiseaux. Un jour, il avançait avec son immense armée. Il y avait des hommes, des djinns et des oiseaux. Ils sont arrivés dans la vallée des fourmis. Une petite fourmi a crié : rentrez vite dans vos maisons ! Sinon, Souleymane et son armée vont vous écraser sans le savoir. Souleymane a entendu la fourmi, et il a souri. Puis il a dit : mon Seigneur, aide-moi à Te remercier pour Tes bienfaits. Il était très puissant, mais il faisait attention aux plus petits. **Je fais attention aux plus petits, et je remercie Allah.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Naml (27), versets 16-19",
+      "note": "Souleymane héritier de Dawud, le langage des oiseaux (v. 16) ; ses armées de djinns, d'hommes et d'oiseaux (v. 17) ; la vallée des fourmis : « Entrez dans vos demeures, que Souleymane et ses armées ne vous écrasent pas sans s'en rendre compte » (v. 18) ; il sourit, amusé par sa parole, et dit : « Seigneur, inspire-moi de Te remercier pour le bienfait dont Tu m'as comblé » (v. 19). Sens selon as-Sa'di (la fourmi excuse l'armée : « sans s'en rendre compte »). Traduction officielle à choisir par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait Souleymane en entendant la fourmi ?",
+    "choices": [
+      {
+        "text": "Il a écrasé la fourmilière",
+        "correct": false,
+        "feedback": "Au contraire ! Souleymane faisait attention aux petits. Qu'a-t-il fait ?"
+      },
+      {
+        "text": "Il a souri et il a remercié Allah",
+        "correct": true,
+        "feedback": "Oui ! Il a souri, et il a demandé à Allah de l'aider à Le remercier."
+      },
+      {
+        "text": "Il n'a rien entendu",
+        "correct": false,
+        "feedback": "Allah lui avait appris à comprendre les animaux ! Qu'a-t-il fait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, fais attention aux petites bêtes dans le jardin ou le parc. Et dis : al-hamdu lillah pour tes bienfaits.",
+  "parent_tip": "La leçon du niveau 3 (la fourmi et l'abeille) parlait déjà de cette fourmi : votre enfant la reconnaîtra. L'invocation de Souleymane (27:19) est belle à apprendre : « Rabbi awzi'ni an achkoura ni'mataka »."
+}

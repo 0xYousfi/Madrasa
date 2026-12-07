@@ -1,0 +1,79 @@
+{
+  "id": "pratique-hajj",
+  "video": "pratique-hajj",
+  "universe": "pratique",
+  "order": 17,
+  "age_group": "6-7",
+  "title": "Le Hajj",
+  "value": {
+    "name": "Labbayk",
+    "meaning": "répondre à l'appel d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Mamie revient de La Mecque. Elle t'offre une petite bouteille d'eau de Zamzam.",
+    "illustration": "hajj_kaaba",
+    "illustration_alt": "La Kaaba et des cercles de lumière blanche qui tournent autour"
+  },
+  "story": "Le Hajj est le cinquième pilier de l'islam. Une fois dans sa vie, celui qui le peut va à La Mecque. Des musulmans arrivent du monde entier ! Allah l'avait annoncé à Ibrahim : ils viendront de partout. Les hommes portent deux tissus blancs : tout le monde se ressemble. Ils disent : Labbayka Llahoumma labbayk ! Me voici, ô Allah, me voici ! Ils tournent sept fois autour de la Kaaba. Ils marchent entre Safa et Marwa, comme Hajar. Ils se tiennent à Arafat, et ils invoquent Allah. Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis. **Labbayka Llahoumma labbayk : me voici, ô Allah !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Al 'Imran (3), verset 97",
+      "note": "Le pèlerinage à la Maison est un devoir envers Allah pour qui en a les moyens. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hajj (22), verset 27",
+      "note": "Ibrahim, appelle les gens au pèlerinage : ils viendront à pied, et sur toute monture, de tout chemin lointain. Sens selon as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 1549, hadith d'Ibn 'Umar",
+      "note": "La talbiya : « Labbayka Llahoumma labbayk, labbayka la charika laka labbayk… » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 1603, hadith d'Ibn 'Umar",
+      "note": "Les sept tours autour de la Kaaba (le ramal aux trois premiers). Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 158",
+      "note": "Safa et Marwa font partie des rites d'Allah. Rappel : Hajar (histoire de Papi du niveau 3, Bukhari 3364)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 1773, hadith d'Abu Hurayra",
+      "note": "La récompense d'un hajj accepté (mabrour) n'est autre que le Paradis. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "autre",
+      "reference": "Les rites du Hajj",
+      "note": "Les deux pièces blanches de l'ihram pour les hommes ; la station à Arafat : pratique connue de tous, cadre pour l'enfant. À valider par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que disent les pèlerins pendant le Hajj ?",
+    "choices": [
+      {
+        "text": "Labbayka Llahoumma labbayk",
+        "correct": true,
+        "feedback": "Oui ! Me voici, ô Allah, me voici !"
+      },
+      {
+        "text": "Au revoir, à bientôt",
+        "correct": false,
+        "feedback": "Ils répondent à l'appel d'Allah ! Que disent-ils ?"
+      },
+      {
+        "text": "Rien du tout",
+        "correct": false,
+        "feedback": "Ils parlent à Allah tout le temps ! Que disent-ils ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis la talbiya avec Papa ou Maman : Labbayka Llahoumma labbayk.",
+  "parent_tip": "Si un proche part au Hajj, préparez avec votre enfant une liste d'invocations à lui confier. Le jour d'Arafat, les non-pèlerins peuvent jeûner : c'est l'occasion d'en parler. Rappelez l'histoire de Hajar et de Zamzam (Papi, niveau 3)."
+}

@@ -14,7 +14,7 @@
         { "id": "youssouf-pardon", "titre": "Youssouf pardonne à ses frères", "lecon": "coran-youssouf-pardonne", "histoire": "papi-youssouf-pardon" },
         { "id": "ayyoub", "titre": "Ayyoub le patient", "lecon": "coran-ayyoub", "histoire": "papi-ayyoub" },
         { "id": "moussa", "titre": "Moussa et Pharaon", "lecon": "coran-moussa-pharaon", "histoire": "papi-moussa" },
-        { "id": "souleymane", "titre": "Souleymane et la fourmi", "lecon": null, "histoire": null },
+        { "id": "souleymane", "titre": "Souleymane et la fourmi", "lecon": "coran-souleymane-fourmi", "histoire": null },
         { "id": "younous", "titre": "Younous dans la baleine", "lecon": null, "histoire": null },
         { "id": "issa", "titre": "Issa et sa mère Maryam", "lecon": null, "histoire": null }
       ]

@@ -1,0 +1,64 @@
+{
+  "id": "croire-destin",
+  "video": "croire-destin",
+  "universe": "croire",
+  "order": 10,
+  "age_group": "6-7",
+  "title": "Le destin",
+  "value": {
+    "name": "Iman bil-qadar",
+    "meaning": "faire de son mieux, puis faire confiance à Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, il pleut le jour du pique-nique. Tu avais tout préparé avec Papa. Quelle déception !",
+    "illustration": "pluie_panier",
+    "illustration_alt": "Un panier de pique-nique sous la pluie, près d'une fenêtre"
+  },
+  "story": "Croire au destin, c'est le sixième pilier de la foi. Allah sait tout, avant même que ça arrive. Dans le Coran, Allah dit : Nous avons créé toute chose avec une mesure. Mais alors, on ne fait rien ? Si ! Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande l'aide d'Allah. Ne baisse pas les bras ! Et si quelque chose ne marche pas, ne dis pas : si seulement j'avais fait autrement… Dis plutôt : qaddara Llahou wa ma cha'a fa'al. Allah l'a décidé, et Il fait ce qu'Il veut. **Je fais de mon mieux, et je fais confiance à Allah.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 8, hadith de 'Umar ibn al-Khattab",
+      "note": "Croire au destin, son bien et son mal : le sixième pilier. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hadid (57), verset 22",
+      "note": "Nul malheur n'atteint la terre ni vous-mêmes qui ne soit inscrit dans un Livre avant que Nous ne le créions. Sens selon as-Sa'di (la science d'Allah qui précède)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Qamar (54), verset 49",
+      "note": "Nous avons créé toute chose avec mesure. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2664, hadith d'Abu Hurayra",
+      "note": "Le croyant fort ; « Attache-toi à ce qui t'est utile, demande l'aide d'Allah et ne baisse pas les bras ; si quelque chose t'atteint, ne dis pas : si j'avais fait…, mais dis : qaddara Llahou wa ma cha'a fa'al, car « si » ouvre la porte au Chaytane. » Numéro vérifié (sunnah.com, recherche)."
+    }
+  ],
+  "question": {
+    "prompt": "Que dit-on quand quelque chose ne marche pas ?",
+    "choices": [
+      {
+        "text": "Si seulement j'avais fait autrement !",
+        "correct": false,
+        "feedback": "Le Prophète ﷺ a dit de ne pas dire « si seulement ». Que dit-on ?"
+      },
+      {
+        "text": "Qaddara Llahou wa ma cha'a fa'al",
+        "correct": true,
+        "feedback": "Oui ! Allah l'a décidé, et Il fait ce qu'Il veut. On a fait de son mieux."
+      },
+      {
+        "text": "Je n'essaierai plus jamais",
+        "correct": false,
+        "feedback": "Ne baisse pas les bras ! Que dit-on, puis que fait-on ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, si quelque chose rate, dis : qaddara Llahou wa ma cha'a fa'al. Puis essaie encore.",
+  "parent_tip": "Le destin ne veut pas dire « ne rien faire » : le même hadith commande l'effort (Muslim 2664). Évitez les longues explications philosophiques à cet âge. Montrez l'exemple : quand un plan tombe à l'eau, dites la formule à voix haute, avec le sourire."
+}

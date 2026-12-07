@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 26884191,
+ "taille_totale": 26903433,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -926,8 +926,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3762,
-   "empreinte": "c20cf881241bad23"
+   "taille": 3783,
+   "empreinte": "7f9614a593700632"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -995,6 +995,11 @@
    "empreinte": "8786de34a0d3dc21"
   },
   {
+   "chemin": "assets/lessons/arabe-syllabes.json",
+   "taille": 2212,
+   "empreinte": "65ebe694cc03ecc2"
+  },
+  {
    "chemin": "assets/lessons/arabe-voyelles.json",
    "taille": 2113,
    "empreinte": "dfeb14a0269e3f39"
@@ -1008,6 +1013,11 @@
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
    "taille": 2691,
    "empreinte": "b9aa6c91a6e605b2"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-animaux-nature.json",
+   "taille": 3158,
+   "empreinte": "458bb1317554e6e0"
   },
   {
    "chemin": "assets/lessons/bon-caractere-colere.json",
@@ -1160,6 +1170,11 @@
    "empreinte": "900eae4bcb53d785"
   },
   {
+   "chemin": "assets/lessons/coran-souleymane-fourmi.json",
+   "taille": 2896,
+   "empreinte": "f6d90ab154796601"
+  },
+  {
    "chemin": "assets/lessons/coran-youssouf-pardonne.json",
    "taille": 3386,
    "empreinte": "2097b09d364a33e5"
@@ -1200,6 +1215,11 @@
    "empreinte": "72f1d98c5cb781fa"
   },
   {
+   "chemin": "assets/lessons/croire-destin.json",
+   "taille": 3320,
+   "empreinte": "9325bef9e54020ea"
+  },
+  {
    "chemin": "assets/lessons/croire-les-anges.json",
    "taille": 3492,
    "empreinte": "357ee42d449e5585"
@@ -1231,8 +1251,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 2582,
-   "empreinte": "3e8df941f1022f5d"
+   "taille": 2728,
+   "empreinte": "9aa5589b56eba3b8"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1268,6 +1288,11 @@
    "chemin": "assets/lessons/pratique-gestes-priere.json",
    "taille": 3415,
    "empreinte": "5848e81b5a3ec76a"
+  },
+  {
+   "chemin": "assets/lessons/pratique-hajj.json",
+   "taille": 3672,
+   "empreinte": "5e9550a7e2d53ecb"
   },
   {
    "chemin": "assets/lessons/pratique-invocation-maison.json",
@@ -1371,8 +1396,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 13283,
-   "empreinte": "2fa751a8b9f63bf7"
+   "taille": 13553,
+   "empreinte": "08fc6b1272f54e43"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1466,8 +1491,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 70989,
-   "empreinte": "9a8f53a79536b091"
+   "taille": 74536,
+   "empreinte": "d9309b34840eab1e"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

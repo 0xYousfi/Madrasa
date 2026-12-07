@@ -160,3 +160,9 @@ lecon:coran-al-maun
 lecon:bon-caractere-voisins
 lecon:sira-hijra
 pause:arbre-fruits-1
+lecon:arabe-syllabes
+lecon:coran-souleymane-fourmi
+lecon:croire-destin
+lecon:bon-caractere-animaux-nature
+lecon:pratique-hajj
+pause:arbre-fruits-2

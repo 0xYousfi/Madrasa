@@ -1,0 +1,59 @@
+{
+  "id": "bon-caractere-animaux-nature",
+  "video": "bon-caractere-animaux-nature",
+  "universe": "bon_caractere",
+  "order": 14,
+  "age_group": "6-7",
+  "title": "Prendre soin des animaux et de la nature",
+  "value": {
+    "name": "Rahma",
+    "meaning": "être doux avec tout être vivant"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, il fait très chaud. Le chat du voisin tire la langue, près du mur.",
+    "illustration": "puits_chien",
+    "illustration_alt": "Un puits au bord d'une route, une chaussure pleine d'eau, et un chien qui boit"
+  },
+  "story": "Le Prophète ﷺ a raconté l'histoire d'un homme qui marchait sur une route. Il avait très soif. Il a trouvé un puits, il est descendu et il a bu. En remontant, il a vu un chien qui avait très soif, lui aussi. Le chien léchait la terre mouillée ! L'homme est redescendu dans le puits. Il a rempli sa chaussure d'eau, et il a donné à boire au chien. Allah l'a remercié, et Il lui a pardonné ! Les compagnons ont demandé : est-on récompensé même pour les animaux ? Le Prophète ﷺ a dit : oui, pour tout être vivant. Et celui qui plante un arbre a une sadaqa chaque fois qu'un oiseau en mange. **Je prends soin des animaux et des plantes : c'est une sadaqa.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2363, hadith d'Abu Hurayra",
+      "note": "L'homme assoiffé, le puits, le chien qui lèche la terre de soif ; il remplit sa chaussure d'eau et le fait boire ; Allah le remercie et lui pardonne ; « Il y a une récompense pour tout être vivant. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2320, hadith d'Anas ibn Malik",
+      "note": "Le musulman qui plante un arbre ou sème, et dont un oiseau, un homme ou une bête mange, a une sadaqa. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-An'am (6), verset 38",
+      "note": "Les animaux sur terre et les oiseaux forment des communautés comme vous. Pour le conseil aux parents. Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi Allah a-t-Il pardonné à l'homme du puits ?",
+    "choices": [
+      {
+        "text": "Parce qu'il a fait boire un chien assoiffé",
+        "correct": true,
+        "feedback": "Oui ! Il a eu pitié du chien, et Allah l'a remercié."
+      },
+      {
+        "text": "Parce qu'il courait très vite",
+        "correct": false,
+        "feedback": "La vitesse n'y est pour rien ! Qu'a-t-il fait pour le chien ?"
+      },
+      {
+        "text": "Parce qu'il a trouvé un trésor",
+        "correct": false,
+        "feedback": "Il n'y avait pas de trésor, seulement de l'eau. Qu'a-t-il fait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, pose une coupelle d'eau pour les oiseaux, ou arrose une plante.",
+  "parent_tip": "Les animaux forment des communautés comme nous (6:38). Plantez une graine avec votre enfant : chaque fois qu'un oiseau ou un insecte en profitera, c'est une sadaqa (al-Bukhari 2320). Apprenez-lui aussi à ne pas gaspiller l'eau."
+}

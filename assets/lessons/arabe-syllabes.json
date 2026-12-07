@@ -1,0 +1,49 @@
+{
+  "id": "arabe-syllabes",
+  "video": "arabe-syllabes",
+  "universe": "arabe",
+  "order": 14,
+  "age_group": "6-7",
+  "title": "Lire des syllabes",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre à lire la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papi écrit un petit mot arabe sur un papier. Il te dit : à toi de le lire !",
+    "illustration": "syllabes",
+    "illustration_alt": "Trois syllabes arabes qui se rapprochent pour former un mot"
+  },
+  "story": "Tu connais les lettres, et tu connais les voyelles. Maintenant, on les colle ! **كَ** (ka), **تَ** (ta), **بَ** (ba). Ensemble : **كَتَبَ**, kataba : il a écrit ! Les lettres se tiennent par la main, et changent un peu de forme. **جَ** (dja), **لَ** (la), **سَ** (sa). Ensemble : **جَلَسَ**, djalasa : il s'est assis ! **ذَ** (dha), **هَ** (ha), **بَ** (ba). Ensemble : **ذَهَبَ**, dhahaba : il est parti ! **Syllabe par syllabe, je lis l'arabe !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe",
+      "note": "Leçon de langue : assembler des syllabes avec la fatha pour lire des verbes simples (كَتَبَ, جَلَسَ, ذَهَبَ). Formes attachées des lettres. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Que veut dire كَتَبَ ?",
+    "choices": [
+      {
+        "text": "Il a écrit",
+        "correct": true,
+        "feedback": "Bravo ! كَ تَ بَ : kataba, il a écrit."
+      },
+      {
+        "text": "Il s'est assis",
+        "correct": false,
+        "feedback": "Il s'est assis, c'est جَلَسَ. Relis : ka-ta-ba !"
+      },
+      {
+        "text": "Il est parti",
+        "correct": false,
+        "feedback": "Il est parti, c'est ذَهَبَ. Relis : ka-ta-ba !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, lis un des trois mots à Papa ou Maman, syllabe par syllabe.",
+  "parent_tip": "Lisez lentement en tapant dans les mains à chaque syllabe : ka-ta-ba. Montrez comment les lettres s'attachent : la forme change, mais la lettre reste la même. Ces trois verbes reviennent souvent dans le Coran."
+}

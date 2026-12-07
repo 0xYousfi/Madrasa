@@ -93,6 +93,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Al-Ma'un](coran-al-maun.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de la sourate 107 |
 | [Bien traiter ses voisins](bon-caractere-voisins.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
 | [La Hijra vers Médine](sira-hijra.md) | Sira | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 9:40 |
+| [Lire des syllabes](arabe-syllabes.md) | Arabe | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Prononciation |
+| [Souleymane et la fourmi](coran-souleymane-fourmi.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 27:18-19 |
+| [Le destin](croire-destin.md) | Ma Foi | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Formulation du destin |
+| [Prendre soin des animaux et de la nature](bon-caractere-animaux-nature.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [Le Hajj](pratique-hajj.md) | Pratique | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Cadre des rites |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 
