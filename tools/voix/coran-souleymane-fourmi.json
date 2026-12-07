@@ -1,0 +1,143 @@
+{
+  "video": "coran-souleymane-fourmi",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "En jouant au ballon, tu as failli marcher sur une coccinelle. Ouf, elle s'envole !",
+      "dit": "En jouant au ballon, tu as failli marcher sur une coccinelle. Ouf, elle s'envole !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Souleymane était un prophète et un grand roi.",
+      "dit": [
+        [
+          "enreg",
+          "sulayman",
+          "Souleymane"
+        ],
+        [
+          "fr",
+          "était un prophète et un grand roi."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah lui avait appris le langage des oiseaux.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui avait appris le langage des oiseaux."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Un jour, il avançait avec son immense armée.",
+      "dit": "Un jour, il avançait avec son immense armée."
+    },
+    {
+      "id": "05",
+      "ecrit": "Il y avait des hommes, des djinns et des oiseaux.",
+      "dit": "Il y avait des hommes, des djinns et des oiseaux."
+    },
+    {
+      "id": "06",
+      "ecrit": "Ils sont arrivés dans la vallée des fourmis.",
+      "dit": "Ils sont arrivés dans la vallée des fourmis."
+    },
+    {
+      "id": "07",
+      "ecrit": "Une petite fourmi a crié : rentrez vite dans vos maisons !",
+      "dit": "Une petite fourmi a crié : rentrez vite dans vos maisons !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Sinon, Souleymane et son armée vont vous écraser sans le savoir.",
+      "dit": [
+        [
+          "fr",
+          "Sinon,"
+        ],
+        [
+          "enreg",
+          "sulayman",
+          "Souleymane"
+        ],
+        [
+          "fr",
+          "et son armée vont vous écraser sans le savoir."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Souleymane a entendu la fourmi, et il a souri.",
+      "dit": [
+        [
+          "enreg",
+          "sulayman",
+          "Souleymane"
+        ],
+        [
+          "fr",
+          "a entendu la fourmi, et il a souri."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis il a dit : mon Seigneur, aide-moi à Te remercier pour Tes bienfaits.",
+      "dit": "Puis il a dit : mon Seigneur, aide-moi à Te remercier pour Tes bienfaits."
+    },
+    {
+      "id": "11",
+      "ecrit": "Il était très puissant, mais il faisait attention aux plus petits.",
+      "dit": "Il était très puissant, mais il faisait attention aux plus petits."
+    },
+    {
+      "id": "12",
+      "ecrit": "Je fais attention aux plus petits, et je remercie Allah.",
+      "dit": [
+        [
+          "fr",
+          "Je fais attention aux plus petits, et je remercie"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Qu'a fait Souleymane en entendant la fourmi ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait"
+        ],
+        [
+          "enreg",
+          "sulayman",
+          "Souleymane"
+        ],
+        [
+          "fr",
+          "en entendant la fourmi ?"
+        ]
+      ]
+    }
+  ]
+}
