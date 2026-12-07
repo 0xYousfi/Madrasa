@@ -1,0 +1,220 @@
+{
+  "video": "pratique-sadaqa",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, tu as deux biscuits. Un copain a oublié son goûter. Il regarde ton paquet.",
+      "dit": "À la récré, tu as deux biscuits. Un copain a oublié son goûter. Il regarde ton paquet."
+    },
+    {
+      "id": "02",
+      "ecrit": "Donner pour Allah, ça s'appelle la sadaqa.",
+      "dit": [
+        [
+          "fr",
+          "Donner pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", ça s'appelle la"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Coran donne une belle image.",
+      "dit": "Le Coran donne une belle image."
+    },
+    {
+      "id": "04",
+      "ecrit": "Celui qui donne pour Allah ressemble à une graine.",
+      "dit": [
+        [
+          "fr",
+          "Celui qui donne pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ressemble à une graine."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "La graine donne sept épis.",
+      "dit": "La graine donne sept épis."
+    },
+    {
+      "id": "06",
+      "ecrit": "Et chaque épi porte cent grains !",
+      "dit": "Et chaque épi porte cent grains !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Le Prophète ﷺ a dit que la sadaqa ne diminue pas ce qu'on a.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que la"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "ne diminue pas ce qu'on a."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et la sadaqa, ce n'est pas seulement donner des choses.",
+      "dit": [
+        [
+          "fr",
+          "Et la"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          ", ce n'est pas seulement donner des choses."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Une bonne parole, c'est une sadaqa.",
+      "dit": [
+        [
+          "fr",
+          "Une bonne parole, c'est une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Aider quelqu'un à porter ses affaires, c'est une sadaqa.",
+      "dit": [
+        [
+          "fr",
+          "Aider quelqu'un à porter ses affaires, c'est une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Enlever une pierre du chemin, c'est une sadaqa.",
+      "dit": [
+        [
+          "fr",
+          "Enlever une pierre du chemin, c'est une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et même un sourire !",
+      "dit": "Et même un sourire !"
+    },
+    {
+      "id": "13",
+      "ecrit": "Je donne pour Allah, même un sourire.",
+      "dit": [
+        [
+          "fr",
+          "Je donne pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", même un sourire."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Lequel de ces gestes est une sadaqa ?",
+      "dit": [
+        [
+          "fr",
+          "Lequel de ces gestes est une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
