@@ -1,0 +1,156 @@
+{
+  "video": "croire-destin",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Il pleut le jour du pique-nique. Tu avais tout préparé avec Papa. Quelle déception !",
+      "dit": "Il pleut le jour du pique-nique. Tu avais tout préparé avec Papa. Quelle déception !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Croire au destin, c'est le sixième pilier de la foi.",
+      "dit": "Croire au destin, c'est le sixième pilier de la foi."
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah sait tout, avant même que ça arrive.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "sait tout, avant même que ça arrive."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Dans le Coran, Allah dit : Nous avons créé toute chose avec une mesure.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit : Nous avons créé toute chose avec une mesure."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Mais alors, on ne fait rien ?",
+      "dit": "Mais alors, on ne fait rien ?"
+    },
+    {
+      "id": "06",
+      "ecrit": "Si !",
+      "dit": "Si !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande l'aide d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : cherche ce qui t'est utile, et demande l'aide d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ne baisse pas les bras !",
+      "dit": "Ne baisse pas les bras !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Et si quelque chose ne marche pas, ne dis pas : si seulement j'avais fait autrement…",
+      "dit": "Et si quelque chose ne marche pas, ne dis pas : si seulement j'avais fait autrement…"
+    },
+    {
+      "id": "10",
+      "ecrit": "Dis plutôt : qaddara Llahou wa ma cha'a fa'al.",
+      "dit": [
+        [
+          "fr",
+          "Dis plutôt :"
+        ],
+        [
+          "enreg",
+          "qaddara_allah",
+          "kaddara Llahou wa ma chaa faal"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Allah l'a décidé, et Il fait ce qu'Il veut.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'a décidé, et Il fait ce qu'Il veut."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Je fais de mon mieux, et je fais confiance à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Je fais de mon mieux, et je fais confiance à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que dit-on quand quelque chose ne marche pas ?",
+      "dit": "Que dit-on quand quelque chose ne marche pas ?"
+    }
+  ]
+}
