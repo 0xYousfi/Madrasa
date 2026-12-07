@@ -87,3 +87,9 @@ Les 21 leçons du Jeune arbre sont passées à la famille : on fait confiance à
 - **Vidéos :** les 21 vidéos refaites sans personnage (`v_famille_auto.py`).
 - **Papi raconte :** cinq histoires (le puits de Zamzam et la maison d'Allah, Youssouf et la belle patience, Khadija et le voyage au Cham, le tissu qui a ramené la paix, la nuit où le Coran a commencé). Avec les niveaux 1 et 2, Papi a 14 histoires, une par épisode vécu sur le chemin.
 - **Test :** `test/famille_test.dart` vérifie maintenant toutes les leçons des niveaux 1 à 3.
+
+## Niveau 4 : L'arbre en fleurs (7 décembre 2026)
+
+Les 24 leçons de L'arbre en fleurs sont écrites directement en famille : Maman et la nuit de fièvre, Papa et l'horloge de l'iftar, Mamie et sa surprise, Papa qui emmène à la mosquée le vendredi. Les situations sont relues pour qu'aucun accord ne trahisse le genre de l'enfant (« tu as l'impression d'être minuscule », « un copain te bouscule »).
+
+- **Papi raconte :** six histoires (la chemise de Youssouf, Ayyoub et la pluie d'or, le petit panier sur le fleuve, Bilal et le mot Ahad, le parchemin et les termites, les raisins de 'Addas). Papi a maintenant 20 histoires.

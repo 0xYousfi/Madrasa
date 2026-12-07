@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 22758001,
+ "taille_totale": 26866824,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -820,9 +820,19 @@
    "empreinte": "93930607da962b4b"
   },
   {
+   "chemin": "assets/audio/soir/papi-ayyoub.mp3",
+   "taille": 591038,
+   "empreinte": "a6c7991c1e512e11"
+  },
+  {
    "chemin": "assets/audio/soir/papi-berger.mp3",
    "taille": 556974,
    "empreinte": "0c3c2a5415585597"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-bilal.mp3",
+   "taille": 610264,
+   "empreinte": "0bb948dd5edf9d17"
   },
   {
    "chemin": "assets/audio/soir/papi-creation.mp3",
@@ -855,6 +865,11 @@
    "empreinte": "0bdd56a323b21618"
   },
   {
+   "chemin": "assets/audio/soir/papi-moussa.mp3",
+   "taille": 628027,
+   "empreinte": "857182a6012c7a95"
+  },
+  {
    "chemin": "assets/audio/soir/papi-naissance.mp3",
    "taille": 678391,
    "empreinte": "7e9ad3148a7643d4"
@@ -873,6 +888,21 @@
    "chemin": "assets/audio/soir/papi-pierre-noire.mp3",
    "taille": 635968,
    "empreinte": "eeb43565ec97891a"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-taif.mp3",
+   "taille": 742966,
+   "empreinte": "9065cb55dc1dab8a"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-termites.mp3",
+   "taille": 768253,
+   "empreinte": "912ff6ff8ff94778"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-youssouf-pardon.mp3",
+   "taille": 756132,
+   "empreinte": "43c82070a80ef9b9"
   },
   {
    "chemin": "assets/audio/soir/papi-youssouf.mp3",
@@ -896,13 +926,13 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3692,
-   "empreinte": "591dac36bf881420"
+   "taille": 3754,
+   "empreinte": "bc89377ce62ff640"
   },
   {
    "chemin": "assets/histoires_soir.json",
-   "taille": 39719,
-   "empreinte": "9c57c50c53fdcfa0"
+   "taille": 51800,
+   "empreinte": "085a69a12980fd23"
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",

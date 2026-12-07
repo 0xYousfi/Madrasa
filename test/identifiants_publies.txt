@@ -148,3 +148,9 @@ lecon:coran-moussa-pharaon
 lecon:arabe-soukoun-chadda
 lecon:creation-mon-corps
 pause:arbre-fleurs-4
+histoire:papi-youssouf-pardon
+histoire:papi-ayyoub
+histoire:papi-moussa
+histoire:papi-bilal
+histoire:papi-termites
+histoire:papi-taif

@@ -56,3 +56,18 @@
 | La nuit où le Coran a commencé (`hira`) | **Bukhari 3** (Hira, « lis ! », les premiers versets, « couvrez-moi », les paroles de Khadija, Waraqa et l'ange de Moussa) ; **Bukhari 3902** (quarante ans) ; Ibn Hicham (Khadija la première à croire) | L'étreinte de l'ange (trois fois) | La phrase « Khadija a été la première à croire en lui » |
 
 **Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-kaaba papi-youssouf papi-khadija papi-pierre-noire papi-hira`.
+
+## Papi raconte : les épisodes du niveau 4 (7 décembre 2026)
+
+*Agent Sources. Même méthode : première et dernière phrase de cadre, le reste en fond sourcé.*
+
+| Histoire (épisode) | Fond sourcé | Retiré ou adouci | Point pour le comité |
+| --- | --- | --- | --- |
+| La chemise de Youssouf (`youssouf-pardon`) | 12:21-56 (la maison du ministre, la prison injuste, le rêve des vaches, les réserves) ; 12:58-100 (le pardon, la chemise, Ya'qoub qui revoit, la famille en Égypte) | La femme du ministre ; la coupe dans le sac du petit frère ; la prosternation du verset 100 | Rien de nouveau |
+| Ayyoub et la pluie d'or (`ayyoub`) | **Bukhari 279** (les sauterelles d'or, « je ne peux me passer de Ta bénédiction », vérifié sur sunnah.com) ; 38:41-44 | La nudité mentionnée dans le hadith | Rien de nouveau |
+| Le petit panier sur le fleuve (`moussa`) | 28:4-13 (l'inspiration à la mère, le coffre, la femme de Pharaon, la sœur, les nourrices, le retour) ; 20:38-40 | « Ne le tuez pas » (28:9) ; le massacre des nouveau-nés | Le mot « Nil » (as-Sa'di : le fleuve d'Égypte) |
+| Bilal et le mot Ahad (`premiers-musulmans`) | Ibn Hicham (Umayya, le soleil, « Ahad, Ahad », Abou Bakr l'affranchit) ; **Bukhari 3754** (« il a affranchi notre maître », vérifié sur sunnah.com) ; le Nectar cacheté (premier muezzin) | La pierre sur la poitrine ; le sort d'Umayya à Badr | Passages exacts d'Ibn Hicham |
+| Le parchemin et les termites (`moqueries`) | Ibn Hicham et le Nectar cacheté (le boycott, le défilé d'Abou Talib, la termite, « bismika Allahumma ») | Les cris des enfants affamés ; les noms des chefs | Durée (environ trois ans) et passages exacts |
+| Les raisins de 'Addas (`taif`) | Ibn Hicham et le Nectar cacheté (le jardin de 'Utba et Shayba, 'Addas, Ninive, « mon frère Younous ») | La conversion de 'Addas (rapportée de façons différentes) | Passage exact d'Ibn Hicham |
+
+**Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-youssouf-pardon papi-ayyoub papi-moussa papi-bilal papi-termites papi-taif`.
