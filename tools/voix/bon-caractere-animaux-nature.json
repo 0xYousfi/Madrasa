@@ -1,0 +1,156 @@
+{
+  "video": "bon-caractere-animaux-nature",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Il fait très chaud. Le chat du voisin tire la langue, près du mur.",
+      "dit": "Il fait très chaud. Le chat du voisin tire la langue, près du mur."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ a raconté l'histoire d'un homme qui marchait sur une route.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a raconté l'histoire d'un homme qui marchait sur une route."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il avait très soif.",
+      "dit": "Il avait très soif."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il a trouvé un puits, il est descendu et il a bu.",
+      "dit": "Il a trouvé un puits, il est descendu et il a bu."
+    },
+    {
+      "id": "05",
+      "ecrit": "En remontant, il a vu un chien qui avait très soif, lui aussi.",
+      "dit": "En remontant, il a vu un chien qui avait très soif, lui aussi."
+    },
+    {
+      "id": "06",
+      "ecrit": "Le chien léchait la terre mouillée !",
+      "dit": "Le chien léchait la terre mouillée !"
+    },
+    {
+      "id": "07",
+      "ecrit": "L'homme est redescendu dans le puits.",
+      "dit": "L'homme est redescendu dans le puits."
+    },
+    {
+      "id": "08",
+      "ecrit": "Il a rempli sa chaussure d'eau, et il a donné à boire au chien.",
+      "dit": "Il a rempli sa chaussure d'eau, et il a donné à boire au chien."
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah l'a remercié, et Il lui a pardonné !",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'a remercié, et Il lui a pardonné !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Les compagnons ont demandé : est-on récompensé même pour les animaux ?",
+      "dit": "Les compagnons ont demandé : est-on récompensé même pour les animaux ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Le Prophète ﷺ a dit : oui, pour tout être vivant.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : oui, pour tout être vivant."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et celui qui plante un arbre a une sadaqa chaque fois qu'un oiseau en mange.",
+      "dit": [
+        [
+          "fr",
+          "Et celui qui plante un arbre a une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "chaque fois qu'un oiseau en mange."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Je prends soin des animaux et des plantes : c'est une sadaqa.",
+      "dit": [
+        [
+          "fr",
+          "Je prends soin des animaux et des plantes : c'est une"
+        ],
+        [
+          "enreg",
+          "sadaqa",
+          "sadaka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Pourquoi Allah a-t-Il pardonné à l'homme du puits ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a-t-Il pardonné à l'homme du puits ?"
+        ]
+      ]
+    }
+  ]
+}
