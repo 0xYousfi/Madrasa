@@ -1,0 +1,136 @@
+{
+  "video": "bon-caractere-aider-pauvres",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Avec Maman, tu remplis un sac de courses. C'est pour une famille qui en a besoin.",
+      "dit": "Avec Maman, tu remplis un sac de courses. C'est pour une famille qui en a besoin."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Coran décrit des gens très bons.",
+      "dit": "Le Coran décrit des gens très bons."
+    },
+    {
+      "id": "03",
+      "ecrit": "Ils donnent à manger au pauvre, à l'orphelin.",
+      "dit": "Ils donnent à manger au pauvre, à l'orphelin."
+    },
+    {
+      "id": "04",
+      "ecrit": "Pourtant, eux aussi aiment cette nourriture !",
+      "dit": "Pourtant, eux aussi aiment cette nourriture !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Et ils disent : nous vous nourrissons pour Allah.",
+      "dit": [
+        [
+          "fr",
+          "Et ils disent : nous vous nourrissons pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Nous ne voulons ni récompense, ni merci !",
+      "dit": "Nous ne voulons ni récompense, ni merci !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ?",
+      "dit": [
+        [
+          "fr",
+          "Un jour, on a demandé au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ": quel est le meilleur islam ?"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il a répondu : donner à manger, et saluer tout le monde.",
+      "dit": "Il a répondu : donner à manger, et saluer tout le monde."
+    },
+    {
+      "id": "09",
+      "ecrit": "Il a dit aussi : Allah aide celui qui aide son frère.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit aussi :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aide celui qui aide son frère."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Alors chaque sac, chaque repas partagé, chaque salam compte.",
+      "dit": [
+        [
+          "fr",
+          "Alors chaque sac, chaque repas partagé, chaque"
+        ],
+        [
+          "enreg",
+          "salam",
+          "salam"
+        ],
+        [
+          "fr",
+          "compte."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "J'aide les pauvres pour Allah, sans attendre de merci.",
+      "dit": [
+        [
+          "fr",
+          "J'aide les pauvres pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", sans attendre de merci."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Pourquoi les gens du Coran donnent-ils à manger aux pauvres ?",
+      "dit": "Pourquoi les gens du Coran donnent-ils à manger aux pauvres ?"
+    }
+  ]
+}
