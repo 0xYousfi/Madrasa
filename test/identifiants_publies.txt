@@ -138,3 +138,13 @@ lecon:arabe-lettres-kaf-lam-mim-nun
 lecon:sira-moqueries
 lecon:coran-ayyoub
 pause:arbre-fleurs-3
+lecon:pratique-vendredi
+lecon:coran-al-masad
+lecon:bon-caractere-patience
+lecon:arabe-lettres-ha-waw-ya
+lecon:sira-taif
+lecon:coran-quraych
+lecon:coran-moussa-pharaon
+lecon:arabe-soukoun-chadda
+lecon:creation-mon-corps
+pause:arbre-fleurs-4

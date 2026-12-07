@@ -154,6 +154,24 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `mistah` | Misṭaḥ | Pardonner |
 | `mudhammam` | Mudhammam (مُذَمَّم) | La patience face aux moqueries |
 | `ayyub` | Ayyūb (أَيُّوب) | Ayyoub le patient |
+| `jumua` | al-Jumuʿa (الْجُمُعَة) | La prière du vendredi |
+| `khutba` | khuṭba (خُطْبَة) | La prière du vendredi |
+| `abu_lahab` | Abū Lahab | Al-Masad |
+| `as_safa` | aṣ-Ṣafā (الصَّفَا) | Al-Masad |
+| `al_masad` | al-Masad (الْمَسَد), le nom de la sourate | Al-Masad |
+| `sabr` | ṣabr (صَبْر) | La patience |
+| `taif` | aṭ-Ṭāʾif (الطَّائِف) | Le voyage à Taïf |
+| `banu_israil` | Banū Isrāʾīl | Moussa et Pharaon |
+| `lettre_ha_leger` | la lettre hāʾ (ه), un h léger comme un souffle | Lettres ه و ي |
+| `lettre_ya` | la lettre yāʾ (ي) | Lettres ه و ي |
+| `hilal` | hilāl (هِلَال), le croissant de lune | Lettres ه و ي |
+| `warda` | warda (وَرْدَة), la rose | Lettres ه و ي |
+| `yamama` | yamāma (يَمَامَة), la colombe | Lettres ه و ي |
+| `sukun` | sukūn (سُكُون) | Le soukoun et la chadda |
+| `shadda` | shadda (شَدَّة) | Le soukoun et la chadda |
+| `qul` | qul (قُلْ), dis ! | Le soukoun et la chadda |
+| `umm` | umm (أُمّ), maman | Le soukoun et la chadda |
+| `al_ikhlas` | al-Ikhlāṣ (الْإِخْلَاص), le nom de la sourate | Le soukoun et la chadda |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

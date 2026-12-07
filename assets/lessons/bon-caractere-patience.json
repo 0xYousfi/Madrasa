@@ -1,0 +1,64 @@
+{
+  "id": "bon-caractere-patience",
+  "video": "bon-caractere-patience",
+  "universe": "bon_caractere",
+  "order": 12,
+  "age_group": "6-7",
+  "title": "La patience (sabr)",
+  "value": {
+    "name": "Sabr",
+    "meaning": "attendre et continuer sans se fâcher"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, le gâteau cuit dans le four. Il sent si bon ! Maman dit : encore vingt minutes.",
+    "illustration": "sablier_four",
+    "illustration_alt": "Un sablier devant un four où cuit un gâteau"
+  },
+  "story": "Être patient, en arabe, c'est le **sabr**. C'est attendre sans se fâcher. C'est continuer, même quand c'est difficile. Le Prophète ﷺ a dit : celui qui s'efforce d'être patient, Allah le rend patient. Et personne n'a reçu un cadeau meilleur que la patience ! Dans le Coran, Allah dit qu'Il est avec les patients. Ayyoub a patienté dans la maladie. Le Prophète ﷺ a patienté face aux moqueries. Et toi, tu peux patienter dans la file, ou devant le four. Respire, attends, et souviens-toi : Allah est avec les patients. **La patience, c'est un cadeau d'Allah.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 1469, hadith d'Abu Sa'id al-Khudri",
+      "note": "Celui qui s'efforce à la patience, Allah le rend patient ; personne n'a reçu de don meilleur et plus vaste que la patience. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 153",
+      "note": "Allah est avec les patients. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Sad (38), verset 44",
+      "note": "Ayyoub : « Nous l'avons trouvé patient. » Rappel de la leçon de la série 3."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Muzzammil (73), verset 10",
+      "note": "Endure ce qu'ils disent. Rappel de la leçon sur les moqueries."
+    }
+  ],
+  "question": {
+    "prompt": "Que se passe-t-il quand on s'efforce d'être patient ?",
+    "choices": [
+      {
+        "text": "On devient grognon",
+        "correct": false,
+        "feedback": "S'efforcer d'être patient, c'est le contraire ! Qu'a dit le Prophète ﷺ ?"
+      },
+      {
+        "text": "Allah nous rend patient",
+        "correct": true,
+        "feedback": "Oui ! Celui qui essaie, Allah l'aide à devenir patient."
+      },
+      {
+        "text": "Rien du tout",
+        "correct": false,
+        "feedback": "Il se passe quelque chose de très beau ! Qu'a dit le Prophète ﷺ ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, quand tu dois attendre, compte jusqu'à dix en respirant, et dis : Allah est avec les patients.",
+  "parent_tip": "La patience s'apprend comme un muscle : le hadith dit « celui qui s'efforce ». Félicitez l'effort, pas seulement le résultat (« tu as attendu sans crier, bravo ! »). Un sablier de cuisine aide beaucoup les petits."
+}

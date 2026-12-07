@@ -1,0 +1,49 @@
+{
+  "id": "arabe-lettres-ha-waw-ya",
+  "video": "arabe-lettres-ha-waw-ya",
+  "universe": "arabe",
+  "order": 12,
+  "age_group": "6-7",
+  "title": "Les lettres ه و ي",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, ce soir, dans le ciel, il y a un croissant de lune. Une colombe se pose près d'une rose.",
+    "illustration": "lettres_ha_waw_ya",
+    "illustration_alt": "Les lettres arabes ha, waw et ya écrites en grand"
+  },
+  "story": "Voici les trois dernières lettres de l'alphabet ! **ه** (ha) : un petit rond, comme un œil. Un « h » léger, comme un souffle. Comme dans **هِلَال** (hilal) : le croissant de lune ! **و** (waw) : une petite boucle, et une queue qui descend. Comme dans **وَرْدَة** (warda) : la rose ! **ي** (ya) : un bol qui ondule, avec deux points en dessous. Comme dans **يَمَامَة** (yamama) : la colombe ! Bravo : tu connais maintenant toutes les lettres ! **De alif à ya, je connais tout l'alphabet !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres ha, waw et ya, les trois dernières de l'alphabet. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Combien de points a la lettre ي ?",
+    "choices": [
+      {
+        "text": "Un point au-dessus",
+        "correct": false,
+        "feedback": "Un point au-dessus, c'est ف ! Regarde sous ي."
+      },
+      {
+        "text": "Deux points en dessous",
+        "correct": true,
+        "feedback": "Bravo ! ي a deux points en dessous."
+      },
+      {
+        "text": "Aucun point",
+        "correct": false,
+        "feedback": "Sans point, c'est و ou ه. Regarde sous ي !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, récite tout l'alphabet arabe avec Papa ou Maman, de alif à ya.",
+  "parent_tip": "Votre enfant a vu les 28 lettres. Fêtez-le ! Affichez l'alphabet au mur et jouez à « montre-moi la lettre… ». Dans هِلَال, le premier mot du jeûne et de l'Aïd, le ه est au début."
+}

@@ -120,15 +120,16 @@
         { "title": "La patience face aux moqueries", "universe": "sira", "lesson": "sira-moqueries" },
         { "title": "Ayyoub le patient", "universe": "coran", "lesson": "coran-ayyoub" },
         { "title": "Pause-jeu : les paires", "game": "paires", "pause": "arbre-fleurs-3" },
-        { "title": "La prière du vendredi", "universe": "pratique" },
-        { "title": "Al-Masad", "universe": "coran" },
-        { "title": "La patience (sabr)", "universe": "bon_caractere" },
-        { "title": "Les lettres ه و ي", "universe": "arabe" },
-        { "title": "Le voyage à Taïf et le pardon", "universe": "sira" },
-        { "title": "Quraych", "universe": "coran" },
-        { "title": "Moussa et Pharaon", "universe": "coran" },
-        { "title": "Le soukoun et la chadda", "universe": "arabe" },
-        { "title": "Mon corps, un cadeau d'Allah", "universe": "creation" }
+        { "title": "La prière du vendredi", "universe": "pratique", "lesson": "pratique-vendredi" },
+        { "title": "Al-Masad", "universe": "coran", "lesson": "coran-al-masad" },
+        { "title": "La patience (sabr)", "universe": "bon_caractere", "lesson": "bon-caractere-patience" },
+        { "title": "Les lettres ه و ي", "universe": "arabe", "lesson": "arabe-lettres-ha-waw-ya" },
+        { "title": "Le voyage à Taïf et le pardon", "universe": "sira", "lesson": "sira-taif" },
+        { "title": "Pause-jeu : la tour de cubes", "game": "cubes", "pause": "arbre-fleurs-4" },
+        { "title": "Quraych", "universe": "coran", "lesson": "coran-quraych" },
+        { "title": "Moussa et Pharaon", "universe": "coran", "lesson": "coran-moussa-pharaon" },
+        { "title": "Le soukoun et la chadda", "universe": "arabe", "lesson": "arabe-soukoun-chadda" },
+        { "title": "Mon corps, un cadeau d'Allah", "universe": "creation", "lesson": "creation-mon-corps" }
       ]
     },
     {

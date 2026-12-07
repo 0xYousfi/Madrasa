@@ -6,7 +6,7 @@
 
 | Plan | Cadrage | Image | Son | Texte dit | Durée |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Plan fixe | Un goûter renversé par terre, dans une file d'écoliers (seulement les cartables). | Brouhaha | « Un copain t'a bousculé… » | 8 s |
+| 1 | Plan fixe | Un goûter renversé par terre, dans une file d'écoliers (seulement les cartables). | Brouhaha | « Un copain te bouscule… » | 8 s |
 | 2 | Plan fixe | Une ruelle de Médine : un sac de provisions posé devant une porte. | Pas lointains | « Abou Bakr aidait un parent pauvre… » | 10 s |
 | 3 | Plan fixe | Le sac disparaît ; la porte reste vide ; un nuage gris passe. | Silence | « Abou Bakr a juré de ne plus l'aider. » | 8 s |
 | 4 ★ | Plan fixe | Une lumière douce descend ; la question s'écrit : « N'aimez-vous pas qu'Allah vous pardonne ? » | Une note longue | « Qu'ils pardonnent… » | 12 s |

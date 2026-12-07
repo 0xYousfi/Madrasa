@@ -376,6 +376,9 @@ def _hb_font(path):
 
 def arabic_blob(text, size, path=F + 'amiri_quran.ttf'):
     """Façonne un texte arabe (HarfBuzz) et renvoie (blob skia, largeur)."""
+    # Le texte uthmani du paquet quran-json note un tanwin de damma avec U+065E,
+    # absent de la police : on l'affiche avec le dammatan ordinaire (U+064C).
+    text = text.replace('\u065e', '\u064c')
     font, upem, tf = _hb_font(path)
     buf = hb.Buffer()
     buf.add_str(text)

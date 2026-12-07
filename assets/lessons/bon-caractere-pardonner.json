@@ -12,7 +12,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "{enfant}, dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore.",
+    "text": "{enfant}, dans la file, un copain te bouscule. Ton goûter tombe par terre. Il s'excuse, mais tu boudes encore.",
     "illustration": "sac_provisions",
     "illustration_alt": "Un sac de provisions posé devant une porte de Médine"
   },

@@ -79,6 +79,15 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les lettres ك ل م ن](arabe-lettres-kaf-lam-mim-nun.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Prononciation du ح |
 | [La patience face aux moqueries](sira-moqueries.md) | Sira | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Phrase tirée de 73:10 |
 | [Ayyoub le patient](coran-ayyoub.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Place d'Ayyoub sur la frise |
+| [La prière du vendredi](pratique-vendredi.md) | Pratique | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Formulation de l'obligation |
+| [Al-Masad](coran-al-masad.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 111 |
+| [La patience (sabr)](bon-caractere-patience.md) | Bon caractère | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
+| [Les lettres ه و ي](arabe-lettres-ha-waw-ya.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Prononciation de ه |
+| [Le voyage à Taïf et le pardon](sira-taif.md) | Sira | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Passages d'Ibn Hicham |
+| [Quraych](coran-quraych.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 106 |
+| [Moussa et Pharaon](coran-moussa-pharaon.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de 26:62 |
+| [Le soukoun et la chadda](arabe-soukoun-chadda.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
+| [Mon corps, un cadeau d'Allah](creation-mon-corps.md) | Création | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Conseil sur l'intimité du corps |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

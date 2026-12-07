@@ -1,0 +1,55 @@
+{
+  "id": "coran-quraych",
+  "video": "coran-quraych",
+  "universe": "coran",
+  "order": 18,
+  "age_group": "6-7",
+  "title": "Quraych",
+  "value": {
+    "name": "Chukr",
+    "meaning": "remercier Allah, qui nourrit et protège"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, le frigo est plein, et la maison est bien chaude. As-tu déjà dit merci pour ça ?",
+    "illustration": "caravanes",
+    "illustration_alt": "Une caravane de chameaux sous la neige d'un côté, sous le soleil de l'autre"
+  },
+  "story": "Les Qouraych habitaient La Mecque, près de la Kaaba. Chaque hiver, leurs caravanes partaient vers le Yémen. Chaque été, elles partaient vers le Cham. Elles rapportaient de la nourriture et des marchandises. Allah les nourrissait, et Il les protégeait de la peur. Dans la sourate **Quraych**, Allah leur rappelle ces cadeaux. Et Il leur dit : adorez donc le Seigneur de cette Maison ! Elle a quatre versets. Dans le Coran, elle vient juste après al-Fil. **Allah me nourrit et me protège : je L'adore et je Le remercie.**",
+  "surah": 106,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Quraych (106), versets 1-4",
+      "note": "Les voyages d'hiver et d'été ; adorer le Seigneur de cette Maison, qui les a nourris contre la faim et rassurés contre la peur. Selon as-Sa'di : l'hiver vers le Yémen, l'été vers le Cham. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fil (105), versets 1-5",
+      "note": "Rappel de la leçon précédente : selon as-Sa'di, Quraych prolonge al-Fil (la protection de la Kaaba)."
+    }
+  ],
+  "question": {
+    "prompt": "Que demande Allah aux Qouraych dans cette sourate ?",
+    "choices": [
+      {
+        "text": "De voyager encore plus",
+        "correct": false,
+        "feedback": "Les voyages étaient un cadeau d'Allah. Mais que leur demande-t-Il ?"
+      },
+      {
+        "text": "D'adorer le Seigneur de la Kaaba",
+        "correct": true,
+        "feedback": "Oui ! Celui qui les nourrit et les protège mérite d'être adoré."
+      },
+      {
+        "text": "De quitter La Mecque",
+        "correct": false,
+        "feedback": "Au contraire, Allah les protégeait à La Mecque. Que leur demande-t-Il ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, avant de manger, dis : al-hamdu lillah, Allah m'a nourri. Et récite Quraych avec Papa ou Maman.",
+  "parent_tip": "Al-Fil et Quraych vont ensemble : Allah protège la Kaaba, puis rappelle à ses habitants Ses bienfaits. Ouvrez le frigo avec votre enfant et comptez ensemble les cadeaux d'Allah : c'est la sourate vécue."
+}

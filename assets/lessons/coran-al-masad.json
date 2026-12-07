@@ -1,0 +1,60 @@
+{
+  "id": "coran-al-masad",
+  "video": "coran-al-masad",
+  "universe": "coran",
+  "order": 17,
+  "age_group": "6-7",
+  "title": "Al-Masad",
+  "value": {
+    "name": "Iman",
+    "meaning": "ce qui compte, c'est la foi, pas la famille ou le rang"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, à l'école, un grand se vante. Il dit : mon père est le directeur !",
+    "illustration": "colline_safa",
+    "illustration_alt": "La colline d'as-Safa à La Mecque, au matin"
+  },
+  "story": "Un jour, le Prophète ﷺ est monté sur la colline d'as-Safa. Il a appelé tous les gens de La Mecque. Il leur a demandé : si je vous disais qu'une armée arrive, me croiriez-vous ? Ils ont répondu : oui, tu n'as jamais menti ! Alors il les a appelés à croire en Allah. Mais son oncle, Abou Lahab, a dit une parole méchante. Puis il est parti. Alors Allah a révélé la sourate **al-Masad**. Elle annonce qu'Abou Lahab ne gagnera rien à combattre la vérité. Être l'oncle du Prophète ﷺ ne l'a pas aidé. **Ce qui compte, c'est la foi et les bonnes actions.**",
+  "surah": 111,
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4971, hadith d'Ibn 'Abbas",
+      "note": "Le Prophète ﷺ monte sur as-Safa et appelle les gens ; « Me croiriez-vous si je vous disais qu'une cavalerie arrive ? » ; « Nous ne t'avons jamais connu mentir » ; Abou Lahab lui adresse une parole de reproche et s'en va ; la sourate al-Masad descend. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Masad (111), versets 1-5",
+      "note": "Les mains d'Abou Lahab ont péri ; ses biens et ce qu'il a acquis ne lui servent à rien. La leçon ne détaille pas les versets 3 à 5. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2753, hadith d'Abu Hurayra",
+      "note": "Le Prophète ﷺ appelle ses proches un à un, jusqu'à sa fille Fatima : il ne peut rien pour eux auprès d'Allah ; chacun doit se sauver par sa foi. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi Abou Lahab n'a-t-il rien gagné, même s'il était l'oncle du Prophète ﷺ ?",
+    "choices": [
+      {
+        "text": "Parce qu'il n'était pas assez riche",
+        "correct": false,
+        "feedback": "Il était riche ! Sa richesse ne l'a pas aidé. Qu'est-ce qui compte ?"
+      },
+      {
+        "text": "Parce que ce qui compte, c'est la foi",
+        "correct": true,
+        "feedback": "Oui ! Ni la famille ni l'argent ne remplacent la foi et les bonnes actions."
+      },
+      {
+        "text": "Parce qu'il habitait loin",
+        "correct": false,
+        "feedback": "Il habitait à La Mecque, tout près ! Qu'est-ce qui compte vraiment ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, fais une bonne action sans dire à personne qui tu es ni ce que tu as.",
+  "parent_tip": "Cette sourate parle d'un oncle du Prophète ﷺ ennemi de l'islam : restez sur l'idée principale, sans insister sur la punition. Le Prophète ﷺ a dit à sa propre fille Fatima qu'il ne pouvait rien pour elle auprès d'Allah (al-Bukhari 2753) : chacun avance par sa foi."
+}
