@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 22678266,
+ "taille_totale": 22682085,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -1111,8 +1111,8 @@
   },
   {
    "chemin": "assets/lessons/croire-rahman-rahim.json",
-   "taille": 3236,
-   "empreinte": "96a0118aa8bbbd7f"
+   "taille": 3449,
+   "empreinte": "89de921613f5ca1c"
   },
   {
    "chemin": "assets/lessons/index.json",
@@ -1171,8 +1171,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-ramadan.json",
-   "taille": 3681,
-   "empreinte": "ba288cbbbf96e416"
+   "taille": 3901,
+   "empreinte": "8e9e155fec5d8d5e"
   },
   {
    "chemin": "assets/lessons/sira-01-orphelin.json",
@@ -1316,8 +1316,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 49385,
-   "empreinte": "3cee5e4000a55429"
+   "taille": 52771,
+   "empreinte": "51a146ce030c8c8d"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

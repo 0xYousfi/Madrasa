@@ -20,8 +20,13 @@
   "sources": [
     {
       "type": "coran",
-      "reference": "Sourate al-Fatiha (1), versets 1 et 3",
+      "reference": "Sourate al-Fatiha (1), verset 1",
       "note": "« Au nom d'Allah, ar-Rahman, ar-Rahim. » Selon as-Sa'di : ar-Rahman, la miséricorde immense qui englobe toute la création ; ar-Rahim, la miséricorde réservée aux croyants. Les deux noms viennent de la rahma, la miséricorde."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), verset 3",
+      "note": "Les deux noms ar-Rahman et ar-Rahim reviennent juste après la louange : la miséricorde d'Allah est répétée."
     },
     {
       "type": "hadith",

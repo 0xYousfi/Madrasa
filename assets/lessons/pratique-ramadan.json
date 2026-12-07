@@ -20,8 +20,18 @@
   "sources": [
     {
       "type": "coran",
-      "reference": "Sourate al-Baqara (2), versets 183, 185 et 187",
-      "note": "Le jeûne prescrit pour atteindre la piété (v. 183) ; le mois de Ramadan, où le Coran a été descendu (v. 185) ; manger et boire jusqu'à l'aube, puis jeûner jusqu'à la nuit (v. 187). Sens selon as-Sa'di."
+      "reference": "Sourate al-Baqara (2), verset 183",
+      "note": "Le jeûne est prescrit pour atteindre la piété. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 185",
+      "note": "Le mois de Ramadan, où le Coran a été descendu. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 187",
+      "note": "Manger et boire jusqu'à l'aube, puis jeûner jusqu'à la nuit. Sens selon as-Sa'di."
     },
     {
       "type": "hadith",
