@@ -1,0 +1,185 @@
+{
+  "video": "coran-youssouf-pardonne",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ton copain a raconté ton secret à toute la classe. Le lendemain, il vient s'excuser, tout gêné.",
+      "dit": "Ton copain a raconté ton secret à toute la classe. Le lendemain, il vient s'excuser, tout gêné."
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu te souviens de Youssouf et de ses frères jaloux ?",
+      "dit": [
+        [
+          "fr",
+          "Tu te souviens de"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "et de ses frères jaloux ?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Des années plus tard, Youssouf est devenu un homme important en Égypte.",
+      "dit": [
+        [
+          "fr",
+          "Des années plus tard,"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "est devenu un homme important en Égypte."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il s'occupait des réserves de nourriture.",
+      "dit": "Il s'occupait des réserves de nourriture."
+    },
+    {
+      "id": "05",
+      "ecrit": "Un jour, ses frères sont venus chercher à manger.",
+      "dit": "Un jour, ses frères sont venus chercher à manger."
+    },
+    {
+      "id": "06",
+      "ecrit": "Youssouf les a reconnus.",
+      "dit": [
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "les a reconnus."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Eux ne l'ont pas reconnu !",
+      "dit": "Eux ne l'ont pas reconnu !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Plus tard, il leur a dit : je suis Youssouf.",
+      "dit": [
+        [
+          "fr",
+          "Plus tard, il leur a dit : je suis"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ses frères ont eu honte.",
+      "dit": "Ses frères ont eu honte."
+    },
+    {
+      "id": "10",
+      "ecrit": "Ils ont avoué : nous avons fait une faute.",
+      "dit": "Ils ont avoué : nous avons fait une faute."
+    },
+    {
+      "id": "11",
+      "ecrit": "Youssouf aurait pu se venger.",
+      "dit": [
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "aurait pu se venger."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Mais il leur a dit : aujourd'hui, aucun reproche contre vous.",
+      "dit": "Mais il leur a dit : aujourd'hui, aucun reproche contre vous."
+    },
+    {
+      "id": "13",
+      "ecrit": "Et il a demandé à Allah de leur pardonner.",
+      "dit": [
+        [
+          "fr",
+          "Et il a demandé à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "de leur pardonner."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Comme Youssouf, je pardonne de bon cœur.",
+      "dit": [
+        [
+          "fr",
+          "Comme"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          ", je pardonne de bon cœur."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Quand ses frères ont avoué leur faute, qu'a fait Youssouf ?",
+      "dit": [
+        [
+          "fr",
+          "Quand ses frères ont avoué leur faute, qu'a fait"
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
