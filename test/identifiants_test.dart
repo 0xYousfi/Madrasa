@@ -78,11 +78,10 @@ void main() {
       expect(total, lessThanOrEqualTo(40 * 1024 * 1024));
     });
 
-    test('aucun fichier de code ne dépasse 400 lignes (sauf ceux à découper, listés)', () {
-      // À découper : la liste ne doit que rétrécir (agents/architecte.md, règle 3).
-      const aDecouper = {'lib/screens/parents_screen.dart', 'lib/screens/games/catch_game_screen.dart',
-          'lib/screens/games/cube_game_screen.dart', 'lib/screens/home_screen.dart',
-          'lib/screens/universe_map_screen.dart', 'lib/screens/games/maze_game_screen.dart'};
+    test('aucun fichier de code ne dépasse 400 lignes', () {
+      // Fichiers tolérés au-delà de 400 lignes : aucun. La liste ne doit jamais regrossir
+      // (agents/architecte.md, règle 3).
+      const aDecouper = <String>{};
       for (final f in Directory('lib').listSync(recursive: true).whereType<File>()) {
         if (!f.path.endsWith('.dart') || aDecouper.contains(f.path)) continue;
         expect(f.readAsLinesSync().length, lessThanOrEqualTo(400), reason: f.path);

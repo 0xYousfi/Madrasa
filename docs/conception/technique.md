@@ -94,7 +94,7 @@ Les tests `test/chemin_grandit_test.dart` jouent ces cas : un niveau ajouté au 
 ## La suite de l'architecture (proposée le 5 décembre 2026)
 
 1. **Fait :** les règles du chemin, les identifiants éternels, les budgets de taille (`test/identifiants_test.dart`), les règles de maintenance de l'Architecte.
-2. **Fait (en partie) :** découper les fichiers trop longs. La veillée et la carte sont découpées ; restent l'espace parents et trois jeux (la liste est dans `test/identifiants_test.dart`).
+2. **Fait :** découper les fichiers trop longs. Plus aucun fichier de code ne dépasse 400 lignes.
 3. Le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
 4. Les médias hors de git, sur un stockage avec CDN (proposé : Cloudflare R2, sans frais de bande passante), et un dépôt allégé.
 5. Le contenu téléchargé à distance : un nouveau niveau sans nouvelle version sur l'App Store.
@@ -110,3 +110,12 @@ Premier chantier de maintenance (règle 3 de l'Architecte : 400 lignes au plus p
 | `lib/widgets/journey_map.dart` (970 lignes) | `journey_map.dart` (les imports, 20 lignes) et `map/` : `arrets.dart` (les arrêts et l'ouverture d'une étape), `carte.dart` (la carte animée), `morceaux.dart` (les petites bêtes, l'avatar, chaque arrêt), `bannieres.dart` (les bannières et les boutons), `dessins.dart` (le chemin, le halo, les feuilles) |
 
 **Pour retrouver quelque chose :** un sujet, un fichier. Une règle (qui décide quoi) ne va jamais dans ces fichiers d'écran : elle va dans `lib/models/`, avec son test.
+
+**Suite du découpage (7 décembre 2026).** Les six derniers fichiers trop longs sont découpés de la même façon : plus aucun fichier de code ne dépasse 400 lignes, et le test n'en tolère plus aucun.
+
+| Écran | Parties |
+| --- | --- |
+| `parents_screen.dart` | `parents/cartes.dart` (temps d'écran, missions, niveaux), `parents/progression.dart` (univers, dernière étape, famille) |
+| `home_screen.dart` | `home/progression.dart` (le chapitre, Papi raconte), `home/navigation.dart` (la barre du bas) |
+| `universe_map_screen.dart` (la bibliothèque) | `library/univers.dart` (la carte d'un univers) |
+| `games/catch_game_screen.dart`, `cube_game_screen.dart`, `maze_game_screen.dart` | `catch_game/dessins.dart`, `cube_game/dessins.dart`, `maze_game/dessins.dart` (les dessins de chaque jeu) |
