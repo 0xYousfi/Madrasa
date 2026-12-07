@@ -1,0 +1,18 @@
+{
+ "01": "[[[\"fr\", \"Sur la table du goûter, il y a un livre, un citron, une banane. Et une abeille passe !\"]], []]",
+ "02": "[[[\"fr\", \"Voici quatre nouvelles lettres.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_kaf\", \"kaf\"], [\"fr\", \": un grand trait, avec une petite vague dedans.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_kaf\", \"kaf\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"kitab\", \"kitab\"], [\"fr\", \": le livre !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \": grande, avec un crochet en bas.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"laymun\", \"laïmoune\"], [\"fr\", \": le citron !\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_mim\", \"mime\"], [\"fr\", \": une petite tête ronde, et une queue.\"]], []]",
+ "10": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_mim\", \"mime\"], [\"fr\", \"!\"]], []]",
+ "11": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"mawz\", \"maouz\"], [\"fr\", \": la banane !\"]], []]",
+ "12": "[[[\"enreg\", \"lettre_nun\", \"noune\"], [\"fr\", \": un bol, avec un point au-dessus.\"]], []]",
+ "13": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_nun\", \"noune\"], [\"fr\", \"!\"]], []]",
+ "14": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"nahla\", \"nahla\"], [\"fr\", \": l'abeille !\"]], []]",
+ "15": "[[[\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"est grande,\"], [\"enreg\", \"lettre_mim\", \"mime\"], [\"fr\", \"est ronde, et\"], [\"enreg\", \"lettre_nun\", \"noune\"], [\"fr\", \"a son point !\"]], []]",
+ "16": "[[[\"fr\", \"Quel mot veut dire l'abeille en arabe ?\"]], []]"
+}

@@ -1,0 +1,266 @@
+{
+  "video": "arabe-lettres-kaf-lam-mim-nun",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Sur la table du goûter, il y a un livre, un citron, une banane. Et une abeille passe !",
+      "dit": "Sur la table du goûter, il y a un livre, un citron, une banane. Et une abeille passe !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici quatre nouvelles lettres.",
+      "dit": "Voici quatre nouvelles lettres."
+    },
+    {
+      "id": "03",
+      "ecrit": "kaf : un grand trait, avec une petite vague dedans.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_kaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          ": un grand trait, avec une petite vague dedans."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : kaf !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_kaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans kitab : le livre !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "kitab",
+          "kitab"
+        ],
+        [
+          "fr",
+          ": le livre !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "lam : grande, avec un crochet en bas.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          ": grande, avec un crochet en bas."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : lam !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans laymoun : le citron !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "laymun",
+          "laïmoune"
+        ],
+        [
+          "fr",
+          ": le citron !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "mim : une petite tête ronde, et une queue.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_mim",
+          "mime"
+        ],
+        [
+          "fr",
+          ": une petite tête ronde, et une queue."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Répète après moi : mim !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_mim",
+          "mime"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Comme dans mawz : la banane !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "mawz",
+          "maouz"
+        ],
+        [
+          "fr",
+          ": la banane !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "noun : un bol, avec un point au-dessus.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_nun",
+          "noune"
+        ],
+        [
+          "fr",
+          ": un bol, avec un point au-dessus."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Répète après moi : noun !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_nun",
+          "noune"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Comme dans nahla : l'abeille !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "nahla",
+          "nahla"
+        ],
+        [
+          "fr",
+          ": l'abeille !"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Lam est grande, mim est ronde, et noun a son point !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "est grande,"
+        ],
+        [
+          "enreg",
+          "lettre_mim",
+          "mime"
+        ],
+        [
+          "fr",
+          "est ronde, et"
+        ],
+        [
+          "enreg",
+          "lettre_nun",
+          "noune"
+        ],
+        [
+          "fr",
+          "a son point !"
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Quel mot veut dire l'abeille en arabe ?",
+      "dit": "Quel mot veut dire l'abeille en arabe ?"
+    }
+  ]
+}
