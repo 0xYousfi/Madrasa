@@ -1,0 +1,214 @@
+{
+  "video": "coran-moussa-pharaon",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ce soir, il y a de l'orage. Le tonnerre gronde, et tu as un peu peur.",
+      "dit": "Ce soir, il y a de l'orage. Le tonnerre gronde, et tu as un peu peur."
+    },
+    {
+      "id": "02",
+      "ecrit": "Pharaon était un roi très dur, en Égypte.",
+      "dit": "Pharaon était un roi très dur, en Égypte."
+    },
+    {
+      "id": "03",
+      "ecrit": "Il faisait souffrir les Banou Israïl.",
+      "dit": [
+        [
+          "fr",
+          "Il faisait souffrir les"
+        ],
+        [
+          "enreg",
+          "banu_israil",
+          "Banou Israïl"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Allah a envoyé Moussa pour les sauver.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "pour les sauver."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Une nuit, Moussa est parti avec eux.",
+      "dit": [
+        [
+          "fr",
+          "Une nuit,"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "est parti avec eux."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Mais Pharaon et son armée les ont poursuivis !",
+      "dit": "Mais Pharaon et son armée les ont poursuivis !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Devant eux, la mer.",
+      "dit": "Devant eux, la mer."
+    },
+    {
+      "id": "08",
+      "ecrit": "Derrière eux, l'armée.",
+      "dit": "Derrière eux, l'armée."
+    },
+    {
+      "id": "09",
+      "ecrit": "Les gens de Moussa ont eu peur : nous allons être rattrapés !",
+      "dit": [
+        [
+          "fr",
+          "Les gens de"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "ont eu peur : nous allons être rattrapés !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Moussa a répondu : non !",
+      "dit": [
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "a répondu : non !"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Mon Seigneur est avec moi, Il va me guider.",
+      "dit": "Mon Seigneur est avec moi, Il va me guider."
+    },
+    {
+      "id": "12",
+      "ecrit": "Allah lui a dit de frapper la mer avec son bâton.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a dit de frapper la mer avec son bâton."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "La mer s'est ouverte, avec un chemin sec au milieu !",
+      "dit": "La mer s'est ouverte, avec un chemin sec au milieu !"
+    },
+    {
+      "id": "14",
+      "ecrit": "Moussa et les siens ont traversé, et Allah les a sauvés.",
+      "dit": [
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "et les siens ont traversé, et"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "les a sauvés."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Avec Allah, je n'ai pas peur : Il est avec moi.",
+      "dit": [
+        [
+          "fr",
+          "Avec"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", je n'ai pas peur : Il est avec moi."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Qu'a dit Moussa quand ses gens ont eu peur ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a dit"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "quand ses gens ont eu peur ?"
+        ]
+      ]
+    }
+  ]
+}
