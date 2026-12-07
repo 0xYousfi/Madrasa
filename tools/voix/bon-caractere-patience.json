@@ -1,0 +1,174 @@
+{
+  "video": "bon-caractere-patience",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le gâteau cuit dans le four. Il sent si bon ! Maman dit : encore vingt minutes.",
+      "dit": "Le gâteau cuit dans le four. Il sent si bon ! Maman dit : encore vingt minutes."
+    },
+    {
+      "id": "02",
+      "ecrit": "Être patient, en arabe, c'est le sabr.",
+      "dit": [
+        [
+          "fr",
+          "Être patient, en arabe, c'est le"
+        ],
+        [
+          "enreg",
+          "sabr",
+          "sabr"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est attendre sans se fâcher.",
+      "dit": "C'est attendre sans se fâcher."
+    },
+    {
+      "id": "04",
+      "ecrit": "C'est continuer, même quand c'est difficile.",
+      "dit": "C'est continuer, même quand c'est difficile."
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Prophète ﷺ a dit : celui qui s'efforce d'être patient, Allah le rend patient.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : celui qui s'efforce d'être patient,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "le rend patient."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Et personne n'a reçu un cadeau meilleur que la patience !",
+      "dit": "Et personne n'a reçu un cadeau meilleur que la patience !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Dans le Coran, Allah dit qu'Il est avec les patients.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit qu'Il est avec les patients."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ayyoub a patienté dans la maladie.",
+      "dit": [
+        [
+          "enreg",
+          "ayyub",
+          "Ayyoub"
+        ],
+        [
+          "fr",
+          "a patienté dans la maladie."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ a patienté face aux moqueries.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a patienté face aux moqueries."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et toi, tu peux patienter dans la file, ou devant le four.",
+      "dit": "Et toi, tu peux patienter dans la file, ou devant le four."
+    },
+    {
+      "id": "11",
+      "ecrit": "Respire, attends, et souviens-toi : Allah est avec les patients.",
+      "dit": [
+        [
+          "fr",
+          "Respire, attends, et souviens-toi :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est avec les patients."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "La patience, c'est un cadeau d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "La patience, c'est un cadeau d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que se passe-t-il quand on s'efforce d'être patient ?",
+      "dit": "Que se passe-t-il quand on s'efforce d'être patient ?"
+    }
+  ]
+}
