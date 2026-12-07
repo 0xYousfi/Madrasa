@@ -1,0 +1,18 @@
+{
+ "01": "[[[\"fr\", \"Dans ton imagier arabe, tu vois du raisin, un nuage, un éléphant, la lune.\"]], []]",
+ "02": "[[[\"fr\", \"Voici quatre nouvelles lettres.\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_ayn\", \"aïne\"], [\"fr\", \": un son qui vient du fond de la gorge.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ayn\", \"aïne\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"inab\", \"inab\"], [\"fr\", \": le raisin !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_ghayn\", \"ghaïne\"], [\"fr\", \": la même, avec un point. Elle gratte un peu, comme le r de rat.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ghayn\", \"ghaïne\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"ghayma\", \"ghaïma\"], [\"fr\", \": le nuage !\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_fa\", \"fa\"], [\"fr\", \": une petite boucle et un point.\"]], []]",
+ "10": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_fa\", \"fa\"], [\"fr\", \"!\"]], []]",
+ "11": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"fil\", \"fil\"], [\"fr\", \": l'éléphant !\"]], []]",
+ "12": "[[[\"enreg\", \"lettre_qaf\", \"kaf\"], [\"fr\", \": une boucle plus ronde, et deux points.\"]], []]",
+ "13": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_qaf\", \"kaf\"], [\"fr\", \"!\"]], []]",
+ "14": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"qamar\", \"kamar\"], [\"fr\", \": la lune !\"]], []]",
+ "15": "[[[\"fr\", \"Un point pour\"], [\"enreg\", \"lettre_fa\", \"fa\"], [\"fr\", \", deux points pour\"], [\"enreg\", \"lettre_qaf\", \"kaf\"], [\"fr\", \"!\"]], []]",
+ "16": "[[[\"fr\", \"Quel mot veut dire l'éléphant en arabe ?\"]], []]"
+}

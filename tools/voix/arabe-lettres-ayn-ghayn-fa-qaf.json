@@ -1,0 +1,261 @@
+{
+  "video": "arabe-lettres-ayn-ghayn-fa-qaf",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans ton imagier arabe, tu vois du raisin, un nuage, un éléphant, la lune.",
+      "dit": "Dans ton imagier arabe, tu vois du raisin, un nuage, un éléphant, la lune."
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici quatre nouvelles lettres.",
+      "dit": "Voici quatre nouvelles lettres."
+    },
+    {
+      "id": "03",
+      "ecrit": "'ayn : un son qui vient du fond de la gorge.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ayn",
+          "aïne"
+        ],
+        [
+          "fr",
+          ": un son qui vient du fond de la gorge."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : 'ayn !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ayn",
+          "aïne"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans 'inab : le raisin !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "inab",
+          "inab"
+        ],
+        [
+          "fr",
+          ": le raisin !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ghayn : la même, avec un point. Elle gratte un peu, comme le r de rat.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ghayn",
+          "ghaïne"
+        ],
+        [
+          "fr",
+          ": la même, avec un point. Elle gratte un peu, comme le r de rat."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : ghayn !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ghayn",
+          "ghaïne"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans ghayma : le nuage !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "ghayma",
+          "ghaïma"
+        ],
+        [
+          "fr",
+          ": le nuage !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "fa : une petite boucle et un point.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_fa",
+          "fa"
+        ],
+        [
+          "fr",
+          ": une petite boucle et un point."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Répète après moi : fa !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_fa",
+          "fa"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Comme dans fil : l'éléphant !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "fil",
+          "fil"
+        ],
+        [
+          "fr",
+          ": l'éléphant !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "qaf : une boucle plus ronde, et deux points.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_qaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          ": une boucle plus ronde, et deux points."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Répète après moi : qaf !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_qaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Comme dans qamar : la lune !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "qamar",
+          "kamar"
+        ],
+        [
+          "fr",
+          ": la lune !"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Un point pour fa, deux points pour qaf !",
+      "dit": [
+        [
+          "fr",
+          "Un point pour"
+        ],
+        [
+          "enreg",
+          "lettre_fa",
+          "fa"
+        ],
+        [
+          "fr",
+          ", deux points pour"
+        ],
+        [
+          "enreg",
+          "lettre_qaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Quel mot veut dire l'éléphant en arabe ?",
+      "dit": "Quel mot veut dire l'éléphant en arabe ?"
+    }
+  ]
+}
