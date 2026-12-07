@@ -1,0 +1,231 @@
+{
+  "video": "coran-younous",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "La lumière s'éteint d'un coup pendant l'orage. Il fait tout noir dans la chambre.",
+      "dit": "La lumière s'éteint d'un coup pendant l'orage. Il fait tout noir dans la chambre."
+    },
+    {
+      "id": "02",
+      "ecrit": "Younous était un prophète.",
+      "dit": [
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "était un prophète."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il appelait les gens de sa ville à croire en Allah.",
+      "dit": [
+        [
+          "fr",
+          "Il appelait les gens de sa ville à croire en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Mais ils refusaient.",
+      "dit": "Mais ils refusaient."
+    },
+    {
+      "id": "05",
+      "ecrit": "Alors Younous est parti, fâché, sans attendre l'ordre d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "est parti, fâché, sans attendre l'ordre d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il est monté sur un bateau trop chargé.",
+      "dit": "Il est monté sur un bateau trop chargé."
+    },
+    {
+      "id": "07",
+      "ecrit": "On a tiré au sort, et Younous a dû aller dans la mer.",
+      "dit": [
+        [
+          "fr",
+          "On a tiré au sort, et"
+        ],
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "a dû aller dans la mer."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Un énorme poisson l'a avalé !",
+      "dit": "Un énorme poisson l'a avalé !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Dans le noir, Younous a invoqué Allah.",
+      "dit": [
+        [
+          "fr",
+          "Dans le noir,"
+        ],
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "a invoqué"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il a dit : la ilaha illa anta, soubhanaka, inni kountou mina dh-dhalimin.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit :"
+        ],
+        [
+          "enreg",
+          "dua_younous",
+          "la ilaha illa anta, soubhanaka, inni kountou mina dh-dhalimine"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Allah l'a entendu, et Il l'a sauvé.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'a entendu, et Il l'a sauvé."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Le poisson l'a déposé sur la plage.",
+      "dit": "Le poisson l'a déposé sur la plage."
+    },
+    {
+      "id": "13",
+      "ecrit": "Puis Younous est retourné vers les siens, et ils ont cru.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "est retourné vers les siens, et ils ont cru."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Même dans le noir, Allah entend mon invocation.",
+      "dit": [
+        [
+          "fr",
+          "Même dans le noir,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "entend mon invocation."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Qu'a fait Younous dans le ventre du poisson ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait"
+        ],
+        [
+          "enreg",
+          "yunus",
+          "Younous"
+        ],
+        [
+          "fr",
+          "dans le ventre du poisson ?"
+        ]
+      ]
+    }
+  ]
+}
