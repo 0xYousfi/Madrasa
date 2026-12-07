@@ -126,3 +126,9 @@ lecon:coran-an-nasr
 lecon:bon-caractere-colere
 lecon:sira-premiers-musulmans
 pause:arbre-fleurs-1
+lecon:arabe-lettres-ayn-ghayn-fa-qaf
+lecon:coran-youssouf-pardonne
+lecon:pratique-aid
+lecon:croire-paradis
+lecon:coran-al-fil
+pause:arbre-fleurs-2

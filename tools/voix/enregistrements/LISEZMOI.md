@@ -129,6 +129,19 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `al_arqam` | al-Arqam | Les premiers musulmans |
 | `zayd` | Zayd | Les premiers musulmans |
 | `ali` | Ali | Les premiers musulmans |
+| `lettre_ayn` | la lettre ʿayn (ع), le son du fond de la gorge | Lettres ع غ ف ق |
+| `lettre_ghayn` | la lettre ghayn (غ) | Lettres ع غ ف ق |
+| `lettre_fa` | la lettre fāʾ (ف) | Lettres ع غ ف ق |
+| `lettre_qaf` | la lettre qāf (ق) | Lettres ع غ ف ق |
+| `inab` | ʿinab (عِنَب), le raisin | Lettres ع غ ف ق |
+| `ghayma` | ghayma (غَيْمَة), le nuage | Lettres ع غ ف ق |
+| `fil` | fīl (فِيل), l'éléphant | Lettres ع غ ف ق |
+| `qamar` | qamar (قَمَر), la lune | Lettres ع غ ف ق |
+| `aid_al_fitr` | ʿĪd al-Fiṭr (عِيدُ الْفِطْر) | Les deux fêtes de l'Aïd |
+| `aid_al_adha` | ʿĪd al-Aḍḥā (عِيدُ الْأَضْحَى) | Les deux fêtes de l'Aïd |
+| `al_janna` | al-Janna (الْجَنَّة) | Le Paradis |
+| `salam_salam` | salāman salāmā (سَلَامًا سَلَامًا) | Le Paradis |
+| `al_fil` | al-Fīl (الْفِيل), le nom de la sourate | Al-Fil |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

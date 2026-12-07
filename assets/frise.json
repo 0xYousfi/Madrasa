@@ -11,7 +11,7 @@
         { "id": "ibrahim-pere", "titre": "Ibrahim et son père", "lecon": "coran-ibrahim-pere", "histoire": "papi-ibrahim" },
         { "id": "kaaba", "titre": "Ibrahim et Ismaïl bâtissent la Kaaba", "lecon": "coran-ibrahim-kaaba", "histoire": "papi-kaaba" },
         { "id": "youssouf-reve", "titre": "Le rêve de Youssouf", "lecon": "coran-reve-youssouf", "histoire": "papi-youssouf" },
-        { "id": "youssouf-pardon", "titre": "Youssouf pardonne à ses frères", "lecon": null, "histoire": null },
+        { "id": "youssouf-pardon", "titre": "Youssouf pardonne à ses frères", "lecon": "coran-youssouf-pardonne", "histoire": null },
         { "id": "ayyoub", "titre": "Ayyoub le patient", "lecon": null, "histoire": null },
         { "id": "moussa", "titre": "Moussa et Pharaon", "lecon": null, "histoire": null },
         { "id": "souleymane", "titre": "Souleymane et la fourmi", "lecon": null, "histoire": null },

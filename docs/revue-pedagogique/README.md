@@ -69,6 +69,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [An-Nasr](coran-an-nasr.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 110 |
 | [Calmer sa colère](bon-caractere-colere.md) | Bon caractère | nouvelle chaîne (niveau 4, en famille) | 20 / 20 | — |
 | [Les premiers musulmans](sira-premiers-musulmans.md) | Sira | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Ordre des premiers croyants (Ibn Hicham) |
+| [Les lettres ع غ ف ق](arabe-lettres-ayn-ghayn-fa-qaf.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Prononciation de ع et ق |
+| [Youssouf pardonne à ses frères](coran-youssouf-pardonne.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de 12:92 |
+| [Les deux fêtes de l'Aïd](pratique-aid.md) | Pratique | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
+| [Le Paradis, la récompense d'Allah](croire-paradis.md) | Ma Foi | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Sélection dans 47:15 |
+| [Al-Fil](coran-al-fil.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 105 |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

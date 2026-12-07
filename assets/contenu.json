@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 22682085,
+ "taille_totale": 22704628,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -896,8 +896,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3624,
-   "empreinte": "901accfe23aa0872"
+   "taille": 3645,
+   "empreinte": "f0efd136222136c6"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -923,6 +923,11 @@
    "chemin": "assets/lessons/arabe-lettre-tha.json",
    "taille": 2170,
    "empreinte": "52031e89e1459a23"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-ayn-ghayn-fa-qaf.json",
+   "taille": 2330,
+   "empreinte": "0a30fd0ade1b91aa"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-dal-dhal.json",
@@ -1020,6 +1025,11 @@
    "empreinte": "3f62eccef510bd30"
   },
   {
+   "chemin": "assets/lessons/coran-al-fil.json",
+   "taille": 3233,
+   "empreinte": "b34d8fe0d75e9368"
+  },
+  {
    "chemin": "assets/lessons/coran-al-ikhlas.json",
    "taille": 3000,
    "empreinte": "db34a0602154e959"
@@ -1065,6 +1075,11 @@
    "empreinte": "900eae4bcb53d785"
   },
   {
+   "chemin": "assets/lessons/coran-youssouf-pardonne.json",
+   "taille": 3386,
+   "empreinte": "2097b09d364a33e5"
+  },
+  {
    "chemin": "assets/lessons/creation-eau-vie.json",
    "taille": 2853,
    "empreinte": "f77429a7bb20dec3"
@@ -1105,6 +1120,11 @@
    "empreinte": "4a171b1cb49acaaa"
   },
   {
+   "chemin": "assets/lessons/croire-paradis.json",
+   "taille": 3944,
+   "empreinte": "e5e755d50ba4ff12"
+  },
+  {
    "chemin": "assets/lessons/croire-prophetes-messagers.json",
    "taille": 3375,
    "empreinte": "4abe77ee1560429c"
@@ -1116,8 +1136,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 1902,
-   "empreinte": "690428fd2b7df5f5"
+   "taille": 2048,
+   "empreinte": "850d8befedde2b9d"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1128,6 +1148,11 @@
    "chemin": "assets/lessons/pratique-adhan.json",
    "taille": 3213,
    "empreinte": "1acf0b0b635a34ff"
+  },
+  {
+   "chemin": "assets/lessons/pratique-aid.json",
+   "taille": 3397,
+   "empreinte": "cd23809324a41663"
   },
   {
    "chemin": "assets/lessons/pratique-bismillah.json",
@@ -1221,8 +1246,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 12133,
-   "empreinte": "4d529b97d44d02ab"
+   "taille": 12403,
+   "empreinte": "dd785b170593b09e"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1316,8 +1341,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 52771,
-   "empreinte": "51a146ce030c8c8d"
+   "taille": 58587,
+   "empreinte": "2793b5d3e58a4fec"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

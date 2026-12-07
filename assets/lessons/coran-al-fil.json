@@ -1,0 +1,60 @@
+{
+  "id": "coran-al-fil",
+  "video": "coran-al-fil",
+  "universe": "coran",
+  "order": 15,
+  "age_group": "6-7",
+  "title": "Al-Fil",
+  "value": {
+    "name": "Tawakkul",
+    "meaning": "se fier à Allah, qui protège"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, au parc, des grands ont pris tout le toboggan. Ils sont nombreux et costauds. Tu te sens tout petit.",
+    "illustration": "oiseaux_kaaba",
+    "illustration_alt": "Des vols d'oiseaux dans le ciel au-dessus de la Kaaba"
+  },
+  "story": "Avant la naissance du Prophète ﷺ, un chef puissant est venu du Yémen. Il voulait détruire la Kaaba. Il avait une grande armée, et même des éléphants ! Les gens de La Mecque ne pouvaient pas l'arrêter. Mais la Kaaba est la maison d'Allah. Allah a envoyé des oiseaux, par groupes, les uns après les autres. Ils lançaient de petites pierres d'argile durcie. Et le plan de l'armée a échoué ! Toute l'histoire est dans la sourate **al-Fil** : l'éléphant. Elle a cinq versets. **Allah protège Sa maison : Il est plus fort que tout.**",
+  "surah": 105,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fil (105), versets 1-5",
+      "note": "Les gens de l'éléphant ; leur ruse rendue vaine ; des oiseaux par volées ; des pierres d'argile durcie. Selon as-Sa'di : Abraha, venu du Yémen, voulait détruire la Kaaba, et Allah l'a protégée. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham (récit d'Ibn Ishaq)",
+      "note": "Abraha, gouverneur du Yémen, marche sur La Mecque avec des éléphants ; les Quraych ne peuvent pas le combattre et se retirent dans les montagnes ; c'est l'année de la naissance du Prophète ﷺ. Passages exacts à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2731, hadith d'al-Miswar ibn Makhrama et Marwan",
+      "note": "À al-Hudaybiya, sa chamelle al-Qaswa s'arrête ; il dit qu'elle a été retenue par Celui qui a retenu l'éléphant. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a envoyé Allah pour protéger la Kaaba ?",
+    "choices": [
+      {
+        "text": "Une grande armée",
+        "correct": false,
+        "feedback": "Les gens de La Mecque n'avaient pas d'armée assez forte. Allah a envoyé autre chose : quoi ?"
+      },
+      {
+        "text": "Des oiseaux, par groupes",
+        "correct": true,
+        "feedback": "Oui ! Des oiseaux, avec de petites pierres d'argile. Allah est plus fort que tout."
+      },
+      {
+        "text": "D'autres éléphants",
+        "correct": false,
+        "feedback": "Les éléphants étaient du côté de l'armée ! Qu'a envoyé Allah ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, récite al-Fil avec Papa ou Maman. Et quand tu te sens petit, dis-toi : Allah me protège.",
+  "parent_tip": "Bien plus tard, à al-Hudaybiya, la chamelle du Prophète ﷺ s'est arrêtée près de La Mecque. Il a dit qu'elle était retenue par Celui qui a retenu l'éléphant (al-Bukhari 2731). Restez sur la protection d'Allah, sans détailler le sort de l'armée."
+}

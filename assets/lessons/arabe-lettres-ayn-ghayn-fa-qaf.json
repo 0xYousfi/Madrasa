@@ -1,0 +1,49 @@
+{
+  "id": "arabe-lettres-ayn-ghayn-fa-qaf",
+  "video": "arabe-lettres-ayn-ghayn-fa-qaf",
+  "universe": "arabe",
+  "order": 10,
+  "age_group": "6-7",
+  "title": "Les lettres ع غ ف ق",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, dans ton imagier arabe, tu vois du raisin, un nuage, un éléphant, la lune.",
+    "illustration": "lettres_ayn_ghayn_fa_qaf",
+    "illustration_alt": "Les lettres arabes 'ayn, ghayn, fa et qaf écrites en grand"
+  },
+  "story": "Voici quatre nouvelles lettres. **ع** ('ayn) : un son qui vient du fond de la gorge. Comme dans **عِنَب** ('inab) : le raisin ! **غ** (ghayn) : la même, avec un point. Elle gratte un peu, comme le « r » de « rat ». Comme dans **غَيْمَة** (ghayma) : le nuage ! **ف** (fa) : une petite boucle et un point. Comme dans **فِيل** (fil) : l'éléphant ! **ق** (qaf) : une boucle plus ronde, et deux points. Comme dans **قَمَر** (qamar) : la lune ! **Un point pour fa, deux points pour qaf !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres 'ayn, ghayn, fa et qaf. Prononciation de ع et de ق à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « l'éléphant » en arabe ?",
+    "choices": [
+      {
+        "text": "قَمَر",
+        "correct": false,
+        "feedback": "قَمَر (qamar), c'est la lune : ق a deux points. Cherche la lettre avec un seul point !"
+      },
+      {
+        "text": "فِيل",
+        "correct": true,
+        "feedback": "Bravo ! فِيل (fil), l'éléphant, commence par ف, avec un seul point."
+      },
+      {
+        "text": "عِنَب",
+        "correct": false,
+        "feedback": "عِنَب ('inab), c'est le raisin : ع n'a pas de point. Cherche un seul point !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, trace ف et ق côte à côte, et compte leurs points à voix haute.",
+  "parent_tip": "Le son ع n'existe pas en français : il vient du fond de la gorge. Faites-le ensemble devant un miroir, sans vous moquer des essais. Le mot فِيل reviendra bientôt : c'est le nom de la sourate al-Fil."
+}

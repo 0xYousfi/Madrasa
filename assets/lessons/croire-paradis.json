@@ -1,0 +1,79 @@
+{
+  "id": "croire-paradis",
+  "video": "croire-paradis",
+  "universe": "croire",
+  "order": 8,
+  "age_group": "6-7",
+  "title": "Le Paradis, la récompense d'Allah",
+  "value": {
+    "name": "Raja'",
+    "meaning": "espérer la récompense d'Allah pour chaque bonne action"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Mamie t'a promis une surprise pour ta prochaine visite. Tu essaies de deviner : un livre ? un vélo ?",
+    "illustration": "jardin_paradis",
+    "illustration_alt": "Un jardin lumineux avec des rivières, sans aucun personnage"
+  },
+  "story": "Allah aussi a promis une récompense. À ceux qui croient et font le bien, Il a promis le **Paradis**. En arabe, on dit **al-Janna** : le jardin. Le Coran parle de ses rivières d'eau, de lait et de miel. Là-bas, personne n'est fatigué. On n'entend que des paroles de paix : salam, salam ! Le Paradis a même une porte pour ceux qui jeûnent. Le Prophète ﷺ a dit qu'Allah y a préparé des merveilles. Aucun œil ne les a vues. Aucune oreille n'en a entendu parler. Personne ne peut les imaginer ! **Allah récompense chaque bonne action, même la plus petite.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Kahf (18), verset 107",
+      "note": "Ceux qui croient et font de bonnes œuvres auront pour demeure les jardins du Firdaws. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Muhammad (47), verset 15",
+      "note": "Les rivières du Paradis : d'eau qui ne se gâte pas, de lait au goût inchangé, de miel purifié. La leçon ne retient que l'eau, le lait et le miel. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hijr (15), verset 48",
+      "note": "Aucune fatigue ne les y touchera. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Waqi'a (56), versets 25-26",
+      "note": "Ils n'y entendront ni futilité ni péché, seulement la parole : « Salam, salam ». Sens selon as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 1896, hadith de Sahl ibn Sa'd",
+      "note": "Il y a au Paradis une porte appelée ar-Rayyan ; par elle entrent ceux qui jeûnent. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3244, hadith d'Abu Hurayra",
+      "note": "Hadith qudsi : Allah a préparé pour Ses serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu, et ce qui n'est venu à l'esprit de personne. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate az-Zalzala (99), verset 7",
+      "note": "Celui qui fait un bien du poids d'un atome le verra. Base de la phrase à retenir. Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Qui a déjà vu les merveilles du Paradis ?",
+    "choices": [
+      {
+        "text": "Personne : aucun œil ne les a vues",
+        "correct": true,
+        "feedback": "Oui ! Ce qu'Allah a préparé est plus beau que tout ce qu'on peut imaginer."
+      },
+      {
+        "text": "Les gens très riches",
+        "correct": false,
+        "feedback": "Même les plus riches ne les ont jamais vues ! Qu'a dit le Prophète ﷺ ?"
+      },
+      {
+        "text": "Ceux qui ont un télescope",
+        "correct": false,
+        "feedback": "Aucun télescope ne peut les voir ! Qu'a dit le Prophète ﷺ ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, fais trois petites bonnes actions. Ce soir, raconte-les à Papa ou Maman.",
+  "parent_tip": "Parlez du Paradis comme d'une joie à espérer, jamais comme d'un marchandage (« si tu ne ranges pas… »). Le verset 7 de la sourate az-Zalzala rassure l'enfant : aucun bien n'est trop petit pour Allah. Le soir, demandez : « Quelle petite graine as-tu plantée aujourd'hui ? »"
+}
