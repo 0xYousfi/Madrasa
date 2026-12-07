@@ -1,0 +1,119 @@
+{
+  "video": "arabe-mots-coran",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papi récite la sourate an-Nas. Tu suis du doigt dans son Coran.",
+      "dit": "Papi récite la sourate an-Nas. Tu suis du doigt dans son Coran."
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais les lettres, les voyelles, le soukoun et la chadda.",
+      "dit": "Tu connais les lettres, les voyelles, le soukoun et la chadda."
+    },
+    {
+      "id": "03",
+      "ecrit": "Alors tu peux lire des mots du Coran !",
+      "dit": "Alors tu peux lire des mots du Coran !"
+    },
+    {
+      "id": "04",
+      "ecrit": "qoul : dis !",
+      "dit": [
+        [
+          "enreg",
+          "qul",
+          "koul"
+        ],
+        [
+          "fr",
+          ": dis !"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "rab-bi : Seigneur.",
+      "dit": [
+        [
+          "enreg",
+          "rabbi",
+          "rabbi"
+        ],
+        [
+          "fr",
+          ": Seigneur."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Tu vois la chadda ?",
+      "dit": "Tu vois la chadda ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "Le ba est doublé.",
+      "dit": "Le ba est doublé."
+    },
+    {
+      "id": "08",
+      "ecrit": "ma-li-ki : Roi.",
+      "dit": [
+        [
+          "enreg",
+          "maliki",
+          "maliki"
+        ],
+        [
+          "fr",
+          ": Roi."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ces trois mots sont dans la sourate an-Nas !",
+      "dit": [
+        [
+          "fr",
+          "Ces trois mots sont dans la sourate"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Lettre par lettre, je lis le Coran !",
+      "dit": "Lettre par lettre, je lis le Coran !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Dans rabbi, quelle lettre est doublée ?",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "rabbi",
+          "rabbi"
+        ],
+        [
+          "fr",
+          ", quelle lettre est doublée ?"
+        ]
+      ]
+    }
+  ]
+}
