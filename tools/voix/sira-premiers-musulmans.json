@@ -1,0 +1,198 @@
+{
+  "video": "sira-premiers-musulmans",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la cantine, ton plateau n'est pas comme celui des autres. Un copain te demande pourquoi. Tu n'oses pas trop répondre.",
+      "dit": "À la cantine, ton plateau n'est pas comme celui des autres. Un copain te demande pourquoi. Tu n'oses pas trop répondre."
+    },
+    {
+      "id": "02",
+      "ecrit": "Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches.",
+      "dit": [
+        [
+          "fr",
+          "Après"
+        ],
+        [
+          "enreg",
+          "hira",
+          "Hira"
+        ],
+        [
+          "fr",
+          ", le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a d'abord parlé de l'islam en secret, à ses proches."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "La première à croire a été sa femme, Khadija.",
+      "dit": [
+        [
+          "fr",
+          "La première à croire a été sa femme,"
+        ],
+        [
+          "enreg",
+          "khadija",
+          "Khadija"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Puis son cousin Ali, qui vivait chez lui.",
+      "dit": [
+        [
+          "fr",
+          "Puis son cousin"
+        ],
+        [
+          "enreg",
+          "ali",
+          "Ali"
+        ],
+        [
+          "fr",
+          ", qui vivait chez lui."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ali n'était qu'un enfant : il avait à peu près dix ans !",
+      "dit": [
+        [
+          "enreg",
+          "ali",
+          "Ali"
+        ],
+        [
+          "fr",
+          "n'était qu'un enfant : il avait à peu près dix ans !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Puis Zayd, qui vivait aussi dans sa maison.",
+      "dit": [
+        [
+          "fr",
+          "Puis"
+        ],
+        [
+          "enreg",
+          "zayd",
+          "Zayd"
+        ],
+        [
+          "fr",
+          ", qui vivait aussi dans sa maison."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et son ami fidèle, Abou Bakr.",
+      "dit": [
+        [
+          "fr",
+          "Et son ami fidèle,"
+        ],
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans.",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils se retrouvaient en cachette, dans la maison d'al-Arqam, pour apprendre le Coran.",
+      "dit": [
+        [
+          "fr",
+          "Ils se retrouvaient en cachette, dans la maison d'"
+        ],
+        [
+          "enreg",
+          "al_arqam",
+          "al-Arkam"
+        ],
+        [
+          "fr",
+          ", pour apprendre le Coran."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Ils n'étaient pas nombreux.",
+      "dit": "Ils n'étaient pas nombreux."
+    },
+    {
+      "id": "11",
+      "ecrit": "Mais ils ont gardé leur foi.",
+      "dit": "Mais ils ont gardé leur foi."
+    },
+    {
+      "id": "12",
+      "ecrit": "Même peu nombreux, on garde sa foi.",
+      "dit": "Même peu nombreux, on garde sa foi."
+    },
+    {
+      "id": "13",
+      "ecrit": "Qui a été la première à croire au Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Qui a été la première à croire au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
