@@ -1,0 +1,147 @@
+{
+  "video": "croire-paradis",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Mamie t'a promis une surprise pour ta prochaine visite. Tu essaies de deviner : un livre ? un vélo ?",
+      "dit": "Mamie t'a promis une surprise pour ta prochaine visite. Tu essaies de deviner : un livre ? un vélo ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Allah aussi a promis une récompense.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aussi a promis une récompense."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "À ceux qui croient et font le bien, Il a promis le Paradis.",
+      "dit": "À ceux qui croient et font le bien, Il a promis le Paradis."
+    },
+    {
+      "id": "04",
+      "ecrit": "En arabe, on dit al-Janna : le jardin.",
+      "dit": [
+        [
+          "fr",
+          "En arabe, on dit"
+        ],
+        [
+          "enreg",
+          "al_janna",
+          "al-Janna"
+        ],
+        [
+          "fr",
+          ": le jardin."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Coran parle de ses rivières d'eau, de lait et de miel.",
+      "dit": "Le Coran parle de ses rivières d'eau, de lait et de miel."
+    },
+    {
+      "id": "06",
+      "ecrit": "Là-bas, personne n'est fatigué.",
+      "dit": "Là-bas, personne n'est fatigué."
+    },
+    {
+      "id": "07",
+      "ecrit": "On n'entend que des paroles de paix : salam, salam !",
+      "dit": [
+        [
+          "fr",
+          "On n'entend que des paroles de paix :"
+        ],
+        [
+          "enreg",
+          "salam_salam",
+          "salam, salam"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Paradis a même une porte pour ceux qui jeûnent.",
+      "dit": "Le Paradis a même une porte pour ceux qui jeûnent."
+    },
+    {
+      "id": "09",
+      "ecrit": "Le Prophète ﷺ a dit qu'Allah y a préparé des merveilles.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "y a préparé des merveilles."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Aucun œil ne les a vues.",
+      "dit": "Aucun œil ne les a vues."
+    },
+    {
+      "id": "11",
+      "ecrit": "Aucune oreille n'en a entendu parler.",
+      "dit": "Aucune oreille n'en a entendu parler."
+    },
+    {
+      "id": "12",
+      "ecrit": "Personne ne peut les imaginer !",
+      "dit": "Personne ne peut les imaginer !"
+    },
+    {
+      "id": "13",
+      "ecrit": "Allah récompense chaque bonne action, même la plus petite.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "récompense chaque bonne action, même la plus petite."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Qui a déjà vu les merveilles du Paradis ?",
+      "dit": "Qui a déjà vu les merveilles du Paradis ?"
+    }
+  ]
+}
