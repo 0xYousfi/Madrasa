@@ -1,0 +1,133 @@
+{
+  "video": "coran-al-maun",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ton voisin de table a oublié sa gomme. Toi, tu en as deux.",
+      "dit": "Ton voisin de table a oublié sa gomme. Toi, tu en as deux."
+    },
+    {
+      "id": "02",
+      "ecrit": "Al-Ma'un est une sourate de sept versets.",
+      "dit": [
+        [
+          "enreg",
+          "al_maun",
+          "Al-Maoune"
+        ],
+        [
+          "fr",
+          "est une sourate de sept versets."
+        ],
+        [
+          "coran",
+          "107001"
+        ],
+        [
+          "coran",
+          "107002"
+        ],
+        [
+          "coran",
+          "107003"
+        ],
+        [
+          "coran",
+          "107004"
+        ],
+        [
+          "coran",
+          "107005"
+        ],
+        [
+          "coran",
+          "107006"
+        ],
+        [
+          "coran",
+          "107007"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Elle parle de gens qui oublient les autres.",
+      "dit": "Elle parle de gens qui oublient les autres."
+    },
+    {
+      "id": "04",
+      "ecrit": "Ils repoussent l'orphelin.",
+      "dit": "Ils repoussent l'orphelin."
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils n'encouragent pas à nourrir le pauvre.",
+      "dit": "Ils n'encouragent pas à nourrir le pauvre."
+    },
+    {
+      "id": "06",
+      "ecrit": "Ils prient pour être vus, pas pour Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ils prient pour être vus, pas pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et ils refusent même de prêter les petites choses !",
+      "dit": "Et ils refusent même de prêter les petites choses !"
+    },
+    {
+      "id": "08",
+      "ecrit": "Al-Ma'un, ce sont justement ces petites aides : un seau, une marmite, un peu de sel.",
+      "dit": [
+        [
+          "enreg",
+          "al_maun",
+          "Al-Maoune"
+        ],
+        [
+          "fr",
+          ", ce sont justement ces petites aides : un seau, une marmite, un peu de sel."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Allah aime les cœurs généreux, même pour les petites choses.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "aime les cœurs généreux, même pour les petites choses."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Je prête et j'aide, même pour une toute petite chose.",
+      "dit": "Je prête et j'aide, même pour une toute petite chose."
+    },
+    {
+      "id": "11",
+      "ecrit": "Que veut dire al-Ma'un ?",
+      "dit": "Que veut dire al-Ma'un ?"
+    }
+  ]
+}
