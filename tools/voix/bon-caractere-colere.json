@@ -1,0 +1,132 @@
+{
+  "video": "bon-caractere-colere",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ton cousin a cassé ta tour de briques. Tes joues deviennent toutes rouges. Tu as envie de crier et de tout casser !",
+      "dit": "Ton cousin a cassé ta tour de briques. Tes joues deviennent toutes rouges. Tu as envie de crier et de tout casser !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, un homme est venu voir le Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, un homme est venu voir le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il lui a dit : donne-moi un conseil.",
+      "dit": "Il lui a dit : donne-moi un conseil."
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Prophète ﷺ a répondu : ne te mets pas en colère.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a répondu : ne te mets pas en colère."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "L'homme a redemandé, plusieurs fois.",
+      "dit": "L'homme a redemandé, plusieurs fois."
+    },
+    {
+      "id": "06",
+      "ecrit": "Et chaque fois, la même réponse : ne te mets pas en colère.",
+      "dit": "Et chaque fois, la même réponse : ne te mets pas en colère."
+    },
+    {
+      "id": "07",
+      "ecrit": "Le Prophète ﷺ a aussi expliqué qui est le vrai fort.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a aussi expliqué qui est le vrai fort."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ce n'est pas celui qui gagne à la bagarre.",
+      "dit": "Ce n'est pas celui qui gagne à la bagarre."
+    },
+    {
+      "id": "09",
+      "ecrit": "C'est celui qui se maîtrise quand il est en colère.",
+      "dit": "C'est celui qui se maîtrise quand il est en colère."
+    },
+    {
+      "id": "10",
+      "ecrit": "Et quand la colère monte, que faire ?",
+      "dit": "Et quand la colère monte, que faire ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "On dit : a'oudhou billahi mina ch-chaytani r-rajim.",
+      "dit": [
+        [
+          "fr",
+          "On dit :"
+        ],
+        [
+          "enreg",
+          "audhu_billah_complet",
+          "aoudhou billahi mina ch-chaytani r-rajim"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et si on est debout, on s'assoit.",
+      "dit": "Et si on est debout, on s'assoit."
+    },
+    {
+      "id": "13",
+      "ecrit": "Le vrai fort, c'est celui qui garde son calme.",
+      "dit": "Le vrai fort, c'est celui qui garde son calme."
+    },
+    {
+      "id": "14",
+      "ecrit": "Ton cousin a cassé ta tour, et la colère monte. Que fais-tu ?",
+      "dit": "Ton cousin a cassé ta tour, et la colère monte. Que fais-tu ?"
+    }
+  ]
+}
