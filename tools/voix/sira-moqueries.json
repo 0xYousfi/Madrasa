@@ -1,0 +1,244 @@
+{
+  "video": "sira-moqueries",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la cantine, des copains rigolent parce que tu dis Bismillah avant de manger.",
+      "dit": [
+        [
+          "fr",
+          "À la cantine, des copains rigolent parce que tu dis"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "Bismillah"
+        ],
+        [
+          "fr",
+          "avant de manger."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "À La Mecque, le Prophète ﷺ appelait les gens à adorer Allah seul.",
+      "dit": [
+        [
+          "fr",
+          "À La Mecque, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "appelait les gens à adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Beaucoup de Qouraych se moquaient de lui.",
+      "dit": [
+        [
+          "fr",
+          "Beaucoup de"
+        ],
+        [
+          "enreg",
+          "quraych",
+          "Kouraïch"
+        ],
+        [
+          "fr",
+          "se moquaient de lui."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Ils disaient : c'est un poète, c'est un magicien !",
+      "dit": "Ils disaient : c'est un poète, c'est un magicien !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Ils refusaient même de dire son beau nom, Muhammad.",
+      "dit": [
+        [
+          "fr",
+          "Ils refusaient même de dire son beau nom,"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Muhammad veut dire : celui qu'on loue.",
+      "dit": [
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "fr",
+          "veut dire : celui qu'on loue."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Alors ils l'appelaient Moudhammam : celui qu'on critique.",
+      "dit": [
+        [
+          "fr",
+          "Alors ils l'appelaient"
+        ],
+        [
+          "enreg",
+          "mudhammam",
+          "Moudhammam"
+        ],
+        [
+          "fr",
+          ": celui qu'on critique."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Prophète ﷺ a dit à ses compagnons : voyez comme Allah me protège !",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit à ses compagnons : voyez comme"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "me protège !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils insultent Moudhammam, et moi, je suis Muhammad !",
+      "dit": [
+        [
+          "fr",
+          "Ils insultent"
+        ],
+        [
+          "enreg",
+          "mudhammam",
+          "Moudhammam"
+        ],
+        [
+          "fr",
+          ", et moi, je suis"
+        ],
+        [
+          "enreg",
+          "muhammad",
+          "Mouhammad"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Allah lui a dit de patienter, de Le glorifier et de prier.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a dit de patienter, de Le glorifier et de prier."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Il n'a pas répondu aux moqueries par des moqueries.",
+      "dit": "Il n'a pas répondu aux moqueries par des moqueries."
+    },
+    {
+      "id": "12",
+      "ecrit": "Quand on se moque de moi, je patiente et je pense à Allah.",
+      "dit": [
+        [
+          "fr",
+          "Quand on se moque de moi, je patiente et je pense à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que faisait le Prophète ﷺ quand on se moquait de lui ?",
+      "dit": [
+        [
+          "fr",
+          "Que faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "quand on se moquait de lui ?"
+        ]
+      ]
+    }
+  ]
+}
