@@ -1,0 +1,164 @@
+{
+  "video": "pratique-vendredi",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ce vendredi, Papa met du parfum et sa plus belle tenue. Il t'emmène à la mosquée.",
+      "dit": "Ce vendredi, Papa met du parfum et sa plus belle tenue. Il t'emmène à la mosquée."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le vendredi est un jour spécial pour les musulmans.",
+      "dit": "Le vendredi est un jour spécial pour les musulmans."
+    },
+    {
+      "id": "03",
+      "ecrit": "Le Prophète ﷺ a dit que c'est le meilleur jour de la semaine.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que c'est le meilleur jour de la semaine."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Ce jour-là, à midi, il y a une prière spéciale : la Joumou'a.",
+      "dit": [
+        [
+          "fr",
+          "Ce jour-là, à midi, il y a une prière spéciale : la"
+        ],
+        [
+          "enreg",
+          "jumua",
+          "Joumoua"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Avant, on se lave, on se brosse les dents et on met du parfum.",
+      "dit": "Avant, on se lave, on se brosse les dents et on met du parfum."
+    },
+    {
+      "id": "06",
+      "ecrit": "Dans le Coran, Allah dit : quand on appelle à la prière du vendredi, accourez !",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit : quand on appelle à la prière du vendredi, accourez !"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "L'imam fait d'abord un discours : la khoutba.",
+      "dit": [
+        [
+          "fr",
+          "L'imam fait d'abord un discours : la"
+        ],
+        [
+          "enreg",
+          "khutba",
+          "khoutba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Pendant la khoutba, on écoute en silence.",
+      "dit": [
+        [
+          "fr",
+          "Pendant la"
+        ],
+        [
+          "enreg",
+          "khutba",
+          "khoutba"
+        ],
+        [
+          "fr",
+          ", on écoute en silence."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Même dire « chut » à son voisin, c'est déjà trop !",
+      "dit": "Même dire chut à son voisin, c'est déjà trop !"
+    },
+    {
+      "id": "10",
+      "ecrit": "Le vendredi, il y a aussi un moment où Allah exauce les invocations.",
+      "dit": [
+        [
+          "fr",
+          "Le vendredi, il y a aussi un moment où"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "exauce les invocations."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Le vendredi, je me prépare et j'écoute en silence.",
+      "dit": "Le vendredi, je me prépare et j'écoute en silence."
+    },
+    {
+      "id": "12",
+      "ecrit": "Que fait-on pendant la khoutba ?",
+      "dit": [
+        [
+          "fr",
+          "Que fait-on pendant la"
+        ],
+        [
+          "enreg",
+          "khutba",
+          "khoutba"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
