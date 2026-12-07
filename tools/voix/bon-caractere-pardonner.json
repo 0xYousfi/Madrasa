@@ -1,0 +1,235 @@
+{
+  "video": "bon-caractere-pardonner",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore.",
+      "dit": "Dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore."
+    },
+    {
+      "id": "02",
+      "ecrit": "Abou Bakr aidait un parent pauvre, qui s'appelait Mistah.",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "aidait un parent pauvre, qui s'appelait"
+        ],
+        [
+          "enreg",
+          "mistah",
+          "Mistah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il lui donnait de quoi vivre.",
+      "dit": "Il lui donnait de quoi vivre."
+    },
+    {
+      "id": "04",
+      "ecrit": "Un jour, Mistah a dit des choses très blessantes sur la famille d'Abou Bakr.",
+      "dit": [
+        [
+          "fr",
+          "Un jour,"
+        ],
+        [
+          "enreg",
+          "mistah",
+          "Mistah"
+        ],
+        [
+          "fr",
+          "a dit des choses très blessantes sur la famille d'"
+        ],
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Abou Bakr a juré de ne plus l'aider.",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "a juré de ne plus l'aider."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Alors Allah a révélé un verset.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a révélé un verset."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il dit : qu'ils pardonnent, et qu'ils passent l'éponge.",
+      "dit": "Il dit : qu'ils pardonnent, et qu'ils passent l'éponge."
+    },
+    {
+      "id": "08",
+      "ecrit": "N'aimez-vous pas qu'Allah vous pardonne ?",
+      "dit": [
+        [
+          "fr",
+          "N'aimez-vous pas qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "vous pardonne ?"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Abou Bakr a dit : si, j'aime qu'Allah me pardonne !",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "a dit : si, j'aime qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "me pardonne !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et il a recommencé à aider Mistah.",
+      "dit": [
+        [
+          "fr",
+          "Et il a recommencé à aider"
+        ],
+        [
+          "enreg",
+          "mistah",
+          "Mistah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Le Prophète ﷺ a dit : celui qui pardonne, Allah augmente son honneur.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : celui qui pardonne,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "augmente son honneur."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Je pardonne, comme j'aime qu'Allah me pardonne.",
+      "dit": [
+        [
+          "fr",
+          "Je pardonne, comme j'aime qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "me pardonne."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Qu'a fait Abou Bakr après le verset ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait"
+        ],
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "après le verset ?"
+        ]
+      ]
+    }
+  ]
+}
