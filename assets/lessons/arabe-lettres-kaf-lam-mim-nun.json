@@ -1,0 +1,49 @@
+{
+  "id": "arabe-lettres-kaf-lam-mim-nun",
+  "video": "arabe-lettres-kaf-lam-mim-nun",
+  "universe": "arabe",
+  "order": 11,
+  "age_group": "6-7",
+  "title": "Les lettres ك ل م ن",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "apprendre la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, sur la table du goûter, il y a un livre, un citron, une banane. Et une abeille passe !",
+    "illustration": "lettres_kaf_lam_mim_nun",
+    "illustration_alt": "Les lettres arabes kaf, lam, mim et noun écrites en grand"
+  },
+  "story": "Voici quatre nouvelles lettres. **ك** (kaf) : un grand trait, avec une petite vague dedans. Comme dans **كِتَاب** (kitab) : le livre ! **ل** (lam) : grande, avec un crochet en bas. Comme dans **لَيْمُون** (laymoun) : le citron ! **م** (mim) : une petite tête ronde, et une queue. Comme dans **مَوْز** (mawz) : la banane ! **ن** (noun) : un bol, avec un point au-dessus. Comme dans **نَحْلَة** (nahla) : l'abeille ! **Lam est grande, mim est ronde, et noun a son point !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Alphabet arabe",
+      "note": "Leçon de langue : le nom, la forme et le son des lettres kaf, lam, mim et noun. Prononciation du ح de نَحْلَة à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Quel mot veut dire « l'abeille » en arabe ?",
+    "choices": [
+      {
+        "text": "مَوْز",
+        "correct": false,
+        "feedback": "مَوْز (mawz), c'est la banane : elle commence par م, la ronde. Cherche le bol avec un point !"
+      },
+      {
+        "text": "نَحْلَة",
+        "correct": true,
+        "feedback": "Bravo ! نَحْلَة (nahla), l'abeille, commence par ن, le bol et son point."
+      },
+      {
+        "text": "كِتَاب",
+        "correct": false,
+        "feedback": "كِتَاب (kitab), c'est le livre : il commence par ك. Cherche le bol avec un point !"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, cherche dans la maison un livre, un citron ou une banane, et dis leur nom en arabe.",
+  "parent_tip": "La lettre ل est la plus grande de l'alphabet après l'alif : comparez-les. Dans « Allah », on retrouve deux lam. Montrez le mot اللَّه et laissez votre enfant compter les lam."
+}

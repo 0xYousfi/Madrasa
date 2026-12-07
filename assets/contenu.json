@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-07",
  "schema": 1,
- "taille_totale": 22704628,
+ "taille_totale": 22725420,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -896,8 +896,8 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3645,
-   "empreinte": "f0efd136222136c6"
+   "taille": 3667,
+   "empreinte": "4e6d34e2a14473cd"
   },
   {
    "chemin": "assets/histoires_soir.json",
@@ -938,6 +938,11 @@
    "chemin": "assets/lessons/arabe-lettres-jim-ha-kha.json",
    "taille": 2254,
    "empreinte": "083a215110f89fc9"
+  },
+  {
+   "chemin": "assets/lessons/arabe-lettres-kaf-lam-mim-nun.json",
+   "taille": 2351,
+   "empreinte": "210963a444893f87"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-ra-zay-sin-shin.json",
@@ -988,6 +993,11 @@
    "chemin": "assets/lessons/bon-caractere-ne-pas-se-moquer.json",
    "taille": 3259,
    "empreinte": "b17af87a5ca05150"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-pardonner.json",
+   "taille": 3253,
+   "empreinte": "9d364ac4299f398e"
   },
   {
    "chemin": "assets/lessons/bon-caractere-partager.json",
@@ -1053,6 +1063,11 @@
    "chemin": "assets/lessons/coran-an-nasr.json",
    "taille": 2844,
    "empreinte": "83eb5c141ebed311"
+  },
+  {
+   "chemin": "assets/lessons/coran-ayyoub.json",
+   "taille": 3314,
+   "empreinte": "2657dabbe65c86cd"
   },
   {
    "chemin": "assets/lessons/coran-ibrahim-kaaba.json",
@@ -1136,8 +1151,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 2048,
-   "empreinte": "850d8befedde2b9d"
+   "taille": 2196,
+   "empreinte": "7527ab17be0430f4"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1200,6 +1215,11 @@
    "empreinte": "8e9e155fec5d8d5e"
   },
   {
+   "chemin": "assets/lessons/pratique-sadaqa.json",
+   "taille": 3188,
+   "empreinte": "aaf9a54fdb1daf79"
+  },
+  {
    "chemin": "assets/lessons/sira-01-orphelin.json",
    "taille": 3749,
    "empreinte": "08d5c642a70792ed"
@@ -1235,6 +1255,11 @@
    "empreinte": "4edc60434a78d347"
   },
   {
+   "chemin": "assets/lessons/sira-moqueries.json",
+   "taille": 3972,
+   "empreinte": "13aec11863c969d2"
+  },
+  {
    "chemin": "assets/lessons/sira-naissance.json",
    "taille": 3142,
    "empreinte": "ce411e83b456afb0"
@@ -1246,8 +1271,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 12403,
-   "empreinte": "dd785b170593b09e"
+   "taille": 12658,
+   "empreinte": "84fbd54f4c5b2005"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1341,8 +1366,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 58587,
-   "empreinte": "2793b5d3e58a4fec"
+   "taille": 62876,
+   "empreinte": "818464dfd564cce3"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

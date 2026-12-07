@@ -142,6 +142,18 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `al_janna` | al-Janna (الْجَنَّة) | Le Paradis |
 | `salam_salam` | salāman salāmā (سَلَامًا سَلَامًا) | Le Paradis |
 | `al_fil` | al-Fīl (الْفِيل), le nom de la sourate | Al-Fil |
+| `lettre_kaf` | la lettre kāf (ك) | Lettres ك ل م ن |
+| `lettre_lam` | la lettre lām (ل) | Lettres ك ل م ن |
+| `lettre_mim` | la lettre mīm (م) | Lettres ك ل م ن |
+| `lettre_nun` | la lettre nūn (ن) | Lettres ك ل م ن |
+| `kitab` | kitāb (كِتَاب), le livre | Lettres ك ل م ن |
+| `laymun` | laymūn (لَيْمُون), le citron | Lettres ك ل م ن |
+| `mawz` | mawz (مَوْز), la banane | Lettres ك ل م ن |
+| `nahla` | naḥla (نَحْلَة), l'abeille | Lettres ك ل م ن |
+| `sadaqa` | ṣadaqa (صَدَقَة) | La sadaqa |
+| `mistah` | Misṭaḥ | Pardonner |
+| `mudhammam` | Mudhammam (مُذَمَّم) | La patience face aux moqueries |
+| `ayyub` | Ayyūb (أَيُّوب) | Ayyoub le patient |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

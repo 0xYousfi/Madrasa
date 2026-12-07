@@ -1,0 +1,59 @@
+{
+  "id": "coran-ayyoub",
+  "video": "coran-ayyoub",
+  "universe": "coran",
+  "order": 16,
+  "age_group": "6-7",
+  "title": "Ayyoub le patient",
+  "value": {
+    "name": "Sabr",
+    "meaning": "patienter dans l'épreuve en parlant à Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu as la varicelle. Tu dois rester à la maison toute la semaine. Et ça gratte !",
+    "illustration": "source_fraiche",
+    "illustration_alt": "Une source d'eau fraîche qui jaillit du sol, au soleil"
+  },
+  "story": "Ayyoub était un prophète. Allah lui avait donné une famille et beaucoup de biens. Puis Ayyoub est tombé très malade, pendant longtemps. Il a perdu beaucoup de choses. Mais il est resté patient. Il a invoqué Allah : le mal m'a touché, et Tu es le plus miséricordieux. Allah a répondu à son appel. Il lui a dit de frapper le sol avec son pied. Une source d'eau fraîche a jailli ! Ayyoub s'y est lavé, il en a bu, et il a guéri. Allah lui a rendu sa famille, et encore plus. Allah dit de lui : Nous l'avons trouvé patient. Quel bon serviteur ! **Quand c'est difficile, je patiente et je parle à Allah.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Anbiya (21), versets 83-84",
+      "note": "L'invocation d'Ayyoub : « Le mal m'a touché, et Tu es le plus miséricordieux des miséricordieux » ; Allah l'exauce, enlève son mal, lui rend sa famille et autant avec elle. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Sad (38), versets 41-44",
+      "note": "« Frappe la terre de ton pied : voici une eau fraîche pour te laver et pour boire » ; sa famille lui est rendue ; « Nous l'avons trouvé patient. Quel excellent serviteur ! » Sens selon as-Sa'di (la famille et les biens d'avant l'épreuve)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 5641, hadith d'Abu Sa'id al-Khudri et d'Abu Hurayra",
+      "note": "Aucune fatigue, maladie, tristesse ni peine ne touche le musulman, pas même une épine, sans qu'Allah efface par elle de ses fautes. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait Ayyoub quand il était malade ?",
+    "choices": [
+      {
+        "text": "Il s'est fâché contre tout le monde",
+        "correct": false,
+        "feedback": "Ayyoub est resté doux. Vers qui s'est-il tourné ?"
+      },
+      {
+        "text": "Il a patienté et il a invoqué Allah",
+        "correct": true,
+        "feedback": "Oui ! Il a patienté, il a parlé à Allah, et Allah lui a répondu."
+      },
+      {
+        "text": "Il a arrêté de prier",
+        "correct": false,
+        "feedback": "Au contraire ! Ayyoub n'a jamais oublié Allah. Qu'a-t-il fait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, si quelque chose est difficile, ne te plains pas tout de suite : parle d'abord à Allah.",
+  "parent_tip": "L'invocation d'Ayyoub (21:83) : « Anni massaniya d-durrou wa anta arhamou r-rahimin. » Apprenez-la ensemble pour les jours de maladie. Le Prophète ﷺ a dit que même une piqûre d'épine efface des fautes (al-Bukhari 5641). Évitez les récits non authentiques sur la maladie d'Ayyoub."
+}

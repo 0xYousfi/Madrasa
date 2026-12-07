@@ -1,0 +1,79 @@
+{
+  "id": "sira-moqueries",
+  "video": "sira-moqueries",
+  "universe": "sira",
+  "order": 10,
+  "age_group": "6-7",
+  "title": "La patience face aux moqueries",
+  "value": {
+    "name": "Sabr",
+    "meaning": "rester calme et penser à Allah quand on se moque de nous"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, à la cantine, des copains rigolent parce que tu dis Bismillah avant de manger.",
+    "illustration": "nom_muhammad",
+    "illustration_alt": "Le nom Muhammad écrit en arabe, qui brille doucement"
+  },
+  "story": "À La Mecque, le Prophète ﷺ appelait les gens à adorer Allah seul. Beaucoup de Qouraych se moquaient de lui. Ils disaient : c'est un poète, c'est un magicien ! Ils refusaient même de dire son beau nom, **Muhammad**. Muhammad veut dire : celui qu'on loue. Alors ils l'appelaient Moudhammam : celui qu'on critique. Le Prophète ﷺ a dit à ses compagnons : voyez comme Allah me protège ! Ils insultent Moudhammam, et moi, je suis Muhammad ! Allah lui a dit de patienter, de Le glorifier et de prier. Il n'a pas répondu aux moqueries par des moqueries. **Quand on se moque de moi, je patiente et je pense à Allah.**",
+  "sources": [
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "L'appel public à La Mecque et les moqueries de Qouraych (poète, magicien). Chapitre à vérifier par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hijr (15), verset 95",
+      "note": "Nous te suffisons contre les railleurs. Selon as-Sa'di, des chefs de Qouraych qui se moquaient du Prophète ﷺ."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate at-Tur (52), verset 30",
+      "note": "Ils disent : « C'est un poète. » Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Sad (38), verset 4",
+      "note": "Les mécréants disent : « C'est un magicien, un menteur. » La leçon garde seulement « magicien ». Sens selon as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3533, hadith d'Abu Hurayra",
+      "note": "« Ne vous étonnez-vous pas de la façon dont Allah détourne de moi les insultes de Qouraych ? Ils insultent Moudhammam, alors que je suis Muhammad. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Hijr (15), versets 97-98",
+      "note": "Nous savons que ta poitrine se serre à cause de ce qu'ils disent ; glorifie ton Seigneur par Sa louange et sois parmi ceux qui se prosternent. Sens selon as-Sa'di."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Muzzammil (73), verset 10",
+      "note": "Endure ce qu'ils disent, et écarte-toi d'eux d'une belle manière. Base de « il n'a pas répondu aux moqueries par des moqueries ». Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Que faisait le Prophète ﷺ quand on se moquait de lui ?",
+    "choices": [
+      {
+        "text": "Il se moquait à son tour",
+        "correct": false,
+        "feedback": "Non : il ne répondait pas aux moqueries par des moqueries. Que faisait-il ?"
+      },
+      {
+        "text": "Il patientait et pensait à Allah",
+        "correct": true,
+        "feedback": "Oui ! Il patientait, il glorifiait Allah et il priait."
+      },
+      {
+        "text": "Il arrêtait de prier",
+        "correct": false,
+        "feedback": "Au contraire ! Allah lui a dit de prier. Que faisait-il encore ?"
+      }
+    ]
+  },
+  "mission": "Si on se moque de toi, réponds calmement ou éloigne-toi. Puis raconte-le à Papa ou Maman.",
+  "parent_tip": "Distinguez la moquerie d'un jour et le harcèlement : si les moqueries se répètent, parlez-en à l'école. Entraînez-vous à une réponse calme (« Je dis Bismillah, c'est ma religion »). Muhammad veut dire « celui qu'on loue » : c'est un beau sujet de discussion."
+}

@@ -74,6 +74,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Les deux fêtes de l'Aïd](pratique-aid.md) | Pratique | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | — |
 | [Le Paradis, la récompense d'Allah](croire-paradis.md) | Ma Foi | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Sélection dans 47:15 |
 | [Al-Fil](coran-al-fil.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de la sourate 105 |
+| [La sadaqa](pratique-sadaqa.md) | Pratique | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Traduction de 2:261 |
+| [Pardonner](bon-caractere-pardonner.md) | Bon caractère | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Numéro du hadith de 'Aïcha |
+| [Les lettres ك ل م ن](arabe-lettres-kaf-lam-mim-nun.md) | Arabe | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Prononciation du ح |
+| [La patience face aux moqueries](sira-moqueries.md) | Sira | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Phrase tirée de 73:10 |
+| [Ayyoub le patient](coran-ayyoub.md) | Coran | nouvelle chaîne (niveau 4, en famille) | 19 / 20 | Place d'Ayyoub sur la frise |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

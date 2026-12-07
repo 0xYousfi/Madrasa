@@ -132,3 +132,9 @@ lecon:pratique-aid
 lecon:croire-paradis
 lecon:coran-al-fil
 pause:arbre-fleurs-2
+lecon:pratique-sadaqa
+lecon:bon-caractere-pardonner
+lecon:arabe-lettres-kaf-lam-mim-nun
+lecon:sira-moqueries
+lecon:coran-ayyoub
+pause:arbre-fleurs-3

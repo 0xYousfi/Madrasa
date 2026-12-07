@@ -1,0 +1,59 @@
+{
+  "id": "bon-caractere-pardonner",
+  "video": "bon-caractere-pardonner",
+  "universe": "bon_caractere",
+  "order": 11,
+  "age_group": "6-7",
+  "title": "Pardonner",
+  "value": {
+    "name": "'Afw",
+    "meaning": "pardonner, comme on aime qu'Allah nous pardonne"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, dans la file, un copain t'a bousculé. Ton goûter est tombé par terre. Il s'excuse, mais tu boudes encore.",
+    "illustration": "sac_provisions",
+    "illustration_alt": "Un sac de provisions posé devant une porte de Médine"
+  },
+  "story": "Abou Bakr aidait un parent pauvre, qui s'appelait Mistah. Il lui donnait de quoi vivre. Un jour, Mistah a dit des choses très blessantes sur la famille d'Abou Bakr. Abou Bakr a juré de ne plus l'aider. Alors Allah a révélé un verset. Il dit : qu'ils pardonnent, et qu'ils passent l'éponge. N'aimez-vous pas qu'Allah vous pardonne ? Abou Bakr a dit : si, j'aime qu'Allah me pardonne ! Et il a recommencé à aider Mistah. Le Prophète ﷺ a dit : celui qui pardonne, Allah augmente son honneur. **Je pardonne, comme j'aime qu'Allah me pardonne.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nur (24), verset 22",
+      "note": "Que ceux qui ont la grâce et l'aisance ne jurent pas de ne plus donner aux proches ; qu'ils pardonnent et passent outre. N'aimez-vous pas qu'Allah vous pardonne ? Selon as-Sa'di, révélé au sujet d'Abou Bakr et de Mistah. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari, hadith de 'Aïcha (tafsir de la sourate an-Nur)",
+      "note": "Abou Bakr dépensait pour Mistah ibn Uthatha, son parent pauvre ; après les paroles de Mistah, il jure de ne plus rien lui donner ; le verset 24:22 descend ; Abou Bakr dit : « Si, par Allah, j'aime qu'Allah me pardonne », et reprend son aide. Numéro exact (4750 ?) à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2588, hadith d'Abu Hurayra",
+      "note": "Allah n'augmente le serviteur qui pardonne qu'en honneur. Numéro vérifié sur sunnah.com."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait Abou Bakr après le verset ?",
+    "choices": [
+      {
+        "text": "Il a continué à bouder",
+        "correct": false,
+        "feedback": "Il aurait pu ! Mais le verset l'a touché. Qu'a-t-il dit ?"
+      },
+      {
+        "text": "Il a pardonné, et il a recommencé à aider Mistah",
+        "correct": true,
+        "feedback": "Oui ! Il aimait qu'Allah lui pardonne, alors il a pardonné."
+      },
+      {
+        "text": "Il est parti loin de Médine",
+        "correct": false,
+        "feedback": "Abou Bakr est resté. Qu'a-t-il fait pour Mistah ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, pardonne à quelqu'un qui t'a fait de la peine. Puis demande à Allah de te pardonner aussi.",
+  "parent_tip": "Ne racontez pas le détail de l'affaire : « des paroles très blessantes » suffit à cet âge. Pardonner ne veut pas dire accepter d'être maltraité : si un enfant fait mal souvent, on en parle à un adulte. Le soir, demandez : « As-tu pardonné à quelqu'un aujourd'hui ? »"
+}
