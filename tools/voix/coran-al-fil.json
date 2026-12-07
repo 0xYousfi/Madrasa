@@ -1,0 +1,204 @@
+{
+  "video": "coran-al-fil",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au parc, des grands ont pris tout le toboggan. Ils sont nombreux et costauds. Tu te sens tout petit.",
+      "dit": "Au parc, des grands ont pris tout le toboggan. Ils sont nombreux et costauds. Tu te sens tout petit."
+    },
+    {
+      "id": "02",
+      "ecrit": "Avant la naissance du Prophète ﷺ, un chef puissant est venu du Yémen.",
+      "dit": [
+        [
+          "fr",
+          "Avant la naissance du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", un chef puissant est venu du Yémen."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il voulait détruire la Kaaba.",
+      "dit": [
+        [
+          "fr",
+          "Il voulait détruire la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Il avait une grande armée, et même des éléphants !",
+      "dit": "Il avait une grande armée, et même des éléphants !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Les gens de La Mecque ne pouvaient pas l'arrêter.",
+      "dit": "Les gens de La Mecque ne pouvaient pas l'arrêter."
+    },
+    {
+      "id": "06",
+      "ecrit": "Mais la Kaaba est la maison d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Mais la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "est la maison d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Allah a envoyé des oiseaux, par groupes, les uns après les autres.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a envoyé des oiseaux, par groupes, les uns après les autres."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Ils lançaient de petites pierres d'argile durcie.",
+      "dit": "Ils lançaient de petites pierres d'argile durcie."
+    },
+    {
+      "id": "09",
+      "ecrit": "Et le plan de l'armée a échoué !",
+      "dit": "Et le plan de l'armée a échoué !"
+    },
+    {
+      "id": "10",
+      "ecrit": "Toute l'histoire est dans la sourate al-Fil : l'éléphant.",
+      "dit": [
+        [
+          "fr",
+          "Toute l'histoire est dans la sourate"
+        ],
+        [
+          "enreg",
+          "al_fil",
+          "al-Fil"
+        ],
+        [
+          "fr",
+          ": l'éléphant."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Elle a cinq versets.",
+      "dit": [
+        [
+          "fr",
+          "Elle a cinq versets."
+        ],
+        [
+          "coran",
+          "105001"
+        ],
+        [
+          "coran",
+          "105002"
+        ],
+        [
+          "coran",
+          "105003"
+        ],
+        [
+          "coran",
+          "105004"
+        ],
+        [
+          "coran",
+          "105005"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Allah protège Sa maison : Il est plus fort que tout.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "protège Sa maison : Il est plus fort que tout."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Qu'a envoyé Allah pour protéger la Kaaba ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a envoyé"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "pour protéger la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
