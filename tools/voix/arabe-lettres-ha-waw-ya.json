@@ -1,0 +1,213 @@
+{
+  "video": "arabe-lettres-ha-waw-ya",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ce soir, dans le ciel, il y a un croissant de lune. Une colombe se pose près d'une rose.",
+      "dit": "Ce soir, dans le ciel, il y a un croissant de lune. Une colombe se pose près d'une rose."
+    },
+    {
+      "id": "02",
+      "ecrit": "Voici les trois dernières lettres de l'alphabet !",
+      "dit": "Voici les trois dernières lettres de l'alphabet !"
+    },
+    {
+      "id": "03",
+      "ecrit": "ha : un petit rond, comme un œil. Un h léger, comme un souffle.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ha_leger",
+          "ha"
+        ],
+        [
+          "fr",
+          ": un petit rond, comme un œil. Un h léger, comme un souffle."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Répète après moi : ha !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ha_leger",
+          "ha"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans hilal : le croissant de lune !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "hilal",
+          "hilal"
+        ],
+        [
+          "fr",
+          ": le croissant de lune !"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "waw : une petite boucle, et une queue qui descend.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_waw",
+          "waou"
+        ],
+        [
+          "fr",
+          ": une petite boucle, et une queue qui descend."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Répète après moi : waw !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_waw",
+          "waou"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Comme dans warda : la rose !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "warda",
+          "warda"
+        ],
+        [
+          "fr",
+          ": la rose !"
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "ya : un bol qui ondule, avec deux points en dessous.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_ya",
+          "ya"
+        ],
+        [
+          "fr",
+          ": un bol qui ondule, avec deux points en dessous."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Répète après moi : ya !",
+      "dit": [
+        [
+          "fr",
+          "Répète après moi :"
+        ],
+        [
+          "enreg",
+          "lettre_ya",
+          "ya"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Comme dans yamama : la colombe !",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "yamama",
+          "yamama"
+        ],
+        [
+          "fr",
+          ": la colombe !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Bravo : tu connais maintenant toutes les lettres !",
+      "dit": "Bravo : tu connais maintenant toutes les lettres !"
+    },
+    {
+      "id": "13",
+      "ecrit": "De alif à ya, je connais tout l'alphabet !",
+      "dit": [
+        [
+          "fr",
+          "De"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "à"
+        ],
+        [
+          "enreg",
+          "lettre_ya",
+          "ya"
+        ],
+        [
+          "fr",
+          ", je connais tout l'alphabet !"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Combien de points a la lettre ya ?",
+      "dit": "Combien de points a la lettre ya ?"
+    }
+  ]
+}

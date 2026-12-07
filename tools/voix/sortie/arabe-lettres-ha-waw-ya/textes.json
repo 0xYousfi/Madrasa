@@ -1,0 +1,16 @@
+{
+ "01": "[[[\"fr\", \"Ce soir, dans le ciel, il y a un croissant de lune. Une colombe se pose près d'une rose.\"]], []]",
+ "02": "[[[\"fr\", \"Voici les trois dernières lettres de l'alphabet !\"]], []]",
+ "03": "[[[\"enreg\", \"lettre_ha_leger\", \"ha\"], [\"fr\", \": un petit rond, comme un œil. Un h léger, comme un souffle.\"]], []]",
+ "04": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ha_leger\", \"ha\"], [\"fr\", \"!\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"hilal\", \"hilal\"], [\"fr\", \": le croissant de lune !\"]], []]",
+ "06": "[[[\"enreg\", \"lettre_waw\", \"waou\"], [\"fr\", \": une petite boucle, et une queue qui descend.\"]], []]",
+ "07": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_waw\", \"waou\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"warda\", \"warda\"], [\"fr\", \": la rose !\"]], []]",
+ "09": "[[[\"enreg\", \"lettre_ya\", \"ya\"], [\"fr\", \": un bol qui ondule, avec deux points en dessous.\"]], []]",
+ "10": "[[[\"fr\", \"Répète après moi :\"], [\"enreg\", \"lettre_ya\", \"ya\"], [\"fr\", \"!\"]], []]",
+ "11": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"yamama\", \"yamama\"], [\"fr\", \": la colombe !\"]], []]",
+ "12": "[[[\"fr\", \"Bravo : tu connais maintenant toutes les lettres !\"]], []]",
+ "13": "[[[\"fr\", \"De\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"à\"], [\"enreg\", \"lettre_ya\", \"ya\"], [\"fr\", \", je connais tout l'alphabet !\"]], []]",
+ "14": "[[[\"fr\", \"Combien de points a la lettre ya ?\"]], []]"
+}
