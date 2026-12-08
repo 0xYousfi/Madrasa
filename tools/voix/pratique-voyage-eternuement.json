@@ -1,0 +1,177 @@
+{
+  "video": "pratique-voyage-eternuement",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu montes dans la voiture pour partir chez Mamie. Atchoum ! Papa éternue.",
+      "dit": "Tu montes dans la voiture pour partir chez Mamie. Atchoum ! Papa éternue."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ avait une invocation pour chaque moment.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "avait une invocation pour chaque moment."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Quand il montait sur sa monture pour voyager, il disait : Soubhana lladhi sakhkhara lana hadha.",
+      "dit": [
+        [
+          "fr",
+          "Quand il montait sur sa monture pour voyager, il disait :"
+        ],
+        [
+          "enreg",
+          "subhana_lladhi_sakhkhara",
+          "Soubhana lladhi sakhkhara lana hadha"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Cela veut dire : gloire à Celui qui a mis ceci à notre service !",
+      "dit": "Cela veut dire : gloire à Celui qui a mis ceci à notre service !"
+    },
+    {
+      "id": "05",
+      "ecrit": "Car c'est Allah qui nous donne la voiture, le train et l'avion.",
+      "dit": [
+        [
+          "fr",
+          "Car c'est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qui nous donne la voiture, le train et l'avion."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Et quand on éternue ?",
+      "dit": "Et quand on éternue ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "On dit : al-hamdou lillah.",
+      "dit": [
+        [
+          "fr",
+          "On dit :"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Celui qui entend répond : yarhamouka Llah, qu'Allah te fasse miséricorde.",
+      "dit": [
+        [
+          "fr",
+          "Celui qui entend répond :"
+        ],
+        [
+          "enreg",
+          "yarhamuka_llah",
+          "yarhamouka Llah"
+        ],
+        [
+          "fr",
+          ", qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "te fasse miséricorde."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et on lui répond à son tour : yahdikoumou Llah, qu'Allah te guide.",
+      "dit": [
+        [
+          "fr",
+          "Et on lui répond à son tour :"
+        ],
+        [
+          "enreg",
+          "yahdikumu_llah",
+          "yahdikoumou Llah"
+        ],
+        [
+          "fr",
+          ", qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "te guide."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "En voiture ou en éternuant, je pense à Allah.",
+      "dit": [
+        [
+          "fr",
+          "En voiture ou en éternuant, je pense à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Que dit-on quand on éternue ?",
+      "dit": "Que dit-on quand on éternue ?"
+    }
+  ]
+}
