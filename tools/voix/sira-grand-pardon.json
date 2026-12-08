@@ -1,0 +1,132 @@
+{
+  "video": "sira-grand-pardon",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Ton cousin te taquine toute la journée. Le soir, tu gagnes la partie de cartes contre lui !",
+      "dit": "Ton cousin te taquine toute la journée. Le soir, tu gagnes la partie de cartes contre lui !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque.",
+      "dit": [
+        [
+          "fr",
+          "Des années après la Hijra, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est revenu à La Mecque."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il était venu avec une grande armée, mais il est entré sans combattre.",
+      "dit": "Il était venu avec une grande armée, mais il est entré sans combattre."
+    },
+    {
+      "id": "04",
+      "ecrit": "Autour de la Kaaba, il y avait des idoles.",
+      "dit": [
+        [
+          "fr",
+          "Autour de la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          ", il y avait des idoles."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Le Prophète ﷺ les a fait tomber.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "les a fait tomber."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il disait : la vérité est venue, le faux a disparu.",
+      "dit": "Il disait : la vérité est venue, le faux a disparu."
+    },
+    {
+      "id": "07",
+      "ecrit": "Puis il a parlé aux gens de La Mecque.",
+      "dit": "Puis il a parlé aux gens de La Mecque."
+    },
+    {
+      "id": "08",
+      "ecrit": "Beaucoup lui avaient fait du mal, pendant des années.",
+      "dit": "Beaucoup lui avaient fait du mal, pendant des années."
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils avaient peur.",
+      "dit": "Ils avaient peur."
+    },
+    {
+      "id": "10",
+      "ecrit": "Il leur a demandé : que pensez-vous que je vais faire ?",
+      "dit": "Il leur a demandé : que pensez-vous que je vais faire ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Puis il a dit : allez, vous êtes libres !",
+      "dit": "Puis il a dit : allez, vous êtes libres !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Il leur a pardonné.",
+      "dit": "Il leur a pardonné."
+    },
+    {
+      "id": "13",
+      "ecrit": "Même quand c'est moi qui gagne, je choisis de pardonner.",
+      "dit": "Même quand c'est moi qui gagne, je choisis de pardonner."
+    },
+    {
+      "id": "14",
+      "ecrit": "Qu'a fait le Prophète ﷺ avec ceux qui lui avaient fait du mal ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'a fait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "avec ceux qui lui avaient fait du mal ?"
+        ]
+      ]
+    }
+  ]
+}
