@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""Fabrique les petites voix de l'appli, hors vidéos (Piper, voix française libre) :
+- pour chaque leçon : la question (<id>-q), chaque réponse proposée (<id>-c1…) et le retour
+  de chaque réponse (<id>-r1…) ;
+- des encouragements, joués après une bonne réponse (bravo-1…) ;
+- le texte de chaque chapitre du chemin (chapitre-<niveau>).
+Sortie : assets/audio/questions/*.mp3 et assets/audio/chapitres/*.mp3 (mono, léger).
+
+Prononciation : ﷺ est dit en entier ; l'écriture arabe est retirée (la voix française la
+dirait mal) ; les noms arabes sont dits avec le « texte de secours » des voix des vidéos
+(tools/voix/<vidéo>.json), par exemple Maryam → « Mariam ».
+Seuls les textes nouveaux ou modifiés sont refaits (tools/voix/sortie/questions_faits.json).
+
+Usage : python3 tools/voix/questions.py voix.onnx
+Quand les vraies voix seront enregistrées, il suffira de remplacer les mp3 (mêmes noms)."""
+import difflib
+import hashlib
+import json
+import pathlib
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+VOIX = ROOT / 'tools' / 'voix'
+SORTIE_Q = ROOT / 'assets' / 'audio' / 'questions'
+SORTIE_C = ROOT / 'assets' / 'audio' / 'chapitres'
+FAITS = VOIX / 'sortie' / 'questions_faits.json'
+MODELE = sys.argv[1]
+LENTEUR = '1.12'
+
+ENCOURAGEMENTS = [
+    'Bravo, continue comme ça !',
+    'Super, tu as bien écouté !',
+    'Excellent, machallah !',
+    'Bien joué, tu as tout compris !',
+    'Génial, c\'est la bonne réponse !',
+    'Bravo ! Tu apprends un peu plus à chaque leçon.',
+]
+ARABE = re.compile(r'[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]+')
+HARAKAT = re.compile('[ً-ٰٟ]')
+SAW = 'salla Llahou alayhi wa sallam'
+LETTRES = dict(zip('ابتثجحخدذرزسشصضطظعغفقكلمنهويأ',
+                   ['alif', 'ba', 'ta', 'tha', 'jim', 'ha', 'kha', 'dal', 'dhal', 'ra', 'zay', 'sine', 'chine', 'sad',
+                    'dad', 'ta', 'dha', 'ayn', 'ghayn', 'fa', 'qaf', 'kaf', 'lam', 'mim', 'noun', 'ha', 'waw', 'ya',
+                    'alif']))
+# Mots arabes écrits sans leur transcription à côté.
+MOTS_AR = {'ك ت ب': 'ka, ta, ba', 'خبز': 'khoubz', 'جلس': 'jalassa', 'ذهب': 'dhahaba', 'كتب': 'kataba', 'رب': 'rabbi'}
+# Dans une question, ne pas souffler la réponse.
+MOTS_AR_QUESTION = {'بِ': 'cette lettre'}
+
+
+def prononciations():
+    """Les mots écrits → texte de secours, d'après les voix des vidéos."""
+    mots = {}
+    for f in VOIX.glob('*.json'):
+        if f.name == FAITS.name:
+            continue
+        try:
+            d = json.loads(f.read_text(encoding='utf-8'))
+        except (ValueError, OSError):
+            continue
+        for r in d.get('repliques', []):
+            segs, ecrit = r.get('dit'), r.get('ecrit', '')
+            if not isinstance(segs, list):
+                continue
+            # Le mot écrit d'un enregistrement est le texte entre les morceaux français voisins.
+            pos = 0
+            for k, s in enumerate(segs):
+                if s[0] == 'fr':
+                    i = ecrit.find(s[1], pos)
+                    if i >= 0:
+                        pos = i + len(s[1])
+                elif s[0] == 'enreg' and s[1] != 'saw':
+                    suite = next((t[1] for t in segs[k + 1:] if t[0] == 'fr'), None)
+                    fin = ecrit.find(suite, pos) if suite else len(ecrit)
+                    mot = ecrit[pos:fin if fin >= 0 else len(ecrit)].strip(' ,.:;!?«»"')
+                    proche = difflib.SequenceMatcher(None, mot.lower(), s[2].lower()).ratio() > 0.5
+                    if mot and len(mot.split()) <= 4 and proche and not ARABE.search(mot) and mot != s[2]:
+                        mots.setdefault(mot, s[2])
+                    if fin >= 0:
+                        pos = fin
+    return dict(sorted(mots.items(), key=lambda kv: -len(kv[0])))
+
+
+def arabe_dit(m, question):
+    """Un mot arabe : retiré si sa transcription suit entre parenthèses, sinon dit
+    (le nom de la lettre, ou un mot connu)."""
+    nu = HARAKAT.sub('', m.group(0))
+    if question and m.group(0) in MOTS_AR_QUESTION:
+        return MOTS_AR_QUESTION[m.group(0)]
+    if re.match(r'\s*\(', m.string[m.end():]):
+        return ''
+    if nu in MOTS_AR:
+        return MOTS_AR[nu]
+    if len(nu) == 1 and nu in LETTRES:
+        return LETTRES[nu]
+    return ''
+
+
+def parlable(texte, mots, arabe=True, question=False):
+    t = texte.replace('**', '').replace('«', '').replace('»', '')
+    t = t.replace('ﷺ', f', {SAW},')
+    t = re.sub(r'\([^)]*[؀-ۿ][^)]*\)', '', t)
+    t = re.sub('[؀-ۿ]+(?: [؀-ۿ]+)*',
+               (lambda m: arabe_dit(m, question)) if arabe else '', t)
+    t = ARABE.sub('', t)
+    for mot, dit in mots.items():
+        t = re.sub(rf'(?<![\w\'’]){re.escape(mot)}(?![\w])', dit, t)
+    t = re.sub(r'\s+([,.;:!?…])', r'\1', t)
+    t = re.sub(r',\s*([,.!?])', r'\1', t)
+    t = re.sub(r'^[\s,.:;]+', '', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+def fabriquer(texte, sortie):
+    with tempfile.TemporaryDirectory() as tmp:
+        wav = pathlib.Path(tmp) / 'v.wav'
+        subprocess.run(['piper', '--model', MODELE, '--length_scale', LENTEUR, '--sentence_silence', '0.3',
+                        '--output_file', str(wav)], input=texte.encode('utf-8'), check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(wav), '-af',
+                        'silenceremove=start_periods=1:start_threshold=-50dB,areverse,'
+                        'silenceremove=start_periods=1:start_threshold=-50dB,areverse,adelay=120',
+                        '-ac', '1', '-ar', '22050', '-b:a', '24k', str(sortie)], check=True)
+
+
+def main():
+    mots = prononciations()
+    faits = json.loads(FAITS.read_text(encoding='utf-8')) if FAITS.exists() else {}
+    a_faire = {}
+    for f in sorted((ROOT / 'assets' / 'lessons').glob('*.json')):
+        if f.name == 'index.json':
+            continue
+        d = json.loads(f.read_text(encoding='utf-8'))
+        q = d['question']
+        a_faire[f"questions/{d['id']}-q"] = (q['prompt'], dict(question=True))
+        for i, c in enumerate(q['choices'], 1):
+            # Une réponse écrite en arabe n'est pas lue : ce serait souffler la lecture.
+            a_faire[f"questions/{d['id']}-c{i}"] = (c['text'], dict(arabe=False))
+            a_faire[f"questions/{d['id']}-r{i}"] = (c['feedback'], {})
+    for i, e in enumerate(ENCOURAGEMENTS, 1):
+        a_faire[f'questions/bravo-{i}'] = e
+    path = json.loads((ROOT / 'assets' / 'path.json').read_text(encoding='utf-8'))
+    for n, lv in enumerate(path['levels'], 1):
+        ch = lv.get('chapter')
+        if ch:
+            a_faire[f"chapitres/chapitre-{lv['id']}"] = f"Chapitre {n} : {ch['title']}. {ch['text']}"
+    SORTIE_Q.mkdir(parents=True, exist_ok=True)
+    SORTIE_C.mkdir(parents=True, exist_ok=True)
+    gardes = set()
+    for nom, ecrit in a_faire.items():
+        ecrit, opts = ecrit if isinstance(ecrit, tuple) else (ecrit, {})
+        texte = parlable(ecrit, mots, **opts)
+        sortie = ROOT / 'assets' / 'audio' / f'{nom}.mp3'
+        if len(re.sub(r'[\W_]', '', texte)) < 2:
+            # Réponse écrite seulement en arabe : pas de voix (le retour l'explique).
+            sortie.unlink(missing_ok=True)
+            faits.pop(nom, None)
+            continue
+        gardes.add(nom)
+        cle = hashlib.sha256(texte.encode('utf-8')).hexdigest()[:16]
+        if faits.get(nom) == cle and sortie.exists():
+            continue
+        fabriquer(texte, sortie)
+        faits[nom] = cle
+        print(nom, '·', texte)
+    # Les voix d'une réponse ou d'une leçon retirée s'en vont aussi.
+    for dossier, prefixe in ((SORTIE_Q, 'questions'), (SORTIE_C, 'chapitres')):
+        for f in dossier.glob('*.mp3'):
+            if f'{prefixe}/{f.stem}' not in gardes:
+                f.unlink()
+                faits.pop(f'{prefixe}/{f.stem}', None)
+    FAITS.write_text(json.dumps(dict(sorted(faits.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
+if __name__ == '__main__':
+    main()
