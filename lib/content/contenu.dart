@@ -1,7 +1,6 @@
 import 'dart:convert';
 
 import 'package:audioplayers/audioplayers.dart';
-import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/services.dart' show ByteData, rootBundle;
 
 /// D'où vient le contenu (leçons, chemin, frise, histoires, audio).
@@ -46,13 +45,13 @@ class Contenu {
 
   static Source audio(String chemin) => source.audio(chemin);
 
-  /// Où sont publiés les médias lourds (vidéos, affiches). Une seule adresse à changer le jour
-  /// où ils passent sur un stockage avec CDN.
-  static String baseMedias = 'https://0xyousfi.github.io/Madrasa/videos/';
+  /// Où sont publiés les médias lourds (vidéos, affiches) : le bucket Cloudflare R2 « media »,
+  /// rempli par .github/workflows/r2.yml. Une seule adresse à changer le jour où un nom de
+  /// domaine est branché sur le bucket.
+  static String baseMedias = 'https://pub-b4700b8d57a545ba9607495c3e737bbd.r2.dev/videos/';
 
   /// Adresse d'un média publié, par exemple `sira-khadija.mp4`.
-  static Uri media(String fichier) =>
-      kIsWeb ? Uri.base.resolve('videos/$fichier') : Uri.parse('$baseMedias$fichier');
+  static Uri media(String fichier) => Uri.parse('$baseMedias$fichier');
 
   static Future<Manifeste>? _manifeste;
 

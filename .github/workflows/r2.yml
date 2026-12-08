@@ -1,0 +1,57 @@
+name: Envoyer les médias sur Cloudflare R2
+
+# Les vidéos et leurs affiches (web/videos) sont copiées dans le bucket R2 « media »,
+# sous videos/. L'appli les lit à l'adresse publique (lib/content/contenu.dart, baseMedias).
+# Les clés ne sont que dans les secrets du dépôt : R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
+# R2_SECRET_ACCESS_KEY (jeton limité au bucket, lecture et écriture des objets).
+# Le bucket n'est jamais vidé par ce workflow : il ajoute et remplace, il ne supprime rien.
+
+on:
+  push:
+    branches: [main]
+    paths: ['web/videos/**', '.github/workflows/r2.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: r2
+  cancel-in-progress: false
+
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      # R2 n'accepte pas les sommes de contrôle ajoutées par défaut par les versions récentes d'aws.
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Vérifier les secrets
+        run: |
+          if [ -z "$R2_ACCOUNT_ID" ] || [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$AWS_SECRET_ACCESS_KEY" ]; then
+            echo "::error::Secrets R2 manquants (R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY)."
+            exit 1
+          fi
+
+      # --size-only : un fichier déjà envoyé, de même taille, n'est pas renvoyé (la date des
+      # fichiers change à chaque checkout). Les vidéos refaites changent de taille.
+      - name: Envoyer les vidéos et les affiches
+        run: |
+          aws s3 sync web/videos "s3://media/videos" \
+            --endpoint-url "https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com" \
+            --size-only --no-progress \
+            --cache-control "public, max-age=86400"
+
+      - name: Vérifier une vidéo en ligne
+        run: |
+          f=$(ls web/videos/*.mp4 | head -1 | xargs basename)
+          code=$(curl -s -o /dev/null -w '%{http_code}' -I "https://pub-b4700b8d57a545ba9607495c3e737bbd.r2.dev/videos/$f")
+          echo "videos/$f → HTTP $code"
+          [ "$code" = "200" ] || echo "::warning::La vidéo n'est pas lisible à l'adresse publique (accès r2.dev activé ?)"

@@ -96,7 +96,7 @@ Les tests `test/chemin_grandit_test.dart` jouent ces cas : un niveau ajouté au 
 1. **Fait :** les règles du chemin, les identifiants éternels, les budgets de taille (`test/identifiants_test.dart`), les règles de maintenance de l'Architecte.
 2. **Fait :** découper les fichiers trop longs. Plus aucun fichier de code ne dépasse 400 lignes.
 3. **Fait :** le contenu en « pack » versionné, avec la liste de ses fichiers ; deux points d'entrée dans le code (le contenu, la progression).
-4. Les médias hors de git, sur un stockage avec CDN (proposé : Cloudflare R2, sans frais de bande passante), et un dépôt allégé.
+4. Les médias sur un stockage avec CDN : **fait le 8 décembre 2026 pour les vidéos** (Cloudflare R2, bucket « media », dossier videos/, adresse publique r2.dev, envoi par `.github/workflows/r2.yml`). Reste : les sons, puis un nom de domaine et un dépôt allégé.
 5. Le contenu téléchargé à distance : un nouveau niveau sans nouvelle version sur l'App Store.
 6. Un compte parent facultatif pour sauvegarder et synchroniser, hébergé en Europe (proposé : Supabase), quand de vraies familles le demandent.
 
