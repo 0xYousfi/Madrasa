@@ -17,6 +17,7 @@ import 'screens/games/memory_game_screen.dart';
 import 'screens/games/tower_game_screen.dart';
 import 'screens/profiles_screen.dart';
 import 'screens/revision_screen.dart';
+import 'screens/tresors_screen.dart';
 import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
 import 'models/journey.dart';
@@ -24,8 +25,10 @@ import 'models/lesson.dart';
 import 'models/profiles.dart';
 import 'models/progress.dart';
 import 'models/screen_time.dart';
+import 'models/tresors.dart';
 import 'widgets/journey_map.dart';
 import 'widgets/screen_time_pause.dart';
+import 'widgets/tresors_ui.dart';
 import 'theme.dart';
 
 Future<void> main() async {
@@ -34,6 +37,8 @@ Future<void> main() async {
   await progressStore.load(profileId: profileStore.active?.id);
   await screenTime.load();
   screenTime.start();
+  // Les trésors se gagnent en avançant (models/tresors.dart).
+  tresors.brancher();
   // Préchargement, sans attendre : les leçons et le chemin sont prêts quand l'enfant touche une étape.
   LessonRepository.all();
   JourneyRepository.levels();
@@ -49,13 +54,15 @@ class ExplorateursApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       navigatorKey: _navigatorKey,
+      navigatorObservers: [TresorsObserver()],
       title: 'Les Explorateurs',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
       initialRoute: '/',
       routes: {
         '/': (_) => const ProfilesScreen(),
-        '/carte': (_) => const HomeScreen(),
+        // L'accueil annonce les trésors trouvés.
+        '/carte': (_) => const TresorAnnonceur(child: HomeScreen()),
         '/arbre': (_) => const TreeScreen(),
         '/soir': (_) => const BedtimeScreen(),
         '/profil/nouveau': (_) => const AddProfileScreen(),
@@ -74,6 +81,7 @@ class ExplorateursApp extends StatelessWidget {
         '/frise': (_) => const FriseScreen(),
         '/papi': (_) => const PapiScreen(),
         '/revision': (_) => const RevisionScreen(),
+        '/tresors': (_) => const TresorsScreen(),
         '/defi': (context) => ChallengeScreen(
               levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),

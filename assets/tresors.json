@@ -1,0 +1,500 @@
+{
+  "note": "Les trésors (décidé avec le porteur du projet le 8 décembre 2026). Noms arabes et français à valider par le comité. Règles : lib/models/tresors.dart. Une règle ne se perd jamais : les jours et les révisions se comptent au total.",
+  "status": "brouillon",
+  "validated_by": null,
+  "familles": [
+    {
+      "id": "decouvrir",
+      "titre": "Découvrir l'appli"
+    },
+    {
+      "id": "actes",
+      "titre": "Les actes, dans la vraie vie"
+    },
+    {
+      "id": "apprendre",
+      "titre": "Apprendre"
+    },
+    {
+      "id": "rendez-vous",
+      "titre": "Les rendez-vous"
+    },
+    {
+      "id": "jeux",
+      "titre": "Les jeux de l'esprit"
+    }
+  ],
+  "tresors": [
+    {
+      "id": "premier-pas",
+      "famille": "decouvrir",
+      "ar": "الْخُطْوَةُ الْأُولَى",
+      "fr": "Le premier pas",
+      "comment": "Finis ta première leçon.",
+      "regle": {
+        "type": "lecons",
+        "min": 1
+      },
+      "icone": "directions_walk",
+      "lien": "/carte"
+    },
+    {
+      "id": "lanterne-du-soir",
+      "famille": "decouvrir",
+      "ar": "قِنْدِيلُ الْمَسَاءِ",
+      "fr": "La lanterne du soir",
+      "comment": "Ouvre ta première veillée, dans « Histoire du soir ».",
+      "regle": {
+        "type": "evenement",
+        "nom": "veillee",
+        "min": 1
+      },
+      "icone": "nightlight",
+      "lien": "/soir"
+    },
+    {
+      "id": "oreille-attentive",
+      "famille": "decouvrir",
+      "ar": "أُذُنٌ وَاعِيَةٌ",
+      "fr": "L'oreille attentive",
+      "comment": "Écoute une histoire de Papi jusqu'au bout.",
+      "regle": {
+        "type": "evenement",
+        "nom": "papi-fin",
+        "min": 1
+      },
+      "icone": "hearing",
+      "lien": "/papi",
+      "note": "Coran 69:12 (« une oreille attentive »)."
+    },
+    {
+      "id": "halte-du-soir",
+      "famille": "decouvrir",
+      "ar": "وَقْفَةُ الْمَسَاءِ",
+      "fr": "La halte du soir",
+      "comment": "Fais ton premier petit bilan du soir.",
+      "regle": {
+        "type": "evenement",
+        "nom": "bilan",
+        "min": 1
+      },
+      "icone": "self_improvement",
+      "lien": "/soir"
+    },
+    {
+      "id": "fil-du-temps",
+      "famille": "decouvrir",
+      "ar": "سِلْسِلَةُ الزَّمَانِ",
+      "fr": "Le fil du temps",
+      "comment": "Ouvre la frise du temps, dans la bibliothèque.",
+      "regle": {
+        "type": "evenement",
+        "nom": "frise",
+        "min": 1
+      },
+      "icone": "timeline",
+      "lien": "/frise"
+    },
+    {
+      "id": "livre-ouvert",
+      "famille": "decouvrir",
+      "ar": "الْكِتَابُ الْمَفْتُوحُ",
+      "fr": "Le livre ouvert",
+      "comment": "Revois une leçon déjà faite, dans la bibliothèque.",
+      "regle": {
+        "type": "evenement",
+        "nom": "revoir",
+        "min": 1
+      },
+      "icone": "menu_book",
+      "lien": "/bibliotheque"
+    },
+    {
+      "id": "bel-arbre",
+      "famille": "decouvrir",
+      "ar": "الشَّجَرَةُ الطَّيِّبَةُ",
+      "fr": "Le bel arbre",
+      "comment": "Va voir ton arbre.",
+      "regle": {
+        "type": "evenement",
+        "nom": "arbre",
+        "min": 1
+      },
+      "icone": "park",
+      "lien": "/arbre",
+      "note": "Coran 14:24 (« un bel arbre »)."
+    },
+    {
+      "id": "coin-des-jeux",
+      "famille": "decouvrir",
+      "ar": "رُكْنُ الْأَلْعَابِ",
+      "fr": "Le coin des jeux",
+      "comment": "Joue à un jeu de la salle de jeux.",
+      "regle": {
+        "type": "evenement",
+        "nom": "salle-jeux",
+        "min": 1
+      },
+      "icone": "extension",
+      "lien": "/jeux"
+    },
+    {
+      "id": "je-me-souviens",
+      "famille": "decouvrir",
+      "ar": "أَتَذَكَّرُ",
+      "fr": "Je me souviens",
+      "comment": "Fais ta première révision « Je me souviens ».",
+      "regle": {
+        "type": "revisions",
+        "min": 1
+      },
+      "icone": "psychology_alt",
+      "lien": "/revision"
+    },
+    {
+      "id": "belle-recitation",
+      "famille": "decouvrir",
+      "ar": "التِّلَاوَةُ الْجَمِيلَةُ",
+      "fr": "La belle récitation",
+      "comment": "Écoute une sourate en entier.",
+      "regle": {
+        "type": "evenement",
+        "nom": "sourate",
+        "min": 1
+      },
+      "icone": "graphic_eq",
+      "lien": "/soir"
+    },
+    {
+      "id": "premiere-fleur",
+      "famille": "actes",
+      "ar": "الزَّهْرَةُ الْأُولَى",
+      "fr": "La première fleur",
+      "comment": "Fais une mission dans la vraie vie, et que Papa ou Maman la valide.",
+      "regle": {
+        "type": "missions",
+        "min": 1
+      },
+      "icone": "local_florist"
+    },
+    {
+      "id": "bouquet",
+      "famille": "actes",
+      "ar": "الْبَاقَةُ",
+      "fr": "Le bouquet",
+      "comment": "5 missions validées par Papa ou Maman.",
+      "regle": {
+        "type": "missions",
+        "min": 5
+      },
+      "icone": "filter_vintage"
+    },
+    {
+      "id": "jardin",
+      "famille": "actes",
+      "ar": "الْبُسْتَانُ",
+      "fr": "Le jardin",
+      "comment": "20 missions validées par Papa ou Maman.",
+      "regle": {
+        "type": "missions",
+        "min": 20
+      },
+      "icone": "yard"
+    },
+    {
+      "id": "jardin-fleuri",
+      "famille": "actes",
+      "ar": "رَوْضَةُ الْخَيْرِ",
+      "fr": "Le jardin fleuri du bien",
+      "comment": "50 missions validées par Papa ou Maman.",
+      "regle": {
+        "type": "missions",
+        "min": 50
+      },
+      "icone": "nature_people"
+    },
+    {
+      "id": "main-tendue",
+      "famille": "actes",
+      "ar": "الْيَدُ الْمَمْدُودَةُ",
+      "fr": "La main tendue",
+      "comment": "3 missions de bon caractère validées.",
+      "regle": {
+        "type": "missions",
+        "min": 3,
+        "univers": "bon-caractere"
+      },
+      "icone": "volunteer_activism"
+    },
+    {
+      "id": "fidelite",
+      "famille": "actes",
+      "ar": "الْوَفَاءُ",
+      "fr": "La fidélité",
+      "comment": "3 missions de pratique validées (prière, invocations…).",
+      "regle": {
+        "type": "missions",
+        "min": 3,
+        "univers": "pratique"
+      },
+      "icone": "mosque"
+    },
+    {
+      "id": "belle-intention",
+      "famille": "actes",
+      "ar": "النِّيَّةُ الطَّيِّبَةُ",
+      "fr": "La belle intention",
+      "comment": "Choisis 5 fois ton intention pour demain, au petit bilan.",
+      "regle": {
+        "type": "evenement",
+        "nom": "intention",
+        "min": 5
+      },
+      "icone": "favorite"
+    },
+    {
+      "id": "sommeil-en-paix",
+      "famille": "actes",
+      "ar": "النَّوْمُ بِسَلَامٍ",
+      "fr": "Le sommeil en paix",
+      "comment": "Finis 7 veillées par l'invocation du coucher.",
+      "regle": {
+        "type": "evenement",
+        "nom": "coucher",
+        "min": 7
+      },
+      "icone": "bedtime"
+    },
+    {
+      "id": "chapitre-graine",
+      "famille": "apprendre",
+      "ar": "الْبِذْرَةُ",
+      "fr": "La graine",
+      "comment": "Termine le chapitre « La graine » : réussis son défi.",
+      "regle": {
+        "type": "chapitre",
+        "niveau": "graine"
+      },
+      "icone": "grass"
+    },
+    {
+      "id": "chapitre-pousse",
+      "famille": "apprendre",
+      "ar": "النَّبْتَةُ",
+      "fr": "La pousse",
+      "comment": "Termine le chapitre « La pousse » : réussis son défi.",
+      "regle": {
+        "type": "chapitre",
+        "niveau": "pousse"
+      },
+      "icone": "spa"
+    },
+    {
+      "id": "chapitre-jeune-arbre",
+      "famille": "apprendre",
+      "ar": "الْفَسِيلَةُ",
+      "fr": "Le jeune arbre",
+      "comment": "Termine le chapitre « Le jeune arbre » : réussis son défi.",
+      "regle": {
+        "type": "chapitre",
+        "niveau": "jeune-arbre"
+      },
+      "icone": "forest",
+      "note": "La fasîla : le jeune plant de palmier du hadith « si l'Heure arrive et que l'un de vous tient une fasîla, qu'il la plante » (Musnad Ahmad ; référence exacte à vérifier par le comité)."
+    },
+    {
+      "id": "chapitre-arbre-fleurs",
+      "famille": "apprendre",
+      "ar": "الشَّجَرَةُ الْمُزْهِرَةُ",
+      "fr": "L'arbre en fleurs",
+      "comment": "Termine le chapitre « L'arbre en fleurs » : réussis son défi.",
+      "regle": {
+        "type": "chapitre",
+        "niveau": "arbre-fleurs"
+      },
+      "icone": "local_florist"
+    },
+    {
+      "id": "chapitre-arbre-fruits",
+      "famille": "apprendre",
+      "ar": "الشَّجَرَةُ الْمُثْمِرَةُ",
+      "fr": "L'arbre à fruits",
+      "comment": "Termine le chapitre « L'arbre à fruits » : réussis son défi.",
+      "regle": {
+        "type": "chapitre",
+        "niveau": "arbre-fruits"
+      },
+      "icone": "eco"
+    },
+    {
+      "id": "alif-a-ya",
+      "famille": "apprendre",
+      "ar": "مِنَ الْأَلِفِ إِلَى الْيَاءِ",
+      "fr": "De alif à ya",
+      "comment": "Apprends toutes les lettres de l'alphabet arabe.",
+      "regle": {
+        "type": "toutes",
+        "lecons": [
+          "arabe-01-lettre-alif",
+          "arabe-02-lettre-ba",
+          "arabe-lettre-ta",
+          "arabe-lettre-tha",
+          "arabe-lettres-jim-ha-kha",
+          "arabe-lettres-dal-dhal",
+          "arabe-lettres-ra-zay-sin-shin",
+          "arabe-lettres-sad-dad-ta-dha",
+          "arabe-lettres-ayn-ghayn-fa-qaf",
+          "arabe-lettres-kaf-lam-mim-nun",
+          "arabe-lettres-ha-waw-ya"
+        ]
+      },
+      "icone": "abc"
+    },
+    {
+      "id": "coeur-qui-retient",
+      "famille": "apprendre",
+      "ar": "الْقَلْبُ الْحَافِظُ",
+      "fr": "Le cœur qui retient",
+      "comment": "Apprends 5 sourates dans tes leçons.",
+      "regle": {
+        "type": "sourates",
+        "min": 5
+      },
+      "icone": "auto_stories"
+    },
+    {
+      "id": "histoires-prophetes",
+      "famille": "apprendre",
+      "ar": "قَصَصُ الْأَنْبِيَاءِ",
+      "fr": "Les histoires des prophètes",
+      "comment": "Vis tous les moments des prophètes, sur la frise.",
+      "regle": {
+        "type": "recit",
+        "recit": "prophetes"
+      },
+      "icone": "sailing"
+    },
+    {
+      "id": "pas-du-prophete",
+      "famille": "apprendre",
+      "ar": "عَلَى خُطَى النَّبِيِّ ﷺ",
+      "fr": "Sur les pas du Prophète ﷺ",
+      "comment": "Vis tous les moments de la vie du Prophète ﷺ, sur la frise.",
+      "regle": {
+        "type": "recit",
+        "recit": "sira"
+      },
+      "icone": "route"
+    },
+    {
+      "id": "memoire-solide",
+      "famille": "apprendre",
+      "ar": "الذَّاكِرَةُ الْقَوِيَّةُ",
+      "fr": "La mémoire solide",
+      "comment": "Retiens très bien 5 leçons, grâce à « Je me souviens ».",
+      "regle": {
+        "type": "ancrees",
+        "min": 5
+      },
+      "icone": "psychology"
+    },
+    {
+      "id": "bienvenue",
+      "famille": "rendez-vous",
+      "ar": "أَهْلًا وَسَهْلًا",
+      "fr": "Bienvenue",
+      "comment": "Viens 3 jours (pas forcément de suite).",
+      "regle": {
+        "type": "jours",
+        "min": 3
+      },
+      "icone": "waving_hand"
+    },
+    {
+      "id": "rendez-vous",
+      "famille": "rendez-vous",
+      "ar": "الْمَوْعِدُ",
+      "fr": "Le rendez-vous",
+      "comment": "Viens 10 jours (pas forcément de suite).",
+      "regle": {
+        "type": "jours",
+        "min": 10
+      },
+      "icone": "event_available"
+    },
+    {
+      "id": "mois-ensemble",
+      "famille": "rendez-vous",
+      "ar": "شَهْرٌ مَعًا",
+      "fr": "Un mois ensemble",
+      "comment": "Viens 30 jours (pas forcément de suite).",
+      "regle": {
+        "type": "jours",
+        "min": 30
+      },
+      "icone": "calendar_month"
+    },
+    {
+      "id": "cent-jours",
+      "famille": "rendez-vous",
+      "ar": "مِئَةُ يَوْمٍ",
+      "fr": "Cent jours",
+      "comment": "Viens 100 jours (pas forcément de suite).",
+      "regle": {
+        "type": "jours",
+        "min": 100
+      },
+      "icone": "emoji_events"
+    },
+    {
+      "id": "peu-mais-toujours",
+      "famille": "rendez-vous",
+      "ar": "الْقَلِيلُ الدَّائِمُ",
+      "fr": "Peu, mais toujours",
+      "comment": "Fais 20 révisions « Je me souviens ».",
+      "regle": {
+        "type": "revisions",
+        "min": 20
+      },
+      "icone": "water_drop",
+      "lien": "/revision",
+      "note": "Le hadith : l'acte le plus aimé d'Allah est le plus régulier, même s'il est petit (Sahih al-Bukhari 6464, Sahih Muslim 783 ; numéros à vérifier par le comité)."
+    },
+    {
+      "id": "premiere-etoile",
+      "famille": "jeux",
+      "ar": "النَّجْمَةُ الْأُولَى",
+      "fr": "La première étoile",
+      "comment": "Gagne une pause-jeu sur ton chemin.",
+      "regle": {
+        "type": "pauses",
+        "min": 1
+      },
+      "icone": "star"
+    },
+    {
+      "id": "esprit-en-eveil",
+      "famille": "jeux",
+      "ar": "الْعَقْلُ الْيَقِظُ",
+      "fr": "L'esprit en éveil",
+      "comment": "Gagne toutes les pauses-jeux d'un chapitre.",
+      "regle": {
+        "type": "pauses-chapitre"
+      },
+      "icone": "lightbulb"
+    },
+    {
+      "id": "fruit-de-l-effort",
+      "famille": "jeux",
+      "ar": "ثَمَرَةُ الْجُهْدِ",
+      "fr": "Le fruit de l'effort",
+      "comment": "Atteins le niveau 5 dans un jeu de la salle de jeux.",
+      "regle": {
+        "type": "niveau-jeu",
+        "min": 5
+      },
+      "icone": "military_tech",
+      "lien": "/jeux"
+    }
+  ]
+}

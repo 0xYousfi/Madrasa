@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../models/quran.dart';
 import '../theme.dart';
 import '../content/contenu.dart';
+import '../models/tresors.dart';
 import 'ecoute.dart';
 
 /// Police du texte coranique (Amiri Quran, ou Amiri si elle n'est pas disponible).
@@ -91,6 +92,8 @@ class _SurahCardState extends State<SurahCard> {
     final current = _playing;
     if (!mounted) return;
     if (!_all || current == null || current >= _count) {
+      // Écoutée en entier, du premier au dernier verset.
+      if (_all && current != null && current >= _count) tresors.noter('sourate');
       setState(() {
         _playing = null;
         _all = false;

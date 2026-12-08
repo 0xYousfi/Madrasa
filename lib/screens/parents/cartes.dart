@@ -193,3 +193,44 @@ class _LevelsCard extends StatelessWidget {
     );
   }
 }
+
+/// Les trésors de l'enfant : combien, et les derniers trouvés (models/tresors.dart).
+class _TresorsCard extends StatelessWidget {
+  const _TresorsCard({required this.border, required this.store});
+
+  final Color border;
+  final ProgressStore store;
+
+  @override
+  Widget build(BuildContext context) {
+    final gagnes = TresorsStore.gagnesDe(store);
+    return SoftCard(
+      borderColor: border,
+      child: FutureBuilder(
+        future: TresorsStore.catalogue(),
+        builder: (context, snap) {
+          final tous = snap.data?.$2 ?? const <Tresor>[];
+          final derniers = [for (final t in tous) if (gagnes.containsKey(t.id)) t]
+            ..sort((a, b) => gagnes[b.id]!.compareTo(gagnes[a.id]!));
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('Ses trésors', style: titleStyle(18)),
+              const SizedBox(height: 6),
+              Text(
+                  tous.isEmpty
+                      ? '${gagnes.length} trouvés'
+                      : '${gagnes.length} trouvés sur ${tous.length}. Ils récompensent la découverte de l\'appli, '
+                          'les missions validées, les chapitres et la régularité (jamais une série perdue).',
+                  style: bodyStyle(14, weight: FontWeight.w500, color: AppColors.muted)),
+              for (final t in derniers.take(3)) ...[
+                const SizedBox(height: 6),
+                Text('• ${t.fr} (${t.ar})', style: bodyStyle(14)),
+              ],
+            ],
+          );
+        },
+      ),
+    );
+  }
+}

@@ -32,6 +32,8 @@ class _StoryState extends State<_Story> {
   void initState() {
     super.initState();
     _player.onPlayerComplete.listen((_) {
+      // Une histoire de Papi écoutée jusqu'au bout (trésor « L'oreille attentive »).
+      tresors.noter('papi-fin');
       if (mounted) setState(() => _playing = false);
     });
   }

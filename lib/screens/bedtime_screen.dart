@@ -12,6 +12,7 @@ import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/quran.dart';
+import '../models/tresors.dart';
 import '../theme.dart';
 import '../widgets/ecoute.dart';
 import '../widgets/surah_card.dart';

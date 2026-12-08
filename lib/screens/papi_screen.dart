@@ -7,6 +7,7 @@ import '../content/contenu.dart';
 import '../models/frise.dart';
 import '../models/journey.dart';
 import '../models/progress.dart';
+import '../models/tresors.dart';
 import '../theme.dart';
 import '../widgets/ecoute.dart';
 
@@ -118,6 +119,8 @@ class _HistoireState extends State<_Histoire> {
   void initState() {
     super.initState();
     _player.onPlayerComplete.listen((_) {
+      // Une histoire de Papi écoutée jusqu'au bout (trésor « L'oreille attentive »).
+      tresors.noter('papi-fin');
       if (mounted) setState(() => _playing = false);
     });
   }

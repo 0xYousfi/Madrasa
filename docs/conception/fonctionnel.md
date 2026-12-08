@@ -72,7 +72,7 @@
 - Un niveau terminé fait apparaître **les fruits**, et l'arbre grandit d'une taille (graine, pousse, arbuste, arbre…), comme les niveaux du chemin.
 - L'arbre ne perd jamais rien.
 
-**Les trésors (badges), pour plus tard**
+**Les trésors (badges)** (construits le 8 décembre 2026 : voir « Les trésors » plus bas)
 - Ils récompensent un **cap** : première leçon, première mission, un univers terminé, une sourate écoutée en entier, cinq missions validées, toutes les lettres de la barque…
 - Jamais la vitesse, jamais un nombre de jours d'affilée.
 - Beaucoup de silhouettes visibles : l'enfant voit ce qu'il peut encore découvrir et choisit son prochain objectif.
@@ -211,3 +211,21 @@ Décidé avec le porteur du projet : **une sauvegarde par code, sans serveur ni 
 - **« Écoute et retrouve »** : un verset récité d'une sourate apprise ; de quelle sourate vient-il ? (3 sourates proposées ; quand l'enfant en connaît 6, le verset peut venir du milieu de la sourate.)
 - **« Remets dans l'ordre »** : 3 moments vécus d'un même récit de la frise (4 quand l'enfant en a vécu 6), à toucher du premier au dernier.
 Tout est en voix : les questions, les réponses, « Vrai » et « Faux », les noms des sourates, les moments de la frise.
+
+## Les trésors (8 décembre 2026)
+
+Décidé avec le porteur du projet : **36 trésors**, chacun avec un **nom arabe et sa traduction française** (`assets/tresors.json`, à valider par le comité). Ils ne récompensent jamais la vitesse, et rien ne se perd : les jours et les révisions se comptent **au total**, jamais en série.
+
+- **Cinq familles :**
+  - *Découvrir l'appli* (10) : chaque trésor fait découvrir un coin de l'appli (la veillée, Papi, la halte du soir وَقْفَةُ الْمَسَاءِ, la frise, revoir une leçon, l'arbre, le coin des jeux رُكْنُ الْأَلْعَابِ, « Je me souviens », une sourate écoutée en entier) ; « J'y vais » y emmène.
+  - *Les actes, dans la vraie vie* (8) : les missions validées par le parent (1, 5, 20, 50 : jusqu'à رَوْضَةُ الْخَيْرِ, le jardin fleuri du bien), le bon caractère, la pratique, l'intention choisie 5 fois, 7 veillées finies par l'invocation du coucher.
+  - *Apprendre* (10) : les cinq chapitres (dont الْفَسِيلَةُ, le jeune arbre), toutes les lettres, 5 sourates, les deux récits de la frise vécus en entier, 5 leçons bien ancrées par la révision.
+  - *Les rendez-vous* (5) : venir 3, 10, 30 et 100 jours (pas forcément de suite), 20 révisions (الْقَلِيلُ الدَّائِمُ, peu mais toujours).
+  - *Les jeux de l'esprit* (3) : une pause-jeu gagnée, toutes les pauses d'un chapitre, le niveau 5 dans un jeu.
+- **Écran « Mes trésors »** (`/tresors`) : les trésors trouvés en couleur, les autres en ombre. Toucher un trésor : son nom, comment le trouver, la voix, « J'y vais » ou « Mon préféré ». On y va depuis l'accueil (le bouton doré, qui montre le trésor préféré) et depuis l'arbre.
+- **Annonce :** un trésor trouvé est annoncé sur l'accueil, un à la fois, avec la voix (« Tu as trouvé un trésor : … »), jamais pendant une leçon.
+- **Rétroactif :** un enfant qui avait déjà avancé reçoit les trésors qu'il mérite.
+- **Espace parents :** la carte « Ses trésors » (combien, et les 3 derniers).
+- **Voix :** `tools/voix/questions.py` (`questions/tresor-<id>.mp3` et `tresor-<id>-comment.mp3`, servies par R2).
+- Code : `lib/models/tresors.dart` (règles, enregistrement par profil), `lib/widgets/tresors_ui.dart` (icônes, annonce, écrans ouverts qui comptent), `lib/screens/tresors_screen.dart` ; tests : `test/tresors_test.dart`.
+- **Point pour le comité :** les noms arabes, et l'esprit (on apprend pour Allah, pas pour un trésor : aucune promesse de récompense divine).

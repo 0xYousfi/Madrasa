@@ -109,6 +109,12 @@ class RevisionStore extends ChangeNotifier {
   int boite(String lecon) =>
       (((_etat['fiches'] as Map<String, dynamic>?)?[lecon] as Map<String, dynamic>?)?['boite'] as int?) ?? 0;
 
+  /// Les leçons bien ancrées (boîte 3 ou plus : elles ne reviennent qu'après 3 semaines).
+  int get ancrees => [
+        for (final f in ((_etat['fiches'] as Map<String, dynamic>?) ?? const <String, dynamic>{}).values)
+          if (((f as Map<String, dynamic>)['boite'] as int? ?? 0) >= 3) f,
+      ].length;
+
   /// Le nombre de séances déjà faites.
   int get seancesFaites => ((_etat['journal'] as List?) ?? const []).length;
 

@@ -89,6 +89,9 @@ class GameStats extends ChangeNotifier {
 
   /// Le niveau actuel de l'enfant à ce jeu : son niveau adaptatif, relevé une fois
   /// à chaque nouveau palier du chemin (ensuite, il peut redescendre s'il peine).
+  /// Le plus haut niveau atteint dans un jeu de la salle de jeux (pour les trésors).
+  int niveauAtteint(String game) => ((_all()[game] as Map<String, dynamic>?)?['level'] as int?) ?? 0;
+
   int levelOf(String game, {int? maxLevel}) {
     final max = maxLevel ?? maxOf(game);
     final all = _all();

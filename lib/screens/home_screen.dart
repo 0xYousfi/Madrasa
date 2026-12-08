@@ -15,6 +15,8 @@ import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
 import '../widgets/missions_list.dart';
 import '../models/revision.dart';
+import '../models/tresors.dart';
+import '../widgets/tresors_ui.dart';
 import '../widgets/voix.dart';
 import 'parent_gate.dart';
 
@@ -191,6 +193,9 @@ class _Header extends StatelessWidget {
             ],
           ),
         ),
+        // Mes trésors : on y voit son trésor préféré.
+        const _MesTresors(),
+        const SizedBox(width: 8),
         ListenableBuilder(
           listenable: progressStore,
           builder: (context, _) => _RoundIcon(
@@ -263,6 +268,30 @@ class _RoundIcon extends StatelessWidget {
               backgroundColor: const Color(0xFFE8705F),
               child: button,
             ),
+    );
+  }
+}
+
+class _MesTresors extends StatelessWidget {
+  const _MesTresors();
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: tresors,
+      builder: (context, _) => FutureBuilder(
+        future: TresorsStore.catalogue(),
+        builder: (context, snap) {
+          final prefere = snap.data?.$2.where((t) => t.id == tresors.prefere).firstOrNull;
+          return _RoundIcon(
+            icon: prefere == null ? Icons.diamond_rounded : iconeTresor(prefere.icone),
+            label: prefere == null ? 'Mes trésors' : 'Mes trésors, mon préféré : ${prefere.fr}',
+            color: couleurTresor,
+            background: fondTresor,
+            onTap: () => Navigator.of(context).pushNamed('/tresors'),
+          );
+        },
+      ),
     );
   }
 }

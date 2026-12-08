@@ -16,6 +16,8 @@ class _GoodNightState extends State<_GoodNight> {
   @override
   void initState() {
     super.initState();
+    // Une veillée finie par l'invocation du coucher (trésor « Le sommeil en paix »).
+    tresors.noter('coucher', parJour: true);
     Future.delayed(const Duration(seconds: 12), () {
       if (mounted) widget.onClose();
     });

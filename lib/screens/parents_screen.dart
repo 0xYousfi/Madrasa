@@ -11,6 +11,7 @@ import '../models/progress.dart';
 import '../models/revision.dart';
 import '../models/sauvegarde.dart';
 import '../models/screen_time.dart';
+import '../models/tresors.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
@@ -192,6 +193,8 @@ class _ParentsScreenState extends State<ParentsScreen> {
                   ),
                   const SizedBox(height: 12),
                   _LastStepCard(border: _border, store: _store),
+                  const SizedBox(height: 12),
+                  _TresorsCard(border: _border, store: _store),
                   const SizedBox(height: 12),
                   _ScreenTimeCard(profile: viewed, border: _border),
                   const SizedBox(height: 12),

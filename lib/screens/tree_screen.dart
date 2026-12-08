@@ -134,7 +134,19 @@ class TreeScreen extends StatelessWidget {
                             ),
                         ],
                       ),
-                    const SizedBox(height: 22),
+                    const SizedBox(height: 16),
+                    OutlinedButton.icon(
+                      onPressed: () => Navigator.of(context).pushNamed('/tresors'),
+                      icon: const Icon(Icons.diamond_rounded),
+                      label: const Text('Mes trésors'),
+                      style: OutlinedButton.styleFrom(
+                        foregroundColor: const Color(0xFFB07A10),
+                        minimumSize: const Size.fromHeight(52),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(26)),
+                        textStyle: titleStyle(18),
+                      ),
+                    ),
+                    const SizedBox(height: 12),
                     SizedBox(
                       height: 58,
                       child: FilledButton(

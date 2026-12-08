@@ -171,6 +171,10 @@ def main():
             a_faire[f"questions/frise-{e['id']}"] = e['titre']
     for i, e in enumerate(ENCOURAGEMENTS, 1):
         a_faire[f'questions/bravo-{i}'] = e
+    # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.
+    for t in json.loads((ROOT / 'assets' / 'tresors.json').read_text(encoding='utf-8'))['tresors']:
+        a_faire[f"questions/tresor-{t['id']}"] = f"Tu as trouvé un trésor : {t['fr']} !"
+        a_faire[f"questions/tresor-{t['id']}-comment"] = t['comment']
     path = json.loads((ROOT / 'assets' / 'path.json').read_text(encoding='utf-8'))
     for n, lv in enumerate(path['levels'], 1):
         ch = lv.get('chapter')

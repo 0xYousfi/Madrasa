@@ -135,6 +135,7 @@ class _PassageState extends State<_Passage> {
       _play(p + 1);
     } else {
       setState(() => _playing = null);
+      if (p == _to) tresors.noter('sourate');
     }
   }
 

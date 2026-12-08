@@ -16,9 +16,10 @@ class ProgressStore extends ChangeNotifier {
   static const _veilleeBase = 'veillee';   // où en est l'enfant dans le Coran, les histoires et le bilan du soir
   static const _openedBase = 'progress.opened';   // les niveaux déjà ouverts : ils ne se referment jamais
   static const revisionBase = 'revision';   // « Je me souviens » (models/revision.dart)
+  static const tresorsBase = 'tresors';   // les trésors (models/tresors.dart)
   static const _bases = [
     _doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase, _veilleeBase,
-    _openedBase, revisionBase,
+    _openedBase, revisionBase, tresorsBase,
   ];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
