@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10109907,
+ "taille_totale": 10121558,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -940,9 +940,24 @@
    "empreinte": "36c5e38b407a7c1b"
   },
   {
+   "chemin": "assets/lessons/arabe-lettres-se-lient.json",
+   "taille": 3036,
+   "empreinte": "b97c303ffd2e6ebf"
+  },
+  {
    "chemin": "assets/lessons/arabe-mots-coran.json",
    "taille": 2967,
    "empreinte": "8c033d42640fe61b"
+  },
+  {
+   "chemin": "assets/lessons/arabe-nombres-1-5.json",
+   "taille": 2972,
+   "empreinte": "6ad92883db7fd208"
+  },
+  {
+   "chemin": "assets/lessons/arabe-nombres-6-10.json",
+   "taille": 2595,
+   "empreinte": "444c1932f71dd882"
   },
   {
    "chemin": "assets/lessons/arabe-premieres-phrases.json",
@@ -958,6 +973,11 @@
    "chemin": "assets/lessons/arabe-syllabes.json",
    "taille": 3046,
    "empreinte": "fd717b0b6c2465e0"
+  },
+  {
+   "chemin": "assets/lessons/arabe-voyelles-longues.json",
+   "taille": 2790,
+   "empreinte": "4080fe0e63579d61"
   },
   {
    "chemin": "assets/lessons/arabe-voyelles.json",
@@ -1251,8 +1271,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 3150,
-   "empreinte": "4571cf0af2fee9f3"
+   "taille": 3273,
+   "empreinte": "6196327ea14e912a"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1416,8 +1436,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 16124,
-   "empreinte": "35d2142e2c909ca3"
+   "taille": 16259,
+   "empreinte": "6ebb9b4c74feb9b6"
   },
   {
    "chemin": "assets/quran/1.json",

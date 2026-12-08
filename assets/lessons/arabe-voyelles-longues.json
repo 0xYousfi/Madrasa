@@ -1,0 +1,79 @@
+{
+  "id": "arabe-voyelles-longues",
+  "universe": "arabe",
+  "order": 20,
+  "age_group": "6-7",
+  "title": "Les voyelles longues",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu écoutes Papi réciter. Certains sons durent plus longtemps. Pourquoi ?",
+    "illustration": "voyelles_longues",
+    "illustration_alt": "Les syllabes بَا بِي بُو écrites en grand"
+  },
+  "story": "Tu connais les voyelles courtes : ba, bi, bou. Parfois, une lettre vient les allonger. La fatha avec un **ا** : on dit « baa », plus long. Comme dans **بَاب**, bab, la porte. La kasra avec un **ي** : on dit « bii ». Comme dans **فِيل**, fil, l'éléphant. La damma avec un **و** : on dit « bouu ». Comme dans **نُور**, nour, la lumière. Écoute : ba, puis baa. Tu entends la différence ? Dans le Coran, les voyelles longues font chanter les mots. **Alif, waw, ya : ils allongent la voix !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Lecture arabe : les voyelles longues (madd naturel, avec ا, و et ي)",
+      "note": "Leçon de langue. À faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Dans نُور, quelle lettre allonge le son « ou » ?",
+    "choices": [
+      {
+        "text": "و (waw)",
+        "correct": true,
+        "feedback": "Bravo ! La damma, puis و : nouur, la lumière."
+      },
+      {
+        "text": "ا (alif)",
+        "correct": false,
+        "feedback": "Le alif allonge le « a ». Et le « ou » ?"
+      },
+      {
+        "text": "ي (ya)",
+        "correct": false,
+        "feedback": "Le ya allonge le « i ». Et le « ou » ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment se lit بِي ?",
+      "choices": [
+        {
+          "text": "bii, long",
+          "correct": true,
+          "feedback": "Oui ! La kasra et le ya : bii."
+        },
+        {
+          "text": "ba",
+          "correct": false,
+          "feedback": "Regarde le petit trait : il est en dessous. Et le ya ?"
+        },
+        {
+          "text": "bou",
+          "correct": false,
+          "feedback": "Pas de boucle ici ! Le trait est en dessous."
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans فِيل, c'est le ya qui allonge le « i ».",
+      "vrai": true,
+      "feedback": "C'est vrai ! فِيل : fiil, l'éléphant."
+    }
+  ],
+  "mission": "Aujourd'hui, lis à voix haute بَا، بِي، بُو, puis trouve un mot long avec un grand.",
+  "parent_tip": "Chantez ba-baa, bi-bii, bou-bouu en tapant dans les mains : un coup court, un coup long."
+}

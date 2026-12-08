@@ -1,0 +1,79 @@
+{
+  "id": "arabe-nombres-6-10",
+  "universe": "arabe",
+  "order": 18,
+  "age_group": "6-7",
+  "title": "Je compte de 6 à 10",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "parler la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papi t'emmène au marché. Il veut dix oranges. Tu l'aides à compter, en arabe !",
+    "illustration": "nombres_6_10",
+    "illustration_alt": "Dix oranges dans un panier"
+  },
+  "story": "Tu sais compter jusqu'à khamsa : cinq. On continue ! **سِتَّة** (sitta) : six. **سَبْعَة** (sab'a) : sept. **ثَمَانِيَة** (thamaniya) : huit. **تِسْعَة** (tis'a) : neuf. **عَشَرَة** ('ashara) : dix. Dix, comme les doigts de tes deux mains ! Papi met les oranges dans le panier, une par une. Wahid, ithnan… Jusqu'où vas-tu compter ? Jusqu'à 'ashara ! **De wahid à 'ashara, je compte jusqu'à dix en arabe !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Vocabulaire arabe : les nombres de 6 à 10",
+      "note": "Leçon de langue, à l'oreille. Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Comment dit-on « dix » en arabe ?",
+    "choices": [
+      {
+        "text": "'Ashara",
+        "correct": true,
+        "feedback": "Bravo ! 'Ashara : dix, comme tes deux mains."
+      },
+      {
+        "text": "Sab'a",
+        "correct": false,
+        "feedback": "Sab'a, c'est sept. Continue à compter !"
+      },
+      {
+        "text": "Sitta",
+        "correct": false,
+        "feedback": "Sitta, c'est six. Il manque quatre doigts !"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire « sab'a » ?",
+      "choices": [
+        {
+          "text": "Sept",
+          "correct": true,
+          "feedback": "Oui ! Sab'a : sept."
+        },
+        {
+          "text": "Six",
+          "correct": false,
+          "feedback": "Six, c'est sitta. Et sab'a ?"
+        },
+        {
+          "text": "Neuf",
+          "correct": false,
+          "feedback": "Neuf, c'est tis'a. Et sab'a ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Tis'a veut dire huit.",
+      "vrai": false,
+      "feedback": "C'est faux : tis'a, c'est neuf. Huit, c'est thamaniya."
+    }
+  ],
+  "mission": "Aujourd'hui, compte jusqu'à 'ashara en arabe, sur tes deux mains.",
+  "parent_tip": "Jouez au marché : il compte les fruits en arabe jusqu'à dix. Puis comptez à l'envers, de 'ashara à wahid."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "arabe-nombres-1-5",
+  "universe": "arabe",
+  "order": 17,
+  "age_group": "6-7",
+  "title": "Je compte de 1 à 5",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "parler la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Mamie prépare des dattes pour le goûter. Elle te demande de les compter… en arabe !",
+    "illustration": "nombres_1_5",
+    "illustration_alt": "Cinq dattes alignées sur une assiette"
+  },
+  "story": "En arabe aussi, on compte sur ses doigts. Écoute bien. **وَاحِد** (wahid) : un. **اِثْنَان** (ithnan) : deux. **ثَلَاثَة** (thalatha) : trois. **أَرْبَعَة** (arba'a) : quatre. **خَمْسَة** (khamsa) : cinq. Cinq, comme les doigts d'une main. Et comme les cinq prières de la journée ! Mamie pose les dattes, une par une. Lève une main, et compte avec elle. Combien de doigts as-tu levés ? **Wahid, ithnan, thalatha, arba'a, khamsa : je compte en arabe !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Vocabulaire arabe : les nombres de 1 à 5",
+      "note": "Leçon de langue, à l'oreille. Prononciation à faire vérifier par l'enseignant."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 46 et Sahih Muslim 11, hadith de Talha ibn 'Ubaydallah",
+      "note": "« Cinq prières dans le jour et la nuit. » Appuie la phrase « les cinq prières de la journée ». Numéros à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Combien de doigts sur une main ? Dis-le en arabe !",
+    "choices": [
+      {
+        "text": "Thalatha",
+        "correct": false,
+        "feedback": "Thalatha, c'est trois. Compte encore tes doigts !"
+      },
+      {
+        "text": "Khamsa",
+        "correct": true,
+        "feedback": "Bravo ! Khamsa : cinq, comme les doigts d'une main."
+      },
+      {
+        "text": "Arba'a",
+        "correct": false,
+        "feedback": "Arba'a, c'est quatre. Il manque un doigt !"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire « thalatha » ?",
+      "choices": [
+        {
+          "text": "Trois",
+          "correct": true,
+          "feedback": "Oui ! Thalatha : trois."
+        },
+        {
+          "text": "Deux",
+          "correct": false,
+          "feedback": "Deux, c'est ithnan. Et thalatha ?"
+        },
+        {
+          "text": "Cinq",
+          "correct": false,
+          "feedback": "Cinq, c'est khamsa. Et thalatha ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Ithnan veut dire deux.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Wahid, ithnan : un, deux."
+    }
+  ],
+  "mission": "Aujourd'hui, compte tes dattes ou tes fruits en arabe, de wahid à khamsa.",
+  "parent_tip": "Montrez des doigts : il dit le nombre en arabe. Puis inversez les rôles : il montre, vous dites."
+}

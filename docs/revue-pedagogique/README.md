@@ -132,3 +132,14 @@ Les revues des leçons corrigées décrivent l'état **avant** corrections. Les 
 1. **Enregistrer une vraie voix** pour remplacer la voix de synthèse, surtout pour les lettres arabes que la voix française ne lit pas.
 2. **Faire valider par le comité** les 7 fiches de `docs/relecture/`.
 3. **Écrire les étapes « bientôt »** des parcours (Halima, le jeune berger, les invocations…).
+
+## Les leçons d'arabe du programme (9 décembre 2026)
+
+Écrites avec l'agent Enseignant d'arabe (fiches dans `docs/arabe/fiches/`).
+
+| Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
+| --- | --- | --- | --- | --- |
+| [Je compte de 1 à 5](arabe-nombres-1-5.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
+| [Je compte de 6 à 10](arabe-nombres-6-10.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
+| [Les lettres se donnent la main](arabe-lettres-se-lient.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
+| [Les voyelles longues](arabe-voyelles-longues.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |

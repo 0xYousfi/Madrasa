@@ -26,7 +26,7 @@ Les leçons ne changent pas de texte. Les ateliers (★) sont nouveaux, placés 
 | 4 | **Les lettres se donnent la main** (nouvelle leçon : début, milieu, fin) · ★ · **les syllabes** (venue du niveau 5) · ★ · soukoun et chadda · ★ |
 | 5 | **Les voyelles longues** (nouvelle leçon : ا و ي qui allongent) · ★ · mots du Coran · ★ |
 
-En tout : 4 nouvelles leçons (« bientôt » sur le chemin tant qu'elles ne sont pas écrites) et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 143 étapes.
+En tout : 4 nouvelles leçons (écrites le 9 décembre 2026 par la chaîne Enseignant d'arabe → Scénario → Sources → Pédagogue ; leurs vidéos restent à faire) et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 143 étapes.
 
 **Pour un enfant qui a déjà avancé :** ce qu'il a fait reste fait. Une leçon déplacée plus tôt est déjà faite ou s'ouvre normalement ; un atelier nouveau derrière lui apparaît « à faire » sans bloquer le niveau où il est.
 

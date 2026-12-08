@@ -205,3 +205,8 @@ atelier:a12-syllabes
 atelier:a13-soukoun-chadda
 atelier:a14-voyelles-longues
 atelier:a15-mots-coran
+# Les leçons d'arabe ajoutées le 9 décembre 2026
+lecon:arabe-nombres-1-5
+lecon:arabe-nombres-6-10
+lecon:arabe-lettres-se-lient
+lecon:arabe-voyelles-longues
