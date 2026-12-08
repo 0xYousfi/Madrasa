@@ -13,6 +13,7 @@ import '../widgets/avatar.dart';
 import '../widgets/intention_banner.dart';
 import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
+import '../widgets/missions_list.dart';
 import '../widgets/voix.dart';
 import 'parent_gate.dart';
 
@@ -188,12 +189,17 @@ class _Header extends StatelessWidget {
             ],
           ),
         ),
-        _RoundIcon(
-          icon: Icons.track_changes_rounded,
-          label: 'Mission du jour',
-          color: AppColors.sunInk,
-          background: AppColors.sunBg,
-          onTap: () => showMissionOfDay(context),
+        ListenableBuilder(
+          listenable: progressStore,
+          builder: (context, _) => _RoundIcon(
+            icon: Icons.track_changes_rounded,
+            label: 'Mission du jour',
+            color: AppColors.sunInk,
+            background: AppColors.sunBg,
+            // Les missions s'accumulent : combien attendent encore « Je l'ai faite ! ».
+            badge: missionsAFaire(),
+            onTap: () => showMissionOfDay(context),
+          ),
         ),
         const SizedBox(width: 8),
         ListenableBuilder(
@@ -247,7 +253,7 @@ class _RoundIcon extends StatelessWidget {
     );
     return Semantics(
       button: true,
-      label: badge > 0 ? '$label : $badge mission${badge > 1 ? 's' : ''} à valider' : label,
+      label: badge > 0 ? '$label : $badge en attente' : label,
       child: badge == 0
           ? button
           : Badge(

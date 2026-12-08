@@ -1,8 +1,28 @@
 import 'package:flutter/material.dart';
 
+import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../theme.dart';
+
+/// La dernière leçon faite, dans l'ordre du chemin (une pause-jeu ou un défi faits ensuite
+/// ne cachent plus sa mission).
+Future<String?> derniereLecon() async {
+  final done = progressStore.done;
+  String? last;
+  for (final l in await JourneyRepository.levels()) {
+    for (final id in l.lessonIds) {
+      if (done.contains(id)) last = id;
+    }
+  }
+  return last;
+}
+
+/// Missions des leçons faites que l'enfant n'a pas encore dit avoir faites.
+int missionsAFaire() => [
+      for (final k in progressStore.done)
+        if (!k.contains(':') && !progressStore.isClaimed(k)) k,
+    ].length;
 
 /// Toutes les missions de l'enfant qui attendent encore : celles des leçons terminées,
 /// pas encore validées par le parent. L'enfant dit « Je l'ai faite ! », puis le parent valide

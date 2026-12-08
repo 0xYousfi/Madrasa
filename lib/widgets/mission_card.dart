@@ -14,8 +14,13 @@ class MissionCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final last = progressStore.last;
-    final lessonId = last != null && !last.contains(':') ? last : null;
+    return FutureBuilder<String?>(
+      future: derniereLecon(),
+      builder: (context, snap) => _card(snap.data),
+    );
+  }
+
+  Widget _card(String? lessonId) {
     return SoftCard(
       color: AppColors.sunBg,
       borderColor: AppColors.sunLine,
@@ -102,8 +107,15 @@ class _MissionDialog extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final last = progressStore.last;
-    final lessonId = last != null && !last.contains(':') ? last : null;
+    return FutureBuilder<String?>(
+      future: derniereLecon(),
+      builder: (context, snap) => snap.connectionState != ConnectionState.done
+          ? const SizedBox.shrink()
+          : _dialog(context, snap.data),
+    );
+  }
+
+  Widget _dialog(BuildContext context, String? lessonId) {
     return Dialog(
       backgroundColor: Colors.white,
       insetPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
@@ -158,6 +170,7 @@ class _MissionDialog extends StatelessWidget {
               style: bodyStyle(17, weight: FontWeight.w700, height: 1.4)),
           const SizedBox(height: 18),
           PillButton(label: 'D\'accord', onPressed: () => Navigator.of(context).pop()),
+          const MesMissions(),
         ],
       );
 
