@@ -17,7 +17,7 @@ Retiré avant écriture : « une année toi, une année nous » (détail d'une a
 | 7 | On n'adore qu'Allah, sans mélange. | F | 109, selon as-Sa'di |
 | 8 | Et avec tout le monde, on reste juste et bon. | F | Al-Mumtahana (60), 8 |
 | 9 | Allah le dit aussi dans le Coran. | C | Renvoi au verset |
-| 10 | Je n'adore qu'Allah, et je suis bon avec tous. | C | Phrase à retenir |
+| 10 | Je n'adore qu'Allah, et je fais le bien avec tous. | C | Phrase à retenir |
 
 **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 

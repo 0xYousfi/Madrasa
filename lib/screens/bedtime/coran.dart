@@ -147,7 +147,7 @@ class _PassageState extends State<_Passage> {
 
   @override
   Widget build(BuildContext context) {
-    final verses = (widget.data['versets'] as List).cast<String>();
+    final verses = [for (final v in (widget.data['versets'] as List).cast<String>()) uthmani(v)];
     final fr = widget.translation;
     return Container(
       padding: const EdgeInsets.all(16),

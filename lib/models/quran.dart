@@ -29,7 +29,7 @@ class Surah {
   final String? translationSource;
 
   factory Surah.fromJson(Map<String, dynamic> j, {Map<String, dynamic>? translation}) {
-    final verses = (j['verses'] as List).cast<String>();
+    final verses = [for (final v in (j['verses'] as List).cast<String>()) uthmani(v)];
     final fr = (translation?['versets'] as List?)?.cast<String>();
     return Surah(
       number: j['number'] as int,
@@ -76,6 +76,11 @@ class QuranAudio {
   static String _pad(int n) => n.toString().padLeft(3, '0');
 }
 
+/// Le texte uthmani source note un tanwin de damma avec U+065E, absent de la police
+/// Amiri Quran (une case vide s'affichait, sourates 93, 97, 104, 107, 109) : on l'écrit U+064C,
+/// comme pour les vidéos (tools/videos/kit.py).
+String uthmani(String verset) => verset.replaceAll('\u065E', '\u064C');
+
 /// Texte arabe d'un passage du Coran cité par une leçon (assets/quran/cites/versets.json,
 /// produit par tools/versets_cites.py à partir du même texte uthmani que les sourates).
 class CitedPassage {
@@ -99,7 +104,7 @@ class CitedPassage {
           surah: (e.value as Map<String, dynamic>)['sourate'] as int,
           nameAr: e.value['nom'] as String,
           from: e.value['de'] as int,
-          verses: [for (final v in e.value['versets'] as List) v as String],
+          verses: [for (final v in e.value['versets'] as List) uthmani(v as String)],
         ),
     };
   }

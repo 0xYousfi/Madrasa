@@ -536,7 +536,7 @@ def plan_kafirun(film):
         ('03_sourate', mushaf(film, 109, '05', 30), ['05'], 0.6, 1.0, dict(iris=True, top=True)),
         ('04_chemins', two_paths, ['06', '07', '08'], 0.6, 1.4, dict(top=True)),
         ('05_bons', ball_garden, ['09', '10'], 0.6, 0.8, dict(top=True)),
-        ('06_retenir', R('Je n\'adore qu\'Allah, et je suis bon avec tous.', VIOLET, (LAV, 0xF8F4FF)), ['11'], 0.6, 1.8,
+        ('06_retenir', R('Je n\'adore qu\'Allah, et je fais le bien avec tous.', VIOLET, (LAV, 0xF8F4FF)), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
         ('07_question', Q(['Que répond la sourate', 'al-Kafirun au marché ?'], HAMZA), ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]

@@ -9,13 +9,13 @@ Tawhid : n'adorer qu'Allah, et être bon avec tous.
 - Valeur : tawhid, n'adorer qu'Allah, et être bon avec tous.
 - Ce que l'enfant ressent : la fermeté sur la foi et la douceur avec les autres, ensemble.
 - Image forte : le marché refusé (Ibn Hicham ; al-Kafirun).
-- Phrase à retenir : « Je n'adore qu'Allah, et je suis bon avec tous. »
+- Phrase à retenir : « Je n'adore qu'Allah, et je fais le bien avec tous. »
 - Geste : réciter al-Kafirun avant de dormir.
 
 ## Texte de la leçon
 - **Valeur :** Tawhid, n'adorer qu'Allah, et être bon avec tous.
 - **Situation :** {enfant}, ton voisin n'a pas la même religion que toi. Vous jouez souvent ensemble au ballon.
-- **Histoire :** À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate al-Kafirun. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. Je n'adore qu'Allah, et je suis bon avec tous.
+- **Histoire :** À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate al-Kafirun. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. Je n'adore qu'Allah, et je fais le bien avec tous.
 - **Question :** « Que répond la sourate al-Kafirun au marché des chefs de Quraych ? »
   - D'accord, on échange (faux)
   - **Je n'adore qu'Allah (bonne réponse)**

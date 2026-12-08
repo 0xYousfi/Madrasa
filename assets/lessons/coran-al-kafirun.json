@@ -16,7 +16,7 @@
     "illustration_alt": "Deux chemins qui partent d'un même jardin fleuri, sous un ciel clair"
   },
   "video": "coran-al-kafirun",
-  "story": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate **al-Kafirun**. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. **Je n'adore qu'Allah, et je suis bon avec tous.**",
+  "story": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate **al-Kafirun**. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. **Je n'adore qu'Allah, et je fais le bien avec tous.**",
   "surah": 109,
   "sources": [
     {
@@ -51,7 +51,7 @@
       {
         "text": "Je n'adore qu'Allah",
         "correct": true,
-        "feedback": "Oui ! On n'adore qu'Allah, et on reste bon avec tous."
+        "feedback": "Oui ! On n'adore qu'Allah, et on fait le bien avec tous."
       },
       {
         "text": "Je ne vous parle plus jamais",
