@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'screens/frise_screen.dart';
 import 'screens/ablutions_game_screen.dart';
 import 'screens/add_profile_screen.dart';
+import 'screens/atelier_screen.dart';
 import 'screens/bedtime_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
@@ -82,6 +83,9 @@ class ExplorateursApp extends StatelessWidget {
         '/papi': (_) => const PapiScreen(),
         '/revision': (_) => const RevisionScreen(),
         '/tresors': (_) => const TresorsScreen(),
+        '/atelier': (context) => AtelierScreen(
+              atelierId: ModalRoute.of(context)?.settings.arguments as String? ?? 'a01-alif-ba',
+            ),
         '/defi': (context) => ChallengeScreen(
               levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),

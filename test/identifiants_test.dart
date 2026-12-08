@@ -15,6 +15,7 @@ Set<String> identifiantsDuContenu() {
       for (final s in l['steps'] as List) ...[
         if (s['lesson'] != null) 'lecon:${s['lesson']}',
         if (s['pause'] != null) 'pause:${s['pause']}',
+        if (s['atelier'] != null) 'atelier:${s['atelier']}',
       ],
     ],
     for (final r in frise['recits'] as List)
@@ -50,6 +51,7 @@ void main() {
       for (final s in l['steps'] as List) {
         if (s['lesson'] != null) vus.add('lecon:${s['lesson']}');
         if (s['pause'] != null) vus.add('pause:${s['pause']}');
+        if (s['atelier'] != null) vus.add('atelier:${s['atelier']}');
       }
     }
     expect(vus.length, vus.toSet().length);

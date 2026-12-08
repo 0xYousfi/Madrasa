@@ -1,0 +1,215 @@
+{
+ "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma.",
+ "reussi": 5,
+ "exercices": 7,
+ "ateliers": [
+  {
+   "id": "a01-alif-ba",
+   "titre": "ا ب",
+   "nouvelles": [
+    "alif",
+    "ba"
+   ],
+   "voyelles": false,
+   "types": [
+    "ecoute-lettre",
+    "debut"
+   ]
+  },
+  {
+   "id": "a02-barque",
+   "titre": "ب ت ث",
+   "nouvelles": [
+    "ta",
+    "tha"
+   ],
+   "voyelles": false,
+   "types": [
+    "jumelles",
+    "ecoute-lettre",
+    "debut"
+   ]
+  },
+  {
+   "id": "a03-je-lis",
+   "titre": "بَ بِ بُ",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "ecoute-syllabe",
+    "lire",
+    "ecoute-syllabe",
+    "lire"
+   ]
+  },
+  {
+   "id": "a04-crochet",
+   "titre": "ج ح خ",
+   "nouvelles": [
+    "jim",
+    "hha",
+    "kha"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "debut"
+   ]
+  },
+  {
+   "id": "a05-coin",
+   "titre": "د ذ",
+   "nouvelles": [
+    "dal",
+    "dhal"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens"
+   ]
+  },
+  {
+   "id": "a06-vague-dents",
+   "titre": "ر ز س ش",
+   "nouvelles": [
+    "ra",
+    "zay",
+    "sin",
+    "shin"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens"
+   ]
+  },
+  {
+   "id": "a07-lourdes",
+   "titre": "ص ض ط ظ",
+   "nouvelles": [
+    "sad",
+    "dad",
+    "tta",
+    "dha"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens"
+   ]
+  },
+  {
+   "id": "a08-ayn-qaf",
+   "titre": "ع غ ف ق",
+   "nouvelles": [
+    "ayn",
+    "ghayn",
+    "fa",
+    "qaf"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens"
+   ]
+  },
+  {
+   "id": "a09-kaf-nun",
+   "titre": "ك ل م ن",
+   "nouvelles": [
+    "kaf",
+    "lam",
+    "mim",
+    "nun"
+   ],
+   "voyelles": true,
+   "types": [
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens",
+    "ordre"
+   ]
+  },
+  {
+   "id": "a10-alphabet",
+   "titre": "ه و ي",
+   "nouvelles": [
+    "ha",
+    "waw",
+    "ya"
+   ],
+   "voyelles": true,
+   "types": [
+    "ordre",
+    "jumelles",
+    "lire",
+    "ecoute-syllabe",
+    "sens"
+   ]
+  },
+  {
+   "id": "a11-formes",
+   "titre": "début, milieu, fin",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "place",
+    "debut",
+    "sens"
+   ]
+  },
+  {
+   "id": "a12-syllabes",
+   "titre": "كَتَبَ",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "place",
+    "sens"
+   ]
+  },
+  {
+   "id": "a13-soukoun-chadda",
+   "titre": "قُلْ رَبِّ",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens"
+   ]
+  },
+  {
+   "id": "a14-voyelles-longues",
+   "titre": "بَا بِي بُو",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens"
+   ]
+  },
+  {
+   "id": "a15-mots-coran",
+   "titre": "مَلِكِ",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens"
+   ]
+  }
+ ]
+}

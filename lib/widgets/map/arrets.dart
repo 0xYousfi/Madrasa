@@ -91,6 +91,8 @@ void openStop(BuildContext context, PathStep step, StopState state,
     final nav = Navigator.of(context);
     if (step.lessonId != null) {
       nav.pushNamed('/lecon', arguments: Review(step.lessonId!));
+    } else if (step.isAtelier) {
+      nav.pushNamed('/atelier', arguments: step.atelier);   // refaire un atelier, pour s'entraîner
     } else if (step.isPause) {
       nav.pushNamed('/jeux/${step.game}');   // sans pause-jeu : la partie ne compte pas sur le chemin
     } else if (step.game == 'ablutions') {
@@ -114,6 +116,8 @@ void openStop(BuildContext context, PathStep step, StopState state,
         Navigator.of(context).pushNamed('/revision');
       } else if (step.lessonId != null) {
         Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
+      } else if (step.isAtelier) {
+        Navigator.of(context).pushNamed('/atelier', arguments: step.atelier);
       } else if (step.isPause) {
         Navigator.of(context).pushNamed('/jeux/${step.game}', arguments: step.pause);
       } else if (step.game == 'ablutions') {

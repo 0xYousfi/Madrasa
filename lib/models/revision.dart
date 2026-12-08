@@ -130,6 +130,33 @@ class RevisionStore extends ChangeNotifier {
     _enregistrer({...e, 'fiches': fiches});
   }
 
+  // ---------- Les lettres arabes (ateliers, « Écoute et touche la lettre ») ----------
+  // Chaque lettre a sa fiche, comme une leçon : une erreur la fait revenir le lendemain.
+
+  Map<String, dynamic> get _lettres => (_etat['lettres'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
+
+  int boiteLettre(String id) => ((_lettres[id] as Map<String, dynamic>?)?['boite'] as int?) ?? 0;
+
+  void repondreLettre(String id, {required bool juste, DateTime? now}) {
+    final today = now ?? DateTime.now();
+    final e = _etat;
+    final lettres = Map<String, dynamic>.from(_lettres);
+    final avant = (lettres[id] as Map<String, dynamic>?)?['boite'] as int?;
+    // Une lettre vue pour la première fois et réussie commence en boîte 1.
+    final boite = juste ? ((avant ?? 0) + 1).clamp(0, intervalles.length - 1) : 0;
+    lettres[id] = {'boite': boite, 'retour': _jour(today.add(Duration(days: juste ? intervalles[boite] : 1)))};
+    _enregistrer({...e, 'lettres': lettres}, prevenir: false);
+  }
+
+  /// Les lettres qui reviennent aujourd'hui, les plus en retard d'abord.
+  List<String> lettresDues([DateTime? now]) {
+    final aujourdhui = _jour(now ?? DateTime.now());
+    final l = _lettres;
+    String retour(String id) => (l[id] as Map<String, dynamic>)['retour'] as String;
+    return [for (final id in l.keys) if (retour(id).compareTo(aujourdhui) <= 0) id]
+      ..sort((a, b) => retour(a).compareTo(retour(b)));
+  }
+
   /// La séance est finie : le chemin repart, et le parent la voit dans son espace.
   void terminer([DateTime? now]) {
     final e = _etat;

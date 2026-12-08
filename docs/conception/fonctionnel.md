@@ -229,3 +229,14 @@ Décidé avec le porteur du projet : **36 trésors**, chacun avec un **nom arabe
 - **Voix :** `tools/voix/questions.py` (`questions/tresor-<id>.mp3` et `tresor-<id>-comment.mp3`, servies par R2).
 - Code : `lib/models/tresors.dart` (règles, enregistrement par profil), `lib/widgets/tresors_ui.dart` (icônes, annonce, écrans ouverts qui comptent), `lib/screens/tresors_screen.dart` ; tests : `test/tresors_test.dart`.
 - **Point pour le comité :** les noms arabes, et l'esprit (on apprend pour Allah, pas pour un trésor : aucune promesse de récompense divine).
+
+## Les ateliers d'arabe (9 décembre 2026)
+
+Avec l'agent Enseignant d'arabe (`agents/enseignant-arabe.md`, programme : `docs/arabe/programme.md`).
+
+- **Sur le chemin :** après chaque leçon d'arabe, un **atelier** (icône abc) : 7 exercices courts, tout en voix, sur les lettres déjà vues. Réussi avec 5 bonnes réponses ; sinon « Presque ! On recommence ? », avec d'autres exercices. Jamais de note.
+- **Les exercices :** écouter et toucher la lettre, écouter et toucher la syllabe, les lettres jumelles, lire une syllabe, quel mot commence par…, où est la lettre dans le mot, l'ordre de l'alphabet, le sens d'un mot, lire un mot.
+- **L'alphabet plus vite :** les leçons d'arabe sont déplacées plus tôt (les voyelles au niveau 1, l'alphabet fini au niveau 3). Une leçon ou un atelier ajouté derrière un enfant qui a déjà avancé reste ouvert, sans le bloquer.
+- **La révision lettre par lettre :** chaque lettre a sa fiche ; une erreur la fait revenir le lendemain. « Je me souviens » a un troisième bonus, à tour de rôle : « Écoute et touche la lettre ».
+- Code : `lib/models/atelier.dart`, `lib/screens/atelier_screen.dart`, `lib/widgets/question_choix.dart` (la question à choix, commune avec « Je me souviens ») ; contenu : `assets/arabe/` ; voix : `tools/voix/arabe.py` ; tests : `test/atelier_test.dart`.
+

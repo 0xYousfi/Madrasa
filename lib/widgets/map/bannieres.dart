@@ -196,13 +196,13 @@ class _StopButton extends StatelessWidget {
           AppColors.sun,
           Colors.white,
           AppColors.sunText,
-          challenge ? Icons.emoji_events_rounded : (pause ? Icons.extension_rounded : Icons.play_arrow_rounded)
+          challenge ? Icons.emoji_events_rounded : (pause ? Icons.extension_rounded : (stop.step.isAtelier ? Icons.abc_rounded : Icons.play_arrow_rounded))
         ),
       StopState.open => (
           Colors.white,
           color,
           color,
-          challenge ? Icons.emoji_events_outlined : (pause ? Icons.extension_rounded : Icons.play_arrow_rounded)
+          challenge ? Icons.emoji_events_outlined : (pause ? Icons.extension_rounded : (stop.step.isAtelier ? Icons.abc_rounded : Icons.play_arrow_rounded))
         ),
       StopState.locked => (
           Colors.white,

@@ -1,4 +1,4 @@
-# Le programme d'arabe (proposition du 9 décembre 2026, à valider)
+# Le programme d'arabe (validé par le porteur du projet le 9 décembre 2026)
 
 Tenu par l'agent Enseignant d'arabe (`agents/enseignant-arabe.md`). Décidé avec le porteur du projet : **on garde toutes les leçons**, on les **déplace** plus tôt sur le chemin, on ajoute des **ateliers**, une **révision lettre par lettre**, et deux nouveaux niveaux (6 et 7) avec plus d'arabe, de Coran et de Sunna.
 
@@ -20,15 +20,24 @@ Les leçons ne changent pas de texte. Les ateliers (★) sont nouveaux, placés 
 
 | Niveau | Arabe sur le chemin, dans l'ordre |
 | --- | --- |
-| 1 | ا · ب · ★ ا ب · ت · **les voyelles** (venues du niveau 3) · ★ je lis بَ بِ بُ · ث · ★ la famille de la barque |
-| 2 | ج ح خ · ★ · د ذ · ★ · **ر ز س ش** (venue du niveau 3) · ★ |
+| 1 | ا · ب · ★ ا ب · **je compte de 1 à 5** (nouvelle) · ت · ث · ★ la famille de la barque · **les voyelles** (venues du niveau 3) · ★ je lis بَ بِ بُ |
+| 2 | ج ح خ · ★ · **je compte de 6 à 10** (nouvelle) · د ذ · ★ · **ر ز س ش** (venue du niveau 3) · ★ |
 | 3 | ص ض ط ظ · ★ · **ع غ ف ق** · ★ · **ك ل م ن** · ★ · **ه و ي** (venues du niveau 4) · ★ tout l'alphabet |
 | 4 | **Les lettres se donnent la main** (nouvelle leçon : début, milieu, fin) · ★ · **les syllabes** (venue du niveau 5) · ★ · soukoun et chadda · ★ |
 | 5 | **Les voyelles longues** (nouvelle leçon : ا و ي qui allongent) · ★ · mots du Coran · ★ · premières phrases |
 
-En tout : 2 nouvelles leçons et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 141 étapes.
+En tout : 4 nouvelles leçons (« bientôt » sur le chemin tant qu'elles ne sont pas écrites) et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 143 étapes.
 
 **Pour un enfant qui a déjà avancé :** ce qu'il a fait reste fait. Une leçon déplacée plus tôt est déjà faite ou s'ouvre normalement ; un atelier nouveau derrière lui apparaît « à faire » sans bloquer le niveau où il est.
+
+## Les nombres (décidé le 9 décembre 2026)
+
+Les nombres arrivent dès le début, à l'oreille d'abord (comme un enfant arabophone), le mot arabe affiché avec sa transcription pour le parent :
+- **Niveau 1 :** « Je compte de 1 à 5 » (وَاحِد، اِثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة), avec les 5 prières, les 5 doigts, les 3 points de ث.
+- **Niveau 2 :** « Je compte de 6 à 10 ».
+- **Niveau 3 :** les chiffres écrits en arabe (١ ٢ ٣…), dans un atelier.
+- **Niveau 7 :** jusqu'à 20 et les dizaines.
+- Dans les ateliers, l'exercice `compte` : il entend « thalatha » et touche les 3 dattes (quand les leçons des nombres seront écrites).
 
 ## Les ateliers
 
@@ -48,7 +57,8 @@ Une étape courte (2-3 minutes), **sans histoire**, avec la voix : 6 à 8 exerci
 
 Le narrateur français ne sait pas dire ع, ح, ق ou ض. Il faut **une voix arabe** pour chaque lettre, chaque syllabe (28 lettres × 3 voyelles, plus les voyelles longues et le tanwin) et chaque mot d'exemple : environ 250 petits sons.
 
-- **Proposé :** une voix arabe de synthèse tout de suite, marquée « provisoire », remplacée par tes enregistrements quand tu les fais (même principe que les hadiths de la veillée).
+- **Décidé :** la voix française provisoire en attendant les enregistrements du porteur du projet (`tools/voix/arabe.py`, sortie `medias/audio/arabe/`, même nom de fichier pour chaque son).
+- Tant que `"voix_arabe"` vaut `false` dans `assets/arabe/lettres.json`, deux lettres que la voix française dit pareil (ح et ه, ق et ك, ص et س, ط et ت, ض et د, ظ ذ et ز, ع et ا) ne sont jamais ensemble dans un exercice d'écoute : on les distingue à la vue. Quand les vrais sons sont là, on passe `"voix_arabe"` à `true`.
 
 ## Niveau 6 · Je lis (environ 26 étapes)
 
@@ -73,7 +83,7 @@ Plus 4 pauses-jeux et le défi. Les hadiths sont écrits en arabe, avec la voix 
 | Ce que je dis dans la prière | al-Layl (92) | « Allah aime le travail bien fait en toute chose » (n° 17, Muslim) |
 | أَنَا، أَنْتَ، هُوَ : moi, toi, lui | al-Balad (90) | « Faites ce que vous pouvez » (n° 9, al-Bukhari et Muslim) |
 | Ma maison, ma famille en arabe | « Seigneur, augmente ma science » (20:114) | « Chaque Subhan Allah est une aumône » (n° 25, Muslim) |
-| Compter de 1 à 10 | | |
+| Les nombres jusqu'à 20, les dizaines | | |
 | هٰذَا، هٰذِهِ : ma première phrase | | |
 
 Plus 4 pauses-jeux et le défi.

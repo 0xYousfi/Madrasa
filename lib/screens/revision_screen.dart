@@ -5,9 +5,9 @@ import '../models/revision.dart';
 import '../models/revision_seance.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/question_choix.dart';
 import '../widgets/voix.dart';
 
-part 'revision/choix.dart';
 part 'revision/ordre.dart';
 
 /// « Je me souviens » : 3 questions de leçons déjà faites, puis un bonus (« Écoute et
@@ -69,14 +69,14 @@ class _RevisionScreenState extends State<RevisionScreen> {
             }
             final Widget corps;
             if (_index < s.questions.length) {
-              corps = _Question(
+              corps = QuestionChoix(
                 key: ValueKey('q$_index'),
                 q: s.questions[_index],
                 dernier: _index + 1 >= s.taille,
                 onFini: (juste) => _suivant(s, juste: juste),
               );
             } else if (s.bonus case final QuestionRevision q) {
-              corps = _Question(
+              corps = QuestionChoix(
                   key: const ValueKey('bonus'), q: q, dernier: true, onFini: (juste) => _suivant(s, juste: juste));
             } else {
               corps = _Ordre(

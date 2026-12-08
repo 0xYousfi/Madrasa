@@ -1,9 +1,19 @@
 {
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
- "version": "2026-12-08",
+ "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10093080,
+ "taille_totale": 10109897,
  "fichiers": [
+  {
+   "chemin": "assets/arabe/ateliers.json",
+   "taille": 3211,
+   "empreinte": "5168ec0d3e395552"
+  },
+  {
+   "chemin": "assets/arabe/lettres.json",
+   "taille": 11922,
+   "empreinte": "f1ddb9d9a4a79b41"
+  },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
    "taille": 44426,
@@ -1406,8 +1416,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 14440,
-   "empreinte": "f578ec308db5f270"
+   "taille": 16124,
+   "empreinte": "e995fc84ffc1d4dd"
   },
   {
    "chemin": "assets/quran/1.json",

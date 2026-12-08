@@ -189,3 +189,19 @@ histoire:papi-souraqa
 histoire:papi-tronc
 histoire:papi-portes
 histoire:papi-abou-bakr
+# Les ateliers d'arabe (9 décembre 2026)
+atelier:a01-alif-ba
+atelier:a02-barque
+atelier:a03-je-lis
+atelier:a04-crochet
+atelier:a05-coin
+atelier:a06-vague-dents
+atelier:a07-lourdes
+atelier:a08-ayn-qaf
+atelier:a09-kaf-nun
+atelier:a10-alphabet
+atelier:a11-formes
+atelier:a12-syllabes
+atelier:a13-soukoun-chadda
+atelier:a14-voyelles-longues
+atelier:a15-mots-coran

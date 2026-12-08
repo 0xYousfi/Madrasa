@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'atelier.dart';
+
 import 'frise.dart';
 import 'lesson.dart';
 import 'progress.dart';
@@ -15,13 +17,17 @@ import 'revision.dart';
 
 /// Un choix de réponse, avec ses voix (questions/… : en ligne ; assets/… : dans l'appli).
 class ChoixRevision {
-  const ChoixRevision({required this.texte, required this.juste, required this.retour, this.voix, this.voixRetour});
+  const ChoixRevision(
+      {required this.texte, required this.juste, required this.retour, this.voix, this.voixRetour, this.retourSons = const []});
 
   final String texte;
   final bool juste;
   final String retour;
   final String? voix;
   final String? voixRetour;
+
+  /// Des sons dits après le retour (la bonne syllabe, dans un atelier d'arabe).
+  final List<String> retourSons;
 }
 
 /// Une question à choix : une question de leçon, de révision, ou « Écoute et retrouve ».
@@ -33,6 +39,9 @@ class QuestionRevision {
     required this.choix,
     this.lecon,
     this.sonAvant,
+    this.sonApres,
+    this.affiche,
+    this.lettre,
   });
 
   /// « De la leçon … », « Écoute et retrouve »…
@@ -46,6 +55,15 @@ class QuestionRevision {
 
   /// Un son à écouter avant la question (le verset d'« Écoute et retrouve »).
   final String? sonAvant;
+
+  /// Un son à écouter juste après la question (la syllabe d'un atelier d'arabe).
+  final String? sonApres;
+
+  /// Ce qu'on montre en grand (une lettre, une syllabe, un mot arabe).
+  final String? affiche;
+
+  /// La lettre révisée (sa fiche avance ou recule selon la réponse), ou null.
+  final String? lettre;
 }
 
 /// « Remets dans l'ordre » : des moments de la frise, à toucher du premier au dernier.
@@ -83,9 +101,12 @@ class SeanceRevision {
     }
     Object? bonus;
     try {
-      // On alterne : une séance sur deux « Écoute et retrouve », l'autre « Remets dans l'ordre ».
-      final pair = revisions.seancesFaites.isEven;
-      bonus = pair ? (await _ecoute(r) ?? await _ordre(r)) : (await _ordre(r) ?? await _ecoute(r));
+      // À tour de rôle : « Écoute et retrouve », « Remets dans l'ordre », « Écoute et touche la lettre ».
+      final bonus3 = <Future<Object?> Function()>[() => _ecoute(r), () => _ordre(r), () => ecouteLettre(r)];
+      final debut = revisions.seancesFaites % 3;
+      for (var k = 0; k < 3 && bonus == null; k++) {
+        bonus = await bonus3[(debut + k) % 3]();
+      }
     } catch (_) {
       bonus = null;
     }

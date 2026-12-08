@@ -7,6 +7,7 @@ class PathStep {
     this.lessonId,
     this.game,
     this.pause,
+    this.atelier,
     this.challengeLevel,
   });
 
@@ -22,6 +23,11 @@ class PathStep {
 
   bool get isPause => pause != null;
 
+  /// Atelier d'arabe (assets/arabe/ateliers.json) : des exercices courts, avec la voix.
+  final String? atelier;
+
+  bool get isAtelier => atelier != null;
+
   /// Pour un défi de fin de niveau : l'identifiant du niveau.
   final String? challengeLevel;
 
@@ -30,6 +36,7 @@ class PathStep {
   /// Clé enregistrée dans la progression, ou null si l'étape n'est pas encore écrite.
   String? get key =>
       lessonId ??
+      (atelier != null ? 'atelier:$atelier' : null) ??
       (pause != null
           ? 'pause:$pause'
           : (game != null ? 'jeu:$game' : (challengeLevel != null ? 'defi:$challengeLevel' : null)));
@@ -42,6 +49,7 @@ class PathStep {
         lessonId: j['lesson'] as String?,
         game: j['game'] as String?,
         pause: j['pause'] as String?,
+        atelier: j['atelier'] as String?,
       );
 }
 

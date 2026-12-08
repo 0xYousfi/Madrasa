@@ -171,6 +171,24 @@ def main():
             a_faire[f"questions/frise-{e['id']}"] = e['titre']
     for i, e in enumerate(ENCOURAGEMENTS, 1):
         a_faire[f'questions/bravo-{i}'] = e
+    # Les ateliers d'arabe (lib/models/atelier.dart) : les consignes et les retours.
+    a_faire.update({
+        'questions/atelier-ecoute-lettre': 'Écoute, et touche la bonne lettre.',
+        'questions/atelier-ecoute-syllabe': 'Écoute, et touche ce que tu entends.',
+        'questions/atelier-jumelles': 'Touche la lettre…',
+        'questions/atelier-lire': 'Comment se lit cette syllabe ?',
+        'questions/atelier-debut': 'Quel mot commence par cette lettre ? Regarde à droite.',
+        'questions/atelier-place': 'Où est cette lettre dans le mot ?',
+        'questions/atelier-au-debut': 'Au début.',
+        'questions/atelier-au-milieu': 'Au milieu.',
+        'questions/atelier-a-la-fin': 'À la fin.',
+        'questions/atelier-ordre': "Dans l'alphabet, quelle lettre vient juste après ?",
+        'questions/atelier-sens': 'Que veut dire ce mot ?',
+        'questions/atelier-lire-mot': 'Comment se lit ce mot ?',
+        'questions/atelier-regarde': "Regarde bien, et écoute : c'était…",
+        'questions/atelier-reussi': 'Bravo ! Atelier réussi. Ton arabe grandit !',
+        'questions/atelier-encore': "Presque ! On recommence, avec d'autres exercices ?",
+    })
     # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.
     for t in json.loads((ROOT / 'assets' / 'tresors.json').read_text(encoding='utf-8'))['tresors']:
         a_faire[f"questions/tresor-{t['id']}"] = f"Tu as trouvé un trésor : {t['fr']} !"

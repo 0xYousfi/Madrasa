@@ -28,6 +28,7 @@ flutter:
     - assets/contenu.json
     - assets/frise.json
     - assets/tresors.json
+    - assets/arabe/
     - assets/veillee.json
     - assets/histoires_soir.json
     - assets/coran_du_soir.json

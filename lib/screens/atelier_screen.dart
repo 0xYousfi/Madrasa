@@ -1,0 +1,143 @@
+import 'package:flutter/material.dart';
+
+import '../models/atelier.dart';
+import '../models/progress.dart';
+import '../models/revision_seance.dart';
+import '../models/universes.dart';
+import '../theme.dart';
+import '../widgets/common.dart';
+import '../widgets/question_choix.dart';
+import '../widgets/voix.dart';
+
+/// Un atelier d'arabe (docs/arabe/programme.md) : 7 exercices courts, tout en voix, sur les
+/// lettres déjà vues. Réussi avec 5 bonnes réponses : l'étape est faite sur le chemin.
+/// Sinon, on recommence tout de suite, avec d'autres exercices. Jamais de note affichée.
+class AtelierScreen extends StatefulWidget {
+  const AtelierScreen({super.key, required this.atelierId});
+
+  final String atelierId;
+
+  @override
+  State<AtelierScreen> createState() => _AtelierScreenState();
+}
+
+class _AtelierScreenState extends State<AtelierScreen> {
+  late Future<(AtelierDef, List<QuestionRevision>)?> _serie = preparerAtelier(widget.atelierId);
+  int _index = 0;
+  int _justes = 0;
+  bool? _reussi;
+  int _tour = 0;
+
+  @override
+  void dispose() {
+    Voix.arreter();
+    super.dispose();
+  }
+
+  Future<void> _suivant(AtelierDef def, int total, bool juste) async {
+    if (juste) _justes++;
+    if (_index + 1 < total) {
+      setState(() => _index++);
+      return;
+    }
+    final a = await Arabe.load();
+    final ok = _justes >= (total < a.exercices ? total - 2 : a.reussi);
+    if (ok) progressStore.markDone(def.cle);
+    if (!mounted) return;
+    setState(() => _reussi = ok);
+    Voix.jouer([ok ? 'questions/atelier-reussi.mp3' : 'questions/atelier-encore.mp3']);
+  }
+
+  void _recommencer() {
+    setState(() {
+      _serie = preparerAtelier(widget.atelierId);
+      _index = 0;
+      _justes = 0;
+      _reussi = null;
+      _tour++;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final couleur = universeById('arabe').fg;
+    return Scaffold(
+      backgroundColor: AppColors.ground,
+      body: SafeArea(
+        child: FutureBuilder(
+          future: _serie,
+          builder: (context, snap) {
+            if (snap.connectionState != ConnectionState.done) {
+              return const Center(child: CircularProgressIndicator());
+            }
+            final data = snap.data;
+            if (data == null || data.$2.isEmpty) {
+              return _fin(context, 'Cet atelier arrive bientôt.', reussi: true);
+            }
+            final (def, questions) = data;
+            if (_reussi == true) {
+              return _fin(context, 'Bravo ! Atelier réussi : $_justes bonnes réponses sur ${questions.length}.', reussi: true);
+            }
+            if (_reussi == false) {
+              return _fin(context, 'Presque ! On recommence, avec d\'autres exercices ?', reussi: false);
+            }
+            return ListView(
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
+              children: [
+                Row(
+                  children: [
+                    IconButton(
+                      tooltip: 'Fermer',
+                      onPressed: () => Navigator.of(context).maybePop(),
+                      icon: const Icon(Icons.close_rounded, color: AppColors.muted),
+                    ),
+                    const Spacer(),
+                    Text('${_index + 1} sur ${questions.length}',
+                        style: bodyStyle(14, weight: FontWeight.w800, color: AppColors.muted)),
+                  ],
+                ),
+                Row(
+                  children: [
+                    Icon(Icons.abc_rounded, color: couleur, size: 30),
+                    const SizedBox(width: 8),
+                    Expanded(child: Text('Atelier d\'arabe', style: titleStyle(24, color: couleur))),
+                  ],
+                ),
+                const SizedBox(height: 6),
+                QuestionChoix(
+                  key: ValueKey('a$_tour-$_index'),
+                  q: questions[_index],
+                  dernier: _index + 1 >= questions.length,
+                  couleur: couleur,
+                  onFini: (juste) => _suivant(def, questions.length, juste),
+                ),
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+
+  Widget _fin(BuildContext context, String message, {required bool reussi}) {
+    return Padding(
+      padding: const EdgeInsets.all(24),
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(reussi ? Icons.emoji_events_rounded : Icons.refresh_rounded, color: AppColors.sunInk, size: 64),
+          const SizedBox(height: 16),
+          Text(message, textAlign: TextAlign.center, style: titleStyle(22)),
+          const SizedBox(height: 24),
+          if (reussi)
+            PillButton(label: 'Continuer mon chemin', onPressed: () => Navigator.of(context).maybePop())
+          else ...[
+            PillButton(label: 'Recommencer', onPressed: _recommencer),
+            const SizedBox(height: 10),
+            TextButton(onPressed: () => Navigator.of(context).maybePop(), child: const Text('Plus tard')),
+          ],
+        ],
+      ),
+    );
+  }
+}

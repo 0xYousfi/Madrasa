@@ -1,0 +1,755 @@
+{
+ "note": "Les lettres et les mots des ateliers d'arabe (agent Enseignant d'arabe, docs/arabe/programme.md). « dit » : ce que dit la voix française provisoire. « oreille » : les lettres que la voix française dit pareil ne sont jamais mises ensemble dans un exercice d'écoute, tant que voix_arabe est false.",
+ "voix_arabe": false,
+ "lettres": [
+  {
+   "id": "alif",
+   "lettre": "ا",
+   "nom": "alif",
+   "oreille": "a",
+   "famille": "alif",
+   "lie": false,
+   "lecon": "arabe-01-lettre-alif",
+   "syllabes": {
+    "a": "أَ",
+    "i": "إِ",
+    "u": "أُ"
+   },
+   "dit": {
+    "a": "a",
+    "i": "i",
+    "u": "ou"
+   }
+  },
+  {
+   "id": "ba",
+   "lettre": "ب",
+   "nom": "ba",
+   "oreille": "b",
+   "famille": "barque",
+   "lie": true,
+   "lecon": "arabe-02-lettre-ba",
+   "syllabes": {
+    "a": "بَ",
+    "i": "بِ",
+    "u": "بُ"
+   },
+   "dit": {
+    "a": "ba",
+    "i": "bi",
+    "u": "bou"
+   }
+  },
+  {
+   "id": "ta",
+   "lettre": "ت",
+   "nom": "ta",
+   "oreille": "t",
+   "famille": "barque",
+   "lie": true,
+   "lecon": "arabe-lettre-ta",
+   "syllabes": {
+    "a": "تَ",
+    "i": "تِ",
+    "u": "تُ"
+   },
+   "dit": {
+    "a": "ta",
+    "i": "ti",
+    "u": "tou"
+   }
+  },
+  {
+   "id": "tha",
+   "lettre": "ث",
+   "nom": "tha",
+   "oreille": "t",
+   "famille": "barque",
+   "lie": true,
+   "lecon": "arabe-lettre-tha",
+   "syllabes": {
+    "a": "ثَ",
+    "i": "ثِ",
+    "u": "ثُ"
+   },
+   "dit": {
+    "a": "tha",
+    "i": "thi",
+    "u": "thou"
+   }
+  },
+  {
+   "id": "jim",
+   "lettre": "ج",
+   "nom": "jim",
+   "oreille": "dj",
+   "famille": "crochet",
+   "lie": true,
+   "lecon": "arabe-lettres-jim-ha-kha",
+   "syllabes": {
+    "a": "جَ",
+    "i": "جِ",
+    "u": "جُ"
+   },
+   "dit": {
+    "a": "dja",
+    "i": "dji",
+    "u": "djou"
+   }
+  },
+  {
+   "id": "hha",
+   "lettre": "ح",
+   "nom": "ha",
+   "oreille": "a",
+   "famille": "crochet",
+   "lie": true,
+   "lecon": "arabe-lettres-jim-ha-kha",
+   "syllabes": {
+    "a": "حَ",
+    "i": "حِ",
+    "u": "حُ"
+   },
+   "dit": {
+    "a": "ha",
+    "i": "hi",
+    "u": "hou"
+   }
+  },
+  {
+   "id": "kha",
+   "lettre": "خ",
+   "nom": "kha",
+   "oreille": "kh",
+   "famille": "crochet",
+   "lie": true,
+   "lecon": "arabe-lettres-jim-ha-kha",
+   "syllabes": {
+    "a": "خَ",
+    "i": "خِ",
+    "u": "خُ"
+   },
+   "dit": {
+    "a": "kha",
+    "i": "khi",
+    "u": "khou"
+   }
+  },
+  {
+   "id": "dal",
+   "lettre": "د",
+   "nom": "dal",
+   "oreille": "d",
+   "famille": "coin",
+   "lie": false,
+   "lecon": "arabe-lettres-dal-dhal",
+   "syllabes": {
+    "a": "دَ",
+    "i": "دِ",
+    "u": "دُ"
+   },
+   "dit": {
+    "a": "da",
+    "i": "di",
+    "u": "dou"
+   }
+  },
+  {
+   "id": "dhal",
+   "lettre": "ذ",
+   "nom": "dhal",
+   "oreille": "z",
+   "famille": "coin",
+   "lie": false,
+   "lecon": "arabe-lettres-dal-dhal",
+   "syllabes": {
+    "a": "ذَ",
+    "i": "ذِ",
+    "u": "ذُ"
+   },
+   "dit": {
+    "a": "dha",
+    "i": "dhi",
+    "u": "dhou"
+   }
+  },
+  {
+   "id": "ra",
+   "lettre": "ر",
+   "nom": "ra",
+   "oreille": "r",
+   "famille": "vague",
+   "lie": false,
+   "lecon": "arabe-lettres-ra-zay-sin-shin",
+   "syllabes": {
+    "a": "رَ",
+    "i": "رِ",
+    "u": "رُ"
+   },
+   "dit": {
+    "a": "ra",
+    "i": "ri",
+    "u": "rou"
+   }
+  },
+  {
+   "id": "zay",
+   "lettre": "ز",
+   "nom": "zay",
+   "oreille": "z",
+   "famille": "vague",
+   "lie": false,
+   "lecon": "arabe-lettres-ra-zay-sin-shin",
+   "syllabes": {
+    "a": "زَ",
+    "i": "زِ",
+    "u": "زُ"
+   },
+   "dit": {
+    "a": "za",
+    "i": "zi",
+    "u": "zou"
+   }
+  },
+  {
+   "id": "sin",
+   "lettre": "س",
+   "nom": "sin",
+   "oreille": "s",
+   "famille": "dents",
+   "lie": true,
+   "lecon": "arabe-lettres-ra-zay-sin-shin",
+   "syllabes": {
+    "a": "سَ",
+    "i": "سِ",
+    "u": "سُ"
+   },
+   "dit": {
+    "a": "sa",
+    "i": "si",
+    "u": "sou"
+   }
+  },
+  {
+   "id": "shin",
+   "lettre": "ش",
+   "nom": "chin",
+   "oreille": "ch",
+   "famille": "dents",
+   "lie": true,
+   "lecon": "arabe-lettres-ra-zay-sin-shin",
+   "syllabes": {
+    "a": "شَ",
+    "i": "شِ",
+    "u": "شُ"
+   },
+   "dit": {
+    "a": "cha",
+    "i": "chi",
+    "u": "chou"
+   }
+  },
+  {
+   "id": "sad",
+   "lettre": "ص",
+   "nom": "sad",
+   "oreille": "s",
+   "famille": "boucle-dent",
+   "lie": true,
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "syllabes": {
+    "a": "صَ",
+    "i": "صِ",
+    "u": "صُ"
+   },
+   "dit": {
+    "a": "sa",
+    "i": "si",
+    "u": "sou"
+   }
+  },
+  {
+   "id": "dad",
+   "lettre": "ض",
+   "nom": "dad",
+   "oreille": "d",
+   "famille": "boucle-dent",
+   "lie": true,
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "syllabes": {
+    "a": "ضَ",
+    "i": "ضِ",
+    "u": "ضُ"
+   },
+   "dit": {
+    "a": "da",
+    "i": "di",
+    "u": "dou"
+   }
+  },
+  {
+   "id": "tta",
+   "lettre": "ط",
+   "nom": "ta",
+   "oreille": "t",
+   "famille": "boucle-baton",
+   "lie": true,
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "syllabes": {
+    "a": "طَ",
+    "i": "طِ",
+    "u": "طُ"
+   },
+   "dit": {
+    "a": "ta",
+    "i": "ti",
+    "u": "tou"
+   }
+  },
+  {
+   "id": "dha",
+   "lettre": "ظ",
+   "nom": "dha",
+   "oreille": "z",
+   "famille": "boucle-baton",
+   "lie": true,
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "syllabes": {
+    "a": "ظَ",
+    "i": "ظِ",
+    "u": "ظُ"
+   },
+   "dit": {
+    "a": "dha",
+    "i": "dhi",
+    "u": "dhou"
+   }
+  },
+  {
+   "id": "ayn",
+   "lettre": "ع",
+   "nom": "ayn",
+   "oreille": "a",
+   "famille": "ayn",
+   "lie": true,
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "syllabes": {
+    "a": "عَ",
+    "i": "عِ",
+    "u": "عُ"
+   },
+   "dit": {
+    "a": "a",
+    "i": "i",
+    "u": "ou"
+   }
+  },
+  {
+   "id": "ghayn",
+   "lettre": "غ",
+   "nom": "ghayn",
+   "oreille": "gh",
+   "famille": "ayn",
+   "lie": true,
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "syllabes": {
+    "a": "غَ",
+    "i": "غِ",
+    "u": "غُ"
+   },
+   "dit": {
+    "a": "gha",
+    "i": "ghi",
+    "u": "ghou"
+   }
+  },
+  {
+   "id": "fa",
+   "lettre": "ف",
+   "nom": "fa",
+   "oreille": "f",
+   "famille": "fa-qaf",
+   "lie": true,
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "syllabes": {
+    "a": "فَ",
+    "i": "فِ",
+    "u": "فُ"
+   },
+   "dit": {
+    "a": "fa",
+    "i": "fi",
+    "u": "fou"
+   }
+  },
+  {
+   "id": "qaf",
+   "lettre": "ق",
+   "nom": "qaf",
+   "oreille": "k",
+   "famille": "fa-qaf",
+   "lie": true,
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "syllabes": {
+    "a": "قَ",
+    "i": "قِ",
+    "u": "قُ"
+   },
+   "dit": {
+    "a": "ka",
+    "i": "ki",
+    "u": "kou"
+   }
+  },
+  {
+   "id": "kaf",
+   "lettre": "ك",
+   "nom": "kaf",
+   "oreille": "k",
+   "famille": "kaf",
+   "lie": true,
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "syllabes": {
+    "a": "كَ",
+    "i": "كِ",
+    "u": "كُ"
+   },
+   "dit": {
+    "a": "ka",
+    "i": "ki",
+    "u": "kou"
+   }
+  },
+  {
+   "id": "lam",
+   "lettre": "ل",
+   "nom": "lam",
+   "oreille": "l",
+   "famille": "lam",
+   "lie": true,
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "syllabes": {
+    "a": "لَ",
+    "i": "لِ",
+    "u": "لُ"
+   },
+   "dit": {
+    "a": "la",
+    "i": "li",
+    "u": "lou"
+   }
+  },
+  {
+   "id": "mim",
+   "lettre": "م",
+   "nom": "mim",
+   "oreille": "m",
+   "famille": "mim",
+   "lie": true,
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "syllabes": {
+    "a": "مَ",
+    "i": "مِ",
+    "u": "مُ"
+   },
+   "dit": {
+    "a": "ma",
+    "i": "mi",
+    "u": "mou"
+   }
+  },
+  {
+   "id": "nun",
+   "lettre": "ن",
+   "nom": "noun",
+   "oreille": "n",
+   "famille": "barque",
+   "lie": true,
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "syllabes": {
+    "a": "نَ",
+    "i": "نِ",
+    "u": "نُ"
+   },
+   "dit": {
+    "a": "na",
+    "i": "ni",
+    "u": "nou"
+   }
+  },
+  {
+   "id": "ha",
+   "lettre": "ه",
+   "nom": "ha",
+   "oreille": "a",
+   "famille": "ha",
+   "lie": true,
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "syllabes": {
+    "a": "هَ",
+    "i": "هِ",
+    "u": "هُ"
+   },
+   "dit": {
+    "a": "ha",
+    "i": "hi",
+    "u": "hou"
+   }
+  },
+  {
+   "id": "waw",
+   "lettre": "و",
+   "nom": "waw",
+   "oreille": "w",
+   "famille": "waw",
+   "lie": false,
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "syllabes": {
+    "a": "وَ",
+    "i": "وِ",
+    "u": "وُ"
+   },
+   "dit": {
+    "a": "oua",
+    "i": "oui",
+    "u": "ouou"
+   }
+  },
+  {
+   "id": "ya",
+   "lettre": "ي",
+   "nom": "ya",
+   "oreille": "y",
+   "famille": "barque",
+   "lie": true,
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "syllabes": {
+    "a": "يَ",
+    "i": "يِ",
+    "u": "يُ"
+   },
+   "dit": {
+    "a": "ya",
+    "i": "yi",
+    "u": "you"
+   }
+  }
+ ],
+ "mots": [
+  {
+   "mot": "أَسَد",
+   "dit": "assad",
+   "sens": "le lion"
+  },
+  {
+   "mot": "بَاب",
+   "dit": "bab",
+   "sens": "la porte"
+  },
+  {
+   "mot": "بَيْت",
+   "dit": "bayt",
+   "sens": "la maison"
+  },
+  {
+   "mot": "تَمْر",
+   "dit": "tamr",
+   "sens": "la datte"
+  },
+  {
+   "mot": "تِين",
+   "dit": "tine",
+   "sens": "la figue"
+  },
+  {
+   "mot": "جَمَل",
+   "dit": "djamal",
+   "sens": "le chameau"
+  },
+  {
+   "mot": "حَلِيب",
+   "dit": "halib",
+   "sens": "le lait"
+  },
+  {
+   "mot": "خُبْز",
+   "dit": "khoubz",
+   "sens": "le pain"
+  },
+  {
+   "mot": "دُبّ",
+   "dit": "doubb",
+   "sens": "l'ours"
+  },
+  {
+   "mot": "ذَهَب",
+   "dit": "dhahab",
+   "sens": "l'or"
+  },
+  {
+   "mot": "رُمَّان",
+   "dit": "roumman",
+   "sens": "la grenade"
+  },
+  {
+   "mot": "زَيْتُون",
+   "dit": "zaytoun",
+   "sens": "l'olive"
+  },
+  {
+   "mot": "سَمَك",
+   "dit": "samak",
+   "sens": "le poisson"
+  },
+  {
+   "mot": "شَمْس",
+   "dit": "chams",
+   "sens": "le soleil"
+  },
+  {
+   "mot": "صُنْدُوق",
+   "dit": "soundouq",
+   "sens": "la boîte"
+  },
+  {
+   "mot": "ضِفْدَع",
+   "dit": "difda",
+   "sens": "la grenouille"
+  },
+  {
+   "mot": "طَبْل",
+   "dit": "tabl",
+   "sens": "le tambour"
+  },
+  {
+   "mot": "ظَرْف",
+   "dit": "dharf",
+   "sens": "l'enveloppe"
+  },
+  {
+   "mot": "عِنَب",
+   "dit": "inab",
+   "sens": "le raisin"
+  },
+  {
+   "mot": "فِيل",
+   "dit": "fil",
+   "sens": "l'éléphant"
+  },
+  {
+   "mot": "قَمَر",
+   "dit": "qamar",
+   "sens": "la lune"
+  },
+  {
+   "mot": "كِتَاب",
+   "dit": "kitab",
+   "sens": "le livre"
+  },
+  {
+   "mot": "لَيْمُون",
+   "dit": "laymoun",
+   "sens": "le citron"
+  },
+  {
+   "mot": "مَوْز",
+   "dit": "mawz",
+   "sens": "la banane"
+  },
+  {
+   "mot": "هِلَال",
+   "dit": "hilal",
+   "sens": "le croissant de lune"
+  },
+  {
+   "mot": "كَتَبَ",
+   "dit": "kataba",
+   "sens": "il a écrit"
+  },
+  {
+   "mot": "جَلَسَ",
+   "dit": "djalasa",
+   "sens": "il s'est assis"
+  },
+  {
+   "mot": "ذَهَبَ",
+   "dit": "dhahaba",
+   "sens": "il est parti"
+  },
+  {
+   "mot": "قُلْ",
+   "dit": "qoul",
+   "sens": "dis !"
+  },
+  {
+   "mot": "رَبِّ",
+   "dit": "rabbi",
+   "sens": "Seigneur"
+  },
+  {
+   "mot": "مَلِكِ",
+   "dit": "maliki",
+   "sens": "Roi"
+  },
+  {
+   "mot": "أُمّ",
+   "dit": "oumm",
+   "sens": "maman"
+  },
+  {
+   "mot": "بَحْر",
+   "dit": "bahr",
+   "sens": "la mer"
+  },
+  {
+   "mot": "نُور",
+   "dit": "nour",
+   "sens": "la lumière"
+  },
+  {
+   "mot": "قَلَم",
+   "dit": "qalam",
+   "sens": "le crayon"
+  },
+  {
+   "mot": "وَلَد",
+   "dit": "walad",
+   "sens": "le garçon"
+  },
+  {
+   "mot": "شَجَرَة",
+   "dit": "chadjara",
+   "sens": "l'arbre"
+  },
+  {
+   "mot": "سَمَاء",
+   "dit": "sama",
+   "sens": "le ciel"
+  },
+  {
+   "mot": "مَاء",
+   "dit": "ma",
+   "sens": "l'eau"
+  },
+  {
+   "mot": "نَجْم",
+   "dit": "nadjm",
+   "sens": "l'étoile"
+  },
+  {
+   "mot": "عَيْن",
+   "dit": "ayn",
+   "sens": "l'œil"
+  },
+  {
+   "mot": "يَد",
+   "dit": "yad",
+   "sens": "la main"
+  },
+  {
+   "mot": "فَم",
+   "dit": "fam",
+   "sens": "la bouche"
+  }
+ ]
+}
