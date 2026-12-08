@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire جَمَل (jamal) ?",
+      "choices": [
+        {
+          "text": "Le chameau",
+          "correct": true,
+          "feedback": "Oui ! Comme ج, avec son point dans le ventre."
+        },
+        {
+          "text": "Le lait",
+          "correct": false,
+          "feedback": "Le lait, c'est حَلِيب ! Et جَمَل ?"
+        },
+        {
+          "text": "Le pain",
+          "correct": false,
+          "feedback": "Le pain, c'est خُبْز ! Et جَمَل ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre ح a un point au-dessus.",
+      "vrai": false,
+      "feedback": "C'est faux : ح n'a pas de point. Celle qui a un point au-dessus, c'est خ."
+    }
+  ],
   "mission": "Aujourd'hui, trace ج, ح et خ, et montre à un parent où est le point de chacune.",
   "parent_tip": "Jouez à « Où est le point ? » : dites « chameau », « lait » ou « pain », et il montre la lettre du début. Au repas, nommez ensemble le pain et le lait en arabe."
 }

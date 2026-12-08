@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "À quoi ressemble la lune à la fin de ses étapes ?",
+      "choices": [
+        {
+          "text": "À une vieille branche de palmier",
+          "correct": true,
+          "feedback": "Oui ! Toute fine et courbée."
+        },
+        {
+          "text": "À un carré",
+          "correct": false,
+          "feedback": "Non ! Toute fine et courbée, comme quoi ?"
+        },
+        {
+          "text": "À un grand ballon",
+          "correct": false,
+          "feedback": "Ça, c'est la pleine lune ! Et à la fin ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le soleil rattrape parfois la lune.",
+      "vrai": false,
+      "feedback": "C'est faux : le soleil ne rattrape jamais la lune. Allah a tout réglé."
+    }
+  ],
   "mission": "Ce soir, regarde la lune avec un parent, dessine sa forme, et dis « Subhan Allah ».",
   "parent_tip": "Pendant une semaine, dessinez la lune chaque soir sur le même papier. Expliquez-lui que c'est la lumière du soleil qui l'éclaire plus ou moins."
 }

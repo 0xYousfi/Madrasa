@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelait le parent pauvre qu'aidait Abou Bakr ?",
+      "choices": [
+        {
+          "text": "Mistah",
+          "correct": true,
+          "feedback": "Oui ! Abou Bakr lui a pardonné."
+        },
+        {
+          "text": "Bilal",
+          "correct": false,
+          "feedback": "Non ! Comment s'appelait-il ?"
+        },
+        {
+          "text": "Zayd",
+          "correct": false,
+          "feedback": "Non ! Comment s'appelait-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui pardonne, Allah augmente son honneur.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+    }
+  ],
   "mission": "Aujourd'hui, pardonne à quelqu'un qui t'a fait de la peine. Puis demande à Allah de te pardonner aussi.",
   "parent_tip": "Ne racontez pas le détail de l'affaire : « des paroles très blessantes » suffit à cet âge. Pardonner ne veut pas dire accepter d'être maltraité : si un enfant fait mal souvent, on en parle à un adulte. Le soir, demandez : « As-tu pardonné à quelqu'un aujourd'hui ? »"
 }

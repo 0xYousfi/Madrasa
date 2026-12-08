@@ -69,6 +69,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment appelle-t-on le repas au coucher du soleil, pendant le Ramadan ?",
+      "choices": [
+        {
+          "text": "L'iftar",
+          "correct": true,
+          "feedback": "Oui ! On rompt le jeûne."
+        },
+        {
+          "text": "La khoutba",
+          "correct": false,
+          "feedback": "La khoutba, c'est le discours du vendredi ! Et le repas ?"
+        },
+        {
+          "text": "Le siwak",
+          "correct": false,
+          "feedback": "Le siwak, c'est pour les dents ! Et le repas ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Coran a commencé à descendre pendant le Ramadan.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'est pour ça que ce mois est si spécial."
+    }
+  ],
   "mission": "Aujourd'hui, renonce à une petite chose pour Allah : un bonbon, un écran, une dispute. Et ce soir, partage des dattes en famille.",
   "parent_tip": "Avant la puberté, l'enfant n'est pas tenu de jeûner. Les compagnons entraînaient pourtant leurs enfants, avec des jouets pour les aider à patienter (al-Bukhari 1960). Une demi-journée, un goûter sauté : à son rythme, avec beaucoup d'encouragements."
 }

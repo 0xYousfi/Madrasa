@@ -69,6 +69,25 @@ void main() {
         }
       });
 
+      test('les questions de révision sont bien formées (« Je me souviens »)', () {
+        for (final q in lesson.revision) {
+          expect(['choix', 'vrai_faux'], contains(q.type));
+          expect([2, 3], contains(q.difficulte));
+          expect(q.prompt.trim(), isNotEmpty);
+          if (q.vraiFaux) {
+            expect(q.vrai, isNotNull);
+            expect(q.feedback.trim(), isNotEmpty);
+          } else {
+            expect(q.choices.length, inInclusiveRange(2, 4));
+            expect(q.choices.where((c) => c.correct).length, 1);
+            for (final c in q.choices) {
+              expect(c.text.trim(), isNotEmpty);
+              expect(c.feedback.trim(), isNotEmpty);
+            }
+          }
+        }
+      });
+
       test('2 à 4 choix, exactement un correct', () {
         expect(lesson.choices.length, inInclusiveRange(2, 4));
         expect(lesson.choices.where((c) => c.correct).length, 1);

@@ -69,6 +69,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel livre Allah a-t-Il donné à Moussa ?",
+      "choices": [
+        {
+          "text": "La Tawrat",
+          "correct": true,
+          "feedback": "Oui ! À Dawoud, le Zabour ; à 'Issa, l'Injil."
+        },
+        {
+          "text": "Le Coran",
+          "correct": false,
+          "feedback": "Le Coran, c'est pour Muhammad ﷺ ! Et pour Moussa ?"
+        },
+        {
+          "text": "L'Injil",
+          "correct": false,
+          "feedback": "L'Injil, c'est pour 'Issa ! Et pour Moussa ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Coran est descendu d'un seul coup, en une fois.",
+      "vrai": false,
+      "feedback": "C'est faux : Jibril l'apportait petit à petit, verset après verset."
+    }
+  ],
   "mission": "Aujourd'hui, redis à un parent les quatre livres, et à qui Allah les a donnés.",
   "parent_tip": "Montrez-lui le Coran de la maison et l'endroit où on le range avec soin. Jeu des paires à l'oral : vous dites « Moussa », il répond « la Tawrat ». La leçon prolonge celle des anges : Jibril apportait le Coran."
 }

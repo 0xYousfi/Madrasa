@@ -45,6 +45,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de versets a la sourate al-Ma'un ?",
+      "choices": [
+        {
+          "text": "Sept",
+          "correct": true,
+          "feedback": "Oui ! Sept versets."
+        },
+        {
+          "text": "Trois",
+          "correct": false,
+          "feedback": "Trois, c'est al-Kawthar ! Et al-Ma'un ?"
+        },
+        {
+          "text": "Cent",
+          "correct": false,
+          "feedback": "Bien moins ! Combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans al-Ma'un, certains prient pour être vus, et pas pour Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai. Ils oublient les autres, et prient pour être vus."
+    }
+  ],
   "mission": "Aujourd'hui, prête quelque chose à quelqu'un : un crayon, une gomme, un jouet.",
   "parent_tip": "La sourate relie la prière et la générosité : on ne prie pas pour être vu, et on aide les autres. Montrez l'exemple avec les voisins : prêter du sel ou un outil, c'est vivre al-Ma'un."
 }

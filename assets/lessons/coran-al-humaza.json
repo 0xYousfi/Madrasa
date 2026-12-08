@@ -45,6 +45,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que croit celui qui compte et recompte son argent ?",
+      "choices": [
+        {
+          "text": "Que son argent le gardera pour toujours",
+          "correct": true,
+          "feedback": "Oui ! Mais l'argent ne garde personne pour toujours."
+        },
+        {
+          "text": "Qu'il doit tout donner",
+          "correct": false,
+          "feedback": "Non ! Que croit-il ?"
+        },
+        {
+          "text": "Rien du tout",
+          "correct": false,
+          "feedback": "Il croit quelque chose de faux ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La sourate al-Humaza a neuf versets.",
+      "vrai": true,
+      "feedback": "C'est vrai : neuf versets."
+    }
+  ],
   "mission": "Aujourd'hui, si quelqu'un se moque d'un copain, ne ris pas avec lui. Va plutôt sourire au copain.",
   "parent_tip": "La leçon « Ne pas se moquer » (niveau 3) en parlait déjà ; cette sourate ajoute l'amour de l'argent. Ne détaillez pas les versets sur le feu : restez sur les deux défauts, et sur le geste de soutien au copain moqué."
 }

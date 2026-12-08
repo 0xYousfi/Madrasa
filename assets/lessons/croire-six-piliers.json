@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui était l'homme aux habits très blancs ?",
+      "choices": [
+        {
+          "text": "Jibril",
+          "correct": true,
+          "feedback": "Oui ! Il est venu apprendre leur religion aux compagnons."
+        },
+        {
+          "text": "Un marchand",
+          "correct": false,
+          "feedback": "Non ! Le Prophète ﷺ a dit qui c'était. Qui ?"
+        },
+        {
+          "text": "Abou Bakr",
+          "correct": false,
+          "feedback": "Non, personne ne le connaissait ! Qui était-ce ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Croire au destin fait partie des piliers de la foi.",
+      "vrai": true,
+      "feedback": "C'est vrai : le bien comme le mal, c'est le sixième pilier."
+    }
+  ],
   "mission": "Ce soir, compte les six piliers sur tes doigts avec Papa ou Maman.",
   "parent_tip": "Votre enfant connaît déjà presque tous les piliers : Allah (niveau 1), les anges (niveau 2), les livres et les messagers (niveau 3). Le destin arrive dans ce niveau. Ne confondez pas avec les cinq piliers de l'islam : jouez à « islam ou foi ? »."
 }

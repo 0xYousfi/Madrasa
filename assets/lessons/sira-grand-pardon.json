@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que disait le Prophète ﷺ en faisant tomber les idoles ?",
+      "choices": [
+        {
+          "text": "La vérité est venue, le faux a disparu",
+          "correct": true,
+          "feedback": "Oui ! Autour de la Kaaba."
+        },
+        {
+          "text": "Je suis le plus fort",
+          "correct": false,
+          "feedback": "Non ! Que disait-il ?"
+        },
+        {
+          "text": "Rien",
+          "correct": false,
+          "feedback": "Il disait quelque chose ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ est entré à La Mecque en combattant.",
+      "vrai": false,
+      "feedback": "C'est faux : il était venu avec une grande armée, mais il est entré sans combattre."
+    }
+  ],
   "mission": "Aujourd'hui, si tu gagnes un jeu, ne te moque pas de l'autre. Félicite-le pour sa partie.",
   "parent_tip": "La phrase « allez, vous êtes libres » vient d'Ibn Hicham : le comité en vérifie la chaîne. Le fait du pardon général est bien connu. Faites le lien avec Youssouf (niveau 4) et Taïf : le Prophète ﷺ pardonne quand il est le plus faible, et aussi quand il est le plus fort."
 }

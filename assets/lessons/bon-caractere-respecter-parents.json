@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de fois le Prophète ﷺ a-t-il dit « ta mère » ?",
+      "choices": [
+        {
+          "text": "Trois fois",
+          "correct": true,
+          "feedback": "Oui ! Puis ton père."
+        },
+        {
+          "text": "Une fois",
+          "correct": false,
+          "feedback": "Plus que ça ! Combien ?"
+        },
+        {
+          "text": "Dix fois",
+          "correct": false,
+          "feedback": "Moins que ça ! Combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans le Coran, Allah demande de ne même pas dire « ouf » à ses parents.",
+      "vrai": true,
+      "feedback": "C'est vrai : même un petit soupir, on le garde pour soi."
+    }
+  ],
   "mission": "Aujourd'hui, quand Papa ou Maman te demande quelque chose, réponds « oui » sans soupirer.",
   "parent_tip": "Remarquez à voix haute ses « oui » sans soupir, dès aujourd'hui. Et montrez l'exemple avec vos propres parents : il apprend surtout en vous regardant."
 }

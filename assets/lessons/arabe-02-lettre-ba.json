@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Où est le point de la lettre ب ?",
+      "choices": [
+        {
+          "text": "En dessous",
+          "correct": true,
+          "feedback": "Oui ! ب a un point en dessous."
+        },
+        {
+          "text": "Au-dessus",
+          "correct": false,
+          "feedback": "Regarde bien la petite barque ! Où est le point ?"
+        },
+        {
+          "text": "Il n'y a pas de point",
+          "correct": false,
+          "feedback": "Il y en a un ! Où est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "بَيْت (bayt) veut dire « la maison ».",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et بَاب (bab), c'est la porte."
+    }
+  ],
   "mission": "Aujourd'hui, trace la lettre ب trois fois avec ton doigt, et dis « Bismillah » avant chaque repas.",
   "parent_tip": "Montrez-lui « Bismillah » écrit au début d'un Mushaf et laissez-le trouver la lettre ب tout seul."
 }

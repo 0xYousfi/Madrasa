@@ -53,6 +53,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que faisaient les gens de La Mecque avec leurs objets précieux ?",
+      "choices": [
+        {
+          "text": "Ils les confiaient au Prophète ﷺ",
+          "correct": true,
+          "feedback": "Oui ! Il les rendait toujours, sans rien abîmer."
+        },
+        {
+          "text": "Ils les cachaient dans le désert",
+          "correct": false,
+          "feedback": "Non ! À qui les confiaient-ils ?"
+        },
+        {
+          "text": "Ils les jetaient",
+          "correct": false,
+          "feedback": "Non ! À qui les confiaient-ils ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Même des gens qui refusaient son message lui confiaient leurs biens.",
+      "vrai": true,
+      "feedback": "C'est vrai : tout le monde savait qu'il était digne de confiance."
+    }
+  ],
   "mission": "Aujourd'hui, demande à Papa ou Maman de te confier une petite mission, et fais-la jusqu'au bout.",
   "parent_tip": "Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet), puis remerciez-le en lui disant : « Tu es digne de confiance, comme al-Amin. »"
 }

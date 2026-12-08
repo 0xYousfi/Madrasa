@@ -14,11 +14,26 @@ void main() {
       final d = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
       final id = d['id'] as String;
       final choices = (d['question'] as Map<String, dynamic>)['choices'] as List;
-      for (final nom in ['$id-q', for (var i = 1; i <= choices.length; i++) '$id-r$i']) {
+      final revision = (d['revision'] as List?) ?? const [];
+      final rev = [
+        for (final (k, r) in revision.indexed)
+          if ((r as Map<String, dynamic>)['type'] == 'vrai_faux') ...['$id-v${k + 1}-q', '$id-v${k + 1}-r']
+          else ...[
+            '$id-v${k + 1}-q',
+            for (var i = 1; i <= (r['choices'] as List).length; i++) '$id-v${k + 1}-r$i',
+          ],
+      ];
+      for (final nom in ['$id-q', for (var i = 1; i <= choices.length; i++) '$id-r$i', ...rev]) {
         if (!File('medias/audio/questions/$nom.mp3').existsSync()) manquants.add(nom);
       }
     }
     expect(manquants, isEmpty, reason: 'relancer : python3 tools/voix/questions.py voix.onnx');
+  });
+
+  test('les voix communes de la révision sont là', () {
+    for (final n in ['vrai', 'faux', 'ecoute-q', 'ordre-q', 'ordre-pas-encore', 'sourate-112', 'sourate-112-c-etait']) {
+      expect(File('medias/audio/questions/$n.mp3').existsSync(), isTrue, reason: n);
+    }
   });
 
   test('les encouragements et les chapitres ont leur voix', () {

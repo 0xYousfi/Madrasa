@@ -55,6 +55,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de versets a la sourate al-Fatiha ?",
+      "choices": [
+        {
+          "text": "Sept",
+          "correct": true,
+          "feedback": "Oui ! Al-Fatiha a sept versets."
+        },
+        {
+          "text": "Trois",
+          "correct": false,
+          "feedback": "Un peu plus ! Combien ?"
+        },
+        {
+          "text": "Cent",
+          "correct": false,
+          "feedback": "Beaucoup moins ! Combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "À la fin d'al-Fatiha, on demande à Allah de nous guider sur le droit chemin.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et Allah répond : il aura ce qu'il a demandé."
+    }
+  ],
   "mission": "Ce soir, récite al-Fatiha avec Papa ou Maman avant de dormir, verset par verset.",
   "parent_tip": "Récitez un verset, l'enfant le répète. Rappelez-lui que, dans la prière, Allah répond à chaque verset. Un verset de plus chaque soir suffit."
 }

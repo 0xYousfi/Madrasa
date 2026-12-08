@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a fait Moussa avec son bâton ?",
+      "choices": [
+        {
+          "text": "Il a frappé la mer",
+          "correct": true,
+          "feedback": "Oui ! Et la mer s'est ouverte."
+        },
+        {
+          "text": "Il a frappé l'armée",
+          "correct": false,
+          "feedback": "Non ! Allah lui a dit de frapper autre chose. Quoi ?"
+        },
+        {
+          "text": "Il l'a jeté",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il frappé ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Au milieu de la mer ouverte, le chemin était sec.",
+      "vrai": true,
+      "feedback": "C'est vrai : un chemin sec, et Allah les a sauvés."
+    }
+  ],
   "mission": "Ce soir, si tu as peur, dis comme Moussa : mon Seigneur est avec moi.",
   "parent_tip": "La fin de Pharaon (26:66) n'est pas racontée : restez sur le sauvetage. Le jour d'Achoura (10 mouharram), on jeûne en souvenir de ce jour où Allah a sauvé Moussa (al-Bukhari 2004) : une belle occasion d'en reparler."
 }

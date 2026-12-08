@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Vers quel pays est parti le voyage de commerce ?",
+      "choices": [
+        {
+          "text": "Le Cham",
+          "correct": true,
+          "feedback": "Oui ! Avec Maysara, le serviteur de Khadija."
+        },
+        {
+          "text": "Le Yémen",
+          "correct": false,
+          "feedback": "Non ! Vers quel pays ?"
+        },
+        {
+          "text": "L'Égypte",
+          "correct": false,
+          "feedback": "Non ! Vers quel pays ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Muhammad ﷺ avait quarante ans quand il s'est marié avec Khadija.",
+      "vrai": false,
+      "feedback": "C'est faux : il avait vingt-cinq ans."
+    }
+  ],
   "mission": "Aujourd'hui, si on te confie de l'argent ou un objet, rapporte-le en entier.",
   "parent_tip": "Confiez-lui une petite somme pour un achat, et laissez-le rapporter la monnaie et le ticket. Dites-lui : « Je te fais confiance. » Cette leçon prolonge « Dire la vérité » et « Al-Amin » : c'est l'honnêteté qui fait gagner la confiance."
 }

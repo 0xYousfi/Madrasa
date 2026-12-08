@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Pourquoi Younous a-t-il dû aller dans la mer ?",
+      "choices": [
+        {
+          "text": "On a tiré au sort sur un bateau trop chargé",
+          "correct": true,
+          "feedback": "Oui ! Et un énorme poisson l'a avalé."
+        },
+        {
+          "text": "Il voulait nager",
+          "correct": false,
+          "feedback": "Non ! Que s'est-il passé ?"
+        },
+        {
+          "text": "Il cherchait un trésor",
+          "correct": false,
+          "feedback": "Non ! Que s'est-il passé ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Après le poisson, Younous est retourné vers les siens, et ils ont cru.",
+      "vrai": true,
+      "feedback": "C'est vrai : toute sa ville a cru."
+    }
+  ],
   "mission": "Ce soir, apprends l'invocation de Younous avec Papa ou Maman : la ilaha illa anta, soubhanaka.",
   "parent_tip": "Le Prophète ﷺ a dit qu'aucun musulman n'invoque avec les mots de Younous sans qu'Allah lui réponde (at-Tirmidhi 3505, sahih). Apprenez-la pour les moments de peur. La « baleine » est un grand poisson dans le Coran : le mot exact est « hout »."
 }

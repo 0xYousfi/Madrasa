@@ -55,6 +55,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien vaut la sourate al-Ikhlas, d'après le Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Le tiers du Coran",
+          "correct": true,
+          "feedback": "Oui ! Al-Ikhlas vaut le tiers du Coran."
+        },
+        {
+          "text": "Une seule lettre",
+          "correct": false,
+          "feedback": "Bien plus que ça ! Combien ?"
+        },
+        {
+          "text": "Rien de spécial",
+          "correct": false,
+          "feedback": "Elle est très spéciale ! Combien vaut-elle ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ a dit : annoncez-lui qu'Allah l'aime.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Le compagnon aimait al-Ikhlas, et Allah l'aimait."
+    }
+  ],
   "mission": "Aujourd'hui, récite al-Ikhlas trois fois avec un parent.",
   "parent_tip": "Récitez-la avec lui un verset à la fois. Puis demandez : « Que dit cette sourate sur Allah ? » Reprenez la leçon « Allah est Unique » s'il hésite."
 }

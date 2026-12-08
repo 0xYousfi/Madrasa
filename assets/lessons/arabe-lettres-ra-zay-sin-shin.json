@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire سَمَك (samak) ?",
+      "choices": [
+        {
+          "text": "Le poisson",
+          "correct": true,
+          "feedback": "Oui ! Avec les trois petites dents de س."
+        },
+        {
+          "text": "L'olive",
+          "correct": false,
+          "feedback": "L'olive, c'est زَيْتُون ! Et سَمَك ?"
+        },
+        {
+          "text": "La grenade",
+          "correct": false,
+          "feedback": "La grenade, c'est رُمَّان ! Et سَمَك ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre ش a trois points au-dessus.",
+      "vrai": true,
+      "feedback": "C'est vrai : les dents de س, avec trois points au-dessus."
+    }
+  ],
   "mission": "Aujourd'hui, trace س puis ش, et compte à voix haute les trois points de ش.",
   "parent_tip": "Cherchez ensemble ces lettres sur une étiquette ou un livre en arabe. Jeu des devinettes : « une vague avec un point ? » (ز), « des dents avec trois points ? » (ش)."
 }

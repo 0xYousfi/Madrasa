@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire جَلَسَ (djalasa) ?",
+      "choices": [
+        {
+          "text": "Il s'est assis",
+          "correct": true,
+          "feedback": "Oui ! dja-la-sa."
+        },
+        {
+          "text": "Il a écrit",
+          "correct": false,
+          "feedback": "Il a écrit, c'est كَتَبَ ! Et جَلَسَ ?"
+        },
+        {
+          "text": "Il est parti",
+          "correct": false,
+          "feedback": "Il est parti, c'est ذَهَبَ ! Et جَلَسَ ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand les lettres se collent, elles changent un peu de forme.",
+      "vrai": true,
+      "feedback": "C'est vrai : elles se tiennent par la main."
+    }
+  ],
   "mission": "Aujourd'hui, lis un des trois mots à Papa ou Maman, syllabe par syllabe.",
   "parent_tip": "Lisez lentement en tapant dans les mains à chaque syllabe : ka-ta-ba. Montrez comment les lettres s'attachent : la forme change, mais la lettre reste la même. Ces trois verbes reviennent souvent dans le Coran."
 }

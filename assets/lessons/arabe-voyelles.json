@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelle le petit trait au-dessus de la lettre, qui fait « a » ?",
+      "choices": [
+        {
+          "text": "La fatha",
+          "correct": true,
+          "feedback": "Oui ! بَ : ba."
+        },
+        {
+          "text": "La kasra",
+          "correct": false,
+          "feedback": "La kasra est en dessous, elle fait « i » ! Et au-dessus ?"
+        },
+        {
+          "text": "La damma",
+          "correct": false,
+          "feedback": "La damma est une petite boucle, elle fait « ou » ! Et le trait au-dessus ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La damma fait le son « i ».",
+      "vrai": false,
+      "feedback": "C'est faux : la damma fait « ou ». C'est la kasra qui fait « i »."
+    }
+  ],
   "mission": "Aujourd'hui, lis à un parent بَ بِ بُ, puis تَ تِ تُ.",
   "parent_tip": "Écrivez ب, ت et ث sur des cartes, puis ajoutez les voyelles au crayon : il lit à voix haute. Les voyelles sont la clé pour lire le Coran, lettre après lettre."
 }

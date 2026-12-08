@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de points a la lettre ت ?",
+      "choices": [
+        {
+          "text": "Deux points au-dessus",
+          "correct": true,
+          "feedback": "Oui ! Deux points dessus : c'est ت."
+        },
+        {
+          "text": "Un point en dessous",
+          "correct": false,
+          "feedback": "Ça, c'est ب ! Et ت ?"
+        },
+        {
+          "text": "Trois points au-dessus",
+          "correct": false,
+          "feedback": "Ça, c'est ث ! Et ت ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "تِين (tin) veut dire « la datte ».",
+      "vrai": false,
+      "feedback": "C'est faux : تِين, c'est la figue. La datte, c'est تَمْر."
+    }
+  ],
   "mission": "Aujourd'hui, trace ت trois fois et montre à un parent la différence avec ب.",
   "parent_tip": "Écrivez ب et ت sur deux papiers. Cachez-en un : il doit deviner lequel en comptant les points."
 }

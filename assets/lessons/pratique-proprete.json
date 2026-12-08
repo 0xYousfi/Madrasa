@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'utilisait le Prophète ﷺ pour se nettoyer les dents ?",
+      "choices": [
+        {
+          "text": "Le siwak",
+          "correct": true,
+          "feedback": "Oui ! Un petit bâton pour se nettoyer les dents."
+        },
+        {
+          "text": "Une fourchette",
+          "correct": false,
+          "feedback": "Non ! Un petit bâton spécial. Comment s'appelle-t-il ?"
+        },
+        {
+          "text": "Rien du tout",
+          "correct": false,
+          "feedback": "Il prenait soin de ses dents ! Avec quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ a dit que la purification est la moitié de la foi.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Être propre, c'est quelque chose qu'Allah aime."
+    }
+  ],
   "mission": "Aujourd'hui, lave-toi les mains avant chaque repas, sans qu'on te le rappelle.",
   "parent_tip": "Ce soir, brossez-vous les dents ensemble devant le miroir et rappelez que le Prophète ﷺ utilisait souvent le siwak. Si vous en avez un, montrez-le-lui."
 }

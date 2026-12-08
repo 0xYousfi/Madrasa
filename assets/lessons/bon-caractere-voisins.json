@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui parlait souvent des voisins au Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Jibril",
+          "correct": true,
+          "feedback": "Oui ! Il insistait tellement !"
+        },
+        {
+          "text": "Abou Bakr",
+          "correct": false,
+          "feedback": "Non, c'était un ange ! Lequel ?"
+        },
+        {
+          "text": "Personne",
+          "correct": false,
+          "feedback": "Quelqu'un en parlait souvent ! Qui ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le croyant peut faire un peu de mal à son voisin.",
+      "vrai": false,
+      "feedback": "C'est faux. Le croyant ne fait pas de mal à son voisin."
+    }
+  ],
   "mission": "Aujourd'hui, dis bonjour à un voisin avec un grand sourire. Et propose à Maman de lui apporter quelque chose de bon.",
   "parent_tip": "Les voisins non musulmans sont aussi des voisins. Un plat partagé, un mot pour un voisin âgé, du calme le soir : votre enfant apprend l'islam en le voyant vivre dans l'immeuble."
 }

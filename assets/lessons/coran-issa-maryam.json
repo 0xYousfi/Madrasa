@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Sous quel arbre Maryam a-t-elle mis au monde Issa ?",
+      "choices": [
+        {
+          "text": "Un palmier",
+          "correct": true,
+          "feedback": "Oui ! Allah lui a dit de manger des dattes."
+        },
+        {
+          "text": "Un olivier",
+          "correct": false,
+          "feedback": "Non ! Sous quel arbre ?"
+        },
+        {
+          "text": "Un pommier",
+          "correct": false,
+          "feedback": "Non ! Sous quel arbre ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand Allah veut une chose, Il dit « Sois », et elle est.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'est ainsi qu'Issa est né, sans papa."
+    }
+  ],
   "mission": "Aujourd'hui, mange une datte en pensant à Maryam, et dis : Issa est le serviteur d'Allah.",
   "parent_tip": "Les camarades chrétiens de votre enfant connaissent Jésus : expliquez que les musulmans aiment Issa et Maryam, et qu'ils les voient comme un prophète et une femme pieuse, serviteurs d'Allah (19:30, 19:35). La sourate Maryam porte le nom de sa mère."
 }

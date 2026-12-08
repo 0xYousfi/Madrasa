@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel langage Allah avait-Il appris à Souleymane ?",
+      "choices": [
+        {
+          "text": "Le langage des oiseaux",
+          "correct": true,
+          "feedback": "Oui ! Et il a entendu la fourmi."
+        },
+        {
+          "text": "Le langage des poissons",
+          "correct": false,
+          "feedback": "Non ! Quel langage ?"
+        },
+        {
+          "text": "Aucun",
+          "correct": false,
+          "feedback": "Allah lui avait appris quelque chose de spécial ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "L'armée de Souleymane avait des hommes, des djinns et des oiseaux.",
+      "vrai": true,
+      "feedback": "C'est vrai : une immense armée."
+    }
+  ],
   "mission": "Aujourd'hui, fais attention aux petites bêtes dans le jardin ou le parc. Et dis : al-hamdu lillah pour tes bienfaits.",
   "parent_tip": "La leçon du niveau 3 (la fourmi et l'abeille) parlait déjà de cette fourmi : votre enfant la reconnaîtra. L'invocation de Souleymane (27:19) est belle à apprendre : « Rabbi awzi'ni an achkoura ni'mataka »."
 }

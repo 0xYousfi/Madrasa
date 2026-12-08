@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel pilier de l'islam est la zakat ?",
+      "choices": [
+        {
+          "text": "Le troisième",
+          "correct": true,
+          "feedback": "Oui ! Après la chahada et la prière."
+        },
+        {
+          "text": "Le premier",
+          "correct": false,
+          "feedback": "Le premier, c'est la chahada ! Et la zakat ?"
+        },
+        {
+          "text": "Le cinquième",
+          "correct": false,
+          "feedback": "Le cinquième, c'est le Hajj ! Et la zakat ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "D'après le Coran, la zakat purifie.",
+      "vrai": true,
+      "feedback": "C'est vrai : elle rend l'argent propre, et le cœur aussi."
+    }
+  ],
   "mission": "Aujourd'hui, demande à Papa ou Maman à qui va la zakat de la famille, et fais une invocation pour ces personnes.",
   "parent_tip": "Associez votre enfant au calcul ou au versement de la zakat : il voit que l'islam s'occupe des pauvres. La zakat al-fitr, à la fin du Ramadan, est due aussi pour les enfants : c'est un bon moment pour la lui montrer."
 }

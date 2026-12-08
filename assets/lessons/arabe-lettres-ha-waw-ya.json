@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire وَرْدَة (warda) ?",
+      "choices": [
+        {
+          "text": "La rose",
+          "correct": true,
+          "feedback": "Oui ! Avec و, le waw."
+        },
+        {
+          "text": "La colombe",
+          "correct": false,
+          "feedback": "La colombe, c'est يَمَامَة ! Et وَرْدَة ?"
+        },
+        {
+          "text": "Le croissant de lune",
+          "correct": false,
+          "feedback": "C'est هِلَال ! Et وَرْدَة ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "ي (ya) est la dernière lettre de l'alphabet.",
+      "vrai": true,
+      "feedback": "C'est vrai : de alif à ya, tu connais tout l'alphabet !"
+    }
+  ],
   "mission": "Aujourd'hui, récite tout l'alphabet arabe avec Papa ou Maman, de alif à ya.",
   "parent_tip": "Votre enfant a vu les 28 lettres. Fêtez-le ! Affichez l'alphabet au mur et jouez à « montre-moi la lettre… ». Dans هِلَال, le premier mot du jeûne et de l'Aïd, le ه est au début."
 }

@@ -64,6 +64,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelle la prière spéciale du vendredi ?",
+      "choices": [
+        {
+          "text": "La Joumou'a",
+          "correct": true,
+          "feedback": "Oui ! À midi, le vendredi."
+        },
+        {
+          "text": "Le Fajr",
+          "correct": false,
+          "feedback": "Le Fajr, c'est à l'aube, chaque jour ! Et le vendredi ?"
+        },
+        {
+          "text": "L'Aïd",
+          "correct": false,
+          "feedback": "L'Aïd, c'est la fête ! Et le vendredi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Pendant la khoutba, dire « chut » à son voisin, c'est déjà trop.",
+      "vrai": true,
+      "feedback": "C'est vrai : on écoute en silence."
+    }
+  ],
   "mission": "Ce vendredi, prépare-toi comme le Prophète ﷺ : lave-toi, brosse-toi les dents, mets un peu de parfum. Et fais une invocation l'après-midi.",
   "parent_tip": "La Joumou'a est obligatoire pour les hommes adultes ; l'enfant peut y aller pour apprendre. Avant, entraînez-vous au silence à la maison : « trois minutes sans parler, comme pendant la khoutba ». Le vendredi après-midi, faites ensemble une invocation."
 }

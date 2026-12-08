@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a conseillé le Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Cherche ce qui t'est utile, et demande l'aide d'Allah",
+          "correct": true,
+          "feedback": "Oui ! Et ne baisse pas les bras."
+        },
+        {
+          "text": "Ne fais rien, tout est déjà écrit",
+          "correct": false,
+          "feedback": "Non ! Il a dit de faire de son mieux. Quel conseil ?"
+        },
+        {
+          "text": "Abandonne vite",
+          "correct": false,
+          "feedback": "Au contraire ! Quel conseil ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand quelque chose ne marche pas, il faut dire : si seulement j'avais fait autrement !",
+      "vrai": false,
+      "feedback": "C'est faux : on dit plutôt, qaddara Llahou wa ma cha'a fa'al."
+    }
+  ],
   "mission": "Aujourd'hui, si quelque chose rate, dis : qaddara Llahou wa ma cha'a fa'al. Puis essaie encore.",
   "parent_tip": "Le destin ne veut pas dire « ne rien faire » : le même hadith commande l'effort (Muslim 2664). Évitez les longues explications philosophiques à cet âge. Montrez l'exemple : quand un plan tombe à l'eau, dites la formule à voix haute, avec le sourire."
 }

@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que faisait Youssouf en Égypte ?",
+      "choices": [
+        {
+          "text": "Il s'occupait des réserves de nourriture",
+          "correct": true,
+          "feedback": "Oui ! Et ses frères sont venus chercher à manger."
+        },
+        {
+          "text": "Il gardait des moutons",
+          "correct": false,
+          "feedback": "Non ! Il était devenu un homme important. Que faisait-il ?"
+        },
+        {
+          "text": "Il construisait des bateaux",
+          "correct": false,
+          "feedback": "Non ! Que faisait-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les frères ont tout de suite reconnu Youssouf.",
+      "vrai": false,
+      "feedback": "C'est faux : Youssouf les a reconnus, mais eux ne l'ont pas reconnu."
+    }
+  ],
   "mission": "Aujourd'hui, si quelqu'un s'excuse, dis-lui : c'est oublié. Et demande à Allah du bien pour lui.",
   "parent_tip": "Dans le verset 100, Youssouf parle de la discorde semée par le Chaytane, et non de la faute de ses frères : il ne les accuse plus. Pardonner, c'est aussi ne plus ressortir la faute. À la maison, après une dispute réglée, évitez « tu te souviens quand tu… »."
 }

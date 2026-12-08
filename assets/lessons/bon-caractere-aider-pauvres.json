@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel est le meilleur islam, d'après le Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Donner à manger, et saluer tout le monde",
+          "correct": true,
+          "feedback": "Oui ! Chaque repas partagé, chaque salam compte."
+        },
+        {
+          "text": "Être le plus riche",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il répondu ?"
+        },
+        {
+          "text": "Ne parler à personne",
+          "correct": false,
+          "feedback": "Au contraire ! Qu'a-t-il répondu ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les gens bons du Coran attendent un merci quand ils donnent.",
+      "vrai": false,
+      "feedback": "C'est faux : ils ne veulent ni récompense, ni merci. Ils donnent pour Allah."
+    }
+  ],
   "mission": "Aujourd'hui, choisis avec Papa ou Maman un aliment que tu aimes, et donne-le à quelqu'un qui en a besoin.",
   "parent_tip": "Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré leur amour pour elle » : donner ce qu'on aime, pas ce dont on ne veut plus."
 }

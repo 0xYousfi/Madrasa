@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'est-ce que l'orgueil, d'après le Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Refuser la vérité, et rabaisser les gens",
+          "correct": true,
+          "feedback": "Oui ! L'humble, lui, ne regarde personne de haut."
+        },
+        {
+          "text": "Avoir de beaux habits",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il expliqué ?"
+        },
+        {
+          "text": "Bien travailler à l'école",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il expliqué ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui est humble pour Allah, Allah l'élève.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+    }
+  ],
   "mission": "Aujourd'hui, aide à la maison sans qu'on te le demande. Et si tu gagnes, félicite l'autre.",
   "parent_tip": "L'image de l'épi plein qui baisse la tête parle aux enfants : plus on sait, plus on est humble. Félicitez votre enfant de ses réussites, puis aidez-le à dire « al-hamdou lillah » plutôt que « je suis le meilleur »."
 }

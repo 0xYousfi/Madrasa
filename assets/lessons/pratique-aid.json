@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que mangeait le Prophète ﷺ le matin de l'Aïd al-Fitr, avant de sortir ?",
+      "choices": [
+        {
+          "text": "Des dattes, en nombre impair",
+          "correct": true,
+          "feedback": "Oui ! Une, trois, cinq…"
+        },
+        {
+          "text": "Rien du tout",
+          "correct": false,
+          "feedback": "Il mangeait quelque chose ! Quoi ?"
+        },
+        {
+          "text": "Un gâteau",
+          "correct": false,
+          "feedback": "Non ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ revenait de la prière de l'Aïd par le même chemin qu'à l'aller.",
+      "vrai": false,
+      "feedback": "C'est faux : il revenait par un autre chemin."
+    }
+  ],
   "mission": "Pour le prochain Aïd, prépare une carte « Aïd moubarak » pour quelqu'un de ta famille.",
   "parent_tip": "Faites de l'Aïd un vrai jour de fête : habits neufs, sortie, cadeaux. Les dattes en nombre impair et le retour par un autre chemin sont des gestes faciles à vivre avec votre enfant. Pour l'Aïd al-Adha, racontez le sacrifice d'Ibrahim (niveau 2)."
 }

@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment Allah a-t-Il créé l'être humain ?",
+      "choices": [
+        {
+          "text": "Dans la plus belle forme",
+          "correct": true,
+          "feedback": "Oui ! Ton corps est un cadeau."
+        },
+        {
+          "text": "Sans yeux",
+          "correct": false,
+          "feedback": "Non ! Allah nous a donné deux yeux. Comment nous a-t-Il créés ?"
+        },
+        {
+          "text": "Au hasard",
+          "correct": false,
+          "feedback": "Non ! Comment nous a-t-Il créés ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ a dit : ton corps a un droit sur toi.",
+      "vrai": true,
+      "feedback": "C'est vrai : alors on dort, on mange bien, on se lave."
+    }
+  ],
   "mission": "Ce soir, couche-toi à l'heure et dis : merci Allah pour mes yeux, mes oreilles et mon cœur.",
   "parent_tip": "C'est le bon moment pour dire à votre enfant que son corps lui appartient comme un dépôt d'Allah : personne n'a le droit de toucher ses parties intimes, et s'il se passe quelque chose de bizarre, il peut toujours vous le dire. Le sommeil, l'eau et les fruits sont aussi des façons de dire merci."
 }

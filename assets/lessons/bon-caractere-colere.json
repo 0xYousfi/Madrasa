@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui est le vrai fort, d'après le Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Celui qui se maîtrise quand il est en colère",
+          "correct": true,
+          "feedback": "Oui ! Le vrai fort garde son calme."
+        },
+        {
+          "text": "Celui qui gagne à la bagarre",
+          "correct": false,
+          "feedback": "Non ! Le Prophète ﷺ a dit autre chose. Qui ?"
+        },
+        {
+          "text": "Celui qui crie le plus fort",
+          "correct": false,
+          "feedback": "Non ! Qui est le vrai fort ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand la colère monte et qu'on est debout, on s'assoit.",
+      "vrai": true,
+      "feedback": "C'est vrai : et on dit a'oudhou billahi mina ch-chaytani r-rajim."
+    }
+  ],
   "mission": "Aujourd'hui, si la colère monte : assieds-toi, respire, et dis a'oudhou billah. Puis raconte-le à Papa ou Maman.",
   "parent_tip": "Montrez l'exemple : quand vous sentez la colère venir, dites à voix haute a'oudhou billah et asseyez-vous. Le soir, au petit bilan, demandez : « As-tu été un vrai fort aujourd'hui ? » La colère n'est pas une faute ; ce qu'on en fait, oui."
 }

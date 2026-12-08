@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que dit-on après le repas ?",
+      "choices": [
+        {
+          "text": "Al-hamdu lillah",
+          "correct": true,
+          "feedback": "Oui ! Allah est satisfait de celui qui Le remercie."
+        },
+        {
+          "text": "Bismillah",
+          "correct": false,
+          "feedback": "Bismillah, c'est avant ! Et après ?"
+        },
+        {
+          "text": "Rien",
+          "correct": false,
+          "feedback": "Il y a une belle parole ! Laquelle ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "'Umar a mangé ainsi depuis ce jour-là.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Il a gardé les trois conseils toute sa vie."
+    }
+  ],
   "mission": "À chaque repas aujourd'hui, dis « Bismillah » avant et « al-hamdu lillah » après, et mange de ta main droite.",
   "parent_tip": "Au prochain repas, mettez un plat au centre et laissez-le rappeler à toute la famille les trois conseils. À la fin, c'est lui qui lance le « al-hamdu lillah »."
 }

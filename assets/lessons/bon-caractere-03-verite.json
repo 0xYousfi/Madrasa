@@ -48,6 +48,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire « al-Amin » ?",
+      "choices": [
+        {
+          "text": "Le digne de confiance",
+          "correct": true,
+          "feedback": "Oui ! Le Prophète ﷺ disait toujours la vérité."
+        },
+        {
+          "text": "Le plus fort",
+          "correct": false,
+          "feedback": "Non ! C'est un surnom de confiance. Que veut-il dire ?"
+        },
+        {
+          "text": "Le plus riche",
+          "correct": false,
+          "feedback": "Non ! Que veut dire al-Amin ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dire la vérité mène vers le bien.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a enseigné."
+    }
+  ],
   "mission": "Ce soir, raconte à Papa ou Maman une fois où tu as dit la vérité alors que c'était difficile.",
   "parent_tip": "Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison."
 }

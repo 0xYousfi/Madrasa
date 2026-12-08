@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que faisaient les Ash'arites quand ils manquaient de nourriture ?",
+      "choices": [
+        {
+          "text": "Ils mettaient tout sur un tissu et partageaient",
+          "correct": true,
+          "feedback": "Oui ! À parts égales."
+        },
+        {
+          "text": "Chacun gardait tout pour soi",
+          "correct": false,
+          "feedback": "Au contraire ! Que faisaient-ils ?"
+        },
+        {
+          "text": "Ils jetaient la nourriture",
+          "correct": false,
+          "feedback": "Non ! Ils faisaient quelque chose de beau. Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ a dit des Ash'arites : ils sont de moi, et je suis d'eux.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Il aimait leur partage."
+    }
+  ],
   "mission": "Aujourd'hui, partage quelque chose que tu aimes avec quelqu'un, à parts égales.",
   "parent_tip": "Au goûter, laissez-le faire les parts pour toute la famille. Félicitez-le s'il garde pour lui la même part que les autres."
 }

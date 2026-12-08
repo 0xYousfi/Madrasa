@@ -74,6 +74,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire le nom Muhammad ?",
+      "choices": [
+        {
+          "text": "Celui qu'on loue",
+          "correct": true,
+          "feedback": "Oui ! Un nom que personne ne pouvait abîmer."
+        },
+        {
+          "text": "Celui qu'on critique",
+          "correct": false,
+          "feedback": "Ça, c'est le surnom méchant ! Et Muhammad ?"
+        },
+        {
+          "text": "Le roi",
+          "correct": false,
+          "feedback": "Non ! Que veut dire Muhammad ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ répondait aux moqueries par des moqueries.",
+      "vrai": false,
+      "feedback": "C'est faux : il patientait, glorifiait Allah et priait."
+    }
+  ],
   "mission": "Si on se moque de toi, réponds calmement ou éloigne-toi. Puis raconte-le à Papa ou Maman.",
   "parent_tip": "Distinguez la moquerie d'un jour et le harcèlement : si les moqueries se répètent, parlez-en à l'école. Entraînez-vous à une réponse calme (« Je dis Bismillah, c'est ma religion »). Muhammad veut dire « celui qu'on loue » : c'est un beau sujet de discussion."
 }

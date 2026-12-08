@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelle le premier pilier de l'islam ?",
+      "choices": [
+        {
+          "text": "La chahada",
+          "correct": true,
+          "feedback": "Oui ! Dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager."
+        },
+        {
+          "text": "Le jeûne",
+          "correct": false,
+          "feedback": "C'est un pilier, mais pas le premier ! Lequel ?"
+        },
+        {
+          "text": "La zakat",
+          "correct": false,
+          "feedback": "C'est un pilier, mais pas le premier ! Lequel ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le pèlerinage est demandé à ceux qui le peuvent.",
+      "vrai": true,
+      "feedback": "C'est vrai : le pèlerinage à La Mecque, pour ceux qui le peuvent."
+    }
+  ],
   "mission": "Aujourd'hui, compte les cinq piliers sur les doigts d'une main, avec un parent.",
   "parent_tip": "Un doigt par pilier, en commençant par le pouce pour la chahada. Racontez-lui lequel vous vivez en ce moment (la prière chaque jour, le Ramadan qui viendra)."
 }

@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'est-il arrivé à la vieille chamelle de Halima ?",
+      "choices": [
+        {
+          "text": "Elle s'est remplie de lait",
+          "correct": true,
+          "feedback": "Oui ! La baraka est venue."
+        },
+        {
+          "text": "Elle s'est enfuie",
+          "correct": false,
+          "feedback": "Non ! Il s'est passé quelque chose de beau. Quoi ?"
+        },
+        {
+          "text": "Rien du tout",
+          "correct": false,
+          "feedback": "Tout a changé ! Qu'est-il arrivé ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les nourrices voulaient toutes prendre le petit orphelin.",
+      "vrai": false,
+      "feedback": "C'est faux : aucune ne le prenait. Seule Halima l'a choisi."
+    }
+  ],
   "mission": "Demain, invite à jouer un enfant qui est resté seul, puis raconte-le à un parent.",
   "parent_tip": "Demandez : « Pourquoi les autres nourrices n'ont-elles pas pris le bébé ? » Puis : « Et toi, comment choisis-tu tes amis de jeu ? » La suite de l'histoire de Halima viendra avec « Le jeune berger »."
 }

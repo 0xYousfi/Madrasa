@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelait la maman du Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "Amina",
+          "correct": true,
+          "feedback": "Oui ! Sa maman s'appelait Amina."
+        },
+        {
+          "text": "Halima",
+          "correct": false,
+          "feedback": "Halima, c'est sa nourrice, plus tard. Et sa maman ?"
+        },
+        {
+          "text": "Khadija",
+          "correct": false,
+          "feedback": "Khadija, c'est son épouse, plus tard. Et sa maman ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ est né l'année de l'éléphant.",
+      "vrai": true,
+      "feedback": "C'est vrai : l'année où Allah a protégé la Kaaba de l'armée aux éléphants."
+    }
+  ],
   "mission": "Ce soir, raconte à ta famille où et quel jour est né le Prophète ﷺ.",
   "parent_tip": "Montrez La Mecque sur une carte ou un globe, puis votre ville. Demandez-lui : « Quel jour de la semaine est-il né ? » Lundi prochain, rappelez-le-lui au petit-déjeuner."
 }

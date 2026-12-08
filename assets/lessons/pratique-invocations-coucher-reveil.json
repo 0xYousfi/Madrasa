@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Où le Prophète ﷺ posait-il sa main pour dormir ?",
+      "choices": [
+        {
+          "text": "Sous sa joue",
+          "correct": true,
+          "feedback": "Oui ! Puis il disait : Bismika Allahoumma."
+        },
+        {
+          "text": "Sur sa tête",
+          "correct": false,
+          "feedback": "Non ! Où la posait-il ?"
+        },
+        {
+          "text": "Dans sa poche",
+          "correct": false,
+          "feedback": "Non ! Où la posait-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le sommeil ressemble à une petite mort.",
+      "vrai": true,
+      "feedback": "C'est vrai : on ne voit plus, on n'entend plus. Et Allah nous rend la vie le matin."
+    }
+  ],
   "mission": "Ce soir et demain matin, dis les deux invocations avec un parent.",
   "parent_tip": "Dites-les avec lui deux soirs et deux matins de suite. La main sous la joue aide à se souvenir de la phrase du soir. La veillée du soir les reprend aussi."
 }

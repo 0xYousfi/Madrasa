@@ -48,6 +48,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment appelle-t-on les ablutions en arabe ?",
+      "choices": [
+        {
+          "text": "Le wudu'",
+          "correct": true,
+          "feedback": "Oui ! Les ablutions, c'est le wudu'."
+        },
+        {
+          "text": "Le siwak",
+          "correct": false,
+          "feedback": "Le siwak, c'est pour les dents ! Et les ablutions ?"
+        },
+        {
+          "text": "La zakat",
+          "correct": false,
+          "feedback": "La zakat, c'est donner aux pauvres ! Et les ablutions ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les ablutions se font dans n'importe quel ordre.",
+      "vrai": false,
+      "feedback": "C'est faux : on se lave dans un ordre précis, enseigné par Allah."
+    }
+  ],
   "mission": "Aujourd'hui, regarde Papa ou Maman faire les ablutions et nomme chaque partie qui est lavée.",
   "parent_tip": "Faites les ablutions côte à côte : il nomme chaque étape à voix haute avant de la faire. Ensuite, il pourra jouer au jeu des ablutions."
 }

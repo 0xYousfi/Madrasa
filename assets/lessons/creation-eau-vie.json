@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "De quoi Allah a-t-Il fait toute chose vivante, d'après le Coran ?",
+      "choices": [
+        {
+          "text": "De l'eau",
+          "correct": true,
+          "feedback": "Oui ! Les plantes, les animaux, et toi aussi."
+        },
+        {
+          "text": "Du feu",
+          "correct": false,
+          "feedback": "Non ! De quoi ?"
+        },
+        {
+          "text": "Du sable",
+          "correct": false,
+          "feedback": "Non ! De quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ faisait ses ablutions avec beaucoup d'eau.",
+      "vrai": false,
+      "feedback": "C'est faux : il faisait ses ablutions avec très peu d'eau."
+    }
+  ],
   "mission": "Ce soir, ferme le robinet pendant que tu te brosses les dents.",
   "parent_tip": "Faites l'expérience : un verre sous le robinet pendant le brossage, robinet ouvert puis fermé. Puis montrez-lui le cycle de l'eau : la mer, les nuages, la pluie, la rivière."
 }

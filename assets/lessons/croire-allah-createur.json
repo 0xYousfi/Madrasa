@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Pourquoi Allah nous a-t-il donné des oreilles, des yeux et un cœur ?",
+      "choices": [
+        {
+          "text": "Pour que nous Le remercions",
+          "correct": true,
+          "feedback": "Oui ! Le Coran le dit : pour que tu Le remercies."
+        },
+        {
+          "text": "Pour regarder la télé",
+          "correct": false,
+          "feedback": "Ce n'est pas ce que dit le Coran. Pour quoi faire ?"
+        },
+        {
+          "text": "Pour ne rien faire",
+          "correct": false,
+          "feedback": "Allah nous les a donnés pour une belle raison. Laquelle ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "À ta naissance, tu savais déjà tout.",
+      "vrai": false,
+      "feedback": "C'est faux : à ta naissance, tu ne savais rien. Allah t'a tout donné."
+    }
+  ],
   "mission": "Ce soir, cite trois choses qu'Allah t'a données et dis « Al-hamdu lillah » pour chacune.",
   "parent_tip": "Au coucher, comptez ensemble sur les doigts trois cadeaux d'Allah (les yeux, la famille, la maison…). Demain matin, demandez-lui de vous en citer un nouveau."
 }

@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire قَمَر (qamar) ?",
+      "choices": [
+        {
+          "text": "La lune",
+          "correct": true,
+          "feedback": "Oui ! Avec ق et ses deux points."
+        },
+        {
+          "text": "Le raisin",
+          "correct": false,
+          "feedback": "Le raisin, c'est عِنَب ! Et قَمَر ?"
+        },
+        {
+          "text": "Le nuage",
+          "correct": false,
+          "feedback": "Le nuage, c'est غَيْمَة ! Et قَمَر ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre ف a deux points.",
+      "vrai": false,
+      "feedback": "C'est faux : ف a un point. C'est ق qui en a deux."
+    }
+  ],
   "mission": "Aujourd'hui, trace ف et ق côte à côte, et compte leurs points à voix haute.",
   "parent_tip": "Le son ع n'existe pas en français : il vient du fond de la gorge. Faites-le ensemble devant un miroir, sans vous moquer des essais. Le mot فِيل reviendra bientôt : c'est le nom de la sourate al-Fil."
 }

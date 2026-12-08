@@ -55,6 +55,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Sur quelle colline le Prophète ﷺ est-il monté pour appeler les gens ?",
+      "choices": [
+        {
+          "text": "As-Safa",
+          "correct": true,
+          "feedback": "Oui ! Il a appelé tous les gens de La Mecque."
+        },
+        {
+          "text": "Ouhoud",
+          "correct": false,
+          "feedback": "Non ! Sur quelle colline ?"
+        },
+        {
+          "text": "Hira",
+          "correct": false,
+          "feedback": "Hira, c'est la grotte ! Et pour appeler les gens ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les gens de La Mecque ont dit au Prophète ﷺ : tu n'as jamais menti.",
+      "vrai": true,
+      "feedback": "C'est vrai : ils le savaient tous."
+    }
+  ],
   "mission": "Aujourd'hui, fais une bonne action sans dire à personne qui tu es ni ce que tu as.",
   "parent_tip": "Cette sourate parle d'un oncle du Prophète ﷺ ennemi de l'islam : restez sur l'idée principale, sans insister sur la punition. Le Prophète ﷺ a dit à sa propre fille Fatima qu'il ne pouvait rien pour elle auprès d'Allah (al-Bukhari 2753) : chacun avance par sa foi."
 }

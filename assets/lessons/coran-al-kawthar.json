@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de versets a la sourate al-Kawthar ?",
+      "choices": [
+        {
+          "text": "Trois",
+          "correct": true,
+          "feedback": "Oui ! C'est la plus petite sourate du Coran."
+        },
+        {
+          "text": "Sept",
+          "correct": false,
+          "feedback": "Sept, c'est al-Fatiha ! Et al-Kawthar ?"
+        },
+        {
+          "text": "Quarante",
+          "correct": false,
+          "feedback": "Bien moins ! Combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand la sourate est descendue, le Prophète ﷺ a levé la tête en souriant.",
+      "vrai": true,
+      "feedback": "C'est vrai : il a dit qu'une sourate venait de descendre."
+    }
+  ],
   "mission": "Aujourd'hui, récite al-Kawthar avec un parent, puis dis merci à Allah pour une chose qu'Il t'a donnée.",
   "parent_tip": "Trois versets : on peut l'apprendre en une semaine, un verset par jour à voix haute. Au dîner, que chacun dise un bienfait reçu aujourd'hui, et qu'on remercie Allah ensemble."
 }

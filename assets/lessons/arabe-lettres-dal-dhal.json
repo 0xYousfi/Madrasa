@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire دُبّ (doubb) ?",
+      "choices": [
+        {
+          "text": "L'ours",
+          "correct": true,
+          "feedback": "Oui ! Comme د, sans point."
+        },
+        {
+          "text": "L'or",
+          "correct": false,
+          "feedback": "L'or, c'est ذَهَب ! Et دُبّ ?"
+        },
+        {
+          "text": "La porte",
+          "correct": false,
+          "feedback": "La porte, c'est بَاب ! Et دُبّ ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les lettres د et ذ se lient à la lettre suivante.",
+      "vrai": false,
+      "feedback": "C'est faux : elles ne se lient jamais à la lettre suivante."
+    }
+  ],
   "mission": "Aujourd'hui, trace د et ذ, et montre à un parent où est le point.",
   "parent_tip": "Jouez à « Avec ou sans point ? » : montrez une lettre, il dit son nom. Avec ث, comparez : même langue entre les dents, mais ذ se dit avec la voix."
 }

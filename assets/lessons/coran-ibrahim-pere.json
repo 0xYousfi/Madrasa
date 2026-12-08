@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment Ibrahim appelait-il son père ?",
+      "choices": [
+        {
+          "text": "« Ô mon père »",
+          "correct": true,
+          "feedback": "Oui ! Avec douceur, plusieurs fois."
+        },
+        {
+          "text": "Il criait son nom",
+          "correct": false,
+          "feedback": "Il ne criait pas ! Comment l'appelait-il ?"
+        },
+        {
+          "text": "Il ne l'appelait pas",
+          "correct": false,
+          "feedback": "Il lui parlait avec douceur ! Comment ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand son père s'est fâché, Ibrahim a crié à son tour.",
+      "vrai": false,
+      "feedback": "C'est faux : il a dit « la paix sur toi », et il est resté doux."
+    }
+  ],
   "mission": "Aujourd'hui, si tu n'es pas d'accord avec quelqu'un, dis-le doucement, sans crier.",
   "parent_tip": "Quand un désaccord monte, proposez une phrase toute prête : « Je ne suis pas d'accord, et je te le dis doucement. » Félicitez-le quand il l'utilise."
 }

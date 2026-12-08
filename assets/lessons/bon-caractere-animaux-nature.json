@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Avec quoi l'homme a-t-il donné à boire au chien ?",
+      "choices": [
+        {
+          "text": "Avec sa chaussure",
+          "correct": true,
+          "feedback": "Oui ! Il l'a remplie d'eau dans le puits."
+        },
+        {
+          "text": "Avec un seau",
+          "correct": false,
+          "feedback": "Non ! Il n'avait pas de seau. Avec quoi ?"
+        },
+        {
+          "text": "Avec ses mains",
+          "correct": false,
+          "feedback": "Non ! Avec quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui plante un arbre a une sadaqa quand un oiseau en mange.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+    }
+  ],
   "mission": "Aujourd'hui, pose une coupelle d'eau pour les oiseaux, ou arrose une plante.",
   "parent_tip": "Les animaux forment des communautés comme nous (6:38). Plantez une graine avec votre enfant : chaque fois qu'un oiseau ou un insecte en profitera, c'est une sadaqa (al-Bukhari 2320). Apprenez-lui aussi à ne pas gaspiller l'eau."
 }

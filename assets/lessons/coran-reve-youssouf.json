@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a vu Youssouf dans son rêve ?",
+      "choices": [
+        {
+          "text": "Onze étoiles, le soleil et la lune se prosterner",
+          "correct": true,
+          "feedback": "Oui ! Un beau rêve, un signe d'Allah."
+        },
+        {
+          "text": "Un grand bateau",
+          "correct": false,
+          "feedback": "Non, ça c'est Nouh ! Qu'a vu Youssouf ?"
+        },
+        {
+          "text": "Une fourmi qui parle",
+          "correct": false,
+          "feedback": "Non ! Qu'a vu Youssouf ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Ya'qoub a dit à Youssouf de raconter son rêve à ses frères.",
+      "vrai": false,
+      "feedback": "C'est faux : il lui a dit de ne pas le raconter à ses frères."
+    }
+  ],
   "mission": "Demain matin, raconte un beau rêve à un parent. Et si un mauvais rêve te réveille, demande la protection d'Allah.",
   "parent_tip": "Apprenez-lui la formule courte « A'oudhou billahi mina ch-chaytani r-rajim ». Si votre enfant fait souvent des cauchemars, rassurez-le : on le dit à Allah, on se retourne, et on se rendort."
 }

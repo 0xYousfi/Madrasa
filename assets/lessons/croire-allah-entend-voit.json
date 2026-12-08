@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quels prophètes Allah a-t-il envoyés parler à Pharaon ?",
+      "choices": [
+        {
+          "text": "Moussa et Haroun",
+          "correct": true,
+          "feedback": "Oui ! Deux frères prophètes."
+        },
+        {
+          "text": "Nouh et Ibrahim",
+          "correct": false,
+          "feedback": "Ce sont des prophètes, mais pas pour Pharaon ! Lesquels ?"
+        },
+        {
+          "text": "Adam et Issa",
+          "correct": false,
+          "feedback": "Non ! Deux frères. Lesquels ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Allah voit le bien que tu fais en cachette.",
+      "vrai": true,
+      "feedback": "C'est vrai : Allah entend tout et voit tout, même en secret."
+    }
+  ],
   "mission": "Ce soir, au lit, dis tout bas à Allah merci pour une chose de ta journée.",
   "parent_tip": "Présentez-le comme une douceur, jamais comme une menace : pas « Allah te voit, attention ! », mais « Allah a vu que tu as aidé ta sœur ». Demain matin, demandez-lui pour quoi il a dit merci."
 }

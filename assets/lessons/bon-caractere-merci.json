@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire « Jazak Allahu khayran » ?",
+      "choices": [
+        {
+          "text": "Qu'Allah te récompense par le bien",
+          "correct": true,
+          "feedback": "Oui ! Un merci qui va jusqu'au ciel."
+        },
+        {
+          "text": "Au revoir",
+          "correct": false,
+          "feedback": "Non ! C'est un merci très spécial. Que veut-il dire ?"
+        },
+        {
+          "text": "Bon appétit",
+          "correct": false,
+          "feedback": "Non ! C'est un merci. Que veut-il dire ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui ne remercie pas les gens remercie quand même Allah.",
+      "vrai": false,
+      "feedback": "C'est faux. Qui ne remercie pas les gens ne remercie pas Allah."
+    }
+  ],
   "mission": "Aujourd'hui, dis « Jazak Allahu khayran » à trois personnes qui t'aident.",
   "parent_tip": "Le soir, demandez-lui : « Qui as-tu remercié aujourd'hui ? » Remerciez-le aussi devant lui avec « Jazak Allahu khayran » quand il vous aide."
 }

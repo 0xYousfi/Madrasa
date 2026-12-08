@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Selon le Coran, à quoi ressemble celui qui donne pour Allah ?",
+      "choices": [
+        {
+          "text": "À une graine qui donne sept épis",
+          "correct": true,
+          "feedback": "Oui ! Et chaque épi porte cent grains."
+        },
+        {
+          "text": "À une pierre",
+          "correct": false,
+          "feedback": "Non ! À quoi ressemble-t-il ?"
+        },
+        {
+          "text": "À un nuage",
+          "correct": false,
+          "feedback": "Non ! À quoi ressemble-t-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La sadaqa diminue ce qu'on a.",
+      "vrai": false,
+      "feedback": "C'est faux. La sadaqa ne diminue pas ce qu'on a."
+    }
+  ],
   "mission": "Aujourd'hui, partage ton goûter, ou offre trois sourires pour Allah.",
   "parent_tip": "Laissez votre enfant donner lui-même la pièce ou le sac de courses : c'est sa sadaqa. Rappelez-lui l'image de la graine aux sept épis (2:261) : ce qu'on donne pour Allah grandit. Le Prophète ﷺ a dit que la sadaqa ne diminue pas les biens (Muslim 2588)."
 }

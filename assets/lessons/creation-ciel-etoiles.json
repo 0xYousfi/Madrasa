@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Avec quoi Allah a-t-Il orné le ciel le plus proche ?",
+      "choices": [
+        {
+          "text": "Avec des lampes",
+          "correct": true,
+          "feedback": "Oui ! Les étoiles décorent la nuit."
+        },
+        {
+          "text": "Avec des fleurs",
+          "correct": false,
+          "feedback": "Non ! Avec quoi ?"
+        },
+        {
+          "text": "Avec de la peinture",
+          "correct": false,
+          "feedback": "Non ! Avec quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Autrefois, les voyageurs regardaient les étoiles pour trouver leur chemin.",
+      "vrai": true,
+      "feedback": "C'est vrai : elles servent aussi à se guider."
+    }
+  ],
   "mission": "Ce soir, regarde le ciel quelques minutes avec Papa ou Maman, et dis : soubhana Llah.",
   "parent_tip": "Une nuit à la campagne, loin des lumières, est un cadeau éducatif. Évitez l'astrologie (les signes, l'horoscope) : les étoiles décorent et guident, elles ne prédisent rien. Récitez ensemble le verset 3:190."
 }

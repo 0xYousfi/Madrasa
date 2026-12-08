@@ -64,6 +64,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment s'appelle le geste où l'on s'incline, les mains sur les genoux ?",
+      "choices": [
+        {
+          "text": "Le roukou'",
+          "correct": true,
+          "feedback": "Oui ! Puis on se relève."
+        },
+        {
+          "text": "Le soujoud",
+          "correct": false,
+          "feedback": "Le soujoud, c'est le front par terre ! Et s'incliner ?"
+        },
+        {
+          "text": "Le salam",
+          "correct": false,
+          "feedback": "Le salam, c'est à la fin ! Et s'incliner ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "À la fin de la prière, on dit le salam à droite, puis à gauche.",
+      "vrai": true,
+      "feedback": "C'est vrai : à droite, puis à gauche."
+    }
+  ],
   "mission": "Aujourd'hui, prie à côté d'un parent, et fais les mêmes gestes que lui.",
   "parent_tip": "Faites les gestes lentement et laissez-le vous imiter, sans corriger chaque détail. À cet âge, on apprend d'abord les gestes et « Allahou akbar » ; les paroles viendront ensuite."
 }

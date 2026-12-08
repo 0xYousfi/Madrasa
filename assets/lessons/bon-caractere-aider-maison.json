@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que réparait le Prophète ﷺ lui-même ?",
+      "choices": [
+        {
+          "text": "Ses sandales",
+          "correct": true,
+          "feedback": "Oui ! Il recousait aussi ses vêtements."
+        },
+        {
+          "text": "Sa voiture",
+          "correct": false,
+          "feedback": "Il n'y avait pas de voitures ! Que réparait-il ?"
+        },
+        {
+          "text": "Rien du tout",
+          "correct": false,
+          "feedback": "Il réparait lui-même ses affaires ! Lesquelles ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "À l'heure de la prière, le Prophète ﷺ continuait les tâches de la maison.",
+      "vrai": false,
+      "feedback": "C'est faux : quand venait l'heure de la prière, il sortait prier."
+    }
+  ],
   "mission": "Ce soir, aide à mettre ou à débarrasser la table, sans qu'on te le demande.",
   "parent_tip": "Confiez-lui une petite tâche à lui, chaque jour (les verres, les chaussures). Remerciez-le avec « jazak Allahu khayran », comme dans la leçon « Dire merci »."
 }

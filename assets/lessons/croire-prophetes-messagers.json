@@ -69,6 +69,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que disaient tous les messagers à leur peuple ?",
+      "choices": [
+        {
+          "text": "Adorez Allah, Lui seul",
+          "correct": true,
+          "feedback": "Oui ! Un seul message."
+        },
+        {
+          "text": "Construisez des maisons",
+          "correct": false,
+          "feedback": "Non ! Quel était leur message ?"
+        },
+        {
+          "text": "Chacun disait autre chose",
+          "correct": false,
+          "feedback": "Non : ils disaient tous la même chose ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Allah nous a raconté l'histoire de tous les prophètes.",
+      "vrai": false,
+      "feedback": "C'est faux : Allah nous a raconté l'histoire de certains, pas de tous."
+    }
+  ],
   "mission": "Aujourd'hui, cite cinq prophètes à un parent, et ajoute « 'alayhi s-salam » après chaque nom.",
   "parent_tip": "Reprenez les histoires déjà vues dans l'appli (Adam, Nouh, Ibrahim, Moussa) et dites-lui que d'autres l'attendent : Youssouf, Younous… Expliquez que « 'alayhi s-salam » est une invocation de paix pour chacun d'eux."
 }

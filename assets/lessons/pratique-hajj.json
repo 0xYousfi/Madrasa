@@ -74,6 +74,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de fois les pèlerins tournent-ils autour de la Kaaba ?",
+      "choices": [
+        {
+          "text": "Sept fois",
+          "correct": true,
+          "feedback": "Oui ! Sept fois autour de la Kaaba."
+        },
+        {
+          "text": "Une fois",
+          "correct": false,
+          "feedback": "Plus que ça ! Combien ?"
+        },
+        {
+          "text": "Cent fois",
+          "correct": false,
+          "feedback": "Moins que ça ! Combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Pendant le Hajj, on marche entre Safa et Marwa, comme Hajar.",
+      "vrai": true,
+      "feedback": "C'est vrai : comme Hajar, la mère d'Ismaïl."
+    }
+  ],
   "mission": "Aujourd'hui, dis la talbiya avec Papa ou Maman : Labbayka Llahoumma labbayk.",
   "parent_tip": "Si un proche part au Hajj, préparez avec votre enfant une liste d'invocations à lui confier. Le jour d'Arafat, les non-pèlerins peuvent jeûner : c'est l'occasion d'en parler. Rappelez l'histoire de Hajar et de Zamzam (Papi, niveau 3)."
 }

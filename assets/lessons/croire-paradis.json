@@ -74,6 +74,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire al-Janna ?",
+      "choices": [
+        {
+          "text": "Le jardin",
+          "correct": true,
+          "feedback": "Oui ! Le Paradis, c'est le jardin."
+        },
+        {
+          "text": "La maison",
+          "correct": false,
+          "feedback": "Non ! Que veut dire al-Janna ?"
+        },
+        {
+          "text": "La mer",
+          "correct": false,
+          "feedback": "Non ! Que veut dire al-Janna ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Paradis a une porte pour ceux qui jeûnent.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+    }
+  ],
   "mission": "Aujourd'hui, fais trois petites bonnes actions. Ce soir, raconte-les à Papa ou Maman.",
   "parent_tip": "Parlez du Paradis comme d'une joie à espérer, jamais comme d'un marchandage (« si tu ne ranges pas… »). Le verset 7 de la sourate az-Zalzala rassure l'enfant : aucun bien n'est trop petit pour Allah. Le soir, demandez : « Quelle petite graine as-tu plantée aujourd'hui ? »"
 }

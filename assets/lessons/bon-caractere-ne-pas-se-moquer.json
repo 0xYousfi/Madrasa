@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Pourquoi 'Abdallah ibn Mas'oud était-il monté dans l'arbre ?",
+      "choices": [
+        {
+          "text": "Pour cueillir un siwak",
+          "correct": true,
+          "feedback": "Oui ! Une petite branche pour se brosser les dents."
+        },
+        {
+          "text": "Pour se cacher",
+          "correct": false,
+          "feedback": "Non ! Que voulait-il cueillir ?"
+        },
+        {
+          "text": "Pour regarder la ville",
+          "correct": false,
+          "feedback": "Non ! Que voulait-il cueillir ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Allah regarde nos corps plus que nos cœurs.",
+      "vrai": false,
+      "feedback": "C'est faux : Allah regarde nos cœurs et nos actions."
+    }
+  ],
   "mission": "Aujourd'hui, si quelqu'un se moque d'un autre, ne ris pas, et dis un mot gentil à celui qu'on embête.",
   "parent_tip": "Demandez-lui s'il a déjà été moqué, et ce qu'il a ressenti. Rappelez que rire avec quelqu'un n'est pas rire de quelqu'un. Si un enfant est moqué souvent à l'école, parlez-en à l'enseignant."
 }

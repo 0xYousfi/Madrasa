@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Lequel de ces conseils est un conseil de Luqman ?",
+      "choices": [
+        {
+          "text": "Marche tranquillement, et baisse ta voix",
+          "correct": true,
+          "feedback": "Oui ! C'est un des conseils de Luqman."
+        },
+        {
+          "text": "Parle toujours très fort",
+          "correct": false,
+          "feedback": "Au contraire ! Quel conseil a-t-il donné ?"
+        },
+        {
+          "text": "Ne prie jamais",
+          "correct": false,
+          "feedback": "Au contraire : accomplis la prière ! Quel conseil ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Luqman a dit à son fils de détourner son visage des gens.",
+      "vrai": false,
+      "feedback": "C'est faux. Il lui a dit : ne détourne pas ton visage, par orgueil."
+    }
+  ],
   "mission": "Aujourd'hui, choisis un conseil de Luqman et applique-le : prier à l'heure, ou parler doucement.",
   "parent_tip": "Les conseils de Luqman forment un programme d'éducation complet. Prenez-en un par semaine et affichez-le sur le frigo. Le verset 14, sur les parents, se relit avec la leçon du respect des parents (niveau 2)."
 }

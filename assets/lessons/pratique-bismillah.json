@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire « Bismillah » ?",
+      "choices": [
+        {
+          "text": "Au nom d'Allah",
+          "correct": true,
+          "feedback": "Oui ! Bismillah : au nom d'Allah."
+        },
+        {
+          "text": "Bonne nuit",
+          "correct": false,
+          "feedback": "Non, ça, c'est pour le coucher. Que veut dire Bismillah ?"
+        },
+        {
+          "text": "Merci beaucoup",
+          "correct": false,
+          "feedback": "Merci, c'est al-hamdu lillah ou Jazak Allahu khayran !"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre de Souleymane à la reine commençait par Bismillah.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et la lettre du Prophète ﷺ au grand roi aussi."
+    }
+  ],
   "mission": "Aujourd'hui, dis « Bismillah » avant chaque repas et avant de commencer ton dessin ou tes devoirs.",
   "parent_tip": "Écrivez ensemble « Bismillah » en grand sur une feuille et collez-la près de la table. À chaque repas, c'est l'enfant qui le dit en premier."
 }

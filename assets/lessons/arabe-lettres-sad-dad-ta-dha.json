@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire طَبْل (tabl) ?",
+      "choices": [
+        {
+          "text": "Le tambour",
+          "correct": true,
+          "feedback": "Oui ! Avec ط, une boucle et un bâton."
+        },
+        {
+          "text": "La boîte",
+          "correct": false,
+          "feedback": "La boîte, c'est صُنْدُوق ! Et طَبْل ?"
+        },
+        {
+          "text": "L'enveloppe",
+          "correct": false,
+          "feedback": "L'enveloppe, c'est ظَرْف ! Et طَبْل ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "On dit ces quatre lettres avec une petite voix fine.",
+      "vrai": false,
+      "feedback": "C'est faux : ce sont des lettres lourdes, dites avec une grosse voix, la bouche ronde."
+    }
+  ],
   "mission": "Aujourd'hui, dis les quatre lettres avec ta plus grosse voix, puis trace ض et son point.",
   "parent_tip": "Comparez avec les lettres « légères » déjà vues : س et ص, د et ض, ت et ط, ذ et ظ. Dites-les deux par deux : la bouche s'arrondit pour les lourdes."
 }

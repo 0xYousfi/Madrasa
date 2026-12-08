@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que faisait le Prophète ﷺ chaque soir, au lit ?",
+      "choices": [
+        {
+          "text": "Il soufflait dans ses mains et récitait les trois dernières sourates",
+          "correct": true,
+          "feedback": "Oui ! Puis il passait ses mains sur son corps."
+        },
+        {
+          "text": "Il regardait les étoiles toute la nuit",
+          "correct": false,
+          "feedback": "Non ! Il faisait un geste avec ses mains. Lequel ?"
+        },
+        {
+          "text": "Il ne faisait rien de spécial",
+          "correct": false,
+          "feedback": "Il avait un beau geste ! Lequel ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand on se souvient d'Allah, le chuchoteur recule.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Le souvenir d'Allah le fait reculer."
+    }
+  ],
   "mission": "Ce soir, au lit, récite an-Nas avec un parent.",
   "parent_tip": "Montrez-lui le geste du Prophète ﷺ au coucher : les mains jointes, un léger souffle, les trois sourates, puis les mains passées sur le corps. Il connaît déjà al-Ikhlas ; al-Falaq viendra bientôt sur son chemin."
 }

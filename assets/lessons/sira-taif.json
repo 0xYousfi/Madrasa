@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a espéré le Prophète ﷺ pour les gens de Taïf ?",
+      "choices": [
+        {
+          "text": "Que leurs enfants adorent Allah seul",
+          "correct": true,
+          "feedback": "Oui ! Il a pardonné, et pensé aux enfants."
+        },
+        {
+          "text": "Qu'ils soient punis",
+          "correct": false,
+          "feedback": "Au contraire ! Qu'a-t-il espéré ?"
+        },
+        {
+          "text": "Ne plus jamais les revoir",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il espéré ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Plus tard, les gens de Taïf sont devenus musulmans.",
+      "vrai": true,
+      "feedback": "C'est vrai : son pardon a porté ses fruits."
+    }
+  ],
   "mission": "Aujourd'hui, fais une invocation pour quelqu'un qui t'a fait de la peine : qu'Allah le guide.",
   "parent_tip": "Le Prophète ﷺ a dit que ce fut le jour le plus dur de sa vie (al-Bukhari 3231). On ne détaille pas les pierres lancées : « ils l'ont chassé » suffit. Faites remarquer le choix du pardon : il pense aux enfants de ceux qui l'ont blessé."
 }

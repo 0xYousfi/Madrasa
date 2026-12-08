@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire le nom de la sourate an-Nasr ?",
+      "choices": [
+        {
+          "text": "La victoire",
+          "correct": true,
+          "feedback": "Oui ! Allah y annonce Son aide et la victoire."
+        },
+        {
+          "text": "La nuit",
+          "correct": false,
+          "feedback": "Non ! Que veut dire an-Nasr ?"
+        },
+        {
+          "text": "Le temps",
+          "correct": false,
+          "feedback": "Le temps, c'est al-'Asr ! Et an-Nasr ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans an-Nasr, les gens entrent dans l'islam un par un, très lentement.",
+      "vrai": false,
+      "feedback": "C'est faux : ils entrent dans l'islam en foule !"
+    }
+  ],
   "mission": "Aujourd'hui, à chaque réussite, même petite, dis : al-hamdu lillah ! Et récite an-Nasr avec Papa ou Maman.",
   "parent_tip": "Trois versets : on l'apprend vite. Traduction de l'invocation (Muslim 484) : « Gloire et louange à Allah ; je demande pardon à Allah et je me repens à Lui. » Après une réussite de votre enfant, félicitez-le, puis dites ensemble : al-hamdu lillah."
 }

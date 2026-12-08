@@ -206,3 +206,8 @@ Décidé avec le porteur du projet : **une sauvegarde par code, sans serveur ni 
 - **Rappel doux :** la carte dit quand le dernier code a été créé, en orange s'il n'y en a pas, ou s'il a plus de 30 jours.
 - **Plus tard :** un compte parent en ligne (synchronisation entre appareils) demandera un serveur et une déclaration CNIL.
 - Code : `lib/models/sauvegarde.dart`, `lib/screens/parents/sauvegarde.dart` ; tests : `test/sauvegarde_test.dart`.
+
+**Plus riche et plus difficile (8 décembre 2026).** Chaque leçon a 2 questions de révision en plus (210 en tout), tirées seulement de son histoire : une de difficulté 2 (un détail), une de difficulté 3 (souvent « vrai ou faux », sur un piège). Une leçon à revoir reprend sa question ; une leçon déjà revue passe à la difficulté 2, puis 3. Les réponses sont toujours mélangées. Chaque séance finit par un **bonus**, à tour de rôle :
+- **« Écoute et retrouve »** : un verset récité d'une sourate apprise ; de quelle sourate vient-il ? (3 sourates proposées ; quand l'enfant en connaît 6, le verset peut venir du milieu de la sourate.)
+- **« Remets dans l'ordre »** : 3 moments vécus d'un même récit de la frise (4 quand l'enfant en a vécu 6), à toucher du premier au dernier.
+Tout est en voix : les questions, les réponses, « Vrai » et « Faux », les noms des sourates, les moments de la frise.

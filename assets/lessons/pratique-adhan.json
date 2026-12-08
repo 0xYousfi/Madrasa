@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui a été le premier à appeler à la prière, à Médine ?",
+      "choices": [
+        {
+          "text": "Bilal",
+          "correct": true,
+          "feedback": "Oui ! Le Prophète ﷺ lui a dit : lève-toi, et appelle à la prière."
+        },
+        {
+          "text": "'Omar",
+          "correct": false,
+          "feedback": "'Omar a eu l'idée ! Mais qui a appelé ?"
+        },
+        {
+          "text": "Une cloche",
+          "correct": false,
+          "feedback": "Non, une voix d'homme ! Qui ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "« Allahou akbar » veut dire : Allah est le plus grand.",
+      "vrai": true,
+      "feedback": "C'est vrai ! On l'entend dans chaque adhan."
+    }
+  ],
   "mission": "Aujourd'hui, à l'heure d'une prière, écoute l'adhan et répète-le doucement.",
   "parent_tip": "Si vous n'entendez pas l'adhan chez vous, faites-le écouter (une application, un enregistrement). Plus tard, apprenez-lui la réponse à « Hayya 'ala s-salah » : « La hawla wa la quwwata illa billah » (Muslim)."
 }

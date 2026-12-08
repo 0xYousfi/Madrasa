@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Dans quelle grotte se sont cachés le Prophète ﷺ et Abou Bakr ?",
+      "choices": [
+        {
+          "text": "La grotte de Thawr",
+          "correct": true,
+          "feedback": "Oui ! Pendant la Hijra."
+        },
+        {
+          "text": "La grotte de Hira",
+          "correct": false,
+          "feedback": "Hira, c'est là que Jibril est venu ! Et pour se cacher ?"
+        },
+        {
+          "text": "Une grotte au bord de la mer",
+          "correct": false,
+          "feedback": "Non ! Quelle grotte ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les Qouraych sont arrivés juste au-dessus de la grotte.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Mais Allah était avec eux."
+    }
+  ],
   "mission": "Quand quelque chose de nouveau te fait peur, dis : Allah est avec moi.",
   "parent_tip": "La Hijra marque le début du calendrier musulman : profitez du nouvel an de l'Hégire pour la raconter. Les histoires de l'araignée et des colombes sur la grotte ne sont pas authentiques : on ne les raconte pas ici."
 }

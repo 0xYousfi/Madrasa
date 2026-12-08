@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire le nom « at-Takathur » ?",
+      "choices": [
+        {
+          "text": "Vouloir toujours plus que les autres",
+          "correct": true,
+          "feedback": "Oui ! Une course qui distrait de ce qui compte."
+        },
+        {
+          "text": "La victoire",
+          "correct": false,
+          "feedback": "La victoire, c'est an-Nasr ! Et at-Takathur ?"
+        },
+        {
+          "text": "Le temps",
+          "correct": false,
+          "feedback": "Le temps, c'est al-'Asr ! Et at-Takathur ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La sourate at-Takathur se termine ainsi : vous serez interrogés sur les bienfaits.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'est son dernier verset."
+    }
+  ],
   "mission": "Aujourd'hui, au lieu de compter ce que tu as, dis merci à Allah pour trois choses.",
   "parent_tip": "Les cartes, les jouets, les écrans : la course au « toujours plus » commence tôt. Le hadith de Muslim 2958 donne une belle question pour le soir : « Qu'as-tu donné aujourd'hui ? »"
 }

@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a regardé Ibrahim en premier, le soir ?",
+      "choices": [
+        {
+          "text": "Une étoile",
+          "correct": true,
+          "feedback": "Oui ! Puis l'étoile a disparu."
+        },
+        {
+          "text": "Le soleil",
+          "correct": false,
+          "feedback": "Le soleil, c'était le matin ! Et le soir ?"
+        },
+        {
+          "text": "Un arbre",
+          "correct": false,
+          "feedback": "Il regardait le ciel ! Quoi d'abord ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le soleil, lui, ne disparaît jamais.",
+      "vrai": false,
+      "feedback": "C'est faux : le soleil se couche. Seul Allah ne disparaît jamais."
+    }
+  ],
   "mission": "Aujourd'hui, explique à un parent avec tes mots qu'Allah est Unique.",
   "parent_tip": "Ce soir, regardez le ciel ensemble. Montrez une étoile ou la lune et demandez : « Est-ce qu'elle va rester toute la nuit ? Et Allah ? »"
 }

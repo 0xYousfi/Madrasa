@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "À quoi ressemble le soukoun ?",
+      "choices": [
+        {
+          "text": "À un petit rond au-dessus de la lettre",
+          "correct": true,
+          "feedback": "Oui ! La lettre se repose."
+        },
+        {
+          "text": "À un petit « w »",
+          "correct": false,
+          "feedback": "Ça, c'est la chadda ! Et le soukoun ?"
+        },
+        {
+          "text": "À un trait en dessous",
+          "correct": false,
+          "feedback": "Ça, c'est la kasra ! Et le soukoun ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans مُحَمَّد (Mouhammad), le mim est doublé.",
+      "vrai": true,
+      "feedback": "C'est vrai : il porte une chadda."
+    }
+  ],
   "mission": "Aujourd'hui, cherche un soukoun et une chadda dans la sourate al-Ikhlas, avec Papa ou Maman.",
   "parent_tip": "Avec les voyelles, le soukoun et la chadda, votre enfant a toutes les clés pour lire. Lisez lentement قُلْ هُوَ اللَّهُ أَحَدٌ en montrant chaque signe. Dans اللَّه, la chadda est sur le lam."
 }

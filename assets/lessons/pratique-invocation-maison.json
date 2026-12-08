@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que se passe-t-il quand on dit le nom d'Allah en entrant chez soi ?",
+      "choices": [
+        {
+          "text": "Le Chaytane ne trouve pas de place pour la nuit",
+          "correct": true,
+          "feedback": "Oui ! Le Prophète ﷺ l'a dit."
+        },
+        {
+          "text": "La porte s'ouvre toute seule",
+          "correct": false,
+          "feedback": "Non ! Le Prophète ﷺ a dit autre chose. Quoi ?"
+        },
+        {
+          "text": "Il ne se passe rien",
+          "correct": false,
+          "feedback": "Il se passe quelque chose ! Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui dit « tawakkaltou 'ala Allah » en sortant est guidé et protégé.",
+      "vrai": true,
+      "feedback": "C'est vrai : on lui répond, tu es guidé et protégé."
+    }
+  ],
   "mission": "Aujourd'hui, dis « Bismillah » en entrant et en sortant de la maison, à chaque fois.",
   "parent_tip": "Collez un petit papier près de la porte : « Bismillah ». La formule complète pour sortir : « Bismillah, tawakkaltou 'ala Allah, la hawla wa la quwwata illa billah » ; apprenez-la ensemble, morceau par morceau."
 }

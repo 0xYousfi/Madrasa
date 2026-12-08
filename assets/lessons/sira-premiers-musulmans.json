@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Où les premiers musulmans se retrouvaient-ils en cachette ?",
+      "choices": [
+        {
+          "text": "Dans la maison d'al-Arqam",
+          "correct": true,
+          "feedback": "Oui ! Pour apprendre le Coran."
+        },
+        {
+          "text": "Sur la place du marché",
+          "correct": false,
+          "feedback": "Non, c'était en cachette ! Où ?"
+        },
+        {
+          "text": "Dans la grotte de Hira",
+          "correct": false,
+          "feedback": "Hira, c'est là que Jibril est venu ! Et pour se retrouver ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Ali avait à peu près dix ans quand il a cru.",
+      "vrai": true,
+      "feedback": "C'est vrai : il n'était qu'un enfant !"
+    }
+  ],
   "mission": "Aujourd'hui, si quelqu'un te pose une question sur ta religion, réponds avec un sourire et des mots simples.",
   "parent_tip": "Ali avait environ dix ans : presque l'âge de votre enfant. Entraînez-vous ensemble à répondre calmement aux questions des copains (« Je ne mange pas de porc parce que je suis musulman ») : la confiance se prépare à la maison."
 }

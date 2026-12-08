@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a jailli quand Ayyoub a frappé le sol avec son pied ?",
+      "choices": [
+        {
+          "text": "Une source d'eau fraîche",
+          "correct": true,
+          "feedback": "Oui ! Il s'y est lavé, il en a bu, et il a guéri."
+        },
+        {
+          "text": "Un trésor",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il jailli ?"
+        },
+        {
+          "text": "Un arbre",
+          "correct": false,
+          "feedback": "Non ! Qu'a-t-il jailli ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Allah dit d'Ayyoub : Nous l'avons trouvé patient.",
+      "vrai": true,
+      "feedback": "C'est vrai : quel bon serviteur !"
+    }
+  ],
   "mission": "Aujourd'hui, si quelque chose est difficile, ne te plains pas tout de suite : parle d'abord à Allah.",
   "parent_tip": "L'invocation d'Ayyoub (21:83) : « Anni massaniya d-durrou wa anta arhamou r-rahimin. » Apprenez-la ensemble pour les jours de maladie. Le Prophète ﷺ a dit que même une piqûre d'épine efface des fautes (al-Bukhari 5641). Évitez les récits non authentiques sur la maladie d'Ayyoub."
 }

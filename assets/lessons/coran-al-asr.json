@@ -45,6 +45,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Par quoi Allah jure-t-Il au début de la sourate al-'Asr ?",
+      "choices": [
+        {
+          "text": "Par le temps",
+          "correct": true,
+          "feedback": "Oui ! Le temps est précieux."
+        },
+        {
+          "text": "Par la mer",
+          "correct": false,
+          "feedback": "Non ! Par quoi ?"
+        },
+        {
+          "text": "Par la montagne",
+          "correct": false,
+          "feedback": "Non ! Par quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Ceux qui ne perdent pas leur temps se conseillent la patience.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'est une des quatre choses de la sourate."
+    }
+  ],
   "mission": "Aujourd'hui, récite al-'Asr avec un parent, puis fais une bonne action avant le coucher.",
   "parent_tip": "Trois versets : on l'apprend en quelques jours. Le soir, au petit bilan, demandez : « Qu'as-tu fait de bien de ton temps aujourd'hui ? »"
 }

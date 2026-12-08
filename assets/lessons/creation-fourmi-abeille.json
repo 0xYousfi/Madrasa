@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a fait Soulaymane après avoir entendu la fourmi ?",
+      "choices": [
+        {
+          "text": "Il a souri, puis il a remercié Allah",
+          "correct": true,
+          "feedback": "Oui ! Il a souri, et il a remercié Allah."
+        },
+        {
+          "text": "Il s'est fâché",
+          "correct": false,
+          "feedback": "Non ! Il a souri. Et ensuite ?"
+        },
+        {
+          "text": "Il n'a rien entendu",
+          "correct": false,
+          "feedback": "Il l'a entendue ! Qu'a-t-il fait ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "D'après le Coran, le miel soigne les gens.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et il est de toutes les couleurs."
+    }
+  ],
   "mission": "Aujourd'hui, observe des fourmis ou une abeille (de loin !), et fais une chose utile pour quelqu'un.",
   "parent_tip": "Goûtez une cuillère de miel ensemble en disant « al-hamdou lillah ». Montrez que les sourates an-Naml (27) et an-Nahl (16) portent le nom de ces petites bêtes."
 }

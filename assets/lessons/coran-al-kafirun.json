@@ -60,6 +60,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment finit la sourate al-Kafirun ?",
+      "choices": [
+        {
+          "text": "À vous votre religion, et à moi ma religion",
+          "correct": true,
+          "feedback": "Oui ! On n'adore qu'Allah, sans mélange."
+        },
+        {
+          "text": "Adorons les idoles ensemble",
+          "correct": false,
+          "feedback": "Au contraire ! Comment finit-elle ?"
+        },
+        {
+          "text": "Il n'y a pas de fin",
+          "correct": false,
+          "feedback": "Si ! Comment finit-elle ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les chefs de Quraych voulaient que le Prophète ﷺ adore leurs idoles.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'était leur marché, et Allah a répondu par cette sourate."
+    }
+  ],
   "mission": "Ce soir, récite al-Kafirun avec un parent avant de dormir.",
   "parent_tip": "Le Prophète ﷺ a conseillé de la réciter avant de dormir (Abu Dawud, sahih selon al-Albani). Insistez sur les deux idées ensemble : on n'adore qu'Allah, et on est bon et juste avec les voisins, les amis et les camarades de toutes les religions."
 }

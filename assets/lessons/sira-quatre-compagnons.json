@@ -64,6 +64,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui était le cousin du Prophète ﷺ ?",
+      "choices": [
+        {
+          "text": "'Ali",
+          "correct": true,
+          "feedback": "Oui ! Il aime Allah et Son messager, et ils l'aiment."
+        },
+        {
+          "text": "'Umar",
+          "correct": false,
+          "feedback": "'Umar était fort et juste ! Et le cousin ?"
+        },
+        {
+          "text": "'Uthman",
+          "correct": false,
+          "feedback": "'Uthman était très pudique ! Et le cousin ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les anges étaient pudiques devant 'Uthman.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+    }
+  ],
   "mission": "Aujourd'hui, choisis une qualité d'un compagnon : la fidélité, la justice, la pudeur ou l'amour d'Allah. Et essaie de la vivre.",
   "parent_tip": "Les quatre califes bien guidés, dans l'ordre : Abou Bakr, 'Umar, 'Uthman, 'Ali. Évitez les récits de conflits entre compagnons à cet âge : on apprend à tous les aimer. Une qualité par compagnon suffit."
 }

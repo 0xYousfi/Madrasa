@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel âge avait Muhammad ﷺ quand Jibril est venu ?",
+      "choices": [
+        {
+          "text": "Quarante ans",
+          "correct": true,
+          "feedback": "Oui ! Dans la grotte de Hira."
+        },
+        {
+          "text": "Dix ans",
+          "correct": false,
+          "feedback": "Il était grand ! Quel âge avait-il ?"
+        },
+        {
+          "text": "Vingt-cinq ans",
+          "correct": false,
+          "feedback": "Ça, c'est son mariage avec Khadija ! Et Hira ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Khadija l'a rassuré : tu aides les faibles, Allah ne t'humiliera jamais.",
+      "vrai": true,
+      "feedback": "C'est vrai : elle lui a rappelé tout le bien qu'il faisait."
+    }
+  ],
   "mission": "Aujourd'hui, lis (ou regarde) un livre avec un parent, en disant « Bismillah » avant de commencer.",
   "parent_tip": "Montrez-lui le début de la sourate al-'Alaq dans le Coran de la maison. Rappelez que Khadija l'a rassuré en citant ses belles actions : dites à votre enfant une belle action que vous l'avez vu faire."
 }

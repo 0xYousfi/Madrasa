@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui est monté dans l'arche avec Nouh ?",
+      "choices": [
+        {
+          "text": "Les croyants, et un couple de chaque espèce d'animaux",
+          "correct": true,
+          "feedback": "Oui ! Allah les a sauvés."
+        },
+        {
+          "text": "Toute la ville",
+          "correct": false,
+          "feedback": "Non, peu de gens l'ont écouté ! Qui est monté ?"
+        },
+        {
+          "text": "Personne",
+          "correct": false,
+          "feedback": "Il n'était pas seul ! Qui est monté ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Beaucoup de gens ont écouté Nouh.",
+      "vrai": false,
+      "feedback": "C'est faux : peu de gens l'ont écouté, mais il a continué."
+    }
+  ],
   "mission": "Aujourd'hui, termine une chose difficile que tu voulais abandonner : un puzzle, un dessin ou un exercice.",
   "parent_tip": "Racontez-lui une fois où vous avez continué malgré les moqueries ou la difficulté. Puis félicitez son effort, pas seulement le résultat."
 }

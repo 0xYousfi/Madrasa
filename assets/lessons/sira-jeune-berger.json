@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'a dit le Prophète ﷺ sur tous les prophètes ?",
+      "choices": [
+        {
+          "text": "Ils ont tous gardé des moutons",
+          "correct": true,
+          "feedback": "Oui ! Et lui aussi."
+        },
+        {
+          "text": "Ils étaient tous rois",
+          "correct": false,
+          "feedback": "Non ! Qu'avaient-ils tous fait ?"
+        },
+        {
+          "text": "Ils étaient tous pêcheurs",
+          "correct": false,
+          "feedback": "Non ! Qu'avaient-ils tous fait ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Chez Halima, le petit Muhammad ﷺ gardait les agneaux avec son frère de lait.",
+      "vrai": true,
+      "feedback": "C'est vrai : derrière les tentes."
+    }
+  ],
   "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou les courses avec Papa.",
   "parent_tip": "Confiez-lui une vraie responsabilité pour la semaine (une plante, un animal, une tâche), et faites le point avec lui chaque soir. C'est la suite de l'histoire de Halima."
 }

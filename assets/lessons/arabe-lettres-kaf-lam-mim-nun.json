@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire كِتَاب (kitab) ?",
+      "choices": [
+        {
+          "text": "Le livre",
+          "correct": true,
+          "feedback": "Oui ! Avec ك, le kaf."
+        },
+        {
+          "text": "La banane",
+          "correct": false,
+          "feedback": "La banane, c'est مَوْز ! Et كِتَاب ?"
+        },
+        {
+          "text": "Le citron",
+          "correct": false,
+          "feedback": "Le citron, c'est لَيْمُون ! Et كِتَاب ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre ن a un point en dessous.",
+      "vrai": false,
+      "feedback": "C'est faux : ن est un bol avec un point au-dessus."
+    }
+  ],
   "mission": "Aujourd'hui, cherche dans la maison un livre, un citron ou une banane, et dis leur nom en arabe.",
   "parent_tip": "La lettre ل est la plus grande de l'alphabet après l'alif : comparez-les. Dans « Allah », on retrouve deux lam. Montrez le mot اللَّه et laissez votre enfant compter les lam."
 }

@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "De quoi Allah a-t-il créé les anges ?",
+      "choices": [
+        {
+          "text": "De lumière",
+          "correct": true,
+          "feedback": "Oui ! Le Prophète ﷺ l'a dit."
+        },
+        {
+          "text": "D'eau",
+          "correct": false,
+          "feedback": "Non ! De quoi ?"
+        },
+        {
+          "text": "De terre",
+          "correct": false,
+          "feedback": "Adam a été créé de terre. Et les anges ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Jibril apportait le Coran au Prophète ﷺ.",
+      "vrai": true,
+      "feedback": "C'est vrai : Jibril est l'ange le plus connu."
+    }
+  ],
   "mission": "Aujourd'hui, à l'heure du 'asr, prie à côté d'un parent.",
   "parent_tip": "S'il demande à quoi ressemblent les anges, répondez simplement : on ne les voit pas, mais Allah et Son Prophète ﷺ nous ont parlé d'eux. Évitez les images de dessins animés. Au 'asr, glissez-lui : « Les anges sont là, en ce moment. »"
 }

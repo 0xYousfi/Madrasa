@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qu'est-ce qu'Allah a appris à Adam ?",
+      "choices": [
+        {
+          "text": "Le nom de toutes les choses",
+          "correct": true,
+          "feedback": "Oui ! Même les anges ne les connaissaient pas."
+        },
+        {
+          "text": "À nager",
+          "correct": false,
+          "feedback": "Non ! Quelque chose que même les anges ne savaient pas. Quoi ?"
+        },
+        {
+          "text": "À compter jusqu'à dix",
+          "correct": false,
+          "feedback": "Non ! Quelque chose de plus grand. Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Après son erreur, Adam a caché la vérité.",
+      "vrai": false,
+      "feedback": "C'est faux : Adam a reconnu son erreur et a demandé pardon."
+    }
+  ],
   "mission": "Si tu te trompes aujourd'hui, dis pardon et « Astaghfirullah ».",
   "parent_tip": "Quand il reconnaît une erreur, félicitez-le d'abord pour son courage, avant de parler de la bêtise. Dites aussi pardon devant lui quand vous vous trompez."
 }

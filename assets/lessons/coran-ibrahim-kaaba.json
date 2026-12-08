@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que faisait Ismaïl pendant la construction ?",
+      "choices": [
+        {
+          "text": "Il apportait les pierres",
+          "correct": true,
+          "feedback": "Oui ! Et Ibrahim les posait, une par une."
+        },
+        {
+          "text": "Il dormait",
+          "correct": false,
+          "feedback": "Non, il travaillait ! Que faisait-il ?"
+        },
+        {
+          "text": "Il dessinait des plans",
+          "correct": false,
+          "feedback": "Non ! Que faisait-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Quand le mur est devenu haut, Ibrahim est monté sur une pierre.",
+      "vrai": true,
+      "feedback": "C'est vrai : pour continuer à bâtir."
+    }
+  ],
   "mission": "Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna », notre Seigneur, accepte de nous.",
   "parent_tip": "Apprenez-lui « Rabbana taqabbal minna » et dites-le ensemble après une bonne action ou une prière. La leçon prolonge « Ibrahim et son père » : le même Ibrahim, cette fois avec son fils."
 }

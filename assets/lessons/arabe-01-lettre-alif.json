@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "À quoi ressemble la lettre ا (alif) ?",
+      "choices": [
+        {
+          "text": "À un trait tout droit",
+          "correct": true,
+          "feedback": "Oui ! L'alif est un simple trait, comme un bâton."
+        },
+        {
+          "text": "À une petite barque",
+          "correct": false,
+          "feedback": "Ça, c'est ب ! Et l'alif ?"
+        },
+        {
+          "text": "À un rond",
+          "correct": false,
+          "feedback": "Pas de rond pour l'alif ! À quoi ressemble-t-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "En arabe, on lit de gauche à droite.",
+      "vrai": false,
+      "feedback": "C'est faux : en arabe, on lit de droite à gauche."
+    }
+  ],
   "mission": "Aujourd'hui, trace l'alif trois fois avec ton doigt, bien droit, de haut en bas.",
   "parent_tip": "Montrez-lui le mot « Allah » écrit dans un Mushaf ou sur un mur de la maison, et laissez-le trouver l'alif."
 }

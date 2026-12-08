@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quelle prière fait-on à l'aube ?",
+      "choices": [
+        {
+          "text": "Le Fajr",
+          "correct": true,
+          "feedback": "Oui ! Le Fajr, à l'aube."
+        },
+        {
+          "text": "Le 'Icha",
+          "correct": false,
+          "feedback": "Le 'Icha, c'est la nuit ! Et à l'aube ?"
+        },
+        {
+          "text": "Le Dhouhr",
+          "correct": false,
+          "feedback": "Le Dhouhr, c'est vers midi ! Et à l'aube ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ a comparé les cinq prières à une rivière devant la porte.",
+      "vrai": true,
+      "feedback": "C'est vrai : par elles, Allah efface les fautes."
+    }
+  ],
   "mission": "Aujourd'hui, à chaque prière, dis son nom à un parent : Fajr, Dhouhr, 'Asr, Maghrib ou 'Icha.",
   "parent_tip": "Pour vous : 2, 4, 4, 3 et 4 rak'at. Le Prophète ﷺ a demandé d'ordonner la prière aux enfants à sept ans (Abu Dawud, hasan sahih selon al-Albani) : d'ici là, on l'apprend en douceur, sans contrainte."
 }

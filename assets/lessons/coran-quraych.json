@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Vers où partaient les caravanes des Qouraych en hiver ?",
+      "choices": [
+        {
+          "text": "Vers le Yémen",
+          "correct": true,
+          "feedback": "Oui ! Et l'été, vers le Cham."
+        },
+        {
+          "text": "Vers le Cham",
+          "correct": false,
+          "feedback": "Le Cham, c'était l'été ! Et l'hiver ?"
+        },
+        {
+          "text": "Elles ne partaient pas",
+          "correct": false,
+          "feedback": "Elles voyageaient ! Vers où, l'hiver ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans le Coran, la sourate Quraych vient juste avant al-Fil.",
+      "vrai": false,
+      "feedback": "C'est faux : elle vient juste après al-Fil."
+    }
+  ],
   "mission": "Ce soir, avant de manger, dis : al-hamdu lillah, Allah m'a nourri. Et récite Quraych avec Papa ou Maman.",
   "parent_tip": "Al-Fil et Quraych vont ensemble : Allah protège la Kaaba, puis rappelle à ses habitants Ses bienfaits. Ouvrez le frigo avec votre enfant et comptez ensemble les cadeaux d'Allah : c'est la sourate vécue."
 }

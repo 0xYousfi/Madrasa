@@ -104,6 +104,14 @@ class RevisionStore extends ChangeNotifier {
     return aReviser(now).isNotEmpty;
   }
 
+  /// La boîte d'une leçon : 0 = à revoir bientôt ; plus elle est haute, mieux elle est sue
+  /// (la séance pose alors une question plus difficile : models/revision_seance.dart).
+  int boite(String lecon) =>
+      (((_etat['fiches'] as Map<String, dynamic>?)?[lecon] as Map<String, dynamic>?)?['boite'] as int?) ?? 0;
+
+  /// Le nombre de séances déjà faites.
+  int get seancesFaites => ((_etat['journal'] as List?) ?? const []).length;
+
   /// Une réponse donnée pendant la séance.
   void repondre(String lecon, {required bool juste, DateTime? now}) {
     final today = now ?? DateTime.now();

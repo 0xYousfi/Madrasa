@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Avec quoi étaient faites les colonnes de la mosquée ?",
+      "choices": [
+        {
+          "text": "Des troncs de palmiers",
+          "correct": true,
+          "feedback": "Oui ! Tout le monde a travaillé ensemble."
+        },
+        {
+          "text": "Du marbre",
+          "correct": false,
+          "feedback": "Non ! Avec quoi ?"
+        },
+        {
+          "text": "Du verre",
+          "correct": false,
+          "feedback": "Non ! Avec quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les propriétaires du terrain ont demandé beaucoup d'argent.",
+      "vrai": false,
+      "feedback": "C'est faux : ils n'ont pas voulu d'argent, ils espéraient la récompense d'Allah."
+    }
+  ],
   "mission": "Aujourd'hui, va vers quelqu'un qui est seul, et propose-lui de jouer avec toi.",
   "parent_tip": "La fraternité de Médine montre deux belles choses : la générosité de Sa'd, et la dignité de 'Abd ar-Rahman qui préfère travailler. Parlez des nouveaux élèves ou des nouveaux voisins : comment les accueillir comme les gens de Médine ?"
 }

@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire قُلْ (qoul) ?",
+      "choices": [
+        {
+          "text": "Dis !",
+          "correct": true,
+          "feedback": "Oui ! Le premier mot d'al-Ikhlas."
+        },
+        {
+          "text": "Seigneur",
+          "correct": false,
+          "feedback": "Seigneur, c'est رَبِّ ! Et قُلْ ?"
+        },
+        {
+          "text": "Roi",
+          "correct": false,
+          "feedback": "Roi, c'est مَلِكِ ! Et قُلْ ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les mots رَبِّ et مَلِكِ sont dans la sourate an-Nas.",
+      "vrai": true,
+      "feedback": "C'est vrai : Seigneur et Roi, dans an-Nas."
+    }
+  ],
   "mission": "Aujourd'hui, montre du doigt ces trois mots dans la sourate an-Nas, dans le Coran de la maison.",
   "parent_tip": "Ouvrez le mushaf à la dernière page et laissez votre enfant chercher les trois mots. Ne cherchez pas la vitesse : la joie de lire seul compte plus que tout. Le mot « an-Nas » utilise l'alif long, qui viendra plus tard."
 }

@@ -44,6 +44,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment dit-on la lettre ث ?",
+      "choices": [
+        {
+          "text": "Le bout de la langue entre les dents, et on souffle",
+          "correct": true,
+          "feedback": "Oui ! tha."
+        },
+        {
+          "text": "En fermant la bouche",
+          "correct": false,
+          "feedback": "Non ! Où met-on la langue ?"
+        },
+        {
+          "text": "En tirant la langue très loin",
+          "correct": false,
+          "feedback": "Juste le bout, entre les dents ! Et ensuite ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La lettre ث a trois points au-dessus.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Trois points, comme ثَلَاثَة : trois."
+    }
+  ],
   "mission": "Aujourd'hui, compte les points : trace ب, ت et ث, une fois chacune.",
   "parent_tip": "Jouez à « Quelle barque ? » : dites « un », « deux » ou « trois », et il trace la bonne lettre."
 }

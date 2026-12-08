@@ -55,6 +55,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que lançaient les oiseaux sur l'armée ?",
+      "choices": [
+        {
+          "text": "De petites pierres d'argile durcie",
+          "correct": true,
+          "feedback": "Oui ! Et le plan de l'armée a échoué."
+        },
+        {
+          "text": "Des fleurs",
+          "correct": false,
+          "feedback": "Non ! Que lançaient-ils ?"
+        },
+        {
+          "text": "De l'eau",
+          "correct": false,
+          "feedback": "Non ! Que lançaient-ils ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "La sourate al-Fil a cinq versets.",
+      "vrai": true,
+      "feedback": "C'est vrai : cinq versets, sur l'armée aux éléphants."
+    }
+  ],
   "mission": "Aujourd'hui, récite al-Fil avec Papa ou Maman. Et quand tu te sens petit, dis-toi : Allah me protège.",
   "parent_tip": "Bien plus tard, à al-Hudaybiya, la chamelle du Prophète ﷺ s'est arrêtée près de La Mecque. Il a dit qu'elle était retenue par Celui qui a retenu l'éléphant (al-Bukhari 2731). Restez sur la protection d'Allah, sans détailler le sort de l'armée."
 }

@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui a dit le tout premier salam ?",
+      "choices": [
+        {
+          "text": "Adam, le premier homme",
+          "correct": true,
+          "feedback": "Oui ! Adam a salué les anges."
+        },
+        {
+          "text": "Un oiseau",
+          "correct": false,
+          "feedback": "Non, c'était un homme : le tout premier ! Qui ?"
+        },
+        {
+          "text": "Personne",
+          "correct": false,
+          "feedback": "Quelqu'un l'a dit en premier ! Qui ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Les anges ont répondu au salam d'Adam en ajoutant la miséricorde d'Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai : ils ont répondu encore mieux, avec wa rahmatullah."
+    }
+  ],
   "mission": "Aujourd'hui, dis « As-salamu 'alaykum » à chaque personne de ta famille que tu retrouves.",
   "parent_tip": "Faites un jeu : le premier qui dit salam en entrant dans une pièce gagne un sourire. Répondez toujours avec « wa rahmatullah » pour montrer l'exemple."
 }

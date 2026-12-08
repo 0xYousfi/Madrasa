@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment dit-on « au revoir » en arabe ?",
+      "choices": [
+        {
+          "text": "مَعَ السَّلَامَةِ",
+          "correct": true,
+          "feedback": "Oui ! ma'a s-salama."
+        },
+        {
+          "text": "شُكْرًا",
+          "correct": false,
+          "feedback": "شُكْرًا, c'est merci ! Et au revoir ?"
+        },
+        {
+          "text": "اِسْمِي",
+          "correct": false,
+          "feedback": "اِسْمِي, c'est mon prénom ! Et au revoir ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "On répond à as-salamou 'alaykoum par wa 'alaykoumou s-salam.",
+      "vrai": true,
+      "feedback": "C'est vrai : وَعَلَيْكُمُ السَّلَامُ."
+    }
+  ],
   "mission": "Aujourd'hui, dis choukran à chaque fois qu'on te rend service à la maison.",
   "parent_tip": "Jouez à la boutique en arabe : as-salamou 'alaykoum en entrant, ismi…, choukran, ma'a s-salama. Le Coran demande de rendre le salut au moins aussi bien (4:86)."
 }

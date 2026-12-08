@@ -64,6 +64,48 @@ class LessonChoice {
       );
 }
 
+/// Une question de révision d'une leçon : « choix » (comme la question de la leçon) ou
+/// « vrai_faux » (une phrase : vraie ou fausse ?). [rang] : 1, 2… (voix : <leçon>-v<rang>-…).
+class RevisionQuestion {
+  const RevisionQuestion({
+    required this.rang,
+    required this.type,
+    required this.difficulte,
+    required this.rawPrompt,
+    this.choices = const [],
+    this.vrai,
+    this.rawFeedback,
+  });
+
+  final int rang;
+  final String type;
+
+  /// 2 : un peu plus difficile que la leçon ; 3 : difficile (revient quand la leçon est bien sue).
+  final int difficulte;
+  final String rawPrompt;
+  String get prompt => forChild(rawPrompt);
+  final List<LessonChoice> choices;
+
+  /// Pour « vrai_faux » : la phrase est-elle vraie ?
+  final bool? vrai;
+  final String? rawFeedback;
+  String get feedback => forChild(rawFeedback ?? '');
+
+  bool get vraiFaux => type == 'vrai_faux';
+
+  factory RevisionQuestion.fromJson(Map<String, dynamic> j, int rang) => RevisionQuestion(
+        rang: rang,
+        type: j['type'] as String,
+        difficulte: (j['difficulte'] as int?) ?? 2,
+        rawPrompt: j['prompt'] as String,
+        choices: [
+          for (final c in (j['choices'] as List?) ?? const []) LessonChoice.fromJson(c as Map<String, dynamic>),
+        ],
+        vrai: j['vrai'] as bool?,
+        rawFeedback: j['feedback'] as String?,
+      );
+}
+
 /// Une leçon, lue depuis un fichier de `assets/lessons/` (voir docs/format-lecon.md).
 class Lesson {
   const Lesson({
@@ -86,6 +128,7 @@ class Lesson {
     required this.rawParentTip,
     this.surah,
     this.video,
+    this.revision = const [],
   });
 
   final String id;
@@ -117,6 +160,10 @@ class Lesson {
   /// Vidéo de la leçon (`web/videos/<video>.mp4` et `.jpg`), à la place de l'illustration.
   final String? video;
 
+  /// Les questions de révision, plus difficiles que la question de la leçon
+  /// (« Je me souviens », models/revision_questions.dart). Format : docs/format-lecon.md.
+  final List<RevisionQuestion> revision;
+
   bool get isValidated => status == 'validee';
 
   factory Lesson.fromJson(Map<String, dynamic> j) {
@@ -146,6 +193,10 @@ class Lesson {
       rawParentTip: j['parent_tip'] as String,
       surah: j['surah'] as int?,
       video: j['video'] as String?,
+      revision: [
+        for (final (i, r) in ((j['revision'] as List?) ?? const []).indexed)
+          RevisionQuestion.fromJson(r as Map<String, dynamic>, i + 1),
+      ],
     );
   }
 }

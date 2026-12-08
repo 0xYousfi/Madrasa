@@ -59,6 +59,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Comment dit-on « la patience » en arabe ?",
+      "choices": [
+        {
+          "text": "Le sabr",
+          "correct": true,
+          "feedback": "Oui ! Attendre sans se fâcher, continuer quand c'est difficile."
+        },
+        {
+          "text": "Le salam",
+          "correct": false,
+          "feedback": "Le salam, c'est la paix ! Et la patience ?"
+        },
+        {
+          "text": "Le sadaqa",
+          "correct": false,
+          "feedback": "La sadaqa, c'est donner ! Et la patience ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans le Coran, Allah dit qu'Il est avec les patients.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Respire, attends : Allah est avec les patients."
+    }
+  ],
   "mission": "Aujourd'hui, quand tu dois attendre, compte jusqu'à dix en respirant, et dis : Allah est avec les patients.",
   "parent_tip": "La patience s'apprend comme un muscle : le hadith dit « celui qui s'efforce ». Félicitez l'effort, pas seulement le résultat (« tu as attendu sans crier, bravo ! »). Un sablier de cuisine aide beaucoup les petits."
 }

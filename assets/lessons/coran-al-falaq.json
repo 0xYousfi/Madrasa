@@ -50,6 +50,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui est « le Seigneur de l'aube » ?",
+      "choices": [
+        {
+          "text": "Allah, qui fait venir la lumière après la nuit",
+          "correct": true,
+          "feedback": "Oui ! On Lui demande Sa protection."
+        },
+        {
+          "text": "Le soleil",
+          "correct": false,
+          "feedback": "Le soleil est créé ! Qui le fait venir ?"
+        },
+        {
+          "text": "Un roi",
+          "correct": false,
+          "feedback": "Non ! Qui fait venir la lumière ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Al-Falaq et an-Nas sont descendues la même nuit.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit à 'Uqba."
+    }
+  ],
   "mission": "Ce soir, avant de dormir, récite al-Falaq avec un parent.",
   "parent_tip": "S'il a peur du noir, récitez al-Falaq ensemble, puis laissez une petite lumière s'il en a besoin : la peur se respecte. Avec an-Nas et al-Ikhlas, il a maintenant les trois sourates du coucher."
 }

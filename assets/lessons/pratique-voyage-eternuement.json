@@ -54,6 +54,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que répond-on à celui qui a dit « yarhamouka Llah » ?",
+      "choices": [
+        {
+          "text": "Yahdikoumou Llah",
+          "correct": true,
+          "feedback": "Oui ! Qu'Allah te guide."
+        },
+        {
+          "text": "Bismillah",
+          "correct": false,
+          "feedback": "Non ! Que répond-on ?"
+        },
+        {
+          "text": "Rien",
+          "correct": false,
+          "feedback": "Il y a une belle réponse ! Laquelle ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ disait « Soubhana lladhi sakhkhara lana hadha » en montant sur sa monture.",
+      "vrai": true,
+      "feedback": "C'est vrai : gloire à Celui qui a mis ceci à notre service !"
+    }
+  ],
   "mission": "Aujourd'hui, à chaque éternuement à la maison, dis la bonne réponse. Et au prochain trajet, dis l'invocation du voyage.",
   "parent_tip": "Dites l'invocation du voyage à voix haute à chaque départ en voiture : votre enfant l'apprendra sans effort. La réponse complète à l'éternuement : « yahdikoumou Llah wa youslihou balakoum » (qu'Allah vous guide et améliore votre état)."
 }

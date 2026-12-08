@@ -49,6 +49,37 @@
       }
     ]
   },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Sur quoi le Prophète ﷺ a-t-il posé la Pierre noire ?",
+      "choices": [
+        {
+          "text": "Sur un tissu",
+          "correct": true,
+          "feedback": "Oui ! Chaque tribu a tenu un bord."
+        },
+        {
+          "text": "Sur un chameau",
+          "correct": false,
+          "feedback": "Non ! Sur quoi ?"
+        },
+        {
+          "text": "Par terre, tout seul",
+          "correct": false,
+          "feedback": "Non ! Toutes les tribus ont aidé. Comment ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ avait trente-cinq ans à ce moment-là.",
+      "vrai": true,
+      "feedback": "C'est vrai : les gens reconstruisaient la Kaaba."
+    }
+  ],
   "mission": "Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part.",
   "parent_tip": "Rappelez-lui une dispute récente avec un frère, une sœur ou un ami, et demandez : « Quelle idée aurait rendu la paix à tous ? » La leçon suit « Être juste » : ici, on cherche la solution qui réunit."
 }
