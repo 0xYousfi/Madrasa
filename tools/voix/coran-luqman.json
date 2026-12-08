@@ -1,0 +1,162 @@
+{
+  "video": "coran-luqman",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papi pose son livre. Il te dit : viens, j'ai des conseils importants pour toi.",
+      "dit": "Papi pose son livre. Il te dit : viens, j'ai des conseils importants pour toi."
+    },
+    {
+      "id": "02",
+      "ecrit": "Luqman était un homme très sage.",
+      "dit": [
+        [
+          "enreg",
+          "luqman",
+          "Loukmane"
+        ],
+        [
+          "fr",
+          "était un homme très sage."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Allah lui avait donné la sagesse.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui avait donné la sagesse."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Un jour, il a donné des conseils à son fils.",
+      "dit": "Un jour, il a donné des conseils à son fils."
+    },
+    {
+      "id": "05",
+      "ecrit": "Mon fils, n'adore rien d'autre qu'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Mon fils, n'adore rien d'autre qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Allah voit tout, même une graine minuscule cachée dans un rocher.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "voit tout, même une graine minuscule cachée dans un rocher."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Accomplis la prière.",
+      "dit": "Accomplis la prière."
+    },
+    {
+      "id": "08",
+      "ecrit": "Ordonne le bien, et patiente quand c'est difficile.",
+      "dit": "Ordonne le bien, et patiente quand c'est difficile."
+    },
+    {
+      "id": "09",
+      "ecrit": "Ne détourne pas ton visage des gens, par orgueil.",
+      "dit": "Ne détourne pas ton visage des gens, par orgueil."
+    },
+    {
+      "id": "10",
+      "ecrit": "Marche tranquillement, et baisse ta voix.",
+      "dit": "Marche tranquillement, et baisse ta voix."
+    },
+    {
+      "id": "11",
+      "ecrit": "Allah a mis ces conseils dans le Coran, pour nous aussi !",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a mis ces conseils dans le Coran, pour nous aussi !"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Comme le fils de Luqman, j'écoute les bons conseils.",
+      "dit": [
+        [
+          "fr",
+          "Comme le fils de"
+        ],
+        [
+          "enreg",
+          "luqman",
+          "Loukmane"
+        ],
+        [
+          "fr",
+          ", j'écoute les bons conseils."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Que voit Allah, d'après Luqman ?",
+      "dit": [
+        [
+          "fr",
+          "Que voit"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", d'après"
+        ],
+        [
+          "enreg",
+          "luqman",
+          "Loukmane"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
