@@ -22,7 +22,7 @@
 | 7 | 1,6 | 5 sur 10 | Plus rapide |
 | 8 | 1,45 | 5 sur 10 | Le plus rapide |
 
-**Partie réussie si** l'enfant attrape au moins 8 dattes sur 10 **et** touche 2 cailloux au plus. La justesse compte, pas la vitesse.
+**Partie réussie si** l'enfant attrape au moins 8 dattes sur 10 **sans toucher 2 cailloux** : il a 2 vies (deux cœurs) ; au 2e caillou touché, la partie s'arrête tout de suite, perdue (décidé le 8 décembre 2026). La justesse compte, pas la vitesse.
 
 **Niveau de départ :** 3-5 ans niveau 1 ; 6-7 ans niveau 2 ; 8-10 ans niveau 3.
 

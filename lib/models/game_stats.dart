@@ -77,13 +77,14 @@ class GameStats extends ChangeNotifier {
   }
 
   /// Le niveau d'une partie : celui de la pause-jeu si elle vient du chemin (un cran plus
-  /// doux après 2 échecs de suite à cette pause), sinon le niveau adaptatif de l'enfant.
+  /// doux tous les 2 échecs de suite à cette pause, pour ne jamais bloquer l'enfant),
+  /// sinon le niveau adaptatif de l'enfant.
   int levelFor(String game, String? pause) {
     final base = pause == null ? null : pauseLevels[pause];
     if (base == null) return levelOf(game);
     final g = _all()[game] as Map<String, dynamic>?;
     final ko = ((g?['pauses'] as Map<String, dynamic>?)?[pause] as int?) ?? 0;
-    return (base - (ko >= 2 ? 1 : 0)).clamp(1, maxOf(game));
+    return (base - ko ~/ 2).clamp(1, maxOf(game));
   }
 
   /// Le niveau actuel de l'enfant à ce jeu : son niveau adaptatif, relevé une fois

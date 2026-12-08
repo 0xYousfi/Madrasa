@@ -32,7 +32,7 @@ class _Intro extends StatelessWidget {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: color.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(14)),
               child: Text(
-                'Pour gagner : attrape presque toutes les dattes (8 sur 10),\net touche $_stonesAllowed cailloux au plus.',
+                'Pour gagner : attrape presque toutes les dattes (8 sur 10).\nTu as $_lives vies : à $_lives cailloux touchés, c\'est perdu !',
                 textAlign: TextAlign.center,
                 style: bodyStyle(15, weight: FontWeight.w700, height: 1.4),
               ),
@@ -59,8 +59,8 @@ class _SamplePainter extends CustomPainter {
   bool shouldRepaint(covariant _SamplePainter old) => false;
 }
 
-/// En haut du jeu : les dattes dans le panier par rapport à l'objectif, les cailloux permis
-/// (qui deviennent rouges quand on en touche un), et ce qu'il reste à tomber.
+/// En haut du jeu : les dattes dans le panier par rapport à l'objectif, les vies (un cœur
+/// se brise à chaque caillou touché), et ce qu'il reste à tomber.
 class _Hud extends StatelessWidget {
   const _Hud({required this.caught, required this.goal, required this.stonesHit, required this.left, required this.color});
 
@@ -99,13 +99,13 @@ class _Hud extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 12),
-          for (var i = 0; i < _stonesAllowed; i++)
+          for (var i = 0; i < _lives; i++)
             Padding(
               padding: const EdgeInsets.only(left: 4),
               child: Icon(
-                i < stonesHit ? Icons.cancel_rounded : Icons.circle,
-                size: 22,
-                color: i < stonesHit ? const Color(0xFFC0504D) : const Color(0xFFB8BEC4),
+                i < _lives - stonesHit ? Icons.favorite_rounded : Icons.heart_broken_rounded,
+                size: 24,
+                color: i < _lives - stonesHit ? const Color(0xFFE8705F) : const Color(0xFFB8BEC4),
               ),
             ),
           const SizedBox(width: 10),

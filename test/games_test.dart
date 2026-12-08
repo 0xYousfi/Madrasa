@@ -116,6 +116,9 @@ void main() {
       expect(gameStats.levelFor('paires', 'essai-1'), 6);
       gameStats.recordGame('paires', level: 6, ok: false, score: 30, lowerIsBetter: true, pause: 'essai-1');
       expect(gameStats.levelFor('paires', 'essai-1'), 5);
+      gameStats.recordGame('paires', level: 5, ok: false, score: 30, lowerIsBetter: true, pause: 'essai-1');
+      gameStats.recordGame('paires', level: 5, ok: false, score: 30, lowerIsBetter: true, pause: 'essai-1');
+      expect(gameStats.levelFor('paires', 'essai-1'), 4);
       final r = gameStats.recordGame('paires', level: 5, ok: true, score: 14, lowerIsBetter: true, pause: 'essai-1');
       expect(r.change, 0);
       expect(gameStats.levelFor('paires', 'essai-1'), 6);
@@ -197,14 +200,14 @@ void main() {
 
     testWidgets('les paires : les cartes se retournent', (tester) async {
       await tester.pumpWidget(const MaterialApp(home: MemoryGameScreen()));
-      expect(find.text('Essais : 0'), findsOneWidget);
+      expect(find.text('Essais : 0 sur 8'), findsOneWidget);
       final cards = find.bySemanticsLabel('Carte cachée');
       expect(cards, findsNWidgets(8)); // niveau 2 pour 6-7 ans : 4 paires
       await tester.tap(cards.at(0));
       await tester.pump(const Duration(milliseconds: 300));
       await tester.tap(find.bySemanticsLabel('Carte cachée').at(0));
       await tester.pump(const Duration(milliseconds: 300));
-      expect(find.text('Essais : 1'), findsOneWidget);
+      expect(find.text('Essais : 1 sur 8'), findsOneWidget);
       await tester.pump(const Duration(seconds: 1));
       expect(tester.takeException(), isNull);
     });
@@ -288,11 +291,12 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    test('une pause-jeu jouée compte ; gagnée, elle a son étoile', () {
+    test('une pause-jeu ne compte que gagnée, et elle a alors son étoile', () {
       progressStore.markPause('graine-1', ok: false);
-      expect(progressStore.done, contains('pause:graine-1'));
+      expect(progressStore.done, isNot(contains('pause:graine-1')));
       expect(progressStore.pauseWon('graine-1'), isFalse);
       progressStore.markPause('graine-1', ok: true);
+      expect(progressStore.done, contains('pause:graine-1'));
       expect(progressStore.pauseWon('graine-1'), isTrue);
     });
   });

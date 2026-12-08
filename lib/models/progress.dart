@@ -146,10 +146,11 @@ class ProgressStore extends ChangeNotifier {
 
   // ---------- Pauses-jeu ----------
 
-  /// Une pause-jeu compte comme une étape faite dès que la partie est jouée ; gagnée, elle
-  /// donne en plus une étoile sur le chemin.
+  /// Une pause-jeu ne compte comme faite que gagnée : elle ouvre alors la suite du chemin
+  /// et donne une étoile. Ratée, l'enfant rejoue (le niveau s'adoucit après 2 échecs).
   void markPause(String pause, {required bool ok}) {
-    if (ok) _done.add('pause-ok:$pause');
+    if (!ok) return;
+    _done.add('pause-ok:$pause');
     markDone('pause:$pause');
   }
 

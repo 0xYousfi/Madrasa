@@ -124,7 +124,11 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
         b.found = true;
         _shown.clear();
       });
-      if (_cards.every((c) => c.found)) _finish();
+      if (_cards.every((c) => c.found)) {
+        _finish();
+      } else if (_tries >= _levels[_level]!.maxTries) {
+        _finish(); // plus d'essais : la partie s'arrête
+      }
     } else {
       _busy = true;
       _flipBack = Timer(const Duration(milliseconds: 900), () {
@@ -135,14 +139,15 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
           _shown.clear();
           _busy = false;
         });
+        if (_tries >= _levels[_level]!.maxTries) _finish(); // plus d'essais : la partie s'arrête
       });
     }
   }
 
   void _finish() {
     final cfg = _levels[_level]!;
-    _ok = _tries <= cfg.maxTries;
-    // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
+    _ok = _cards.every((c) => c.found) && _tries <= cfg.maxTries;
+    // Une pause-jeu ne compte que gagnée (progressStore.markPause).
     if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
     final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, pause: _pause);
     Future.delayed(const Duration(milliseconds: 700), () {
@@ -164,12 +169,13 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
               child: Text('Retrouve les cartes jumelles.', style: bodyStyle(15, weight: FontWeight.w700, color: AppColors.muted)),
             ),
             const SizedBox(height: 8),
-            Text('Essais : $_tries', style: titleStyle(18, color: info.color)),
+            Text('Essais : $_tries sur ${cfg.maxTries}',
+                style: titleStyle(18, color: _tries >= cfg.maxTries - 2 ? const Color(0xFFD9822B) : info.color)),
             Expanded(
               child: r != null
                   ? GameEnd(
                       ok: _ok,
-                      title: 'Toutes les paires trouvées !',
+                      title: _ok ? 'Toutes les paires trouvées !' : 'Plus d\'essais !',
                       message: _ok
                           ? 'Bravo, ta mémoire a bien travaillé.'
                           : 'Pour gagner, souviens-toi où sont les cartes déjà retournées : tu feras moins d\'essais.',

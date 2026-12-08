@@ -262,7 +262,7 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
                     )
                   : Column(
                       children: [
-                        Text('Labyrinthe ${_index + 1} sur $_boards · coups : $_moves',
+                        Text('Labyrinthe ${_index + 1} sur $_boards · coups : $_moves (objectif : ${_best + 2} au plus)',
                             style: bodyStyle(14, weight: FontWeight.w800, color: AppColors.muted)),
                         Text('Mène la datte au panier !', style: titleStyle(22, color: info.color)),
                         Text('Elle glisse jusqu\'au mur.', style: bodyStyle(13, weight: FontWeight.w600, color: AppColors.muted)),
@@ -288,7 +288,11 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
                                 Flexible(
-                                  child: Text(_moves <= _best ? 'Parfait, en $_moves coups !' : 'Arrivée en $_moves coups !',
+                                  child: Text(_moves <= _best
+                                      ? 'Parfait, en $_moves coups !'
+                                      : (_moves <= _best + 2
+                                          ? 'Réussi, en $_moves coups !'
+                                          : 'Arrivée, mais en trop de coups : ce labyrinthe ne compte pas.'),
                                       textAlign: TextAlign.center,
                                       maxLines: 2,
                                       overflow: TextOverflow.ellipsis,

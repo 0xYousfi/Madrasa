@@ -62,6 +62,7 @@ Avant, une pause-jeu se jouait au niveau adaptatif de l'enfant : elle restait so
 | L'arbre en fleurs | 4, 5, 5, 6 |
 | L'arbre à fruits | 6, 7, 7, 8 |
 
-- **Sur le chemin**, la partie se joue au niveau de la pause. Après 2 échecs de suite à la même pause, elle passe un cran plus douce ; une victoire la remet à son niveau. La pause compte comme faite même ratée (l'étoile demande la victoire).
+- **Sur le chemin**, la partie se joue au niveau de la pause. **Il faut la gagner pour continuer le chemin** (décidé le 8 décembre 2026). Pour ne jamais bloquer l'enfant, la pause devient un cran plus douce tous les 2 échecs de suite (jusqu'au niveau 1) ; une victoire la remet à son niveau.
+- **Les paires** s'arrêtent dès que les essais sont épuisés ; **les dattes** donnent 2 vies (au 2e caillou touché, c'est perdu) ; **le labyrinthe** affiche l'objectif de coups.
 - **Dans la salle de jeux**, le niveau reste adaptatif (3 victoires de suite → au-dessus ; 2 échecs → en dessous). Il commence au moins au niveau de la plus haute pause déjà jouée sur le chemin, et une victoire sur le chemin le relève.
 - Un test vérifie que chaque pause a un niveau, et que ce niveau ne baisse jamais le long du chemin.

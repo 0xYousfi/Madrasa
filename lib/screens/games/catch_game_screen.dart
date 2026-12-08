@@ -35,8 +35,8 @@ const _levels = <int, ({double fall, double stones, bool twin, bool brown})>{
 
 const _count = 16;
 
-/// Cailloux qu'on a le droit de toucher sans perdre.
-const _stonesAllowed = 2;
+/// Les vies : chaque caillou touché en retire une ; à 2 cailloux, la partie s'arrête, perdue.
+const _lives = 2;
 
 /// Rayon d'une datte, et distance du doigt pour l'attraper (gros pour les petits doigts).
 const _r = 30.0;
@@ -102,7 +102,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
 
   int get _dates => _items.where((i) => !i.stone).length;
 
-  /// Pour gagner : 8 dattes sur 10 dans le panier, et pas plus de 2 cailloux touchés.
+  /// Pour gagner : 8 dattes sur 10 dans le panier, sans toucher 2 cailloux.
   int get _goal => (_dates * 0.8).ceil();
 
   int get _left => _items.where((i) => i.fate == _Fate.falling).length;
@@ -169,7 +169,13 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
       best.fate = _Fate.bounced;
       _stonesHit++;
       _oupsAt = _t;
-      HapticFeedback.selectionClick();
+      HapticFeedback.heavyImpact();
+      if (_stonesHit >= _lives) {
+        // Plus de vie : la partie s'arrête tout de suite.
+        _ticker.stop();
+        _finish();
+        return;
+      }
     } else {
       best.fate = _Fate.caught;
       _caught++;
@@ -178,8 +184,8 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
   }
 
   void _finish() {
-    _ok = _caught >= _goal && _stonesHit <= _stonesAllowed;
-    // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
+    _ok = _caught >= _goal && _stonesHit < _lives;
+    // Une pause-jeu ne compte que gagnée (progressStore.markPause).
     if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
     final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _caught, pause: _pause);
     setState(() {
@@ -203,14 +209,13 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
                       title: '$_caught dattes dans ton panier',
                       message: _ok
                           ? 'Bravo, tu as bien retenu ton doigt devant les cailloux.'
-                          : (_stonesHit > _stonesAllowed
-                              ? 'Trop de cailloux touchés : regarde bien avant de toucher.'
+                          : (_stonesHit >= _lives
+                              ? '$_lives cailloux touchés : la partie s\'arrête. Regarde bien avant de toucher !'
                               : 'Il te manquait ${_goal - _caught} datte${_goal - _caught > 1 ? 's' : ''}. Touche-les dès qu\'elles tombent !'),
                       facts: [
                         GameFact('Dattes attrapées', '$_caught / $_dates', good: _caught >= _goal),
-                        GameFact('Cailloux touchés', '$_stonesHit ($_stonesAllowed permis)',
-                            good: _stonesHit <= _stonesAllowed),
-                        GameFact('Pour gagner', '$_goal dattes, $_stonesAllowed cailloux au plus'),
+                        GameFact('Cailloux touchés', '$_stonesHit sur $_lives vies', good: _stonesHit < _lives),
+                        GameFact('Pour gagner', '$_goal dattes, sans toucher $_lives cailloux'),
                       ],
                       level: _level,
                       game: _id,
