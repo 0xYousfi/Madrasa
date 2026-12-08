@@ -1,0 +1,140 @@
+{
+  "video": "bon-caractere-humilite",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu as gagné la course. Tu as envie de crier à tout le monde : c'est moi qui gagne toujours !",
+      "dit": "Tu as gagné la course. Tu as envie de crier à tout le monde : c'est moi qui gagne toujours !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ était le meilleur des hommes.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "était le meilleur des hommes."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Pourtant, il ne regardait jamais les autres de haut.",
+      "dit": "Pourtant, il ne regardait jamais les autres de haut."
+    },
+    {
+      "id": "04",
+      "ecrit": "À la maison, il aidait sa famille.",
+      "dit": "À la maison, il aidait sa famille."
+    },
+    {
+      "id": "05",
+      "ecrit": "Puis, à l'heure de la prière, il allait prier.",
+      "dit": "Puis, à l'heure de la prière, il allait prier."
+    },
+    {
+      "id": "06",
+      "ecrit": "Il a dit : celui qui est humble pour Allah, Allah l'élève.",
+      "dit": [
+        [
+          "fr",
+          "Il a dit : celui qui est humble pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'élève."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Et il a expliqué ce qu'est l'orgueil.",
+      "dit": "Et il a expliqué ce qu'est l'orgueil."
+    },
+    {
+      "id": "08",
+      "ecrit": "C'est refuser la vérité, et rabaisser les gens.",
+      "dit": "C'est refuser la vérité, et rabaisser les gens."
+    },
+    {
+      "id": "09",
+      "ecrit": "Être humble, ce n'est pas se cacher : c'est savoir que tout vient d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Être humble, ce n'est pas se cacher : c'est savoir que tout vient d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Je ne regarde personne de haut : Allah élève les humbles.",
+      "dit": [
+        [
+          "fr",
+          "Je ne regarde personne de haut :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "élève les humbles."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Que faisait le Prophète ﷺ à la maison ?",
+      "dit": [
+        [
+          "fr",
+          "Que faisait le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "à la maison ?"
+        ]
+      ]
+    }
+  ]
+}
