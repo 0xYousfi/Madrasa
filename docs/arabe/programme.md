@@ -21,14 +21,18 @@ Les leçons ne changent pas de texte. Les ateliers (★) sont nouveaux, placés 
 | Niveau | Arabe sur le chemin, dans l'ordre |
 | --- | --- |
 | 1 | ا · ب · ★ ا ب · **je compte de 1 à 5** (nouvelle) · ت · ث · ★ la famille de la barque · **les voyelles** (venues du niveau 3) · ★ je lis بَ بِ بُ |
-| 2 | ج ح خ · ★ · **je compte de 6 à 10** (nouvelle) · د ذ · ★ · **ر ز س ش** (venue du niveau 3) · ★ |
+| 2 | ج ح خ · ★ · **je compte de 6 à 10** (nouvelle) · د ذ · ★ · **ر ز س ش** (venue du niveau 3) · ★ · **mes premières phrases** (venue du niveau 5) |
 | 3 | ص ض ط ظ · ★ · **ع غ ف ق** · ★ · **ك ل م ن** · ★ · **ه و ي** (venues du niveau 4) · ★ tout l'alphabet |
 | 4 | **Les lettres se donnent la main** (nouvelle leçon : début, milieu, fin) · ★ · **les syllabes** (venue du niveau 5) · ★ · soukoun et chadda · ★ |
-| 5 | **Les voyelles longues** (nouvelle leçon : ا و ي qui allongent) · ★ · mots du Coran · ★ · premières phrases |
+| 5 | **Les voyelles longues** (nouvelle leçon : ا و ي qui allongent) · ★ · mots du Coran · ★ |
 
 En tout : 4 nouvelles leçons (« bientôt » sur le chemin tant qu'elles ne sont pas écrites) et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 143 étapes.
 
 **Pour un enfant qui a déjà avancé :** ce qu'il a fait reste fait. Une leçon déplacée plus tôt est déjà faite ou s'ouvre normalement ; un atelier nouveau derrière lui apparaît « à faire » sans bloquer le niveau où il est.
+
+## Les premières phrases au niveau 2 (décidé le 9 décembre 2026)
+
+« Mes premières phrases » (as-salamou 'alaykoum, ismi, choukran, ma'a s-salama) s'apprend à l'oreille : pas besoin de savoir lire. Elle passe du niveau 5 au niveau 2, un niveau après « Dire salam » (programme en spirale). Seule la phrase d'entrée change : « Tu sais lire des mots » devient « Tu sais déjà dire salam » (voix et vidéo refaites).
 
 ## Les nombres (décidé le 9 décembre 2026)
 

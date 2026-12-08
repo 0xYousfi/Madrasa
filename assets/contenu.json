@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10109897,
+ "taille_totale": 10109907,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -946,8 +946,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-premieres-phrases.json",
-   "taille": 3210,
-   "empreinte": "88b1b9e1bf0a78c6"
+   "taille": 3220,
+   "empreinte": "c2dda9960e727ad9"
   },
   {
    "chemin": "assets/lessons/arabe-soukoun-chadda.json",
@@ -1417,7 +1417,7 @@
   {
    "chemin": "assets/path.json",
    "taille": 16124,
-   "empreinte": "e995fc84ffc1d4dd"
+   "empreinte": "35d2142e2c909ca3"
   },
   {
    "chemin": "assets/quran/1.json",

@@ -1,7 +1,7 @@
 {
  "01": "[[[\"fr\", \"Un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !\"]], []]",
- "02": "[[[\"fr\", \"Tu sais lire des mots.\"]], []]",
- "03": "[[[\"fr\", \"Maintenant, voici des phrases !\"]], []]",
+ "02": "[[[\"fr\", \"Tu sais déjà dire salam.\"]], []]",
+ "03": "[[[\"fr\", \"Maintenant, voici de vraies phrases !\"]], []]",
  "04": "[[[\"fr\", \"Pour dire bonjour :\"], [\"enreg\", \"salam_alaykum\", \"as-salamou alaykoum\"], [\"fr\", \".\"]], []]",
  "05": "[[[\"fr\", \"On répond :\"], [\"enreg\", \"wa_alaykum_salam\", \"wa alaykoumou s-salam\"], [\"fr\", \".\"]], []]",
  "06": "[[[\"fr\", \"Pour dire ton prénom :\"], [\"enreg\", \"ismi\", \"ismi\"], [\"fr\", \", puis ton prénom.\"]], []]",

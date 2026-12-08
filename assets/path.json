@@ -69,6 +69,7 @@
         { "title": "Pause-jeu : les paires", "game": "paires", "pause": "pousse-3", "niveau": 3 },
         { "title": "Ibrahim et son père", "universe": "coran", "lesson": "coran-ibrahim-pere" },
         { "title": "Al-Amin, le digne de confiance", "universe": "sira", "lesson": "sira-04-al-amin" },
+        { "title": "Mes premières phrases", "universe": "arabe", "lesson": "arabe-premieres-phrases" },
         { "title": "L'eau qui donne la vie", "universe": "creation", "lesson": "creation-eau-vie" }
       ]
     },
@@ -184,7 +185,6 @@
         { "title": "Pause-jeu : la tour de cubes", "game": "cubes", "pause": "arbre-fruits-4", "niveau": 8 },
         { "title": "Luqman conseille son fils", "universe": "coran", "lesson": "coran-luqman" },
         { "title": "Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali", "universe": "sira", "lesson": "sira-quatre-compagnons" },
-        { "title": "Mes premières phrases", "universe": "arabe", "lesson": "arabe-premieres-phrases" },
         { "title": "Le ciel et les étoiles", "universe": "creation", "lesson": "creation-ciel-etoiles" }
       ]
     }
