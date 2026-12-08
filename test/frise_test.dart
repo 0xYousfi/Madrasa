@@ -73,4 +73,16 @@ void main() {
     await p.load(profileId: 'b');
     expect(p.papiNext(q, soir), 'h-adam', reason: 'chaque enfant a son Papi');
   });
+
+  test('une soirée sans histoire ne bloque pas celle débloquée ensuite', () async {
+    SharedPreferences.setMockInitialValues({});
+    final p = ProgressStore();
+    await p.load(profileId: 'c');
+    final soir = DateTime(2026, 12, 8, 18);
+    // L'enfant ouvre l'histoire du soir avant d'avoir fait une leçon de la frise…
+    expect(p.papiStory(const [], soir), isNull);
+    // … puis fait la leçon d'Adam le même soir : Papi l'annonce et la raconte.
+    expect(p.papiNext(const ['h-adam'], soir.add(const Duration(minutes: 30))), 'h-adam');
+    expect(p.papiStory(const ['h-adam'], soir.add(const Duration(minutes: 40))), 'h-adam');
+  });
 }

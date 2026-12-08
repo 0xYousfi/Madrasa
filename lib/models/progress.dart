@@ -306,7 +306,8 @@ class ProgressStore extends ChangeNotifier {
     final all = _veillee;
     final cur = (all['papi'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
     final told = {for (final e in (cur['racontees'] as List? ?? const [])) e as String};
-    if (cur['jour'] == today) return cur['id'] as String?;
+    // Une soirée « sans histoire » ne bloque pas : une leçon faite ensuite en débloque une.
+    if (cur['jour'] == today && cur['id'] != null) return cur['id'] as String?;
     String? next;
     for (final id in queue) {
       if (!told.contains(id)) {
@@ -324,7 +325,7 @@ class ProgressStore extends ChangeNotifier {
   /// Ce que Papi racontera ce soir, sans rien enregistrer (pour l'annoncer sur le chemin).
   String? papiNext(List<String> queue, [DateTime? now]) {
     final cur = (_veillee['papi'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
-    if (cur['jour'] == _day(now ?? DateTime.now())) return cur['id'] as String?;
+    if (cur['jour'] == _day(now ?? DateTime.now()) && cur['id'] != null) return cur['id'] as String?;
     final told = {for (final e in (cur['racontees'] as List? ?? const [])) e as String};
     for (final id in queue) {
       if (!told.contains(id)) return id;

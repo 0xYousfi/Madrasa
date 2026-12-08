@@ -116,14 +116,19 @@ class _PapiTonight extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
                   child: Row(
                     children: [
-                      const Icon(Icons.auto_stories_rounded, size: 20, color: AppColors.sunInk),
-                      const SizedBox(width: 8),
+                      const Icon(Icons.auto_stories_rounded, size: 24, color: AppColors.sunInk),
+                      const SizedBox(width: 10),
                       Expanded(
-                        child: Text('Ce soir, Papi raconte : $title',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: bodyStyle(13, weight: FontWeight.w700, color: AppColors.sunText)),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text('Ce soir, Papi raconte',
+                                style: bodyStyle(12, weight: FontWeight.w800, color: AppColors.sunInk)),
+                            Text(title, style: bodyStyle(15, weight: FontWeight.w800, color: AppColors.sunText)),
+                          ],
+                        ),
                       ),
+                      const Icon(Icons.play_circle_fill_rounded, size: 30, color: AppColors.sunInk),
                     ],
                   ),
                 ),
