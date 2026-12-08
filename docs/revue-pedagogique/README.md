@@ -103,6 +103,15 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [Younous dans la baleine](coran-younous.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 21:87 |
 | [Aider les pauvres](bon-caractere-aider-pauvres.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 76:8-9 |
 | [Lire des mots du Coran](arabe-mots-coran.md) | Arabe | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [Les invocations du voyage et de l'éternuement](pratique-voyage-eternuement.md) | Pratique | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [Issa et sa mère Maryam](coran-issa-maryam.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 19:30 |
+| [Le grand pardon de La Mecque](sira-grand-pardon.md) | Sira | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | « Allez, vous êtes libres » (Ibn Hicham) |
+| [At-Takathur](coran-at-takathur.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de la sourate |
+| [L'humilité](bon-caractere-humilite.md) | Bon caractère | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
+| [Luqman conseille son fils](coran-luqman.md) | Coran | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Traduction de 31:12-19 |
+| [Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali](sira-quatre-compagnons.md) | Sira | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Qualités tirées d'Ibn Hicham |
+| [Mes premières phrases](arabe-premieres-phrases.md) | Arabe | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | Prononciation |
+| [Le ciel et les étoiles](creation-ciel-etoiles.md) | Création | nouvelle chaîne (niveau 5, en famille) | 19 / 20 | — |
 
 Les revues des leçons corrigées décrivent l'état **avant** corrections. Les corrections appliquées sont listées ci-dessous.
 

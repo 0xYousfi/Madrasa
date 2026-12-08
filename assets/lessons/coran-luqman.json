@@ -1,0 +1,49 @@
+{
+  "id": "coran-luqman",
+  "video": "coran-luqman",
+  "universe": "coran",
+  "order": 26,
+  "age_group": "6-7",
+  "title": "Luqman conseille son fils",
+  "value": {
+    "name": "Hikma",
+    "meaning": "la sagesse : écouter les bons conseils"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papi pose son livre. Il te dit : viens, j'ai des conseils importants pour toi.",
+    "illustration": "graine_moutarde",
+    "illustration_alt": "Une minuscule graine posée sur un rocher, éclairée par un rayon"
+  },
+  "story": "Luqman était un homme très sage. Allah lui avait donné la sagesse. Un jour, il a donné des conseils à son fils. Mon fils, n'adore rien d'autre qu'Allah. Allah voit tout, même une graine minuscule cachée dans un rocher. Accomplis la prière. Ordonne le bien, et patiente quand c'est difficile. Ne détourne pas ton visage des gens, par orgueil. Marche tranquillement, et baisse ta voix. Allah a mis ces conseils dans le Coran, pour nous aussi ! **Comme le fils de Luqman, j'écoute les bons conseils.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate Luqman (31), versets 12-19",
+      "note": "La sagesse donnée à Luqman (v. 12) ; ne rien associer à Allah (v. 13) ; le poids d'un grain de moutarde dans un rocher, Allah le fait venir (v. 16) ; la prière, ordonner le bien, la patience (v. 17) ; ne pas détourner la joue avec dédain, ne pas marcher avec arrogance (v. 18) ; la mesure dans la marche, baisser la voix (v. 19). Les parents (v. 14-15) sont laissés à la leçon du respect des parents (niveau 2). Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que voit Allah, d'après Luqman ?",
+    "choices": [
+      {
+        "text": "Seulement les grandes choses",
+        "correct": false,
+        "feedback": "Même les plus petites ! Que dit Luqman ?"
+      },
+      {
+        "text": "Tout, même une graine cachée dans un rocher",
+        "correct": true,
+        "feedback": "Oui ! Rien n'est caché pour Allah."
+      },
+      {
+        "text": "Seulement ce qui se passe le jour",
+        "correct": false,
+        "feedback": "Allah voit aussi la nuit ! Que dit Luqman ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, choisis un conseil de Luqman et applique-le : prier à l'heure, ou parler doucement.",
+  "parent_tip": "Les conseils de Luqman forment un programme d'éducation complet. Prenez-en un par semaine et affichez-le sur le frigo. Le verset 14, sur les parents, se relit avec la leçon du respect des parents (niveau 2)."
+}

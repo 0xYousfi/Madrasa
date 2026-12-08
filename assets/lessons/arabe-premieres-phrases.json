@@ -1,0 +1,54 @@
+{
+  "id": "arabe-premieres-phrases",
+  "video": "arabe-premieres-phrases",
+  "universe": "arabe",
+  "order": 16,
+  "age_group": "6-7",
+  "title": "Mes premières phrases arabes",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "parler un peu la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !",
+    "illustration": "bulles_arabe",
+    "illustration_alt": "Des bulles de dialogue avec des phrases arabes"
+  },
+  "story": "Tu sais lire des mots. Maintenant, voici des phrases ! Pour dire bonjour : **السَّلَامُ عَلَيْكُمْ**, as-salamou 'alaykoum. On répond : **وَعَلَيْكُمُ السَّلَامُ**, wa 'alaykoumou s-salam. Pour dire ton prénom : **اِسْمِي**, ismi, puis ton prénom. Pour dire merci : **شُكْرًا**, choukran. Et pour dire au revoir : **مَعَ السَّلَامَةِ**, ma'a s-salama. **Avec quelques phrases, je parle déjà arabe !**",
+  "sources": [
+    {
+      "type": "autre",
+      "reference": "Expressions arabes courantes",
+      "note": "Leçon de langue : la salutation et sa réponse, se présenter, remercier, dire au revoir. Prononciation à faire vérifier par l'enseignant."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 86",
+      "note": "Quand on vous salue, répondez par une salutation meilleure ou égale. Pour le conseil aux parents. Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "Comment dit-on « merci » en arabe ?",
+    "choices": [
+      {
+        "text": "شُكْرًا",
+        "correct": true,
+        "feedback": "Bravo ! choukran : merci."
+      },
+      {
+        "text": "اِسْمِي",
+        "correct": false,
+        "feedback": "ismi, c'est « mon prénom ». Et merci ?"
+      },
+      {
+        "text": "مَعَ السَّلَامَةِ",
+        "correct": false,
+        "feedback": "ma'a s-salama, c'est « au revoir ». Et merci ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, dis choukran à chaque fois qu'on te rend service à la maison.",
+  "parent_tip": "Jouez à la boutique en arabe : as-salamou 'alaykoum en entrant, ismi…, choukran, ma'a s-salama. Le Coran demande de rendre le salut au moins aussi bien (4:86)."
+}

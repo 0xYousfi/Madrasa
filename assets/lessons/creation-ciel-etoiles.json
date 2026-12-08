@@ -1,0 +1,64 @@
+{
+  "id": "creation-ciel-etoiles",
+  "video": "creation-ciel-etoiles",
+  "universe": "creation",
+  "order": 5,
+  "age_group": "6-7",
+  "title": "Le ciel et les étoiles",
+  "value": {
+    "name": "Tafakkur",
+    "meaning": "regarder la création et penser à Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, en vacances, Papi t'emmène dehors la nuit. Il n'y a pas de lampadaires. Regarde le ciel !",
+    "illustration": "ciel_etoile",
+    "illustration_alt": "Un ciel nocturne rempli d'étoiles au-dessus de collines"
+  },
+  "story": "Regarde toutes ces étoiles ! C'est Allah qui les a créées. Le Coran dit : Nous avons orné le ciel le plus proche avec des lampes. Les étoiles sont comme des lampes qui décorent la nuit. Elles servent aussi à trouver son chemin. Autrefois, les voyageurs les regardaient pour savoir où aller. Une nuit, le Prophète ﷺ s'est levé, et il a regardé le ciel. Il a récité : la création des cieux et de la terre est un signe. Un signe pour ceux qui réfléchissent. **Quand je regarde le ciel, je pense à Allah qui l'a créé.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Mulk (67), verset 5",
+      "note": "Nous avons orné le ciel le plus proche de lampes. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nahl (16), verset 16",
+      "note": "Et des repères ; et par les étoiles, ils se guident. Sens selon as-Sa'di."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4569, hadith d'Ibn 'Abbas",
+      "note": "Au dernier tiers de la nuit, il se leva, regarda vers le ciel et récita : « Dans la création des cieux et de la terre… il y a des signes pour les doués d'intelligence » (3:190). Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Al 'Imran (3), verset 190",
+      "note": "Dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a des signes pour ceux qui réfléchissent. Sens selon as-Sa'di."
+    }
+  ],
+  "question": {
+    "prompt": "À quoi servent les étoiles, d'après le Coran ?",
+    "choices": [
+      {
+        "text": "À décorer le ciel et à trouver son chemin",
+        "correct": true,
+        "feedback": "Oui ! Des lampes dans la nuit, et des repères pour les voyageurs."
+      },
+      {
+        "text": "À rien du tout",
+        "correct": false,
+        "feedback": "Rien n'est inutile dans la création d'Allah ! À quoi servent-elles ?"
+      },
+      {
+        "text": "À faire du bruit la nuit",
+        "correct": false,
+        "feedback": "Les étoiles sont silencieuses ! À quoi servent-elles ?"
+      }
+    ]
+  },
+  "mission": "Ce soir, regarde le ciel quelques minutes avec Papa ou Maman, et dis : soubhana Llah.",
+  "parent_tip": "Une nuit à la campagne, loin des lumières, est un cadeau éducatif. Évitez l'astrologie (les signes, l'horoscope) : les étoiles décorent et guident, elles ne prédisent rien. Récitez ensemble le verset 3:190."
+}

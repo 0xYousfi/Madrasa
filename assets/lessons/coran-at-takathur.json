@@ -1,0 +1,55 @@
+{
+  "id": "coran-at-takathur",
+  "video": "coran-at-takathur",
+  "universe": "coran",
+  "order": 25,
+  "age_group": "6-7",
+  "title": "At-Takathur",
+  "value": {
+    "name": "Qana'a",
+    "meaning": "se contenter, et remercier pour ce qu'on a"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, à la récré, tout le monde compte ses cartes. Qui en a le plus ?",
+    "illustration": "cartes_tas",
+    "illustration_alt": "Un énorme tas de cartes à jouer, et une petite assiette de fruits à côté"
+  },
+  "story": "At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits. **Je ne cherche pas à avoir plus que les autres : je remercie Allah.**",
+  "surah": 102,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate at-Takathur (102), versets 1-8",
+      "note": "La course à l'accumulation vous distrait… ; puis vous serez interrogés, ce jour-là, sur les délices (v. 8). Les versets 2 et 6-7 (les tombes, le feu) ne sont pas détaillés pour les 6-7 ans. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2958, hadith de Mutarrif, d'après son père",
+      "note": "Il récitait « at-takathur » et dit : le fils d'Adam dit « mon argent, mon argent » ; as-tu de ton argent autre chose que ce que tu as mangé et consommé, porté et usé, ou donné en aumône ? Numéro vérifié (sunnah.com, recherche)."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ?",
+    "choices": [
+      {
+        "text": "Ce qu'on a mangé, porté, et donné",
+        "correct": true,
+        "feedback": "Oui ! Et ce qu'on donne, on le retrouve auprès d'Allah."
+      },
+      {
+        "text": "Toutes les cartes du monde",
+        "correct": false,
+        "feedback": "On peut en avoir beaucoup, mais qu'est-ce qui est vraiment à nous ?"
+      },
+      {
+        "text": "Ce qu'on cache sous son lit",
+        "correct": false,
+        "feedback": "Ce qu'on cache, on le laisse un jour ! Qu'est-ce qui est vraiment à nous ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, au lieu de compter ce que tu as, dis merci à Allah pour trois choses.",
+  "parent_tip": "Les cartes, les jouets, les écrans : la course au « toujours plus » commence tôt. Le hadith de Muslim 2958 donne une belle question pour le soir : « Qu'as-tu donné aujourd'hui ? »"
+}

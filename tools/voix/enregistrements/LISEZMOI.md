@@ -199,6 +199,17 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `salam` | salām | Aider les pauvres |
 | `rabbi` | rabbi (رَبِّ) | Lire des mots du Coran |
 | `maliki` | maliki (مَلِكِ) | Lire des mots du Coran |
+| `subhana_lladhi_sakhkhara` | Subḥāna lladhī sakhkhara lanā hādhā | Les invocations du voyage |
+| `yarhamuka_llah` | yarḥamuka Llāh | Les invocations de l'éternuement |
+| `yahdikumu_llah` | yahdīkumu Llāh | Les invocations de l'éternuement |
+| `maryam` | Maryam (مَرْيَم) | Issa et sa mère Maryam |
+| `at_takathur` | at-Takāthur (التَّكَاثُر), le nom de la sourate | At-Takathur |
+| `luqman` | Luqmān (لُقْمَان) | Luqman conseille son fils |
+| `uthman` | ʿUthmān (عُثْمَان) | Les compagnons |
+| `wa_alaykum_salam` | wa ʿalaykumu s-salām (وَعَلَيْكُمُ السَّلَامُ) | Mes premières phrases |
+| `ismi` | ismī (اِسْمِي) | Mes premières phrases |
+| `shukran` | shukran (شُكْرًا) | Mes premières phrases |
+| `maa_salama` | maʿa s-salāma (مَعَ السَّلَامَةِ) | Mes premières phrases |
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 

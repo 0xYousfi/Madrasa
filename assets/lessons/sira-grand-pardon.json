@@ -1,0 +1,64 @@
+{
+  "id": "sira-grand-pardon",
+  "video": "sira-grand-pardon",
+  "universe": "sira",
+  "order": 14,
+  "age_group": "6-7",
+  "title": "Le grand pardon de La Mecque",
+  "value": {
+    "name": "'Afw",
+    "meaning": "pardonner, même quand on a gagné"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, ton cousin te taquine toute la journée. Le soir, tu gagnes la partie de cartes contre lui !",
+    "illustration": "kaaba_lumiere",
+    "illustration_alt": "La Kaaba au matin, dans une lumière douce"
+  },
+  "story": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les a fait tomber. Il disait : la vérité est venue, le faux a disparu. Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. **Même quand c'est moi qui gagne, je choisis de pardonner.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4287, hadith de 'Abdullah ibn Mas'ud",
+      "note": "Le jour de la conquête, trois cent soixante idoles autour de la Kaaba ; il les frappait avec un bâton en disant : « La vérité est venue et le faux a disparu. » Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Isra (17), verset 81",
+      "note": "La vérité est venue et le faux a disparu ; le faux est voué à disparaître. Sens selon as-Sa'di."
+    },
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham (récit d'Ibn Ishaq)",
+      "note": "L'entrée à La Mecque en l'an 8 ; les Qouraych réunis près de la Kaaba ; « Que pensez-vous que je vais faire de vous ? » — « Du bien : tu es un frère généreux, fils d'un frère généreux » ; « Allez, vous êtes libres (at-tulaqa') ». Passages exacts et chaîne à vérifier par le comité."
+    },
+    {
+      "type": "sira",
+      "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
+      "note": "La conquête de La Mecque presque sans combat, et le pardon général. Chapitre à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Qu'a fait le Prophète ﷺ avec ceux qui lui avaient fait du mal ?",
+    "choices": [
+      {
+        "text": "Il les a punis",
+        "correct": false,
+        "feedback": "Il aurait pu ! Mais il a choisi autre chose. Quoi ?"
+      },
+      {
+        "text": "Il leur a pardonné",
+        "correct": true,
+        "feedback": "Oui ! Il a dit : allez, vous êtes libres."
+      },
+      {
+        "text": "Il les a chassés de La Mecque",
+        "correct": false,
+        "feedback": "Personne n'a été chassé. Qu'a-t-il fait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, si tu gagnes un jeu, ne te moque pas de l'autre. Félicite-le pour sa partie.",
+  "parent_tip": "La phrase « allez, vous êtes libres » vient d'Ibn Hicham : le comité en vérifie la chaîne. Le fait du pardon général est bien connu. Faites le lien avec Youssouf (niveau 4) et Taïf : le Prophète ﷺ pardonne quand il est le plus faible, et aussi quand il est le plus fort."
+}

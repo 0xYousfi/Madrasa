@@ -157,15 +157,16 @@
         { "title": "Aider les pauvres", "universe": "bon_caractere", "lesson": "bon-caractere-aider-pauvres" },
         { "title": "Lire des mots du Coran", "universe": "arabe", "lesson": "arabe-mots-coran" },
         { "title": "Pause-jeu : les paires", "game": "paires", "pause": "arbre-fruits-3", "niveau": 7 },
-        { "title": "Les invocations du voyage et de l'éternuement", "universe": "pratique" },
-        { "title": "Issa et sa mère Maryam", "universe": "coran" },
-        { "title": "Le grand pardon de La Mecque", "universe": "sira" },
-        { "title": "At-Takathur", "universe": "coran" },
-        { "title": "L'humilité", "universe": "bon_caractere" },
-        { "title": "Luqman conseille son fils", "universe": "coran" },
-        { "title": "Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali", "universe": "sira" },
-        { "title": "Mes premières phrases", "universe": "arabe" },
-        { "title": "Le ciel et les étoiles", "universe": "creation" }
+        { "title": "Les invocations du voyage et de l'éternuement", "universe": "pratique", "lesson": "pratique-voyage-eternuement" },
+        { "title": "Issa et sa mère Maryam", "universe": "coran", "lesson": "coran-issa-maryam" },
+        { "title": "Le grand pardon de La Mecque", "universe": "sira", "lesson": "sira-grand-pardon" },
+        { "title": "At-Takathur", "universe": "coran", "lesson": "coran-at-takathur" },
+        { "title": "L'humilité", "universe": "bon_caractere", "lesson": "bon-caractere-humilite" },
+        { "title": "Pause-jeu : la tour de cubes", "game": "cubes", "pause": "arbre-fruits-4", "niveau": 8 },
+        { "title": "Luqman conseille son fils", "universe": "coran", "lesson": "coran-luqman" },
+        { "title": "Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali", "universe": "sira", "lesson": "sira-quatre-compagnons" },
+        { "title": "Mes premières phrases", "universe": "arabe", "lesson": "arabe-premieres-phrases" },
+        { "title": "Le ciel et les étoiles", "universe": "creation", "lesson": "creation-ciel-etoiles" }
       ]
     }
   ]

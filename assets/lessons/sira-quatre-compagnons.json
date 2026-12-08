@@ -1,0 +1,69 @@
+{
+  "id": "sira-quatre-compagnons",
+  "video": "sira-quatre-compagnons",
+  "universe": "sira",
+  "order": 15,
+  "age_group": "6-7",
+  "title": "Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali",
+  "value": {
+    "name": "Mahabba",
+    "meaning": "aimer les compagnons du Prophète ﷺ et prendre exemple sur eux"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, à l'école, chacun présente son meilleur ami. Et le Prophète ﷺ, qui étaient ses amis ?",
+    "illustration": "quatre_lampes",
+    "illustration_alt": "Quatre lampes allumées, chacune avec un nom écrit dessous"
+  },
+  "story": "Le Prophète ﷺ avait des compagnons très proches. **Abou Bakr** était son ami fidèle, depuis le début. Le Prophète ﷺ a dit : c'est mon frère et mon compagnon. **'Umar** était fort et juste. Le Prophète ﷺ l'a vu en rêve boire du lait : c'était le savoir. **'Uthman** était très pudique et très généreux. Le Prophète ﷺ a dit que même les anges étaient pudiques devant lui. **'Ali** était le cousin du Prophète ﷺ. Le Prophète ﷺ a dit de lui : il aime Allah et Son messager. Et ils l'aiment. **J'aime les compagnons, et je prends exemple sur eux.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3656, hadith d'Ibn 'Abbas",
+      "note": "Si je devais prendre un ami intime (khalil), je prendrais Abou Bakr ; mais il est mon frère et mon compagnon. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 82, hadith d'Ibn 'Umar",
+      "note": "En rêve, il boit du lait puis donne le reste à 'Umar ; interprétation : le savoir. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2401, hadith de 'Aïcha",
+      "note": "« Ne serais-je pas pudique devant un homme devant qui les anges sont pudiques ? », au sujet de 'Uthman. Numéro vérifié (sunnah.com, recherche)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3009, hadith de Sahl ibn Sa'd",
+      "note": "Le jour de Khaybar : « Je donnerai l'étendard à un homme qui aime Allah et Son messager, et qu'Allah et Son messager aiment » ; c'était 'Ali. Le contexte du combat n'est pas raconté. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "sira",
+      "reference": "Sira d'Ibn Hicham",
+      "note": "'Ali, cousin du Prophète ﷺ ; la générosité de 'Uthman ; la force et la justice de 'Umar. Passages exacts à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Que représentait le lait dans le rêve du Prophète ﷺ sur 'Umar ?",
+    "choices": [
+      {
+        "text": "Le savoir",
+        "correct": true,
+        "feedback": "Oui ! 'Umar avait reçu beaucoup de savoir."
+      },
+      {
+        "text": "Un goûter",
+        "correct": false,
+        "feedback": "C'était un rêve avec un sens caché ! Lequel ?"
+      },
+      {
+        "text": "La richesse",
+        "correct": false,
+        "feedback": "Pas la richesse ! Qu'est-ce que le lait représentait ?"
+      }
+    ]
+  },
+  "mission": "Aujourd'hui, choisis une qualité d'un compagnon : la fidélité, la justice, la pudeur ou l'amour d'Allah. Et essaie de la vivre.",
+  "parent_tip": "Les quatre califes bien guidés, dans l'ordre : Abou Bakr, 'Umar, 'Uthman, 'Ali. Évitez les récits de conflits entre compagnons à cet âge : on apprend à tous les aimer. Une qualité par compagnon suffit."
+}

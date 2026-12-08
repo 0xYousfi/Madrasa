@@ -172,3 +172,13 @@ lecon:coran-younous
 lecon:bon-caractere-aider-pauvres
 lecon:arabe-mots-coran
 pause:arbre-fruits-3
+lecon:pratique-voyage-eternuement
+lecon:coran-issa-maryam
+lecon:sira-grand-pardon
+lecon:coran-at-takathur
+lecon:bon-caractere-humilite
+pause:arbre-fruits-4
+lecon:coran-luqman
+lecon:sira-quatre-compagnons
+lecon:arabe-premieres-phrases
+lecon:creation-ciel-etoiles
