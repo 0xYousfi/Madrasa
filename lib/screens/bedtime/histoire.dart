@@ -38,6 +38,7 @@ class _StoryState extends State<_Story> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _player.dispose();
     super.dispose();
   }
@@ -48,6 +49,10 @@ class _StoryState extends State<_Story> {
       setState(() => _playing = false);
     } else {
       setState(() => _playing = true);
+      Ecoute.prendre(this, () {
+        _player.pause();
+        if (mounted) setState(() => _playing = false);
+      });
       await _player.play(Contenu.audioEnLigne('soir/$id.mp3'));
     }
   }

@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-08",
  "schema": 1,
- "taille_totale": 9694705,
+ "taille_totale": 9989213,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -30,6 +30,11 @@
    "empreinte": "9121bb3d0006615a"
   },
   {
+   "chemin": "assets/audio/bilan/coucher-fr.mp3",
+   "taille": 18408,
+   "empreinte": "5acf8dd96d1548a4"
+  },
+  {
    "chemin": "assets/audio/bilan/intention-bismillah.mp3",
    "taille": 15587,
    "empreinte": "ed39490944c14230"
@@ -38,6 +43,11 @@
    "chemin": "assets/audio/bilan/intention-eau.mp3",
    "taille": 11825,
    "empreinte": "5924d4dc71e3af8e"
+  },
+  {
+   "chemin": "assets/audio/bilan/intention-hadith-fr.mp3",
+   "taille": 17781,
+   "empreinte": "3857119393b502b8"
   },
   {
    "chemin": "assets/audio/bilan/intention-invocation.mp3",
@@ -83,6 +93,16 @@
    "chemin": "assets/audio/bilan/journee-aucune.mp3",
    "taille": 29066,
    "empreinte": "57ca86911cfe2e2b"
+  },
+  {
+   "chemin": "assets/audio/bilan/journee-bravo.mp3",
+   "taille": 37373,
+   "empreinte": "5990d0ab140844f1"
+  },
+  {
+   "chemin": "assets/audio/bilan/journee-plus-tard.mp3",
+   "taille": 19505,
+   "empreinte": "4cfca43d17926e2a"
   },
   {
    "chemin": "assets/audio/bilan/journee.mp3",
@@ -138,6 +158,26 @@
    "chemin": "assets/audio/bilan/question-9.mp3",
    "taille": 23110,
    "empreinte": "3c8c4f108931390f"
+  },
+  {
+   "chemin": "assets/audio/bilan/veillee-bilan.mp3",
+   "taille": 48658,
+   "empreinte": "2efe829654acc111"
+  },
+  {
+   "chemin": "assets/audio/bilan/veillee-coran.mp3",
+   "taille": 46934,
+   "empreinte": "44b81bcf4c7285c0"
+  },
+  {
+   "chemin": "assets/audio/bilan/veillee-histoire.mp3",
+   "taille": 51792,
+   "empreinte": "179a6b55bf4a919d"
+  },
+  {
+   "chemin": "assets/audio/bilan/veillee-invocations.mp3",
+   "taille": 53360,
+   "empreinte": "8770442950b57c3a"
   },
   {
    "chemin": "assets/audio/chapitres/chapitre-arbre-fleurs.mp3",
@@ -1566,8 +1606,8 @@
   },
   {
    "chemin": "assets/veillee.json",
-   "taille": 6756,
-   "empreinte": "30a9be88f0a840ad"
+   "taille": 7453,
+   "empreinte": "2053f6921596e51c"
   }
  ]
 }

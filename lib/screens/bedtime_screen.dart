@@ -13,7 +13,9 @@ import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/quran.dart';
 import '../theme.dart';
+import '../widgets/ecoute.dart';
 import '../widgets/surah_card.dart';
+import '../widgets/voix.dart';
 import '../content/contenu.dart';
 
 part 'bedtime/histoire.dart';
@@ -21,6 +23,7 @@ part 'bedtime/coran.dart';
 part 'bedtime/bilan.dart';
 part 'bedtime/invocations.dart';
 part 'bedtime/bonne_nuit.dart';
+part 'bedtime/hadith.dart';
 
 /// La veillée des Explorateurs (« Histoire du soir ») : un rituel court et calme.
 /// Chaque soir, une veillée différente (histoire du soir, Coran, petit bilan, invocations), à tour de rôle ;
@@ -55,6 +58,24 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
   int? _picked;
   bool _goodNight = false;
 
+  /// La veillée déjà annoncée à voix haute (l'enfant sait ce qu'il fait ici).
+  String? _annoncee;
+
+  void _annoncer(String id) {
+    if (_annoncee == id) return;
+    _annoncee = id;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) Voix.jouer(['assets/audio/bilan/veillee-$id.mp3']);
+    });
+  }
+
+  @override
+  void dispose() {
+    // En quittant la veillée, plus aucune voix.
+    Ecoute.toutArreter();
+    super.dispose();
+  }
+
   Future<_Veillee> _load() async {
     final raw = jsonDecode(await Contenu.texte('assets/veillee.json')) as Map<String, dynamic>;
     return _Veillee(raw);
@@ -82,6 +103,7 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
             final asked = wanted is String ? list.indexWhere((x) => x['id'] == wanted) : -1;
             final index = _picked ?? (asked >= 0 ? asked : _tonight(list.length));
             final current = list[index];
+            _annoncer(current['id'] as String);
             return ListView(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 28),
               children: [
@@ -105,6 +127,11 @@ class _BedtimeScreenState extends State<BedtimeScreen> {
                 Text(current['intro'] as String,
                     textAlign: TextAlign.center,
                     style: bodyStyle(15, weight: FontWeight.w600, color: _soft, height: 1.4)),
+                const SizedBox(height: 6),
+                Center(
+                  child: VoiceButton(
+                      label: 'Écouter', color: _gold, chemins: ['assets/audio/bilan/veillee-${current['id']}.mp3']),
+                ),
                 const SizedBox(height: 18),
                 switch (current['id']) {
                   'histoire' => _Story(rounds: list.length),

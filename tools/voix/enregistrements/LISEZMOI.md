@@ -215,6 +215,18 @@ Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la ré
 
 **Pour les lettres, ces enregistrements sont indispensables** : la voix française ne sait pas dire ث (elle dit « ta »), et un enfant apprend un son en l'imitant.
 
+## Les hadiths et invocations de la veillée, en arabe
+
+Ces deux-là vont directement dans l'appli, à côté de leur traduction (déjà faite) : dès qu'un
+fichier est là, le bouton « En arabe » apparaît dans la veillée.
+
+| Fichier à déposer | Texte à dire | Où |
+| --- | --- | --- |
+| `assets/audio/bilan/coucher-ar.mp3` | بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا | L'invocation du coucher (chaque soir) |
+| `assets/audio/bilan/intention-hadith-ar.mp3` | إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ | Le petit bilan : mon intention pour demain |
+
+Puis `python3 tools/contenu.py` (le manifeste), et pousser.
+
 ## Comment enregistrer
 
 - Avec le dictaphone du téléphone, dans une pièce calme, le téléphone à 20 cm de la bouche.

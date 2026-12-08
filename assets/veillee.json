@@ -88,7 +88,13 @@
       "titre": "Mon intention pour demain",
       "question": "Choisis une bonne action pour demain.",
       "merci": "C'est noté ! Demain, ta bonne intention t'attendra sur ton chemin. Et même si tu oublies, Allah écrit déjà ta bonne intention.",
-      "sources": "« Les actes ne valent que par les intentions » : Sahih al-Bukhari et Sahih Muslim, hadith de 'Umar. Celui qui a l'intention d'une bonne action, Allah la lui écrit, même s'il ne la fait pas : Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Abbas. Numéros (Bukhari 1, Muslim 1907 ; Bukhari 6491, Muslim 131) à vérifier par le comité."
+      "sources": "« Les actes ne valent que par les intentions » : Sahih al-Bukhari et Sahih Muslim, hadith de 'Umar. Celui qui a l'intention d'une bonne action, Allah la lui écrit, même s'il ne la fait pas : Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Abbas. Numéros (Bukhari 1, Muslim 1907 ; Bukhari 6491, Muslim 131) à vérifier par le comité.",
+      "hadith": {
+        "arabe": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ",
+        "sens": "Les actes ne valent que par les intentions.",
+        "source": "Sahih al-Bukhari 1 et Sahih Muslim 1907, hadith de 'Umar",
+        "note": "Voix française : intention-hadith-fr.mp3 ; voix arabe à enregistrer : intention-hadith-ar.mp3 (assets/audio/bilan/)."
+      }
     },
     "intentions": [
       {
@@ -165,6 +171,7 @@
     "translitteration": "Bismika Allahumma amoutou wa ahya",
     "sens": "C'est en Ton nom, ô Allah, que je meurs et que je vis.",
     "source": "Sahih al-Bukhari, hadith de Hudhayfa",
-    "note": "Le sens et le numéro du hadith sont à vérifier par le comité. À enregistrer par une voix arabophone (bismika_allahumma)."
+    "note": "Le sens et le numéro du hadith sont à vérifier par le comité. À enregistrer par une voix arabophone (bismika_allahumma). Le texte arabe est affiché avec sa traduction ; voix française : assets/audio/bilan/coucher-fr.mp3 ; voix arabe à enregistrer : assets/audio/bilan/coucher-ar.mp3 (le bouton apparaît quand le fichier est là).",
+    "arabe": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا"
   }
 }

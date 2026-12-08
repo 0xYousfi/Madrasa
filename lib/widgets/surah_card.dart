@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../models/quran.dart';
 import '../theme.dart';
 import '../content/contenu.dart';
+import 'ecoute.dart';
 
 /// Police du texte coranique (Amiri Quran, ou Amiri si elle n'est pas disponible).
 TextStyle quranStyle(double size, {Color color = AppColors.ink}) {
@@ -49,6 +50,7 @@ class _SurahCardState extends State<SurahCard> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _done.cancel();
     _player.dispose();
     super.dispose();
@@ -60,6 +62,15 @@ class _SurahCardState extends State<SurahCard> {
       _all = all;
     });
     final file = index == 0 ? QuranAudio.asset(1, 1) : QuranAudio.asset(widget.number, index);
+    Ecoute.prendre(this, () {
+      _player.stop();
+      if (mounted) {
+        setState(() {
+          _playing = null;
+          _all = false;
+        });
+      }
+    });
     try {
       await _player.stop();
       await _player.play(Contenu.audio('assets/$file'));

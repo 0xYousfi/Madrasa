@@ -121,13 +121,13 @@ class _Coucher extends StatelessWidget {
         children: [
           Text(data['titre'] as String, style: bodyStyle(13, weight: FontWeight.w800, color: _gold)),
           const SizedBox(height: 8),
-          Text(data['translitteration'] as String,
-              textAlign: TextAlign.center, style: titleStyle(22, color: Colors.white)),
-          const SizedBox(height: 6),
-          Text('« ${data['sens']} »',
-              textAlign: TextAlign.center, style: bodyStyle(15, weight: FontWeight.w600, color: _soft)),
-          const SizedBox(height: 6),
-          Text('Source : ${data['source']}', style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
+          // L'invocation en arabe, sa traduction, et une voix pour chacune.
+          _Hadith(
+            arabe: data['arabe'] as String? ?? data['translitteration'] as String,
+            sens: data['sens'] as String,
+            cle: 'coucher',
+            source: data['source'] as String,
+          ),
         ],
       ),
     );

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 
 import '../content/contenu.dart';
 import '../theme.dart';
+import 'ecoute.dart';
 
 /// Les petites voix de l'appli, hors vidéos (tools/voix/questions.py) : la question d'une leçon,
 /// ses réponses, le retour de chaque réponse, les encouragements, le texte des chapitres.
@@ -14,6 +15,16 @@ class Voix {
 
   static AudioPlayer? _player;
   static int _jeton = 0;
+
+  /// Le propriétaire des voix pour [Ecoute] : une voix arrête la vidéo, la récitation…
+  static final Object _moi = Object();
+
+  static void _taire() {
+    _jeton++;
+    try {
+      _player?.stop();
+    } catch (_) {}
+  }
 
   /// Les fichiers présents dans le pack de contenu (une réponse en arabe n'a pas de voix).
   static Future<Set<String>> _connus() async {
@@ -37,12 +48,16 @@ class Voix {
   /// les autres sont lus en ligne. Un son qui ne se charge pas est sauté aussi.
   static Future<void> jouer(List<String> chemins, {void Function(int)? quand}) async {
     final jeton = ++_jeton;
+    Ecoute.prendre(_moi, _taire);
     final connus = await _connus();
     try {
       final player = _player ??= AudioPlayer();
       await player.stop();
       for (var i = 0; i < chemins.length; i++) {
-        if (jeton != _jeton) return;
+        if (jeton != _jeton) {
+          quand?.call(-1);
+          return;
+        }
         final embarque = chemins[i].startsWith('assets/');
         if (embarque && connus.isNotEmpty && !connus.contains(chemins[i])) continue;
         quand?.call(i);
@@ -52,20 +67,24 @@ class Voix {
           await fini.timeout(const Duration(seconds: 40));
         } catch (_) {
           // Ce son ne se charge pas (hors ligne, ou pas de son dans les tests) : on passe au suivant.
-          if (jeton != _jeton) return;
+          if (jeton != _jeton) {
+            quand?.call(-1);
+            return;
+          }
         }
       }
     } catch (_) {
       // Pas de son sur cet appareil (ou dans les tests) : l'écrit suffit.
     }
-    if (jeton == _jeton) quand?.call(-1);
+    if (jeton == _jeton) {
+      quand?.call(-1);
+      Ecoute.lacher(_moi);
+    }
   }
 
   static Future<void> arreter() async {
-    _jeton++;
-    try {
-      await _player?.stop();
-    } catch (_) {}
+    Ecoute.lacher(_moi);
+    _taire();
   }
 }
 

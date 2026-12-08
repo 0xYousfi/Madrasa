@@ -8,6 +8,7 @@ import '../models/frise.dart';
 import '../models/journey.dart';
 import '../models/progress.dart';
 import '../theme.dart';
+import '../widgets/ecoute.dart';
 
 const _nuit = Color(0xFF1F2A4D);
 const _soft = Color(0xFFC9D3EE);
@@ -123,6 +124,7 @@ class _HistoireState extends State<_Histoire> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _player.dispose();
     super.dispose();
   }
@@ -134,6 +136,10 @@ class _HistoireState extends State<_Histoire> {
         setState(() => _playing = false);
       } else {
         setState(() => _playing = true);
+        Ecoute.prendre(this, () {
+          _player.pause();
+          if (mounted) setState(() => _playing = false);
+        });
         await _player.play(Contenu.audioEnLigne('soir/${widget.h['id']}.mp3'));
       }
     } catch (_) {

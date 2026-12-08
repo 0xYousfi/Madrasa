@@ -2,7 +2,10 @@
 """Voix (provisoire, Piper fr_FR-siwis-medium) du petit bilan du soir : assets/audio/bilan/<clé>.mp3.
 
 Usage : python3 tools/voix/bilan.py voix.onnx   (il faut `piper` et `ffmpeg`)
-Clés : journee, coeur, coeur-<id>, question-<n>, intention, intention-<id>, intention-merci.
+Clés : journee, journee-bravo, journee-plus-tard, coeur, coeur-<id>, question-<n>, intention,
+intention-<id>, intention-merci, veillee-<id> (l'annonce de chaque veillée), coucher-fr et
+intention-hadith-fr (la traduction des hadiths). Les voix arabes (<clé>-ar.mp3) sont des
+enregistrements : ce script ne les fabrique pas et ne les efface pas.
 Pour le petit qui ne lit pas encore : chaque texte du bilan a sa voix.
 """
 import json
@@ -29,13 +32,19 @@ def dit(texte: str) -> str:
 
 
 def textes() -> dict[str, str]:
-    b = json.loads((ROOT / "assets" / "veillee.json").read_text(encoding="utf-8"))["bilan"]
+    v = json.loads((ROOT / "assets" / "veillee.json").read_text(encoding="utf-8"))
+    b = v["bilan"]
     out = {"journee": b["journee"]["question"], "journee-aucune": b["journee"]["aucune"],
+           "journee-bravo": b["journee"]["bravo"], "journee-plus-tard": b["journee"]["plus_tard"],
+           "coucher-fr": v["coucher"]["sens"],
            "coeur": b["coeur"]["question"], "intention": b["intention"]["question"],
            "intention-merci": b["intention"]["merci"]}
     out |= {f"coeur-{c['id']}": c["phrase"] for c in b["coeurs"]}
     out |= {f"question-{i}": q for i, q in enumerate(b["questions"])}
     out |= {f"intention-{x['id']}": x["texte"] for x in b["intentions"]}
+    if "hadith" in b["intention"]:
+        out["intention-hadith-fr"] = b["intention"]["hadith"]["sens"]
+    out |= {f"veillee-{x['id']}": f"{x['titre']}. {x['intro']}" for x in v["veillees"]}
     return out
 
 
@@ -43,7 +52,7 @@ def main(modele: str) -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     attendus = textes()
     for vieux in OUT.glob("*.mp3"):
-        if vieux.stem not in attendus:
+        if vieux.stem not in attendus and not vieux.stem.endswith("-ar"):
             vieux.unlink()
     for cle, texte in attendus.items():
         with tempfile.TemporaryDirectory() as tmp:

@@ -6,6 +6,7 @@ import '../models/bilan.dart';
 import '../models/progress.dart';
 import '../theme.dart';
 import '../content/contenu.dart';
+import 'ecoute.dart';
 
 /// Sur le chemin, le lendemain du petit bilan : la bonne intention choisie hier soir.
 /// Jamais de reproche : si l'enfant ne la fait pas, le bandeau disparaît simplement demain.
@@ -21,11 +22,13 @@ class _IntentionBannerState extends State<IntentionBanner> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _player.dispose();
     super.dispose();
   }
 
   Future<void> _say(String key) async {
+    Ecoute.prendre(this, () => _player.stop());
     try {
       await _player.stop();
       await _player.play(Contenu.audio('assets/${BilanContent.audio(key)}'));

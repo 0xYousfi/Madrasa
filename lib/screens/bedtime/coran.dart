@@ -114,12 +114,17 @@ class _PassageState extends State<_Passage> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _player.dispose();
     super.dispose();
   }
 
   Future<void> _play(int v) async {
     setState(() => _playing = v);
+    Ecoute.prendre(this, () {
+      _player.stop();
+      if (mounted) setState(() => _playing = null);
+    });
     await _player.play(Contenu.audio('assets/${QuranAudio.asset(_n, v)}'));
   }
 

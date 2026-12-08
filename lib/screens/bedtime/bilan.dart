@@ -41,11 +41,13 @@ class _BilanState extends State<_Bilan> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _player.dispose();
     super.dispose();
   }
 
   Future<void> _say(String key) async {
+    Ecoute.prendre(this, () => _player.stop());
     try {
       await _player.stop();
       await _player.play(Contenu.audio('assets/${BilanContent.audio(key)}'));
@@ -204,6 +206,7 @@ class _BilanState extends State<_Bilan> {
                   HapticFeedback.mediumImpact();
                   progressStore.claimMission(lesson.id);
                   progressStore.bilanStep('journee');
+                  _say('journee-bravo');
                 },
                 icon: const Icon(Icons.check_rounded),
                 label: Text(j['oui'] as String),
@@ -213,6 +216,7 @@ class _BilanState extends State<_Bilan> {
                 onPressed: () {
                   setState(() => _later = true);
                   progressStore.bilanStep('journee');
+                  _say('journee-plus-tard');
                 },
                 style: OutlinedButton.styleFrom(foregroundColor: _soft, side: const BorderSide(color: _soft)),
                 child: Text(j['demain'] as String),
@@ -287,10 +291,8 @@ class _BilanState extends State<_Bilan> {
           ),
         ),
       const SizedBox(height: 4),
-      Padding(
-        padding: const EdgeInsets.only(right: 8),
-        child: Text('Source : ${s['sources']}', style: bodyStyle(12, weight: FontWeight.w600, color: _soft)),
-      ),
+      if (s['hadith'] case final Map<String, dynamic> h)
+        _Hadith(arabe: h['arabe'] as String, sens: h['sens'] as String, cle: 'intention-hadith', source: h['source'] as String),
     ]);
   }
 }

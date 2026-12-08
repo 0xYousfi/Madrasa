@@ -4,6 +4,7 @@ import 'package:video_player/video_player.dart';
 
 import '../theme.dart';
 import '../content/contenu.dart';
+import 'ecoute.dart';
 
 /// Adresse d'un fichier de `web/videos/`, publié avec le site (hébergé sur GitHub Pages).
 /// Sur le web, l'adresse est relative au site ; sur téléphone, c'est l'adresse complète.
@@ -34,6 +35,7 @@ class _LessonVideoState extends State<LessonVideo> {
 
   @override
   void dispose() {
+    Ecoute.lacher(this);
     _controller?.dispose();
     super.dispose();
   }
@@ -51,6 +53,7 @@ class _LessonVideoState extends State<LessonVideo> {
     try {
       await controller.initialize();
       controller.addListener(_refresh);
+      Ecoute.prendre(this, () => _controller?.pause());
       await controller.play();
       if (!mounted) {
         controller.dispose();
@@ -78,6 +81,7 @@ class _LessonVideoState extends State<LessonVideo> {
       c.pause();
     } else {
       if (c.value.position >= c.value.duration) c.seekTo(Duration.zero);
+      Ecoute.prendre(this, () => _controller?.pause());
       c.play();
     }
   }

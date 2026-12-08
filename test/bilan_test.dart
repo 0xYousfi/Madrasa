@@ -16,7 +16,9 @@ void main() {
 
   test('chaque texte du bilan a sa voix', () {
     final keys = [
-      'journee', 'journee-aucune', 'coeur', 'intention', 'intention-merci',
+      'journee', 'journee-aucune', 'journee-bravo', 'journee-plus-tard', 'coeur', 'intention', 'intention-merci',
+      'coucher-fr', 'intention-hadith-fr',
+      for (final v in ['histoire', 'coran', 'bilan', 'invocations']) 'veillee-$v',
       for (final c in b.feelings) 'coeur-${c['id']}',
       for (var i = 0; i < b.questions.length; i++) 'question-$i',
       for (final x in b.intentions) 'intention-${x['id']}',
