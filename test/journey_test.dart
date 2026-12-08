@@ -33,7 +33,9 @@ void main() {
       expect(levels.map((l) => l.id).toList(),
           ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits']);
       final total = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => !s.isPause).length);
-      expect(total, 111, reason: '106 étapes + 5 défis, comme dans Notion (sans les pauses-jeu)');
+      final ateliers = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => s.isAtelier).length);
+      expect(ateliers, 15, reason: 'les ateliers d\'arabe (docs/arabe/programme.md)');
+      expect(total - ateliers, 115, reason: '106 étapes + 4 leçons d\'arabe à venir + 5 défis (sans pauses ni ateliers)');
     });
 
     test('identifiants de niveaux uniques', () {
