@@ -48,7 +48,7 @@ class _StoryState extends State<_Story> {
       setState(() => _playing = false);
     } else {
       setState(() => _playing = true);
-      await _player.play(Contenu.audio('assets/audio/soir/$id.mp3'));
+      await _player.play(Contenu.audioEnLigne('soir/$id.mp3'));
     }
   }
 

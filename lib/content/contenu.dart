@@ -53,6 +53,13 @@ class Contenu {
   /// Adresse d'un média publié, par exemple `sira-khadija.mp4`.
   static Uri media(String fichier) => Uri.parse('$baseMedias$fichier');
 
+  /// Les sons lourds (histoires du soir, voix des questions) : même bucket, dossier audio/
+  /// (dans le dépôt : medias/audio/). Hors de l'appli, pour la garder légère.
+  static String baseAudio = 'https://pub-b4700b8d57a545ba9607495c3e737bbd.r2.dev/audio/';
+
+  /// Un son en ligne, par exemple `soir/papi-adam.mp3`.
+  static Source audioEnLigne(String chemin) => UrlSource('$baseAudio$chemin');
+
   static Future<Manifeste>? _manifeste;
 
   /// Le manifeste du pack de contenu (`assets/contenu.json`) : sa version et ses fichiers.

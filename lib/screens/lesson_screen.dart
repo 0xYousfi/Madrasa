@@ -151,7 +151,9 @@ class _LessonViewState extends State<_LessonView> {
               color: universe.fg,
               chemins: [
                 Voix.question(lesson.id),
-                for (var i = 0; i < lesson.choices.length; i++) Voix.reponse(lesson.id, i),
+                // Une réponse écrite seulement en arabe n'a pas de voix (ce serait souffler la lecture).
+                for (var i = 0; i < lesson.choices.length; i++)
+                  if (RegExp(r'[A-Za-zÀ-ÿ]').hasMatch(lesson.choices[i].text)) Voix.reponse(lesson.id, i),
               ],
               quand: (i) {
                 if (mounted) setState(() => _lue = i > 0 ? i - 1 : null);

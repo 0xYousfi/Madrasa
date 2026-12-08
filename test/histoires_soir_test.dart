@@ -11,7 +11,7 @@ void main() {
   test('chaque histoire a sa voix, ses sources, et moins de 260 mots', () {
     expect(histoires, isNotEmpty);
     for (final h in histoires) {
-      expect(File('assets/audio/soir/${h['id']}.mp3').existsSync(), isTrue, reason: '${h['id']} : voix manquante');
+      expect(File('medias/audio/soir/${h['id']}.mp3').existsSync(), isTrue, reason: '${h['id']} : voix manquante');
       expect(h['sources'] as List, isNotEmpty, reason: h['id'] as String);
       final mots = (h['paragraphes'] as List).join(' ').split(RegExp(r'\s+')).length;
       expect(mots, lessThan(260), reason: '${h['id']} : $mots mots');

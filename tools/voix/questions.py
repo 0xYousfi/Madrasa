@@ -4,7 +4,8 @@
   de chaque réponse (<id>-r1…) ;
 - des encouragements, joués après une bonne réponse (bravo-1…) ;
 - le texte de chaque chapitre du chemin (chapitre-<niveau>).
-Sortie : assets/audio/questions/*.mp3 et assets/audio/chapitres/*.mp3 (mono, léger).
+Sortie : medias/audio/questions/*.mp3 (servi par Cloudflare R2, dossier audio/questions/)
+et assets/audio/chapitres/*.mp3 (embarqué, mono, léger).
 
 Prononciation : ﷺ est dit en entier ; l'écriture arabe est retirée (la voix française la
 dirait mal) ; les noms arabes sont dits avec le « texte de secours » des voix des vidéos
@@ -24,7 +25,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 VOIX = ROOT / 'tools' / 'voix'
-SORTIE_Q = ROOT / 'assets' / 'audio' / 'questions'
+SORTIE_Q = ROOT / 'medias' / 'audio' / 'questions'
 SORTIE_C = ROOT / 'assets' / 'audio' / 'chapitres'
 FAITS = VOIX / 'sortie' / 'questions_faits.json'
 MODELE = sys.argv[1]
@@ -153,7 +154,7 @@ def main():
     for nom, ecrit in a_faire.items():
         ecrit, opts = ecrit if isinstance(ecrit, tuple) else (ecrit, {})
         texte = parlable(ecrit, mots, **opts)
-        sortie = ROOT / 'assets' / 'audio' / f'{nom}.mp3'
+        sortie = (SORTIE_Q if nom.startswith('questions/') else SORTIE_C) / f"{nom.split('/', 1)[1]}.mp3"
         if len(re.sub(r'[\W_]', '', texte)) < 2:
             # Réponse écrite seulement en arabe : pas de voix (le retour l'explique).
             sortie.unlink(missing_ok=True)

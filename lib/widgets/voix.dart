@@ -24,14 +24,17 @@ class Voix {
     }
   }
 
-  static String question(String lecon) => 'assets/audio/questions/$lecon-q.mp3';
-  static String reponse(String lecon, int i) => 'assets/audio/questions/$lecon-c${i + 1}.mp3';
-  static String retour(String lecon, int i) => 'assets/audio/questions/$lecon-r${i + 1}.mp3';
+  // Les voix des questions sont en ligne (Cloudflare R2, audio/questions/) ;
+  // celles des chapitres sont dans l'appli (assets/).
+  static String question(String lecon) => 'questions/$lecon-q.mp3';
+  static String reponse(String lecon, int i) => 'questions/$lecon-c${i + 1}.mp3';
+  static String retour(String lecon, int i) => 'questions/$lecon-r${i + 1}.mp3';
   static String chapitre(String niveau) => 'assets/audio/chapitres/chapitre-$niveau.mp3';
-  static String bravo() => 'assets/audio/questions/bravo-${1 + math.Random().nextInt(6)}.mp3';
+  static String bravo() => 'questions/bravo-${1 + math.Random().nextInt(6)}.mp3';
 
   /// Joue les fichiers l'un après l'autre. [quand] reçoit la position de celui qui est joué
-  /// (dans [chemins]), puis -1 à la fin. Les fichiers absents sont sautés.
+  /// (dans [chemins]), puis -1 à la fin. Un fichier « assets/… » absent de l'appli est sauté ;
+  /// les autres sont lus en ligne. Un son qui ne se charge pas est sauté aussi.
   static Future<void> jouer(List<String> chemins, {void Function(int)? quand}) async {
     final jeton = ++_jeton;
     final connus = await _connus();
@@ -40,11 +43,17 @@ class Voix {
       await player.stop();
       for (var i = 0; i < chemins.length; i++) {
         if (jeton != _jeton) return;
-        if (connus.isNotEmpty && !connus.contains(chemins[i])) continue;
+        final embarque = chemins[i].startsWith('assets/');
+        if (embarque && connus.isNotEmpty && !connus.contains(chemins[i])) continue;
         quand?.call(i);
-        final fini = player.onPlayerComplete.first;
-        await player.play(Contenu.audio(chemins[i]));
-        await fini.timeout(const Duration(seconds: 40));
+        try {
+          final fini = player.onPlayerComplete.first;
+          await player.play(embarque ? Contenu.audio(chemins[i]) : Contenu.audioEnLigne(chemins[i]));
+          await fini.timeout(const Duration(seconds: 40));
+        } catch (_) {
+          // Ce son ne se charge pas (hors ligne, ou pas de son dans les tests) : on passe au suivant.
+          if (jeton != _jeton) return;
+        }
       }
     } catch (_) {
       // Pas de son sur cet appareil (ou dans les tests) : l'écrit suffit.

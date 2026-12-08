@@ -44,8 +44,8 @@ void main() {
   });
 
   test('un son du pack se joue depuis les fichiers embarqués', () {
-    final s = const SourceEmbarquee().audio('assets/audio/soir/papi-adam.mp3') as AssetSource;
-    expect(s.path, 'audio/soir/papi-adam.mp3');
+    final s = const SourceEmbarquee().audio('assets/audio/chapitres/chapitre-graine.mp3') as AssetSource;
+    expect(s.path, 'audio/chapitres/chapitre-graine.mp3');
   });
 
   test('les médias lourds ont une seule adresse de base', () {

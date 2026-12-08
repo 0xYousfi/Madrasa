@@ -67,7 +67,7 @@ void main() {
     });
 
     test('une histoire du soir pèse au plus 1 Mo', () {
-      expect(taille('assets/audio/soir', '.mp3'), lessThanOrEqualTo(1024 * 1024));
+      expect(taille('medias/audio/soir', '.mp3'), lessThanOrEqualTo(1024 * 1024));
     });
 
     test('le contenu embarqué dans l\'appli pèse au plus 40 Mo', () {

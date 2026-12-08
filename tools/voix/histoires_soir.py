@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Voix (provisoire, Piper fr_FR-siwis-medium) des histoires du soir : assets/audio/soir/<id>.mp3.
+"""Voix (provisoire, Piper fr_FR-siwis-medium) des histoires du soir : medias/audio/soir/<id>.mp3 (servi par Cloudflare R2, dossier audio/soir/).
 
 Usage : python3 tools/voix/histoires_soir.py voix.onnx [id…]   (il faut `piper` et `ffmpeg`)
 Plus lente que la voix des leçons (c'est l'heure de dormir), avec un silence entre les paragraphes.
@@ -13,7 +13,7 @@ import tempfile
 import wave
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-OUT = ROOT / "assets" / "audio" / "soir"
+OUT = ROOT / "medias" / "audio" / "soir"
 
 
 def dit(texte: str) -> str:

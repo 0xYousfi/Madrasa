@@ -134,7 +134,7 @@ class _HistoireState extends State<_Histoire> {
         setState(() => _playing = false);
       } else {
         setState(() => _playing = true);
-        await _player.play(Contenu.audio('assets/audio/soir/${widget.h['id']}.mp3'));
+        await _player.play(Contenu.audioEnLigne('soir/${widget.h['id']}.mp3'));
       }
     } catch (_) {
       if (mounted) setState(() => _playing = false);

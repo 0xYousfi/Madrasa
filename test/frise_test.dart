@@ -33,7 +33,7 @@ void main() {
     final ids = {for (final h in raw['histoires'] as List) (h as Map<String, dynamic>)['id']};
     for (final id in frise.storyIds) {
       expect(ids, contains(id));
-      expect(File('assets/audio/soir/$id.mp3').existsSync(), isTrue, reason: id);
+      expect(File('medias/audio/soir/$id.mp3').existsSync(), isTrue, reason: id);
     }
   });
 
