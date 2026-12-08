@@ -1,0 +1,108 @@
+{
+  "video": "creation-ciel-etoiles",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "En vacances, Papi t'emmène dehors la nuit. Il n'y a pas de lampadaires. Regarde le ciel !",
+      "dit": "En vacances, Papi t'emmène dehors la nuit. Il n'y a pas de lampadaires. Regarde le ciel !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Regarde toutes ces étoiles !",
+      "dit": "Regarde toutes ces étoiles !"
+    },
+    {
+      "id": "03",
+      "ecrit": "C'est Allah qui les a créées.",
+      "dit": [
+        [
+          "fr",
+          "C'est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qui les a créées."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Coran dit : Nous avons orné le ciel le plus proche avec des lampes.",
+      "dit": "Le Coran dit : Nous avons orné le ciel le plus proche avec des lampes."
+    },
+    {
+      "id": "05",
+      "ecrit": "Les étoiles sont comme des lampes qui décorent la nuit.",
+      "dit": "Les étoiles sont comme des lampes qui décorent la nuit."
+    },
+    {
+      "id": "06",
+      "ecrit": "Elles servent aussi à trouver son chemin.",
+      "dit": "Elles servent aussi à trouver son chemin."
+    },
+    {
+      "id": "07",
+      "ecrit": "Autrefois, les voyageurs les regardaient pour savoir où aller.",
+      "dit": "Autrefois, les voyageurs les regardaient pour savoir où aller."
+    },
+    {
+      "id": "08",
+      "ecrit": "Une nuit, le Prophète ﷺ s'est levé, et il a regardé le ciel.",
+      "dit": [
+        [
+          "fr",
+          "Une nuit, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "s'est levé, et il a regardé le ciel."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il a récité : la création des cieux et de la terre est un signe.",
+      "dit": "Il a récité : la création des cieux et de la terre est un signe."
+    },
+    {
+      "id": "10",
+      "ecrit": "Un signe pour ceux qui réfléchissent.",
+      "dit": "Un signe pour ceux qui réfléchissent."
+    },
+    {
+      "id": "11",
+      "ecrit": "Quand je regarde le ciel, je pense à Allah qui l'a créé.",
+      "dit": [
+        [
+          "fr",
+          "Quand je regarde le ciel, je pense à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qui l'a créé."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "À quoi servent les étoiles, d'après le Coran ?",
+      "dit": "À quoi servent les étoiles, d'après le Coran ?"
+    }
+  ]
+}
