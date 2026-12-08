@@ -1,0 +1,12 @@
+{
+ "01": "[[[\"fr\", \"Un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !\"]], []]",
+ "02": "[[[\"fr\", \"Tu sais lire des mots.\"]], []]",
+ "03": "[[[\"fr\", \"Maintenant, voici des phrases !\"]], []]",
+ "04": "[[[\"fr\", \"Pour dire bonjour :\"], [\"enreg\", \"salam_alaykum\", \"as-salamou alaykoum\"], [\"fr\", \".\"]], []]",
+ "05": "[[[\"fr\", \"On répond :\"], [\"enreg\", \"wa_alaykum_salam\", \"wa alaykoumou s-salam\"], [\"fr\", \".\"]], []]",
+ "06": "[[[\"fr\", \"Pour dire ton prénom :\"], [\"enreg\", \"ismi\", \"ismi\"], [\"fr\", \", puis ton prénom.\"]], []]",
+ "07": "[[[\"fr\", \"Pour dire merci :\"], [\"enreg\", \"shukran\", \"choukrane\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"Et pour dire au revoir :\"], [\"enreg\", \"maa_salama\", \"maa s-salama\"], [\"fr\", \".\"]], []]",
+ "09": "[[[\"fr\", \"Avec quelques phrases, je parle déjà arabe !\"]], []]",
+ "10": "[[[\"fr\", \"Comment dit-on merci en arabe ?\"]], []]"
+}

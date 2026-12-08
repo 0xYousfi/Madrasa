@@ -1,0 +1,126 @@
+{
+  "video": "arabe-premieres-phrases",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !",
+      "dit": "Un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu sais lire des mots.",
+      "dit": "Tu sais lire des mots."
+    },
+    {
+      "id": "03",
+      "ecrit": "Maintenant, voici des phrases !",
+      "dit": "Maintenant, voici des phrases !"
+    },
+    {
+      "id": "04",
+      "ecrit": "Pour dire bonjour : as-salamou 'alaykoum.",
+      "dit": [
+        [
+          "fr",
+          "Pour dire bonjour :"
+        ],
+        [
+          "enreg",
+          "salam_alaykum",
+          "as-salamou alaykoum"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "On répond : wa 'alaykoumou s-salam.",
+      "dit": [
+        [
+          "fr",
+          "On répond :"
+        ],
+        [
+          "enreg",
+          "wa_alaykum_salam",
+          "wa alaykoumou s-salam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Pour dire ton prénom : ismi, puis ton prénom.",
+      "dit": [
+        [
+          "fr",
+          "Pour dire ton prénom :"
+        ],
+        [
+          "enreg",
+          "ismi",
+          "ismi"
+        ],
+        [
+          "fr",
+          ", puis ton prénom."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Pour dire merci : choukran.",
+      "dit": [
+        [
+          "fr",
+          "Pour dire merci :"
+        ],
+        [
+          "enreg",
+          "shukran",
+          "choukrane"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et pour dire au revoir : ma'a s-salama.",
+      "dit": [
+        [
+          "fr",
+          "Et pour dire au revoir :"
+        ],
+        [
+          "enreg",
+          "maa_salama",
+          "maa s-salama"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Avec quelques phrases, je parle déjà arabe !",
+      "dit": "Avec quelques phrases, je parle déjà arabe !"
+    },
+    {
+      "id": "10",
+      "ecrit": "Comment dit-on merci en arabe ?",
+      "dit": "Comment dit-on merci en arabe ?"
+    }
+  ]
+}
