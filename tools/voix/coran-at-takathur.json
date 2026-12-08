@@ -1,0 +1,160 @@
+{
+  "video": "coran-at-takathur",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À la récré, tout le monde compte ses cartes. Qui en a le plus ?",
+      "dit": "À la récré, tout le monde compte ses cartes. Qui en a le plus ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "At-Takathur est une sourate de huit versets.",
+      "dit": [
+        [
+          "enreg",
+          "at_takathur",
+          "At-Takassour"
+        ],
+        [
+          "fr",
+          "est une sourate de huit versets."
+        ],
+        [
+          "coran",
+          "102001"
+        ],
+        [
+          "coran",
+          "102002"
+        ],
+        [
+          "coran",
+          "102003"
+        ],
+        [
+          "coran",
+          "102004"
+        ],
+        [
+          "coran",
+          "102005"
+        ],
+        [
+          "coran",
+          "102006"
+        ],
+        [
+          "coran",
+          "102007"
+        ],
+        [
+          "coran",
+          "102008"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Son nom veut dire : vouloir toujours plus que les autres.",
+      "dit": "Son nom veut dire : vouloir toujours plus que les autres."
+    },
+    {
+      "id": "04",
+      "ecrit": "Allah dit que cette course nous distrait de ce qui compte vraiment.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit que cette course nous distrait de ce qui compte vraiment."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Un jour, le Prophète ﷺ récitait cette sourate.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "récitait cette sourate."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Puis il a dit : l'homme dit « mon argent, mon argent » !",
+      "dit": "Puis il a dit : l'homme dit mon argent, mon argent !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Mais qu'est-ce qui est vraiment à toi ?",
+      "dit": "Mais qu'est-ce qui est vraiment à toi ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Ce que tu as mangé, ce que tu as porté.",
+      "dit": "Ce que tu as mangé, ce que tu as porté."
+    },
+    {
+      "id": "09",
+      "ecrit": "Et ce que tu as donné.",
+      "dit": "Et ce que tu as donné."
+    },
+    {
+      "id": "10",
+      "ecrit": "Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits.",
+      "dit": "Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits."
+    },
+    {
+      "id": "11",
+      "ecrit": "Je ne cherche pas à avoir plus que les autres : je remercie Allah.",
+      "dit": [
+        [
+          "fr",
+          "Je ne cherche pas à avoir plus que les autres : je remercie"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Qu'est-ce qui est vraiment à nous, selon le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
