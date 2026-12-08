@@ -14,12 +14,19 @@ import '../widgets/lesson_video.dart';
 import '../widgets/narrator.dart';
 import '../widgets/parents_panel.dart';
 import '../widgets/surah_card.dart';
+import '../widgets/porte.dart';
+import '../widgets/voix.dart';
+
+part 'lesson/choix.dart';
 
 /// Écran générique : affiche n'importe quelle leçon de `assets/lessons/`.
 class LessonScreen extends StatefulWidget {
-  const LessonScreen({super.key, required this.lessonId, this.review = false});
+  const LessonScreen({super.key, required this.lessonId, this.review = false, this.porte = false});
 
   final String lessonId;
+
+  /// Ouverte depuis le chemin : le petit passage de la porte de l'univers d'abord.
+  final bool porte;
 
   /// Ouverte depuis la bibliothèque pour revoir : rien ne change sur le chemin,
   /// et « J'ai revu ! » ramène à la bibliothèque.
@@ -48,7 +55,7 @@ class _LessonScreenState extends State<LessonScreen> {
             if (snap.hasError || lesson == null) {
               return _LessonError(message: snap.hasError ? '${snap.error}' : null);
             }
-            return _LessonView(lesson: lesson, review: widget.review);
+            return _LessonView(lesson: lesson, review: widget.review, porte: widget.porte);
           },
         ),
       ),
@@ -82,10 +89,11 @@ class _LessonError extends StatelessWidget {
 }
 
 class _LessonView extends StatefulWidget {
-  const _LessonView({required this.lesson, this.review = false});
+  const _LessonView({required this.lesson, this.review = false, this.porte = false});
 
   final Lesson lesson;
   final bool review;
+  final bool porte;
 
   @override
   State<_LessonView> createState() => _LessonViewState();
@@ -93,6 +101,17 @@ class _LessonView extends StatefulWidget {
 
 class _LessonViewState extends State<_LessonView> {
   int? _picked;
+
+  /// La réponse en train d'être lue à voix haute (pour la montrer du doigt).
+  int? _lue;
+
+  late bool _porte = widget.porte;
+
+  @override
+  void dispose() {
+    Voix.arreter();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -102,7 +121,7 @@ class _LessonViewState extends State<_LessonView> {
     final pickedChoice = picked == null ? null : lesson.choices[picked];
     final solved = pickedChoice?.correct ?? false;
 
-    return ListView(
+    final page = ListView(
       padding: const EdgeInsets.fromLTRB(20, 18, 20, 20),
       children: [
         ScreenHeader(
@@ -121,7 +140,25 @@ class _LessonViewState extends State<_LessonView> {
           SurahCard(number: lesson.surah!, color: universe.fg, bg: universe.bg),
         ],
         const SizedBox(height: 16),
-        Text(lesson.question, style: titleStyle(20)),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(child: Text(lesson.question, style: titleStyle(20))),
+            const SizedBox(width: 10),
+            // La question, puis chaque réponse : l'enfant qui ne lit pas encore peut répondre.
+            VoiceButton(
+              label: 'Écouter la question et les réponses',
+              color: universe.fg,
+              chemins: [
+                Voix.question(lesson.id),
+                for (var i = 0; i < lesson.choices.length; i++) Voix.reponse(lesson.id, i),
+              ],
+              quand: (i) {
+                if (mounted) setState(() => _lue = i > 0 ? i - 1 : null);
+              },
+            ),
+          ],
+        ),
         const SizedBox(height: 10),
         for (var i = 0; i < lesson.choices.length; i++) ...[
           Wiggle(
@@ -131,7 +168,7 @@ class _LessonViewState extends State<_LessonView> {
               child: _ChoiceButton(
                 label: lesson.choices[i].text,
                 state: picked != i
-                    ? _ChoiceState.idle
+                    ? (_lue == i ? _ChoiceState.read : _ChoiceState.idle)
                     : (lesson.choices[i].correct ? _ChoiceState.right : _ChoiceState.wrong),
                 onTap: () {
                   if (picked != i) {
@@ -139,7 +176,15 @@ class _LessonViewState extends State<_LessonView> {
                         ? HapticFeedback.mediumImpact()
                         : HapticFeedback.selectionClick();
                   }
-                  setState(() => _picked = i);
+                  setState(() {
+                    _picked = i;
+                    _lue = null;
+                  });
+                  // Le retour est dit à voix haute ; bonne réponse : un encouragement ensuite.
+                  Voix.jouer([
+                    Voix.retour(lesson.id, i),
+                    if (lesson.choices[i].correct) Voix.bravo(),
+                  ]);
                 },
               ),
             ),
@@ -182,6 +227,14 @@ class _LessonViewState extends State<_LessonView> {
         ParentsPanel(lesson: lesson),
       ],
     );
+    if (!_porte) return page;
+    return Stack(children: [
+      page,
+      Positioned.fill(
+        child: PorteUnivers(
+            universe: universe, title: lesson.title, onDone: () => setState(() => _porte = false)),
+      ),
+    ]);
   }
 }
 
@@ -302,50 +355,6 @@ class _ValueChip extends StatelessWidget {
               ),
             ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-final _arabic = RegExp(r'[\u0600-\u06FF]');
-
-enum _ChoiceState { idle, right, wrong }
-
-class _ChoiceButton extends StatelessWidget {
-  const _ChoiceButton({required this.label, required this.state, required this.onTap});
-
-  final String label;
-  final _ChoiceState state;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final (Color bg, Color border) = switch (state) {
-      _ChoiceState.idle => (Colors.white, AppColors.line),
-      _ChoiceState.right => (AppColors.goodBg, AppColors.green),
-      _ChoiceState.wrong => (AppColors.sunBg, const Color(0xFFE0A23C)),
-    };
-    return Material(
-      color: bg,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(18),
-        side: BorderSide(color: border, width: 2),
-      ),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
-        onTap: onTap,
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(minHeight: 56),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: _arabic.hasMatch(label) && !RegExp(r'[A-Za-z]').hasMatch(label)
-                  ? Text(label, style: titleStyle(28).copyWith(height: 1.4))
-                  : Text(label, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
-            ),
-          ),
         ),
       ),
     );

@@ -114,7 +114,8 @@ class _MissionsCard extends StatelessWidget {
   }
 }
 
-/// Les niveaux du chemin : c'est ici que le parent donne le feu vert.
+/// Les niveaux du chemin : le niveau suivant s'ouvre quand 75 % des missions sont validées ;
+/// le parent peut aussi l'ouvrir lui-même.
 class _LevelsCard extends StatelessWidget {
   const _LevelsCard({required this.border, required this.store});
 
@@ -137,7 +138,8 @@ class _LevelsCard extends StatelessWidget {
               Text('Niveaux du chemin', style: titleStyle(18)),
               const SizedBox(height: 4),
               Text(
-                'Après le défi d\'un niveau, donnez le feu vert quand les missions ont bien été vécues à la maison.',
+                'Le niveau suivant s\'ouvre quand toutes les étapes sont faites et que vous avez validé '
+                '75 % des missions du niveau. Vous pouvez aussi l\'ouvrir vous-même.',
                 style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted),
               ),
               const SizedBox(height: 10),
@@ -153,7 +155,8 @@ class _LevelsCard extends StatelessWidget {
     final status = switch (v.status) {
       LevelStatus.locked => 'Pas encore ouvert',
       LevelStatus.active => 'En cours',
-      LevelStatus.waitingParent => 'Défi réussi : en attente de votre feu vert',
+      LevelStatus.waitingParent =>
+        'Défi réussi : ${v.level.missionsValidated(store.done)} mission(s) validée(s) sur ${v.level.missionsNeeded} nécessaires',
       LevelStatus.complete => 'Terminé',
     };
     return Padding(
@@ -181,7 +184,7 @@ class _LevelsCard extends StatelessWidget {
                 minimumSize: const Size(0, 44),
               ),
               onPressed: () => store.approve(v.level.approvalKey),
-              child: const Text('Donner le feu vert'),
+              child: const Text('Ouvrir quand même'),
             )
           else if (v.status == LevelStatus.complete)
             const Icon(Icons.check_circle_rounded, color: AppColors.green),

@@ -62,6 +62,7 @@ class ExplorateursApp extends StatelessWidget {
           return LessonScreen(
             lessonId: a is Review ? a.id : (a as String? ?? 'bon-caractere-03-verite'),
             review: a is Review,
+            porte: a is String,
           );
         },
         '/univers': (context) => UniverseMapScreen(

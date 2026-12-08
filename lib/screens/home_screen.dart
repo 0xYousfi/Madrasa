@@ -13,6 +13,7 @@ import '../widgets/avatar.dart';
 import '../widgets/intention_banner.dart';
 import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
+import '../widgets/voix.dart';
 import 'parent_gate.dart';
 
 part 'home/progression.dart';
@@ -97,7 +98,7 @@ class HomeScreen extends StatelessWidget {
       locked: true,
       teaser: true,
       note: previous.status == LevelStatus.waitingParent
-          ? 'Feu vert de Papa ou Maman nécessaire'
+          ? 'Fais valider tes missions pour l\'ouvrir'
           : 'Réussis le défi pour le découvrir',
       stops: const [],
     );
@@ -108,9 +109,10 @@ class HomeScreen extends StatelessWidget {
     final previous = i > 0 ? views[i - 1] : null;
     final String? note = switch (v.status) {
       LevelStatus.locked when previous?.status == LevelStatus.waitingParent =>
-        'Feu vert de Papa ou Maman nécessaire',
+        'Fais valider tes missions du niveau précédent',
       LevelStatus.locked => 'Termine le niveau précédent',
-      LevelStatus.waitingParent => 'Défi réussi ! Demande le feu vert à Papa ou Maman',
+      LevelStatus.waitingParent =>
+        'Défi réussi ! Missions validées : ${v.level.missionsValidated(progressStore.done)} sur ${v.level.missionsNeeded} nécessaires',
       _ => null,
     };
     return MapSection(
@@ -194,16 +196,21 @@ class _Header extends StatelessWidget {
           onTap: () => showMissionOfDay(context),
         ),
         const SizedBox(width: 8),
-        _RoundIcon(
-          icon: Icons.lock_outline_rounded,
-          label: 'Espace parents',
-          color: AppColors.green,
-          background: Colors.white,
-          onTap: () async {
-            if (await openParentGate(context) && context.mounted) {
-              await Navigator.of(context).pushNamed('/parents');
-            }
-          },
+        ListenableBuilder(
+          listenable: progressStore,
+          builder: (context, _) => _RoundIcon(
+            icon: Icons.lock_outline_rounded,
+            label: 'Espace parents',
+            color: AppColors.green,
+            background: Colors.white,
+            // Le signal pour le parent : des missions attendent sa validation.
+            badge: progressStore.pendingMissions.length,
+            onTap: () async {
+              if (await openParentGate(context) && context.mounted) {
+                await Navigator.of(context).pushNamed('/parents');
+              }
+            },
+          ),
         ),
       ],
     );
@@ -217,6 +224,7 @@ class _RoundIcon extends StatelessWidget {
     required this.color,
     required this.background,
     required this.onTap,
+    this.badge = 0,
   });
 
   final IconData icon;
@@ -224,21 +232,29 @@ class _RoundIcon extends StatelessWidget {
   final Color color;
   final Color background;
   final VoidCallback onTap;
+  final int badge;
 
   @override
   Widget build(BuildContext context) {
+    final button = Material(
+      color: background,
+      shape: const CircleBorder(side: BorderSide(color: AppColors.line, width: 1.5)),
+      child: InkWell(
+        customBorder: const CircleBorder(),
+        onTap: onTap,
+        child: SizedBox(width: 44, height: 44, child: Icon(icon, size: 20, color: color)),
+      ),
+    );
     return Semantics(
       button: true,
-      label: label,
-      child: Material(
-        color: background,
-        shape: const CircleBorder(side: BorderSide(color: AppColors.line, width: 1.5)),
-        child: InkWell(
-          customBorder: const CircleBorder(),
-          onTap: onTap,
-          child: SizedBox(width: 44, height: 44, child: Icon(icon, size: 20, color: color)),
-        ),
-      ),
+      label: badge > 0 ? '$label : $badge mission${badge > 1 ? 's' : ''} à valider' : label,
+      child: badge == 0
+          ? button
+          : Badge(
+              label: Text('$badge'),
+              backgroundColor: const Color(0xFFE8705F),
+              child: button,
+            ),
     );
   }
 }

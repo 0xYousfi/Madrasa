@@ -13,7 +13,8 @@ class _LevelProgress extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = countProgress(view.level.steps, progressStore.done);
     final text = switch (view.status) {
-      LevelStatus.waitingParent => 'Défi réussi ! Papa ou Maman doit donner le feu vert.',
+      LevelStatus.waitingParent =>
+        'Défi réussi ! Encore ${view.level.missionsNeeded - view.level.missionsValidated(progressStore.done)} mission(s) à faire valider par Papa ou Maman.',
       LevelStatus.complete => 'Niveau terminé, bravo !',
       _ => p.available == 0
           ? 'Les étapes de ce niveau arrivent bientôt.'
@@ -30,18 +31,34 @@ class _LevelProgress extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 if (view.level.chapterTitle != null) ...[
-                  Text('CHAPITRE $number · ${view.level.chapterTitle!.toUpperCase()}',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: bodyStyle(11, weight: FontWeight.w800, color: AppColors.green)),
-                  if (view.level.chapterText != null)
-                    Text(view.level.chapterText!,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                        style: bodyStyle(14, weight: FontWeight.w700, height: 1.3)),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            // Le texte du chapitre en entier (il était coupé par « … »).
+                            Text('CHAPITRE $number · ${view.level.chapterTitle!.toUpperCase()}',
+                                style: bodyStyle(11, weight: FontWeight.w800, color: AppColors.green)),
+                            if (view.level.chapterText != null)
+                              Text(view.level.chapterText!, style: bodyStyle(14, weight: FontWeight.w700, height: 1.3)),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      VoiceButton(
+                          label: 'Écouter le chapitre', size: 36, chemins: [Voix.chapitre(view.level.id)]),
+                    ],
+                  ),
                   const SizedBox(height: 4),
                 ],
                 Text(text, style: bodyStyle(13)),
+                if (view.level.lessonIds.isNotEmpty)
+                  Text(
+                      'Missions validées : ${view.level.missionsValidated(progressStore.done)} · '
+                      'il en faut ${view.level.missionsNeeded} pour le niveau suivant',
+                      style: bodyStyle(12, weight: FontWeight.w700, color: AppColors.sunInk)),
                 const SizedBox(height: 6),
                 Semantics(
                   label: 'Progression du niveau : ${p.done} sur ${p.available}',

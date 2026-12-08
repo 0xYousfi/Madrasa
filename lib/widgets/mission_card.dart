@@ -5,6 +5,7 @@ import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import 'common.dart';
+import 'missions_list.dart';
 
 /// La mission de la dernière leçon : l'enfant dit qu'il l'a faite, le parent la valide
 /// (une fleur éclot alors sur son arbre). Enregistrée pour l'enfant qui joue.
@@ -214,6 +215,7 @@ class _MissionDialog extends StatelessWidget {
             foreground: AppColors.sunText,
             onPressed: () => progressStore.claimMission(lesson.id),
           ),
+        MesMissions(sauf: lesson.id),
       ],
     );
   }

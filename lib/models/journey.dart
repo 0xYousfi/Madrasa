@@ -37,6 +37,14 @@ class Level {
           if (s.lessonId != null) s.lessonId!,
       ];
 
+  /// Pour passer au niveau suivant : toutes les étapes (le défi les suit) et 75 % des missions
+  /// du niveau validées par le parent (décidé le 8 décembre 2026).
+  int get missionsNeeded => (lessonIds.length * 3 + 3) ~/ 4;
+
+  int missionsValidated(Set<String> done) => lessonIds.where((id) => done.contains('mission:$id')).length;
+
+  bool missionsOk(Set<String> done) => missionsValidated(done) >= missionsNeeded;
+
   factory Level.fromJson(Map<String, dynamic> j) {
     final id = j['id'] as String;
     final steps =
@@ -65,10 +73,10 @@ enum LevelStatus {
   /// L'enfant avance dans ce niveau.
   active,
 
-  /// Défi réussi : on attend le feu vert du parent.
+  /// Défi réussi : il manque des missions validées par le parent (75 % du niveau).
   waitingParent,
 
-  /// Défi réussi et feu vert donné.
+  /// Défi réussi et missions validées (ou niveau ouvert par le parent).
   complete,
 }
 
@@ -85,7 +93,8 @@ class LevelView {
 }
 
 /// Calcule l'état de chaque étape du chemin.
-/// Un niveau s'ouvre quand le précédent est terminé : défi réussi ET feu vert du parent.
+/// Un niveau s'ouvre quand le précédent est terminé : défi réussi (donc toutes ses étapes)
+/// ET 75 % de ses missions validées par le parent. Le parent peut aussi l'ouvrir lui-même.
 /// [opened] : les niveaux que l'enfant a déjà ouverts une fois. Un niveau ouvert ne se
 /// referme jamais, même si on ajoute plus tard un niveau avant lui (docs/conception/technique.md,
 /// « Faire grandir le chemin »).
@@ -104,7 +113,7 @@ List<LevelView> computeJourney(List<Level> levels, Set<String> done,
       status = LevelStatus.locked;
     } else if (!level.challenge.isAvailable || !done.contains(level.challengeKey)) {
       status = LevelStatus.active;
-    } else if (done.contains(level.approvalKey)) {
+    } else if (done.contains(level.approvalKey) || level.missionsOk(done)) {
       status = LevelStatus.complete;
     } else {
       status = LevelStatus.waitingParent;

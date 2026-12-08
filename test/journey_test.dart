@@ -127,6 +127,27 @@ void main() {
       expect(v[1].status, LevelStatus.locked);
     });
 
+    test('missions validées (75 %) : le niveau 2 s\'ouvre sans feu vert', () {
+      final v = computeJourney(levels, {'a', 'defi:n1', 'mission-faite:a', 'mission:a'});
+      expect(v[0].status, LevelStatus.complete);
+      expect(v[1].status, LevelStatus.active);
+    });
+
+    test('le quota : 75 % des missions du niveau, arrondi au-dessus', () {
+      expect(levels[0].missionsNeeded, 1);
+      final big = Level.fromJson({
+        'id': 'g',
+        'title': 'G',
+        'subtitle': '',
+        'challenge': 'D',
+        'steps': [
+          for (var i = 0; i < 10; i++) {'title': '$i', 'universe': 'sira', 'lesson': 'l$i'},
+        ],
+      });
+      expect(big.missionsNeeded, 8);
+      expect(big.missionsValidated({'mission:l1', 'mission:l2', 'mission-faite:l3'}), 2);
+    });
+
     test('feu vert donné : le niveau 2 s\'ouvre', () {
       final v = computeJourney(levels, {'a', 'defi:n1', 'feu:n1'});
       expect(v[0].status, LevelStatus.complete);
