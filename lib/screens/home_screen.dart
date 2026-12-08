@@ -14,6 +14,7 @@ import '../widgets/intention_banner.dart';
 import '../widgets/journey_map.dart';
 import '../widgets/mission_card.dart';
 import '../widgets/missions_list.dart';
+import '../models/revision.dart';
 import '../widgets/voix.dart';
 import 'parent_gate.dart';
 
@@ -66,6 +67,7 @@ class HomeScreen extends StatelessWidget {
                       child: _LevelProgress(view: views[currentIndex], number: currentIndex + 1),
                     ),
                     _PapiTonight(pathLessons: [for (final l in levels) ...l.lessonIds]),
+                    const _JeMeSouviens(),
                     const SizedBox(height: 6),
                     const IntentionBanner(),
                     const SizedBox(height: 2),

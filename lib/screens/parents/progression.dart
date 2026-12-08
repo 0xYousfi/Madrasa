@@ -27,6 +27,15 @@ class _UniverseProgress extends StatelessWidget {
                 return _ProgressRow(u.label.replaceAll('Le ', '').replaceAll('Les ', ''),
                     p.done, p.available, u.fg);
               }),
+            // « Je me souviens » : les révisions faites ces 7 derniers jours.
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: _LabeledLine(
+                label: 'Révisions cette semaine : ',
+                text: '${revisions.seancesDepuis(DateTime.now().subtract(const Duration(days: 6)))} '
+                    '(3 questions chacune ; après 3 nouvelles leçons sans révision, le chemin attend)',
+              ),
+            ),
           ],
         );
       },

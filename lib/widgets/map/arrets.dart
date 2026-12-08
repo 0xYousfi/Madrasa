@@ -108,7 +108,11 @@ void openStop(BuildContext context, PathStep step, StopState state,
     case StopState.done:
     case StopState.current:
     case StopState.open:
-      if (step.lessonId != null) {
+      if (step.lessonId != null && state != StopState.done && revisions.bloque) {
+        // Trois nouvelles leçons sans réviser : d'abord « Je me souviens » (models/revision.dart).
+        say('Avant ta prochaine leçon : souviens-toi de tes leçons !');
+        Navigator.of(context).pushNamed('/revision');
+      } else if (step.lessonId != null) {
         Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
       } else if (step.isPause) {
         Navigator.of(context).pushNamed('/jeux/${step.game}', arguments: step.pause);

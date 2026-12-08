@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 
 import '../models/curriculum.dart';
 import '../models/progress.dart';
+import '../models/revision.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import 'avatar.dart';

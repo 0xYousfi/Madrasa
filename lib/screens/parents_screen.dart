@@ -6,6 +6,7 @@ import '../models/journey.dart';
 import '../models/lesson.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
+import '../models/revision.dart';
 import '../models/screen_time.dart';
 import '../models/universes.dart';
 import '../theme.dart';

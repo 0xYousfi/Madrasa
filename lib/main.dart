@@ -16,6 +16,7 @@ import 'screens/games/maze_game_screen.dart';
 import 'screens/games/memory_game_screen.dart';
 import 'screens/games/tower_game_screen.dart';
 import 'screens/profiles_screen.dart';
+import 'screens/revision_screen.dart';
 import 'screens/tree_screen.dart';
 import 'screens/universe_map_screen.dart';
 import 'models/journey.dart';
@@ -72,6 +73,7 @@ class ExplorateursApp extends StatelessWidget {
         '/bibliotheque': (_) => const LibraryScreen(),
         '/frise': (_) => const FriseScreen(),
         '/papi': (_) => const PapiScreen(),
+        '/revision': (_) => const RevisionScreen(),
         '/defi': (context) => ChallengeScreen(
               levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),

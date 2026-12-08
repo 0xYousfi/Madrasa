@@ -184,3 +184,14 @@ Voir `docs/histoire/famille.md` et `docs/chemin.md`.
 - **La frise du temps** (bibliothèque) : les deux récits, les prophètes et la vie du Prophète ﷺ. Un épisode s'allume quand sa leçon est faite (on peut la revoir), le suivant s'annonce, les autres restent « à découvrir ». Au bout : « Aujourd'hui, c'est toi, avec ta famille ». Données : `assets/frise.json`.
 - **Le prénom.** `{enfant}` dans une leçon devient le prénom du profil (ou « Toi »). Plus de prénom inventé dans l'appli ; « Papa » et « Maman » prennent une majuscule.
 - **Espace parents.** Une carte « L'histoire de votre famille » explique tout cela au parent.
+
+## « Je me souviens » : la révision (8 décembre 2026)
+
+Décidé avec le porteur du projet : une **bulle**, pas une étape de plus sur le chemin.
+
+- **Où :** sur « Mon chemin », sous le bandeau de Papi : « Je me souviens : 3 questions de tes leçons ». Elle apparaît quand des leçons reviennent (au plus une séance proposée par jour), ou quand le chemin attend.
+- **Quoi :** 3 questions de leçons déjà faites, tout en voix (la question et les réponses sont lues dès qu'elles s'affichent, le retour après chaque réponse, un encouragement). Pas de note.
+- **Quand une leçon revient (répétition espacée) :** le lendemain du jour où elle a été faite ; puis une bonne réponse l'espace (3, 7, 21, 60 jours), une erreur la fait revenir le lendemain.
+- **Le contrôle :** après **3 nouvelles leçons sans révision**, la leçon suivante attend une séance (la bulle devient « Pour continuer ton chemin »). Une séance débloque, même avec des erreurs. Jamais bloqués : les jeux, la veillée, la bibliothèque, une leçon déjà faite. Un enfant qui avait déjà avancé n'est pas bloqué d'un coup : ses leçons comptent comme connues.
+- **Espace parents :** « Révisions cette semaine : N ».
+- Code : `lib/models/revision.dart`, `lib/screens/revision_screen.dart` ; tests : `test/revision_test.dart`.

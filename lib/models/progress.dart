@@ -15,9 +15,10 @@ class ProgressStore extends ChangeNotifier {
   static const _intentionBase = 'intention';   // la bonne intention choisie au petit bilan du soir
   static const _veilleeBase = 'veillee';   // où en est l'enfant dans le Coran, les histoires et le bilan du soir
   static const _openedBase = 'progress.opened';   // les niveaux déjà ouverts : ils ne se referment jamais
+  static const revisionBase = 'revision';   // « Je me souviens » (models/revision.dart)
   static const _bases = [
     _doneBase, _unlockBase, _lastBase, _datesBase, _treeSeenBase, _gamesBase, _intentionBase, _veilleeBase,
-    _openedBase,
+    _openedBase, revisionBase,
   ];
 
   /// L'enfant dit avoir fait la mission d'une leçon.
@@ -89,6 +90,9 @@ class ProgressStore extends ChangeNotifier {
   String? get last => _last;
 
   String _k(String base) => keyFor(_profileId, base);
+
+  /// Le jour (AAAA-MM-JJ) où une étape a été terminée.
+  String? doneOn(String key) => _dates[key];
 
   /// Charge la progression du profil donné.
   Future<void> load({String? profileId}) async {

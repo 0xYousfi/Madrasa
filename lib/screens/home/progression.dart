@@ -140,3 +140,65 @@ class _PapiTonight extends StatelessWidget {
     );
   }
 }
+
+/// La bulle « Je me souviens » (models/revision.dart) : 3 questions de leçons déjà faites.
+/// Quand trois nouvelles leçons ont été faites sans réviser, elle dit que le chemin attend.
+class _JeMeSouviens extends StatelessWidget {
+  const _JeMeSouviens();
+
+  @override
+  Widget build(BuildContext context) {
+    return ListenableBuilder(
+      listenable: Listenable.merge([revisions, progressStore]),
+      builder: (context, _) {
+        if (!revisions.montrerBulle()) return const SizedBox.shrink();
+        final bloque = revisions.bloque;
+        final titre = bloque ? 'Pour continuer ton chemin' : 'Je me souviens';
+        const texte = '3 questions de tes leçons';
+        return Padding(
+          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+          child: Semantics(
+            button: true,
+            label: '$titre : $texte',
+            child: Material(
+              color: bloque ? const Color(0xFFFFE3C2) : const Color(0xFFF3F7FF),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+                side: BorderSide(color: bloque ? AppColors.sun : const Color(0xFFBFD0F2), width: bloque ? 2 : 1),
+              ),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(16),
+                onTap: () => Navigator.of(context).pushNamed('/revision'),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                  child: Row(
+                    children: [
+                      Icon(Icons.psychology_alt_rounded,
+                          size: 26, color: bloque ? AppColors.sunInk : const Color(0xFF3558A8)),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(titre,
+                                style: bodyStyle(12,
+                                    weight: FontWeight.w800,
+                                    color: bloque ? AppColors.sunInk : const Color(0xFF3558A8))),
+                            Text(bloque ? 'Je me souviens : $texte' : texte,
+                                style: bodyStyle(15, weight: FontWeight.w800, color: AppColors.ink)),
+                          ],
+                        ),
+                      ),
+                      Icon(Icons.play_circle_fill_rounded,
+                          size: 30, color: bloque ? AppColors.sunInk : const Color(0xFF3558A8)),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
