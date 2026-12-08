@@ -40,3 +40,11 @@ Les leçons forment le cœur de l'enfant ; les jeux de l'esprit entraînent sa m
 | Concepteur de jeux | `agents/concepteur-jeux.md` | Concevoir des jeux courts qui entraînent une compétence (fonctions exécutives), avec des niveaux qui s'adaptent à l'enfant | `docs/jeux/<id>.md`, tableau `docs/jeux/programme.md` |
 
 La chaîne : **Concepteur de jeux → Pédagogue** (grille de la charte, sans les critères religieux) **→ Designer fonctionnel** (place du jeu dans l'appli) **→ Architecte** (construction) **→ porteur du projet**.
+
+## L'agent de la langue arabe
+
+| Agent | Fichier | Rôle | Ce qu'il produit |
+| --- | --- | --- | --- |
+| Enseignant d'arabe | `agents/enseignant-arabe.md` | Tenir le programme d'arabe (lettres, sons, signes, mots, révision), écrire les ateliers, donner à Scénario la fiche d'arabe de chaque leçon | `docs/arabe/programme.md`, `docs/arabe/fiches/<id>.md`, `assets/ateliers/<id>.json` |
+
+La chaîne d'une leçon d'arabe : **Enseignant d'arabe → Scénario → Sources → Pédagogue → Réalisateur → Comité**. Les ateliers : **Enseignant d'arabe → Concepteur de jeux → Pédagogue**.

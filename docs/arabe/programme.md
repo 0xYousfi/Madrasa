@@ -1,0 +1,91 @@
+# Le programme d'arabe (proposition du 9 décembre 2026, à valider)
+
+Tenu par l'agent Enseignant d'arabe (`agents/enseignant-arabe.md`). Décidé avec le porteur du projet : **on garde toutes les leçons**, on les **déplace** plus tôt sur le chemin, on ajoute des **ateliers**, une **révision lettre par lettre**, et deux nouveaux niveaux (6 et 7) avec plus d'arabe, de Coran et de Sunna.
+
+## Le but, niveau par niveau
+
+| Niveau | À la fin, l'enfant… |
+| --- | --- |
+| 1 · La graine | connaît ا ب ت ث et les trois voyelles ; lit بَ بِ بُ, تَ تِ تُ |
+| 2 · La pousse | connaît 11 lettres ; lit toutes leurs syllabes |
+| 3 · Le jeune arbre | **connaît tout l'alphabet** (avant : niveau 4) |
+| 4 · L'arbre en fleurs | lit des syllabes collées, le soukoun et la chadda ; connaît les formes des lettres |
+| 5 · L'arbre à fruits | lit les voyelles longues et des mots du Coran ; dit ses premières phrases |
+| 6 · Je lis (nouveau) | lit seul une courte sourate voyellée (tanwin, ال, ة, ء) |
+| 7 · Je comprends (nouveau) | comprend les mots fréquents du Coran et de la prière ; fait de petites phrases |
+
+## Niveaux 1 à 5 : ce qui bouge
+
+Les leçons ne changent pas de texte. Les ateliers (★) sont nouveaux, placés juste après la leçon qu'ils font pratiquer.
+
+| Niveau | Arabe sur le chemin, dans l'ordre |
+| --- | --- |
+| 1 | ا · ب · ★ ا ب · ت · **les voyelles** (venues du niveau 3) · ★ je lis بَ بِ بُ · ث · ★ la famille de la barque |
+| 2 | ج ح خ · ★ · د ذ · ★ · **ر ز س ش** (venue du niveau 3) · ★ |
+| 3 | ص ض ط ظ · ★ · **ع غ ف ق** · ★ · **ك ل م ن** · ★ · **ه و ي** (venues du niveau 4) · ★ tout l'alphabet |
+| 4 | **Les lettres se donnent la main** (nouvelle leçon : début, milieu, fin) · ★ · **les syllabes** (venue du niveau 5) · ★ · soukoun et chadda · ★ |
+| 5 | **Les voyelles longues** (nouvelle leçon : ا و ي qui allongent) · ★ · mots du Coran · ★ · premières phrases |
+
+En tout : 2 nouvelles leçons et 15 ateliers. Les niveaux 1 à 5 passent de 124 à 141 étapes.
+
+**Pour un enfant qui a déjà avancé :** ce qu'il a fait reste fait. Une leçon déplacée plus tôt est déjà faite ou s'ouvre normalement ; un atelier nouveau derrière lui apparaît « à faire » sans bloquer le niveau où il est.
+
+## Les ateliers
+
+Une étape courte (2-3 minutes), **sans histoire**, avec la voix : 6 à 8 exercices sur les lettres déjà vues, surtout les plus récentes et celles que l'enfant confond.
+
+- Les exercices : `ecoute-lettre`, `ecoute-syllabe`, `jumelles`, `lire`, `place`, `ordre`, `sens` (détail dans `agents/enseignant-arabe.md`).
+- **Réussi** avec 5 bonnes réponses sur 7 ou plus ; sinon, on recommence tout de suite, avec d'autres exercices. Jamais de note affichée.
+- Fichiers : `assets/ateliers/<id>.json` (les lettres travaillées, les exercices) ; sur le chemin, une étape `"atelier": "<id>"` dans `assets/path.json`.
+
+## La révision lettre par lettre
+
+- Chaque lettre (et chaque signe : voyelles, soukoun, chadda…) a sa **fiche**, comme les leçons dans « Je me souviens » : boîtes 1, 3, 7, 21, 60 jours.
+- Une erreur dans un atelier ou une révision remet la lettre en boîte 0 : elle revient le lendemain.
+- Nouveau bonus de « Je me souviens », à tour de rôle avec les deux autres : **« Écoute et touche la lettre »** (4 lettres proposées, dont la jumelle).
+
+## Les voix arabes
+
+Le narrateur français ne sait pas dire ع, ح, ق ou ض. Il faut **une voix arabe** pour chaque lettre, chaque syllabe (28 lettres × 3 voyelles, plus les voyelles longues et le tanwin) et chaque mot d'exemple : environ 250 petits sons.
+
+- **Proposé :** une voix arabe de synthèse tout de suite, marquée « provisoire », remplacée par tes enregistrements quand tu les fais (même principe que les hadiths de la veillée).
+
+## Niveau 6 · Je lis (environ 26 étapes)
+
+| Arabe (7 leçons + 5 ★) | Coran (5) | Sunna (5) |
+| --- | --- | --- |
+| Le tanwin (ـً ـٍ ـٌ) | ad-Duha (93) | « Dis du bien ou tais-toi » (an-Nawawi n° 15, al-Bukhari et Muslim) |
+| La ta marbouta ة | ach-Charh (94) | « Ô enfant, je vais t'apprendre des paroles » (n° 19, at-Tirmidhi, hasan sahih) |
+| La hamza ء | at-Tin (95) | « Efface une mauvaise action par une bonne » (n° 18, at-Tirmidhi, hasan) |
+| ال : les lettres lunaires | al-Qadr (97) | « La bonne parole est une aumône » (n° 26, al-Bukhari et Muslim) |
+| ال : les lettres solaires | Ayat al-Kursi (2:255) | « Laisser ce qui ne te concerne pas » (n° 12, at-Tirmidhi, hasan) |
+| Je lis al-Ikhlas seul | | |
+| Je lis la Fatiha seul | | |
+
+Plus 4 pauses-jeux et le défi. Les hadiths sont écrits en arabe, avec la voix arabe et la voix française séparées (comme à la veillée) : ils servent aussi à lire.
+
+## Niveau 7 · Je comprends (environ 26 étapes)
+
+| Arabe (7 leçons + 5 ★) | Coran (5) | Sunna (5) |
+| --- | --- | --- |
+| Les mots de la Fatiha, un par un | al-'Alaq (96:1-5) : « Lis ! » | « La religion, c'est le bon conseil » (n° 7, Muslim) |
+| Les mots qui reviennent le plus dans le Coran | al-A'la (87) | « Allah aide celui qui aide son frère » (n° 36, Muslim) |
+| Ce que je dis dans la prière | al-Layl (92) | « Allah aime le travail bien fait en toute chose » (n° 17, Muslim) |
+| أَنَا، أَنْتَ، هُوَ : moi, toi, lui | al-Balad (90) | « Faites ce que vous pouvez » (n° 9, al-Bukhari et Muslim) |
+| Ma maison, ma famille en arabe | « Seigneur, augmente ma science » (20:114) | « Chaque Subhan Allah est une aumône » (n° 25, Muslim) |
+| Compter de 1 à 10 | | |
+| هٰذَا، هٰذِهِ : ma première phrase | | |
+
+Plus 4 pauses-jeux et le défi.
+
+## Ce qui reste à vérifier
+
+- **Comité :** le choix des sourates et des hadiths (texte exact, numéro, jugement) ; aucun ne doit faire peur. Les hadiths n° 13, 16 et 2 sont déjà sur le chemin : ils ne reviennent pas.
+- **Sources :** chaque mot du Coran cité (sourate:verset).
+- **Pédagogue :** l'ordre des niveaux 6 et 7 et la longueur des ateliers.
+
+## Comment on construit
+
+1. Les ateliers, la révision lettre par lettre et les voix arabes provisoires ; le chemin des niveaux 1 à 5 réordonné.
+2. Les 2 nouvelles leçons des niveaux 4 et 5.
+3. Le niveau 6, série par série (5 étapes à la fois, avec tous les agents), puis le niveau 7.
