@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show Clipboard, ClipboardData;
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../app_state.dart';
 import '../models/curriculum.dart';
@@ -7,6 +9,7 @@ import '../models/lesson.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
 import '../models/revision.dart';
+import '../models/sauvegarde.dart';
 import '../models/screen_time.dart';
 import '../models/universes.dart';
 import '../theme.dart';
@@ -15,6 +18,7 @@ import '../widgets/common.dart';
 
 part 'parents/cartes.dart';
 part 'parents/progression.dart';
+part 'parents/sauvegarde.dart';
 
 /// Espace parents (derrière la porte parentale) : un onglet par enfant.
 /// Missions à valider, feu vert des niveaux, progression, gestion du profil.
@@ -226,6 +230,9 @@ class _ParentsScreenState extends State<ParentsScreen> {
                     ),
                   ),
                 ],
+                // La sauvegarde concerne tout l'appareil (tous les enfants).
+                const SizedBox(height: 12),
+                _SauvegardeCard(border: _border),
               ],
             );
           },

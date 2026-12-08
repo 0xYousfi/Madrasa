@@ -195,3 +195,14 @@ Décidé avec le porteur du projet : une **bulle**, pas une étape de plus sur l
 - **Le contrôle :** après **3 nouvelles leçons sans révision**, la leçon suivante attend une séance (la bulle devient « Pour continuer ton chemin »). Une séance débloque, même avec des erreurs. Jamais bloqués : les jeux, la veillée, la bibliothèque, une leçon déjà faite. Un enfant qui avait déjà avancé n'est pas bloqué d'un coup : ses leçons comptent comme connues.
 - **Espace parents :** « Révisions cette semaine : N ».
 - Code : `lib/models/revision.dart`, `lib/screens/revision_screen.dart` ; tests : `test/revision_test.dart`.
+
+## La sauvegarde (8 décembre 2026)
+
+Décidé avec le porteur du projet : **une sauvegarde par code, sans serveur ni compte**, pour commencer.
+
+- **Où :** espace parents, carte « Sauvegarde » (en bas, car elle concerne tous les enfants de l'appareil).
+- **Créer :** « Créer un code de sauvegarde » copie un texte (il commence par `EXPLO1:`) que le parent garde où il veut : ses notes, un e-mail à lui-même. Il contient tout ce que l'appli retient : profils, code parent, progression, missions, révisions, veillée, jeux, temps d'écran.
+- **Restaurer :** « Restaurer », coller le code, confirmer : tout ce qui est sur l'appareil est remplacé, et l'appli repart de « Qui joue ? ».
+- **Rappel doux :** la carte dit quand le dernier code a été créé, en orange s'il n'y en a pas, ou s'il a plus de 30 jours.
+- **Plus tard :** un compte parent en ligne (synchronisation entre appareils) demandera un serveur et une déclaration CNIL.
+- Code : `lib/models/sauvegarde.dart`, `lib/screens/parents/sauvegarde.dart` ; tests : `test/sauvegarde_test.dart`.
