@@ -146,7 +146,8 @@ class TresorsStore extends ChangeNotifier {
         );
       });
 
-  String? _memoire;
+  /// Sans stockage (tests) : la mémoire de chaque profil.
+  final Map<String, String> _memoire = {};
   final List<String> _aAnnoncer = [];
 
   static String _jour(DateTime d) => d.toIso8601String().substring(0, 10);
@@ -154,7 +155,7 @@ class TresorsStore extends ChangeNotifier {
   String get _cle => ProgressStore.keyFor(progressStore.profileId, ProgressStore.tresorsBase);
 
   Map<String, dynamic> get _etat {
-    final raw = progressStore.prefs?.getString(_cle) ?? _memoire;
+    final raw = progressStore.prefs?.getString(_cle) ?? _memoire[_cle];
     if (raw == null) return {};
     try {
       return jsonDecode(raw) as Map<String, dynamic>;
@@ -164,8 +165,9 @@ class TresorsStore extends ChangeNotifier {
   }
 
   void _enregistrer(Map<String, dynamic> e, {bool prevenir = true}) {
-    _memoire = jsonEncode(e);
-    progressStore.prefs?.setString(_cle, _memoire!);
+    final texte = jsonEncode(e);
+    _memoire[_cle] = texte;
+    progressStore.prefs?.setString(_cle, texte);
     if (prevenir) notifyListeners();
   }
 
@@ -325,7 +327,6 @@ class TresorsStore extends ChangeNotifier {
   /// Change de profil : on oublie ce qui restait à annoncer.
   void changerDeProfil() {
     _aAnnoncer.clear();
-    _memoire = null;
   }
 }
 
