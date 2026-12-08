@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-08",
  "schema": 1,
- "taille_totale": 33887187,
+ "taille_totale": 38075467,
  "fichiers": [
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -4375,6 +4375,11 @@
    "empreinte": "90ce0aadcbb889f6"
   },
   {
+   "chemin": "assets/audio/soir/papi-abou-bakr.mp3",
+   "taille": 579126,
+   "empreinte": "f78bcd59d99936e3"
+  },
+  {
    "chemin": "assets/audio/soir/papi-adam.mp3",
    "taille": 732099,
    "empreinte": "ec148542ee5a53da"
@@ -4415,9 +4420,19 @@
    "empreinte": "b257062124d84524"
   },
   {
+   "chemin": "assets/audio/soir/papi-huppe.mp3",
+   "taille": 735443,
+   "empreinte": "ffd00a2793e1c55a"
+  },
+  {
    "chemin": "assets/audio/soir/papi-ibrahim.mp3",
    "taille": 732517,
    "empreinte": "f662c4a25c065eb7"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-issa-oiseaux.mp3",
+   "taille": 484667,
+   "empreinte": "00b648775ecce8c5"
   },
   {
    "chemin": "assets/audio/soir/papi-kaaba.mp3",
@@ -4455,6 +4470,16 @@
    "empreinte": "eeb43565ec97891a"
   },
   {
+   "chemin": "assets/audio/soir/papi-portes.mp3",
+   "taille": 532941,
+   "empreinte": "4b5896904a98883e"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-souraqa.mp3",
+   "taille": 675466,
+   "empreinte": "5f14dcca8ef2627b"
+  },
+  {
    "chemin": "assets/audio/soir/papi-taif.mp3",
    "taille": 742966,
    "empreinte": "9065cb55dc1dab8a"
@@ -4463,6 +4488,16 @@
    "chemin": "assets/audio/soir/papi-termites.mp3",
    "taille": 768253,
    "empreinte": "912ff6ff8ff94778"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-tronc.mp3",
+   "taille": 571394,
+   "empreinte": "2b6edf2f64ca0223"
+  },
+  {
+   "chemin": "assets/audio/soir/papi-younous-peuple.mp3",
+   "taille": 596471,
+   "empreinte": "0f8f49b2b79f84a5"
   },
   {
    "chemin": "assets/audio/soir/papi-youssouf-pardon.mp3",
@@ -4491,13 +4526,13 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3861,
-   "empreinte": "690c8b64c983c210"
+   "taille": 3940,
+   "empreinte": "ec9b17e31bed2d5e"
   },
   {
    "chemin": "assets/histoires_soir.json",
-   "taille": 51800,
-   "empreinte": "085a69a12980fd23"
+   "taille": 64493,
+   "empreinte": "9dbca8aa5f54c5f9"
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",

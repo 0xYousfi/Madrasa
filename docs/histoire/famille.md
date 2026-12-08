@@ -37,7 +37,7 @@ Les mots « Maman », « Papa », « Papi » et « Mamie » sont fixes : une seu
 | 2 · La pousse | Tu aides à la maison, tu apprends les ablutions avec Papa, la vérité avec Maman. | Nouh, Ibrahim, l'orphelin, le berger, al-Amin |
 | 3 · Le jeune arbre | On te fait confiance : un secret, l'appel à la prière, être juste entre amis. | La Kaaba, Youssouf, Khadija, la Pierre noire, Hira |
 | 4 · L'arbre en fleurs | Tu apprends la patience et le pardon : le Ramadan en famille, la colère, les moqueries. | Youssouf pardonne, Ayyoub, Moussa, Taïf |
-| 5 · L'arbre qui donne des fruits | Tu fais grandir le bien : les voisins, les animaux, l'aide aux pauvres avec Mamie. | Souleymane, Younous, Issa, la Hijra, le grand pardon |
+| 5 · L'arbre qui donne des fruits | Tu fais grandir le bien : les voisins, les animaux, l'aide aux pauvres avec Mamie. | La huppe de Souleymane, Younous, les oiseaux d'Issa, Souraqa, le tronc de Médine, les portes de La Mecque, Abou Bakr |
 
 ## Ce qui change pour chaque agent
 

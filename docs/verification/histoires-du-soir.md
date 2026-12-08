@@ -71,3 +71,19 @@
 | Les raisins de 'Addas (`taif`) | Ibn Hicham et le Nectar cacheté (le jardin de 'Utba et Shayba, 'Addas, Ninive, « mon frère Younous ») | La conversion de 'Addas (rapportée de façons différentes) | Passage exact d'Ibn Hicham |
 
 **Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-youssouf-pardon papi-ayyoub papi-moussa papi-bilal papi-termites papi-taif`.
+
+## Papi raconte : les épisodes du niveau 5 (8 décembre 2026)
+
+*Agent Sources. Même méthode : première et dernière phrase de cadre, le reste en fond sourcé.*
+
+| Histoire (épisode) | Fond sourcé | Retiré ou adouci | Point pour le comité |
+| --- | --- | --- | --- |
+| La huppe et la reine de Saba (`souleymane`) | 27:20-44 (les oiseaux passés en revue, la nouvelle de Saba, le culte du soleil, la lettre « au nom d'Allah… », la reine qui se soumet à Allah) | La menace contre la huppe (v. 21) ; les cadeaux ; le trône apporté ; le palais de verre | Rien de nouveau |
+| La courge et les cent mille (`younous`) | 37:139-148 (la terre nue, l'arbre de *yaqtin*, cent mille ou plus qui croient) ; 10:98 ; 21:87-88 | Le châtiment écarté (10:98) n'est pas raconté | « Courge » pour *yaqtin* (as-Sa'di) |
+| Les oiseaux d'argile (`issa`) | 3:49-51 (l'oiseau d'argile, l'aveugle et le lépreux, « par la permission d'Allah », « adorez-Le ») ; 5:110 | La résurrection des morts ; « le lépreux » devient « des malades » | Rien de nouveau |
+| Le cheval de Souraqa (`hijra`) | **Bukhari 3615** (Souraqa, « ne sois pas triste, Allah est avec nous », le cheval qui s'enfonce, la promesse tenue) ; **Bukhari 3906** (la récompense de Qouraych) ; 9:40 — vérifiés sur sunnah.com | « Invoqua contre lui » devient « invoqua Allah » | Rien de nouveau |
+| Le tronc qui pleurait (`medine`) | **Bukhari 3584** (la chaire proposée par les Ansar, le tronc qui pleure comme un enfant, l'étreinte, « le rappel qu'il entendait ») ; **Bukhari 3583** — vérifiés sur sunnah.com | « Une femme ou un homme des Ansar » : la femme seulement | Rien de nouveau |
+| Ferme ta porte, tu es à l'abri (`grand-pardon`) | **Muslim 1780** (« qui ferme sa porte est en sécurité », vérifié par recherche) ; **Abu Dawud 3021** (Abou Soufyane musulman, la même annonce) | Les combats du même hadith | Le jugement d'Abu Dawud 3021 (hasan selon al-Albani, relevé par recherche) |
+| Qui a fait le bien aujourd'hui ? (`compagnons`) | **Muslim 1028** (les quatre bonnes actions d'Abou Bakr en un jour, vérifié par recherche) | — | Rien de nouveau |
+
+**Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-huppe papi-younous-peuple papi-issa-oiseaux papi-souraqa papi-tronc papi-portes papi-abou-bakr`.

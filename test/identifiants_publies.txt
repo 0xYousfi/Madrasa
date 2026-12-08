@@ -182,3 +182,10 @@ lecon:coran-luqman
 lecon:sira-quatre-compagnons
 lecon:arabe-premieres-phrases
 lecon:creation-ciel-etoiles
+histoire:papi-huppe
+histoire:papi-younous-peuple
+histoire:papi-issa-oiseaux
+histoire:papi-souraqa
+histoire:papi-tronc
+histoire:papi-portes
+histoire:papi-abou-bakr
