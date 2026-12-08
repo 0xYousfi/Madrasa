@@ -145,6 +145,13 @@ class _EpisodeRow extends StatelessWidget {
               ],
             ),
           ),
+          // L'histoire de Papi de cet épisode, débloquée avec sa leçon.
+          if (lived && episode.storyId != null)
+            IconButton(
+              tooltip: 'Papi raconte',
+              onPressed: () => Navigator.of(context).pushNamed('/papi', arguments: episode.storyId),
+              icon: const Icon(Icons.auto_stories_rounded, size: 22, color: AppColors.sunInk),
+            ),
           if (lived && episode.lessonId != null)
             const Icon(Icons.replay_rounded, size: 20, color: AppColors.green),
         ],

@@ -6,6 +6,7 @@ import 'screens/add_profile_screen.dart';
 import 'screens/bedtime_screen.dart';
 import 'screens/home_screen.dart';
 import 'screens/lesson_screen.dart';
+import 'screens/papi_screen.dart';
 import 'screens/parents_screen.dart';
 import 'screens/challenge_screen.dart';
 import 'screens/games/catch_game_screen.dart';
@@ -70,6 +71,7 @@ class ExplorateursApp extends StatelessWidget {
             ),
         '/bibliotheque': (_) => const LibraryScreen(),
         '/frise': (_) => const FriseScreen(),
+        '/papi': (_) => const PapiScreen(),
         '/defi': (context) => ChallengeScreen(
               levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
             ),

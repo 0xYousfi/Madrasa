@@ -52,6 +52,8 @@ class LibraryScreen extends StatelessWidget {
                     const _GamesCard(),
                     const SizedBox(height: 12),
                     const _FriseCard(),
+                    const SizedBox(height: 12),
+                    const _PapiCard(),
                     const SizedBox(height: 16),
                     Text('Mes univers', style: titleStyle(20)),
                     const SizedBox(height: 4),
@@ -102,6 +104,45 @@ class _FriseCard extends StatelessWidget {
               ),
             ),
             const Icon(Icons.chevron_right_rounded, color: AppColors.teal, size: 32),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// L'entrée des histoires de Papi déjà débloquées, à réécouter.
+class _PapiCard extends StatelessWidget {
+  const _PapiCard();
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      borderRadius: BorderRadius.circular(20),
+      onTap: () => Navigator.of(context).pushNamed('/papi'),
+      child: SoftCard(
+        color: AppColors.sunBg,
+        borderColor: AppColors.sunLine,
+        child: Row(
+          children: [
+            Container(
+              width: 60,
+              height: 60,
+              decoration: const BoxDecoration(color: Color(0xFF2C3A66), shape: BoxShape.circle),
+              child: const Icon(Icons.auto_stories_rounded, color: Color(0xFFF4E3A1), size: 30),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text('Les histoires de Papi', style: titleStyle(19)),
+                  Text('Réécoute celles que ton chemin a débloquées.',
+                      style: bodyStyle(13, weight: FontWeight.w600, color: AppColors.muted)),
+                ],
+              ),
+            ),
+            const Icon(Icons.chevron_right_rounded, color: AppColors.sunInk, size: 32),
           ],
         ),
       ),
