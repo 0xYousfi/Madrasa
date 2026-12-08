@@ -1,0 +1,236 @@
+{
+  "video": "sira-quatre-compagnons",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "À l'école, chacun présente son meilleur ami. Et le Prophète ﷺ, qui étaient ses amis ?",
+      "dit": [
+        [
+          "fr",
+          "À l'école, chacun présente son meilleur ami. Et le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", qui étaient ses amis ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ avait des compagnons très proches.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "avait des compagnons très proches."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Abou Bakr était son ami fidèle, depuis le début.",
+      "dit": [
+        [
+          "enreg",
+          "abu_bakr",
+          "Abou Bakr"
+        ],
+        [
+          "fr",
+          "était son ami fidèle, depuis le début."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Prophète ﷺ a dit : c'est mon frère et mon compagnon.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit : c'est mon frère et mon compagnon."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "'Umar était fort et juste.",
+      "dit": [
+        [
+          "enreg",
+          "umar",
+          "Omar"
+        ],
+        [
+          "fr",
+          "était fort et juste."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le Prophète ﷺ l'a vu en rêve boire du lait : c'était le savoir.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "l'a vu en rêve boire du lait : c'était le savoir."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "'Uthman était très pudique et très généreux.",
+      "dit": [
+        [
+          "enreg",
+          "uthman",
+          "Osmane"
+        ],
+        [
+          "fr",
+          "était très pudique et très généreux."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Prophète ﷺ a dit que même les anges étaient pudiques devant lui.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que même les anges étaient pudiques devant lui."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "'Ali était le cousin du Prophète ﷺ.",
+      "dit": [
+        [
+          "enreg",
+          "ali",
+          "Ali"
+        ],
+        [
+          "fr",
+          "était le cousin du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Le Prophète ﷺ a dit de lui : il aime Allah et Son messager.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit de lui : il aime"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "et Son messager."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Et ils l'aiment.",
+      "dit": "Et ils l'aiment."
+    },
+    {
+      "id": "12",
+      "ecrit": "J'aime les compagnons, et je prends exemple sur eux.",
+      "dit": "J'aime les compagnons, et je prends exemple sur eux."
+    },
+    {
+      "id": "13",
+      "ecrit": "Que représentait le lait dans le rêve du Prophète ﷺ sur 'Umar ?",
+      "dit": [
+        [
+          "fr",
+          "Que représentait le lait dans le rêve du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "sur"
+        ],
+        [
+          "enreg",
+          "umar",
+          "Omar"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}
