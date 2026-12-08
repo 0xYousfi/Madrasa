@@ -15,9 +15,12 @@
 | --- | --- | --- | --- |
 | 1 | 6 (3 paires) | Formes et couleurs très différentes | 6 essais au plus |
 | 2 | 8 (4 paires) | | 8 essais au plus |
-| 3 | 12 (6 paires) | | 12 essais au plus |
-| 4 | 16 (8 paires) | | 16 essais au plus |
-| 5 | 16 (8 paires) | Des formes pareilles de couleurs proches : il faut bien regarder | 18 essais au plus |
+| 3 | 12 (6 paires) | | 11 essais au plus |
+| 4 | 16 (8 paires) | | 15 essais au plus |
+| 5 | 16 (8 paires) | Des formes pareilles de couleurs proches : il faut bien regarder | 16 essais au plus |
+| 6 | 20 (10 paires) | | 19 essais au plus |
+| 7 | 20 (10 paires) | Couleurs proches | 20 essais au plus |
+| 8 | 24 (12 paires) | Couleurs proches | 24 essais au plus |
 
 Un essai = deux cartes retournées. La règle : au plus deux essais par paire en moyenne (un peu plus au niveau 5).
 

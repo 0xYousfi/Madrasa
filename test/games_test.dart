@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -5,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'package:explorateurs/models/game_stats.dart';
+import 'package:explorateurs/models/journey.dart';
 import 'package:explorateurs/models/profiles.dart';
 import 'package:explorateurs/models/progress.dart';
 import 'package:explorateurs/screens/games/catch_game_screen.dart';
@@ -79,6 +81,52 @@ void main() {
       expect(prefs.getKeys().any((k) => k.contains('jeux')), isTrue);
       ProgressStore.deleteProfileData(prefs, 'enfant1');
       expect(prefs.getKeys().any((k) => k.contains('jeux')), isFalse);
+    });
+  });
+
+  group('la difficulté par étape du chemin', () {
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      await progressStore.load(profileId: 'enfant3');
+    });
+
+    test('chaque pause-jeu a un niveau qui monte le long du chemin', () async {
+      final levels = await parsePath(File('assets/path.json').readAsStringSync());
+      var previous = 0;
+      var count = 0;
+      for (final l in levels) {
+        for (final s in l.steps) {
+          if (!s.isPause) continue;
+          final n = GameStats.pauseLevels[s.pause];
+          expect(n, isNotNull, reason: 'niveau manquant pour la pause ${s.pause}');
+          expect(n! >= previous, isTrue, reason: 'la pause ${s.pause} est plus facile que la précédente');
+          expect(n <= 8, isTrue);
+          previous = n;
+          count++;
+        }
+      }
+      expect(count, greaterThan(10));
+      expect(previous, greaterThanOrEqualTo(7));
+    });
+
+    test('une pause-jeu se joue à son niveau, un cran plus doux après 2 échecs', () {
+      GameStats.pauseLevels['essai-1'] = 6;
+      expect(gameStats.levelFor('paires', 'essai-1'), 6);
+      gameStats.recordGame('paires', level: 6, ok: false, score: 30, lowerIsBetter: true, pause: 'essai-1');
+      expect(gameStats.levelFor('paires', 'essai-1'), 6);
+      gameStats.recordGame('paires', level: 6, ok: false, score: 30, lowerIsBetter: true, pause: 'essai-1');
+      expect(gameStats.levelFor('paires', 'essai-1'), 5);
+      final r = gameStats.recordGame('paires', level: 5, ok: true, score: 14, lowerIsBetter: true, pause: 'essai-1');
+      expect(r.change, 0);
+      expect(gameStats.levelFor('paires', 'essai-1'), 6);
+      // Gagner sur le chemin relève le niveau de la salle de jeux.
+      expect(gameStats.levelOf('paires') >= 5, isTrue);
+    });
+
+    test('les quatre jeux du chemin ont 8 niveaux', () {
+      for (final g in ['paires', 'dattes', 'cubes', 'labyrinthe']) {
+        expect(GameStats.maxOf(g), 8, reason: g);
+      }
     });
   });
 
@@ -284,15 +332,18 @@ void main() {
       await progressStore.load(profileId: 'enfant3');
     });
 
-    test('un palier toutes les 8 leçons', () {
-      expect(GameStats.pathFloor(<String>{}, 5), 1);
-      expect(GameStats.pathFloor({for (var i = 0; i < 8; i++) 'lecon$i'}, 5), 2);
-      expect(GameStats.pathFloor({for (var i = 0; i < 8; i++) 'lecon$i', 'pause:a', 'defi:b'}, 5), 2);
-      expect(GameStats.pathFloor({for (var i = 0; i < 40; i++) 'lecon$i'}, 5), 5);
+    test('un palier toutes les 16 leçons, et au moins le niveau de la plus haute pause jouée', () {
+      GameStats.pauseLevels['haut-1'] = 6;
+      expect(GameStats.pathFloor(<String>{}, 8), 1);
+      expect(GameStats.pathFloor({for (var i = 0; i < 16; i++) 'lecon$i'}, 8), 2);
+      expect(GameStats.pathFloor({for (var i = 0; i < 16; i++) 'lecon$i', 'pause:a', 'defi:b'}, 8), 2);
+      expect(GameStats.pathFloor({'lecon1', 'pause:haut-1'}, 8), 6);
+      expect(GameStats.pathFloor({'pause:haut-1'}, 5), 5);
+      expect(GameStats.pathFloor({for (var i = 0; i < 200; i++) 'lecon$i'}, 8), 8);
     });
 
-    test('après 16 leçons, un jeu commence au moins au niveau 3, puis peut redescendre', () {
-      for (var i = 0; i < 16; i++) {
+    test('après 32 leçons, un jeu commence au moins au niveau 3, puis peut redescendre', () {
+      for (var i = 0; i < 32; i++) {
         progressStore.markDone('lecon$i');
       }
       expect(gameStats.levelOf('cubes'), 3);

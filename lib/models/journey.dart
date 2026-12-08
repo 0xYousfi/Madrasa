@@ -1,8 +1,8 @@
 import 'dart:convert';
 import 'dart:math';
 
-
 import 'curriculum.dart';
+import 'game_stats.dart';
 import 'progress.dart';
 import '../content/contenu.dart';
 
@@ -192,6 +192,14 @@ List<T> pickForChallenge<T>(
 
 Future<List<Level>> parsePath(String json) async {
   final raw = jsonDecode(json) as Map<String, dynamic>;
+  for (final l in raw['levels'] as List) {
+    for (final s in (l as Map<String, dynamic>)['steps'] as List) {
+      final step = s as Map<String, dynamic>;
+      if (step['pause'] is String && step['niveau'] is int) {
+        GameStats.pauseLevels[step['pause'] as String] = step['niveau'] as int;
+      }
+    }
+  }
   return (raw['levels'] as List).map((l) => Level.fromJson(l as Map<String, dynamic>)).toList();
 }
 

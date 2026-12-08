@@ -28,6 +28,9 @@ const _levels = <int, ({double fall, double stones, bool twin, bool brown})>{
   3: (fall: 2.8, stones: 0.3, twin: true, brown: false),
   4: (fall: 2.4, stones: 0.4, twin: true, brown: true),
   5: (fall: 2.0, stones: 0.4, twin: true, brown: true),
+  6: (fall: 1.8, stones: 0.45, twin: true, brown: true),
+  7: (fall: 1.6, stones: 0.5, twin: true, brown: true),
+  8: (fall: 1.45, stones: 0.5, twin: true, brown: true),
 };
 
 const _count = 16;
@@ -75,20 +78,20 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
   GameInfo get info => games.firstWhere((g) => g.id == _id);
   ({double fall, double stones, bool twin, bool brown}) get _cfg => _levels[_level]!;
 
-  @override
-  void initState() {
-    super.initState();
-    _level = gameStats.levelOf(_id);
-  }
-
   /// Pause-jeu du chemin qui a ouvert ce jeu (null : depuis la salle de jeux).
   String? _pause;
+
+  bool _ready = false;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (_ready) return;
+    _ready = true;
+    // La pause-jeu du chemin fixe le niveau : on prépare la partie une fois qu'on la connaît.
     final arg = ModalRoute.of(context)?.settings.arguments;
     if (arg is String) _pause = arg;
+    _level = gameStats.levelFor(_id, _pause);
   }
 
   @override
@@ -105,7 +108,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
   int get _left => _items.where((i) => i.fate == _Fate.falling).length;
 
   void _start() {
-    _level = gameStats.levelOf(_id);
+    _level = gameStats.levelFor(_id, _pause);
     final cfg = _cfg;
     final rnd = math.Random();
     final stones = (_count * cfg.stones).round();
@@ -178,7 +181,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
     _ok = _caught >= _goal && _stonesHit <= _stonesAllowed;
     // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
     if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
-    final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _caught, maxLevel: 5);
+    final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _caught, pause: _pause);
     setState(() {
       _playing = false;
       _result = r;

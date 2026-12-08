@@ -49,3 +49,19 @@
 
 - Adele Diamond, « Executive Functions », *Annual Review of Psychology*, 64, 2013.
 - Adele Diamond et Kathleen Lee, « Interventions shown to aid executive function development in children 4 to 12 years old », *Science*, 333, 2011.
+
+## La difficulté par étape (décidé le 8 décembre 2026)
+
+Avant, une pause-jeu se jouait au niveau adaptatif de l'enfant : elle restait souvent au même niveau d'un bout à l'autre du chemin. Maintenant, **chaque pause-jeu a son niveau** (champ `niveau` dans `assets/path.json`), et ce niveau monte le long du chemin. Les quatre jeux du chemin (paires, dattes, tour de cubes, labyrinthe) ont désormais **8 niveaux** ; le cube des formes en garde 5.
+
+| Chapitre | Pauses-jeux et niveau |
+| --- | --- |
+| La graine | 1, 1, 2, 2 |
+| La pousse | 2, 3, 3 |
+| Le jeune arbre | 3, 4, 4 |
+| L'arbre en fleurs | 4, 5, 5, 6 |
+| L'arbre à fruits | 6, 7, 7, 8 |
+
+- **Sur le chemin**, la partie se joue au niveau de la pause. Après 2 échecs de suite à la même pause, elle passe un cran plus douce ; une victoire la remet à son niveau. La pause compte comme faite même ratée (l'étoile demande la victoire).
+- **Dans la salle de jeux**, le niveau reste adaptatif (3 victoires de suite → au-dessus ; 2 échecs → en dessous). Il commence au moins au niveau de la plus haute pause déjà jouée sur le chemin, et une victoire sur le chemin le relève.
+- Un test vérifie que chaque pause a un niveau, et que ce niveau ne baisse jamais le long du chemin.

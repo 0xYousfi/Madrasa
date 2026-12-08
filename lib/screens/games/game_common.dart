@@ -202,9 +202,13 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
   }
 
   String? get _levelLine {
+    // Sur le chemin, chaque pause-jeu a son niveau : la suivante sera un peu plus difficile.
+    if (widget.fromPath) {
+      return widget.ok ? null : 'Pas grave : chaque partie t\'entraîne. Rejoue, tu vas y arriver !';
+    }
     if (widget.change > 0) return 'Tu passes au niveau ${widget.level + 1} !';
     if (widget.change < 0) return 'On revient au niveau ${widget.level - 1}, plus doux, pour t\'entraîner.';
-    if (widget.ok && widget.level < 5) {
+    if (widget.ok && widget.level < GameStats.maxOf(widget.game)) {
       final left = 3 - gameStats.streakOf(widget.game);
       return 'Encore $left victoire${left > 1 ? 's' : ''} de suite pour passer au niveau ${widget.level + 1}.';
     }

@@ -20,6 +20,9 @@
 | 3 | 5 × 5 | 3 ou 4 | 7 |
 | 4 | 6 × 6 | 4 ou 5 | 10 |
 | 5 | 7 × 7 | 5 à 7 | 14 |
+| 6 | 7 × 7 | 6 à 8 | 16 |
+| 7 | 8 × 8 | 7 à 9 | 20 |
+| 8 | 8 × 8 | 8 à 11 | 22 |
 
 Chaque plateau est tiré au hasard, puis vérifié par l'appli : il a toujours une solution, de la bonne longueur.
 

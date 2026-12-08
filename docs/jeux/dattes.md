@@ -18,6 +18,9 @@
 | 3 | 2,8 | 3 sur 10 | Parfois deux objets à la fois |
 | 4 | 2,4 | 4 sur 10 | Cailloux bruns, presque de la couleur des dattes |
 | 5 | 2,0 | 4 sur 10 | Cailloux bruns, deux objets à la fois |
+| 6 | 1,8 | 4 à 5 sur 10 | Plus rapide |
+| 7 | 1,6 | 5 sur 10 | Plus rapide |
+| 8 | 1,45 | 5 sur 10 | Le plus rapide |
 
 **Partie réussie si** l'enfant attrape au moins 8 dattes sur 10 **et** touche 2 cailloux au plus. La justesse compte, pas la vitesse.
 

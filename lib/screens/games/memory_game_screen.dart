@@ -21,9 +21,12 @@ class MemoryGameScreen extends StatefulWidget {
 const _levels = <int, ({int pairs, int cols, int maxTries, bool close})>{
   1: (pairs: 3, cols: 3, maxTries: 6, close: false),
   2: (pairs: 4, cols: 4, maxTries: 8, close: false),
-  3: (pairs: 6, cols: 4, maxTries: 12, close: false),
-  4: (pairs: 8, cols: 4, maxTries: 16, close: false),
-  5: (pairs: 8, cols: 4, maxTries: 18, close: true),
+  3: (pairs: 6, cols: 4, maxTries: 11, close: false),
+  4: (pairs: 8, cols: 4, maxTries: 15, close: false),
+  5: (pairs: 8, cols: 4, maxTries: 16, close: true),
+  6: (pairs: 10, cols: 4, maxTries: 19, close: false),
+  7: (pairs: 10, cols: 4, maxTries: 20, close: true),
+  8: (pairs: 12, cols: 4, maxTries: 24, close: true),
 };
 
 const _colors = [
@@ -31,7 +34,7 @@ const _colors = [
   Color(0xFF8E6CC9), Color(0xFF0F6B63), Color(0xFFC0504D), Color(0xFF5B8DB8),
 ];
 
-/// Couleurs proches (niveau 5) : il faut bien regarder.
+/// Couleurs proches (niveaux 5, 7 et 8) : il faut bien regarder.
 const _closeColors = [Color(0xFF3FA36B), Color(0xFF2E8B57), Color(0xFF4C7BD0), Color(0xFF3A66B8)];
 
 class _Card {
@@ -57,20 +60,20 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
 
   GameInfo get info => games.firstWhere((g) => g.id == _info);
 
-  @override
-  void initState() {
-    super.initState();
-    _deal();
-  }
-
   /// Pause-jeu du chemin qui a ouvert ce jeu (null : depuis la salle de jeux).
   String? _pause;
+
+  bool _ready = false;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (_ready) return;
+    _ready = true;
+    // La pause-jeu du chemin fixe le niveau : on prépare la partie une fois qu'on la connaît.
     final arg = ModalRoute.of(context)?.settings.arguments;
     if (arg is String) _pause = arg;
+    _deal();
   }
 
   @override
@@ -83,7 +86,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
 
   /// Une nouvelle partie, au niveau actuel de l'enfant.
   void _deal() {
-    _level = gameStats.levelOf(_info);
+    _level = gameStats.levelFor(_info, _pause);
     final cfg = _levels[_level]!;
     final rnd = math.Random();
     final pairs = <_Card>[];
@@ -141,7 +144,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
     _ok = _tries <= cfg.maxTries;
     // Une pause-jeu compte comme une étape faite dès que la partie est jouée, réussie ou non.
     if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
-    final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, maxLevel: 5);
+    final r = gameStats.recordGame(_info, level: _level, ok: _ok, score: _tries, lowerIsBetter: true, pause: _pause);
     Future.delayed(const Duration(milliseconds: 700), () {
       if (mounted) setState(() => _result = r);
     });

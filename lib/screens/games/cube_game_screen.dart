@@ -100,20 +100,20 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
   GameInfo get info => games.firstWhere((g) => g.id == _id);
   ({int turns, bool hidden, bool tour, bool letters, int choices}) get _cfg => _levels[_level]!;
 
-  @override
-  void initState() {
-    super.initState();
-    _level = gameStats.levelOf(_id);
-    _round = 0;
-    _good = 0;
-    _newRound();
-  }
+  bool _ready = false;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (_ready) return;
+    _ready = true;
+    // La pause-jeu du chemin fixe le niveau : on prépare la partie une fois qu'on la connaît.
     final arg = ModalRoute.of(context)?.settings.arguments;
     if (arg is String) _pause = arg;
+    _level = gameStats.levelFor(_id, _pause);
+    _round = 0;
+    _good = 0;
+    _newRound();
   }
 
   @override
@@ -196,7 +196,7 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
     if (_round + 1 >= _rounds) {
       _ok = _good >= 4;
       if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
-      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
+      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, pause: _pause);
       setState(() => _result = r);
       return;
     }
@@ -208,7 +208,7 @@ class _CubeGameScreenState extends State<CubeGameScreen> with SingleTickerProvid
 
   void _replay() {
     setState(() {
-      _level = gameStats.levelOf(_id);
+      _level = gameStats.levelFor(_id, _pause);
       _round = 0;
       _good = 0;
       _result = null;

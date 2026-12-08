@@ -25,6 +25,9 @@ const _levels = <int, ({int min, int max, int w, int d, int h, int choices})>{
   3: (min: 6, max: 8, w: 3, d: 2, h: 2, choices: 3),
   4: (min: 7, max: 10, w: 3, d: 3, h: 3, choices: 4),
   5: (min: 9, max: 13, w: 3, d: 3, h: 3, choices: 4),
+  6: (min: 11, max: 15, w: 3, d: 3, h: 4, choices: 4),
+  7: (min: 13, max: 17, w: 4, d: 3, h: 4, choices: 5),
+  8: (min: 15, max: 20, w: 4, d: 4, h: 4, choices: 5),
 };
 
 const _rounds = 5;
@@ -54,14 +57,19 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
   void initState() {
     super.initState();
     _spin.addListener(() => setState(() => _yaw = _spinFrom + 2 * math.pi * Curves.easeInOut.transform(_spin.value)));
-    _newGame();
   }
+
+  bool _ready = false;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (_ready) return;
+    _ready = true;
+    // La pause-jeu du chemin fixe le niveau : on prépare la partie une fois qu'on la connaît.
     final arg = ModalRoute.of(context)?.settings.arguments;
     if (arg is String) _pause = arg;
+    _newGame();
   }
 
   @override
@@ -71,7 +79,7 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
   }
 
   void _newGame() {
-    _level = gameStats.levelOf(_id);
+    _level = gameStats.levelFor(_id, _pause);
     _round = 0;
     _good = 0;
     _result = null;
@@ -128,7 +136,7 @@ class _TowerGameScreenState extends State<TowerGameScreen> with SingleTickerProv
     if (_round + 1 >= _rounds) {
       _ok = _good >= 4;
       if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
-      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
+      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, pause: _pause);
       setState(() => _result = r);
       return;
     }
@@ -303,7 +311,7 @@ class _TowerPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    final cam = Camera3(center: Offset(size.width / 2, size.height * 0.62), scale: math.min(size.width, size.height) / 6.2);
+    final cam = Camera3(center: Offset(size.width / 2, size.height * 0.62), scale: math.min(size.width, size.height) / (3.2 + math.max(cfg.h, math.max(cfg.w, cfg.d))));
     final off = V3((cfg.w - 1) / 2, 0, (cfg.d - 1) / 2);
     // Le socle.
     final base = [

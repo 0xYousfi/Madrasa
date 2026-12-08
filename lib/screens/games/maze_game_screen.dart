@@ -30,6 +30,9 @@ const _levels = <int, ({int n, int minMoves, int maxMoves, int walls})>{
   3: (n: 5, minMoves: 3, maxMoves: 4, walls: 7),
   4: (n: 6, minMoves: 4, maxMoves: 5, walls: 10),
   5: (n: 7, minMoves: 5, maxMoves: 7, walls: 14),
+  6: (n: 7, minMoves: 6, maxMoves: 8, walls: 16),
+  7: (n: 8, minMoves: 7, maxMoves: 9, walls: 20),
+  8: (n: 8, minMoves: 8, maxMoves: 11, walls: 22),
 };
 
 const _boards = 3;
@@ -132,18 +135,18 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
 
   GameInfo get info => games.firstWhere((g) => g.id == _id);
 
-  @override
-  void initState() {
-    super.initState();
-    _level = gameStats.levelOf(_id);
-    _newBoard();
-  }
+  bool _ready = false;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
+    if (_ready) return;
+    _ready = true;
+    // La pause-jeu du chemin fixe le niveau : on prépare la partie une fois qu'on la connaît.
     final arg = ModalRoute.of(context)?.settings.arguments;
     if (arg is String) _pause = arg;
+    _level = gameStats.levelFor(_id, _pause);
+    _newBoard();
   }
 
   @override
@@ -201,7 +204,7 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
     if (_index + 1 >= _boards) {
       _ok = _good >= 2;
       if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
-      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, maxLevel: 5);
+      final r = gameStats.recordGame(_id, level: _level, ok: _ok, score: _good, pause: _pause);
       setState(() => _result = r);
       return;
     }
@@ -212,7 +215,7 @@ class _MazeGameScreenState extends State<MazeGameScreen> with SingleTickerProvid
   }
 
   void _replay() => setState(() {
-        _level = gameStats.levelOf(_id);
+        _level = gameStats.levelFor(_id, _pause);
         _index = 0;
         _good = 0;
         _result = null;
