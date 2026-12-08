@@ -141,6 +141,34 @@ def main():
             # Une réponse écrite en arabe n'est pas lue : ce serait souffler la lecture.
             a_faire[f"questions/{d['id']}-c{i}"] = (c['text'], dict(arabe=False))
             a_faire[f"questions/{d['id']}-r{i}"] = (c['feedback'], {})
+        # Les questions de révision (« Je me souviens ») : <id>-v<rang>-…
+        for r, rq in enumerate(d.get('revision', []), 1):
+            base = f"questions/{d['id']}-v{r}"
+            if rq['type'] == 'vrai_faux':
+                a_faire[f'{base}-q'] = ('Vrai ou faux ? ' + rq['prompt'], dict(question=True))
+                a_faire[f'{base}-r'] = (rq['feedback'], {})
+            else:
+                a_faire[f'{base}-q'] = (rq['prompt'], dict(question=True))
+                for i, c in enumerate(rq['choices'], 1):
+                    a_faire[f'{base}-c{i}'] = (c['text'], dict(arabe=False))
+                    a_faire[f'{base}-r{i}'] = (c['feedback'], {})
+    # Les voix communes de la révision.
+    a_faire['questions/vrai'] = 'Vrai'
+    a_faire['questions/faux'] = 'Faux'
+    a_faire['questions/ecoute-q'] = 'Écoute bien : de quelle sourate vient ce verset ?'
+    a_faire['questions/ordre-q'] = ("Remets ces moments dans l'ordre : touche d'abord celui qui est arrivé "
+                                    "en premier, puis le suivant.")
+    a_faire['questions/ordre-pas-encore'] = "Pas encore ! Lequel est arrivé avant ?"
+    for f in sorted((ROOT / 'assets' / 'quran').glob('*.json')):
+        if not f.stem.isdigit():
+            continue
+        nom = json.loads(f.read_text(encoding='utf-8'))['name']
+        a_faire[f'questions/sourate-{f.stem}'] = f'Sourate {nom}'
+        a_faire[f'questions/sourate-{f.stem}-c-etait'] = f"C'était la sourate {nom}."
+    frise = json.loads((ROOT / 'assets' / 'frise.json').read_text(encoding='utf-8'))
+    for recit in frise['recits']:
+        for e in recit['episodes']:
+            a_faire[f"questions/frise-{e['id']}"] = e['titre']
     for i, e in enumerate(ENCOURAGEMENTS, 1):
         a_faire[f'questions/bravo-{i}'] = e
     path = json.loads((ROOT / 'assets' / 'path.json').read_text(encoding='utf-8'))
