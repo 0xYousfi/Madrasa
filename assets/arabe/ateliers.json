@@ -465,6 +465,26 @@
     "mot",
     "phrase"
    ]
+  },
+  {
+   "id": "a16-qamar",
+   "titre": "الْقَمَر",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens",
+    "place",
+    "ecrite"
+   ],
+   "ecriture": [
+    "mot:dictee",
+    "mot:dictee"
+   ],
+   "dire": [
+    "mot",
+    "mot"
+   ]
   }
  ]
 }

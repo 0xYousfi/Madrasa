@@ -1,0 +1,19 @@
+{
+ "01": "[[[\"fr\", \"Dans le Coran de Papi, beaucoup de mots commencent par les deux mêmes lettres :\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \",\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \". Que font-elles là ?\"]], []]",
+ "02": "[[[\"fr\", \"Tu connais déjà\"], [\"enreg\", \"qamar\", \"kamar\"], [\"fr\", \", une lune.\"]], []]",
+ "03": "[[[\"fr\", \"Ajoute deux lettres devant :\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \",\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \".\"]], []]",
+ "04": "[[[\"fr\", \"Le mot devient…\"]], []]",
+ "05": "[[[\"fr\", \"Comment le lire, à ton avis ?\"]], []]",
+ "06": "[[[\"fr\", \"Regarde le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \": il porte un\"], [\"enreg\", \"sukun\", \"soukoune\"], [\"fr\", \", comme dans\"], [\"enreg\", \"qul\", \"koul\"], [\"fr\", \".\"]], []]",
+ "07": "[[[\"fr\", \"Alors on l'entend :\"], [\"enreg\", \"al_qamar\", \"al-kamar\"], [\"fr\", \"!\"]], []]",
+ "08": "[[[\"enreg\", \"al\", \"al\"], [\"fr\", \"veut dire le ou la :\"], [\"enreg\", \"al_qamar\", \"al-kamar\"], [\"fr\", \", c'est la lune.\"]], []]",
+ "09": "[[[\"fr\", \"Tu entends\"], [\"enreg\", \"al\", \"al\"], [\"fr\", \"chaque jour dans la Fatiha :\"], [\"enreg\", \"al_hamdu\", \"al-hamdou\"], [\"fr\", \".\"]], []]",
+ "10": "[[[\"fr\", \"Et dans la sourate\"], [\"enreg\", \"al_fil\", \"al-Fil\"], [\"fr\", \":\"], [\"enreg\", \"al_fil\", \"al-fil\"], [\"fr\", \", l'éléphant.\"]], []]",
+ "11": "[[[\"fr\", \"Pour bien lire\"], [\"enreg\", \"al\", \"al\"], [\"fr\", \", regarde toujours la lettre juste après.\"]], []]",
+ "12": "[[[\"fr\", \"Ici, ce sont\"], [\"enreg\", \"lettre_qaf\", \"kaf\"], [\"fr\", \",\"], [\"enreg\", \"lettre_ha\", \"ha\"], [\"fr\", \"et\"], [\"enreg\", \"lettre_fa\", \"fa\"], [\"fr\", \".\"]], []]",
+ "13": "[[[\"fr\", \"Avec elles, on entend bien le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \".\"]], []]",
+ "14": "[[[\"fr\", \"On les appelle les lettres lunaires, comme dans\"], [\"enreg\", \"al_qamar\", \"al-kamar\"], [\"fr\", \".\"]], []]",
+ "15": "[[[\"fr\", \"D'autres lettres font autrement : tu les découvriras bientôt.\"]], []]",
+ "16": "[[[\"fr\", \"J'entends le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \":\"], [\"enreg\", \"al_qamar\", \"al-kamar\"], [\"fr\", \"!\"]], []]",
+ "17": "[[[\"fr\", \"À toi de lire, sans aide : comment se lit ce mot ?\"]], []]"
+}

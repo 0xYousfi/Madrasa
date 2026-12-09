@@ -1,0 +1,134 @@
+{
+  "id": "coran-houd",
+  "video": "coran-houd",
+  "universe": "coran",
+  "order": 28,
+  "age_group": "6-7",
+  "title": "Houd rappelle les cadeaux d'Allah",
+  "value": {
+    "name": "Chukr",
+    "meaning": "se souvenir des cadeaux d'Allah et Le remercier"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, c'est l'Aïd. Tu ouvres tes cadeaux si vite que tu oublies de dire merci.",
+    "illustration": "jardins_sources",
+    "illustration_alt": "Des jardins verts, une source d'eau claire et des troupeaux au loin, sans personne"
+  },
+  "story": "Viens près de moi, dit Papi. Ce soir, je te raconte l'histoire de Houd. Après le peuple de Nouh, Allah a placé sur la terre un autre peuple : les 'Ad. Allah leur avait donné beaucoup de cadeaux. Des troupeaux, des enfants, des jardins et des sources. Ils étaient grands et forts. Mais ils adoraient des idoles, et pas Allah seul, qui leur donnait tout. Alors Allah leur a envoyé Houd, un homme de leur peuple : leur frère. Que va-t-il leur dire ? Houd leur a demandé de se souvenir des bienfaits d'Allah. Il les a appelés à adorer Allah seul, et à Lui demander pardon. Et il ne leur a demandé aucun salaire. Beaucoup ont refusé de l'écouter. Mais certains ont cru avec lui. Allah a sauvé Houd et les croyants, par Sa miséricorde. Une sourate du Coran porte son nom : la sourate Houd. Et toi ? Tes cadeaux aussi viennent d'Allah. **Je me souviens des cadeaux d'Allah : al-hamdou lillah !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-A'raf (7), versets 65 et 69",
+      "note": "Houd, leur frère, envoyé aux 'Ad (7:65) ; « Il vous a fait succéder au peuple de Nouh, vous a accru en taille et en force ; souvenez-vous des bienfaits d'Allah » (7:69). Ne pas dire « le premier prophète après Nouh » (plan niveaux 6-10). « Grands et forts » : as-Sa'di explique « bastatan fil-khalq » par la force et la grandeur des corps (vérifié). Les versets 70-72 (menace et fin du peuple) ne sont pas racontés."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ash-Shou'ara (26), versets 123-135",
+      "note": "Houd, leur frère ; il ne demande aucun salaire (26:127) ; les cadeaux : troupeaux, enfants, jardins et sources (26:132-134). Le verset 135 (la crainte d'un châtiment) n'est pas raconté. « Pas Allah seul, qui leur donnait tout » : 7:70 (ils refusent d'adorer Allah seul) et 26:132-134 (Celui qui vous a pourvus). L'ancienne formule « ils oubliaient » a été retirée (vérifié)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Houd (11), versets 50-58",
+      "note": "Adorer Allah seul (11:50), aucun salaire (11:51), demander pardon (11:52), le refus et les idoles (11:53-54), le salut de Houd et des croyants par la miséricorde d'Allah (11:58). La menace et la fin du peuple ne sont pas racontées. Traduction officielle à choisir par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi Houd parle-t-il des troupeaux, des jardins et des sources ?",
+    "choices": [
+      {
+        "text": "Pour que son peuple se souvienne qu'ils viennent d'Allah",
+        "correct": true,
+        "feedback": "Oui ! Se souvenir d'un cadeau, c'est le premier pas pour dire merci à Allah."
+      },
+      {
+        "text": "Pour qu'on lui en donne une partie",
+        "correct": false,
+        "feedback": "Non : Houd ne demandait aucun salaire. Alors, que voulait-il ?"
+      },
+      {
+        "text": "Pour leur montrer qu'ils étaient plus forts que les autres",
+        "correct": false,
+        "feedback": "Ils étaient forts, c'est vrai ! Mais qui leur avait donné cette force ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Qui Allah a-t-Il sauvé, par Sa miséricorde ?",
+      "choices": [
+        {
+          "text": "Houd et ceux qui croyaient avec lui",
+          "correct": true,
+          "feedback": "Oui ! Allah a sauvé Houd et les croyants."
+        },
+        {
+          "text": "Houd, tout seul",
+          "correct": false,
+          "feedback": "Pas seulement lui. Certains avaient cru avec lui. Qui encore ?"
+        },
+        {
+          "text": "Les troupeaux et les jardins",
+          "correct": false,
+          "feedback": "Non. Souviens-toi : Allah a sauvé des personnes. Lesquelles ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Quel peuple vivait sur la terre avant les 'Ad ?",
+      "choices": [
+        {
+          "text": "Le peuple de Nouh",
+          "correct": true,
+          "feedback": "Oui ! Les 'Ad sont venus après le peuple de Nouh."
+        },
+        {
+          "text": "Le peuple de Moussa",
+          "correct": false,
+          "feedback": "Non. Pense au grand bateau. Quel prophète l'a construit ?"
+        },
+        {
+          "text": "Le peuple d'Issa",
+          "correct": false,
+          "feedback": "Non. Pense au grand bateau. Quel prophète l'a construit ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Houd demandait un salaire à son peuple pour ses conseils.",
+      "vrai": false,
+      "feedback": "C'est faux : il ne leur demandait aucun salaire. Il voulait seulement leur bien."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets l'histoire de Houd dans l'ordre.",
+      "choices": [
+        {
+          "text": "Les 'Ad reçoivent des cadeaux, Houd les appelle, puis Allah sauve les croyants",
+          "correct": true,
+          "feedback": "Oui ! Les cadeaux, l'appel de Houd, puis le salut par la miséricorde d'Allah."
+        },
+        {
+          "text": "Houd appelle les 'Ad, Allah sauve les croyants, puis les 'Ad reçoivent des cadeaux",
+          "correct": false,
+          "feedback": "Houd leur rappelait des cadeaux qu'ils avaient déjà. Qu'est-ce qui vient en premier ?"
+        },
+        {
+          "text": "Allah sauve les croyants, puis Houd appelle les 'Ad",
+          "correct": false,
+          "feedback": "Le salut vient à la fin de l'histoire. Que fait Houd avant ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Ce soir, avec Papa ou Maman, cite trois cadeaux d'Allah reçus aujourd'hui. Pour chacun, dis : al-hamdou lillah.",
+  "parent_tip": "Houd rappelait à son peuple les cadeaux d'Allah : troupeaux, enfants, jardins, sources (ash-Shou'ara 26:132-134). Ce soir, faites la liste ensemble : l'eau, le repas, la maison, les yeux qui voient. La suite de l'histoire est dans la sourate Houd : vous pourrez la lire ensemble quand votre enfant sera plus grand."
+}

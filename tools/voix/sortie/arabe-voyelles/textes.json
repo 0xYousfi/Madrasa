@@ -11,5 +11,6 @@
  "10": "[[[\"fr\", \"Avec elles, tu peux lire.\"]], []]",
  "11": "[[[\"fr\", \"Essaie :\"], [\"enreg\", \"syll_ta_ti_tu\", \"ta, ti, tou\"], [\"fr\", \"!\"]], []]",
  "12": "[[[\"fr\", \"Fatha a , kasra i , damma ou .\"]], []]",
- "13": "[[[\"fr\", \"Comment se lit بِ ?\"]], []]"
+ "13": "[[[\"fr\", \"Comment se lit بِ ?\"]], []]",
+ "06b": "[[[\"fr\", \"Avec la kasra, la\"], [\"enreg\", \"lettre_hamza\", \"hamza\"], [\"fr\", \"de l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"passe aussi dessous :\"], [\"enreg\", \"syll_i\", \"i\"], [\"fr\", \"!\"]], []]"
 }

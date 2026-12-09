@@ -1,0 +1,145 @@
+{
+  "id": "coran-ad-duha",
+  "video": "coran-ad-duha",
+  "universe": "coran",
+  "order": 27,
+  "age_group": "6-7",
+  "title": "Ad-Duha",
+  "value": {
+    "name": "Husn adh-dhann",
+    "meaning": "avoir confiance : Allah ne m'oublie pas"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, d'habitude, Mamie t'appelle chaque dimanche. Aujourd'hui, le téléphone reste silencieux. Est-ce qu'elle pense encore à toi ?",
+    "illustration": "lumiere_matin",
+    "illustration_alt": "La lumière du matin entre par une fenêtre et éclaire un téléphone posé sur la table"
+  },
+  "story": "Ad-Duha est une sourate de onze versets. Son nom veut dire : la lumière du matin. Un jour, à La Mecque, le Prophète ﷺ est tombé malade. Pendant deux ou trois nuits, il ne s'est pas levé pour prier la nuit. Et l'ange Jibril a tardé à venir. Que va dire Allah ? Il a révélé ad-Duha. Par la lumière du matin, et par la nuit quand elle devient calme et sombre ! Allah a dit au Prophète ﷺ : ton Seigneur ne t'a pas abandonné. Il lui a rappelé : quand tu étais orphelin, Il t'a donné un abri. Alors, dit la sourate, ne sois pas dur avec l'orphelin. Ne repousse pas celui qui demande. Et parle des bienfaits de ton Seigneur. Et toi ? Mamie ne t'oublie pas. Et ton Seigneur n'oublie rien. **Allah ne m'oublie jamais.**",
+  "surah": 93,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate ad-Duha (93), versets 1-11",
+      "note": "Par le jour montant (« le jour quand sa lumière s'étend », as-Sa'di), par la nuit quand elle s'apaise et que son obscurité s'épaissit (as-Sa'di, 93:2) ; ton Seigneur ne t'a pas abandonné et ne t'a pas pris en aversion (v. 3) ; ne t'a-t-Il pas trouvé orphelin et donné un abri ? (v. 6) ; l'orphelin, ne le maltraite pas ; celui qui demande, ne le repousse pas ; les bienfaits de ton Seigneur, proclame-les (v. 9-11). Sens selon as-Sa'di. Les versets 7-8 (guidé, enrichi) ne sont pas racontés ici. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4950, hadith de Jundub ibn Sufyan",
+      "note": "Le Prophète ﷺ, malade, ne s'est pas levé (pour la prière de nuit) une nuit ou deux, ou deux ou trois nuits ; puis Allah a révélé ad-Duha. La parole moqueuse d'une femme, rapportée dans ce hadith, n'est pas racontée. Texte relu : « فلم يقم ليلتين أو ثلاثا » : deux ou trois nuits (vérifié, sunnah.com). « À La Mecque » : ad-Duha est une sourate mecquoise."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1797, hadith de Jundub ibn Sufyan",
+      "note": "Jibril a tardé à venir au Prophète ﷺ ; alors ad-Duha a été révélée. La parole des polythéistes rapportée dans ce hadith n'est pas racontée. Numéro confirmé par l'agent Sources (sunnah.com)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Maryam (19), verset 64",
+      "note": "« Et ton Seigneur n'oublie rien » (وَمَا كَانَ رَبُّكَ نَسِيًّا) : appuie le « jamais » de la phrase à retenir. Référence et sens vérifiés."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi Allah a-t-Il révélé la sourate ad-Duha ?",
+    "choices": [
+      {
+        "text": "Pour dire au Prophète ﷺ qu'Il ne l'avait pas abandonné",
+        "correct": true,
+        "feedback": "Oui ! Jibril avait tardé, mais Allah ne l'avait pas oublié."
+      },
+      {
+        "text": "Pour expliquer comment le soleil se lève",
+        "correct": false,
+        "feedback": "Son nom veut dire « la lumière du matin », c'est vrai ! Mais qu'a dit Allah au Prophète ﷺ ?"
+      },
+      {
+        "text": "Pour lui demander de prier plus la nuit",
+        "correct": false,
+        "feedback": "Non. Souviens-toi du verset : ton Seigneur ne t'a pas… quoi ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire le nom « ad-Duha » ?",
+      "choices": [
+        {
+          "text": "La lumière du matin",
+          "correct": true,
+          "feedback": "Oui ! La sourate commence par elle."
+        },
+        {
+          "text": "La nuit",
+          "correct": false,
+          "feedback": "La nuit est dans le deuxième verset ! Et le nom de la sourate ?"
+        },
+        {
+          "text": "La victoire",
+          "correct": false,
+          "feedback": "La victoire, c'est an-Nasr ! Et ad-Duha ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Le Prophète ﷺ était orphelin, et Allah lui a donné un abri. Que demande alors la sourate ?",
+      "choices": [
+        {
+          "text": "Ne pas être dur avec l'orphelin",
+          "correct": true,
+          "feedback": "Oui ! Allah a pris soin de lui : à nous de prendre soin des autres."
+        },
+        {
+          "text": "Rester loin de ceux qui demandent",
+          "correct": false,
+          "feedback": "La sourate dit le contraire ! Que dit-elle de celui qui demande ?"
+        },
+        {
+          "text": "Garder ses bienfaits secrets",
+          "correct": false,
+          "feedback": "Le dernier verset dit autre chose ! Que faire des bienfaits d'Allah ?"
+        },
+        {
+          "text": "Attendre que quelqu'un d'autre aide",
+          "correct": false,
+          "feedback": "La sourate parle à chacun ! Que dit-elle de l'orphelin ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Ad-Duha a été révélée après un moment où Jibril a tardé à venir.",
+      "vrai": true,
+      "feedback": "C'est vrai : Jibril a tardé, puis Allah a révélé ad-Duha."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre de la sourate : par quoi commence-t-elle, et par quoi finit-elle ?",
+      "choices": [
+        {
+          "text": "La lumière du matin, puis « ton Seigneur ne t'a pas abandonné », puis « parle des bienfaits »",
+          "correct": true,
+          "feedback": "Oui ! Elle s'ouvre sur la lumière et se ferme sur les bienfaits d'Allah."
+        },
+        {
+          "text": "« Parle des bienfaits », puis la lumière du matin, puis « ton Seigneur ne t'a pas abandonné »",
+          "correct": false,
+          "feedback": "Les bienfaits sont au dernier verset ! Et le premier ?"
+        },
+        {
+          "text": "« Ton Seigneur ne t'a pas abandonné », puis « parle des bienfaits », puis la lumière du matin",
+          "correct": false,
+          "feedback": "Le nom de la sourate est au tout début ! Lequel ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Ce soir, raconte à Papa un bienfait d'Allah dans ta journée, comme le dit le dernier verset.",
+  "parent_tip": "Ad-Duha est la plus longue sourate apprise jusqu'ici : un ou deux versets par jour suffisent. Le dernier verset donne un rituel du soir : chacun dit un bienfait de sa journée. Faites le lien avec l'orphelin de La Mecque (niveau 2)."
+}

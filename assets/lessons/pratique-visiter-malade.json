@@ -1,0 +1,134 @@
+{
+  "id": "pratique-visiter-malade",
+  "video": "pratique-visiter-malade",
+  "universe": "pratique",
+  "order": 19,
+  "age_group": "6-7",
+  "title": "Rendre visite à un malade",
+  "value": {
+    "name": "'Iyadat al-marid",
+    "meaning": "rendre visite au malade et le réconforter"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, un copain de ta classe a de la fièvre. Sa chaise est vide depuis deux jours.",
+    "illustration": "chaise_vide_carte",
+    "illustration_alt": "Une chaise vide dans une classe, avec une carte dessinée posée dessus"
+  },
+  "story": "Le Prophète ﷺ rendait visite aux malades. Il entrait chez le malade. Que va-t-il lui dire ? Il lui disait : « La ba's, tahourun in cha Allah. » Cela veut dire : ce n'est pas grave, c'est une purification, si Allah le veut. Une parole courte, qui réconforte le cœur. Le Prophète ﷺ a aussi dit une chose étonnante. Celui qui rend visite à un malade est dans la cueillette du Paradis. Il y reste jusqu'à ce qu'il rentre chez lui ! Imagine : toute ta visite compte, de l'aller jusqu'au retour ! Et toi ? Ton copain est malade, et sa chaise est vide. Avec Papa, tu peux aller le voir, ou l'appeler. Tu peux aussi lui dessiner une carte. Et tu lui dis les mots du Prophète ﷺ. **La ba's, tahourun in cha Allah !**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3616, hadith d'Ibn 'Abbas",
+      "note": "Quand il entrait chez un malade pour lui rendre visite, il disait : « La ba's, tahourun in cha Allah. » Seule cette phrase d'ouverture est utilisée ; la suite du hadith (le bédouin) n'est pas racontée (plan niveaux 6-10). « كان النبي ﷺ إذا دخل على مريض يعوده قال : لا بأس، طهور إن شاء الله ». Texte relu (vérifié). « Tahour » : une purification (des péchés, selon les commentateurs) ; la leçon dit seulement « une purification ». Transcription à valider par l'enseignant."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 2568, hadith de Thawban",
+      "note": "Celui qui rend visite à un malade reste dans la « khurfa » (la cueillette des fruits) du Paradis jusqu'à son retour. « لم يزل في خرفة الجنة حتى يرجع » ; « وما خرفة الجنة ؟ قال : جناها » : ses fruits cueillis (vérifié). Le hadith dit « le musulman qui visite son frère musulman » : la leçon le dit plus simplement. L'ancienne image « tu cueilles les fruits » a été remplacée par « toute ta visite compte, jusqu'au retour », qui suit le texte."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi le Prophète ﷺ disait-il « la ba's » au malade ?",
+    "choices": [
+      {
+        "text": "Pour le réconforter et lui donner espoir",
+        "correct": true,
+        "feedback": "Oui ! Une parole douce aide le malade à se sentir mieux dans son cœur."
+      },
+      {
+        "text": "Pour qu'il se lève tout de suite",
+        "correct": false,
+        "feedback": "Le malade a besoin de repos. Que fait une parole douce dans son cœur ?"
+      },
+      {
+        "text": "Pour qu'il arrête de se plaindre",
+        "correct": false,
+        "feedback": "Non, ce n'était pas un reproche. Que veut dire « ce n'est pas grave » ?"
+      },
+      {
+        "text": "Parce que c'est une formule pour guérir tout de suite",
+        "correct": false,
+        "feedback": "C'est Allah qui guérit, quand Il le veut. Alors, à quoi sert cette parole ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Où est celui qui rend visite à un malade, pendant sa visite ?",
+      "choices": [
+        {
+          "text": "Dans la cueillette des fruits du Paradis",
+          "correct": true,
+          "feedback": "Oui ! Jusqu'à ce qu'il rentre chez lui."
+        },
+        {
+          "text": "Dans un grand jardin de la ville",
+          "correct": false,
+          "feedback": "Non. Le Prophète ﷺ a parlé d'un jardin bien plus beau. Lequel ?"
+        },
+        {
+          "text": "Dans la mosquée",
+          "correct": false,
+          "feedback": "Non. Le Prophète ﷺ a parlé d'un lieu avec des fruits. Lequel ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Que veut dire « tahourun » ?",
+      "choices": [
+        {
+          "text": "Une purification",
+          "correct": true,
+          "feedback": "Oui ! « Ce n'est pas grave, c'est une purification, si Allah le veut. »"
+        },
+        {
+          "text": "Un médicament",
+          "correct": false,
+          "feedback": "Non. Écoute encore : ce n'est pas grave, c'est une…"
+        },
+        {
+          "text": "Une guérison tout de suite",
+          "correct": false,
+          "feedback": "C'est Allah qui guérit, quand Il le veut. Écoute encore : ce n'est pas grave, c'est une…"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Celui qui rend visite au malade reste dans la cueillette du Paradis seulement une minute.",
+      "vrai": false,
+      "feedback": "C'est faux : il y reste jusqu'à ce qu'il rentre chez lui."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre la parole du Prophète ﷺ au malade.",
+      "choices": [
+        {
+          "text": "La ba's, puis tahourun, puis in cha Allah",
+          "correct": true,
+          "feedback": "Oui ! Ce n'est pas grave, c'est une purification, si Allah le veut."
+        },
+        {
+          "text": "Tahourun, puis in cha Allah, puis la ba's",
+          "correct": false,
+          "feedback": "Elle commence par « ce n'est pas grave ». Comment le dit-on en arabe ?"
+        },
+        {
+          "text": "In cha Allah, puis la ba's, puis tahourun",
+          "correct": false,
+          "feedback": "« In cha Allah » vient à la fin. Par quoi commence-t-elle ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Cette semaine, avec Papa ou Maman, rends visite à quelqu'un de malade, appelle-le ou dessine-lui une carte. Dis-lui : la ba's, tahourun in cha Allah.",
+  "parent_tip": "Quand il rendait visite à un malade, le Prophète ﷺ disait : « La ba's, tahourun in cha Allah » (al-Bukhari 3616). Écrivez la phrase sur la carte de votre enfant, en arabe et en français. Si personne n'est malade autour de vous, gardez la carte pour plus tard, ou pensez à une personne âgée seule."
+}

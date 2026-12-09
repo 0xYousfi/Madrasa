@@ -1,0 +1,161 @@
+{
+  "id": "arabe-al-lunaire",
+  "video": "arabe-al-lunaire",
+  "universe": "arabe",
+  "order": 21,
+  "age_group": "6-7",
+  "title": "ال : les lettres lunaires",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, dans le Coran de Papi, beaucoup de mots commencent par les deux mêmes lettres : ال. Que font-elles là ?",
+    "illustration": "al_qamar",
+    "illustration_alt": "Le mot الْقَمَر écrit en grand, sous un croissant de lune"
+  },
+  "story": "Tu connais déjà **قَمَر** : qamar, une lune. Ajoute deux lettres devant : **ال**. Le mot devient **الْقَمَر**. Comment le lire, à ton avis ? Regarde le ل : il porte un soukoun, comme dans **قُلْ**. Alors on l'entend : **al-qamar** ! ال veut dire « le » ou « la » : al-qamar, c'est la lune. Tu entends ال chaque jour dans la Fatiha : **الْحَمْدُ**, al-hamdou. Et dans la sourate al-Fil : **الْفِيل**, al-fil, l'éléphant. Pour bien lire ال, regarde toujours la lettre juste après. Ici, ce sont ق, ح et ف. Avec elles, on entend bien le ل. On les appelle les lettres **lunaires**, comme dans al-qamar. D'autres lettres font autrement : tu les découvriras bientôt. **J'entends le ل : al-qamar !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), verset 2",
+      "note": "Le mot الْحَمْدُ, lu dans le texte du verset. Écrit en écriture d'école (le mushaf de l'appli écrit ٱلۡحَمۡدُ, vérifié)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fil (105), verset 1",
+      "note": "Le mot الْفِيل, lu seul à la pause ; dans le mushaf de l'appli : ٱلۡفِيلِ (vérifié)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourates Quraych (106:3), al-'Asr (103:1) et al-Falaq (113:1)",
+      "note": "Les mots الْبَيْت, الْعَصْر et الْفَلَق, que l'enfant lit seul (question, révision, mission), lus seuls à la pause. Dans le mushaf de l'appli : ٱلۡبَيۡتِ (106:3), وَٱلۡعَصۡرِ (103:1, avec و devant), ٱلۡفَلَقِ (113:1) (vérifié)."
+    },
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe : l'article ال devant une lettre lunaire (le ل porte un soukoun et se prononce)",
+      "note": "Leçon de langue, fiche de l'Enseignant d'arabe (docs/arabe/fiches/arabe-al-lunaire.md). Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "À toi de lire, sans aide : comment se lit الْبَيْت ?",
+    "choices": [
+      {
+        "text": "a-bayt",
+        "correct": false,
+        "feedback": "Regarde le ل : il porte un soukoun. Et la lettre après ال est ب. Alors, on entend le ل ?"
+      },
+      {
+        "text": "al-bayt",
+        "correct": true,
+        "feedback": "Bravo ! Après ال vient ب, une lettre lunaire : on entend le ل. Al-bayt, la maison."
+      },
+      {
+        "text": "bayt",
+        "correct": false,
+        "feedback": "Ça, c'est بَيْت, sans rien devant. Ici, deux lettres sont devant : comment se lisent-elles ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire ال devant un mot ?",
+      "choices": [
+        {
+          "text": "« le » ou « la »",
+          "correct": true,
+          "feedback": "Oui ! قَمَر, une lune ; الْقَمَر, la lune."
+        },
+        {
+          "text": "« et »",
+          "correct": false,
+          "feedback": "« Et », c'est وَ. Pense à qamar, puis al-qamar : qu'est-ce qui change ?"
+        },
+        {
+          "text": "« un » ou « une »",
+          "correct": false,
+          "feedback": "Presque le contraire ! قَمَر, c'est une lune. Et الْقَمَر ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Pourquoi entend-on le ل dans الْفِيل ?",
+      "choices": [
+        {
+          "text": "Après ال vient ف, une lettre lunaire",
+          "correct": true,
+          "feedback": "Oui ! Le ل porte un soukoun, et on le dit : al-fil."
+        },
+        {
+          "text": "Parce que le ل porte une chadda",
+          "correct": false,
+          "feedback": "Regarde bien le petit signe sur le ل : c'est un rond, le soukoun. Et la lettre d'après ?"
+        },
+        {
+          "text": "Parce que c'est un mot du Coran",
+          "correct": false,
+          "feedback": "C'est vrai, il est dans la sourate al-Fil. Mais pour lire ال, quelle lettre faut-il regarder ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Quel mot se lit « al-falaq » ?",
+      "choices": [
+        {
+          "text": "الْفَلَق",
+          "correct": true,
+          "feedback": "Bravo ! الْفَلَق, le mot de la sourate al-Falaq."
+        },
+        {
+          "text": "فَلَق",
+          "correct": false,
+          "feedback": "Ce mot se lit « falaq ». Où est ال, pour dire « al » ?"
+        },
+        {
+          "text": "الْفِيل",
+          "correct": false,
+          "feedback": "Celui-là se lit « al-fil ». Regarde les lettres après ال."
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans الْحَمْدُ, on ne dit pas le ل.",
+      "vrai": false,
+      "feedback": "C'est faux : après ال vient ح, une lettre lunaire. On dit al-hamdou."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Pour lire un mot avec ال, remets les étapes dans l'ordre.",
+      "choices": [
+        {
+          "text": "Je trouve ال, je regarde la lettre juste après, puis je lis le mot",
+          "correct": true,
+          "feedback": "Oui ! C'est ce que tu feras aussi avec les autres lettres, bientôt."
+        },
+        {
+          "text": "Je lis le mot, puis je cherche ال",
+          "correct": false,
+          "feedback": "Pour bien lire, on regarde avant de lire ! Que regardes-tu en premier ?"
+        },
+        {
+          "text": "Je regarde la dernière lettre du mot, puis je lis",
+          "correct": false,
+          "feedback": "La lettre qui compte est juste après ال. Où est ال ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, lis à un parent الْبَيْت, الْعَصْر et الْفَلَق. Pour chaque mot, montre la lettre après ال.",
+  "parent_tip": "Écoutez votre enfant lire, sans souffler : il dit bien « al ». Dans votre mushaf, ال s'écrit ٱلۡ, avec d'autres petits signes : votre enfant les apprendra avec al-Ikhlas."
+}

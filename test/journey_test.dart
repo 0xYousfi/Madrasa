@@ -29,13 +29,13 @@ void main() {
       }
     });
 
-    test('la carte complète : 5 niveaux, de la graine à l\'arbre qui donne des fruits', () {
+    test('la carte : 6 niveaux, de la graine au grand arbre (10 prévus)', () {
       expect(levels.map((l) => l.id).toList(),
-          ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits']);
+          ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits', 'grand-arbre']);
       final total = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => !s.isPause).length);
       final ateliers = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => s.isAtelier).length);
-      expect(ateliers, 15, reason: 'les ateliers d\'arabe (docs/arabe/programme.md)');
-      expect(total - ateliers, 115, reason: '106 étapes + 4 leçons d\'arabe à venir + 5 défis (sans pauses ni ateliers)');
+      expect(ateliers, 16, reason: 'les ateliers d\'arabe (docs/arabe/programme.md)');
+      expect(total - ateliers, 145, reason: '106 étapes + 4 leçons d\'arabe + 8 leçons et 21 étapes à venir du niveau 6 + 6 défis (sans pauses ni ateliers)');
     });
 
     test('identifiants de niveaux uniques', () {

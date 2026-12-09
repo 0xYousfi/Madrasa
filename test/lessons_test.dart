@@ -14,6 +14,20 @@ void main() {
 
   final index = jsonDecode(File('assets/lessons/index.json').readAsStringSync()) as List;
 
+  // La difficulté suit le niveau du chemin (assets/niveaux.json) : longueur des phrases et
+  // de l'histoire. Une leçon hors du chemin garde la règle du niveau 1.
+  final regles = {
+    for (final n in (jsonDecode(File('assets/niveaux.json').readAsStringSync())['niveaux'] as List))
+      if ((n as Map)['id'] != null) n['id'] as String: n,
+  };
+  final niveauDe = <String, Map>{};
+  for (final l in (jsonDecode(File('assets/path.json').readAsStringSync())['levels'] as List)) {
+    for (final s in (l as Map)['steps'] as List) {
+      final id = (s as Map)['lesson'];
+      if (id is String) niveauDe[id] = regles[l['id']] ?? regles['graine']!;
+    }
+  }
+
   test('L\'index liste au moins une leçon, sans doublon', () {
     expect(index, isNotEmpty);
     expect(index.toSet().length, index.length);
@@ -108,7 +122,11 @@ void main() {
         expect(lesson.value.meaning.trim(), isNotEmpty);
       });
 
-      test('phrases de 15 mots maximum pour les 6-7 ans', () {
+      final regle = niveauDe[lesson.id] ?? regles['graine']!;
+      final phraseMax = regle['phrase_max'] as int;
+      final histoireMax = regle['histoire_max'] as int;
+
+      test('phrases courtes, selon le niveau du chemin', () {
         if (lesson.ageGroup != '6-7') return;
         final hasLetter = RegExp(r'[\p{L}\p{N}]', unicode: true);
         for (final text in [lesson.situation, lesson.story]) {
@@ -118,12 +136,12 @@ void main() {
                 .split(RegExp(r'\s+'))
                 .where((w) => hasLetter.hasMatch(w))
                 .length;
-            expect(words, lessThanOrEqualTo(15), reason: 'Phrase trop longue : $sentence');
+            expect(words, lessThanOrEqualTo(phraseMax), reason: 'Phrase trop longue : $sentence');
           }
         }
       });
 
-      test('histoire de 130 mots maximum pour les 6-7 ans', () {
+      test('histoire courte, selon le niveau du chemin', () {
         if (lesson.ageGroup != '6-7') return;
         final hasLetter = RegExp(r'[\p{L}\p{N}]', unicode: true);
         final words = lesson.story
@@ -131,7 +149,7 @@ void main() {
             .split(RegExp(r'\s+'))
             .where((w) => hasLetter.hasMatch(w))
             .length;
-        expect(words, lessThanOrEqualTo(130), reason: 'Histoire trop longue : $words mots');
+        expect(words, lessThanOrEqualTo(histoireMax), reason: 'Histoire trop longue : $words mots');
       });
 
       test('la vidéo, si elle existe, est bien publiée avec le site', () {

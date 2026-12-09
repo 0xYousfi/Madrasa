@@ -1,0 +1,359 @@
+{
+  "video": "arabe-al-lunaire",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans le Coran de Papi, beaucoup de mots commencent par les deux mêmes lettres : ال. Que font-elles là ?",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran de Papi, beaucoup de mots commencent par les deux mêmes lettres :"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          ". Que font-elles là ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais déjà قَمَر : qamar, une lune.",
+      "dit": [
+        [
+          "fr",
+          "Tu connais déjà"
+        ],
+        [
+          "enreg",
+          "qamar",
+          "kamar"
+        ],
+        [
+          "fr",
+          ", une lune."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ajoute deux lettres devant : ال.",
+      "dit": [
+        [
+          "fr",
+          "Ajoute deux lettres devant :"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Le mot devient الْقَمَر.",
+      "dit": "Le mot devient…"
+    },
+    {
+      "id": "05",
+      "ecrit": "Comment le lire, à ton avis ?",
+      "dit": "Comment le lire, à ton avis ?"
+    },
+    {
+      "id": "06",
+      "ecrit": "Regarde le ل : il porte un soukoun, comme dans قُلْ.",
+      "dit": [
+        [
+          "fr",
+          "Regarde le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          ": il porte un"
+        ],
+        [
+          "enreg",
+          "sukun",
+          "soukoune"
+        ],
+        [
+          "fr",
+          ", comme dans"
+        ],
+        [
+          "enreg",
+          "qul",
+          "koul"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Alors on l'entend : al-qamar !",
+      "dit": [
+        [
+          "fr",
+          "Alors on l'entend :"
+        ],
+        [
+          "enreg",
+          "al_qamar",
+          "al-kamar"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "ال veut dire « le » ou « la » : al-qamar, c'est la lune.",
+      "dit": [
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          "veut dire le ou la :"
+        ],
+        [
+          "enreg",
+          "al_qamar",
+          "al-kamar"
+        ],
+        [
+          "fr",
+          ", c'est la lune."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Tu entends ال chaque jour dans la Fatiha : الْحَمْدُ, al-hamdou.",
+      "dit": [
+        [
+          "fr",
+          "Tu entends"
+        ],
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          "chaque jour dans la Fatiha :"
+        ],
+        [
+          "enreg",
+          "al_hamdu",
+          "al-hamdou"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Et dans la sourate al-Fil : الْفِيل, al-fil, l'éléphant.",
+      "dit": [
+        [
+          "fr",
+          "Et dans la sourate"
+        ],
+        [
+          "enreg",
+          "al_fil",
+          "al-Fil"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "al_fil",
+          "al-fil"
+        ],
+        [
+          "fr",
+          ", l'éléphant."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Pour bien lire ال, regarde toujours la lettre juste après.",
+      "dit": [
+        [
+          "fr",
+          "Pour bien lire"
+        ],
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          ", regarde toujours la lettre juste après."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Ici, ce sont ق, ح et ف.",
+      "dit": [
+        [
+          "fr",
+          "Ici, ce sont"
+        ],
+        [
+          "enreg",
+          "lettre_qaf",
+          "kaf"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_ha",
+          "ha"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "lettre_fa",
+          "fa"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Avec elles, on entend bien le ل.",
+      "dit": [
+        [
+          "fr",
+          "Avec elles, on entend bien le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "On les appelle les lettres lunaires, comme dans al-qamar.",
+      "dit": [
+        [
+          "fr",
+          "On les appelle les lettres lunaires, comme dans"
+        ],
+        [
+          "enreg",
+          "al_qamar",
+          "al-kamar"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "D'autres lettres font autrement : tu les découvriras bientôt.",
+      "dit": "D'autres lettres font autrement : tu les découvriras bientôt."
+    },
+    {
+      "id": "16",
+      "ecrit": "J'entends le ل : al-qamar !",
+      "dit": [
+        [
+          "fr",
+          "J'entends le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "al_qamar",
+          "al-kamar"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "À toi de lire, sans aide : comment se lit الْبَيْت ?",
+      "dit": "À toi de lire, sans aide : comment se lit ce mot ?"
+    }
+  ]
+}

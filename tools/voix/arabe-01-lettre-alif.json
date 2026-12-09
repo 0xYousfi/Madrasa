@@ -119,6 +119,80 @@
       ]
     },
     {
+      "id": "08b",
+      "ecrit": "Tu vois le petit signe ء sur l'alif ? C'est la hamza : avec elle, on entend l'alif.",
+      "dit": [
+        [
+          "fr",
+          "Tu vois le petit signe"
+        ],
+        [
+          "enreg",
+          "lettre_hamza",
+          "hamza"
+        ],
+        [
+          "fr",
+          "sur l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "? C'est la"
+        ],
+        [
+          "enreg",
+          "lettre_hamza",
+          "hamza"
+        ],
+        [
+          "fr",
+          ": avec elle, on entend l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08c",
+      "ecrit": "Écoute : « a » dans assad, « ou » dans oumm, maman.",
+      "dit": [
+        [
+          "fr",
+          "Écoute : a, dans"
+        ],
+        [
+          "enreg",
+          "assad",
+          "assad"
+        ],
+        [
+          "fr",
+          ", ou, dans"
+        ],
+        [
+          "enreg",
+          "oumm",
+          "oumm"
+        ],
+        [
+          "fr",
+          ", maman."
+        ]
+      ]
+    },
+    {
       "id": "09",
       "ecrit": "ا : tout droit, comme un bâton !",
       "dit": [

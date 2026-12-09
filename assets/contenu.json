@@ -2,12 +2,12 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10184003,
+ "taille_totale": 10290909,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
-   "taille": 7066,
-   "empreinte": "ad4ae2417a2aef52"
+   "taille": 7341,
+   "empreinte": "84650fc3d079fdf6"
   },
   {
    "chemin": "assets/arabe/lettres.json",
@@ -16,13 +16,13 @@
   },
   {
    "chemin": "assets/arabe/mots.json",
-   "taille": 22252,
-   "empreinte": "704ad010b14a2e9f"
+   "taille": 24067,
+   "empreinte": "c9e79b89b08528ca"
   },
   {
    "chemin": "assets/arabe/questions.json",
-   "taille": 36907,
-   "empreinte": "d6fa9c8762e43025"
+   "taille": 43987,
+   "empreinte": "c64cc11b77a70e89"
   },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -213,6 +213,11 @@
    "chemin": "assets/audio/chapitres/chapitre-graine.mp3",
    "taille": 20132,
    "empreinte": "481cccc050a16fb0"
+  },
+  {
+   "chemin": "assets/audio/chapitres/chapitre-grand-arbre.mp3",
+   "taille": 38941,
+   "empreinte": "1f00441230f88df6"
   },
   {
    "chemin": "assets/audio/chapitres/chapitre-jeune-arbre.mp3",
@@ -896,13 +901,18 @@
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
-   "taille": 2853,
-   "empreinte": "6648314915cc3807"
+   "taille": 3076,
+   "empreinte": "b45bd2f1a3b64f2b"
   },
   {
    "chemin": "assets/lessons/arabe-02-lettre-ba.json",
    "taille": 3078,
    "empreinte": "18fae6672aacce87"
+  },
+  {
+   "chemin": "assets/lessons/arabe-al-lunaire.json",
+   "taille": 6742,
+   "empreinte": "ae06438dd4eff3f6"
   },
   {
    "chemin": "assets/lessons/arabe-lettre-ta.json",
@@ -991,8 +1001,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-voyelles.json",
-   "taille": 2998,
-   "empreinte": "d442d85fccf648c5"
+   "taille": 3064,
+   "empreinte": "17e12f5124c07179"
   },
   {
    "chemin": "assets/lessons/bon-caractere-03-verite.json",
@@ -1060,6 +1070,11 @@
    "empreinte": "90cd2e3a3f992e67"
   },
   {
+   "chemin": "assets/lessons/bon-caractere-promesse.json",
+   "taille": 6639,
+   "empreinte": "e4ca0756b3f685e0"
+  },
+  {
    "chemin": "assets/lessons/bon-caractere-respecter-parents.json",
    "taille": 3589,
    "empreinte": "e4593896e9dbe7ae"
@@ -1073,6 +1088,11 @@
    "chemin": "assets/lessons/bon-caractere-voisins.json",
    "taille": 3534,
    "empreinte": "51937c701eec3980"
+  },
+  {
+   "chemin": "assets/lessons/coran-ad-duha.json",
+   "taille": 7085,
+   "empreinte": "64d1e1018a84a1c4"
   },
   {
    "chemin": "assets/lessons/coran-adam.json",
@@ -1150,6 +1170,11 @@
    "empreinte": "5f50f6a4c7b90c60"
   },
   {
+   "chemin": "assets/lessons/coran-houd.json",
+   "taille": 6660,
+   "empreinte": "41e0eda823b7598c"
+  },
+  {
    "chemin": "assets/lessons/coran-ibrahim-kaaba.json",
    "taille": 3915,
    "empreinte": "1cc530314d3547cc"
@@ -1220,6 +1245,11 @@
    "empreinte": "a8b0d8520a723c85"
   },
   {
+   "chemin": "assets/lessons/creation-graine-s-ouvre.json",
+   "taille": 5917,
+   "empreinte": "5930fa485dc47785"
+  },
+  {
    "chemin": "assets/lessons/creation-mon-corps.json",
    "taille": 4089,
    "empreinte": "291ccc59d47884e5"
@@ -1243,6 +1273,11 @@
    "chemin": "assets/lessons/croire-allah-unique.json",
    "taille": 3884,
    "empreinte": "994f3049e34d576d"
+  },
+  {
+   "chemin": "assets/lessons/croire-bien-ne-se-perd-pas.json",
+   "taille": 6740,
+   "empreinte": "6070cd94fde67555"
   },
   {
    "chemin": "assets/lessons/croire-destin.json",
@@ -1281,8 +1316,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 3273,
-   "empreinte": "6196327ea14e912a"
+   "taille": 3503,
+   "empreinte": "7e8968be1b487021"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1360,6 +1395,11 @@
    "empreinte": "3c86c98f822d6fce"
   },
   {
+   "chemin": "assets/lessons/pratique-visiter-malade.json",
+   "taille": 6528,
+   "empreinte": "f3f3255007b48da5"
+  },
+  {
    "chemin": "assets/lessons/pratique-voyage-eternuement.json",
    "taille": 3953,
    "empreinte": "f4137d2f0ac2f50c"
@@ -1405,6 +1445,11 @@
    "empreinte": "058726de3e698728"
   },
   {
+   "chemin": "assets/lessons/sira-isra.json",
+   "taille": 7933,
+   "empreinte": "19b65ea874e200dd"
+  },
+  {
    "chemin": "assets/lessons/sira-jeune-berger.json",
    "taille": 3596,
    "empreinte": "e755df0c88a2db50"
@@ -1445,9 +1490,14 @@
    "empreinte": "01677357cdcbe2ce"
   },
   {
+   "chemin": "assets/niveaux.json",
+   "taille": 1110,
+   "empreinte": "08a064789607a06a"
+  },
+  {
    "chemin": "assets/path.json",
-   "taille": 16259,
-   "empreinte": "6ebb9b4c74feb9b6"
+   "taille": 19181,
+   "empreinte": "927a9136a17a80f5"
   },
   {
    "chemin": "assets/quran/1.json",

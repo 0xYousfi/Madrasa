@@ -33,6 +33,7 @@ const levelIcons = {
   'jeune-arbre': Icons.park_rounded,
   'arbre-fleurs': Icons.local_florist_rounded,
   'arbre-fruits': Icons.forest_rounded,
+  'grand-arbre': Icons.nature_rounded,
 };
 
 /// L'accueil : le jardin de l'enfant, plein écran. Le chemin monte, chapitre après chapitre.

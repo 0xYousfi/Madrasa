@@ -1,0 +1,23 @@
+{
+ "01": "[[[\"fr\", \"C'est l'Aïd. Tu ouvres tes cadeaux si vite que tu oublies de dire merci.\"]], []]",
+ "02": "[[[\"fr\", \"Viens près de moi, dit Papi.\"]], []]",
+ "03": "[[[\"fr\", \"Ce soir, je te raconte l'histoire de\"], [\"enreg\", \"houd\", \"Houd\"], [\"fr\", \".\"]], []]",
+ "04": "[[[\"fr\", \"Après le peuple de\"], [\"enreg\", \"nouh\", \"Nouh\"], [\"fr\", \",\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a placé sur la terre un autre peuple : les\"], [\"enreg\", \"ad_peuple\", \"Aad\"], [\"fr\", \".\"]], []]",
+ "05": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"leur avait donné beaucoup de cadeaux.\"]], []]",
+ "06": "[[[\"fr\", \"Des troupeaux, des enfants, des jardins et des sources.\"]], []]",
+ "07": "[[[\"fr\", \"Ils étaient grands et forts.\"]], []]",
+ "08": "[[[\"fr\", \"Mais ils adoraient des idoles, et pas\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"seul, qui leur donnait tout.\"]], []]",
+ "09": "[[[\"fr\", \"Alors\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"leur a envoyé\"], [\"enreg\", \"houd\", \"Houd\"], [\"fr\", \", un homme de leur peuple : leur frère.\"]], []]",
+ "10": "[[[\"fr\", \"Que va-t-il leur dire ?\"]], []]",
+ "11": "[[[\"enreg\", \"houd\", \"Houd\"], [\"fr\", \"leur a demandé de se souvenir des bienfaits d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
+ "12": "[[[\"fr\", \"Il les a appelés à adorer\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"seul, et à Lui demander pardon.\"]], []]",
+ "13": "[[[\"fr\", \"Et il ne leur a demandé aucun salaire.\"]], []]",
+ "14": "[[[\"fr\", \"Beaucoup ont refusé de l'écouter.\"]], []]",
+ "15": "[[[\"fr\", \"Mais certains ont cru avec lui.\"]], []]",
+ "16": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a sauvé\"], [\"enreg\", \"houd\", \"Houd\"], [\"fr\", \"et les croyants, par Sa miséricorde.\"]], []]",
+ "17": "[[[\"fr\", \"Une sourate du Coran porte son nom : la sourate\"], [\"enreg\", \"houd\", \"Houd\"], [\"fr\", \".\"]], []]",
+ "18": "[[[\"fr\", \"Et toi ?\"]], []]",
+ "19": "[[[\"fr\", \"Tes cadeaux aussi viennent d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
+ "20": "[[[\"fr\", \"Je me souviens des cadeaux d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \":\"], [\"enreg\", \"alhamdulillah\", \"al-hamdou lillah\"], [\"fr\", \"!\"]], []]",
+ "21": "[[[\"fr\", \"Pourquoi\"], [\"enreg\", \"houd\", \"Houd\"], [\"fr\", \"parle-t-il des troupeaux, des jardins et des sources ?\"]], []]"
+}

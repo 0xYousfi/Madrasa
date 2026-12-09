@@ -25,9 +25,10 @@ part 'atelier/mots.dart';
 
 /// Fabrique les exercices d'un atelier (ou de « Je me souviens »).
 class Exercices {
-  Exercices(this.arabe, this.connues,
+  Exercices(Arabe arabe, this.connues,
       {this.focus = const [], this.voyelles = true, this.atelier, Set<String>? vues, Random? hasard})
-      : r = hasard ?? Random(),
+      : arabe = arabe.motsPour(atelier),
+        r = hasard ?? Random(),
         vues = vues ?? {};
 
   final Arabe arabe;

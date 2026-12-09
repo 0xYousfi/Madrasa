@@ -187,6 +187,46 @@
         { "title": "Les compagnons : Abu Bakr, 'Umar, 'Uthman, 'Ali", "universe": "sira", "lesson": "sira-quatre-compagnons" },
         { "title": "Le ciel et les étoiles", "universe": "creation", "lesson": "creation-ciel-etoiles" }
       ]
+    },
+    {
+      "id": "grand-arbre",
+      "title": "Le grand arbre",
+      "subtitle": "Je fais grandir ce que j'ai appris",
+      "chapter": { "title": "Le voyage de nuit", "text": "Une nuit, avant la Hijra, le Prophète ﷺ a fait un voyage extraordinaire. Et toi, tu fais grandir ce que tu as appris." },
+      "challenge": "Le défi du grand arbre",
+      "steps": [
+        { "title": "Le bien ne se perd jamais", "universe": "croire", "lesson": "croire-bien-ne-se-perd-pas" },
+        { "title": "Sourate ad-Duha", "universe": "coran", "lesson": "coran-ad-duha" },
+        { "title": "ال : les lettres lunaires", "universe": "arabe", "lesson": "arabe-al-lunaire" },
+        { "title": "Atelier الْقَمَر", "universe": "arabe", "atelier": "a16-qamar" },
+        { "title": "Isra : le voyage de nuit", "universe": "sira", "lesson": "sira-isra" },
+        { "title": "Pause-jeu : les paires", "game": "paires", "pause": "grand-arbre-1", "niveau": 8 },
+        { "title": "Tenir sa promesse", "universe": "bon_caractere", "lesson": "bon-caractere-promesse" },
+        { "title": "Rendre visite à un malade", "universe": "pratique", "lesson": "pratique-visiter-malade" },
+        { "title": "Houd rappelle les cadeaux d'Allah", "universe": "coran", "lesson": "coran-houd" },
+        { "title": "La graine qui s'ouvre", "universe": "creation", "lesson": "creation-graine-s-ouvre" },
+        { "title": "Mi'raj : le cadeau des prières", "universe": "sira" },
+        { "title": "ال : les lettres solaires", "universe": "arabe" },
+        { "title": "Sourate ach-Charh", "universe": "coran" },
+        { "title": "Dis du bien ou tais-toi", "universe": "bon_caractere" },
+        { "title": "Les invocations après la prière", "universe": "pratique" },
+        { "title": "Salih rappelle les cadeaux d'Allah", "universe": "coran" },
+        { "title": "Le tanwin", "universe": "arabe" },
+        { "title": "La nuit et le jour", "universe": "creation" },
+        { "title": "La promesse de 'Aqaba", "universe": "sira" },
+        { "title": "Je lis al-Ikhlas seul", "universe": "arabe" },
+        { "title": "Allah aime ceux qui font le bien", "universe": "croire" },
+        { "title": "Sourate at-Tin", "universe": "coran" },
+        { "title": "La bonne parole est une aumône", "universe": "bon_caractere" },
+        { "title": "La ta marbouta", "universe": "arabe" },
+        { "title": "Ayat al-Kursi", "universe": "croire" },
+        { "title": "Mus'ab, le premier maître de Médine", "universe": "sira" },
+        { "title": "Efface une mauvaise action par une bonne", "universe": "bon_caractere" },
+        { "title": "Les petits alifs", "universe": "arabe" },
+        { "title": "Sourate al-Qadr", "universe": "coran" },
+        { "title": "« Ô enfant, je vais t'apprendre des paroles »", "universe": "bon_caractere" },
+        { "title": "Je lis la Fatiha seul", "universe": "arabe" }
+      ]
     }
   ]
 }

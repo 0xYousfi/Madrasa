@@ -1,0 +1,321 @@
+{
+  "video": "coran-houd",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "C'est l'Aïd. Tu ouvres tes cadeaux si vite que tu oublies de dire merci.",
+      "dit": "C'est l'Aïd. Tu ouvres tes cadeaux si vite que tu oublies de dire merci."
+    },
+    {
+      "id": "02",
+      "ecrit": "Viens près de moi, dit Papi.",
+      "dit": "Viens près de moi, dit Papi."
+    },
+    {
+      "id": "03",
+      "ecrit": "Ce soir, je te raconte l'histoire de Houd.",
+      "dit": [
+        [
+          "fr",
+          "Ce soir, je te raconte l'histoire de"
+        ],
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Après le peuple de Nouh, Allah a placé sur la terre un autre peuple : les 'Ad.",
+      "dit": [
+        [
+          "fr",
+          "Après le peuple de"
+        ],
+        [
+          "enreg",
+          "nouh",
+          "Nouh"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a placé sur la terre un autre peuple : les"
+        ],
+        [
+          "enreg",
+          "ad_peuple",
+          "Aad"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah leur avait donné beaucoup de cadeaux.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur avait donné beaucoup de cadeaux."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Des troupeaux, des enfants, des jardins et des sources.",
+      "dit": "Des troupeaux, des enfants, des jardins et des sources."
+    },
+    {
+      "id": "07",
+      "ecrit": "Ils étaient grands et forts.",
+      "dit": "Ils étaient grands et forts."
+    },
+    {
+      "id": "08",
+      "ecrit": "Mais ils adoraient des idoles, et pas Allah seul, qui leur donnait tout.",
+      "dit": [
+        [
+          "fr",
+          "Mais ils adoraient des idoles, et pas"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul, qui leur donnait tout."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Alors Allah leur a envoyé Houd, un homme de leur peuple : leur frère.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur a envoyé"
+        ],
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          ", un homme de leur peuple : leur frère."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Que va-t-il leur dire ?",
+      "dit": "Que va-t-il leur dire ?"
+    },
+    {
+      "id": "11",
+      "ecrit": "Houd leur a demandé de se souvenir des bienfaits d'Allah.",
+      "dit": [
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          "leur a demandé de se souvenir des bienfaits d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il les a appelés à adorer Allah seul, et à Lui demander pardon.",
+      "dit": [
+        [
+          "fr",
+          "Il les a appelés à adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul, et à Lui demander pardon."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Et il ne leur a demandé aucun salaire.",
+      "dit": "Et il ne leur a demandé aucun salaire."
+    },
+    {
+      "id": "14",
+      "ecrit": "Beaucoup ont refusé de l'écouter.",
+      "dit": "Beaucoup ont refusé de l'écouter."
+    },
+    {
+      "id": "15",
+      "ecrit": "Mais certains ont cru avec lui.",
+      "dit": "Mais certains ont cru avec lui."
+    },
+    {
+      "id": "16",
+      "ecrit": "Allah a sauvé Houd et les croyants, par Sa miséricorde.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a sauvé"
+        ],
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          "et les croyants, par Sa miséricorde."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Une sourate du Coran porte son nom : la sourate Houd.",
+      "dit": [
+        [
+          "fr",
+          "Une sourate du Coran porte son nom : la sourate"
+        ],
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "19",
+      "ecrit": "Tes cadeaux aussi viennent d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Tes cadeaux aussi viennent d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "20",
+      "ecrit": "Je me souviens des cadeaux d'Allah : al-hamdou lillah !",
+      "dit": [
+        [
+          "fr",
+          "Je me souviens des cadeaux d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "alhamdulillah",
+          "al-hamdou lillah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "21",
+      "ecrit": "Pourquoi Houd parle-t-il des troupeaux, des jardins et des sources ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi"
+        ],
+        [
+          "enreg",
+          "houd",
+          "Houd"
+        ],
+        [
+          "fr",
+          "parle-t-il des troupeaux, des jardins et des sources ?"
+        ]
+      ]
+    }
+  ]
+}

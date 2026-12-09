@@ -1,0 +1,241 @@
+{
+  "video": "sira-isra",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu racontes un long voyage en avion. Un camarade rit : « Impossible d'aller si loin en un jour ! » Le soir, Papi ouvre son livre.",
+      "dit": "Tu racontes un long voyage en avion. Un camarade rit : Impossible d'aller si loin en un jour ! Le soir, Papi ouvre son livre."
+    },
+    {
+      "id": "02",
+      "ecrit": "Viens près de moi, dit Papi.",
+      "dit": "Viens près de moi, dit Papi."
+    },
+    {
+      "id": "03",
+      "ecrit": "Ce soir, on revient en arrière dans le temps.",
+      "dit": "Ce soir, on revient en arrière dans le temps."
+    },
+    {
+      "id": "04",
+      "ecrit": "Nous sommes à La Mecque, quelque temps avant la Hijra.",
+      "dit": [
+        [
+          "fr",
+          "Nous sommes à La Mecque, quelque temps avant la"
+        ],
+        [
+          "enreg",
+          "hijra",
+          "Hijra"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Une nuit, Allah a fait voyager le Prophète ﷺ jusqu'à Jérusalem.",
+      "dit": [
+        [
+          "fr",
+          "Une nuit,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a fait voyager le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "jusqu'à Jérusalem."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Entre ces deux villes, il y a des semaines de route.",
+      "dit": "Entre ces deux villes, il y a des semaines de route."
+    },
+    {
+      "id": "07",
+      "ecrit": "Combien de temps a duré ce voyage, à ton avis ?",
+      "dit": "Combien de temps a duré ce voyage, à ton avis ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Une seule nuit !",
+      "dit": "Une seule nuit !"
+    },
+    {
+      "id": "09",
+      "ecrit": "La sourate al-Isra commence ainsi : Gloire à Celui qui a fait voyager Son serviteur, de nuit.",
+      "dit": [
+        [
+          "fr",
+          "La sourate"
+        ],
+        [
+          "enreg",
+          "al_isra",
+          "al-Isra"
+        ],
+        [
+          "fr",
+          "commence ainsi : Gloire à Celui qui a fait voyager Son serviteur, de nuit."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "À Jérusalem, le Prophète ﷺ a prié deux rak'a.",
+      "dit": [
+        [
+          "fr",
+          "À Jérusalem, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a prié deux"
+        ],
+        [
+          "enreg",
+          "raka",
+          "raka"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Ensuite, l'ange Jibril lui a présenté du lait et une autre boisson.",
+      "dit": [
+        [
+          "fr",
+          "Ensuite, l'ange"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "lui a présenté du lait et une autre boisson."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il a choisi le lait.",
+      "dit": "Il a choisi le lait."
+    },
+    {
+      "id": "13",
+      "ecrit": "Jibril lui a dit qu'il avait choisi la nature pure.",
+      "dit": [
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "lui a dit qu'il avait choisi la nature pure."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Cette nuit-là, il a aussi dirigé les prophètes dans la prière.",
+      "dit": "Cette nuit-là, il a aussi dirigé les prophètes dans la prière."
+    },
+    {
+      "id": "15",
+      "ecrit": "De retour à La Mecque, des gens ne l'ont pas cru.",
+      "dit": "De retour à La Mecque, des gens ne l'ont pas cru."
+    },
+    {
+      "id": "16",
+      "ecrit": "Alors Allah lui a montré Jérusalem, et il l'a décrite en la regardant.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a montré Jérusalem, et il l'a décrite en la regardant."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Subhan Allah : pour Allah, rien n'est difficile.",
+      "dit": [
+        [
+          "enreg",
+          "subhan_allah",
+          "Soubhane Allah"
+        ],
+        [
+          "fr",
+          ": pour"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", rien n'est difficile."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Pourquoi le Prophète ﷺ a-t-il pu faire un si long voyage en une seule nuit ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a-t-il pu faire un si long voyage en une seule nuit ?"
+        ]
+      ]
+    }
+  ]
+}

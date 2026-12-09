@@ -61,6 +61,43 @@
       ]
     },
     {
+      "id": "06b",
+      "ecrit": "Avec la kasra, la hamza de l'alif passe aussi dessous : إِ, i !",
+      "dit": [
+        [
+          "fr",
+          "Avec la kasra, la"
+        ],
+        [
+          "enreg",
+          "lettre_hamza",
+          "hamza"
+        ],
+        [
+          "fr",
+          "de l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "passe aussi dessous :"
+        ],
+        [
+          "enreg",
+          "syll_i",
+          "i"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
       "id": "07",
       "ecrit": "La damma est une petite boucle au-dessus, comme un petit و.",
       "dit": [

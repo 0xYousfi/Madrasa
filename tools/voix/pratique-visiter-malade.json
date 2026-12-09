@@ -1,0 +1,199 @@
+{
+  "video": "pratique-visiter-malade",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Un copain de ta classe a de la fièvre. Sa chaise est vide depuis deux jours.",
+      "dit": "Un copain de ta classe a de la fièvre. Sa chaise est vide depuis deux jours."
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ rendait visite aux malades.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "rendait visite aux malades."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Il entrait chez le malade.",
+      "dit": "Il entrait chez le malade."
+    },
+    {
+      "id": "04",
+      "ecrit": "Que va-t-il lui dire ?",
+      "dit": "Que va-t-il lui dire ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "Il lui disait : « La ba's, tahourun in cha Allah. »",
+      "dit": [
+        [
+          "fr",
+          "Il lui disait :"
+        ],
+        [
+          "enreg",
+          "la_bas_tahur",
+          "La bass, tahouroune in cha Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Cela veut dire : ce n'est pas grave, c'est une purification, si Allah le veut.",
+      "dit": [
+        [
+          "fr",
+          "Cela veut dire : ce n'est pas grave, c'est une purification, si"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "le veut."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Une parole courte, qui réconforte le cœur.",
+      "dit": "Une parole courte, qui réconforte le cœur."
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Prophète ﷺ a aussi dit une chose étonnante.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a aussi dit une chose étonnante."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Celui qui rend visite à un malade est dans la cueillette du Paradis.",
+      "dit": "Celui qui rend visite à un malade est dans la cueillette du Paradis."
+    },
+    {
+      "id": "10",
+      "ecrit": "Il y reste jusqu'à ce qu'il rentre chez lui !",
+      "dit": "Il y reste jusqu'à ce qu'il rentre chez lui !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Imagine : toute ta visite compte, de l'aller jusqu'au retour !",
+      "dit": "Imagine : toute ta visite compte, de l'aller jusqu'au retour !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "13",
+      "ecrit": "Ton copain est malade, et sa chaise est vide.",
+      "dit": "Ton copain est malade, et sa chaise est vide."
+    },
+    {
+      "id": "14",
+      "ecrit": "Avec Papa, tu peux aller le voir, ou l'appeler.",
+      "dit": "Avec Papa, tu peux aller le voir, ou l'appeler."
+    },
+    {
+      "id": "15",
+      "ecrit": "Tu peux aussi lui dessiner une carte.",
+      "dit": "Tu peux aussi lui dessiner une carte."
+    },
+    {
+      "id": "16",
+      "ecrit": "Et tu lui dis les mots du Prophète ﷺ.",
+      "dit": [
+        [
+          "fr",
+          "Et tu lui dis les mots du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "La ba's, tahourun in cha Allah !",
+      "dit": [
+        [
+          "enreg",
+          "la_bas_tahur",
+          "La bass, tahouroune in cha Allah"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Pourquoi le Prophète ﷺ disait-il « la ba's » au malade ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "disait-il"
+        ],
+        [
+          "enreg",
+          "la_bas",
+          "la bass"
+        ],
+        [
+          "fr",
+          "au malade ?"
+        ]
+      ]
+    }
+  ]
+}

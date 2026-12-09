@@ -1,0 +1,15 @@
+{
+ "note": "La difficulté suit le niveau du chemin, pas l'âge (décidé le 9 décembre 2026, docs/conception/niveaux-6-10.md). phrase_max : mots par phrase lue par l'enfant ; histoire_max : mots de l'histoire ; jeux : niveau des pauses-jeux.",
+ "niveaux": [
+  {"niveau": 1, "id": "graine", "phrase_max": 15, "histoire_max": 130, "jeux": [1, 2]},
+  {"niveau": 2, "id": "pousse", "phrase_max": 15, "histoire_max": 130, "jeux": [2, 3]},
+  {"niveau": 3, "id": "jeune-arbre", "phrase_max": 15, "histoire_max": 130, "jeux": [3, 4]},
+  {"niveau": 4, "id": "arbre-fleurs", "phrase_max": 15, "histoire_max": 130, "jeux": [4, 6]},
+  {"niveau": 5, "id": "arbre-fruits", "phrase_max": 15, "histoire_max": 130, "jeux": [6, 8]},
+  {"niveau": 6, "id": "grand-arbre", "phrase_max": 17, "histoire_max": 160, "jeux": [8, 9]},
+  {"niveau": 7, "phrase_max": 18, "histoire_max": 180, "jeux": [9, 10]},
+  {"niveau": 8, "phrase_max": 20, "histoire_max": 200, "jeux": [10, 11]},
+  {"niveau": 9, "phrase_max": 20, "histoire_max": 220, "jeux": [11, 12]},
+  {"niveau": 10, "phrase_max": 20, "histoire_max": 250, "jeux": [12, 12]}
+ ]
+}

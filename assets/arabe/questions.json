@@ -1,5 +1,5 @@
 {
- "note": "Questions écrites à la main pour les ateliers d'arabe (agent Enseignant d'arabe, relues par le Pédagogue). Lot 1 : ateliers a01 à a06. « bon » : l'index du bon choix. Voix : tools/voix/arabe.py (medias/audio/arabe/q/).",
+ "note": "Questions écrites à la main pour les ateliers d'arabe (agent Enseignant d'arabe, relues par le Pédagogue). Lot 1 : ateliers a01 à a06. « bon » : l'index du bon choix. Voix : tools/voix/arabe.py (medias/audio/arabe/q/). Atelier a16-qamar (niveau 6, ال lunaire) : 9 décembre 2026.",
  "questions": [
   {
    "id": "a01-01",
@@ -1828,6 +1828,312 @@
    "bon": 0,
    "explication": "salam commence par س.",
    "lettre": "sin"
+  },
+  {
+   "id": "a16-01",
+   "atelier": "a16-qamar",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "الْبَيْت",
+   "choix": [
+    "al-bayt",
+    "bayt",
+    "a-bayt"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ب, une lettre lunaire : on entend le ل. Al-bayt, la maison.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-02",
+   "atelier": "a16-qamar",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "الْقَلَم",
+   "choix": [
+    "al-qalam",
+    "qalam",
+    "a-qalam"
+   ],
+   "bon": 0,
+   "explication": "le ل porte un soukoun : on l'entend. Al-qalam, le crayon.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-03",
+   "atelier": "a16-qamar",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "الْجَمَل",
+   "choix": [
+    "al-djamal",
+    "djamal",
+    "a-djamal"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ج : on entend le ل. Al-djamal, le chameau.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a16-04",
+   "atelier": "a16-qamar",
+   "prompt": "Ajoute ال, « al », devant بَيْت. Quel mot obtiens-tu ?",
+   "affiche": null,
+   "choix": [
+    "الْبَيْت",
+    "الْبَاب",
+    "بَيْت"
+   ],
+   "bon": 0,
+   "explication": "ال devant بَيْت : الْبَيْت, al-bayt, la maison.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-05",
+   "atelier": "a16-qamar",
+   "prompt": "Ajoute ال, « al », devant قَمَر. Quel mot obtiens-tu ?",
+   "affiche": null,
+   "choix": [
+    "الْقَمَر",
+    "الْقَلَم",
+    "قَمَر"
+   ],
+   "bon": 0,
+   "explication": "ال devant قَمَر : الْقَمَر, al-qamar, la lune.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-06",
+   "atelier": "a16-qamar",
+   "prompt": "Regarde bien : lequel de ces mots n'a pas ال ?",
+   "affiche": null,
+   "choix": [
+    "قَلَم",
+    "الْقَلَم",
+    "الْقَمَر"
+   ],
+   "bon": 0,
+   "explication": "قَلَم n'a pas ال devant : il se lit qalam, un crayon.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-07",
+   "atelier": "a16-qamar",
+   "prompt": "Regarde la lettre juste après ال. Laquelle est-ce ?",
+   "affiche": "الْقَمَر",
+   "choix": [
+    "ق",
+    "ف",
+    "ك"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ق, une lettre lunaire : al-qamar.",
+   "lettre": "qaf"
+  },
+  {
+   "id": "a16-08",
+   "atelier": "a16-qamar",
+   "prompt": "Regarde la lettre juste après ال. Laquelle est-ce ?",
+   "affiche": "الْبَحْر",
+   "choix": [
+    "ب",
+    "ت",
+    "ن"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ب, une lettre lunaire : al-bahr, la mer.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a16-09",
+   "atelier": "a16-qamar",
+   "prompt": "Quel petit signe porte le ل dans ce mot ?",
+   "affiche": "الْقَمَر",
+   "choix": [
+    "Le soukoun",
+    "La fatha",
+    "La chadda"
+   ],
+   "bon": 0,
+   "explication": "le ل porte un soukoun : on l'entend, al-qamar.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-10",
+   "atelier": "a16-qamar",
+   "prompt": "Que veut dire ال devant un mot ?",
+   "affiche": null,
+   "choix": [
+    "« le » ou « la »",
+    "« et »",
+    "« un » ou « une »"
+   ],
+   "bon": 0,
+   "explication": "قَمَر, une lune ; الْقَمَر, la lune.",
+   "lettre": null
+  },
+  {
+   "id": "a16-11",
+   "atelier": "a16-qamar",
+   "prompt": "Que veut dire ce mot ?",
+   "affiche": "الْبَاب",
+   "choix": [
+    "la porte",
+    "la maison",
+    "la lune"
+   ],
+   "bon": 0,
+   "explication": "الْبَاب, al-bab : la porte.",
+   "lettre": null
+  },
+  {
+   "id": "a16-12",
+   "atelier": "a16-qamar",
+   "prompt": "Écoute : « al-bab ». Quel mot as-tu entendu ?",
+   "affiche": null,
+   "choix": [
+    "الْبَاب",
+    "بَاب",
+    "الْبَيْت"
+   ],
+   "bon": 0,
+   "explication": "al-bab s'écrit الْبَاب : ال, puis بَاب.",
+   "lettre": null
+  },
+  {
+   "id": "a16-13",
+   "atelier": "a16-qamar",
+   "prompt": "Écoute : « al-qamar ». Quel mot as-tu entendu ?",
+   "affiche": null,
+   "choix": [
+    "الْقَمَر",
+    "قَمَر",
+    "الْقَلَم"
+   ],
+   "bon": 0,
+   "explication": "al-qamar s'écrit الْقَمَر : ال, puis قَمَر.",
+   "lettre": null
+  },
+  {
+   "id": "a16-14",
+   "atelier": "a16-qamar",
+   "prompt": "Ce mot est dans la Fatiha. Comment se lit-il ?",
+   "affiche": "الْحَمْدُ",
+   "choix": [
+    "al-hamdou",
+    "hamdou",
+    "a-hamdou"
+   ],
+   "bon": 0,
+   "explication": "al-hamdou : la louange, au verset 2 de la Fatiha.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a16-15",
+   "atelier": "a16-qamar",
+   "prompt": "Ce mot est dans la sourate al-'Asr. Comment se lit-il ?",
+   "affiche": "الْعَصْر",
+   "choix": [
+    "al-'asr",
+    "'asr",
+    "a-'asr"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ع, une lettre lunaire : al-'asr.",
+   "lettre": "ayn"
+  },
+  {
+   "id": "a16-16",
+   "atelier": "a16-qamar",
+   "prompt": "Ce mot est dans la sourate al-Falaq. Comment se lit-il ?",
+   "affiche": "الْفَلَق",
+   "choix": [
+    "al-falaq",
+    "al-fil",
+    "falaq"
+   ],
+   "bon": 0,
+   "explication": "الْفَلَق se lit al-falaq : l'aube.",
+   "lettre": "fa"
+  },
+  {
+   "id": "a16-17",
+   "atelier": "a16-qamar",
+   "prompt": "Ce mot est dans la sourate al-Kawthar. Comment se lit-il ?",
+   "affiche": "الْكَوْثَر",
+   "choix": [
+    "al-kawthar",
+    "al-kitab",
+    "kawthar"
+   ],
+   "bon": 0,
+   "explication": "الْكَوْثَر se lit al-kawthar.",
+   "lettre": "kaf"
+  },
+  {
+   "id": "a16-18",
+   "atelier": "a16-qamar",
+   "prompt": "Dans ال, quelle lettre ne donne pas la main à l'autre ?",
+   "affiche": null,
+   "choix": [
+    "l'alif ا",
+    "le lam ل"
+   ],
+   "bon": 0,
+   "explication": "l'alif ne donne jamais la main à la lettre suivante.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a16-19",
+   "atelier": "a16-qamar",
+   "prompt": "Avec combien de lettres s'écrit ال ?",
+   "affiche": null,
+   "choix": [
+    "deux : ا et ل",
+    "une seule",
+    "trois"
+   ],
+   "bon": 0,
+   "explication": "ال, c'est deux lettres : l'alif, puis le lam.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a16-20",
+   "atelier": "a16-qamar",
+   "prompt": "Vrai ou faux : الْوَلَد veut dire « le garçon ».",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "الْوَلَد, al-walad : le garçon.",
+   "lettre": null
+  },
+  {
+   "id": "a16-21",
+   "atelier": "a16-qamar",
+   "prompt": "Écoute : « al-yad ». Que veut dire ce mot ?",
+   "affiche": null,
+   "choix": [
+    "la main",
+    "la mer",
+    "la lune"
+   ],
+   "bon": 0,
+   "explication": "al-yad, الْيَد : la main.",
+   "lettre": null
+  },
+  {
+   "id": "a16-22",
+   "atelier": "a16-qamar",
+   "prompt": "Quel mot veut dire « le livre » ?",
+   "affiche": null,
+   "choix": [
+    "الْكِتَاب",
+    "كِتَاب",
+    "الْكَوْثَر"
+   ],
+   "bon": 0,
+   "explication": "كِتَاب, un livre ; الْكِتَاب, le livre.",
+   "lettre": null
   }
  ]
 }

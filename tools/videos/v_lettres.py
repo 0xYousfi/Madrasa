@@ -315,6 +315,48 @@ def word_card(word, rid, picture, cx=W / 2, after=0.0, size=150):
     return draw
 
 
+def assad_hamza(c, t, d, m):
+    """أَسَد et son lion ; puis la hamza ء de l'alif surlignée en vert (08b) ; puis أُمّ, maman (08c)."""
+    peach(c)
+    k = ease(clamp01((t - m['08c'][0]) / 0.8)) if '08c' in m else 0.0
+    cards = [('أَسَد', '08', lion, lerp(W / 2, 900, k), 1.0)]
+    if k > 0:
+        cards.append(('أُمّ', '08c', heart, 380, k))
+    for word, rid, picture, cx, a in cards:
+        sc = pop(t, m[rid][0]) * 0.88 if rid in m else 0.88
+        if sc <= 0:
+            continue
+        c.save(); c.translate(cx, 420); c.scale(sc, sc)
+        c.drawRRect(skia.RRect.MakeRectXY(skia.Rect(-260, -230, 260, 230), 30, 30), paint(0xFFFFFF, int(255 * a)))
+        draw_word(c, word, 0, -40, 150, INK if a >= 1 else INK & 0xFFFFFF, hi=ORANGE, a=int(255 * a))
+        c.save(); c.translate(0, 120); picture(c, t); c.restore()
+        hb_a = appear(t, m, '08b', 0.2) if '08b' in m else 0.0
+        if hb_a > 0:   # la hamza, en vert, au-dessus de l'alif (la première lettre, à droite)
+            gl, w = shape(word, 150)
+            font = skia.Font(_font()[2], 150)
+            tops = []
+            for g, x, yy, cl, adv in gl:
+                if cl == 0:
+                    r = font.getPath(g).computeTightBounds()
+                    if r.width() > 0:
+                        tops.append((x + r.left(), x + r.right(), yy + r.top()))
+            if tops:
+                x0, x1, top = min(q[0] for q in tops), max(q[1] for q in tops), min(q[2] for q in tops)
+                hx, hy = -w / 2 + (x0 + x1) / 2, -40 + top + 22
+                c.drawCircle(hx, hy, 34, paint(0x26A05E, int(255 * hb_a), stroke=7))
+        c.restore()
+    hb_a = appear(t, m, '08b', 0.6) if '08b' in m else 0.0
+    if hb_a > 0 and k < 1:
+        a = hb_a * (1 - k)
+        draw_word(c, 'ء', 1150, 330, 130, 0x26A05E, a=int(255 * a))
+        label(c, 'hamza', 1150, 420, 40, 0x26A05E, a=int(255 * a))
+
+
+def heart(c, t):
+    p = skia.Path(); p.moveTo(0, 50); p.cubicTo(-80, -10, -40, -70, 0, -30); p.cubicTo(40, -70, 80, -10, 0, 50)
+    c.drawPath(p, paint(0xE8705F))
+
+
 def two_words(w1, w2):
     def draw(c, t, d, m):
         peach(c)
@@ -907,7 +949,7 @@ def plan(video):
             ('04_repeter', repeat('alif', '05'), ['05'], 0.4, 3.0, dict(top=True)),
             ('05_sens', direction, ['06'], 0.6, 1.0, dict(top=True)),
             ('06_allah', allah_word, ['07'], 0.6, 1.2, dict(top=True)),
-            ('07_assad', two_words(word_card('أَسَد', '08', lion), lambda *a: None), ['08'], 0.6, 1.6, dict(top=True)),
+            ('07_assad', assad_hamza, ['08', '08b', '08c'], 0.6, 1.6, dict(top=True)),
             ('08_retenir', R('ا : tout droit, comme un bâton !'), ['09'], 0.6, 1.8, dict(no_caption=True)),
             ('09_question', Q(['Quel mot commence par la lettre ا ?', 'Regarde bien à droite !'], 'alif'), ['10'], 0.5, 2.2,
              dict(no_caption=True, fade_out=0.8)),

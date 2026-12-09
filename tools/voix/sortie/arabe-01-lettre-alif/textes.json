@@ -8,5 +8,7 @@
  "07": "[[[\"fr\", \"L'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"est la première lettre du nom\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \".\"]], []]",
  "08": "[[[\"fr\", \"On la trouve aussi au début de\"], [\"enreg\", \"assad\", \"assad\"], [\"fr\", \", le lion.\"]], []]",
  "09": "[[[\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \": tout droit, comme un bâton !\"]], []]",
- "10": "[[[\"fr\", \"Quel mot commence par la lettre\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"? Regarde bien la première lettre, à droite.\"]], []]"
+ "10": "[[[\"fr\", \"Quel mot commence par la lettre\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"? Regarde bien la première lettre, à droite.\"]], []]",
+ "08b": "[[[\"fr\", \"Tu vois le petit signe\"], [\"enreg\", \"lettre_hamza\", \"hamza\"], [\"fr\", \"sur l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"? C'est la\"], [\"enreg\", \"lettre_hamza\", \"hamza\"], [\"fr\", \": avec elle, on entend l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \".\"]], []]",
+ "08c": "[[[\"fr\", \"Écoute : a, dans\"], [\"enreg\", \"assad\", \"assad\"], [\"fr\", \", ou, dans\"], [\"enreg\", \"oumm\", \"oumm\"], [\"fr\", \", maman.\"]], []]"
 }

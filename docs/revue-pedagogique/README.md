@@ -143,3 +143,18 @@ Les revues des leçons corrigées décrivent l'état **avant** corrections. Les 
 | [Je compte de 6 à 10](arabe-nombres-6-10.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
 | [Les lettres se donnent la main](arabe-lettres-se-lient.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
 | [Les voyelles longues](arabe-voyelles-longues.md) | Arabe | nouvelle chaîne (programme d'arabe) | 19 / 20 | Voix arabophone |
+
+## Le niveau 6, série 1 (9 décembre 2026)
+
+Limites du niveau 6 (`assets/niveaux.json`) : phrases de 17 mots, histoire de 160 mots. Chaque leçon a reçu une question « Remets dans l'ordre » (difficulté 3, écrite en `choix` tant que le format n'a pas de type `ordre`).
+
+| Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
+| --- | --- | --- | --- | --- |
+| [Le bien ne se perd jamais](croire-bien-ne-se-perd-pas.md) | Ma Foi | 18 / 20 (pas de question « ordre ») | 19 / 20 | Traduction de 4:40 (comité) |
+| [Ad-Duha](coran-ad-duha.md) | Coran | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | **Récitation par une vraie voix** ; traduction (comité) |
+| [ال : les lettres lunaires (+ atelier a16-qamar)](arabe-al-lunaire.md) | Arabe | 18 / 20 (pas de question « ordre » ; atelier : une question trop facile) | 19 / 20 | Voix arabophone ; voix de la question a16-06 à refaire |
+| [Le voyage de nuit : al-Isra](sira-isra.md) | Sira | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Comité : la prière avec les prophètes « cette nuit-là » ; passage d'Ibn Hicham |
+| [Tenir sa promesse](bon-caractere-promesse.md) | Bon Caractère | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Comité : « un enfant » (version d'Ahmad) |
+| [Rendre visite à un malade](pratique-visiter-malade.md) | Pratique | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Transcription « La ba's, tahourun » et voix (enseignant) |
+| [Houd rappelle les cadeaux d'Allah](coran-houd.md) | Coran | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Traduction (comité) ; aucune silhouette des 'Ad |
+| [La graine qui s'ouvre](creation-graine-s-ouvre.md) | Création | 18 / 20 (pas de question « ordre ») | 19 / 20 | Traduction de 6:95 (comité) |

@@ -1,5 +1,5 @@
 {
- "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité. Thème « phrases » : les phrases utiles à dire (« Je dis »).",
+ "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité. Thème « phrases » : les phrases utiles à dire (« Je dis »). Thème « al » : les mots avec ال lunaire (atelier a16-qamar, niveau 6), en écriture d'école ; les mots du Coran sont lus seuls, à la pause (الْحَمْدُ 1:2, الْفِيل 105:1, الْعَصْر 103:1, الْفَلَق 113:1, الْكَوْثَر 108:1).",
  "mots": [
   {
    "mot": "أَب",
@@ -1296,6 +1296,96 @@
    "dit": "ana bikhayr",
    "sens": "je vais bien",
    "theme": "phrases"
+  },
+  {
+   "mot": "الْقَمَر",
+   "dit": "al-qamar",
+   "sens": "la lune",
+   "theme": "al"
+  },
+  {
+   "mot": "الْبَيْت",
+   "dit": "al-bayt",
+   "sens": "la maison",
+   "theme": "al"
+  },
+  {
+   "mot": "الْبَاب",
+   "dit": "al-bab",
+   "sens": "la porte",
+   "theme": "al"
+  },
+  {
+   "mot": "الْكِتَاب",
+   "dit": "al-kitab",
+   "sens": "le livre",
+   "theme": "al"
+  },
+  {
+   "mot": "الْقَلَم",
+   "dit": "al-qalam",
+   "sens": "le crayon",
+   "theme": "al"
+  },
+  {
+   "mot": "الْوَلَد",
+   "dit": "al-walad",
+   "sens": "le garçon",
+   "theme": "al"
+  },
+  {
+   "mot": "الْجَمَل",
+   "dit": "al-djamal",
+   "sens": "le chameau",
+   "theme": "al"
+  },
+  {
+   "mot": "الْعِنَب",
+   "dit": "al-inab",
+   "sens": "le raisin",
+   "theme": "al"
+  },
+  {
+   "mot": "الْيَد",
+   "dit": "al-yad",
+   "sens": "la main",
+   "theme": "al"
+  },
+  {
+   "mot": "الْبَحْر",
+   "dit": "al-bahr",
+   "sens": "la mer",
+   "theme": "al"
+  },
+  {
+   "mot": "الْحَمْدُ",
+   "dit": "al-hamdou",
+   "sens": "la louange",
+   "theme": "al"
+  },
+  {
+   "mot": "الْفِيل",
+   "dit": "al-fil",
+   "sens": "l'éléphant",
+   "theme": "al"
+  },
+  {
+   "mot": "الْعَصْر",
+   "dit": "al-asr",
+   "sens": "le temps",
+   "theme": "al"
+  },
+  {
+   "mot": "الْفَلَق",
+   "dit": "al-falaq",
+   "sens": "l'aube",
+   "theme": "al"
+  },
+  {
+   "mot": "الْكَوْثَر",
+   "dit": "al-kawthar",
+   "sens": "le grand bien, une rivière du Paradis",
+   "theme": "al"
   }
  ]
 }

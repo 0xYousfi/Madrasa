@@ -1,0 +1,158 @@
+{
+  "video": "creation-graine-s-ouvre",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Maman pose dans ta main une graine de haricot. Elle est dure et sèche, comme un petit caillou.",
+      "dit": "Maman pose dans ta main une graine de haricot. Elle est dure et sèche, comme un petit caillou."
+    },
+    {
+      "id": "02",
+      "ecrit": "Regarde bien cette graine.",
+      "dit": "Regarde bien cette graine."
+    },
+    {
+      "id": "03",
+      "ecrit": "Elle ne bouge pas.",
+      "dit": "Elle ne bouge pas."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle ne mange pas.",
+      "dit": "Elle ne mange pas."
+    },
+    {
+      "id": "05",
+      "ecrit": "On dirait qu'elle dort.",
+      "dit": "On dirait qu'elle dort."
+    },
+    {
+      "id": "06",
+      "ecrit": "Pose-la sur du coton mouillé, ou dans la terre, et donne-lui un peu d'eau.",
+      "dit": "Pose-la sur du coton mouillé, ou dans la terre, et donne-lui un peu d'eau."
+    },
+    {
+      "id": "07",
+      "ecrit": "Que va-t-il se passer ?",
+      "dit": "Que va-t-il se passer ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Quelques jours plus tard, la graine s'ouvre !",
+      "dit": "Quelques jours plus tard, la graine s'ouvre !"
+    },
+    {
+      "id": "09",
+      "ecrit": "Une petite racine blanche descend.",
+      "dit": "Une petite racine blanche descend."
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis une tige verte monte vers la lumière.",
+      "dit": "Puis une tige verte monte vers la lumière."
+    },
+    {
+      "id": "11",
+      "ecrit": "Mais qui a ouvert la graine ?",
+      "dit": "Mais qui a ouvert la graine ?"
+    },
+    {
+      "id": "12",
+      "ecrit": "Ce n'est pas toi, ni Maman.",
+      "dit": "Ce n'est pas toi, ni Maman."
+    },
+    {
+      "id": "13",
+      "ecrit": "Dans le Coran, Allah dit que c'est Lui qui fend la graine et le noyau.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit que c'est Lui qui fend la graine et le noyau."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Le noyau, c'est le gros pépin dur, comme celui de la datte.",
+      "dit": "Le noyau, c'est le gros pépin dur, comme celui de la datte."
+    },
+    {
+      "id": "15",
+      "ecrit": "D'une graine toute sèche, Allah fait sortir une plante vivante.",
+      "dit": [
+        [
+          "fr",
+          "D'une graine toute sèche,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "fait sortir une plante vivante."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Et la plante, à son tour, donne de nouvelles graines.",
+      "dit": "Et la plante, à son tour, donne de nouvelles graines."
+    },
+    {
+      "id": "17",
+      "ecrit": "Les grands arbres ont commencé comme ça : par une petite graine.",
+      "dit": "Les grands arbres ont commencé comme ça : par une petite graine."
+    },
+    {
+      "id": "18",
+      "ecrit": "Toi aussi, sur ton chemin, tu as commencé par la graine.",
+      "dit": "Toi aussi, sur ton chemin, tu as commencé par la graine."
+    },
+    {
+      "id": "19",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "20",
+      "ecrit": "Tu arroses, tu attends, tu regardes.",
+      "dit": "Tu arroses, tu attends, tu regardes."
+    },
+    {
+      "id": "21",
+      "ecrit": "C'est Allah qui ouvre la graine.",
+      "dit": [
+        [
+          "fr",
+          "C'est"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "qui ouvre la graine."
+        ]
+      ]
+    },
+    {
+      "id": "22",
+      "ecrit": "Pourquoi la graine s'ouvre-t-elle, d'après le Coran ?",
+      "dit": "Pourquoi la graine s'ouvre-t-elle, d'après le Coran ?"
+    }
+  ]
+}

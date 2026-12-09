@@ -1,0 +1,139 @@
+{
+  "id": "croire-bien-ne-se-perd-pas",
+  "video": "croire-bien-ne-se-perd-pas",
+  "universe": "croire",
+  "order": 11,
+  "age_group": "6-7",
+  "title": "Le bien ne se perd jamais",
+  "value": {
+    "name": "'Adl et Karam",
+    "meaning": "Allah est juste et généreux : Il multiplie le bien"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu as fait un beau dessin pour Mamie. Mais elle est repartie avant que tu le donnes. Ce bien est-il perdu ?",
+    "illustration": "dessin_tiroir",
+    "illustration_alt": "Un dessin plié, posé dans un tiroir ouvert, avec un crayon à côté"
+  },
+  "story": "Ton dessin pour Mamie est resté dans le tiroir. Alors, ce bien est-il perdu ? Écoute ce qu'Allah dit dans le Coran. Allah ne fait de tort à personne, pas même du poids d'un atome. Un atome, c'est une chose toute petite, presque rien. Et une bonne action, Allah la multiplie. Le Prophète ﷺ nous a appris comment. Celui qui veut faire un bien sans pouvoir le faire : Allah l'écrit déjà. Il l'écrit comme un bien complet ! Celui qui fait le bien : Allah l'écrit comme dix bonnes actions. Et jusqu'à sept cents, et même bien plus ! Alors, devine : ton dessin compte-t-il ? Oui, car ton cœur a voulu ce bien. Et quand tu le donnes à Mamie, il compte encore plus. **Un bien, Allah le multiplie.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 40",
+      "note": "Allah ne fait aucun tort, fût-ce du poids d'un atome ; s'il s'agit d'une bonne action, Il la multiplie et donne de Sa part une immense récompense. Sens selon as-Sa'di, relu (vérifié) : rien n'est retiré des bonnes actions ni ajouté aux mauvaises ; la bonne action est multipliée jusqu'à dix fois et plus. As-Sa'di ne définit pas « dharra » : on dit « une chose toute petite », sans comparaison savante. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 6491, hadith d'Ibn 'Abbas (hadith qudsi)",
+      "note": "Celui qui veut faire une bonne action et ne la fait pas, Allah l'écrit auprès de Lui comme une bonne action complète ; s'il la fait, Allah l'écrit de dix bonnes actions jusqu'à sept cents fois, et bien plus. « فمن هم بحسنة فلم يعملها كتبها الله له عنده حسنة كاملة … عشر حسنات إلى سبعمائة ضعف إلى أضعاف كثيرة ». Numéro et texte arabe relus (vérifié, sunnah.com). « Sans pouvoir le faire » restreint le texte (« et ne la fait pas ») sans rien ajouter."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 131, hadith d'Ibn 'Abbas",
+      "note": "Même hadith que ci-dessus (vérifié, sunnah.com)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi ton dessin, pas encore donné, n'est-il pas perdu ?",
+    "choices": [
+      {
+        "text": "Parce que ton cœur a voulu faire ce bien",
+        "correct": true,
+        "feedback": "Oui ! Un bien voulu, Allah l'écrit déjà comme un bien complet."
+      },
+      {
+        "text": "Parce que Mamie l'a vu en cachette",
+        "correct": false,
+        "feedback": "Mamie ne l'a pas vu ! Mais Quelqu'un connaît ton cœur. Qui ?"
+      },
+      {
+        "text": "Il est perdu, puisqu'il n'est pas donné",
+        "correct": false,
+        "feedback": "On pourrait le croire ! Mais qu'écrit Allah pour un bien qu'on a voulu faire ?"
+      },
+      {
+        "text": "Parce qu'Allah compte seulement les grands biens",
+        "correct": false,
+        "feedback": "Même du poids d'un atome, rien ne se perd ! Pourquoi alors ton dessin compte-t-il ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quand tu fais une bonne action, comment Allah l'écrit-Il ?",
+      "choices": [
+        {
+          "text": "Comme dix bonnes actions, et parfois bien plus",
+          "correct": true,
+          "feedback": "Oui ! Jusqu'à sept cents, et même plus."
+        },
+        {
+          "text": "Comme une seule bonne action",
+          "correct": false,
+          "feedback": "Allah fait plus que ça ! Il la multiplie. Par combien ?"
+        },
+        {
+          "text": "Seulement si quelqu'un la voit",
+          "correct": false,
+          "feedback": "Allah voit tout, même ce que personne ne voit. Comment l'écrit-Il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Allah fait un tout petit tort aux gens, du poids d'un atome.",
+      "vrai": false,
+      "feedback": "C'est faux : Allah ne fait de tort à personne, pas même du poids d'un atome."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Tu voulais aider un ami, mais il est parti avant. Que se passe-t-il ?",
+      "choices": [
+        {
+          "text": "Allah écrit déjà ce bien, comme un bien complet",
+          "correct": true,
+          "feedback": "Oui ! Ton cœur l'a voulu : il est écrit."
+        },
+        {
+          "text": "Rien, puisque tu n'as pas aidé",
+          "correct": false,
+          "feedback": "Et pourtant, ton cœur l'a voulu ! Qu'écrit Allah ?"
+        },
+        {
+          "text": "Allah l'écrit comme dix bonnes actions",
+          "correct": false,
+          "feedback": "Dix, c'est pour le bien qu'on fait vraiment. Et pour le bien voulu ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre, du plus petit au plus grand : comment Allah écrit-Il le bien ?",
+      "choices": [
+        {
+          "text": "Un bien voulu : un bien complet ; un bien fait : dix ; et jusqu'à sept cents",
+          "correct": true,
+          "feedback": "Oui ! Voulu, il compte déjà. Fait, il compte dix fois, et jusqu'à sept cents."
+        },
+        {
+          "text": "Un bien fait : un seul ; un bien voulu : dix ; et jusqu'à sept cents",
+          "correct": false,
+          "feedback": "Tu as inversé ! Lequel compte dix fois : le bien voulu ou le bien fait ?"
+        },
+        {
+          "text": "Sept cents d'abord, puis dix, puis un bien complet",
+          "correct": false,
+          "feedback": "C'est l'ordre à l'envers ! Commence par le plus petit : le bien voulu."
+        }
+      ]
+    }
+  ],
+  "mission": "Cette semaine, chaque soir, dis à Papa ou à Maman un bien que tu as fait ou voulu faire.",
+  "parent_tip": "Chaque soir, écoutez le bien de la journée, même celui qui n'a pas pu se faire, et dites : « Allah l'a écrit. » Le même hadith ajoute qu'une mauvaise action qu'on décide de ne pas faire est aussi écrite comme un bien : vous pouvez le dire aux plus grands."
+}

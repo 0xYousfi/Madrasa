@@ -210,3 +210,14 @@ lecon:arabe-nombres-1-5
 lecon:arabe-nombres-6-10
 lecon:arabe-lettres-se-lient
 lecon:arabe-voyelles-longues
+niveau:grand-arbre
+lecon:croire-bien-ne-se-perd-pas
+lecon:coran-ad-duha
+lecon:arabe-al-lunaire
+atelier:a16-qamar
+lecon:sira-isra
+pause:grand-arbre-1
+lecon:bon-caractere-promesse
+lecon:pratique-visiter-malade
+lecon:coran-houd
+lecon:creation-graine-s-ouvre

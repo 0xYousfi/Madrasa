@@ -195,6 +195,22 @@ class Arabe {
     return [for (final m in mots) if (ok.contains(lettresDu(m.mot).first)) m];
   }
 
+  /// L'atelier qui fait lire les mots avec ال lunaire (thème « al » de mots.json, niveau 6).
+  static const atelierAl = 'a16-qamar';
+
+  /// Les mots d'un atelier (ou de « Je me souviens », sans atelier) : les mots avec ال ne
+  /// viennent pas avant l'atelier الْقَمَر ; dans cet atelier, on ne travaille qu'eux ; après
+  /// lui, tous les mots.
+  Arabe motsPour(AtelierDef? def) {
+    final al = ateliers.indexWhere((a) => a.id == atelierAl);
+    final ici = def == null ? -1 : ateliers.indexWhere((a) => a.id == def.id);
+    if (al < 0 || ici > al) return this;
+    final garde = ici == al
+        ? [for (final m in mots) if (m.theme == 'al') m]
+        : [for (final m in mots) if (m.theme != 'al') m];
+    return Arabe(lettres, garde, questions, ateliers, voixArabe, reussi, exercices);
+  }
+
   /// Deux lettres qu'on peut mettre ensemble dans un exercice d'écoute.
   bool distinctesAlOreille(Lettre a, Lettre b) => voixArabe ? a.id != b.id : a.oreille != b.oreille;
 }

@@ -27,6 +27,7 @@ flutter:
   assets:
     - assets/lessons/
     - assets/path.json
+    - assets/niveaux.json
     - assets/contenu.json
     - assets/frise.json
     - assets/tresors.json

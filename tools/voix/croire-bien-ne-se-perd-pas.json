@@ -1,0 +1,185 @@
+{
+  "video": "croire-bien-ne-se-perd-pas",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu as fait un beau dessin pour Mamie. Mais elle est repartie avant que tu le donnes. Ce bien est-il perdu ?",
+      "dit": "Tu as fait un beau dessin pour Mamie. Mais elle est repartie avant que tu le donnes. Ce bien est-il perdu ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Ton dessin pour Mamie est resté dans le tiroir.",
+      "dit": "Ton dessin pour Mamie est resté dans le tiroir."
+    },
+    {
+      "id": "03",
+      "ecrit": "Alors, ce bien est-il perdu ?",
+      "dit": "Alors, ce bien est-il perdu ?"
+    },
+    {
+      "id": "04",
+      "ecrit": "Écoute ce qu'Allah dit dans le Coran.",
+      "dit": [
+        [
+          "fr",
+          "Écoute ce qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "dit dans le Coran."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah ne fait de tort à personne, pas même du poids d'un atome.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ne fait de tort à personne, pas même du poids d'un atome."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Un atome, c'est une chose toute petite, presque rien.",
+      "dit": "Un atome, c'est une chose toute petite, presque rien."
+    },
+    {
+      "id": "07",
+      "ecrit": "Et une bonne action, Allah la multiplie.",
+      "dit": [
+        [
+          "fr",
+          "Et une bonne action,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "la multiplie."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Le Prophète ﷺ nous a appris comment.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "nous a appris comment."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Celui qui veut faire un bien sans pouvoir le faire : Allah l'écrit déjà.",
+      "dit": [
+        [
+          "fr",
+          "Celui qui veut faire un bien sans pouvoir le faire :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'écrit déjà."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il l'écrit comme un bien complet !",
+      "dit": "Il l'écrit comme un bien complet !"
+    },
+    {
+      "id": "11",
+      "ecrit": "Celui qui fait le bien : Allah l'écrit comme dix bonnes actions.",
+      "dit": [
+        [
+          "fr",
+          "Celui qui fait le bien :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'écrit comme dix bonnes actions."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et jusqu'à sept cents, et même bien plus !",
+      "dit": "Et jusqu'à sept cents, et même bien plus !"
+    },
+    {
+      "id": "13",
+      "ecrit": "Alors, devine : ton dessin compte-t-il ?",
+      "dit": "Alors, devine : ton dessin compte-t-il ?"
+    },
+    {
+      "id": "14",
+      "ecrit": "Oui, car ton cœur a voulu ce bien.",
+      "dit": "Oui, car ton cœur a voulu ce bien."
+    },
+    {
+      "id": "15",
+      "ecrit": "Et quand tu le donnes à Mamie, il compte encore plus.",
+      "dit": "Et quand tu le donnes à Mamie, il compte encore plus."
+    },
+    {
+      "id": "16",
+      "ecrit": "Un bien, Allah le multiplie.",
+      "dit": [
+        [
+          "fr",
+          "Un bien,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "le multiplie."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Pourquoi ton dessin, pas encore donné, n'est-il pas perdu ?",
+      "dit": "Pourquoi ton dessin, pas encore donné, n'est-il pas perdu ?"
+    }
+  ]
+}

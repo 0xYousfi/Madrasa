@@ -1,0 +1,148 @@
+{
+  "video": "bon-caractere-promesse",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu as promis à Maman de ranger tes jouets avant le dîner. Mais dehors, tes copains t'appellent pour jouer !",
+      "dit": "Tu as promis à Maman de ranger tes jouets avant le dîner. Mais dehors, tes copains t'appellent pour jouer !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un jour, le Prophète ﷺ était assis dans une maison.",
+      "dit": [
+        [
+          "fr",
+          "Un jour, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "était assis dans une maison."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "La maman de la maison a appelé son fils, un enfant.",
+      "dit": "La maman de la maison a appelé son fils, un enfant."
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle lui a dit de venir : elle allait lui donner quelque chose.",
+      "dit": "Elle lui a dit de venir : elle allait lui donner quelque chose."
+    },
+    {
+      "id": "05",
+      "ecrit": "Que va faire le Prophète ﷺ ?",
+      "dit": [
+        [
+          "fr",
+          "Que va faire le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Il a demandé à la maman ce qu'elle voulait lui donner.",
+      "dit": "Il a demandé à la maman ce qu'elle voulait lui donner."
+    },
+    {
+      "id": "07",
+      "ecrit": "Elle a répondu : des dattes.",
+      "dit": "Elle a répondu : des dattes."
+    },
+    {
+      "id": "08",
+      "ecrit": "Alors il lui a appris une chose importante.",
+      "dit": "Alors il lui a appris une chose importante."
+    },
+    {
+      "id": "09",
+      "ecrit": "Si elle ne lui avait rien donné, cela aurait été écrit comme un mensonge.",
+      "dit": "Si elle ne lui avait rien donné, cela aurait été écrit comme un mensonge."
+    },
+    {
+      "id": "10",
+      "ecrit": "Une promesse compte, même petite, même faite à un enfant.",
+      "dit": "Une promesse compte, même petite, même faite à un enfant."
+    },
+    {
+      "id": "11",
+      "ecrit": "Dans le Coran, Allah nous demande de tenir nos engagements.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "nous demande de tenir nos engagements."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il dit qu'on nous demandera si nous les avons tenus.",
+      "dit": "Il dit qu'on nous demandera si nous les avons tenus."
+    },
+    {
+      "id": "13",
+      "ecrit": "Tenir sa promesse, c'est parfois difficile.",
+      "dit": "Tenir sa promesse, c'est parfois difficile."
+    },
+    {
+      "id": "14",
+      "ecrit": "On préférerait jouer, ou faire autre chose.",
+      "dit": "On préférerait jouer, ou faire autre chose."
+    },
+    {
+      "id": "15",
+      "ecrit": "Mais celui qui tient parole, on peut lui faire confiance.",
+      "dit": "Mais celui qui tient parole, on peut lui faire confiance."
+    },
+    {
+      "id": "16",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "17",
+      "ecrit": "Tes copains t'appellent, et tu as promis à Maman.",
+      "dit": "Tes copains t'appellent, et tu as promis à Maman."
+    },
+    {
+      "id": "18",
+      "ecrit": "Que vas-tu faire ?",
+      "dit": "Que vas-tu faire ?"
+    },
+    {
+      "id": "19",
+      "ecrit": "Ce que je promets, je le fais.",
+      "dit": "Ce que je promets, je le fais."
+    },
+    {
+      "id": "20",
+      "ecrit": "Pourquoi la maman devait-elle vraiment donner les dattes à son fils ?",
+      "dit": "Pourquoi la maman devait-elle vraiment donner les dattes à son fils ?"
+    }
+  ]
+}

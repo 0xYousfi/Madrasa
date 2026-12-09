@@ -259,3 +259,30 @@ Les autres mots de ces leçons sont déjà dans le tableau du haut (`allah`, `sa
 | `buu_long` | bū (بُو), son long : deux temps | la syllabe longue « bouu » | Les voyelles longues |
 
 Pour `baa_long`, `bii_long` et `buu_long`, enregistrer aussi `syll_ba`, `syll_bi`, `syll_bu` (déjà au tableau) avec la même voix : l'enfant doit entendre deux durées nettes, court puis long.
+
+## À enregistrer (la hamza, 9 décembre 2026)
+
+| Fichier | Mot arabe voyellé | Sens | Vidéos |
+| --- | --- | --- | --- |
+| `lettre_hamza` | hamza (هَمْزَة), le nom du signe ء | la hamza | Lettre ا, Les voyelles |
+| `oumm` | umm (أُمّ), le م doublé | maman | Lettre ا |
+| `syll_i` | i (إِ), la hamza et la kasra sous l'alif | la syllabe « i » | Les voyelles |
+
+## À enregistrer (niveau 6, série 1)
+
+Les autres mots de ces leçons sont déjà dans les tableaux du haut (`allah`, `saw`, `jibril`, `nouh`, `alhamdulillah`, `qamar`, `qul`, `sukun`, `al_fil`, `lettre_alif`, `lettre_lam`, `lettre_qaf`, `lettre_ha`, `lettre_fa`). Les versets d'ad-Duha (93:1-11) sont récités par al-Hudhaify (`assets/audio/quran/`).
+
+| Fichier | Mot arabe voyellé | Sens | Vidéos |
+| --- | --- | --- | --- |
+| `ad_duha` | aḍ-Ḍuḥā (الضُّحَى), le nom de la sourate | la lumière du matin | Ad-Duha |
+| `al_isra` | al-Isrāʾ (الْإِسْرَاء), le nom de la sourate | le voyage de nuit | Le voyage de nuit : al-Isra |
+| `hijra` | al-Hijra (الْهِجْرَة) | l'émigration à Médine | Le voyage de nuit : al-Isra |
+| `raka` | rakʿa (رَكْعَة), avec le ع | une unité de prière | Le voyage de nuit : al-Isra |
+| `subhan_allah` | subḥāna Llāh (سُبْحَانَ اللَّه) | gloire à Allah | Le voyage de nuit : al-Isra |
+| `la_bas_tahur` | lā baʾsa, ṭahūrun in shāʾa Llāh (لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّه) | ce n'est pas grave, c'est une purification, si Allah le veut | Rendre visite à un malade |
+| `la_bas` | lā baʾs (لَا بَأْسَ) | ce n'est pas grave | Rendre visite à un malade |
+| `houd` | Hūd (هُود) | le prophète Houd | Houd rappelle les cadeaux d'Allah |
+| `ad_peuple` | ʿĀd (عَاد), avec le ع | le peuple de Houd | Houd rappelle les cadeaux d'Allah |
+| `al` | al (الْ), le ل avec soukoun : on l'entend | « le », « la » | ال : les lettres lunaires |
+| `al_qamar` | al-qamar (الْقَمَر), le ل bien entendu | la lune | ال : les lettres lunaires |
+| `al_hamdu` | al-ḥamdu (الْحَمْدُ), seul, sans « lillāh » | la louange | ال : les lettres lunaires |

@@ -1,0 +1,139 @@
+{
+  "id": "bon-caractere-promesse",
+  "video": "bon-caractere-promesse",
+  "universe": "bon_caractere",
+  "order": 17,
+  "age_group": "6-7",
+  "title": "Tenir sa promesse",
+  "value": {
+    "name": "Wafa'",
+    "meaning": "tenir ce qu'on a promis"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu as promis à Maman de ranger tes jouets avant le dîner. Mais dehors, tes copains t'appellent pour jouer !",
+    "illustration": "promesse_datte",
+    "illustration_alt": "Une petite coupelle avec quelques dattes, posée sur une table basse"
+  },
+  "story": "Un jour, le Prophète ﷺ était assis dans une maison. La maman de la maison a appelé son fils, un enfant. Elle lui a dit de venir : elle allait lui donner quelque chose. Que va faire le Prophète ﷺ ? Il a demandé à la maman ce qu'elle voulait lui donner. Elle a répondu : des dattes. Alors il lui a appris une chose importante. Si elle ne lui avait rien donné, cela aurait été écrit comme un mensonge. Une promesse compte, même petite, même faite à un enfant. Dans le Coran, Allah nous demande de tenir nos engagements. Il dit qu'on nous demandera si nous les avons tenus. Tenir sa promesse, c'est parfois difficile. On préférerait jouer, ou faire autre chose. Mais celui qui tient parole, on peut lui faire confiance. Et toi ? Tes copains t'appellent, et tu as promis à Maman. Que vas-tu faire ? **Ce que je promets, je le fais.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Isra (17), verset 34",
+      "note": "« Et tenez l'engagement, car on sera interrogé sur l'engagement. » Sens selon as-Sa'di : on sera interrogé sur l'engagement, tenu ou non (vérifié). Seule la fin du verset est utilisée (le début parle des biens de l'orphelin). Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ma'ida (5), verset 1",
+      "note": "« Ô vous qui croyez, remplissez vos engagements. » Vérifié dans le plan des niveaux 6-10. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sunan Abi Dawud 4991, hadith de 'Abdullah ibn 'Amir",
+      "note": "Sa mère l'appelle en promettant de lui donner quelque chose, alors que le Prophète ﷺ est assis chez eux ; il lui demande ce qu'elle voulait donner « أعطيه تمرا » : des dattes (تمر, et non une seule تمرة) ; « أما إنك لو لم تعطيه شيئا كتبت عليك كذبة ». Texte et jugement relus : hasan selon al-Albani (vérifié, sunnah.com). « Un enfant » : le texte d'Abu Dawud ne dit pas son âge ; d'autres versions (Ahmad) disent « j'étais un enfant », à vérifier par le comité."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi la maman devait-elle vraiment donner les dattes à son fils ?",
+    "choices": [
+      {
+        "text": "Parce qu'elle l'avait promis, et une promesse se tient",
+        "correct": true,
+        "feedback": "Oui ! Même une petite promesse à un enfant compte pour Allah."
+      },
+      {
+        "text": "Parce que les dattes sont très bonnes",
+        "correct": false,
+        "feedback": "C'est vrai, elles sont délicieuses ! Mais qu'avait-elle dit à son fils ?"
+      },
+      {
+        "text": "Parce que sinon, l'enfant allait pleurer",
+        "correct": false,
+        "feedback": "Peut-être… Mais le Prophète ﷺ a parlé d'autre chose. De quoi ?"
+      },
+      {
+        "text": "Parce que son fils avait faim",
+        "correct": false,
+        "feedback": "L'histoire ne parle pas de faim. Qu'avait dit la maman à son fils ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que voulait donner la maman à son fils ?",
+      "choices": [
+        {
+          "text": "Des dattes",
+          "correct": true,
+          "feedback": "Oui ! Une toute petite chose, mais une vraie promesse."
+        },
+        {
+          "text": "Un jouet",
+          "correct": false,
+          "feedback": "Non. C'était quelque chose à manger. Quoi ?"
+        },
+        {
+          "text": "Un morceau de pain",
+          "correct": false,
+          "feedback": "Presque : c'était à manger, mais pas du pain. Quoi ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Une petite promesse faite à un enfant, ça ne compte pas.",
+      "vrai": false,
+      "feedback": "C'est faux : le Prophète ﷺ a montré qu'elle compte, même pour quelques dattes."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Que nous demande Allah dans le Coran, à propos des engagements ?",
+      "choices": [
+        {
+          "text": "De les tenir, car on nous demandera si nous les avons tenus",
+          "correct": true,
+          "feedback": "Oui ! Une promesse, on la tient jusqu'au bout."
+        },
+        {
+          "text": "De ne jamais rien promettre",
+          "correct": false,
+          "feedback": "Non. On peut promettre. Mais ensuite, que faut-il faire ?"
+        },
+        {
+          "text": "De les tenir seulement avec les grands",
+          "correct": false,
+          "feedback": "Non. Souviens-toi des dattes : même avec un enfant !"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets l'histoire dans l'ordre.",
+      "choices": [
+        {
+          "text": "La maman appelle son fils, le Prophète ﷺ la questionne, puis il lui apprend la leçon",
+          "correct": true,
+          "feedback": "Oui ! D'abord l'appel, puis la question, puis la leçon."
+        },
+        {
+          "text": "Le Prophète ﷺ apprend la leçon, puis la maman appelle son fils",
+          "correct": false,
+          "feedback": "La leçon vient à la fin ! Que fait la maman au début ?"
+        },
+        {
+          "text": "Le Prophète ﷺ pose une question, puis la maman appelle son fils",
+          "correct": false,
+          "feedback": "Il a posé sa question après l'appel. Qui parle en premier ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, fais une petite promesse à Papa ou à Maman, et tiens-la avant le coucher.",
+  "parent_tip": "Le Prophète ﷺ a appris à une maman à tenir sa promesse, même pour quelques dattes (Abu Dawud 4991, hasan selon al-Albani). Le plus fort exemple, c'est le vôtre : promettez peu, et tenez ce que vous promettez à votre enfant. Si vous ne pouvez pas, expliquez-lui pourquoi et demandez-lui pardon. Ce soir, demandez-lui : « Quelle promesse as-tu tenue aujourd'hui ? »"
+}

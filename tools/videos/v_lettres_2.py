@@ -226,6 +226,18 @@ def vowel(word, sound, rid, x=W / 2, size=300):
     return draw
 
 
+def kasra_hamza(c, t, d, m):
+    """بِ, bi ; puis (06b) la hamza de l'alif passe aussi dessous : إِ, i."""
+    peach(c)
+    k = appear(t, m, '06b', 0.2) if '06b' in m else 0.0
+    x = V.lerp(W / 2, 880, k)
+    draw_word(c, 'بِ', x, 440, 300, INK, hi=ORANGE)
+    label(c, 'bi', x, 700, 70, a=int(255 * appear(t, m, '06', 0.2)))
+    if k > 0:
+        draw_word(c, 'إِ', 400, 440, 300, 0x26A05E, a=int(255 * k))
+        label(c, 'i', 400, 700, 70, a=int(255 * k))
+
+
 def mute_ba(c, t, d, m):
     peach(c)
     draw_word(c, 'ب', W / 2, 470, 300, mix(INK, 0xFFFFFF, 0.4))
@@ -248,7 +260,7 @@ def plan_voyelles(film):
         ('01_situation', sit_coran, ['01'], 0.8, 0.8, dict(top=True)),
         ('02_muette', mute_ba, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
         ('03_fatha', vowel('بَ', 'ba', '04'), ['03', '04'], 0.6, 0.8, dict(top=True)),
-        ('04_kasra', vowel('بِ', 'bi', '06'), ['05', '06'], 0.6, 0.8, dict(top=True)),
+        ('04_kasra', kasra_hamza, ['05', '06', '06b'], 0.6, 0.8, dict(top=True)),
         ('05_damma', vowel('بُ', 'bou', '08'), ['07', '08'], 0.6, 0.8, dict(top=True)),
         ('06_lire', three_rows([('بَ', 'ba'), ('بِ', 'bi'), ('بُ', 'bou')], '09'), ['09', '10'], 0.6, 0.8, dict(top=True)),
         ('07_essaie', three_rows([('تَ', 'ta'), ('تِ', 'ti'), ('تُ', 'tou')], '11'), ['11'], 0.4, 3.0, dict(top=True)),
