@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -5,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../models/tresors.dart';
 import '../theme.dart';
 import 'journey_map.dart' show Review;
+import 'niche.dart';
 import 'voix.dart';
 
 /// Les icônes des trésors (champ « icone » de assets/tresors.json).
@@ -117,7 +120,14 @@ class _TresorAnnonceurState extends State<TresorAnnonceur> {
     _ouvert = true;
     HapticFeedback.mediumImpact();
     Voix.jouer([t.voixAnnonce]);
-    await showDialog<void>(context: context, builder: (_) => _Annonce(tresor: t));
+    await showGeneralDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      barrierColor: Colors.transparent,
+      transitionDuration: const Duration(milliseconds: 250),
+      pageBuilder: (_, __, ___) => AnnonceTresor(tresor: t),
+      transitionBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
+    );
     _ouvert = false;
     tresors.annonce(id);
   }
@@ -126,62 +136,199 @@ class _TresorAnnonceurState extends State<TresorAnnonceur> {
   Widget build(BuildContext context) => widget.child;
 }
 
-class _Annonce extends StatelessWidget {
-  const _Annonce({required this.tresor});
+/// Un trésor trouvé (maquette 6) : la même niche que la salle aux trésors, en grand.
+/// Elle s'ouvre, le trésor monte dans la lumière, puis la plaque dorée glisse avec son nom
+/// arabe. Derrière, des rayons tournent lentement et des étincelles brillent.
+class AnnonceTresor extends StatefulWidget {
+  const AnnonceTresor({super.key, required this.tresor});
 
   final Tresor tresor;
 
   @override
+  State<AnnonceTresor> createState() => _AnnonceTresorState();
+}
+
+class _AnnonceTresorState extends State<AnnonceTresor> with TickerProviderStateMixin {
+  late final AnimationController _entree =
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 1600))..forward();
+  late final AnimationController _rayons = AnimationController(vsync: this, duration: const Duration(seconds: 16));
+  bool _demarre = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_demarre) return;
+    _demarre = true;
+    if (MediaQuery.of(context).disableAnimations) {
+      _entree.value = 1;
+    } else {
+      _rayons.repeat();
+    }
+  }
+
+  @override
+  void dispose() {
+    _entree.dispose();
+    _rayons.dispose();
+    super.dispose();
+  }
+
+  double _phase(double debut, double fin, [Curve courbe = Curves.easeOut]) =>
+      courbe.transform(((_entree.value - debut) / (fin - debut)).clamp(0.0, 1.0));
+
+  @override
   Widget build(BuildContext context) {
-    return Dialog(
-      backgroundColor: Colors.white,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(22, 24, 22, 18),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
+    final t = widget.tresor;
+    return Material(
+      color: Colors.transparent,
+      child: Container(
+        decoration: const BoxDecoration(
+          gradient: RadialGradient(
+            center: Alignment(0, -0.28),
+            radius: 1.1,
+            colors: [Color(0xFF2F6F62), vertProfond, Color(0xFF143832)],
+            stops: [0, 0.55, 1],
+          ),
+        ),
+        child: Stack(
           children: [
-            Text('Tu as trouvé un trésor !', textAlign: TextAlign.center, style: titleStyle(22, color: couleurTresor)),
-            const SizedBox(height: 14),
-            TweenAnimationBuilder<double>(
-              tween: Tween(begin: 0.4, end: 1),
-              duration: const Duration(milliseconds: 700),
-              curve: Curves.elasticOut,
-              builder: (context, s, child) => Transform.scale(scale: s, child: child),
-              child: Container(
-                width: 96,
-                height: 96,
-                decoration: const BoxDecoration(color: fondTresor, shape: BoxShape.circle),
-                child: Icon(iconeTresor(tresor.icone), size: 52, color: couleurTresor),
+            const Positioned.fill(child: CustomPaint(painter: ZelligePainter(couleur: Color(0xFFFFE7A0), opacite: 0.07))),
+            SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(22, 22, 22, 22),
+                child: AnimatedBuilder(
+                  animation: Listenable.merge([_entree, _rayons]),
+                  builder: (context, _) {
+                    final ouvre = _phase(0, 0.3);
+                    final monte = _phase(0.2, 0.7, Curves.easeOutBack);
+                    final plaque = _phase(0.55, 1);
+                    return Column(
+                      children: [
+                        Text('TU AS TROUVÉ UN TRÉSOR !',
+                            textAlign: TextAlign.center,
+                            style: bodyStyle(15, weight: FontWeight.w800, color: const Color(0xFFFFD25A))
+                                .copyWith(letterSpacing: 1.2)),
+                        const Spacer(),
+                        SizedBox(
+                          width: 320,
+                          height: 320,
+                          child: Stack(
+                            alignment: Alignment.bottomCenter,
+                            children: [
+                              Positioned.fill(
+                                child: Transform.rotate(
+                                  angle: _rayons.value * 2 * math.pi,
+                                  child: const CustomPaint(painter: _RayonsPainter()),
+                                ),
+                              ),
+                              Transform(
+                                alignment: Alignment.bottomCenter,
+                                transform: Matrix4.diagonal3Values(1, ouvre, 1),
+                                child: NicheTresor(
+                                  icone: iconeTresor(t.icone),
+                                  trouve: true,
+                                  largeur: 196,
+                                  hauteur: 256,
+                                  lumiere: ouvre,
+                                  child: Opacity(
+                                    opacity: monte.clamp(0.0, 1.0),
+                                    child: Transform.translate(
+                                      offset: Offset(0, 60 * (1 - monte)),
+                                      child: Transform.scale(
+                                        scale: 0.5 + 0.5 * monte,
+                                        child: Icon(iconeTresor(t.icone), size: 110, color: brunTresor),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        Transform.translate(
+                          offset: Offset(0, -20 + 16 * (1 - plaque)),
+                          child: Opacity(
+                            opacity: plaque,
+                            child: PlaqueDoree(texte: t.ar, largeur: 280, taille: 32),
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            Flexible(
+                              child: Text(t.fr, textAlign: TextAlign.center, style: titleStyle(28, color: Colors.white)),
+                            ),
+                            const SizedBox(width: 12),
+                            VoiceButton(chemins: [t.voixAnnonce], color: const Color(0xFFFFD25A), size: 44, label: 'Écouter son nom'),
+                          ],
+                        ),
+                        const Spacer(flex: 2),
+                        Row(
+                          children: [
+                            Expanded(
+                              flex: 10,
+                              child: OutlinedButton(
+                                onPressed: () {
+                                  Navigator.of(context).pop();
+                                  Navigator.of(context).pushNamed('/tresors');
+                                },
+                                style: OutlinedButton.styleFrom(
+                                  minimumSize: const Size.fromHeight(58),
+                                  side: const BorderSide(color: Color(0x59FFFFFF), width: 2),
+                                  shape: const StadiumBorder(),
+                                ),
+                                child: Text('Ma vitrine', style: bodyStyle(17, weight: FontWeight.w800, color: Colors.white)),
+                              ),
+                            ),
+                            const SizedBox(width: 12),
+                            Expanded(
+                              flex: 13,
+                              child: FilledButton(
+                                onPressed: () => Navigator.of(context).pop(),
+                                style: FilledButton.styleFrom(
+                                  minimumSize: const Size.fromHeight(58),
+                                  backgroundColor: AppColors.sun,
+                                  shape: const StadiumBorder(),
+                                ),
+                                child: Text('Super !', style: bodyStyle(19, weight: FontWeight.w800, color: AppColors.sunText)),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    );
+                  },
+                ),
               ),
-            ),
-            const SizedBox(height: 10),
-            Text(tresor.ar, textAlign: TextAlign.center, textDirection: TextDirection.rtl, style: arabeTresor(26)),
-            Text(tresor.fr, textAlign: TextAlign.center, style: titleStyle(20)),
-            const SizedBox(height: 16),
-            Row(
-              children: [
-                VoiceButton(chemins: [tresor.voixAnnonce], color: couleurTresor),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: TextButton(
-                    onPressed: () {
-                      Navigator.of(context).pop();
-                      Navigator.of(context).pushNamed('/tresors');
-                    },
-                    child: Text('Mes trésors', style: bodyStyle(15, color: couleurTresor)),
-                  ),
-                ),
-                FilledButton(
-                  onPressed: () => Navigator.of(context).pop(),
-                  style: FilledButton.styleFrom(backgroundColor: AppColors.green),
-                  child: const Text('Super !'),
-                ),
-              ],
             ),
           ],
         ),
       ),
     );
   }
+}
+
+/// Huit rayons dorés, très légers.
+class _RayonsPainter extends CustomPainter {
+  const _RayonsPainter();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final c = size.center(Offset.zero);
+    final r = size.shortestSide / 2;
+    final p = Paint()..color = const Color(0x21FFD25A);
+    for (var i = 0; i < 8; i++) {
+      final a = i * math.pi / 4;
+      final path = Path()
+        ..moveTo(c.dx, c.dy)
+        ..lineTo(c.dx + math.cos(a - 0.07) * r, c.dy + math.sin(a - 0.07) * r)
+        ..lineTo(c.dx + math.cos(a + 0.07) * r, c.dy + math.sin(a + 0.07) * r)
+        ..close();
+      canvas.drawPath(path, p);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _RayonsPainter old) => false;
 }
