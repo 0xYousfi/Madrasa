@@ -5,6 +5,8 @@ import 'dart:math';
 import 'package:explorateurs/models/atelier.dart';
 import 'package:explorateurs/models/progress.dart';
 import 'package:explorateurs/models/revision.dart';
+import 'package:explorateurs/models/trace_score.dart';
+import 'dart:ui' show Offset;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -68,7 +70,9 @@ void main() {
       expect(File('medias/audio/${m.voix}').existsSync(), isTrue, reason: m.voix);
       expect(File('medias/audio/${m.voixSens}').existsSync(), isTrue, reason: m.voixSens);
     }
-    final code = File('lib/models/atelier.dart').readAsStringSync() + File('lib/screens/atelier_screen.dart').readAsStringSync();
+    final code = File('lib/models/atelier.dart').readAsStringSync() +
+        File('lib/screens/atelier_screen.dart').readAsStringSync() +
+        File('lib/widgets/tracage.dart').readAsStringSync();
     for (final m in RegExp(r"questions/atelier-[a-z-]+\.mp3").allMatches(code)) {
       expect(File('medias/audio/${m.group(0)}').existsSync(), isTrue, reason: m.group(0));
     }
@@ -103,5 +107,30 @@ void main() {
     expect(revisions.lettresDues(demain), ['ba']);
     expect(revisions.boiteLettre('ta'), 1);
     expect(revisions.lettresDues(jour.add(const Duration(days: 3))), containsAll(['ba', 'ta']));
+  });
+
+  group('« Je trace » : le tracé suit-il la lettre ?', () {
+    // Une lettre « alif » : un trait vertical au milieu d'une grille de 20 × 20 cases de 10 px.
+    const n = 20;
+    final encre = [for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) x == 10 && y >= 3 && y <= 16];
+    ScoreTrace score(List<List<Offset>> traits) =>
+        scoreTrace(encre: encre, colonnes: n, lignes: n, cote: 10, traits: traits, rayon: 9);
+
+    test('un trait qui suit la lettre est réussi', () {
+      expect(score([[const Offset(105, 30), const Offset(105, 165)]]).reussi, isTrue);
+    });
+
+    test('un trait un peu à côté reste juste (un gros doigt d\'enfant)', () {
+      expect(score([[const Offset(113, 35), const Offset(112, 160)]]).reussi, isTrue);
+    });
+
+    test('la moitié de la lettre ne suffit pas', () {
+      expect(score([[const Offset(105, 30), const Offset(105, 90)]]).reussi, isFalse);
+    });
+
+    test('gribouiller partout ne marche pas', () {
+      final zigzag = [for (var y = 0; y < 20; y++) Offset(y.isEven ? 5 : 195, y * 10.0)];
+      expect(score([zigzag]).reussi, isFalse);
+    });
   });
 }

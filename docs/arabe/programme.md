@@ -49,6 +49,7 @@ Une étape courte (2-3 minutes), **sans histoire**, avec la voix : 6 à 8 exerci
 
 - Les exercices : `ecoute-lettre`, `ecoute-syllabe`, `jumelles`, `lire`, `place`, `ordre`, `sens` (détail dans `agents/enseignant-arabe.md`).
 - **Réussi** avec 5 bonnes réponses sur 7 ou plus ; sinon, on recommence tout de suite, avec d'autres exercices. Jamais de note affichée.
+- **« Je trace » (décidé le 9 décembre 2026) :** à la fin des ateliers de lettres (a01 à a10), l'enfant trace au doigt les lettres nouvelles (deux au plus), par-dessus le modèle en pâle. Le tracé est réussi s'il couvre au moins 55 % de la lettre et reste dessus à 70 % (avec une marge pour un gros doigt). Jamais « faux » : « Encore un petit bout ! » ; après 3 essais, on peut passer. Prochaine étape : le point de départ et le sens du tracé, lettre par lettre, avec l'enseignant (`lib/models/trace_score.dart`, `lib/widgets/tracage.dart`).
 - Fichiers : `assets/ateliers/<id>.json` (les lettres travaillées, les exercices) ; sur le chemin, une étape `"atelier": "<id>"` dans `assets/path.json`.
 
 ## La révision lettre par lettre

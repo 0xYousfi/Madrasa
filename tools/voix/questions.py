@@ -188,6 +188,9 @@ def main():
         'questions/atelier-regarde': "Regarde bien, et écoute : c'était…",
         'questions/atelier-reussi': 'Bravo ! Atelier réussi. Ton arabe grandit !',
         'questions/atelier-encore': "Presque ! On recommence, avec d'autres exercices ?",
+        'questions/atelier-trace': 'Trace la lettre avec ton doigt. Commence à droite ! La lettre…',
+        'questions/atelier-trace-bravo': 'Bravo, belle lettre !',
+        'questions/atelier-trace-encore': 'Encore un petit bout ! Suis bien la lettre grise.',
     })
     # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.
     for t in json.loads((ROOT / 'assets' / 'tresors.json').read_text(encoding='utf-8'))['tresors']:

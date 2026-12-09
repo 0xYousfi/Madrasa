@@ -330,7 +330,7 @@ class Exercices {
 
   /// Les exercices d'un atelier : ses types à tour de rôle, dans le désordre.
   List<QuestionRevision> serie(AtelierDef def, int n) {
-    final types = [...def.types];
+    final types = [for (final t in def.types) if (t != 'trace') t];
     final out = <QuestionRevision>[];
     var essais = 0;
     while (out.length < n && essais++ < n * 6) {
@@ -346,14 +346,24 @@ class Exercices {
   }
 }
 
-/// Un atelier pour l'enfant qui joue.
-Future<(AtelierDef, List<QuestionRevision>)?> preparerAtelier(String id, {Random? hasard}) async {
+/// « Je trace » : une lettre à tracer au doigt (lib/widgets/tracage.dart).
+class TraceExercice {
+  const TraceExercice(this.lettre);
+
+  final Lettre lettre;
+}
+
+/// Un atelier pour l'enfant qui joue : ses exercices à choix, puis (si l'atelier a le type
+/// « trace ») ses lettres nouvelles à tracer, deux au plus. Chaque élément est un
+/// [QuestionRevision] ou un [TraceExercice].
+Future<(AtelierDef, List<Object>)?> preparerAtelier(String id, {Random? hasard}) async {
   final a = await Arabe.load();
   final def = a.atelier(id);
   if (def == null) return null;
-  final ex = Exercices(a, a.connuesA(def),
-      focus: [for (final n in def.nouvelles) a.lettre(n)!], voyelles: def.voyelles, hasard: hasard);
-  return (def, ex.serie(def, a.exercices));
+  final focus = [for (final n in def.nouvelles) a.lettre(n)!];
+  final ex = Exercices(a, a.connuesA(def), focus: focus, voyelles: def.voyelles, hasard: hasard);
+  final traces = def.types.contains('trace') ? [for (final l in focus.take(2)) TraceExercice(l)] : const <TraceExercice>[];
+  return (def, <Object>[...ex.serie(def, a.exercices - traces.length), ...traces]);
 }
 
 /// Le bonus « Écoute et touche la lettre » de « Je me souviens » (4 lettres apprises au moins).

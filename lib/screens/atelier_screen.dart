@@ -7,6 +7,7 @@ import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/question_choix.dart';
+import '../widgets/tracage.dart';
 import '../widgets/voix.dart';
 
 /// Un atelier d'arabe (docs/arabe/programme.md) : 7 exercices courts, tout en voix, sur les
@@ -22,7 +23,7 @@ class AtelierScreen extends StatefulWidget {
 }
 
 class _AtelierScreenState extends State<AtelierScreen> {
-  late Future<(AtelierDef, List<QuestionRevision>)?> _serie = preparerAtelier(widget.atelierId);
+  late Future<(AtelierDef, List<Object>)?> _serie = preparerAtelier(widget.atelierId);
   int _index = 0;
   int _justes = 0;
   bool? _reussi;
@@ -81,7 +82,10 @@ class _AtelierScreenState extends State<AtelierScreen> {
             if (_reussi == false) {
               return _fin(context, 'Presque ! On recommence, avec d\'autres exercices ?', reussi: false);
             }
+            final item = questions[_index];
             return ListView(
+              // Pendant « Je trace », l'écran ne défile pas : le doigt dessine.
+              physics: item is TraceExercice ? const NeverScrollableScrollPhysics() : null,
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
               children: [
                 Row(
@@ -104,13 +108,23 @@ class _AtelierScreenState extends State<AtelierScreen> {
                   ],
                 ),
                 const SizedBox(height: 6),
-                QuestionChoix(
-                  key: ValueKey('a$_tour-$_index'),
-                  q: questions[_index],
-                  dernier: _index + 1 >= questions.length,
-                  couleur: couleur,
-                  onFini: (juste) => _suivant(def, questions.length, juste),
-                ),
+                if (item is TraceExercice)
+                  TracageLettre(
+                    key: ValueKey('t$_tour-$_index'),
+                    lettre: item.lettre.lettre,
+                    nom: item.lettre.nom,
+                    voixNom: item.lettre.voixNom,
+                    couleur: couleur,
+                    onFini: (juste) => _suivant(def, questions.length, juste),
+                  )
+                else
+                  QuestionChoix(
+                    key: ValueKey('a$_tour-$_index'),
+                    q: item as QuestionRevision,
+                    dernier: _index + 1 >= questions.length,
+                    couleur: couleur,
+                    onFini: (juste) => _suivant(def, questions.length, juste),
+                  ),
               ],
             );
           },
