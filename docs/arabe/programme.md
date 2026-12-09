@@ -40,7 +40,7 @@ Les nombres arrivent dès le début, à l'oreille d'abord (comme un enfant arabo
 - **Niveau 1 :** « Je compte de 1 à 5 » (وَاحِد، اِثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة), avec les 5 prières, les 5 doigts, les 3 points de ث.
 - **Niveau 2 :** « Je compte de 6 à 10 ».
 - **Niveau 3 :** les chiffres écrits en arabe (١ ٢ ٣…), dans un atelier.
-- **Niveau 7 :** jusqu'à 20 et les dizaines.
+- **Niveau 7 :** de 11 à 20. **Niveau 8 :** les dizaines (corrigé le 9 décembre 2026, Enseignant d'arabe).
 - Dans les ateliers, l'exercice `compte` : il entend « thalatha » et touche les 3 dattes (quand les leçons des nombres seront écrites).
 
 ## Les ateliers
@@ -101,13 +101,15 @@ Le narrateur français ne sait pas dire ع, ح, ق ou ض. Il faut **une voix ara
 
 | Arabe (7 leçons + 5 ★) | Coran (5) | Sunna (5) |
 | --- | --- | --- |
-| Le tanwin (ـً ـٍ ـٌ) | ad-Duha (93) | « Dis du bien ou tais-toi » (an-Nawawi n° 15, al-Bukhari et Muslim) |
-| La ta marbouta ة | ach-Charh (94) | « Ô enfant, je vais t'apprendre des paroles » (n° 19, at-Tirmidhi, hasan sahih) |
-| La hamza ء | at-Tin (95) | « Efface une mauvaise action par une bonne » (n° 18, at-Tirmidhi, hasan) |
-| ال : les lettres lunaires | al-Qadr (97) | « La bonne parole est une aumône » (n° 26, al-Bukhari et Muslim) |
-| ال : les lettres solaires | Ayat al-Kursi (2:255) | « Laisser ce qui ne te concerne pas » (n° 12, at-Tirmidhi, hasan) |
-| Je lis al-Ikhlas seul | | |
+| ال : les lettres lunaires | ad-Duha (93) | « Dis du bien ou tais-toi » (an-Nawawi n° 15, al-Bukhari et Muslim) |
+| ال : les lettres solaires | ach-Charh (94) | « Ô enfant, je vais t'apprendre des paroles » (n° 19, at-Tirmidhi, hasan sahih) |
+| Le tanwin (ـً ـٍ ـٌ) | at-Tin (95) | « Efface une mauvaise action par une bonne » (n° 18, at-Tirmidhi, hasan) |
+| Je lis al-Ikhlas seul, dans l'écriture du mushaf (ۡ, ٱ, l'arrêt en fin de verset) | al-Qadr (97) | « La bonne parole est une aumône » (n° 26, al-Bukhari et Muslim) |
+| La ta marbouta ة | Ayat al-Kursi (2:255) | « Laisser ce qui ne te concerne pas » (n° 12, at-Tirmidhi, hasan) |
+| Les petits alifs ـٰ et ى (nouveau) | | |
 | Je lis la Fatiha seul | | |
+
+Ordre de l'arabe corrigé le 9 décembre 2026 (Enseignant d'arabe, à valider par le porteur du projet) : al-Ikhlas après ال solaire et le tanwin, qu'elle contient ; la hamza passe au niveau 7 ; les petits alifs entrent (مَٰلِكِ et ٱلۡعَٰلَمِينَ dans la Fatiha de l'appli, ى dans ad-Duha). Détail : `docs/conception/niveaux-6-10.md`, « Avis de l'Enseignant d'arabe ».
 
 Plus 4 pauses-jeux et le défi. Les hadiths sont écrits en arabe, avec la voix arabe et la voix française séparées (comme à la veillée) : ils servent aussi à lire.
 
@@ -115,15 +117,43 @@ Plus 4 pauses-jeux et le défi. Les hadiths sont écrits en arabe, avec la voix 
 
 | Arabe (7 leçons + 5 ★) | Coran (5) | Sunna (5) |
 | --- | --- | --- |
-| Les mots de la Fatiha, un par un | al-'Alaq (96:1-5) : « Lis ! » | « La religion, c'est le bon conseil » (n° 7, Muslim) |
-| Les mots qui reviennent le plus dans le Coran | al-A'la (87) | « Allah aide celui qui aide son frère » (n° 36, Muslim) |
+| La hamza ء (venue du niveau 6) | al-'Alaq (96:1-5) : « Lis ! » | « La religion, c'est le bon conseil » (n° 7, Muslim) |
+| Les mots de la Fatiha, un par un | al-A'la (87) | « Allah aide celui qui aide son frère » (n° 36, Muslim) |
 | Ce que je dis dans la prière | al-Layl (92) | « Allah aime le travail bien fait en toute chose » (n° 17, Muslim) |
-| أَنَا، أَنْتَ، هُوَ : moi, toi, lui | al-Balad (90) | « Faites ce que vous pouvez » (n° 9, al-Bukhari et Muslim) |
-| Ma maison, ma famille en arabe | « Seigneur, augmente ma science » (20:114) | « Chaque Subhan Allah est une aumône » (n° 25, Muslim) |
-| Les nombres jusqu'à 20, les dizaines | | |
-| هٰذَا، هٰذِهِ : ma première phrase | | |
+| Les mots qui reviennent le plus dans le Coran | al-Balad (90) | « Faites ce que vous pouvez » (n° 9, al-Bukhari et Muslim) |
+| أَنَا، أَنْتَ / أَنْتِ، هُوَ / هِيَ | « Seigneur, augmente ma science » (20:114) | « Chaque Subhan Allah est une aumône » (n° 25, Muslim) |
+| Les nombres de 11 à 20 | | |
+| هٰذَا، هٰذِهِ : ma première phrase (avec les mots de la maison et de la famille) | | |
 
 Plus 4 pauses-jeux et le défi.
+
+## Niveaux 8 à 10 (proposé le 9 décembre 2026, à valider par le porteur du projet)
+
+Les niveaux 6 à 10 sont décrits dans `docs/conception/niveaux-6-10.md` ; c'est le **niveau** qui fixe la difficulté, pas l'âge. Ici, seulement l'arabe : 5 leçons et 5 ateliers environ par niveau, une notion par leçon.
+
+| Niveau | À la fin, l'enfant… | Arabe sur le chemin |
+| --- | --- | --- |
+| 8 · L'arbre qui abrite | lit seul un verset nouveau, avec le madd et la ghunna ; dit ce qu'il a fait | Le madd : allonger plus (ـٓ : جَآءَ، ٱلضَّآلِّينَ) · la ghunna, le son du nez (إِنَّ، ثُمَّ) · ce que j'ai fait (كَتَبْتُ، قَرَأْتُ، ذَهَبْتُ, puis هُوَ / هِيَ) · je me présente (اِسْمِي، عُمْرِي) · les dizaines (عِشْرُونَ à مِئَة) |
+| 9 · L'arbre qui sème | lit seul les versets de ses leçons dans le mushaf, en s'arrêtant aux bons signes | Le nun et le tanwin qui se cachent (pas de soukoun, ـٗ ـٞ ـٖ, petit mim ۢ) · les petites lettres et la lettre muette du mushaf (لَهُۥ، ءَامَنُواْ) · les signes de pause (fin de verset, مـ, لا, ۚ) · les jours de la semaine (le lundi et le jeudi) · lire seul les versets de ses leçons |
+| 10 · Le jardin | lit seul une sourate courte qu'il n'a pas apprise ; raconte sa journée en trois phrases | Lire seul une demi-page du mushaf (sourate non apprise) · comprendre al-'Asr ou al-Kawthar mot à mot · raconter sa journée (صَلَّيْتُ، قَرَأْتُ، ذَهَبْتُ إِلَى…) |
+
+**« Lire avec fluidité »** n'est pas une leçon : c'est le travail des ateliers, de plus en plus longs (un verset, puis plusieurs, puis une demi-page). Les couleurs et le corps restent des mots d'atelier (`mots.json`).
+
+**J'écris, suite du tableau :**
+
+| Niveau | J'écris |
+| --- | --- |
+| 6 | la dictée d'un mot avec ال (lunaire, puis solaire) |
+| 7 | la dictée de 2 mots |
+| 8 | la dictée de 2 mots qui vont ensemble (هٰذَا بَيْتٌ) |
+| 9 | une phrase de 3 mots sous la dictée |
+| 10 | une phrase de 3 ou 4 mots sous la dictée ; recopier un verset court |
+
+L'enfant trace les lettres ; les signes (voyelles, soukoun, chadda) se posent en touchant, au moins jusqu'au niveau 8 (à confirmer avec l'Architecte).
+
+**Les voix :** à partir du niveau 6, le Coran récité (al-Ikhlas, la Fatiha, les versets lus seul) vient d'un récitateur humain (Hafs 'an 'Asim, lecture lente), jamais d'une voix de synthèse, même provisoire. Les exercices d'écoute ال solaire / lunaire, tanwin, hamza, madd et ghunna restent fermés tant que `"voix_arabe"` vaut `false`.
+
+**Tajwid :** on s'arrête au madd, à la ghunna et au nun qui se cache, sans le nom des règles ; le reste après le niveau 10, avec un enseignant de tajwid (à confirmer).
 
 ## Ce qui reste à vérifier
 
