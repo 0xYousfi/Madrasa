@@ -88,12 +88,16 @@ class _Panneau extends StatelessWidget {
                     painter: _PlanchePainter(),
                     child: Padding(
                       padding: const EdgeInsets.fromLTRB(10, 7, 24, 7),
-                      child: Text(nom,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: titleStyle(16, color: const Color(0xFFFFF6E6)).copyWith(
-                            shadows: const [Shadow(color: Color(0xFF6F4520), offset: Offset(0, 1))],
-                          )),
+                      // Un nom long rapetisse au lieu d'être coupé (« Le grand arbre »).
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        alignment: Alignment.centerLeft,
+                        child: Text(nom,
+                            maxLines: 1,
+                            style: titleStyle(16, color: const Color(0xFFFFF6E6)).copyWith(
+                              shadows: const [Shadow(color: Color(0xFF6F4520), offset: Offset(0, 1))],
+                            )),
+                      ),
                     ),
                   ),
                 ),
