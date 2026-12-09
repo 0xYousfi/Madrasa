@@ -8,6 +8,7 @@ import '../models/screen_time.dart';
 import '../models/tree_stats.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
+import '../widgets/niche.dart';
 import '../widgets/tree.dart';
 import 'parent_gate.dart';
 
@@ -37,7 +38,19 @@ class ProfilesScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return _EndSession(
       child: Scaffold(
-      body: SafeArea(
+      // Le ciel et les collines du jardin (maquette 18).
+      body: DecoratedBox(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: [Color(0xFFD7ECFA), Color(0xFFEAF5E1)],
+            stops: [0, 0.5],
+          ),
+        ),
+        child: CustomPaint(
+          painter: const _Collines(),
+          child: SafeArea(
         child: FutureBuilder<List<Level>>(
           future: JourneyRepository.levels(),
           builder: (context, snap) {
@@ -58,8 +71,7 @@ class ProfilesScreen extends StatelessWidget {
                 return ListView(
                   padding: const EdgeInsets.fromLTRB(20, 28, 20, 24),
                   children: [
-                    const Center(child: TreeIllustration(flowers: 3, size: Size(64, 72))),
-                    const SizedBox(height: 6),
+                    const SizedBox(height: 40),
                     Text('Qui joue aujourd\'hui ?',
                         textAlign: TextAlign.center, style: titleStyle(30)),
                     Text('Touche ton dessin',
@@ -72,7 +84,7 @@ class ProfilesScreen extends StatelessWidget {
                       physics: const NeverScrollableScrollPhysics(),
                       mainAxisSpacing: 14,
                       crossAxisSpacing: 14,
-                      childAspectRatio: 0.86,
+                      childAspectRatio: 0.68,
                       children: [
                         for (final p in profiles)
                           _ProfileCard(
@@ -80,9 +92,10 @@ class ProfilesScreen extends StatelessWidget {
                             leaves: stats[p.id]!.leaves,
                             onTap: () => _play(context, p),
                           ),
-                        _AddCard(onTap: () => _add(context)),
                       ],
                     ),
+                    const SizedBox(height: 8),
+                    Center(child: _AddCard(onTap: () => _add(context))),
                     const SizedBox(height: 20),
                     if (profiles.length > 1)
                       Container(
@@ -112,6 +125,7 @@ class ProfilesScreen extends StatelessWidget {
                         label: const Text('Parents'),
                         style: OutlinedButton.styleFrom(
                           foregroundColor: AppColors.ink,
+                          backgroundColor: Colors.white.withValues(alpha: 0.75),
                           minimumSize: const Size(140, 48),
                           side: const BorderSide(color: AppColors.line, width: 2),
                           textStyle: bodyStyle(15, weight: FontWeight.w800),
@@ -125,9 +139,35 @@ class ProfilesScreen extends StatelessWidget {
           },
         ),
       ),
+        ),
+      ),
     ),
     );
   }
+}
+
+/// Les collines du jardin, en bas de l'écran.
+class _Collines extends CustomPainter {
+  const _Collines();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final w = size.width, h = size.height;
+    for (final (y, c) in [(h * 0.66, const Color(0xFFDDEFC8)), (h * 0.78, const Color(0xFFB5DE98)), (h * 0.9, const Color(0xFF8ECB6E))]) {
+      canvas.drawPath(
+          Path()
+            ..moveTo(0, y)
+            ..quadraticBezierTo(w * 0.3, y - 50, w * 0.55, y - 10)
+            ..quadraticBezierTo(w * 0.8, y + 20, w, y - 20)
+            ..lineTo(w, h)
+            ..lineTo(0, h)
+            ..close(),
+          Paint()..color = c);
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _Collines old) => false;
 }
 
 class _ProfileCard extends StatelessWidget {
@@ -142,38 +182,46 @@ class _ProfileCard extends StatelessWidget {
     return Semantics(
       button: true,
       label: 'Jouer avec le profil de ${profile.name}, $leaves feuilles',
-      child: Material(
-        color: Colors.white,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(28),
-          side: const BorderSide(color: AppColors.line, width: 3),
-        ),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(28),
-          onTap: onTap,
-          child: ExcludeSemantics(
-            child: Padding(
-              padding: const EdgeInsets.all(12),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Avatar(id: profile.avatar, size: 92),
-                  const SizedBox(height: 8),
-                  Text(profile.name,
-                      maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(22)),
-                  const SizedBox(height: 2),
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      const Icon(Icons.eco_rounded, size: 16, color: AppColors.green),
-                      const SizedBox(width: 4),
-                      Text('$leaves feuille${leaves > 1 ? 's' : ''}',
-                          style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.green)),
-                    ],
-                  ),
-                ],
+      child: GestureDetector(
+        onTap: onTap,
+        child: ExcludeSemantics(
+          child: Column(
+            children: [
+              NicheTresor(
+                icone: Icons.star_rounded,
+                trouve: true,
+                largeur: 150,
+                hauteur: 168,
+                child: Avatar(id: profile.avatar, size: 92),
               ),
-            ),
+              Transform.translate(
+                offset: const Offset(0, -14),
+                child: Container(
+                  constraints: const BoxConstraints(maxWidth: 150),
+                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 3),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(12),
+                    gradient: const LinearGradient(
+                        begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFFC98E52), Color(0xFFA06A34)]),
+                    border: Border.all(color: const Color(0xFF6F4520), width: 2),
+                  ),
+                  child: Text(profile.name,
+                      maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(20, color: const Color(0xFFFFF6E6))),
+                ),
+              ),
+              Transform.translate(
+                offset: const Offset(0, -8),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(Icons.eco_rounded, size: 16, color: AppColors.green),
+                    const SizedBox(width: 4),
+                    Text('$leaves feuille${leaves > 1 ? 's' : ''}',
+                        style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.green)),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
       ),
@@ -191,29 +239,18 @@ class _AddCard extends StatelessWidget {
     return Semantics(
       button: true,
       label: 'Ajouter un enfant',
-      child: InkWell(
-        borderRadius: BorderRadius.circular(28),
-        onTap: onTap,
-        child: Container(
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(28),
-            border: Border.all(color: const Color(0xFFB9CBBF), width: 3),
-          ),
-          child: ExcludeSemantics(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Container(
-                  width: 56,
-                  height: 56,
-                  decoration: const BoxDecoration(color: AppColors.goodBg, shape: BoxShape.circle),
-                  child: const Icon(Icons.add_rounded, size: 34, color: AppColors.green),
-                ),
-                const SizedBox(height: 8),
-                Text('Ajouter un enfant', style: bodyStyle(15, weight: FontWeight.w800)),
-              ],
-            ),
-          ),
+      child: OutlinedButton.icon(
+        onPressed: onTap,
+        icon: const Icon(Icons.add_rounded, size: 26),
+        label: const Text('Ajouter un enfant'),
+        style: OutlinedButton.styleFrom(
+          minimumSize: const Size(0, 54),
+          padding: const EdgeInsets.symmetric(horizontal: 22),
+          foregroundColor: AppColors.green,
+          backgroundColor: Colors.white.withValues(alpha: 0.7),
+          side: const BorderSide(color: Color(0xFF8FA39C), width: 2.5),
+          shape: const StadiumBorder(),
+          textStyle: bodyStyle(16, weight: FontWeight.w800),
         ),
       ),
     );

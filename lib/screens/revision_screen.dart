@@ -62,14 +62,17 @@ class _RevisionScreenState extends State<RevisionScreen> {
             if (s == null) return const Center(child: CircularProgressIndicator());
             if (s.taille == 0) {
               WidgetsBinding.instance.addPostFrameCallback((_) => revisions.terminer());
-              return _fin(context, 'Rien à réviser pour l\'instant : continue ton chemin !');
+              return _fin(context, 'Rien à réviser pour l\'instant', sous: 'Continue ton chemin !');
             }
             if (_fini) {
               return _fin(
                   context,
-                  _justes == s.taille
-                      ? 'Bravo, tu te souviens de tout ! Ton chemin continue.'
-                      : 'Révision faite ! Les questions difficiles reviendront bientôt, pour bien les retenir.');
+                  _justes == s.taille ? 'Tu te souviens de tout !' : 'Révision faite !',
+                  sous: _justes == s.taille
+                      ? 'Ton chemin continue.'
+                      : 'Les questions difficiles reviendront bientôt, pour bien les retenir.',
+                  etoiles: _justes.clamp(0, 3).toInt(),
+                  total: s.taille.clamp(1, 3).toInt());
             }
             final Widget corps;
             if (_index < s.questions.length) {
@@ -127,17 +130,61 @@ class _RevisionScreenState extends State<RevisionScreen> {
     );
   }
 
-  Widget _fin(BuildContext context, String message) {
-    return Padding(
-      padding: const EdgeInsets.all(24),
+  /// La fin (maquette 23) : la montgolfière s'envole avec ses souvenirs, une étoile par bonne réponse.
+  Widget _fin(BuildContext context, String message, {String? sous, int etoiles = 0, int total = 0}) {
+    final reduit = MediaQuery.of(context).disableAnimations;
+    Widget ballon = const Montgolfiere(height: 180);
+    if (!reduit) {
+      ballon = TweenAnimationBuilder<double>(
+        tween: Tween(begin: 120, end: 0),
+        duration: const Duration(milliseconds: 1400),
+        curve: Curves.easeOutCubic,
+        builder: (context, y, child) => Transform.translate(offset: Offset(0, y), child: child),
+        child: ballon,
+      );
+    }
+    return Container(
+      decoration: const BoxDecoration(
+        gradient: LinearGradient(
+            begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFFFFE9D6), Color(0xFFFFF6E6)]),
+      ),
+      padding: const EdgeInsets.fromLTRB(24, 40, 24, 24),
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Icon(Icons.auto_awesome_rounded, color: AppColors.sunInk, size: 64),
+          ballon,
+          const SizedBox(height: 20),
+          if (total > 0)
+            Semantics(
+              label: '$etoiles étoile${etoiles > 1 ? 's' : ''} sur $total',
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  for (var k = 0; k < total; k++)
+                    TweenAnimationBuilder<double>(
+                      tween: Tween(begin: reduit ? 1 : 0, end: 1),
+                      duration: Duration(milliseconds: 500 + 250 * k),
+                      curve: Curves.elasticOut,
+                      builder: (context, t, child) => Transform.scale(scale: t, child: child),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(horizontal: 6),
+                        child: Icon(Icons.star_rounded,
+                            size: 58, color: k < etoiles ? const Color(0xFFFFD25A) : const Color(0xFFF1E2CF)),
+                      ),
+                    ),
+                ],
+              ),
+            ),
           const SizedBox(height: 16),
-          Text(message, textAlign: TextAlign.center, style: titleStyle(22)),
-          const SizedBox(height: 24),
-          PillButton(label: 'Continuer mon chemin', onPressed: () => Navigator.of(context).maybePop()),
+          Text(message, textAlign: TextAlign.center, style: titleStyle(28, color: const Color(0xFFB0562A))),
+          if (sous != null) ...[
+            const SizedBox(height: 6),
+            Text(sous, textAlign: TextAlign.center, style: bodyStyle(17, color: const Color(0xFF5A3A00))),
+          ],
+          const Spacer(),
+          SizedBox(
+            width: double.infinity,
+            child: PillButton(label: 'Continuer mon chemin', height: 62, onPressed: () => Navigator.of(context).maybePop()),
+          ),
         ],
       ),
     );

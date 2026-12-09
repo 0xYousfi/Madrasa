@@ -10,6 +10,7 @@ import '../../widgets/common.dart';
 import '../../widgets/journey_map.dart';
 
 part 'game_confetti.dart';
+part 'game_fin.dart';
 
 /// Les jeux de l'esprit construits (docs/jeux/programme.md).
 class GameInfo {
@@ -219,160 +220,144 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final ok = widget.ok;
-    final accent = ok ? AppColors.green : const Color(0xFFD9822B);
+    final c = widget.color;
     final levelLine = _levelLine;
+    // Maquette 22 : la tuile du jeu en grand, l'étoile qui s'y pose ; une phrase ; le chiffre
+    // qui compte, en une pastille ; les boutons en bas.
+    final principal = widget.fromPath && ok ? 'Bravo : une étoile brille sur ton chemin !' : widget.title;
     return Stack(
       children: [
-        if (ok)
-          Positioned.fill(
-            child: IgnorePointer(child: CustomPaint(painter: _ConfettiPainter(_fx))),
-          ),
-        Center(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.all(20),
-            child: AnimatedBuilder(
-              animation: _in,
-              builder: (context, child) {
-                final t = Curves.easeOutBack.transform(_in.value.clamp(0.0, 1.0));
-                return Opacity(
-                  opacity: _in.value.clamp(0.0, 1.0),
-                  child: Transform.translate(offset: Offset(0, 60 * (1 - t)), child: child),
-                );
-              },
-              child: SoftCard(
-                padding: const EdgeInsets.all(20),
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    AnimatedBuilder(
-                      animation: _fx,
-                      builder: (context, _) {
-                        final v = _fx.value;
-                        final scale = ok
-                            ? Curves.elasticOut.transform((v * 1.6).clamp(0.0, 1.0)) * 1.0
-                            : 1 + 0.08 * math.sin(v * math.pi * 4) * (1 - v);
-                        return Transform.scale(
-                          scale: scale.clamp(0.0, 1.4),
-                          child: Container(
-                            width: 92,
-                            height: 92,
-                            decoration: BoxDecoration(
-                              color: (ok ? AppColors.sun : const Color(0xFFFFE3C7)).withValues(alpha: 0.35),
-                              shape: BoxShape.circle,
+        if (ok) Positioned.fill(child: IgnorePointer(child: CustomPaint(painter: _ConfettiPainter(_fx)))),
+        Positioned.fill(
+          child: AnimatedBuilder(
+            animation: _in,
+            builder: (context, child) {
+              final t = Curves.easeOutBack.transform(_in.value.clamp(0.0, 1.0));
+              return Opacity(
+                opacity: _in.value.clamp(0.0, 1.0),
+                child: Transform.translate(offset: Offset(0, 40 * (1 - t)), child: child),
+              );
+            },
+            child: SingleChildScrollView(
+              padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+              child: Column(
+                children: [
+                  Text(ok ? 'Gagné !' : 'Presque !', style: titleStyle(34, color: ok ? Color.lerp(c, Colors.black, 0.2)! : const Color(0xFFD9822B))),
+                  const SizedBox(height: 18),
+                  // La tuile du jeu, et l'étoile (ou le cœur) qui rebondit dessus.
+                  SizedBox(
+                    width: 190,
+                    height: 190,
+                    child: Stack(
+                      clipBehavior: Clip.none,
+                      children: [
+                        Container(
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(54),
+                            gradient: LinearGradient(
+                              begin: Alignment.topLeft,
+                              end: Alignment.bottomRight,
+                              colors: [Color.lerp(c, Colors.white, 0.88)!, Color.lerp(c, Colors.white, 0.7)!],
                             ),
-                            child: Icon(
-                              ok ? (widget.record ? Icons.emoji_events_rounded : Icons.star_rounded) : Icons.favorite_rounded,
-                              color: ok ? AppColors.sun : const Color(0xFFE8705F),
-                              size: 64,
-                            ),
+                            border: Border.all(color: Colors.white, width: 6),
+                            boxShadow: [BoxShadow(color: Color.lerp(c, Colors.white, 0.5)!, offset: const Offset(0, 10))],
                           ),
-                        );
-                      },
+                          alignment: Alignment.center,
+                          child: Icon(widget.record ? Icons.emoji_events_rounded : Icons.extension_rounded, color: c, size: 86),
+                        ),
+                        Positioned(
+                          top: -26,
+                          right: -24,
+                          child: AnimatedBuilder(
+                            animation: _fx,
+                            builder: (context, _) {
+                              final v = _fx.value;
+                              final scale = ok
+                                  ? Curves.elasticOut.transform((v * 1.6).clamp(0.0, 1.0))
+                                  : 1 + 0.08 * math.sin(v * math.pi * 4) * (1 - v);
+                              return Transform.scale(
+                                scale: scale.clamp(0.0, 1.4),
+                                child: Icon(ok ? Icons.star_rounded : Icons.favorite_rounded,
+                                    size: 76,
+                                    color: ok ? const Color(0xFFFFD25A) : const Color(0xFFE8705F),
+                                    shadows: const [Shadow(color: Color(0x55000000), offset: Offset(0, 3), blurRadius: 2)]),
+                              );
+                            },
+                          ),
+                        ),
+                      ],
                     ),
+                  ),
+                  const SizedBox(height: 26),
+                  Text(principal, textAlign: TextAlign.center, style: bodyStyle(20, weight: FontWeight.w800)),
+                  const SizedBox(height: 6),
+                  Text(widget.message,
+                      textAlign: TextAlign.center, style: bodyStyle(16, weight: FontWeight.w700, color: c, height: 1.35)),
+                  if (widget.record) ...[
                     const SizedBox(height: 8),
-                    Text(ok ? 'Gagné !' : 'Presque !', style: titleStyle(30, color: accent)),
-                    const SizedBox(height: 2),
-                    Text(widget.title, textAlign: TextAlign.center, style: titleStyle(19, color: widget.color)),
-                    const SizedBox(height: 12),
-                    for (final f in widget.facts) _FactRow(fact: f),
-                    const SizedBox(height: 8),
-                    Text(widget.message,
-                        textAlign: TextAlign.center, style: bodyStyle(15, weight: FontWeight.w600, height: 1.4)),
-                    if (widget.record) ...[
-                      const SizedBox(height: 8),
-                      Text('Nouveau record !', style: titleStyle(18, color: AppColors.sunInk)),
-                    ],
-                    if (levelLine != null) ...[
-                      const SizedBox(height: 10),
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-                        decoration: BoxDecoration(
-                          color: widget.color.withValues(alpha: 0.08),
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: Row(
-                          children: [
-                            Icon(widget.change > 0 ? Icons.trending_up_rounded : Icons.flag_rounded,
-                                color: widget.color, size: 22),
-                            const SizedBox(width: 8),
-                            Expanded(
-                              child: Text(levelLine,
-                                  style: bodyStyle(14, weight: FontWeight.w800, color: widget.color)),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                    if (widget.fromPath) ...[
-                      const SizedBox(height: 10),
-                      Text(
-                        ok
-                            ? 'Pause-jeu réussie : une étoile brille, et ton chemin continue !'
-                            : 'Pour continuer ton chemin, gagne cette partie. Le jeu devient plus doux si c\'est difficile.',
-                        textAlign: TextAlign.center,
-                        style: bodyStyle(14, weight: FontWeight.w800, color: ok ? AppColors.sunInk : AppColors.muted),
-                      ),
-                    ],
-                    const SizedBox(height: 16),
-                    if (widget.fromPath && ok) ...[
-                      PillButton(
-                          label: 'Continuer mon chemin', onPressed: () => backToPath(context), background: widget.color),
-                      const SizedBox(height: 6),
-                      TextButton(
-                        onPressed: widget.onReplay,
-                        child: Text('Rejouer', style: bodyStyle(15, weight: FontWeight.w800, color: widget.color)),
-                      ),
-                    ] else if (widget.fromPath) ...[
-                      PillButton(label: 'Rejouer', onPressed: widget.onReplay, background: widget.color),
-                      const SizedBox(height: 6),
-                      TextButton(
-                        onPressed: () => backToPath(context),
-                        child: Text('Revenir au chemin',
-                            style: bodyStyle(15, weight: FontWeight.w800, color: widget.color)),
-                      ),
-                    ] else ...[
-                      PillButton(label: 'Rejouer', onPressed: widget.onReplay, background: widget.color),
-                      const SizedBox(height: 6),
-                      TextButton(
-                        onPressed: () => Navigator.of(context).maybePop(),
-                        child: Text('Revenir',
-                            style: bodyStyle(15, weight: FontWeight.w800, color: widget.color)),
-                      ),
-                    ],
+                    Text('Nouveau record !', style: titleStyle(18, color: AppColors.sunInk)),
                   ],
-                ),
+                  if (widget.facts.isNotEmpty) ...[
+                    const SizedBox(height: 16),
+                    // Le chiffre qui compte, en une pastille ; le reste du détail pour les parents.
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(20),
+                        boxShadow: [BoxShadow(color: Color.lerp(c, Colors.white, 0.75)!, offset: const Offset(0, 4))],
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(widget.facts.first.good == false ? Icons.radio_button_unchecked : Icons.check_circle_rounded,
+                              color: widget.facts.first.good == false ? const Color(0xFFD9822B) : AppColors.green),
+                          const SizedBox(width: 8),
+                          Flexible(child: Text(widget.facts.first.label, style: bodyStyle(15, weight: FontWeight.w700))),
+                          const SizedBox(width: 8),
+                          Text(widget.facts.first.value, style: titleStyle(20, color: c)),
+                        ],
+                      ),
+                    ),
+                  ],
+                  if (levelLine != null) ...[
+                    const SizedBox(height: 14),
+                    Text(levelLine,
+                        textAlign: TextAlign.center, style: bodyStyle(14, weight: FontWeight.w800, color: AppColors.muted)),
+                  ],
+                  if (widget.fromPath && !ok) ...[
+                    const SizedBox(height: 8),
+                    Text('Pour continuer ton chemin, gagne cette partie. Le jeu devient plus doux si c\'est difficile.',
+                        textAlign: TextAlign.center, style: bodyStyle(14, weight: FontWeight.w700, color: AppColors.muted)),
+                  ],
+                  if (widget.facts.length > 1)
+                    Theme(
+                      data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+                      child: ExpansionTile(
+                        title: Text('Le détail, pour les parents', style: bodyStyle(13, weight: FontWeight.w700, color: AppColors.muted)),
+                        children: [for (final f in widget.facts) _FactRow(fact: f)],
+                      ),
+                    ),
+                  const SizedBox(height: 22),
+                  if (widget.fromPath && ok) ...[
+                    PillButton(label: 'Continuer mon chemin', height: 62, onPressed: () => backToPath(context)),
+                    const SizedBox(height: 10),
+                    _Secondaire(label: 'Rejouer', color: c, onTap: widget.onReplay),
+                  ] else if (widget.fromPath) ...[
+                    PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c),
+                    const SizedBox(height: 10),
+                    _Secondaire(label: 'Revenir au chemin', color: c, onTap: () => backToPath(context)),
+                  ] else ...[
+                    PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c),
+                    const SizedBox(height: 10),
+                    _Secondaire(label: 'Revenir', color: c, onTap: () => Navigator.of(context).maybePop()),
+                  ],
+                ],
               ),
             ),
           ),
         ),
       ],
-    );
-  }
-}
-
-class _FactRow extends StatelessWidget {
-  const _FactRow({required this.fact});
-
-  final GameFact fact;
-
-  @override
-  Widget build(BuildContext context) {
-    final good = fact.good;
-    final color = good == null ? AppColors.muted : (good ? AppColors.green : const Color(0xFFD9822B));
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 3),
-      child: Row(
-        children: [
-          Icon(
-            good == null ? Icons.info_outline_rounded : (good ? Icons.check_circle_rounded : Icons.radio_button_unchecked),
-            color: color,
-            size: 20,
-          ),
-          const SizedBox(width: 8),
-          Expanded(child: Text(fact.label, style: bodyStyle(14, weight: FontWeight.w700))),
-          Text(fact.value, style: bodyStyle(14, weight: FontWeight.w800, color: color)),
-        ],
-      ),
     );
   }
 }
