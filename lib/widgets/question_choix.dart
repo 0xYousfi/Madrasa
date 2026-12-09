@@ -93,14 +93,14 @@ class _QuestionChoixState extends State<QuestionChoix> {
           ? c.texte.replaceAll(RegExp(r'[ً-ْ\s]'), '').length <= 6
           : c.texte.length <= 9 && !c.texte.contains(' '));
 
-  _EtatChoix _etat(int i) {
+  EtatTuile _etat(int i) {
     final choisi = _choisi;
-    if (choisi == null) return _lue == i ? _EtatChoix.lu : _EtatChoix.libre;
-    if (q.choix[i].juste) return _EtatChoix.juste;
-    return choisi == i ? _EtatChoix.faux : _EtatChoix.efface;
+    if (choisi == null) return _lue == i ? EtatTuile.lu : EtatTuile.libre;
+    if (q.choix[i].juste) return EtatTuile.juste;
+    return choisi == i ? EtatTuile.faux : EtatTuile.efface;
   }
 
-  Widget _tuile(int i, {required bool grande}) => _Choix(
+  Widget _tuile(int i, {required bool grande}) => TuileReponse(
         key: ValueKey('c$i'),
         texte: q.choix[i].texte,
         etat: _etat(i),

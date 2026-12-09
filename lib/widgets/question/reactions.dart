@@ -2,17 +2,18 @@ part of '../question_choix.dart';
 
 // Les réactions à une réponse (maquettes 2 à 4) : la tuile, les étoiles, le bandeau.
 
-enum _EtatChoix { libre, lu, juste, faux, efface }
+/// L'état d'une tuile de réponse.
+enum EtatTuile { libre, lu, juste, faux, efface }
 
 /// Une réponse : une tuile blanche avec son épaisseur. Juste : elle devient verte, rebondit,
 /// et des étoiles jaillissent. Fausse : elle se secoue doucement et devient couleur sable
 /// (jamais rouge) ; la bonne s'allume en vert. Les autres s'effacent.
-class _Choix extends StatelessWidget {
-  const _Choix(
+class TuileReponse extends StatelessWidget {
+  const TuileReponse(
       {super.key, required this.texte, required this.etat, required this.grande, required this.onTap, this.fete = false});
 
   final String texte;
-  final _EtatChoix etat;
+  final EtatTuile etat;
 
   /// L'enfant a trouvé : les étoiles jaillissent (pas quand on montre la bonne après une erreur).
   final bool fete;
@@ -23,10 +24,10 @@ class _Choix extends StatelessWidget {
   Widget build(BuildContext context) {
     final reduit = MediaQuery.of(context).disableAnimations;
     final (fond, bord, epaisseur, encre) = switch (etat) {
-      _EtatChoix.libre || _EtatChoix.efface => (Colors.white, const Color(0xFFF0E2D0), const Color(0xFFEADBC6), AppColors.ink),
-      _EtatChoix.lu => (const Color(0xFFF3F7FF), const Color(0xFF4C7BD0), const Color(0xFFBFD0F2), AppColors.ink),
-      _EtatChoix.juste => (const Color(0xFFE3F4E8), const Color(0xFF2E8B57), const Color(0xFF2E8B57), const Color(0xFF1F6F4A)),
-      _EtatChoix.faux => (const Color(0xFFFFF1E0), const Color(0xFFE8C9A0), const Color(0xFFE2C29A), const Color(0xFFB98A5A)),
+      EtatTuile.libre || EtatTuile.efface => (Colors.white, const Color(0xFFF0E2D0), const Color(0xFFEADBC6), AppColors.ink),
+      EtatTuile.lu => (const Color(0xFFF3F7FF), const Color(0xFF4C7BD0), const Color(0xFFBFD0F2), AppColors.ink),
+      EtatTuile.juste => (const Color(0xFFE3F4E8), const Color(0xFF2E8B57), const Color(0xFF2E8B57), const Color(0xFF1F6F4A)),
+      EtatTuile.faux => (const Color(0xFFFFF1E0), const Color(0xFFE8C9A0), const Color(0xFFE2C29A), const Color(0xFFB98A5A)),
     };
     final arabe = RegExp(r'[؀-ۿ]').hasMatch(texte);
     final style = arabe
@@ -40,7 +41,7 @@ class _Choix extends StatelessWidget {
       decoration: BoxDecoration(
         color: fond,
         borderRadius: BorderRadius.circular(22),
-        border: Border.all(color: bord, width: etat == _EtatChoix.juste ? 3 : 2),
+        border: Border.all(color: bord, width: etat == EtatTuile.juste ? 3 : 2),
         boxShadow: [BoxShadow(color: epaisseur, offset: const Offset(0, 6))],
       ),
       child: Text(texte,
@@ -65,7 +66,7 @@ class _Choix extends StatelessWidget {
           const Positioned.fill(child: IgnorePointer(child: Jaillit())),
         ],
       );
-    } else if (!reduit && etat == _EtatChoix.faux) {
+    } else if (!reduit && etat == EtatTuile.faux) {
       tuile = TweenAnimationBuilder<double>(
         tween: Tween(begin: 0, end: 1),
         duration: const Duration(milliseconds: 450),
@@ -77,14 +78,14 @@ class _Choix extends StatelessWidget {
     return Semantics(
       button: true,
       label: switch (etat) {
-        _EtatChoix.juste => '$texte, la bonne réponse',
-        _EtatChoix.faux => '$texte, pas tout à fait',
+        EtatTuile.juste => '$texte, la bonne réponse',
+        EtatTuile.faux => '$texte, pas tout à fait',
         _ => texte,
       },
       child: GestureDetector(
         onTap: onTap,
         child: AnimatedOpacity(
-          opacity: etat == _EtatChoix.efface ? 0.45 : 1,
+          opacity: etat == EtatTuile.efface ? 0.45 : 1,
           duration: const Duration(milliseconds: 250),
           child: ExcludeSemantics(child: tuile),
         ),
@@ -148,7 +149,11 @@ class BandeauReponse extends StatelessWidget {
     required this.dernier,
     required this.reecouter,
     required this.onSuite,
+    this.reessayer = false,
   });
+
+  /// Dans une leçon, une erreur se répare : pas de bouton, l'enfant touche une autre réponse.
+  final bool reessayer;
 
   final bool juste;
   final String retour;
@@ -231,7 +236,7 @@ class BandeauReponse extends StatelessWidget {
                 ],
               ],
             ),
-            if (!juste) ...[
+            if (!juste && !reessayer) ...[
               const SizedBox(height: 14),
               PillButton(label: suite, background: brun, onPressed: onSuite),
             ],

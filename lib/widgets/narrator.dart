@@ -21,9 +21,13 @@ String speakableText(String text) {
 /// Bouton « Écouter l'histoire ».
 /// Voix de synthèse provisoire, en attendant les enregistrements d'une vraie voix.
 class ListenButton extends StatefulWidget {
-  const ListenButton({super.key, required this.text});
+  const ListenButton({super.key, required this.text, this.rond, this.label = 'Écouter l\'histoire'});
 
   final String text;
+
+  /// Un gros bouton rond de cette couleur (au lieu du bouton « Écouter l'histoire »).
+  final Color? rond;
+  final String label;
 
   @override
   State<ListenButton> createState() => _ListenButtonState();
@@ -75,6 +79,26 @@ class _ListenButtonState extends State<ListenButton> {
 
   @override
   Widget build(BuildContext context) {
+    final rond = widget.rond;
+    if (rond != null) {
+      return Semantics(
+        button: true,
+        label: _speaking ? 'Arrêter' : widget.label,
+        child: GestureDetector(
+          onTap: _toggle,
+          child: Container(
+            width: 64,
+            height: 64,
+            decoration: BoxDecoration(
+              color: rond,
+              shape: BoxShape.circle,
+              boxShadow: [BoxShadow(color: Color.lerp(rond, Colors.black, 0.35)!, offset: const Offset(0, 5))],
+            ),
+            child: Icon(_speaking ? Icons.stop_rounded : Icons.graphic_eq_rounded, color: Colors.white, size: 32),
+          ),
+        ),
+      );
+    }
     return OutlinedButton.icon(
       style: OutlinedButton.styleFrom(
         minimumSize: const Size(0, 44),
@@ -85,7 +109,7 @@ class _ListenButtonState extends State<ListenButton> {
       ),
       onPressed: _toggle,
       icon: Icon(_speaking ? Icons.stop_rounded : Icons.volume_up_rounded),
-      label: Text(_speaking ? 'Arrêter' : 'Écouter l\'histoire'),
+      label: Text(_speaking ? 'Arrêter' : widget.label),
     );
   }
 }
