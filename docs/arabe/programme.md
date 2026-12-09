@@ -52,6 +52,15 @@ Une étape courte (2-3 minutes), **sans histoire**, avec la voix : 6 à 8 exerci
 - **« Je trace » (décidé le 9 décembre 2026) :** à la fin des ateliers de lettres (a01 à a10), l'enfant trace au doigt les lettres nouvelles (deux au plus), par-dessus le modèle en pâle. Le tracé est réussi s'il couvre au moins 55 % de la lettre et reste dessus à 70 % (avec une marge pour un gros doigt). Jamais « faux » : « Encore un petit bout ! » ; après 3 essais, on peut passer. Prochaine étape : le point de départ et le sens du tracé, lettre par lettre, avec l'enseignant (`lib/models/trace_score.dart`, `lib/widgets/tracage.dart`).
 - Fichiers : `assets/ateliers/<id>.json` (les lettres travaillées, les exercices) ; sur le chemin, une étape `"atelier": "<id>"` dans `assets/path.json`.
 
+## Des ateliers très variés (décidé le 9 décembre 2026)
+
+Le porteur du projet a trouvé les ateliers trop répétitifs. Ce qui change :
+- **La matière, par lots :** `assets/arabe/mots.json` (lot 1 : 204 mots voyellés, par thèmes), `assets/arabe/questions.json` (lot 1 : 134 questions écrites à la main pour les ateliers a01 à a06), et la fiche de chaque lettre (points, où ils sont, sa forme) dans `lettres.json`. Lot 2 : niveau 3 ; lot 3 : niveaux 4 et 5. Objectif : environ 600 mots et 450 questions.
+- **Une vingtaine de sortes d'exercices :** écouter la lettre, écouter la syllabe, les jumelles, lire, combien de points, dessus ou dessous, le nom de la lettre, la devinette, vrai ou faux, l'intruse, le petit signe, l'ordre, quel mot commence par, par quelle lettre commence ce mot (à l'oreille), le sens d'un mot, lire un mot, où est la lettre, les questions écrites, « Je trace ».
+- **Jamais deux fois la même question dans un atelier**, et l'appli se souvient des 60 dernières questions vues dans chaque atelier pour ne pas les reposer trop vite.
+- **Le rappel :** dans chaque atelier, 2 exercices sur 7 portent sur les lettres d'avant (celles qui reviennent aujourd'hui d'abord), ou sur les questions écrites des ateliers d'avant.
+- **« Je me souviens »** pose aussi une ou deux questions sur les lettres qui reviennent ce jour-là (en plus des leçons).
+
 ## La révision lettre par lettre
 
 - Chaque lettre (et chaque signe : voyelles, soukoun, chadda…) a sa **fiche**, comme les leçons dans « Je me souviens » : boîtes 1, 3, 7, 21, 60 jours.

@@ -1,0 +1,1833 @@
+{
+ "note": "Questions écrites à la main pour les ateliers d'arabe (agent Enseignant d'arabe, relues par le Pédagogue). Lot 1 : ateliers a01 à a06. « bon » : l'index du bon choix. Voix : tools/voix/arabe.py (medias/audio/arabe/q/).",
+ "questions": [
+  {
+   "id": "a01-01",
+   "atelier": "a01-alif-ba",
+   "prompt": "Je suis un bâton tout droit. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ا",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "alif est droit comme un bâton.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-02",
+   "atelier": "a01-alif-ba",
+   "prompt": "Je suis une barque avec un point dessous. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ا"
+   ],
+   "bon": 0,
+   "explication": "ب est une barque, avec un point dessous.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-03",
+   "atelier": "a01-alif-ba",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ب",
+   "choix": [
+    "Un",
+    "Deux",
+    "Aucun"
+   ],
+   "bon": 0,
+   "explication": "ب a un seul point.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-04",
+   "atelier": "a01-alif-ba",
+   "prompt": "Le point de cette lettre est…",
+   "affiche": "ب",
+   "choix": [
+    "Dessous",
+    "Dessus"
+   ],
+   "bon": 0,
+   "explication": "le point de ب est dessous.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-05",
+   "atelier": "a01-alif-ba",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ا",
+   "choix": [
+    "Aucun",
+    "Un"
+   ],
+   "bon": 0,
+   "explication": "alif n'a aucun point.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-06",
+   "atelier": "a01-alif-ba",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ب",
+   "choix": [
+    "بَاب",
+    "أَسَد"
+   ],
+   "bon": 0,
+   "explication": "bab, la porte, commence par ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-07",
+   "atelier": "a01-alif-ba",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ا",
+   "choix": [
+    "أَسَد",
+    "بَيْت"
+   ],
+   "bon": 0,
+   "explication": "assad, le lion, commence par alif.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-08",
+   "atelier": "a01-alif-ba",
+   "prompt": "Alif est la première lettre de l'alphabet arabe.",
+   "affiche": "ا",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "alif ouvre l'alphabet.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-09",
+   "atelier": "a01-alif-ba",
+   "prompt": "ب est la deuxième lettre de l'alphabet.",
+   "affiche": "ب",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "après alif vient ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-10",
+   "atelier": "a01-alif-ba",
+   "prompt": "Écoute : « bayt », la maison. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ا"
+   ],
+   "bon": 0,
+   "explication": "bayt commence par ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-11",
+   "atelier": "a01-alif-ba",
+   "prompt": "Écoute : « arnab », le lapin. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ا",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "arnab commence par alif.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-12",
+   "atelier": "a01-alif-ba",
+   "prompt": "Bismillah commence par quelle lettre ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ا"
+   ],
+   "bon": 0,
+   "explication": "Bismillah commence par ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a01-13",
+   "atelier": "a01-alif-ba",
+   "prompt": "Le nom Allah commence par quelle lettre ?",
+   "affiche": null,
+   "choix": [
+    "ا",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "Allah commence par alif.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-14",
+   "atelier": "a01-alif-ba",
+   "prompt": "Papa se dit « ab ». Quelle est sa première lettre ?",
+   "affiche": null,
+   "choix": [
+    "ا",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "ab commence par alif.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a01-15",
+   "atelier": "a01-alif-ba",
+   "prompt": "Ma barque a perdu son point. Est-ce encore ب ?",
+   "affiche": null,
+   "choix": [
+    "Non",
+    "Oui"
+   ],
+   "bon": 0,
+   "explication": "sans son point, ce n'est plus ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-01",
+   "atelier": "a02-barque",
+   "prompt": "Je suis une barque avec deux points dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ت",
+    "ب",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "ت a deux points dessus.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-02",
+   "atelier": "a02-barque",
+   "prompt": "Je suis une barque avec trois points dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ث",
+    "ت",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "ث a trois points dessus.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-03",
+   "atelier": "a02-barque",
+   "prompt": "Je suis une barque avec un point dessous. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ت",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "ب a un point dessous.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-04",
+   "atelier": "a02-barque",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ت",
+   "choix": [
+    "Deux",
+    "Un",
+    "Trois"
+   ],
+   "bon": 0,
+   "explication": "ت a deux points.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-05",
+   "atelier": "a02-barque",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ث",
+   "choix": [
+    "Trois",
+    "Deux",
+    "Un"
+   ],
+   "bon": 0,
+   "explication": "ث a trois points.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-06",
+   "atelier": "a02-barque",
+   "prompt": "Où sont les points de cette lettre ?",
+   "affiche": "ت",
+   "choix": [
+    "Dessus",
+    "Dessous"
+   ],
+   "bon": 0,
+   "explication": "les deux points de ت sont dessus.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-07",
+   "atelier": "a02-barque",
+   "prompt": "Thalatha veut dire trois. Quelle lettre a trois points ?",
+   "affiche": null,
+   "choix": [
+    "ث",
+    "ت",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "ث a trois points, comme thalatha.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-08",
+   "atelier": "a02-barque",
+   "prompt": "Écoute : « tamr », les dattes. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ت",
+    "ث",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "tamr commence par ت.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-09",
+   "atelier": "a02-barque",
+   "prompt": "Écoute : « thalj », la neige. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ث",
+    "ت",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "thalj commence par ث.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-10",
+   "atelier": "a02-barque",
+   "prompt": "Écoute : « batta », le canard. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ت",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "batta commence par ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-11",
+   "atelier": "a02-barque",
+   "prompt": "Écoute : « tha'lab », le renard. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ث",
+    "ب",
+    "ت"
+   ],
+   "bon": 0,
+   "explication": "tha'lab commence par ث.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-12",
+   "atelier": "a02-barque",
+   "prompt": "Écoute : « touffah », la pomme. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ت",
+    "ب",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "touffah commence par ت.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-13",
+   "atelier": "a02-barque",
+   "prompt": "ب, ت et ث ont la même forme. Laquelle ?",
+   "affiche": null,
+   "choix": [
+    "Une barque",
+    "Un bâton",
+    "Un crochet"
+   ],
+   "bon": 0,
+   "explication": "ce sont les lettres de la barque.",
+   "lettre": null
+  },
+  {
+   "id": "a02-14",
+   "atelier": "a02-barque",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ت",
+   "choix": [
+    "تِين",
+    "ثَوْب",
+    "بَحْر"
+   ],
+   "bon": 0,
+   "explication": "tine, la figue, commence par ت.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a02-15",
+   "atelier": "a02-barque",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ث",
+   "choix": [
+    "ثَعْلَب",
+    "تَاج",
+    "بَيْضَة"
+   ],
+   "bon": 0,
+   "explication": "tha'lab, le renard, commence par ث.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-16",
+   "atelier": "a02-barque",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ب",
+   "choix": [
+    "بَقَرَة",
+    "تُفَّاح",
+    "ثَلْج"
+   ],
+   "bon": 0,
+   "explication": "baqara, la vache, commence par ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-17",
+   "atelier": "a02-barque",
+   "prompt": "J'ajoute un point sur ت. Qui devient-elle ?",
+   "affiche": "ت",
+   "choix": [
+    "ث",
+    "ب"
+   ],
+   "bon": 0,
+   "explication": "avec trois points dessus, c'est ث.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-18",
+   "atelier": "a02-barque",
+   "prompt": "ت garde un seul point, et le met dessous. Qui devient-elle ?",
+   "affiche": "ت",
+   "choix": [
+    "ب",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "un point dessous : c'est ب.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-19",
+   "atelier": "a02-barque",
+   "prompt": "Laquelle n'est pas une barque ?",
+   "affiche": null,
+   "choix": [
+    "ا",
+    "ب",
+    "ت"
+   ],
+   "bon": 0,
+   "explication": "alif est un bâton, pas une barque.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a02-20",
+   "atelier": "a02-barque",
+   "prompt": "Combien de points en tout dans ب, ت et ث ?",
+   "affiche": null,
+   "choix": [
+    "Six",
+    "Trois",
+    "Cinq"
+   ],
+   "bon": 0,
+   "explication": "un, plus deux, plus trois : six !",
+   "lettre": null
+  },
+  {
+   "id": "a02-21",
+   "atelier": "a02-barque",
+   "prompt": "ث a plus de points que ت.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "ث en a trois, ت en a deux.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a02-22",
+   "atelier": "a02-barque",
+   "prompt": "Le point de ب est dessus.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 1,
+   "explication": "le point de ب est dessous.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a02-23",
+   "atelier": "a02-barque",
+   "prompt": "Comment dit-on « trois » en arabe ?",
+   "affiche": null,
+   "choix": [
+    "Thalatha",
+    "Khamsa",
+    "Wahid"
+   ],
+   "bon": 0,
+   "explication": "trois se dit thalatha.",
+   "lettre": null
+  },
+  {
+   "id": "a02-24",
+   "atelier": "a02-barque",
+   "prompt": "Que veut dire « khamsa » ?",
+   "affiche": null,
+   "choix": [
+    "Cinq",
+    "Deux",
+    "Quatre"
+   ],
+   "bon": 0,
+   "explication": "khamsa, c'est cinq, comme une main.",
+   "lettre": null
+  },
+  {
+   "id": "a02-25",
+   "atelier": "a02-barque",
+   "prompt": "Comment dit-on « un » en arabe ?",
+   "affiche": null,
+   "choix": [
+    "Wahid",
+    "Ithnan",
+    "Arba'a"
+   ],
+   "bon": 0,
+   "explication": "un se dit wahid.",
+   "lettre": null
+  },
+  {
+   "id": "a02-26",
+   "atelier": "a02-barque",
+   "prompt": "Que veut dire « ithnan » ?",
+   "affiche": null,
+   "choix": [
+    "Deux",
+    "Trois",
+    "Un"
+   ],
+   "bon": 0,
+   "explication": "ithnan, c'est deux.",
+   "lettre": null
+  },
+  {
+   "id": "a03-01",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel petit signe fait le son « a » ?",
+   "affiche": null,
+   "choix": [
+    "Le trait dessus : la fatha",
+    "Le trait dessous : la kasra",
+    "La petite boucle : la damma"
+   ],
+   "bon": 0,
+   "explication": "la fatha, sur la lettre, fait « a ».",
+   "lettre": null
+  },
+  {
+   "id": "a03-02",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel petit signe fait le son « i » ?",
+   "affiche": null,
+   "choix": [
+    "Le trait dessous : la kasra",
+    "Le trait dessus : la fatha",
+    "La petite boucle : la damma"
+   ],
+   "bon": 0,
+   "explication": "la kasra, sous la lettre, fait « i ».",
+   "lettre": null
+  },
+  {
+   "id": "a03-03",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel petit signe fait le son « ou » ?",
+   "affiche": null,
+   "choix": [
+    "La petite boucle : la damma",
+    "Le trait dessus : la fatha",
+    "Le trait dessous : la kasra"
+   ],
+   "bon": 0,
+   "explication": "la damma fait « ou ».",
+   "lettre": null
+  },
+  {
+   "id": "a03-04",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel signe vois-tu sur cette lettre ?",
+   "affiche": "بَ",
+   "choix": [
+    "La fatha",
+    "La kasra",
+    "La damma"
+   ],
+   "bon": 0,
+   "explication": "le petit trait dessus, c'est la fatha.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a03-05",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel signe vois-tu sous cette lettre ?",
+   "affiche": "بِ",
+   "choix": [
+    "La kasra",
+    "La fatha",
+    "La damma"
+   ],
+   "bon": 0,
+   "explication": "le petit trait dessous, c'est la kasra.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a03-06",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel signe vois-tu sur cette lettre ?",
+   "affiche": "تُ",
+   "choix": [
+    "La damma",
+    "La fatha",
+    "La kasra"
+   ],
+   "bon": 0,
+   "explication": "la petite boucle, c'est la damma.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a03-07",
+   "atelier": "a03-je-lis",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "ثِ",
+   "choix": [
+    "thi",
+    "tha",
+    "thou"
+   ],
+   "bon": 0,
+   "explication": "ث avec la kasra : thi.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a03-08",
+   "atelier": "a03-je-lis",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "تَ",
+   "choix": [
+    "ta",
+    "ti",
+    "tou"
+   ],
+   "bon": 0,
+   "explication": "ت avec la fatha : ta.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a03-09",
+   "atelier": "a03-je-lis",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "بُ",
+   "choix": [
+    "bou",
+    "ba",
+    "bi"
+   ],
+   "bon": 0,
+   "explication": "ب avec la damma : bou.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a03-10",
+   "atelier": "a03-je-lis",
+   "prompt": "Où se met la kasra ?",
+   "affiche": null,
+   "choix": [
+    "Sous la lettre",
+    "Sur la lettre"
+   ],
+   "bon": 0,
+   "explication": "la kasra se met dessous.",
+   "lettre": null
+  },
+  {
+   "id": "a03-11",
+   "atelier": "a03-je-lis",
+   "prompt": "Où se met la fatha ?",
+   "affiche": null,
+   "choix": [
+    "Sur la lettre",
+    "Sous la lettre"
+   ],
+   "bon": 0,
+   "explication": "la fatha se met dessus.",
+   "lettre": null
+  },
+  {
+   "id": "a03-12",
+   "atelier": "a03-je-lis",
+   "prompt": "Je veux lire « bi ». Quelle syllabe ?",
+   "affiche": null,
+   "choix": [
+    "بِ",
+    "بَ",
+    "بُ"
+   ],
+   "bon": 0,
+   "explication": "bi : ب avec la kasra dessous.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a03-13",
+   "atelier": "a03-je-lis",
+   "prompt": "Je veux lire « tou ». Quelle syllabe ?",
+   "affiche": null,
+   "choix": [
+    "تُ",
+    "تَ",
+    "تِ"
+   ],
+   "bon": 0,
+   "explication": "tou : ت avec la damma.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a03-14",
+   "atelier": "a03-je-lis",
+   "prompt": "Je veux lire « tha ». Quelle syllabe ?",
+   "affiche": null,
+   "choix": [
+    "ثَ",
+    "ثُ",
+    "تَ"
+   ],
+   "bon": 0,
+   "explication": "tha : ث avec la fatha.",
+   "lettre": "tha"
+  },
+  {
+   "id": "a03-15",
+   "atelier": "a03-je-lis",
+   "prompt": "Je veux lire « a ». Quelle syllabe ?",
+   "affiche": null,
+   "choix": [
+    "أَ",
+    "إِ",
+    "أُ"
+   ],
+   "bon": 0,
+   "explication": "a : alif avec la fatha.",
+   "lettre": "alif"
+  },
+  {
+   "id": "a03-16",
+   "atelier": "a03-je-lis",
+   "prompt": "Sans petit signe, sait-on comment lire la lettre ?",
+   "affiche": null,
+   "choix": [
+    "Non : le signe donne le son",
+    "Oui, toujours"
+   ],
+   "bon": 0,
+   "explication": "c'est le petit signe qui dit a, i ou ou.",
+   "lettre": null
+  },
+  {
+   "id": "a03-17",
+   "atelier": "a03-je-lis",
+   "prompt": "La damma ressemble à…",
+   "affiche": null,
+   "choix": [
+    "Un tout petit و",
+    "Un point",
+    "Un trait"
+   ],
+   "bon": 0,
+   "explication": "la damma est comme un tout petit و.",
+   "lettre": null
+  },
+  {
+   "id": "a03-18",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel son est pareil dans ces trois syllabes ?",
+   "affiche": "بَ تَ ثَ",
+   "choix": [
+    "« a »",
+    "« i »",
+    "« ou »"
+   ],
+   "bon": 0,
+   "explication": "toutes ont la fatha : a.",
+   "lettre": null
+  },
+  {
+   "id": "a03-19",
+   "atelier": "a03-je-lis",
+   "prompt": "Quel son est pareil dans ces trois syllabes ?",
+   "affiche": "بِ تِ ثِ",
+   "choix": [
+    "« i »",
+    "« a »",
+    "« ou »"
+   ],
+   "bon": 0,
+   "explication": "toutes ont la kasra : i.",
+   "lettre": null
+  },
+  {
+   "id": "a03-20",
+   "atelier": "a03-je-lis",
+   "prompt": "Quelle lettre est la même dans ces trois syllabes ?",
+   "affiche": "تَ تِ تُ",
+   "choix": [
+    "ت",
+    "ب",
+    "ث"
+   ],
+   "bon": 0,
+   "explication": "c'est ت, avec trois signes différents.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a04-01",
+   "atelier": "a04-crochet",
+   "prompt": "Je suis un crochet avec un point dessous. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ج",
+    "ح",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "ج a un point dessous.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-02",
+   "atelier": "a04-crochet",
+   "prompt": "Je suis un crochet avec un point dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "خ",
+    "ج",
+    "ح"
+   ],
+   "bon": 0,
+   "explication": "خ a un point dessus.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-03",
+   "atelier": "a04-crochet",
+   "prompt": "Je suis un crochet sans aucun point. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ح",
+    "ج",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "ح n'a pas de point.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-04",
+   "atelier": "a04-crochet",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ح",
+   "choix": [
+    "Aucun",
+    "Un",
+    "Deux"
+   ],
+   "bon": 0,
+   "explication": "ح n'a aucun point.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-05",
+   "atelier": "a04-crochet",
+   "prompt": "Où est le point de cette lettre ?",
+   "affiche": "ج",
+   "choix": [
+    "Dessous",
+    "Dessus"
+   ],
+   "bon": 0,
+   "explication": "le point de ج est dessous.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-06",
+   "atelier": "a04-crochet",
+   "prompt": "Où est le point de cette lettre ?",
+   "affiche": "خ",
+   "choix": [
+    "Dessus",
+    "Dessous"
+   ],
+   "bon": 0,
+   "explication": "le point de خ est dessus.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-07",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « djamal », le chameau. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ج",
+    "ح",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "djamal commence par ج.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-08",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « khoubz », le pain. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "خ",
+    "ج",
+    "ح"
+   ],
+   "bon": 0,
+   "explication": "khoubz commence par خ.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-09",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « halib », le lait. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ح",
+    "خ",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "halib commence par ح.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-10",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « kharouf », le mouton. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "خ",
+    "ح",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "kharouf commence par خ.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-11",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « djabal », la montagne. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ج",
+    "خ",
+    "ح"
+   ],
+   "bon": 0,
+   "explication": "djabal commence par ج.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-12",
+   "atelier": "a04-crochet",
+   "prompt": "Écoute : « hissane », le cheval. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ح",
+    "ج",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "hissane commence par ح.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-13",
+   "atelier": "a04-crochet",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ح",
+   "choix": [
+    "حَمَامَة",
+    "جَبَل",
+    "خَيْمَة"
+   ],
+   "bon": 0,
+   "explication": "hamama, la colombe, commence par ح.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-14",
+   "atelier": "a04-crochet",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "خ",
+   "choix": [
+    "خَوْخ",
+    "جُبْن",
+    "حُوت"
+   ],
+   "bon": 0,
+   "explication": "khawkh, la pêche, commence par خ.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-15",
+   "atelier": "a04-crochet",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ج",
+   "choix": [
+    "جَزَر",
+    "حَجَر",
+    "خَسّ"
+   ],
+   "bon": 0,
+   "explication": "djazar, les carottes, commence par ج.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-16",
+   "atelier": "a04-crochet",
+   "prompt": "ج, ح et خ ont la même forme. Laquelle ?",
+   "affiche": null,
+   "choix": [
+    "Un crochet",
+    "Une barque",
+    "Un bâton"
+   ],
+   "bon": 0,
+   "explication": "ce sont les lettres du crochet.",
+   "lettre": null
+  },
+  {
+   "id": "a04-17",
+   "atelier": "a04-crochet",
+   "prompt": "Laquelle n'est pas un crochet ?",
+   "affiche": null,
+   "choix": [
+    "ب",
+    "ج",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "ب est une barque.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a04-18",
+   "atelier": "a04-crochet",
+   "prompt": "ج et خ ont chacune un seul point.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "un point dessous pour ج, un point dessus pour خ.",
+   "lettre": null
+  },
+  {
+   "id": "a04-19",
+   "atelier": "a04-crochet",
+   "prompt": "خ a son point dessous.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 1,
+   "explication": "le point de خ est dessus.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-20",
+   "atelier": "a04-crochet",
+   "prompt": "J'enlève le point de خ. Qui devient-elle ?",
+   "affiche": "خ",
+   "choix": [
+    "ح",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "sans point, c'est ح.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a04-21",
+   "atelier": "a04-crochet",
+   "prompt": "Je mets le point de خ dessous. Qui devient-elle ?",
+   "affiche": "خ",
+   "choix": [
+    "ج",
+    "ح"
+   ],
+   "bon": 0,
+   "explication": "un point dessous : c'est ج.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-22",
+   "atelier": "a04-crochet",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "جَ",
+   "choix": [
+    "dja",
+    "dji",
+    "djou"
+   ],
+   "bon": 0,
+   "explication": "ج avec la fatha : dja.",
+   "lettre": "jim"
+  },
+  {
+   "id": "a04-23",
+   "atelier": "a04-crochet",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "خُ",
+   "choix": [
+    "khou",
+    "kha",
+    "khi"
+   ],
+   "bon": 0,
+   "explication": "خ avec la damma : khou.",
+   "lettre": "kha"
+  },
+  {
+   "id": "a04-24",
+   "atelier": "a04-crochet",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "حِ",
+   "choix": [
+    "hi",
+    "ha",
+    "hou"
+   ],
+   "bon": 0,
+   "explication": "ح avec la kasra : hi.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a05-01",
+   "atelier": "a05-coin",
+   "prompt": "Je suis un petit coin sans point. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "د n'a pas de point.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-02",
+   "atelier": "a05-coin",
+   "prompt": "Je suis un petit coin avec un point dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ذ",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "ذ a un point dessus.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-03",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « doubb », l'ours. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "doubb commence par د.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-04",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « dhahab », l'or. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ذ",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "dhahab commence par ذ.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-05",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « dhi'b », le loup. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ذ",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "dhi'b commence par ذ.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-06",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « dik », le coq. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "dik commence par د.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-07",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « daftar », le cahier. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ذ",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "daftar commence par د.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-08",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « dhoura », le maïs. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ذ",
+    "د",
+    "خ"
+   ],
+   "bon": 0,
+   "explication": "dhoura commence par ذ.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-09",
+   "atelier": "a05-coin",
+   "prompt": "د et ذ ne donnent jamais la main à la lettre suivante.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "elles lâchent toujours la main.",
+   "lettre": null
+  },
+  {
+   "id": "a05-10",
+   "atelier": "a05-coin",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ذ",
+   "choix": [
+    "Un",
+    "Deux",
+    "Aucun"
+   ],
+   "bon": 0,
+   "explication": "ذ a un seul point.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-11",
+   "atelier": "a05-coin",
+   "prompt": "Où est le point de cette lettre ?",
+   "affiche": "ذ",
+   "choix": [
+    "Dessus",
+    "Dessous"
+   ],
+   "bon": 0,
+   "explication": "le point de ذ est dessus.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-12",
+   "atelier": "a05-coin",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ذ",
+   "choix": [
+    "ذُبَابَة",
+    "دُودَة",
+    "حِمَار"
+   ],
+   "bon": 0,
+   "explication": "dhoubaba, la mouche, commence par ذ.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-13",
+   "atelier": "a05-coin",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "د",
+   "choix": [
+    "دَلْو",
+    "ذَيْل",
+    "جَرَس"
+   ],
+   "bon": 0,
+   "explication": "dalw, le seau, commence par د.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-14",
+   "atelier": "a05-coin",
+   "prompt": "Quelle lettre a la forme d'un petit coin ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ب",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "د est un petit coin.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-15",
+   "atelier": "a05-coin",
+   "prompt": "Laquelle est l'intruse ?",
+   "affiche": "د ذ ح",
+   "choix": [
+    "ح",
+    "د",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "ح est un crochet ; د et ذ sont des coins.",
+   "lettre": "hha"
+  },
+  {
+   "id": "a05-16",
+   "atelier": "a05-coin",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "دُ",
+   "choix": [
+    "dou",
+    "da",
+    "di"
+   ],
+   "bon": 0,
+   "explication": "د avec la damma : dou.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-17",
+   "atelier": "a05-coin",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "ذِ",
+   "choix": [
+    "dhi",
+    "dha",
+    "dhou"
+   ],
+   "bon": 0,
+   "explication": "ذ avec la kasra : dhi.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a05-18",
+   "atelier": "a05-coin",
+   "prompt": "Écoute : « dou'a », l'invocation. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "د",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "dou'a commence par د.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a05-19",
+   "atelier": "a05-coin",
+   "prompt": "Comment dit-on « dix » en arabe ?",
+   "affiche": null,
+   "choix": [
+    "'Ashara",
+    "Sab'a",
+    "Sitta"
+   ],
+   "bon": 0,
+   "explication": "dix se dit 'ashara.",
+   "lettre": null
+  },
+  {
+   "id": "a05-20",
+   "atelier": "a05-coin",
+   "prompt": "Que veut dire « sitta » ?",
+   "affiche": null,
+   "choix": [
+    "Six",
+    "Sept",
+    "Huit"
+   ],
+   "bon": 0,
+   "explication": "sitta, c'est six.",
+   "lettre": null
+  },
+  {
+   "id": "a05-21",
+   "atelier": "a05-coin",
+   "prompt": "Comment dit-on « huit » en arabe ?",
+   "affiche": null,
+   "choix": [
+    "Thamaniya",
+    "Tis'a",
+    "Khamsa"
+   ],
+   "bon": 0,
+   "explication": "huit se dit thamaniya.",
+   "lettre": null
+  },
+  {
+   "id": "a05-22",
+   "atelier": "a05-coin",
+   "prompt": "Que veut dire « tis'a » ?",
+   "affiche": null,
+   "choix": [
+    "Neuf",
+    "Six",
+    "Dix"
+   ],
+   "bon": 0,
+   "explication": "tis'a, c'est neuf.",
+   "lettre": null
+  },
+  {
+   "id": "a06-01",
+   "atelier": "a06-vague-dents",
+   "prompt": "Je suis une vague qui descend, sans point. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ر",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "ر n'a pas de point.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a06-02",
+   "atelier": "a06-vague-dents",
+   "prompt": "Je suis une vague qui descend, avec un point dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ز",
+    "ر"
+   ],
+   "bon": 0,
+   "explication": "ز a un point dessus.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-03",
+   "atelier": "a06-vague-dents",
+   "prompt": "J'ai trois petites dents, et aucun point. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "س",
+    "ش"
+   ],
+   "bon": 0,
+   "explication": "س a trois dents, sans point.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-04",
+   "atelier": "a06-vague-dents",
+   "prompt": "J'ai trois petites dents, et trois points dessus. Qui suis-je ?",
+   "affiche": null,
+   "choix": [
+    "ش",
+    "س"
+   ],
+   "bon": 0,
+   "explication": "ش a trois points dessus.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-05",
+   "atelier": "a06-vague-dents",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ش",
+   "choix": [
+    "Trois",
+    "Un",
+    "Deux"
+   ],
+   "bon": 0,
+   "explication": "ش a trois points.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-06",
+   "atelier": "a06-vague-dents",
+   "prompt": "Combien de points a cette lettre ?",
+   "affiche": "ز",
+   "choix": [
+    "Un",
+    "Aucun",
+    "Deux"
+   ],
+   "bon": 0,
+   "explication": "ز a un point.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-07",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « roumman », la grenade. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ر",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "roumman commence par ر.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a06-08",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « zaytoune », les olives. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ز",
+    "ر",
+    "س"
+   ],
+   "bon": 0,
+   "explication": "zaytoune commence par ز.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-09",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « samak », le poisson. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "س",
+    "ش",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "samak commence par س.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-10",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « chams », le soleil. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ش",
+    "س",
+    "ر"
+   ],
+   "bon": 0,
+   "explication": "chams commence par ش.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-11",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « sarir », le lit. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "س",
+    "ش"
+   ],
+   "bon": 0,
+   "explication": "sarir commence par س.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-12",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « chadjara », l'arbre. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ش",
+    "س"
+   ],
+   "bon": 0,
+   "explication": "chadjara commence par ش.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-13",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « zahra », la fleur. Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ز",
+    "ر"
+   ],
+   "bon": 0,
+   "explication": "zahra commence par ز.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-14",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « ramadane ». Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "ر",
+    "ز",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "ramadane commence par ر.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a06-15",
+   "atelier": "a06-vague-dents",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ش",
+   "choix": [
+    "شَاي",
+    "سُكَّر",
+    "زَيْت"
+   ],
+   "bon": 0,
+   "explication": "chay, le thé, commence par ش.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-16",
+   "atelier": "a06-vague-dents",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "س",
+   "choix": [
+    "سَلَّة",
+    "شَعْر",
+    "رَمْل"
+   ],
+   "bon": 0,
+   "explication": "salla, le panier, commence par س.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-17",
+   "atelier": "a06-vague-dents",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ز",
+   "choix": [
+    "زَرَافَة",
+    "رِيشَة",
+    "سَيَّارَة"
+   ],
+   "bon": 0,
+   "explication": "zarafa, la girafe, commence par ز.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-18",
+   "atelier": "a06-vague-dents",
+   "prompt": "Quel mot commence par cette lettre ?",
+   "affiche": "ر",
+   "choix": [
+    "رَأْس",
+    "زُبْدَة",
+    "شَمْعَة"
+   ],
+   "bon": 0,
+   "explication": "ra's, la tête, commence par ر.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a06-19",
+   "atelier": "a06-vague-dents",
+   "prompt": "ث et ش ont toutes les deux trois points.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 0,
+   "explication": "trois points dessus pour les deux.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-20",
+   "atelier": "a06-vague-dents",
+   "prompt": "ر et ز donnent la main à la lettre suivante.",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 1,
+   "explication": "ر et ز lâchent toujours la main.",
+   "lettre": null
+  },
+  {
+   "id": "a06-21",
+   "atelier": "a06-vague-dents",
+   "prompt": "J'ajoute trois points sur س. Qui devient-elle ?",
+   "affiche": "س",
+   "choix": [
+    "ش",
+    "ث",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "trois dents et trois points : ش.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-22",
+   "atelier": "a06-vague-dents",
+   "prompt": "J'enlève le point de ز. Qui devient-elle ?",
+   "affiche": "ز",
+   "choix": [
+    "ر",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "sans point, c'est ر.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a06-23",
+   "atelier": "a06-vague-dents",
+   "prompt": "Quelle lettre a des petites dents ?",
+   "affiche": null,
+   "choix": [
+    "س",
+    "ر",
+    "د"
+   ],
+   "bon": 0,
+   "explication": "س a trois petites dents.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-24",
+   "atelier": "a06-vague-dents",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "سَ",
+   "choix": [
+    "sa",
+    "si",
+    "sou"
+   ],
+   "bon": 0,
+   "explication": "س avec la fatha : sa.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a06-25",
+   "atelier": "a06-vague-dents",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "شُ",
+   "choix": [
+    "chou",
+    "cha",
+    "chi"
+   ],
+   "bon": 0,
+   "explication": "ش avec la damma : chou.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a06-26",
+   "atelier": "a06-vague-dents",
+   "prompt": "Comment se lit cette syllabe ?",
+   "affiche": "زِ",
+   "choix": [
+    "zi",
+    "za",
+    "zou"
+   ],
+   "bon": 0,
+   "explication": "ز avec la kasra : zi.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a06-27",
+   "atelier": "a06-vague-dents",
+   "prompt": "Écoute : « salam ». Par quelle lettre commence ce mot ?",
+   "affiche": null,
+   "choix": [
+    "س",
+    "ش",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "salam commence par س.",
+   "lettre": "sin"
+  }
+ ]
+}

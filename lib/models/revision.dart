@@ -157,6 +157,18 @@ class RevisionStore extends ChangeNotifier {
       ..sort((a, b) => retour(a).compareTo(retour(b)));
   }
 
+  /// Les dernières questions vues dans un atelier (60 au plus) : on évite de les reposer trop vite.
+  List<String> vuesAtelier(String atelier) =>
+      [for (final x in ((_etat['vues'] as Map<String, dynamic>?)?[atelier] as List?) ?? const []) x as String];
+
+  void noterVues(String atelier, List<String> cles) {
+    final e = _etat;
+    final vues = Map<String, dynamic>.from((e['vues'] as Map<String, dynamic>?) ?? const {});
+    final liste = [...vuesAtelier(atelier), ...cles];
+    vues[atelier] = liste.length > 60 ? liste.sublist(liste.length - 60) : liste;
+    _enregistrer({...e, 'vues': vues}, prevenir: false);
+  }
+
   /// La séance est finie : le chemin repart, et le parent la voit dans son espace.
   void terminer([DateTime? now]) {
     final e = _etat;

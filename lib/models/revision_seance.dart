@@ -42,6 +42,7 @@ class QuestionRevision {
     this.sonApres,
     this.affiche,
     this.lettre,
+    this.cle,
   });
 
   /// « De la leçon … », « Écoute et retrouve »…
@@ -64,6 +65,9 @@ class QuestionRevision {
 
   /// La lettre révisée (sa fiche avance ou recule selon la réponse), ou null.
   final String? lettre;
+
+  /// Ce qui rend la question unique (« points:ba »), pour ne pas la reposer trop vite.
+  final String? cle;
 }
 
 /// « Remets dans l'ordre » : des moments de la frise, à toucher du premier au dernier.
@@ -99,6 +103,8 @@ class SeanceRevision {
       final l = await LessonRepository.byId(id);
       if (l != null) questions.add(_question(l, revisions.boite(id), r));
     }
+    // Les lettres arabes qui reviennent aujourd'hui : une ou deux questions (models/atelier.dart).
+    if (questions.isNotEmpty) questions.addAll(await questionsLettresDues(r));
     Object? bonus;
     try {
       // À tour de rôle : « Écoute et retrouve », « Remets dans l'ordre », « Écoute et touche la lettre ».

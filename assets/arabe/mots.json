@@ -1,0 +1,1229 @@
+{
+ "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité.",
+ "mots": [
+  {
+   "mot": "أَب",
+   "dit": "ab",
+   "sens": "papa",
+   "theme": "famille"
+  },
+  {
+   "mot": "أُمّ",
+   "dit": "oumm",
+   "sens": "maman",
+   "theme": "famille"
+  },
+  {
+   "mot": "أَخ",
+   "dit": "akh",
+   "sens": "le frère",
+   "theme": "famille"
+  },
+  {
+   "mot": "أُخْت",
+   "dit": "oukht",
+   "sens": "la sœur",
+   "theme": "famille"
+  },
+  {
+   "mot": "أَرْنَب",
+   "dit": "arnab",
+   "sens": "le lapin",
+   "theme": "animaux"
+  },
+  {
+   "mot": "أَسَد",
+   "dit": "assad",
+   "sens": "le lion",
+   "theme": "animaux"
+  },
+  {
+   "mot": "أَنْف",
+   "dit": "anf",
+   "sens": "le nez",
+   "theme": "corps"
+  },
+  {
+   "mot": "أُذُن",
+   "dit": "oudhoun",
+   "sens": "l'oreille",
+   "theme": "corps"
+  },
+  {
+   "mot": "إِصْبَع",
+   "dit": "isba'",
+   "sens": "le doigt",
+   "theme": "corps"
+  },
+  {
+   "mot": "أَرْض",
+   "dit": "ard",
+   "sens": "la terre",
+   "theme": "nature"
+  },
+  {
+   "mot": "أَزْرَق",
+   "dit": "azraq",
+   "sens": "bleu",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "أَحْمَر",
+   "dit": "ahmar",
+   "sens": "rouge",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "أَخْضَر",
+   "dit": "akhdar",
+   "sens": "vert",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "أَصْفَر",
+   "dit": "asfar",
+   "sens": "jaune",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "أَبْيَض",
+   "dit": "abyad",
+   "sens": "blanc",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "أَسْوَد",
+   "dit": "aswad",
+   "sens": "noir",
+   "theme": "couleurs"
+  },
+  {
+   "mot": "إِبْرِيق",
+   "dit": "ibriq",
+   "sens": "la cruche",
+   "theme": "maison"
+  },
+  {
+   "mot": "أَمْس",
+   "dit": "ams",
+   "sens": "hier",
+   "theme": "temps"
+  },
+  {
+   "mot": "أَكَلَ",
+   "dit": "akala",
+   "sens": "il a mangé",
+   "theme": "actions"
+  },
+  {
+   "mot": "أَنَا",
+   "dit": "ana",
+   "sens": "moi",
+   "theme": "mots"
+  },
+  {
+   "mot": "إِنَاء",
+   "dit": "ina",
+   "sens": "le récipient",
+   "theme": "maison"
+  },
+  {
+   "mot": "أَرْبَعَة",
+   "dit": "arba'a",
+   "sens": "quatre",
+   "theme": "nombres"
+  },
+  {
+   "mot": "بَاب",
+   "dit": "bab",
+   "sens": "la porte",
+   "theme": "maison"
+  },
+  {
+   "mot": "بَيْت",
+   "dit": "bayt",
+   "sens": "la maison",
+   "theme": "maison"
+  },
+  {
+   "mot": "بَحْر",
+   "dit": "bahr",
+   "sens": "la mer",
+   "theme": "nature"
+  },
+  {
+   "mot": "بَطَّة",
+   "dit": "batta",
+   "sens": "le canard",
+   "theme": "animaux"
+  },
+  {
+   "mot": "بَقَرَة",
+   "dit": "baqara",
+   "sens": "la vache",
+   "theme": "animaux"
+  },
+  {
+   "mot": "بُرْتُقَال",
+   "dit": "bourtouqal",
+   "sens": "l'orange",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "بَيْضَة",
+   "dit": "bayda",
+   "sens": "l'œuf",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "بِنْت",
+   "dit": "bint",
+   "sens": "la fille",
+   "theme": "famille"
+  },
+  {
+   "mot": "بَطْن",
+   "dit": "batn",
+   "sens": "le ventre",
+   "theme": "corps"
+  },
+  {
+   "mot": "بَرْد",
+   "dit": "bard",
+   "sens": "le froid",
+   "theme": "temps"
+  },
+  {
+   "mot": "بُسْتَان",
+   "dit": "boustane",
+   "sens": "le verger",
+   "theme": "nature"
+  },
+  {
+   "mot": "بَصَل",
+   "dit": "basal",
+   "sens": "l'oignon",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "بَلَح",
+   "dit": "balah",
+   "sens": "les dattes fraîches",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "بِئْر",
+   "dit": "bi'r",
+   "sens": "le puits",
+   "theme": "nature"
+  },
+  {
+   "mot": "بِسَاط",
+   "dit": "bissat",
+   "sens": "le tapis",
+   "theme": "maison"
+  },
+  {
+   "mot": "بَعِير",
+   "dit": "ba'ir",
+   "sens": "le chameau",
+   "theme": "animaux"
+  },
+  {
+   "mot": "بَرْق",
+   "dit": "barq",
+   "sens": "l'éclair",
+   "theme": "nature"
+  },
+  {
+   "mot": "تَمْر",
+   "dit": "tamr",
+   "sens": "les dattes",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "تِين",
+   "dit": "tine",
+   "sens": "la figue",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "تُفَّاح",
+   "dit": "touffah",
+   "sens": "la pomme",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "تِمْسَاح",
+   "dit": "timsah",
+   "sens": "le crocodile",
+   "theme": "animaux"
+  },
+  {
+   "mot": "تَاج",
+   "dit": "taj",
+   "sens": "la couronne",
+   "theme": "objets"
+  },
+  {
+   "mot": "تِلْمِيذ",
+   "dit": "tilmidh",
+   "sens": "l'élève",
+   "theme": "école"
+  },
+  {
+   "mot": "تُرَاب",
+   "dit": "tourab",
+   "sens": "la poussière",
+   "theme": "nature"
+  },
+  {
+   "mot": "تُوت",
+   "dit": "tout",
+   "sens": "les mûres",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "تَاجِر",
+   "dit": "tajir",
+   "sens": "le marchand",
+   "theme": "métiers"
+  },
+  {
+   "mot": "تَحْت",
+   "dit": "taht",
+   "sens": "dessous",
+   "theme": "mots"
+  },
+  {
+   "mot": "تِسْعَة",
+   "dit": "tis'a",
+   "sens": "neuf",
+   "theme": "nombres"
+  },
+  {
+   "mot": "ثَلَاثَة",
+   "dit": "thalatha",
+   "sens": "trois",
+   "theme": "nombres"
+  },
+  {
+   "mot": "ثَوْب",
+   "dit": "thawb",
+   "sens": "le vêtement",
+   "theme": "objets"
+  },
+  {
+   "mot": "ثَعْلَب",
+   "dit": "tha'lab",
+   "sens": "le renard",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ثَلْج",
+   "dit": "thalj",
+   "sens": "la neige",
+   "theme": "nature"
+  },
+  {
+   "mot": "ثُعْبَان",
+   "dit": "thou'bane",
+   "sens": "le serpent",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ثَوْر",
+   "dit": "thawr",
+   "sens": "le taureau",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ثَمَر",
+   "dit": "thamar",
+   "sens": "les fruits",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "ثَمَانِيَة",
+   "dit": "thamaniya",
+   "sens": "huit",
+   "theme": "nombres"
+  },
+  {
+   "mot": "ثُوم",
+   "dit": "thoum",
+   "sens": "l'ail",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "جَمَل",
+   "dit": "djamal",
+   "sens": "le chameau",
+   "theme": "animaux"
+  },
+  {
+   "mot": "جَبَل",
+   "dit": "djabal",
+   "sens": "la montagne",
+   "theme": "nature"
+  },
+  {
+   "mot": "جَزَر",
+   "dit": "djazar",
+   "sens": "les carottes",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "جُبْن",
+   "dit": "djoubn",
+   "sens": "le fromage",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "جَدّ",
+   "dit": "djadd",
+   "sens": "le grand-père",
+   "theme": "famille"
+  },
+  {
+   "mot": "جَدَّة",
+   "dit": "djadda",
+   "sens": "la grand-mère",
+   "theme": "famille"
+  },
+  {
+   "mot": "جَار",
+   "dit": "djar",
+   "sens": "le voisin",
+   "theme": "famille"
+  },
+  {
+   "mot": "جَيْب",
+   "dit": "djayb",
+   "sens": "la poche",
+   "theme": "objets"
+  },
+  {
+   "mot": "جَوْرَب",
+   "dit": "djawrab",
+   "sens": "la chaussette",
+   "theme": "objets"
+  },
+  {
+   "mot": "جِسْر",
+   "dit": "djisr",
+   "sens": "le pont",
+   "theme": "ville"
+  },
+  {
+   "mot": "جَنَاح",
+   "dit": "djanah",
+   "sens": "l'aile",
+   "theme": "animaux"
+  },
+  {
+   "mot": "جَرَس",
+   "dit": "djaras",
+   "sens": "la cloche",
+   "theme": "objets"
+  },
+  {
+   "mot": "جَزِيرَة",
+   "dit": "djazira",
+   "sens": "l'île",
+   "theme": "nature"
+  },
+  {
+   "mot": "جُمُعَة",
+   "dit": "djoumou'a",
+   "sens": "le vendredi",
+   "theme": "temps"
+  },
+  {
+   "mot": "جِدَار",
+   "dit": "djidar",
+   "sens": "le mur",
+   "theme": "maison"
+  },
+  {
+   "mot": "جَرْو",
+   "dit": "djarw",
+   "sens": "le chiot",
+   "theme": "animaux"
+  },
+  {
+   "mot": "حَلِيب",
+   "dit": "halib",
+   "sens": "le lait",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "حِصَان",
+   "dit": "hissane",
+   "sens": "le cheval",
+   "theme": "animaux"
+  },
+  {
+   "mot": "حَدِيقَة",
+   "dit": "hadiqa",
+   "sens": "le jardin",
+   "theme": "nature"
+  },
+  {
+   "mot": "حَجَر",
+   "dit": "hadjar",
+   "sens": "la pierre",
+   "theme": "nature"
+  },
+  {
+   "mot": "حَمَامَة",
+   "dit": "hamama",
+   "sens": "la colombe",
+   "theme": "animaux"
+  },
+  {
+   "mot": "حُوت",
+   "dit": "hout",
+   "sens": "la baleine",
+   "theme": "animaux"
+  },
+  {
+   "mot": "حَقِيبَة",
+   "dit": "haqiba",
+   "sens": "le sac",
+   "theme": "école"
+  },
+  {
+   "mot": "حِذَاء",
+   "dit": "hidha",
+   "sens": "la chaussure",
+   "theme": "objets"
+  },
+  {
+   "mot": "حَلْوَى",
+   "dit": "halwa",
+   "sens": "les bonbons",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "حَمَّام",
+   "dit": "hammam",
+   "sens": "la salle de bain",
+   "theme": "maison"
+  },
+  {
+   "mot": "حَبْل",
+   "dit": "habl",
+   "sens": "la corde",
+   "theme": "objets"
+  },
+  {
+   "mot": "حَبَّة",
+   "dit": "habba",
+   "sens": "la graine",
+   "theme": "nature"
+  },
+  {
+   "mot": "حَلَزُون",
+   "dit": "halazoune",
+   "sens": "l'escargot",
+   "theme": "animaux"
+  },
+  {
+   "mot": "حِمَار",
+   "dit": "himar",
+   "sens": "l'âne",
+   "theme": "animaux"
+  },
+  {
+   "mot": "خُبْز",
+   "dit": "khoubz",
+   "sens": "le pain",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "خَرُوف",
+   "dit": "kharouf",
+   "sens": "le mouton",
+   "theme": "animaux"
+  },
+  {
+   "mot": "خَيْمَة",
+   "dit": "khayma",
+   "sens": "la tente",
+   "theme": "objets"
+  },
+  {
+   "mot": "خَاتَم",
+   "dit": "khatam",
+   "sens": "la bague",
+   "theme": "objets"
+  },
+  {
+   "mot": "خَسّ",
+   "dit": "khass",
+   "sens": "la salade",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "خِيَار",
+   "dit": "khiyar",
+   "sens": "le concombre",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "خَال",
+   "dit": "khal",
+   "sens": "l'oncle",
+   "theme": "famille"
+  },
+  {
+   "mot": "خَالَة",
+   "dit": "khala",
+   "sens": "la tante",
+   "theme": "famille"
+  },
+  {
+   "mot": "خَشَب",
+   "dit": "khashab",
+   "sens": "le bois",
+   "theme": "nature"
+  },
+  {
+   "mot": "خَوْخ",
+   "dit": "khawkh",
+   "sens": "la pêche",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "خَيْط",
+   "dit": "khayt",
+   "sens": "le fil",
+   "theme": "objets"
+  },
+  {
+   "mot": "خَرِيطَة",
+   "dit": "kharita",
+   "sens": "la carte",
+   "theme": "école"
+  },
+  {
+   "mot": "خَمْسَة",
+   "dit": "khamsa",
+   "sens": "cinq",
+   "theme": "nombres"
+  },
+  {
+   "mot": "خَيْر",
+   "dit": "khayr",
+   "sens": "le bien",
+   "theme": "mots"
+  },
+  {
+   "mot": "خُضَار",
+   "dit": "khoudar",
+   "sens": "les légumes",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "دُبّ",
+   "dit": "doubb",
+   "sens": "l'ours",
+   "theme": "animaux"
+  },
+  {
+   "mot": "دَجَاجَة",
+   "dit": "djadjaja",
+   "sens": "la poule",
+   "theme": "animaux"
+  },
+  {
+   "mot": "دِيك",
+   "dit": "dik",
+   "sens": "le coq",
+   "theme": "animaux"
+  },
+  {
+   "mot": "دَرَّاجَة",
+   "dit": "darradja",
+   "sens": "le vélo",
+   "theme": "objets"
+  },
+  {
+   "mot": "دَار",
+   "dit": "dar",
+   "sens": "la maison",
+   "theme": "maison"
+  },
+  {
+   "mot": "دُودَة",
+   "dit": "douda",
+   "sens": "le ver",
+   "theme": "animaux"
+  },
+  {
+   "mot": "دَلْو",
+   "dit": "dalw",
+   "sens": "le seau",
+   "theme": "objets"
+  },
+  {
+   "mot": "دَفْتَر",
+   "dit": "daftar",
+   "sens": "le cahier",
+   "theme": "école"
+  },
+  {
+   "mot": "دَرْس",
+   "dit": "dars",
+   "sens": "la leçon",
+   "theme": "école"
+  },
+  {
+   "mot": "دُعَاء",
+   "dit": "dou'a",
+   "sens": "l'invocation",
+   "theme": "prière"
+  },
+  {
+   "mot": "دُكَّان",
+   "dit": "doukkane",
+   "sens": "la boutique",
+   "theme": "ville"
+  },
+  {
+   "mot": "دَوَاء",
+   "dit": "dawa",
+   "sens": "le médicament",
+   "theme": "maison"
+  },
+  {
+   "mot": "دُخَان",
+   "dit": "doukhane",
+   "sens": "la fumée",
+   "theme": "nature"
+  },
+  {
+   "mot": "ذَهَب",
+   "dit": "dhahab",
+   "sens": "l'or",
+   "theme": "objets"
+  },
+  {
+   "mot": "ذِئْب",
+   "dit": "dhi'b",
+   "sens": "le loup",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ذُبَابَة",
+   "dit": "dhoubaba",
+   "sens": "la mouche",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ذُرَة",
+   "dit": "dhoura",
+   "sens": "le maïs",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "ذَيْل",
+   "dit": "dhayl",
+   "sens": "la queue",
+   "theme": "animaux"
+  },
+  {
+   "mot": "ذِرَاع",
+   "dit": "dhira'",
+   "sens": "le bras",
+   "theme": "corps"
+  },
+  {
+   "mot": "ذَقْن",
+   "dit": "dhaqn",
+   "sens": "le menton",
+   "theme": "corps"
+  },
+  {
+   "mot": "ذِكْر",
+   "dit": "dhikr",
+   "sens": "le rappel d'Allah",
+   "theme": "prière"
+  },
+  {
+   "mot": "رُمَّان",
+   "dit": "roumman",
+   "sens": "la grenade",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "رَأْس",
+   "dit": "ra's",
+   "sens": "la tête",
+   "theme": "corps"
+  },
+  {
+   "mot": "رِجْل",
+   "dit": "ridjl",
+   "sens": "la jambe",
+   "theme": "corps"
+  },
+  {
+   "mot": "رِيشَة",
+   "dit": "richa",
+   "sens": "la plume",
+   "theme": "objets"
+  },
+  {
+   "mot": "رَسْم",
+   "dit": "rasm",
+   "sens": "le dessin",
+   "theme": "école"
+  },
+  {
+   "mot": "رَبِيع",
+   "dit": "rabi'",
+   "sens": "le printemps",
+   "theme": "temps"
+  },
+  {
+   "mot": "رِيح",
+   "dit": "rih",
+   "sens": "le vent",
+   "theme": "nature"
+  },
+  {
+   "mot": "رَمْل",
+   "dit": "raml",
+   "sens": "le sable",
+   "theme": "nature"
+  },
+  {
+   "mot": "رَغِيف",
+   "dit": "raghif",
+   "sens": "la galette de pain",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "رَعْد",
+   "dit": "ra'd",
+   "sens": "le tonnerre",
+   "theme": "nature"
+  },
+  {
+   "mot": "رُكْبَة",
+   "dit": "roukba",
+   "sens": "le genou",
+   "theme": "corps"
+  },
+  {
+   "mot": "رِسَالَة",
+   "dit": "rissala",
+   "sens": "la lettre",
+   "theme": "objets"
+  },
+  {
+   "mot": "رَقْم",
+   "dit": "raqm",
+   "sens": "le numéro",
+   "theme": "école"
+  },
+  {
+   "mot": "رَمَضَان",
+   "dit": "ramadane",
+   "sens": "le Ramadan",
+   "theme": "prière"
+  },
+  {
+   "mot": "زَيْتُون",
+   "dit": "zaytoune",
+   "sens": "les olives",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "زَرَافَة",
+   "dit": "zarafa",
+   "sens": "la girafe",
+   "theme": "animaux"
+  },
+  {
+   "mot": "زَهْرَة",
+   "dit": "zahra",
+   "sens": "la fleur",
+   "theme": "nature"
+  },
+  {
+   "mot": "زُجَاجَة",
+   "dit": "zoudjadja",
+   "sens": "la bouteille",
+   "theme": "objets"
+  },
+  {
+   "mot": "زَيْت",
+   "dit": "zayt",
+   "sens": "l'huile",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "زَبِيب",
+   "dit": "zabib",
+   "sens": "les raisins secs",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "زِرّ",
+   "dit": "zirr",
+   "sens": "le bouton",
+   "theme": "objets"
+  },
+  {
+   "mot": "زَكَاة",
+   "dit": "zakat",
+   "sens": "la zakat",
+   "theme": "prière"
+  },
+  {
+   "mot": "زَوْرَق",
+   "dit": "zawraq",
+   "sens": "la barque",
+   "theme": "objets"
+  },
+  {
+   "mot": "زُبْدَة",
+   "dit": "zoubda",
+   "sens": "le beurre",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "زِيَارَة",
+   "dit": "ziyara",
+   "sens": "la visite",
+   "theme": "famille"
+  },
+  {
+   "mot": "سَمَك",
+   "dit": "samak",
+   "sens": "le poisson",
+   "theme": "animaux"
+  },
+  {
+   "mot": "سَمَاء",
+   "dit": "sama",
+   "sens": "le ciel",
+   "theme": "nature"
+  },
+  {
+   "mot": "سُلَحْفَاة",
+   "dit": "soulahfat",
+   "sens": "la tortue",
+   "theme": "animaux"
+  },
+  {
+   "mot": "سَرِير",
+   "dit": "sarir",
+   "sens": "le lit",
+   "theme": "maison"
+  },
+  {
+   "mot": "سَيَّارَة",
+   "dit": "sayyara",
+   "sens": "la voiture",
+   "theme": "ville"
+  },
+  {
+   "mot": "سِكِّين",
+   "dit": "sikkine",
+   "sens": "le couteau",
+   "theme": "maison"
+  },
+  {
+   "mot": "سَاعَة",
+   "dit": "sa'a",
+   "sens": "la montre",
+   "theme": "objets"
+  },
+  {
+   "mot": "سُكَّر",
+   "dit": "soukkar",
+   "sens": "le sucre",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "سَلَام",
+   "dit": "salam",
+   "sens": "la paix",
+   "theme": "mots"
+  },
+  {
+   "mot": "سَحَاب",
+   "dit": "sahab",
+   "sens": "les nuages",
+   "theme": "nature"
+  },
+  {
+   "mot": "سِتَّة",
+   "dit": "sitta",
+   "sens": "six",
+   "theme": "nombres"
+  },
+  {
+   "mot": "سَبْعَة",
+   "dit": "sab'a",
+   "sens": "sept",
+   "theme": "nombres"
+  },
+  {
+   "mot": "سَلَّة",
+   "dit": "salla",
+   "sens": "le panier",
+   "theme": "objets"
+  },
+  {
+   "mot": "سُوق",
+   "dit": "souq",
+   "sens": "le marché",
+   "theme": "ville"
+  },
+  {
+   "mot": "سُورَة",
+   "dit": "soura",
+   "sens": "la sourate",
+   "theme": "prière"
+  },
+  {
+   "mot": "سِرَاج",
+   "dit": "siraj",
+   "sens": "la lampe",
+   "theme": "objets"
+  },
+  {
+   "mot": "شَمْس",
+   "dit": "chams",
+   "sens": "le soleil",
+   "theme": "nature"
+  },
+  {
+   "mot": "شَجَرَة",
+   "dit": "chadjara",
+   "sens": "l'arbre",
+   "theme": "nature"
+  },
+  {
+   "mot": "شَاي",
+   "dit": "chay",
+   "sens": "le thé",
+   "theme": "nourriture"
+  },
+  {
+   "mot": "شَعْر",
+   "dit": "cha'r",
+   "sens": "les cheveux",
+   "theme": "corps"
+  },
+  {
+   "mot": "شُبَّاك",
+   "dit": "choubbak",
+   "sens": "la fenêtre",
+   "theme": "maison"
+  },
+  {
+   "mot": "شِتَاء",
+   "dit": "chita",
+   "sens": "l'hiver",
+   "theme": "temps"
+  },
+  {
+   "mot": "شَاطِئ",
+   "dit": "chati'",
+   "sens": "la plage",
+   "theme": "nature"
+  },
+  {
+   "mot": "شَمْعَة",
+   "dit": "cham'a",
+   "sens": "la bougie",
+   "theme": "objets"
+  },
+  {
+   "mot": "شَارِع",
+   "dit": "chari'",
+   "sens": "la rue",
+   "theme": "ville"
+  },
+  {
+   "mot": "شَهْر",
+   "dit": "chahr",
+   "sens": "le mois",
+   "theme": "temps"
+  },
+  {
+   "mot": "شَوْكَة",
+   "dit": "chawka",
+   "sens": "la fourchette",
+   "theme": "maison"
+  },
+  {
+   "mot": "شَفَة",
+   "dit": "chafa",
+   "sens": "la lèvre",
+   "theme": "corps"
+  },
+  {
+   "mot": "شَاة",
+   "dit": "chah",
+   "sens": "la brebis",
+   "theme": "animaux"
+  },
+  {
+   "mot": "صُنْدُوق",
+   "dit": "soundouq",
+   "sens": "la boîte",
+   "theme": "lecons"
+  },
+  {
+   "mot": "ضِفْدَع",
+   "dit": "difda",
+   "sens": "la grenouille",
+   "theme": "lecons"
+  },
+  {
+   "mot": "طَبْل",
+   "dit": "tabl",
+   "sens": "le tambour",
+   "theme": "lecons"
+  },
+  {
+   "mot": "ظَرْف",
+   "dit": "dharf",
+   "sens": "l'enveloppe",
+   "theme": "lecons"
+  },
+  {
+   "mot": "عِنَب",
+   "dit": "inab",
+   "sens": "le raisin",
+   "theme": "lecons"
+  },
+  {
+   "mot": "فِيل",
+   "dit": "fil",
+   "sens": "l'éléphant",
+   "theme": "lecons"
+  },
+  {
+   "mot": "قَمَر",
+   "dit": "qamar",
+   "sens": "la lune",
+   "theme": "lecons"
+  },
+  {
+   "mot": "كِتَاب",
+   "dit": "kitab",
+   "sens": "le livre",
+   "theme": "lecons"
+  },
+  {
+   "mot": "لَيْمُون",
+   "dit": "laymoun",
+   "sens": "le citron",
+   "theme": "lecons"
+  },
+  {
+   "mot": "مَوْز",
+   "dit": "mawz",
+   "sens": "la banane",
+   "theme": "lecons"
+  },
+  {
+   "mot": "هِلَال",
+   "dit": "hilal",
+   "sens": "le croissant de lune",
+   "theme": "lecons"
+  },
+  {
+   "mot": "كَتَبَ",
+   "dit": "kataba",
+   "sens": "il a écrit",
+   "theme": "lecons"
+  },
+  {
+   "mot": "جَلَسَ",
+   "dit": "djalasa",
+   "sens": "il s'est assis",
+   "theme": "lecons"
+  },
+  {
+   "mot": "ذَهَبَ",
+   "dit": "dhahaba",
+   "sens": "il est parti",
+   "theme": "lecons"
+  },
+  {
+   "mot": "قُلْ",
+   "dit": "qoul",
+   "sens": "dis !",
+   "theme": "lecons"
+  },
+  {
+   "mot": "رَبِّ",
+   "dit": "rabbi",
+   "sens": "Seigneur",
+   "theme": "lecons"
+  },
+  {
+   "mot": "مَلِكِ",
+   "dit": "maliki",
+   "sens": "Roi",
+   "theme": "lecons"
+  },
+  {
+   "mot": "نُور",
+   "dit": "nour",
+   "sens": "la lumière",
+   "theme": "lecons"
+  },
+  {
+   "mot": "قَلَم",
+   "dit": "qalam",
+   "sens": "le crayon",
+   "theme": "lecons"
+  },
+  {
+   "mot": "وَلَد",
+   "dit": "walad",
+   "sens": "le garçon",
+   "theme": "lecons"
+  },
+  {
+   "mot": "مَاء",
+   "dit": "ma",
+   "sens": "l'eau",
+   "theme": "lecons"
+  },
+  {
+   "mot": "نَجْم",
+   "dit": "nadjm",
+   "sens": "l'étoile",
+   "theme": "lecons"
+  },
+  {
+   "mot": "عَيْن",
+   "dit": "ayn",
+   "sens": "l'œil",
+   "theme": "lecons"
+  },
+  {
+   "mot": "يَد",
+   "dit": "yad",
+   "sens": "la main",
+   "theme": "lecons"
+  },
+  {
+   "mot": "فَم",
+   "dit": "fam",
+   "sens": "la bouche",
+   "theme": "lecons"
+  }
+ ]
+}

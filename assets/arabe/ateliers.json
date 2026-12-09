@@ -1,5 +1,5 @@
 {
- "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma.",
+ "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « trace » : « Je trace ».",
  "reussi": 5,
  "exercices": 7,
  "ateliers": [
@@ -13,7 +13,15 @@
    "voyelles": false,
    "types": [
     "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
     "debut",
+    "son-debut",
+    "sens",
+    "ecrite",
     "trace"
    ]
   },
@@ -26,9 +34,18 @@
    ],
    "voyelles": false,
    "types": [
-    "jumelles",
     "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
     "debut",
+    "son-debut",
+    "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
     "trace"
    ]
   },
@@ -40,8 +57,12 @@
    "types": [
     "ecoute-syllabe",
     "lire",
-    "ecoute-syllabe",
-    "lire"
+    "signe",
+    "ecrite",
+    "jumelles",
+    "points",
+    "son-debut",
+    "vrai-faux"
    ]
   },
   {
@@ -54,10 +75,21 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
     "debut",
+    "son-debut",
+    "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -70,10 +102,21 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -88,10 +131,21 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -106,10 +160,21 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -124,10 +189,21 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -142,11 +218,22 @@
    ],
    "voyelles": true,
    "types": [
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
     "ordre",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -160,11 +247,22 @@
    ],
    "voyelles": true,
    "types": [
-    "ordre",
-    "jumelles",
-    "lire",
-    "ecoute-syllabe",
+    "ecoute-lettre",
+    "nom",
+    "points",
+    "dessus",
+    "devinette",
+    "vrai-faux",
+    "debut",
+    "son-debut",
     "sens",
+    "ecrite",
+    "jumelles",
+    "intrus",
+    "ordre",
+    "ecoute-syllabe",
+    "lire",
+    "signe",
     "trace"
    ]
   },
@@ -176,7 +274,12 @@
    "types": [
     "place",
     "debut",
-    "sens"
+    "sens",
+    "lire-mot",
+    "ecrite",
+    "jumelles",
+    "son-debut",
+    "devinette"
    ]
   },
   {
@@ -187,7 +290,11 @@
    "types": [
     "lire-mot",
     "place",
-    "sens"
+    "sens",
+    "lire",
+    "ecrite",
+    "son-debut",
+    "signe"
    ]
   },
   {
@@ -197,7 +304,10 @@
    "voyelles": true,
    "types": [
     "lire-mot",
-    "sens"
+    "sens",
+    "place",
+    "ecrite",
+    "son-debut"
    ]
   },
   {
@@ -207,7 +317,10 @@
    "voyelles": true,
    "types": [
     "lire-mot",
-    "sens"
+    "sens",
+    "place",
+    "ecrite",
+    "son-debut"
    ]
   },
   {
@@ -217,7 +330,10 @@
    "voyelles": true,
    "types": [
     "lire-mot",
-    "sens"
+    "sens",
+    "place",
+    "ecrite",
+    "son-debut"
    ]
   }
  ]

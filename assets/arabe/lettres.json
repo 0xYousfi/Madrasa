@@ -19,7 +19,10 @@
     "a": "a",
     "i": "i",
     "u": "ou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un bâton tout droit"
   },
   {
    "id": "ba",
@@ -38,7 +41,10 @@
     "a": "ba",
     "i": "bi",
     "u": "bou"
-   }
+   },
+   "points": 1,
+   "ou": "dessous",
+   "forme": "une barque"
   },
   {
    "id": "ta",
@@ -57,7 +63,10 @@
     "a": "ta",
     "i": "ti",
     "u": "tou"
-   }
+   },
+   "points": 2,
+   "ou": "dessus",
+   "forme": "une barque"
   },
   {
    "id": "tha",
@@ -76,7 +85,10 @@
     "a": "tha",
     "i": "thi",
     "u": "thou"
-   }
+   },
+   "points": 3,
+   "ou": "dessus",
+   "forme": "une barque"
   },
   {
    "id": "jim",
@@ -95,7 +107,10 @@
     "a": "dja",
     "i": "dji",
     "u": "djou"
-   }
+   },
+   "points": 1,
+   "ou": "dessous",
+   "forme": "un crochet"
   },
   {
    "id": "hha",
@@ -114,7 +129,10 @@
     "a": "ha",
     "i": "hi",
     "u": "hou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un crochet"
   },
   {
    "id": "kha",
@@ -133,7 +151,10 @@
     "a": "kha",
     "i": "khi",
     "u": "khou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "un crochet"
   },
   {
    "id": "dal",
@@ -152,7 +173,10 @@
     "a": "da",
     "i": "di",
     "u": "dou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un petit coin"
   },
   {
    "id": "dhal",
@@ -171,7 +195,10 @@
     "a": "dha",
     "i": "dhi",
     "u": "dhou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "un petit coin"
   },
   {
    "id": "ra",
@@ -190,7 +217,10 @@
     "a": "ra",
     "i": "ri",
     "u": "rou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une vague qui descend"
   },
   {
    "id": "zay",
@@ -209,7 +239,10 @@
     "a": "za",
     "i": "zi",
     "u": "zou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "une vague qui descend"
   },
   {
    "id": "sin",
@@ -228,7 +261,10 @@
     "a": "sa",
     "i": "si",
     "u": "sou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "trois petites dents"
   },
   {
    "id": "shin",
@@ -247,7 +283,10 @@
     "a": "cha",
     "i": "chi",
     "u": "chou"
-   }
+   },
+   "points": 3,
+   "ou": "dessus",
+   "forme": "trois petites dents"
   },
   {
    "id": "sad",
@@ -266,7 +305,10 @@
     "a": "sa",
     "i": "si",
     "u": "sou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une boucle couchée"
   },
   {
    "id": "dad",
@@ -285,7 +327,10 @@
     "a": "da",
     "i": "di",
     "u": "dou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "une boucle couchée"
   },
   {
    "id": "tta",
@@ -304,7 +349,10 @@
     "a": "ta",
     "i": "ti",
     "u": "tou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une boucle avec un bâton"
   },
   {
    "id": "dha",
@@ -323,7 +371,10 @@
     "a": "dha",
     "i": "dhi",
     "u": "dhou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "une boucle avec un bâton"
   },
   {
    "id": "ayn",
@@ -342,7 +393,10 @@
     "a": "a",
     "i": "i",
     "u": "ou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une petite bouche ouverte"
   },
   {
    "id": "ghayn",
@@ -361,7 +415,10 @@
     "a": "gha",
     "i": "ghi",
     "u": "ghou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "une petite bouche ouverte"
   },
   {
    "id": "fa",
@@ -380,7 +437,10 @@
     "a": "fa",
     "i": "fi",
     "u": "fou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "une petite tête ronde"
   },
   {
    "id": "qaf",
@@ -399,7 +459,10 @@
     "a": "ka",
     "i": "ki",
     "u": "kou"
-   }
+   },
+   "points": 2,
+   "ou": "dessus",
+   "forme": "une tête ronde et un ventre rond"
   },
   {
    "id": "kaf",
@@ -418,7 +481,10 @@
     "a": "ka",
     "i": "ki",
     "u": "kou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un grand coin avec un petit signe dedans"
   },
   {
    "id": "lam",
@@ -437,7 +503,10 @@
     "a": "la",
     "i": "li",
     "u": "lou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un grand crochet"
   },
   {
    "id": "mim",
@@ -456,7 +525,10 @@
     "a": "ma",
     "i": "mi",
     "u": "mou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une petite boule avec une queue"
   },
   {
    "id": "nun",
@@ -475,7 +547,10 @@
     "a": "na",
     "i": "ni",
     "u": "nou"
-   }
+   },
+   "points": 1,
+   "ou": "dessus",
+   "forme": "un bol"
   },
   {
    "id": "ha",
@@ -494,7 +569,10 @@
     "a": "ha",
     "i": "hi",
     "u": "hou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "un petit rond"
   },
   {
    "id": "waw",
@@ -513,7 +591,10 @@
     "a": "oua",
     "i": "oui",
     "u": "ouou"
-   }
+   },
+   "points": 0,
+   "ou": null,
+   "forme": "une petite tête avec une queue"
   },
   {
    "id": "ya",
@@ -532,224 +613,10 @@
     "a": "ya",
     "i": "yi",
     "u": "you"
-   }
-  }
- ],
- "mots": [
-  {
-   "mot": "أَسَد",
-   "dit": "assad",
-   "sens": "le lion"
-  },
-  {
-   "mot": "بَاب",
-   "dit": "bab",
-   "sens": "la porte"
-  },
-  {
-   "mot": "بَيْت",
-   "dit": "bayt",
-   "sens": "la maison"
-  },
-  {
-   "mot": "تَمْر",
-   "dit": "tamr",
-   "sens": "la datte"
-  },
-  {
-   "mot": "تِين",
-   "dit": "tine",
-   "sens": "la figue"
-  },
-  {
-   "mot": "جَمَل",
-   "dit": "djamal",
-   "sens": "le chameau"
-  },
-  {
-   "mot": "حَلِيب",
-   "dit": "halib",
-   "sens": "le lait"
-  },
-  {
-   "mot": "خُبْز",
-   "dit": "khoubz",
-   "sens": "le pain"
-  },
-  {
-   "mot": "دُبّ",
-   "dit": "doubb",
-   "sens": "l'ours"
-  },
-  {
-   "mot": "ذَهَب",
-   "dit": "dhahab",
-   "sens": "l'or"
-  },
-  {
-   "mot": "رُمَّان",
-   "dit": "roumman",
-   "sens": "la grenade"
-  },
-  {
-   "mot": "زَيْتُون",
-   "dit": "zaytoun",
-   "sens": "l'olive"
-  },
-  {
-   "mot": "سَمَك",
-   "dit": "samak",
-   "sens": "le poisson"
-  },
-  {
-   "mot": "شَمْس",
-   "dit": "chams",
-   "sens": "le soleil"
-  },
-  {
-   "mot": "صُنْدُوق",
-   "dit": "soundouq",
-   "sens": "la boîte"
-  },
-  {
-   "mot": "ضِفْدَع",
-   "dit": "difda",
-   "sens": "la grenouille"
-  },
-  {
-   "mot": "طَبْل",
-   "dit": "tabl",
-   "sens": "le tambour"
-  },
-  {
-   "mot": "ظَرْف",
-   "dit": "dharf",
-   "sens": "l'enveloppe"
-  },
-  {
-   "mot": "عِنَب",
-   "dit": "inab",
-   "sens": "le raisin"
-  },
-  {
-   "mot": "فِيل",
-   "dit": "fil",
-   "sens": "l'éléphant"
-  },
-  {
-   "mot": "قَمَر",
-   "dit": "qamar",
-   "sens": "la lune"
-  },
-  {
-   "mot": "كِتَاب",
-   "dit": "kitab",
-   "sens": "le livre"
-  },
-  {
-   "mot": "لَيْمُون",
-   "dit": "laymoun",
-   "sens": "le citron"
-  },
-  {
-   "mot": "مَوْز",
-   "dit": "mawz",
-   "sens": "la banane"
-  },
-  {
-   "mot": "هِلَال",
-   "dit": "hilal",
-   "sens": "le croissant de lune"
-  },
-  {
-   "mot": "كَتَبَ",
-   "dit": "kataba",
-   "sens": "il a écrit"
-  },
-  {
-   "mot": "جَلَسَ",
-   "dit": "djalasa",
-   "sens": "il s'est assis"
-  },
-  {
-   "mot": "ذَهَبَ",
-   "dit": "dhahaba",
-   "sens": "il est parti"
-  },
-  {
-   "mot": "قُلْ",
-   "dit": "qoul",
-   "sens": "dis !"
-  },
-  {
-   "mot": "رَبِّ",
-   "dit": "rabbi",
-   "sens": "Seigneur"
-  },
-  {
-   "mot": "مَلِكِ",
-   "dit": "maliki",
-   "sens": "Roi"
-  },
-  {
-   "mot": "أُمّ",
-   "dit": "oumm",
-   "sens": "maman"
-  },
-  {
-   "mot": "بَحْر",
-   "dit": "bahr",
-   "sens": "la mer"
-  },
-  {
-   "mot": "نُور",
-   "dit": "nour",
-   "sens": "la lumière"
-  },
-  {
-   "mot": "قَلَم",
-   "dit": "qalam",
-   "sens": "le crayon"
-  },
-  {
-   "mot": "وَلَد",
-   "dit": "walad",
-   "sens": "le garçon"
-  },
-  {
-   "mot": "شَجَرَة",
-   "dit": "chadjara",
-   "sens": "l'arbre"
-  },
-  {
-   "mot": "سَمَاء",
-   "dit": "sama",
-   "sens": "le ciel"
-  },
-  {
-   "mot": "مَاء",
-   "dit": "ma",
-   "sens": "l'eau"
-  },
-  {
-   "mot": "نَجْم",
-   "dit": "nadjm",
-   "sens": "l'étoile"
-  },
-  {
-   "mot": "عَيْن",
-   "dit": "ayn",
-   "sens": "l'œil"
-  },
-  {
-   "mot": "يَد",
-   "dit": "yad",
-   "sens": "la main"
-  },
-  {
-   "mot": "فَم",
-   "dit": "fam",
-   "sens": "la bouche"
+   },
+   "points": 2,
+   "ou": "dessous",
+   "forme": "un ventre rond"
   }
  ]
 }

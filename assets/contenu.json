@@ -2,17 +2,27 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10121675,
+ "taille_totale": 10179665,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
-   "taille": 3328,
-   "empreinte": "828ab961df6451d7"
+   "taille": 5197,
+   "empreinte": "969b6a303450da7b"
   },
   {
    "chemin": "assets/arabe/lettres.json",
-   "taille": 11922,
-   "empreinte": "f1ddb9d9a4a79b41"
+   "taille": 10589,
+   "empreinte": "50fd5674bb1eca95"
+  },
+  {
+   "chemin": "assets/arabe/mots.json",
+   "taille": 20547,
+   "empreinte": "be439f4d231fe635"
+  },
+  {
+   "chemin": "assets/arabe/questions.json",
+   "taille": 36907,
+   "empreinte": "d6fa9c8762e43025"
   },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",

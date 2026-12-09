@@ -1,162 +1,72 @@
-import 'dart:convert';
+// Les sortes d'exercices sont des extensions (atelier/*.dart) : on les appelle avec « this. ».
+// ignore_for_file: unnecessary_this
 import 'dart:math';
 
-import '../content/contenu.dart';
+import 'arabe.dart';
 import 'progress.dart';
 import 'revision.dart';
 import 'revision_seance.dart';
 
-/// Les ateliers d'arabe (docs/arabe/programme.md, agents/enseignant-arabe.md) : des exercices
-/// courts, avec la voix, sur les lettres déjà vues. Le contenu est dans assets/arabe/ :
-/// lettres.json (les 28 lettres, leurs syllabes, des mots) et ateliers.json (l'ordre du chemin).
+export 'arabe.dart';
+
+part 'atelier/lettres.dart';
+part 'atelier/mots.dart';
+
+/// Les ateliers d'arabe : 7 exercices variés sur les lettres déjà vues (docs/arabe/programme.md).
 ///
-/// Les sons arabes sont dans medias/audio/arabe/ (servis par R2) : la voix française provisoire,
-/// à remplacer par les enregistrements. Tant que [Arabe.voixArabe] est faux, deux lettres que la
-/// voix française dit pareil (ح et ه, ق et ك…) ne sont jamais ensemble dans un exercice d'écoute.
+/// - Une vingtaine de sortes d'exercices, fabriqués à partir des lettres et des mots
+///   (atelier/lettres.dart, atelier/mots.dart), plus les questions écrites à la main.
+/// - Jamais deux fois la même question dans un atelier, et l'appli se souvient des dernières
+///   questions vues (RevisionStore.vuesAtelier) pour ne pas les reposer trop vite.
+/// - Le rappel : 2 exercices sur 7 portent sur les lettres d'avant, celles qui reviennent
+///   aujourd'hui d'abord (révision lettre par lettre).
 
-class Lettre {
-  const Lettre(this.id, this.lettre, this.nom, this.oreille, this.famille, this.lecon, this.syllabes, this.dit);
-
-  final String id;
-  final String lettre;
-  final String nom;
-  final String oreille;
-  final String famille;
-  final String lecon;
-
-  /// Voyelle (a, i, u) → la syllabe écrite (بَ) et ce qu'on entend (« ba »).
-  final Map<String, String> syllabes;
-  final Map<String, String> dit;
-
-  String son(String v) => 'arabe/syl-$id-$v.mp3';
-  String get voixNom => 'arabe/lettre-$id.mp3';
-}
-
-class Mot {
-  const Mot(this.mot, this.dit, this.sens);
-
-  final String mot;
-  final String dit;
-  final String sens;
-
-  String get cle => slug(dit);
-  String get voix => 'arabe/mot-$cle.mp3';
-  String get voixSens => 'arabe/sens-$cle.mp3';
-
-  static String slug(String s) => s.toLowerCase().replaceAll(RegExp(r'[^a-z]'), '');
-}
-
-class AtelierDef {
-  const AtelierDef(this.id, this.titre, this.nouvelles, this.voyelles, this.types);
-
-  final String id;
-  final String titre;
-  final List<String> nouvelles;
-  final bool voyelles;
-  final List<String> types;
-
-  String get cle => 'atelier:$id';
-}
-
-class Arabe {
-  Arabe(this.lettres, this.mots, this.ateliers, this.voixArabe, this.reussi, this.exercices);
-
-  final List<Lettre> lettres;
-  final List<Mot> mots;
-  final List<AtelierDef> ateliers;
-  final bool voixArabe;
-  final int reussi;
-  final int exercices;
-
-  static Future<Arabe>? _cache;
-  static Future<Arabe> load() => _cache ??= Future.wait([
-        Contenu.texte('assets/arabe/lettres.json'),
-        Contenu.texte('assets/arabe/ateliers.json'),
-      ]).then((t) => parse(t[0], t[1]));
-
-  static Arabe parse(String lettresJson, String ateliersJson) {
-    final l = jsonDecode(lettresJson) as Map<String, dynamic>;
-    final a = jsonDecode(ateliersJson) as Map<String, dynamic>;
-    Map<String, String> m(Object? x) => {for (final e in (x as Map).entries) e.key as String: e.value as String};
-    return Arabe(
-      [
-        for (final x in l['lettres'] as List)
-          Lettre(x['id'], x['lettre'], x['nom'], x['oreille'], x['famille'], x['lecon'], m(x['syllabes']), m(x['dit'])),
-      ],
-      [for (final x in l['mots'] as List) Mot(x['mot'], x['dit'], x['sens'])],
-      [
-        for (final x in a['ateliers'] as List)
-          AtelierDef(x['id'], x['titre'], [for (final n in x['nouvelles'] as List) n as String], x['voyelles'] as bool,
-              [for (final t in x['types'] as List) t as String]),
-      ],
-      l['voix_arabe'] as bool? ?? false,
-      a['reussi'] as int,
-      a['exercices'] as int,
-    );
-  }
-
-  Lettre? lettre(String id) => lettres.where((x) => x.id == id).firstOrNull;
-  AtelierDef? atelier(String id) => ateliers.where((x) => x.id == id).firstOrNull;
-
-  /// Les lettres connues à cet atelier : les siennes et celles des ateliers d'avant.
-  List<Lettre> connuesA(AtelierDef def) {
-    final ids = <String>{};
-    for (final a in ateliers) {
-      ids.addAll(a.nouvelles);
-      if (a.id == def.id) break;
-    }
-    return [for (final x in lettres) if (ids.contains(x.id)) x];
-  }
-
-  /// Les lettres dont la leçon est faite (pour « Je me souviens »).
-  List<Lettre> connuesDe(Set<String> done) => [for (final x in lettres) if (done.contains(x.lecon)) x];
-
-  static final _signes = RegExp('[ً-ْٰ]');
-
-  /// Les lettres d'un mot, sans les voyelles ni les signes (أ إ آ comptent comme ا).
-  List<String> lettresDu(String mot) => [
-        for (final c in mot.replaceAll(_signes, '').replaceAll(RegExp('[أإآ]'), 'ا').split('')) c,
-      ];
-
-  /// Les mots que l'enfant peut lire : toutes leurs lettres sont connues.
-  List<Mot> motsLisibles(List<Lettre> connues) {
-    final ok = {for (final x in connues) x.lettre};
-    return [for (final m in mots) if (lettresDu(m.mot).every(ok.contains)) m];
-  }
-
-  /// Deux lettres qu'on peut mettre ensemble dans un exercice d'écoute.
-  bool distinctesAlOreille(Lettre a, Lettre b) => voixArabe ? a.id != b.id : a.oreille != b.oreille;
-}
-
-/// Fabrique les exercices d'un atelier (ou le bonus de « Je me souviens »).
+/// Fabrique les exercices d'un atelier (ou de « Je me souviens »).
 class Exercices {
-  Exercices(this.arabe, this.connues, {this.focus = const [], this.voyelles = true, Random? hasard})
-      : r = hasard ?? Random();
+  Exercices(this.arabe, this.connues,
+      {this.focus = const [], this.voyelles = true, this.atelier, Set<String>? vues, Random? hasard})
+      : r = hasard ?? Random(),
+        vues = vues ?? {};
 
   final Arabe arabe;
   final List<Lettre> connues;
   final List<Lettre> focus;
   final bool voyelles;
+  final AtelierDef? atelier;
   final Random r;
+
+  /// Les questions vues récemment : on les évite tant qu'on a mieux.
+  final Set<String> vues;
+
+  /// Pendant un exercice de rappel : les lettres d'avant (celles qui reviennent aujourd'hui d'abord).
+  bool rappel = false;
 
   static const _v = ['a', 'i', 'u'];
 
-  /// La lettre travaillée : souvent une nouvelle, sinon une lettre qui revient aujourd'hui.
+  List<Lettre> get _anciennes => [for (final x in connues) if (!focus.contains(x)) x];
+
+  /// La lettre travaillée : une nouvelle, une lettre qui revient aujourd'hui, ou une autre.
   Lettre _cible([bool Function(Lettre)? ok]) {
     bool f(Lettre x) => ok == null || ok(x);
     final dues = {for (final id in revisions.lettresDues()) id};
     final nouv = focus.where(f).toList();
     final rev = connues.where((x) => dues.contains(x.id) && f(x)).toList();
+    final anciennes = _anciennes.where(f).toList();
     final tous = connues.where(f).toList();
-    final pioche = nouv.isNotEmpty && r.nextBool() ? nouv : (rev.isNotEmpty && r.nextBool() ? rev : tous);
+    final List<Lettre> pioche;
+    if (rappel && (rev.isNotEmpty || anciennes.isNotEmpty)) {
+      pioche = rev.isNotEmpty && r.nextInt(3) > 0 ? rev : (anciennes.isNotEmpty ? anciennes : rev);
+    } else {
+      pioche = nouv.isNotEmpty && r.nextInt(3) > 0 ? nouv : (rev.isNotEmpty && r.nextBool() ? rev : tous);
+    }
     return pioche[r.nextInt(pioche.length)];
   }
 
   /// D'autres lettres pour les choix : d'abord de la même famille ; à l'écoute, jamais deux
   /// lettres que la voix dit pareil.
-  List<Lettre> _autres(Lettre c, int n, {bool ecoute = false}) {
+  List<Lettre> _autres(Lettre c, int n, {bool ecoute = false, bool Function(Lettre)? ok}) {
     final pris = [c];
-    final candidats = [...connues]..shuffle(r);
+    final candidats = [...connues.where((x) => ok == null || ok(x))]..shuffle(r);
     candidats.sort((a, b) => (a.famille == c.famille ? 0 : 1).compareTo(b.famille == c.famille ? 0 : 1));
     for (final x in candidats) {
       if (pris.length > n) break;
@@ -166,184 +76,84 @@ class Exercices {
     return pris.skip(1).toList();
   }
 
-  ChoixRevision _choix(String texte, bool juste, Lettre? bonne, {String? voix, String? retour, List<String> sons = const []}) =>
+  ChoixRevision _choix(String texte, bool juste,
+          {String? voix, required String retour, List<String> sons = const []}) =>
       ChoixRevision(
         texte: texte,
         juste: juste,
-        retour: juste ? 'Bravo !' : (retour ?? 'Regarde bien : c\'était ${bonne?.lettre ?? ''}.'),
+        retour: juste ? 'Bravo !' : retour,
         voix: voix,
         voixRetour: juste ? null : 'questions/atelier-regarde.mp3',
         retourSons: juste ? const [] : sons,
       );
 
-  QuestionRevision? creer(String type, String titre) {
-    switch (type) {
-      case 'ecoute-lettre': {
-        final c = _cible();
-        final opts = [c, ..._autres(c, connues.length >= 4 ? 3 : 2, ecoute: true)]..shuffle(r);
-        if (opts.length < 2) return null;
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Écoute, et touche la bonne lettre.',
-          voixPrompt: 'questions/atelier-ecoute-lettre.mp3',
-          sonApres: c.son('a'),
-          lettre: c.id,
-          choix: [for (final x in opts) _choix(x.lettre, x.id == c.id, c, sons: [c.son('a')])],
-        );
-      }
-      case 'ecoute-syllabe': {
-        if (!voyelles) return null;
-        final c = _cible();
-        final v = _v[r.nextInt(3)];
-        final memeLettre = r.nextBool() || connues.length < 3;
-        final opts = memeLettre
-            ? [for (final w in _v) (c, w)]
-            : [(c, v), for (final x in _autres(c, 2, ecoute: true)) (x, v)];
-        opts.shuffle(r);
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Écoute, et touche ce que tu entends.',
-          voixPrompt: 'questions/atelier-ecoute-syllabe.mp3',
-          sonApres: c.son(v),
-          lettre: c.id,
-          choix: [
-            for (final (x, w) in opts)
-              _choix(x.syllabes[w]!, x.id == c.id && w == v, c,
-                  retour: 'Écoute encore : c\'était ${c.syllabes[v]}.', sons: [c.son(v)]),
-          ],
-        );
-      }
-      case 'jumelles': {
-        final familles = <String, List<Lettre>>{};
-        for (final x in connues) {
-          familles.putIfAbsent(x.famille, () => []).add(x);
-        }
-        final c = _cible((x) => familles[x.famille]!.length >= 2);
-        final opts = [...familles[c.famille]!.take(4)]..shuffle(r);
-        if (!opts.contains(c)) opts[0] = c;
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Touche la lettre « ${c.nom} ».',
-          voixPrompt: 'questions/atelier-jumelles.mp3',
-          sonApres: c.voixNom,
-          lettre: c.id,
-          choix: [for (final x in opts) _choix(x.lettre, x.id == c.id, c, retour: 'Regarde les points : c\'était ${c.lettre}.')],
-        );
-      }
-      case 'lire': {
-        if (!voyelles) return null;
-        final c = _cible();
-        final v = _v[r.nextInt(3)];
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Comment se lit cette syllabe ?',
-          voixPrompt: 'questions/atelier-lire.mp3',
-          affiche: c.syllabes[v],
-          lettre: c.id,
-          choix: [
-            for (final w in [..._v]..shuffle(r))
-              _choix(c.dit[w]!, w == v, c, voix: c.son(w), retour: '${c.syllabes[v]} se lit « ${c.dit[v]} ».', sons: [c.son(v)]),
-          ],
-        );
-      }
-      case 'debut': {
-        final premiere = {for (final m in arabe.mots) m: arabe.lettresDu(m.mot).first};
-        final c = _cible((x) => premiere.values.contains(x.lettre));
-        final bons = [for (final e in premiere.entries) if (e.value == c.lettre) e.key]..shuffle(r);
-        final autres = [for (final e in premiere.entries) if (e.value != c.lettre) e.key]..shuffle(r);
-        final opts = [bons.first, ...autres.take(2)]..shuffle(r);
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Quel mot commence par cette lettre ? Regarde à droite.',
-          voixPrompt: 'questions/atelier-debut.mp3',
-          affiche: c.lettre,
-          lettre: c.id,
-          choix: [for (final m in opts) _choix(m.mot, m == bons.first, c, voix: m.voix, retour: 'C\'était ${bons.first.mot} (${bons.first.dit}).')],
-        );
-      }
-      case 'place': {
-        final mots = arabe.motsLisibles(connues)..shuffle(r);
-        for (final m in mots) {
-          final ls = arabe.lettresDu(m.mot);
-          final uniques = [for (var i = 0; i < ls.length; i++) if (ls.where((x) => x == ls[i]).length == 1) i]..shuffle(r);
-          if (uniques.isEmpty || ls.length < 3) continue;
-          final i = uniques.first;
-          final c = connues.firstWhere((x) => x.lettre == ls[i]);
-          final bonne = i == 0 ? 0 : (i == ls.length - 1 ? 2 : 1);
-          const places = ['Au début', 'Au milieu', 'À la fin'];
-          const voix = ['questions/atelier-au-debut.mp3', 'questions/atelier-au-milieu.mp3', 'questions/atelier-a-la-fin.mp3'];
-          return QuestionRevision(
-            titre: titre,
-            prompt: 'Où est la lettre ${c.lettre} dans ce mot ?',
-            voixPrompt: 'questions/atelier-place.mp3',
-            sonApres: c.voixNom,
-            affiche: m.mot,
-            lettre: c.id,
-            choix: [
-              for (var k = 0; k < 3; k++)
-                _choix(places[k], k == bonne, c, voix: voix[k], retour: '${places[bonne]} : ${m.mot} (${m.dit}).'),
-            ],
-          );
-        }
-        return null;
-      }
-      case 'ordre': {
-        final ids = [for (final x in arabe.lettres) x.id];
-        final c = _cible((x) {
-          final i = ids.indexOf(x.id);
-          return i + 1 < ids.length && connues.any((y) => y.id == ids[i + 1]);
-        });
-        final suivante = arabe.lettre(ids[ids.indexOf(c.id) + 1])!;
-        final opts = [suivante, ..._autres(suivante, 2).where((x) => x.id != c.id)]..shuffle(r);
-        return QuestionRevision(
-          titre: titre,
-          prompt: 'Dans l\'alphabet, quelle lettre vient juste après ?',
-          voixPrompt: 'questions/atelier-ordre.mp3',
-          affiche: c.lettre,
-          lettre: suivante.id,
-          choix: [for (final x in opts) _choix(x.lettre, x.id == suivante.id, suivante, retour: 'Après ${c.lettre}, il y a ${suivante.lettre}.')],
-        );
-      }
-      case 'sens':
-      case 'lire-mot': {
-        final mots = arabe.motsLisibles(connues)..shuffle(r);
-        if (mots.length < 3) return null;
-        final m = mots.first;
-        final opts = mots.take(3).toList()..shuffle(r);
-        final sens = type == 'sens';
-        return QuestionRevision(
-          titre: titre,
-          prompt: sens ? 'Que veut dire ce mot ?' : 'Comment se lit ce mot ?',
-          voixPrompt: sens ? 'questions/atelier-sens.mp3' : 'questions/atelier-lire-mot.mp3',
-          sonApres: sens ? m.voix : null,
-          affiche: m.mot,
-          choix: [
-            for (final x in opts)
-              _choix(sens ? x.sens : x.dit, x == m, null,
-                  voix: sens ? x.voixSens : x.voix, retour: '${m.mot} se lit « ${m.dit} » : ${m.sens}.', sons: [m.voix]),
-          ],
-        );
-      }
-    }
-    return null;
-  }
+  List<String> _melange(List<String> l) => [...l]..shuffle(r);
 
-  /// Les exercices d'un atelier : ses types à tour de rôle, dans le désordre.
+  /// Une question de la sorte demandée, ou null si les lettres et les mots ne le permettent pas.
+  QuestionRevision? creer(String type, String titre) => switch (type) {
+        'ecoute-lettre' => this._ecouteLettre(titre),
+        'ecoute-syllabe' => voyelles ? this._ecouteSyllabe(titre) : null,
+        'jumelles' => this._jumelles(titre),
+        'lire' => voyelles ? this._lire(titre) : null,
+        'points' => this._points(titre),
+        'dessus' => this._dessus(titre),
+        'nom' => this._nom(titre),
+        'devinette' => this._devinette(titre),
+        'vrai-faux' => this._vraiFaux(titre),
+        'intrus' => this._intrus(titre),
+        'signe' => voyelles ? this._signe(titre) : null,
+        'ordre' => this._ordre(titre),
+        'debut' => this._debut(titre),
+        'son-debut' => this._sonDebut(titre),
+        'sens' => this._sens(titre, lire: false),
+        'lire-mot' => this._sens(titre, lire: true),
+        'place' => this._place(titre),
+        'ecrite' => this._ecrite(titre),
+        _ => null,
+      };
+
+  /// Les exercices d'un atelier : des sortes variées, sans doublon, avec du rappel.
   List<QuestionRevision> serie(AtelierDef def, int n) {
     final types = [for (final t in def.types) if (t != 'trace') t];
     final out = <QuestionRevision>[];
-    var essais = 0;
-    while (out.length < n && essais++ < n * 6) {
-      if (essais % types.length == 1) types.shuffle(r);
-      try {
-        final q = creer(types[essais % types.length], 'Atelier ${def.titre}');
-        if (q != null) out.add(q);
-      } catch (_) {
-        // Pas assez de lettres ou de mots pour ce type : on en prend un autre.
+    final dans = <String>{};
+    // Les places du rappel (2 sur 7), et des questions écrites à la main.
+    final places = [for (var i = 0; i < n; i++) i]..shuffle(r);
+    final rappels = places.take(n >= 5 ? 2 : 0).toSet();
+    final ecrites = places.skip(2).take(questionsDe(def).isEmpty ? 0 : 2).toSet();
+    final dejaTypes = <String>[];
+    for (var i = 0; i < n; i++) {
+      rappel = rappels.contains(i);
+      QuestionRevision? choisie;
+      for (var essai = 0; essai < 40 && choisie == null; essai++) {
+        final type = ecrites.contains(i) && essai < 10
+            ? 'ecrite'
+            : (essai < 20
+                ? (_melange(types.where((t) => !dejaTypes.contains(t)).toList()).firstOrNull ?? types[r.nextInt(types.length)])
+                : types[r.nextInt(types.length)]);
+        QuestionRevision? q;
+        try {
+          q = creer(type, 'Atelier ${def.titre}');
+        } catch (_) {
+          q = null; // pas assez de lettres ou de mots pour cette sorte : on en prend une autre
+        }
+        if (q == null) continue;
+        final cle = q.cle ?? q.prompt + (q.affiche ?? '');
+        if (dans.contains(cle)) continue;
+        if (vues.contains(cle) && essai < 30) continue;
+        dans.add(cle);
+        dejaTypes.add(type);
+        if (dejaTypes.length >= types.length) dejaTypes.clear();
+        choisie = q;
       }
+      if (choisie != null) out.add(choisie);
     }
+    rappel = false;
     return out;
   }
+
+  /// Les questions écrites à la main pour cet atelier.
+  List<QuestionEcrite> questionsDe(AtelierDef def) => [for (final q in arabe.questions) if (q.atelier == def.id) q];
 }
 
 /// « Je trace » : une lettre à tracer au doigt (lib/widgets/tracage.dart).
@@ -361,9 +171,38 @@ Future<(AtelierDef, List<Object>)?> preparerAtelier(String id, {Random? hasard})
   final def = a.atelier(id);
   if (def == null) return null;
   final focus = [for (final n in def.nouvelles) a.lettre(n)!];
-  final ex = Exercices(a, a.connuesA(def), focus: focus, voyelles: def.voyelles, hasard: hasard);
+  final ex = Exercices(a, a.connuesA(def),
+      focus: focus, voyelles: def.voyelles, atelier: def, vues: revisions.vuesAtelier(id).toSet(), hasard: hasard);
   final traces = def.types.contains('trace') ? [for (final l in focus.take(2)) TraceExercice(l)] : const <TraceExercice>[];
-  return (def, <Object>[...ex.serie(def, a.exercices - traces.length), ...traces]);
+  final questions = ex.serie(def, a.exercices - traces.length);
+  revisions.noterVues(id, [for (final q in questions) q.cle ?? q.prompt + (q.affiche ?? '')]);
+  return (def, <Object>[...questions, ...traces]);
+}
+
+/// Les lettres qui reviennent aujourd'hui, pour « Je me souviens » : une ou deux questions.
+Future<List<QuestionRevision>> questionsLettresDues(Random r, {int max = 2}) async {
+  try {
+    final a = await Arabe.load();
+    final connues = a.connuesDe(progressStore.done);
+    final dues = {for (final id in revisions.lettresDues()) id};
+    final cibles = [for (final l in connues) if (dues.contains(l.id)) l];
+    if (connues.length < 3 || cibles.isEmpty) return const [];
+    final out = <QuestionRevision>[];
+    const types = ['jumelles', 'points', 'nom', 'devinette', 'ecoute-lettre'];
+    for (final l in cibles.take(max)) {
+      final ex = Exercices(a, connues, focus: [l], hasard: r);
+      for (var essai = 0; essai < 8; essai++) {
+        final q = ex.creer(types[r.nextInt(types.length)], 'La lettre ${l.lettre} revient');
+        if (q != null && q.lettre == l.id) {
+          out.add(q);
+          break;
+        }
+      }
+    }
+    return out;
+  } catch (_) {
+    return const [];
+  }
 }
 
 /// Le bonus « Écoute et touche la lettre » de « Je me souviens » (4 lettres apprises au moins).
