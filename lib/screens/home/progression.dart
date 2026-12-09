@@ -1,6 +1,6 @@
 part of '../home_screen.dart';
 
-// La progression du niveau (son chapitre) et « Ce soir, Papi raconte ».
+// Le chapitre (ouvert depuis son panneau) et la lanterne de Papi.
 
 /// La progression dans le niveau en cours.
 class _LevelProgress extends StatelessWidget {
@@ -77,10 +77,10 @@ class _LevelProgress extends StatelessWidget {
   }
 }
 
-/// « Ce soir, Papi raconte… » : l'épisode de la frise qui attend l'enfant à la veillée.
-/// Rien ne s'affiche tant que Papi n'a pas d'histoire nouvelle à raconter.
-class _PapiTonight extends StatelessWidget {
-  const _PapiTonight({required this.pathLessons});
+/// La lanterne de Papi, posée au bord du jardin : elle s'allume quand une histoire attend
+/// l'enfant à la veillée. Le soir, elle est plus grande et dit « Papi raconte ».
+class _LanternePapi extends StatelessWidget {
+  const _LanternePapi({required this.pathLessons});
 
   final List<String> pathLessons;
 
@@ -98,39 +98,45 @@ class _PapiTonight extends StatelessWidget {
         final next = progressStore.papiNext(frise.papiQueue(pathLessons, progressStore.done));
         final title = next == null ? null : titles[next];
         if (title == null) return const SizedBox.shrink();
+        final soir = skyPhase() == SkyPhase.soir || skyPhase() == SkyPhase.nuit;
+        final taille = soir ? 68.0 : 58.0;
         return Padding(
-          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
+          padding: const EdgeInsets.only(right: 12),
           child: Semantics(
             button: true,
             label: 'Ce soir, Papi raconte : $title',
-            child: Material(
-              color: AppColors.sunBg,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
-                side: const BorderSide(color: AppColors.sunLine),
-              ),
-              child: InkWell(
-                borderRadius: BorderRadius.circular(16),
-                onTap: () => Navigator.of(context).pushNamed('/soir', arguments: 'histoire'),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
-                  child: Row(
-                    children: [
-                      const Icon(Icons.auto_stories_rounded, size: 24, color: AppColors.sunInk),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text('Ce soir, Papi raconte',
-                                style: bodyStyle(12, weight: FontWeight.w800, color: AppColors.sunInk)),
-                            Text(title, style: bodyStyle(15, weight: FontWeight.w800, color: AppColors.sunText)),
-                          ],
-                        ),
+            child: GestureDetector(
+              onTap: () => Navigator.of(context).pushNamed('/soir', arguments: 'histoire'),
+              child: ExcludeSemantics(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Container(
+                      width: taille,
+                      height: taille,
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFFFF1D6),
+                        shape: BoxShape.circle,
+                        border: Border.all(color: Colors.white, width: 3),
+                        boxShadow: [
+                          BoxShadow(
+                              color: soir ? const Color(0x99FFD25A) : const Color(0x408A4B00),
+                              blurRadius: soir ? 24 : 12,
+                              spreadRadius: soir ? 4 : 0,
+                              offset: const Offset(0, 4)),
+                        ],
                       ),
-                      const Icon(Icons.play_circle_fill_rounded, size: 30, color: AppColors.sunInk),
+                      child: Center(child: CustomPaint(size: Size.square(taille * 0.52), painter: const _LanternePainter())),
+                    ),
+                    if (soir) ...[
+                      const SizedBox(height: 4),
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(9)),
+                        child: Text('Papi raconte', style: bodyStyle(11, weight: FontWeight.w800, color: AppColors.sunInk)),
+                      ),
                     ],
-                  ),
+                  ],
                 ),
               ),
             ),
@@ -141,64 +147,35 @@ class _PapiTonight extends StatelessWidget {
   }
 }
 
-/// La bulle « Je me souviens » (models/revision.dart) : 3 questions de leçons déjà faites.
-/// Quand trois nouvelles leçons ont été faites sans réviser, elle dit que le chemin attend.
-class _JeMeSouviens extends StatelessWidget {
-  const _JeMeSouviens();
+/// La lanterne de Papi (dessinée sur 24 × 24), sa flamme orange.
+class _LanternePainter extends CustomPainter {
+  const _LanternePainter();
 
   @override
-  Widget build(BuildContext context) {
-    return ListenableBuilder(
-      listenable: Listenable.merge([revisions, progressStore]),
-      builder: (context, _) {
-        if (!revisions.montrerBulle()) return const SizedBox.shrink();
-        final bloque = revisions.bloque;
-        final titre = bloque ? 'Pour continuer ton chemin' : 'Je me souviens';
-        const texte = '3 questions de tes leçons';
-        return Padding(
-          padding: const EdgeInsets.fromLTRB(20, 6, 20, 0),
-          child: Semantics(
-            button: true,
-            label: '$titre : $texte',
-            child: Material(
-              color: bloque ? const Color(0xFFFFE3C2) : const Color(0xFFF3F7FF),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(16),
-                side: BorderSide(color: bloque ? AppColors.sun : const Color(0xFFBFD0F2), width: bloque ? 2 : 1),
-              ),
-              child: InkWell(
-                borderRadius: BorderRadius.circular(16),
-                onTap: () => Navigator.of(context).pushNamed('/revision'),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
-                  child: Row(
-                    children: [
-                      Icon(Icons.psychology_alt_rounded,
-                          size: 26, color: bloque ? AppColors.sunInk : const Color(0xFF3558A8)),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(titre,
-                                style: bodyStyle(12,
-                                    weight: FontWeight.w800,
-                                    color: bloque ? AppColors.sunInk : const Color(0xFF3558A8))),
-                            Text(bloque ? 'Je me souviens : $texte' : texte,
-                                style: bodyStyle(15, weight: FontWeight.w800, color: AppColors.ink)),
-                          ],
-                        ),
-                      ),
-                      Icon(Icons.play_circle_fill_rounded,
-                          size: 30, color: bloque ? AppColors.sunInk : const Color(0xFF3558A8)),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ),
-        );
-      },
-    );
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 24);
+    final trait = Paint()
+      ..color = AppColors.sunInk
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2
+      ..strokeCap = StrokeCap.round;
+    canvas.drawLine(const Offset(9, 3), const Offset(15, 3), trait);
+    canvas.drawLine(const Offset(10, 3), const Offset(10, 5), trait);
+    canvas.drawLine(const Offset(14, 3), const Offset(14, 5), trait);
+    final corps = RRect.fromRectAndCorners(const Rect.fromLTWH(7, 5, 10, 15),
+        topLeft: const Radius.circular(5), topRight: const Radius.circular(5),
+        bottomLeft: const Radius.circular(3), bottomRight: const Radius.circular(3));
+    canvas.drawRRect(corps, Paint()..color = const Color(0xFFFFD25A));
+    canvas.drawRRect(corps, trait);
+    canvas.drawPath(
+        Path()
+          ..moveTo(12, 9.5)
+          ..quadraticBezierTo(9.6, 12.5, 12, 15.5)
+          ..quadraticBezierTo(14.4, 12.5, 12, 9.5)
+          ..close(),
+        Paint()..color = const Color(0xFFF07A2A));
   }
+
+  @override
+  bool shouldRepaint(covariant _LanternePainter old) => false;
 }

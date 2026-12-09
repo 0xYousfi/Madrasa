@@ -1,50 +1,53 @@
 part of '../home_screen.dart';
 
-// La barre de navigation du bas.
+// La barre du bas : une pilule blanche qui flotte sur le jardin, quatre grosses icônes.
+// Le soir, « l'histoire du soir » s'éclaire.
 
 class _BottomNav extends StatelessWidget {
   const _BottomNav();
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      decoration: const BoxDecoration(
-        color: Colors.white,
-        border: Border(top: BorderSide(color: AppColors.line, width: 1.5)),
-      ),
-      child: SafeArea(
-        top: false,
-        child: SizedBox(
-          height: 68,
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceAround,
-            children: [
-              _NavItem(icon: Icons.route_rounded, label: 'Mon chemin', active: true, onTap: () {}),
-              _NavItem(
-                icon: Icons.park_outlined,
-                label: 'Mon arbre',
-                onTap: () => Navigator.of(context).pushNamed('/arbre'),
-              ),
-              _NavItem(
-                icon: Icons.local_library_outlined,
-                label: 'Bibliothèque',
-                onTap: () => Navigator.of(context).pushNamed('/bibliotheque'),
-              ),
-              _NavItem(
-                icon: Icons.nightlight_round,
-                label: 'Histoire du soir',
-                onTap: () => _openBedtimeStory(context),
-              ),
-            ],
+    final soir = skyPhase() == SkyPhase.soir || skyPhase() == SkyPhase.nuit;
+    return SafeArea(
+      top: false,
+      child: Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: Center(
+          child: Container(
+            height: 64,
+            padding: const EdgeInsets.symmetric(horizontal: 8),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(32),
+              boxShadow: const [BoxShadow(color: Color(0x401F4D3A), blurRadius: 20, offset: Offset(0, 6))],
+            ),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                _NavItem(icon: Icons.route_rounded, label: 'Mon chemin', active: true, onTap: () {}),
+                _NavItem(
+                  icon: Icons.park_rounded,
+                  label: 'Mon arbre',
+                  onTap: () => Navigator.of(context).pushNamed('/arbre'),
+                ),
+                _NavItem(
+                  icon: Icons.local_library_rounded,
+                  label: 'Bibliothèque',
+                  onTap: () => Navigator.of(context).pushNamed('/bibliotheque'),
+                ),
+                _NavItem(
+                  icon: Icons.nightlight_round,
+                  label: 'Histoire du soir',
+                  eclaire: soir,
+                  onTap: () => Navigator.of(context).pushNamed('/soir'),
+                ),
+              ],
+            ),
           ),
         ),
       ),
     );
-  }
-
-  /// L'histoire du soir : une histoire déjà apprise, au calme, sans question.
-  void _openBedtimeStory(BuildContext context) {
-    Navigator.of(context).pushNamed('/soir');
   }
 }
 
@@ -54,6 +57,7 @@ class _NavItem extends StatelessWidget {
     required this.label,
     required this.onTap,
     this.active = false,
+    this.eclaire = false,
   });
 
   final IconData icon;
@@ -61,23 +65,30 @@ class _NavItem extends StatelessWidget {
   final VoidCallback onTap;
   final bool active;
 
+  /// Le soir : l'histoire du soir se colore, pour attirer doucement l'œil.
+  final bool eclaire;
+
   @override
   Widget build(BuildContext context) {
-    final color = active ? AppColors.green : AppColors.muted;
-    return InkWell(
-      borderRadius: BorderRadius.circular(12),
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, color: color),
-            const SizedBox(height: 2),
-            Text(label,
-                style: bodyStyle(12,
-                    weight: active ? FontWeight.w800 : FontWeight.w700, color: color)),
-          ],
+    final fond = active ? AppColors.goodBg : (eclaire ? AppColors.sunBg : Colors.transparent);
+    final color = active ? AppColors.green : (eclaire ? AppColors.sunInk : AppColors.muted);
+    return Semantics(
+      button: true,
+      selected: active,
+      label: label,
+      child: Tooltip(
+        message: label,
+        excludeFromSemantics: true,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(24),
+          onTap: onTap,
+          child: Container(
+            width: 66,
+            height: 48,
+            margin: const EdgeInsets.symmetric(horizontal: 2),
+            decoration: BoxDecoration(color: fond, borderRadius: BorderRadius.circular(24)),
+            child: Icon(icon, color: color, size: 26),
+          ),
         ),
       ),
     );

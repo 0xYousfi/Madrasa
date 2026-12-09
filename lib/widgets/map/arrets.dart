@@ -29,7 +29,7 @@ class Review {
   final String id;
 }
 
-/// Un groupe d'arrêts précédé d'une bannière (un niveau). Sans titre : pas de bannière.
+/// Un groupe d'arrêts précédé d'un arc de jardin et de son panneau (un niveau). Sans titre : pas d'arc.
 class MapSection {
   const MapSection({
     required this.stops,
@@ -39,6 +39,9 @@ class MapSection {
     this.note,
     this.locked = false,
     this.teaser = false,
+    this.number,
+    this.shortTitle,
+    this.onOpen,
   });
 
   final List<MapStop> stops;
@@ -52,6 +55,15 @@ class MapSection {
 
   /// Aperçu du niveau suivant, caché dans les nuages : son nom, sans ses étapes.
   final bool teaser;
+
+  /// Le numéro du chapitre, dans le médaillon du panneau.
+  final int? number;
+
+  /// Le nom écrit sur le panneau (« La pousse »).
+  final String? shortTitle;
+
+  /// Toucher le panneau : ouvrir le chapitre.
+  final VoidCallback? onOpen;
 }
 
 /// Après une étape terminée : retour à « Mon chemin » (l'accueil), où l'avatar

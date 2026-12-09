@@ -24,6 +24,14 @@ double _hourNow() {
   return debugSkyHour ?? t.hour + t.minute / 60;
 }
 
+/// La couleur du sol du jardin selon le moment de la journée.
+Color skyGround(SkyPhase phase) => switch (phase) {
+      SkyPhase.aube => const Color(0xFFF2F4E4),
+      SkyPhase.jour => const Color(0xFFEAF5E1),
+      SkyPhase.soir => const Color(0xFFF5EBD6),
+      SkyPhase.nuit => const Color(0xFF1D3532),
+    };
+
 /// Durée d'un tour de l'horloge du décor, en secondes.
 const skySeconds = 60.0;
 
@@ -66,6 +74,9 @@ class SkyPainter extends CustomPainter {
     final s = ambient.value * skySeconds;
     final offset = scroll.hasClients ? scroll.offset : 0.0;
     final top = _tops[phase]!;
+
+    // Le sol du jardin, à la couleur du moment.
+    canvas.drawRect(Offset.zero & size, Paint()..color = skyGround(phase));
 
     // Le dégradé du ciel, qui se fond dans le sol de la carte.
     final band = size.height * (phase == SkyPhase.nuit ? 0.42 : 0.55);

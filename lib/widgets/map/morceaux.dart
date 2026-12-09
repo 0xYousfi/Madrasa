@@ -30,22 +30,23 @@ extension _MapPieces on _JourneyMapState {
     ];
   }
 
-  /// L'avatar, au-dessus de son étape ; pendant la marche, il suit le chemin en sautillant.
-  Widget _avatar(List<Offset> centers, int home, int walkFrom) {
+  /// L'avatar, au-dessus de son étape ; pendant la marche, il suit le chemin en sautillant
+  /// (en passant sous l'arc quand on change de chapitre).
+  Widget _avatar(List<Offset> centers, int home, Path? route, {required double lift}) {
     return AnimatedBuilder(
       animation: _move,
       builder: (context, child) {
         var c = centers[home];
         var hop = 0.0;
-        if (walkFrom >= 0) {
+        if (route != null) {
           final t = _walkT;
-          final metric = _segment(centers[walkFrom], centers[walkFrom + 1]).computeMetrics().first;
+          final metric = route.computeMetrics().first;
           c = metric.getTangentForOffset(metric.length * t)?.position ?? c;
           hop = (math.sin(t * math.pi * 6)).abs() * 8;
         }
         return Positioned(
           left: c.dx - _avatarSize / 2,
-          top: c.dy - 37 - _avatarSize - 4 - hop,
+          top: c.dy - lift - _avatarSize - 4 - hop,
           width: _avatarSize,
           height: _avatarSize,
           child: child!,
@@ -56,9 +57,13 @@ extension _MapPieces on _JourneyMapState {
           child: DecoratedBox(
             decoration: const BoxDecoration(
               shape: BoxShape.circle,
+              color: Colors.white,
               boxShadow: [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
             ),
-            child: Avatar(id: widget.avatarId!, size: _avatarSize),
+            child: Padding(
+              padding: const EdgeInsets.all(3),
+              child: Avatar(id: widget.avatarId!, size: _avatarSize - 6),
+            ),
           ),
         ),
       ),
@@ -67,14 +72,15 @@ extension _MapPieces on _JourneyMapState {
 
   List<Widget> _stop(MapStop stop, int i, Offset c, double width, {bool popping = false}) {
     final current = stop.state == StopState.current;
-    final big = current || stop.step.isChallenge;
-    final size = big ? 74.0 : 58.0;
-    final labelOnRight = c.dx <= width / 2;
-    const labelWidth = 150.0;
-    final labelLeft = labelOnRight ? c.dx + size / 2 + 10 : c.dx - size / 2 - 10 - labelWidth;
+    // Plus proche (l'étape en cours, les étapes faites) : plus grand. Plus loin : plus petit.
+    final size = switch (stop.state) {
+      StopState.current => 84.0,
+      StopState.done || StopState.open => 62.0,
+      _ => 50.0,
+    };
     Widget button = _StopButton(stop: stop, size: size);
     if (popping) {
-      // Le nouveau rond apparaît avec un petit rebond, une fois le chemin tracé.
+      // La nouvelle étape apparaît avec un petit rebond, une fois le chemin tracé.
       button = AnimatedBuilder(
         animation: _move,
         builder: (context, child) {
@@ -85,7 +91,18 @@ extension _MapPieces on _JourneyMapState {
         child: button,
       );
     }
-    const halo = 28.0;
+    const halo = 30.0;
+    // L'étiquette va du côté où il y a le plus de place.
+    final rightSpace = width - (c.dx + size / 2 + 10) - 6;
+    final leftSpace = c.dx - size / 2 - 10 - 6;
+    final onRight = rightSpace >= leftSpace;
+    final space = onRight ? rightSpace : leftSpace;
+    final Widget? label = switch (stop.state) {
+      StopState.current => _Bulle(stop: stop),
+      StopState.done || StopState.open => _Etiquette(stop: stop),
+      _ => null,
+    };
+    final labelWidth = current ? space.clamp(120.0, 172.0) : space.clamp(60.0, 130.0);
     return [
       if (current)
         Positioned(
@@ -104,12 +121,13 @@ extension _MapPieces on _JourneyMapState {
         top: c.dy - size / 2,
         child: button,
       ),
-      Positioned(
-        left: labelLeft.clamp(4.0, width - labelWidth - 4),
-        top: c.dy - 22,
-        width: labelWidth,
-        child: ExcludeSemantics(child: _StopLabel(stop: stop, alignRight: !labelOnRight)),
-      ),
+      if (label != null)
+        Positioned(
+          left: onRight ? c.dx + size / 2 + 10 : c.dx - size / 2 - 10 - labelWidth,
+          top: current ? c.dy - 60 : c.dy - 12,
+          width: labelWidth,
+          child: Align(alignment: onRight ? Alignment.topLeft : Alignment.topRight, child: label),
+        ),
     ];
   }
 }

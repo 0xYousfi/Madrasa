@@ -18,10 +18,13 @@ import '../models/revision.dart';
 import '../models/tresors.dart';
 import '../widgets/tresors_ui.dart';
 import '../widgets/voix.dart';
+import '../widgets/montgolfiere.dart';
+import '../widgets/sky.dart';
 import 'parent_gate.dart';
 
 part 'home/progression.dart';
 part 'home/navigation.dart';
+part 'home/barre.dart';
 
 /// Icône de chaque niveau : l'enfant grandit comme un arbre.
 const levelIcons = {
@@ -32,65 +35,68 @@ const levelIcons = {
   'arbre-fruits': Icons.forest_rounded,
 };
 
-/// L'accueil : le chemin unique de l'enfant, niveau après niveau.
+/// L'accueil : le jardin de l'enfant, plein écran. Le chemin monte, chapitre après chapitre.
+///
+/// Peu de choses à l'écran (3 à 5) : la barre du haut (l'enfant, « Je me souviens »,
+/// ses trésors, ses bonnes actions, le cadenas des parents), le jardin, la lanterne de Papi
+/// quand une histoire attend, et la pilule du bas. Le texte du chapitre s'ouvre en touchant
+/// son panneau.
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: SafeArea(
-        bottom: false,
-        child: FutureBuilder<List<Level>>(
-          future: JourneyRepository.levels(),
-          builder: (context, snap) {
-            final levels = snap.data;
-            if (levels == null) {
-              return const Center(child: CircularProgressIndicator(color: AppColors.green));
-            }
-            return ListenableBuilder(
-              listenable: Listenable.merge([appState, progressStore]),
-              builder: (context, _) {
-                final views = journeyOf(levels, progressStore);
-                final currentIndex = currentLevelIndex(views);
-                final visible = visibleLevelCount(views);
-                return Column(
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(20, 14, 20, 10),
-                      child: _Header(
-                        name: appState.childName,
-                        levelNumber: currentIndex + 1,
-                        levelTitle: views[currentIndex].level.title,
-                      ),
+      body: FutureBuilder<List<Level>>(
+        future: JourneyRepository.levels(),
+        builder: (context, snap) {
+          final levels = snap.data;
+          if (levels == null) {
+            return const Center(child: CircularProgressIndicator(color: AppColors.green));
+          }
+          return ListenableBuilder(
+            listenable: Listenable.merge([appState, progressStore]),
+            builder: (context, _) {
+              final views = journeyOf(levels, progressStore);
+              final visible = visibleLevelCount(views);
+              return Stack(
+                children: [
+                  Positioned.fill(
+                    child: JourneyMap(
+                      walkedColor: AppColors.green,
+                      avatarId: profileStore.active?.avatar,
+                      sections: [
+                        for (var i = 0; i < visible; i++) _section(context, views, i),
+                        if (visible < views.length) _teaser(views, visible),
+                      ],
                     ),
-                    Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 20),
-                      child: _LevelProgress(view: views[currentIndex], number: currentIndex + 1),
-                    ),
-                    _PapiTonight(pathLessons: [for (final l in levels) ...l.lessonIds]),
-                    const _JeMeSouviens(),
-                    const SizedBox(height: 6),
-                    const IntentionBanner(),
-                    const SizedBox(height: 2),
-                    Expanded(
-                      child: JourneyMap(
-                        walkedColor: AppColors.green,
-                        avatarId: profileStore.active?.avatar,
-                        sections: [
-                          for (var i = 0; i < visible; i++) _section(context, views, i),
-                          if (visible < views.length) _teaser(views, visible),
+                  ),
+                  const Positioned(
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    child: SafeArea(
+                      bottom: false,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          _BarreHaut(),
+                          IntentionBanner(),
                         ],
                       ),
                     ),
-                  ],
-                );
-              },
-            );
-          },
-        ),
+                  ),
+                  Align(
+                    alignment: const Alignment(1, -0.22),
+                    child: _LanternePapi(pathLessons: [for (final l in levels) ...l.lessonIds]),
+                  ),
+                  const Positioned(left: 0, right: 0, bottom: 0, child: _BottomNav()),
+                ],
+              );
+            },
+          );
+        },
       ),
-      bottomNavigationBar: const _BottomNav(),
     );
   }
 
@@ -98,8 +104,10 @@ class HomeScreen extends StatelessWidget {
   MapSection _teaser(List<LevelView> views, int i) {
     final previous = views[i - 1];
     return MapSection(
-      title: 'Niveau ${i + 1} · ${views[i].level.title}',
-      subtitle: 'Un nouveau niveau t\'attend…',
+      title: 'Chapitre ${i + 1} · ${views[i].level.title}',
+      subtitle: 'Un nouveau chapitre t\'attend…',
+      number: i + 1,
+      shortTitle: views[i].level.title,
       locked: true,
       teaser: true,
       note: previous.status == LevelStatus.waitingParent
@@ -121,8 +129,11 @@ class HomeScreen extends StatelessWidget {
       _ => null,
     };
     return MapSection(
-      title: 'Niveau ${i + 1} · ${v.level.title}',
+      title: 'Chapitre ${i + 1} · ${v.level.title}',
       subtitle: v.level.subtitle,
+      number: i + 1,
+      shortTitle: v.level.title,
+      onOpen: v.status == LevelStatus.locked ? null : () => _ouvrirChapitre(context, v, i + 1),
       icon: levelIcons[v.level.id] ?? Icons.eco_rounded,
       locked: v.status == LevelStatus.locked,
       note: note,
@@ -148,150 +159,17 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-class _Header extends StatelessWidget {
-  const _Header({required this.name, required this.levelNumber, required this.levelTitle});
-
-  final String name;
-  final int levelNumber;
-  final String levelTitle;
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      children: [
-        // Toucher son dessin : revenir à « Qui joue ? » pour changer d'enfant.
-        Semantics(
-          button: true,
-          label: 'Changer de profil',
-          child: InkWell(
-            customBorder: const CircleBorder(),
-            onTap: () => Navigator.of(context).pushReplacementNamed('/'),
-            child: profileStore.active != null
-                ? Avatar(id: profileStore.active!.avatar, size: 48)
-                : ExcludeSemantics(
-                    child: Container(
-                      width: 48,
-                      height: 48,
-                      alignment: Alignment.center,
-                      decoration: const BoxDecoration(color: AppColors.green, shape: BoxShape.circle),
-                      child: Text(name.isEmpty ? '?' : name.substring(0, 1),
-                          style: titleStyle(24, color: Colors.white)),
-                    ),
-                  ),
-          ),
-        ),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(name.isEmpty ? 'Salam !' : 'Salam $name !', maxLines: 1, overflow: TextOverflow.ellipsis, style: titleStyle(24)),
-              Text('Niveau $levelNumber · $levelTitle',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: bodyStyle(14, color: AppColors.muted)),
-            ],
-          ),
-        ),
-        // Mes trésors : on y voit son trésor préféré.
-        const _MesTresors(),
-        const SizedBox(width: 8),
-        ListenableBuilder(
-          listenable: progressStore,
-          builder: (context, _) => _RoundIcon(
-            icon: Icons.track_changes_rounded,
-            label: 'Mission du jour',
-            color: AppColors.sunInk,
-            background: AppColors.sunBg,
-            // Les missions s'accumulent : combien attendent encore « Je l'ai faite ! ».
-            badge: missionsAFaire(),
-            onTap: () => showMissionOfDay(context),
-          ),
-        ),
-        const SizedBox(width: 8),
-        ListenableBuilder(
-          listenable: progressStore,
-          builder: (context, _) => _RoundIcon(
-            icon: Icons.lock_outline_rounded,
-            label: 'Espace parents',
-            color: AppColors.green,
-            background: Colors.white,
-            // Le signal pour le parent : des missions attendent sa validation.
-            badge: progressStore.pendingMissions.length,
-            onTap: () async {
-              if (await openParentGate(context) && context.mounted) {
-                await Navigator.of(context).pushNamed('/parents');
-              }
-            },
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-class _RoundIcon extends StatelessWidget {
-  const _RoundIcon({
-    required this.icon,
-    required this.label,
-    required this.color,
-    required this.background,
-    required this.onTap,
-    this.badge = 0,
-  });
-
-  final IconData icon;
-  final String label;
-  final Color color;
-  final Color background;
-  final VoidCallback onTap;
-  final int badge;
-
-  @override
-  Widget build(BuildContext context) {
-    final button = Material(
-      color: background,
-      shape: const CircleBorder(side: BorderSide(color: AppColors.line, width: 1.5)),
-      child: InkWell(
-        customBorder: const CircleBorder(),
-        onTap: onTap,
-        child: SizedBox(width: 44, height: 44, child: Icon(icon, size: 20, color: color)),
+/// Le chapitre, en touchant son panneau : son histoire (avec la voix), où en est l'enfant,
+/// ses missions. C'est ici que va le texte qui chargeait le haut de l'écran.
+void _ouvrirChapitre(BuildContext context, LevelView view, int number) {
+  showModalBottomSheet<void>(
+    context: context,
+    backgroundColor: Colors.transparent,
+    builder: (context) => SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+        child: _LevelProgress(view: view, number: number),
       ),
-    );
-    return Semantics(
-      button: true,
-      label: badge > 0 ? '$label : $badge en attente' : label,
-      child: badge == 0
-          ? button
-          : Badge(
-              label: Text('$badge'),
-              backgroundColor: const Color(0xFFE8705F),
-              child: button,
-            ),
-    );
-  }
-}
-
-class _MesTresors extends StatelessWidget {
-  const _MesTresors();
-
-  @override
-  Widget build(BuildContext context) {
-    return ListenableBuilder(
-      listenable: tresors,
-      builder: (context, _) => FutureBuilder(
-        future: TresorsStore.catalogue(),
-        builder: (context, snap) {
-          final prefere = snap.data?.$2.where((t) => t.id == tresors.prefere).firstOrNull;
-          return _RoundIcon(
-            icon: prefere == null ? Icons.diamond_rounded : iconeTresor(prefere.icone),
-            label: prefere == null ? 'Mes trésors' : 'Mes trésors, mon préféré : ${prefere.fr}',
-            color: couleurTresor,
-            background: fondTresor,
-            onTap: () => Navigator.of(context).pushNamed('/tresors'),
-          );
-        },
-      ),
-    );
-  }
+    ),
+  );
 }

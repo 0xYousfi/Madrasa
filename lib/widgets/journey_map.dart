@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 import '../models/curriculum.dart';
 import '../models/progress.dart';
@@ -17,3 +18,6 @@ part 'map/carte.dart';
 part 'map/morceaux.dart';
 part 'map/bannieres.dart';
 part 'map/dessins.dart';
+part 'map/etapes.dart';
+part 'map/jardin.dart';
+part 'map/portail.dart';

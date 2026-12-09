@@ -4,9 +4,13 @@ part of '../journey_map.dart';
 
 const _xPattern = [0.5, 0.27, 0.5, 0.73];
 const _spacing = 124.0;
-const _bannerHeight = 112.0;
-const _topPad = 40.0;
-const _bottomPad = 48.0;
+
+/// La hauteur d'un passage de chapitre (l'arc de jardin et son panneau).
+const _bannerHeight = 176.0;
+
+// La barre du haut et la pilule du bas flottent sur le jardin : on garde de la place.
+const _topPad = 130.0;
+const _bottomPad = 120.0;
 
 /// La carte : un chemin sinueux de bas en haut. Elle s'ouvre sur l'étape en cours.
 ///
@@ -240,6 +244,23 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
       }
     }
     final height = cursor + _topPad;
+    // Les arcs et les arrêts, dans l'ordre du chemin : le chemin passe sous chaque arc.
+    final stopNode = <int>[];
+    final nodeYs = <double>[];
+    final portalNode = <int, int>{};
+    {
+      var k = 0;
+      for (var i = 0; i < sections.length; i++) {
+        if (bannerYs[i] != null) {
+          portalNode[i] = nodeYs.length;
+          nodeYs.add(bannerYs[i]!);
+        }
+        for (var j = 0; j < sections[i].stops.length; j++) {
+          stopNode.add(nodeYs.length);
+          nodeYs.add(stopYs[k++]);
+        }
+      }
+    }
     final focusIndex = stops.indexWhere((s) => s.state == StopState.current);
     _noticeChanges(stops, focusIndex);
 
@@ -259,6 +280,27 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
         for (var i = 0; i < stops.length; i++)
           Offset(width * _xPattern[i % _xPattern.length], height - stopYs[i]),
       ];
+      final nodes = <Offset>[];
+      {
+        var k = 0;
+        for (var n = 0; n < nodeYs.length; n++) {
+          final isStop = k < stopNode.length && stopNode[k] == n;
+          nodes.add(isStop ? centers[k++] : Offset(width / 2, height - nodeYs[n]));
+        }
+      }
+      // Un morceau est parcouru quand l'arrêt qui le suit est atteint.
+      final walkedNodes = <bool>[];
+      {
+        var k = 0;
+        for (var n = 0; n < nodes.length; n++) {
+          while (k < stopNode.length && stopNode[k] < n) {
+            k++;
+          }
+          final reached = k < stops.length &&
+              (stops[k].state == StopState.done || stops[k].state == StopState.current || stops[k].state == StopState.open);
+          walkedNodes.add(n == 0 ? false : reached);
+        }
+      }
       final walkFrom = _walkFrom == null ? -1 : stops.indexWhere((s) => s.step.key == _walkFrom);
       final walkTo = _walkTo == null ? -1 : stops.indexWhere((s) => s.step.key == _walkTo);
       final walking = walkFrom >= 0 && walkTo == walkFrom + 1;
@@ -283,32 +325,38 @@ class _JourneyMapState extends State<JourneyMap> with TickerProviderStateMixin {
                 width: width,
                 child: Stack(
                   children: [
+                    // Le jardin : collines, arbres, fleurs près des étapes faites.
+                    Positioned.fill(
+                      child: RepaintBoundary(
+                        child: CustomPaint(
+                          painter: _JardinPainter(
+                            centers: centers,
+                            states: [for (final s in stops) s.state],
+                            phase: skyPhase(),
+                          ),
+                        ),
+                      ),
+                    ),
                     Positioned.fill(
                       child: CustomPaint(
                         painter: _PathPainter(
-                          centers: centers,
-                          states: [for (final s in stops) s.state],
-                          trail: const Color(0x22000000),
-                          walked: widget.walkedColor,
-                          walkIndex: walking ? walkFrom : -1,
+                          nodes: nodes,
+                          reached: walkedNodes,
+                          night: skyPhase() == SkyPhase.nuit,
+                          walkFrom: walking ? stopNode[walkFrom] : -1,
+                          walkTo: walking ? stopNode[walkTo] : -1,
                           walk: _move,
                         ),
                       ),
                     ),
-                    for (var i = 0; i < sections.length; i++)
-                      if (bannerYs[i] != null)
-                        Positioned(
-                          left: 20,
-                          right: 20,
-                          top: height - bannerYs[i]! - (_bannerHeight - 16) / 2,
-                          height: _bannerHeight - 16,
-                          child: _Banner(section: sections[i]),
-                        ),
+                    for (final e in portalNode.entries)
+                      ...this._portail(sections[e.key], nodes[e.value], width),
                     for (var i = 0; i < stops.length; i++)
                       ...this._stop(stops[i], i, centers[i], width, popping: walking && i == walkTo),
                     ...this._critters(stops, centers, width),
                     if (widget.avatarId != null && home >= 0)
-                      this._avatar(centers, home, walking ? walkFrom : -1),
+                      this._avatar(centers, home, walking ? _route(nodes.sublist(stopNode[walkFrom], stopNode[walkTo] + 1)) : null,
+                          lift: stops[home].state == StopState.current ? 46.0 : 35.0),
                   ],
                 ),
               ),
