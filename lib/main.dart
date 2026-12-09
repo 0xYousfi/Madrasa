@@ -62,8 +62,7 @@ class ExplorateursApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (_) => const ProfilesScreen(),
-        // L'accueil annonce les trésors trouvés.
-        '/carte': (_) => const TresorAnnonceur(child: HomeScreen()),
+        '/carte': (_) => const HomeScreen(),
         '/arbre': (_) => const TreeScreen(),
         '/soir': (_) => const BedtimeScreen(),
         '/profil/nouveau': (_) => const AddProfileScreen(),
@@ -106,7 +105,10 @@ class ExplorateursApp extends StatelessWidget {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 520),
               // La pause du temps d'écran se pose au-dessus de tous les écrans.
-              child: ListenableBuilder(
+              // Les trésors trouvés s'annoncent au-dessus de tous les écrans (widgets/tresors_ui.dart).
+              child: TresorAnnonceur(
+                navigatorKey: _navigatorKey,
+                child: ListenableBuilder(
                 listenable: screenTime,
                 builder: (context, _) => Stack(
                   children: [
@@ -115,6 +117,7 @@ class ExplorateursApp extends StatelessWidget {
                       Positioned.fill(child: ScreenTimePause(navigatorKey: _navigatorKey)),
                   ],
                 ),
+              ),
               ),
             ),
           ),

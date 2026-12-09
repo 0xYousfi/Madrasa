@@ -7,6 +7,7 @@ import '../models/revision_seance.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/montgolfiere.dart';
+import '../widgets/tresors_ui.dart' show tresorsMomentCalme;
 import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
@@ -44,6 +45,7 @@ class _RevisionScreenState extends State<RevisionScreen> {
     if (_index + 1 >= s.taille) {
       revisions.terminer();
       setState(() => _fini = true);
+      tresorsMomentCalme();
       Voix.jouer([Voix.bravo()]);
       return;
     }

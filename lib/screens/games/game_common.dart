@@ -8,6 +8,7 @@ import '../../models/game_stats.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 import '../../widgets/journey_map.dart';
+import '../../widgets/tresors_ui.dart' show TresorsObserver, tresorsMomentCalme;
 
 part 'game_confetti.dart';
 part 'game_fin.dart';
@@ -183,6 +184,7 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
+      tresorsMomentCalme();   // un trésor gagné s'annonce sur l'écran de fin
       if (MediaQuery.of(context).disableAnimations) {
         _in.value = 1;
         return;
@@ -199,6 +201,7 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
 
   @override
   void dispose() {
+    TresorsObserver.calme = false;   // « Rejouer » : la partie recommence, on n'annonce plus
     _in.dispose();
     _fx.dispose();
     super.dispose();

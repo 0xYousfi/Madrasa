@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -73,18 +74,59 @@ class TresorsObserver extends NavigatorObserver {
       _ => null,
     };
     if (evenement != null) tresors.noter(evenement, parJour: evenement == 'veillee');
+    if (route is PageRoute) {
+      courante = nom;
+    } else {
+      fenetres++;
+    }
+    calme = false;
   }
 
   @override
   void didPop(Route<dynamic> route, Route<dynamic>? previousRoute) {
-    if (previousRoute?.settings.name == '/carte') tresors.rappeler();
+    if (route is PageRoute) {
+      if (previousRoute is PageRoute) TresorsObserver.courante = previousRoute.settings.name;
+    } else if (TresorsObserver.fenetres > 0) {
+      TresorsObserver.fenetres--;
+    }
+    TresorsObserver.calme = false;
+    tresors.rappeler();
   }
+
+  @override
+  void didReplace({Route<dynamic>? newRoute, Route<dynamic>? oldRoute}) {
+    if (newRoute is PageRoute) TresorsObserver.courante = newRoute.settings.name;
+    TresorsObserver.calme = false;
+    tresors.rappeler();
+  }
+
+  /// L'écran devant les yeux de l'enfant, et les fenêtres (feuilles, dialogues) ouvertes dessus.
+  static String? courante;
+  static int fenetres = 0;
+
+  /// Une activité vient de finir (fin d'atelier, de jeu, de révision) : on peut annoncer.
+  static bool calme = false;
+
+  /// Les écrans où l'on peut annoncer un trésor tout de suite (pas au milieu d'un exercice).
+  static const calmes = {'/carte', '/tresors', '/bibliotheque', '/arbre', '/univers', '/frise', '/papi', '/jeux'};
+
+  static bool get peutAnnoncer => fenetres == 0 && (calme || calmes.contains(courante));
 }
 
-/// Sur l'accueil : annonce les trésors trouvés, un à la fois, avec la voix.
-class TresorAnnonceur extends StatefulWidget {
-  const TresorAnnonceur({super.key, required this.child});
+/// Une activité vient de finir (fin d'atelier, de jeu, de révision, de leçon) : le trésor gagné
+/// s'annonce maintenant, sans attendre le retour sur le chemin.
+void tresorsMomentCalme() {
+  TresorsObserver.calme = true;
+  tresors.rappeler();
+}
 
+/// Au-dessus de tous les écrans : annonce les trésors trouvés, un à la fois, avec la voix,
+/// dès que l'enfant est sur un écran calme (le chemin, la bibliothèque…) ou qu'une activité
+/// vient de finir. Au milieu d'un exercice, ou sous une fenêtre ouverte, on attend un peu.
+class TresorAnnonceur extends StatefulWidget {
+  const TresorAnnonceur({super.key, required this.navigatorKey, required this.child});
+
+  final GlobalKey<NavigatorState> navigatorKey;
   final Widget child;
 
   @override
@@ -93,6 +135,7 @@ class TresorAnnonceur extends StatefulWidget {
 
 class _TresorAnnonceurState extends State<TresorAnnonceur> {
   bool _ouvert = false;
+  Timer? _attente;
 
   @override
   void initState() {
@@ -103,14 +146,21 @@ class _TresorAnnonceurState extends State<TresorAnnonceur> {
 
   @override
   void dispose() {
+    _attente?.cancel();
     tresors.removeListener(_peutEtre);
     super.dispose();
   }
 
   Future<void> _peutEtre() async {
     final id = tresors.prochaineAnnonce;
-    // Seulement quand l'accueil est devant les yeux de l'enfant (pas pendant une leçon).
-    if (_ouvert || id == null || !mounted || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
+    if (_ouvert || id == null || !mounted) return;
+    final nav = widget.navigatorKey.currentState;
+    if (nav == null || !TresorsObserver.peutAnnoncer) {
+      // Pas maintenant : on revérifie dans un instant (sans rien perdre).
+      _attente?.cancel();
+      _attente = Timer(const Duration(seconds: 2), _peutEtre);
+      return;
+    }
     final (_, tous) = await TresorsStore.catalogue();
     final t = tous.where((x) => x.id == id).firstOrNull;
     if (!mounted) return;
@@ -121,14 +171,12 @@ class _TresorAnnonceurState extends State<TresorAnnonceur> {
     _ouvert = true;
     HapticFeedback.mediumImpact();
     Voix.jouer([t.voixAnnonce]);
-    await showGeneralDialog<void>(
-      context: context,
-      barrierDismissible: false,
-      barrierColor: Colors.transparent,
+    await nav.push(PageRouteBuilder<void>(
+      opaque: false,
       transitionDuration: const Duration(milliseconds: 250),
       pageBuilder: (_, __, ___) => AnnonceTresor(tresor: t),
-      transitionBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
-    );
+      transitionsBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
+    ));
     _ouvert = false;
     tresors.annonce(id);
   }

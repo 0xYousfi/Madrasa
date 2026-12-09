@@ -140,7 +140,7 @@ class _Pastille extends StatelessWidget {
   }
 }
 
-/// « Je me souviens » : une petite montgolfière en patchwork, à côté des trésors.
+/// « Je me souviens » : une petite montgolfière en patchwork, à côté des trésors, toujours là.
 /// Quand il faut réviser pour avancer, sa pastille se colore et la montgolfière flotte.
 class _Souvenirs extends StatefulWidget {
   const _Souvenirs();
@@ -164,10 +164,9 @@ class _SouvenirsState extends State<_Souvenirs> with SingleTickerProviderStateMi
     return ListenableBuilder(
       listenable: Listenable.merge([revisions, progressStore]),
       builder: (context, _) {
-        if (!revisions.montrerBulle()) {
-          if (_flotte.isAnimating) _flotte.stop();
-          return const SizedBox.shrink();
-        }
+        // Toujours là, à la même place (elle ne disparaît plus en avançant) : avec « 3 » quand
+        // des souvenirs attendent, colorée et flottante quand le chemin attend une révision.
+        final attend = revisions.montrerBulle();
         final bloque = revisions.bloque;
         final reduit = MediaQuery.of(context).disableAnimations;
         if (bloque && !reduit && !_flotte.isAnimating) {
@@ -180,7 +179,7 @@ class _SouvenirsState extends State<_Souvenirs> with SingleTickerProviderStateMi
           child: _Pastille(
             label: bloque
                 ? 'Pour continuer ton chemin, je me souviens : 3 questions'
-                : 'Je me souviens : 3 questions de tes leçons',
+                : (attend ? 'Je me souviens : 3 questions de tes leçons' : 'Je me souviens : rien à réviser pour l\'instant'),
             encre: const Color(0xFFB0562A),
             ombre: bloque ? const Color(0xFFE39A5A) : const Color(0xFFF2D2BC),
             fond: bloque ? const Color(0xFFFFE3C2) : Colors.white,
@@ -190,7 +189,7 @@ class _SouvenirsState extends State<_Souvenirs> with SingleTickerProviderStateMi
                   Transform.translate(offset: Offset(0, -4 * Curves.easeInOut.transform(_flotte.value)), child: child),
               child: const Montgolfiere(height: 30),
             ),
-            texte: '3',
+            texte: attend ? '3' : null,
             onTap: () => Navigator.of(context).pushNamed('/revision'),
           ),
         );

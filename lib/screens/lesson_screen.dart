@@ -16,6 +16,7 @@ import '../widgets/parents_panel.dart';
 import '../widgets/porte.dart';
 import '../widgets/question_choix.dart' show BandeauReponse, EtatTuile, TuileReponse;
 import '../widgets/sourate_verset.dart';
+import '../widgets/tresors_ui.dart' show tresorsMomentCalme;
 import '../widgets/voix.dart';
 
 part 'lesson/moments.dart';
@@ -140,6 +141,7 @@ class _LessonViewState extends State<_LessonView> {
     setState(() => _moment = m);
     // On arrive à la question après un toucher : le navigateur laisse la voix la lire.
     if (m == _Moment.question && _picked == null) Voix.jouer(_lectureQuestion, quand: _montrerLue);
+    if (m == _Moment.mission) tresorsMomentCalme();
   }
 
   void _repondre(int i) {

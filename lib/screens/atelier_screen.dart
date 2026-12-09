@@ -11,6 +11,7 @@ import '../widgets/fin_atelier.dart';
 import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
+import '../widgets/tresors_ui.dart' show tresorsMomentCalme;
 import '../widgets/voix.dart';
 
 /// Un atelier d'arabe (docs/arabe/programme.md) : 7 exercices courts, tout en voix, sur les
@@ -58,6 +59,7 @@ class _AtelierScreenState extends State<AtelierScreen> {
     if (ok) progressStore.markDone(def.cle);
     if (!mounted) return;
     setState(() => _reussi = ok);
+    tresorsMomentCalme();   // un trésor gagné s'annonce sur l'écran de fin
     Voix.jouer([ok ? 'questions/atelier-reussi.mp3' : 'questions/atelier-encore.mp3']);
   }
 
