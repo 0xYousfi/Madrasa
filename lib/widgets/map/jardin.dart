@@ -65,9 +65,10 @@ class _JardinPainter extends CustomPainter {
     for (var i = 0; i < centers.length; i++) {
       if (i % 2 == 1 || states[i] == StopState.current) continue;
       final c = centers[i];
-      final x = c.dx <= w / 2 ? 34.0 : w - 34;   // du côté opposé à l'étiquette
+      // Entre deux étapes (là où il n'y a pas d'étiquette), une fois à gauche, une fois à droite.
+      final x = (i ~/ 2).isEven ? 34.0 : w - 34;
       final k = 0.65 + 0.5 * (c.dy / size.height).clamp(0.0, 1.0);
-      _arbre(canvas, Offset(x, c.dy + 40), k, t);
+      _arbre(canvas, Offset(x, c.dy + 72), k, t);
     }
 
     // Les fleurs : elles ont poussé près des étapes faites.

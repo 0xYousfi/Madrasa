@@ -86,8 +86,10 @@ class HomeScreen extends StatelessWidget {
                       ),
                     ),
                   ),
-                  Align(
-                    alignment: const Alignment(1, -0.22),
+                  // La lanterne de Papi : en bas à droite, là où arrive le pouce (loin des bulles).
+                  Positioned(
+                    right: 0,
+                    bottom: 96 + MediaQuery.of(context).padding.bottom,
                     child: _LanternePapi(pathLessons: [for (final l in levels) ...l.lessonIds]),
                   ),
                   const Positioned(left: 0, right: 0, bottom: 0, child: _BottomNav()),
@@ -168,7 +170,7 @@ void _ouvrirChapitre(BuildContext context, LevelView view, int number) {
     builder: (context) => SafeArea(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(14, 0, 14, 14),
-        child: _LevelProgress(view: view, number: number),
+        child: Column(mainAxisSize: MainAxisSize.min, children: [_LevelProgress(view: view, number: number)]),
       ),
     ),
   );

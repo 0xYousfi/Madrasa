@@ -64,7 +64,7 @@ class _StopButton extends StatelessWidget {
 
     // La couleur de l'univers ; plus pâle quand l'étape est encore loin.
     var base = step.isPause ? _violetJeu : (step.isChallenge ? const Color(0xFFB07A10) : stop.color);
-    if (loin) base = Color.lerp(base, const Color(0xFFB9C7C1), 0.62)!;
+    if (loin) base = Color.lerp(base, const Color(0xFFD3DDD8), 0.6)!;
 
     final Widget forme;
     if (step.isChallenge) {
@@ -122,9 +122,9 @@ class _StopButton extends StatelessWidget {
             colors: [_clair(base, 0.12), _sombre(base, 0.1)],
           ),
           border: Border.all(color: Colors.white, width: current ? 5 : 4),
-          boxShadow: [BoxShadow(color: _sombre(base, 0.4), offset: Offset(0, current ? 7 : 5))],
+          boxShadow: [BoxShadow(color: _sombre(base, loin ? 0.15 : 0.4), offset: Offset(0, current ? 7 : (loin ? 3 : 5)))],
         ),
-        child: Icon(icon, color: Colors.white.withValues(alpha: loin ? 0.85 : 1), size: size * 0.44),
+        child: Icon(icon, color: Colors.white.withValues(alpha: loin ? 0.9 : 1), size: size * 0.44),
       );
     }
 
