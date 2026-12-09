@@ -7,6 +7,7 @@ import '../models/revision_seance.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/fin_atelier.dart';
 import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
@@ -30,6 +31,9 @@ class _AtelierScreenState extends State<AtelierScreen> {
   int _justes = 0;
   bool? _reussi;
   int _tour = 0;
+  int _ecrits = 0;
+  int _dits = 0;
+  String _appris = '';
 
   @override
   void dispose() {
@@ -45,6 +49,12 @@ class _AtelierScreenState extends State<AtelierScreen> {
     }
     final a = await Arabe.load();
     final ok = _justes >= (total < a.exercices ? total - 2 : a.reussi);
+    final glyphes = [
+      for (final id in def.nouvelles)
+        for (final l in a.lettres)
+          if (l.id == id) l.lettre,
+    ];
+    _appris = glyphes.isEmpty ? def.titre : glyphes.join(' ');
     if (ok) progressStore.markDone(def.cle);
     if (!mounted) return;
     setState(() => _reussi = ok);
@@ -57,6 +67,8 @@ class _AtelierScreenState extends State<AtelierScreen> {
       _index = 0;
       _justes = 0;
       _reussi = null;
+      _ecrits = 0;
+      _dits = 0;
       _tour++;
     });
   }
@@ -65,7 +77,7 @@ class _AtelierScreenState extends State<AtelierScreen> {
   Widget build(BuildContext context) {
     final couleur = universeById('arabe').fg;
     return Scaffold(
-      backgroundColor: AppColors.ground,
+      backgroundColor: const Color(0xFFFFF8EE),
       body: SafeArea(
         child: FutureBuilder(
           future: _serie,
@@ -78,11 +90,18 @@ class _AtelierScreenState extends State<AtelierScreen> {
               return _fin(context, 'Cet atelier arrive bientôt.', reussi: true);
             }
             final (def, questions) = data;
-            if (_reussi == true) {
-              return _fin(context, 'Bravo ! Atelier réussi : $_justes bonnes réponses sur ${questions.length}.', reussi: true);
-            }
-            if (_reussi == false) {
-              return _fin(context, 'Presque ! On recommence, avec d\'autres exercices ?', reussi: false);
+            if (_reussi != null) {
+              final total = questions.length;
+              return FinAtelier(
+                reussi: _reussi!,
+                etoiles: _justes >= total ? 3 : (_justes >= total - 1 ? 2 : 1),
+                appris: _appris,
+                justes: _justes,
+                ecrits: _ecrits,
+                dits: _dits,
+                onContinuer: () => Navigator.of(context).maybePop(),
+                onRecommencer: _recommencer,
+              );
             }
             final item = questions[_index];
             return ListView(
@@ -97,9 +116,30 @@ class _AtelierScreenState extends State<AtelierScreen> {
                       onPressed: () => Navigator.of(context).maybePop(),
                       icon: const Icon(Icons.close_rounded, color: AppColors.muted),
                     ),
-                    const Spacer(),
-                    Text('${_index + 1} sur ${questions.length}',
-                        style: bodyStyle(14, weight: FontWeight.w800, color: AppColors.muted)),
+                    const SizedBox(width: 6),
+                    // Où en est l'enfant : une petite barre par exercice (fait, en cours, à venir).
+                    Expanded(
+                      child: Semantics(
+                        label: 'Exercice ${_index + 1} sur ${questions.length}',
+                        child: Row(
+                          children: [
+                            for (var i = 0; i < questions.length; i++)
+                              Expanded(
+                                child: Container(
+                                  height: 10,
+                                  margin: const EdgeInsets.symmetric(horizontal: 2),
+                                  decoration: BoxDecoration(
+                                    color: i < _index
+                                        ? const Color(0xFF2E8B57)
+                                        : (i == _index ? AppColors.sun : const Color(0xFFF0E2D0)),
+                                    borderRadius: BorderRadius.circular(5),
+                                  ),
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
                   ],
                 ),
                 Row(
@@ -120,6 +160,7 @@ class _AtelierScreenState extends State<AtelierScreen> {
                     couleur: couleur,
                     onFini: (juste) {
                       if (item.lettre != null) revisions.repondreLettre(item.lettre!, juste: juste);
+                      _dits++;
                       _suivant(def, questions.length, juste);
                     },
                   )
@@ -134,6 +175,7 @@ class _AtelierScreenState extends State<AtelierScreen> {
                     couleur: couleur,
                     onFini: (juste) {
                       if (item.lettre != null) revisions.repondreLettre(item.lettre!, juste: juste);
+                      _ecrits++;
                       _suivant(def, questions.length, juste);
                     },
                   )

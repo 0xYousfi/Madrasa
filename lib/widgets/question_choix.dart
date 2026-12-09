@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 import 'package:google_fonts/google_fonts.dart';
@@ -7,6 +9,8 @@ import '../models/revision_seance.dart';
 import '../theme.dart';
 import 'common.dart';
 import 'voix.dart';
+
+part 'question/reactions.dart';
 
 /// Une question à choix, tout en voix : question de leçon, de révision, « Écoute et retrouve »,
 /// ou exercice d'un atelier d'arabe. La question et les réponses sont lues dès qu'elles
@@ -82,9 +86,30 @@ class _QuestionChoixState extends State<QuestionChoix> {
     Voix.jouer([if (c.voixRetour != null) c.voixRetour!, ...c.retourSons, if (c.juste) Voix.bravo()]);
   }
 
+  /// Des réponses courtes en arabe (lettres, syllabes, mots) : de grosses tuiles, deux par deux.
+  bool get _enTuiles =>
+      q.choix.length <= 4 &&
+      q.choix.every((c) => RegExp(r'[؀-ۿ]').hasMatch(c.texte) && c.texte.replaceAll(RegExp(r'[ً-ْ\s]'), '').length <= 6);
+
+  _EtatChoix _etat(int i) {
+    final choisi = _choisi;
+    if (choisi == null) return _lue == i ? _EtatChoix.lu : _EtatChoix.libre;
+    if (q.choix[i].juste) return _EtatChoix.juste;
+    return choisi == i ? _EtatChoix.faux : _EtatChoix.efface;
+  }
+
+  Widget _tuile(int i, {required bool grande}) => _Choix(
+        key: ValueKey('c$i'),
+        texte: q.choix[i].texte,
+        etat: _etat(i),
+        grande: grande,
+        onTap: () => _repondre(i),
+      );
+
   @override
   Widget build(BuildContext context) {
     final choisi = _choisi;
+    final tuiles = _enTuiles;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -93,8 +118,6 @@ class _QuestionChoixState extends State<QuestionChoix> {
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(child: Text(q.prompt, style: titleStyle(21))),
-            const SizedBox(width: 10),
             VoiceButton(
               label: q.sonAvant != null ? 'Réécouter le verset et la question' : 'Écouter la question et les réponses',
               color: widget.couleur,
@@ -104,6 +127,8 @@ class _QuestionChoixState extends State<QuestionChoix> {
                 if (mounted) setState(() => _lue = k >= 0 && k < montre.length && montre[k] >= 0 ? montre[k] : null);
               },
             ),
+            const SizedBox(width: 12),
+            Expanded(child: Text(q.prompt, style: titleStyle(21))),
           ],
         ),
         if (q.affiche != null)
@@ -113,72 +138,36 @@ class _QuestionChoixState extends State<QuestionChoix> {
               child: Text(q.affiche!, textDirection: TextDirection.rtl, style: arabeGrand(q.affiche!.length > 3 ? 56 : 80)),
             ),
           ),
-        const SizedBox(height: 12),
-        for (var i = 0; i < q.choix.length; i++)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: _Choix(
-              texte: q.choix[i].texte,
-              etat: choisi == null
-                  ? (_lue == i ? _EtatChoix.lu : _EtatChoix.libre)
-                  : (q.choix[i].juste ? _EtatChoix.juste : (choisi == i ? _EtatChoix.faux : _EtatChoix.libre)),
-              onTap: () => _repondre(i),
-            ),
-          ),
+        const SizedBox(height: 16),
+        if (tuiles)
+          for (var r = 0; r < q.choix.length; r += 2)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: Row(
+                children: [
+                  Expanded(child: _tuile(r, grande: true)),
+                  const SizedBox(width: 14),
+                  Expanded(child: r + 1 < q.choix.length ? _tuile(r + 1, grande: true) : const SizedBox()),
+                ],
+              ),
+            )
+        else
+          for (var i = 0; i < q.choix.length; i++)
+            Padding(padding: const EdgeInsets.only(bottom: 12), child: _tuile(i, grande: false)),
         if (choisi != null) ...[
-          const SizedBox(height: 4),
-          Text(q.choix[choisi].retour, style: bodyStyle(16, weight: FontWeight.w700, height: 1.4)),
-          const SizedBox(height: 16),
-          PillButton(
-            label: widget.dernier ? 'Terminer' : 'Question suivante',
-            background: widget.couleur,
-            onPressed: () => widget.onFini(q.choix[choisi].juste),
+          const SizedBox(height: 6),
+          _Bandeau(
+            juste: q.choix[choisi].juste,
+            retour: q.choix[choisi].retour,
+            dernier: widget.dernier,
+            reecouter: [
+              if (q.choix[choisi].voixRetour != null) q.choix[choisi].voixRetour!,
+              ...q.choix[choisi].retourSons,
+            ],
+            onSuite: () => widget.onFini(q.choix[choisi].juste),
           ),
         ],
       ],
-    );
-  }
-}
-
-enum _EtatChoix { libre, lu, juste, faux }
-
-class _Choix extends StatelessWidget {
-  const _Choix({required this.texte, required this.etat, required this.onTap});
-
-  final String texte;
-  final _EtatChoix etat;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final (fond, bord) = switch (etat) {
-      _EtatChoix.libre => (Colors.white, AppColors.line),
-      _EtatChoix.lu => (const Color(0xFFF3F7FF), const Color(0xFF4C7BD0)),
-      _EtatChoix.juste => (const Color(0xFFE3F4E1), AppColors.green),
-      _EtatChoix.faux => (const Color(0xFFFBE6E2), const Color(0xFFE8705F)),
-    };
-    final arabe = RegExp(r'[؀-ۿ]').hasMatch(texte);
-    return Material(
-      color: fond,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: bord, width: 2)),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(18),
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(texte,
-                    textDirection: arabe ? TextDirection.rtl : null,
-                    style: arabe ? arabeGrand(30) : bodyStyle(17, weight: FontWeight.w800)),
-              ),
-              if (etat == _EtatChoix.juste) const Icon(Icons.check_circle_rounded, color: AppColors.green),
-              if (etat == _EtatChoix.faux) const Icon(Icons.cancel_rounded, color: Color(0xFFE8705F)),
-            ],
-          ),
-        ),
-      ),
     );
   }
 }
