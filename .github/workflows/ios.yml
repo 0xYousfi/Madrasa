@@ -28,7 +28,8 @@ jobs:
 
       # « Je dis » : le micro sert à s'enregistrer pour se comparer au modèle ; rien n'est envoyé.
       - name: Autorisation du micro
-        run: /usr/libexec/PlistBuddy -c "Add :NSMicrophoneUsageDescription string 'Pour « Je dis » : l’enfant s’enregistre et compare sa voix au modèle. L’enregistrement reste sur l’appareil.'" ios/Runner/Info.plist
+        run: |
+          /usr/libexec/PlistBuddy -c "Add :NSMicrophoneUsageDescription string 'Pour « Je dis », l’enfant s’enregistre et compare sa voix au modèle. L’enregistrement reste sur l’appareil.'" ios/Runner/Info.plist
 
       # Le manifeste du pack de contenu (tools/contenu.py), à jour avec le contenu de ce commit.
       - name: Fabriquer le manifeste du contenu
