@@ -9,6 +9,7 @@ import 'revision_seance.dart';
 
 export 'arabe.dart';
 
+part 'atelier/ecriture.dart';
 part 'atelier/lettres.dart';
 part 'atelier/mots.dart';
 
@@ -156,16 +157,9 @@ class Exercices {
   List<QuestionEcrite> questionsDe(AtelierDef def) => [for (final q in arabe.questions) if (q.atelier == def.id) q];
 }
 
-/// « Je trace » : une lettre à tracer au doigt (lib/widgets/tracage.dart).
-class TraceExercice {
-  const TraceExercice(this.lettre);
-
-  final Lettre lettre;
-}
-
-/// Un atelier pour l'enfant qui joue : ses exercices à choix, puis (si l'atelier a le type
-/// « trace ») ses lettres nouvelles à tracer, deux au plus. Chaque élément est un
-/// [QuestionRevision] ou un [TraceExercice].
+/// Un atelier pour l'enfant qui joue : ses questions variées, puis « J'écris » (champ
+/// « ecriture » de l'atelier, de plus en plus difficile selon le niveau). Chaque élément est
+/// un [QuestionRevision] ou un [TraceExercice].
 Future<(AtelierDef, List<Object>)?> preparerAtelier(String id, {Random? hasard}) async {
   final a = await Arabe.load();
   final def = a.atelier(id);
@@ -173,10 +167,37 @@ Future<(AtelierDef, List<Object>)?> preparerAtelier(String id, {Random? hasard})
   final focus = [for (final n in def.nouvelles) a.lettre(n)!];
   final ex = Exercices(a, a.connuesA(def),
       focus: focus, voyelles: def.voyelles, atelier: def, vues: revisions.vuesAtelier(id).toSet(), hasard: hasard);
-  final traces = def.types.contains('trace') ? [for (final l in focus.take(2)) TraceExercice(l)] : const <TraceExercice>[];
-  final questions = ex.serie(def, a.exercices - traces.length);
-  revisions.noterVues(id, [for (final q in questions) q.cle ?? q.prompt + (q.affiche ?? '')]);
-  return (def, <Object>[...questions, ...traces]);
+  final questions = ex.serie(def, a.exercices - 2);
+  final ecritures = <TraceExercice>[];
+  for (final spec in def.ecriture) {
+    try {
+      final t = ex.ecrire(spec);
+      if (t != null && !ecritures.any((e) => e.cle == t.cle)) ecritures.add(t);
+    } catch (_) {
+      // Pas de mot assez court avec ces lettres : on passe.
+    }
+  }
+  revisions.noterVues(id, [
+    for (final q in questions) q.cle ?? q.prompt + (q.affiche ?? ''),
+    for (final t in ecritures) t.cle,
+  ]);
+  return (def, <Object>[...questions, ...ecritures]);
+}
+
+/// « Je me souviens » : écrire une lettre qui revient aujourd'hui (ou un mot avec elle).
+Future<TraceExercice?> ecritureDue(Random r) async {
+  try {
+    final a = await Arabe.load();
+    final connues = a.connuesDe(progressStore.done);
+    final dues = {for (final id in revisions.lettresDues()) id};
+    final cibles = [for (final l in connues) if (dues.contains(l.id)) l];
+    if (cibles.isEmpty) return null;
+    final ex = Exercices(a, connues, focus: [cibles[r.nextInt(cibles.length)]], hasard: r);
+    final spec = connues.length >= 28 ? 'mot:copie' : (connues.length >= 11 ? 'mot:dessus' : 'lettre:dessus');
+    return ex.ecrire(spec);
+  } catch (_) {
+    return null;
+  }
 }
 
 /// Les lettres qui reviennent aujourd'hui, pour « Je me souviens » : une ou deux questions.

@@ -87,6 +87,7 @@ void main() {
       'lib/models/atelier.dart',
       'lib/models/atelier/lettres.dart',
       'lib/models/atelier/mots.dart',
+      'lib/models/atelier/ecriture.dart',
       'lib/screens/atelier_screen.dart',
       'lib/widgets/tracage.dart',
     ].map((f) => File(f).readAsStringSync()).join();
@@ -213,6 +214,23 @@ void main() {
     for (final l in arabe.lettres) {
       expect(l.points, inInclusiveRange(0, 3), reason: l.id);
       expect(l.points == 0 ? l.ou == null : (l.ou == 'dessus' || l.ou == 'dessous'), isTrue, reason: l.id);
+    }
+  });
+
+  test('« J\'écris » : chaque atelier a de quoi écrire, de plus en plus difficile', () async {
+    await progressStore.load(profileId: 'at4');
+    for (final def in arabe.ateliers) {
+      expect(def.ecriture, isNotEmpty, reason: def.id);
+      final ex = Exercices(arabe, arabe.connuesA(def),
+          focus: [for (final n in def.nouvelles) arabe.lettre(n)!], voyelles: def.voyelles, atelier: def, hasard: Random(3));
+      for (final spec in def.ecriture) {
+        final t = ex.ecrire(spec);
+        expect(t, isNotNull, reason: '${def.id} : $spec');
+        expect(t!.mode, spec.split(':').last, reason: def.id);
+        // Ce qu'on écrit n'utilise que des lettres déjà apprises.
+        final connues = {for (final l in arabe.connuesA(def)) l.lettre};
+        expect(arabe.lettresDu(t.texte).every(connues.contains), isTrue, reason: '${def.id} : ${t.texte}');
+      }
     }
   });
 }

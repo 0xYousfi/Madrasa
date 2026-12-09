@@ -84,14 +84,17 @@ class OrdreRevision {
 }
 
 class SeanceRevision {
-  SeanceRevision(this.questions, this.bonus);
+  SeanceRevision(this.questions, this.bonus, [this.ecriture]);
 
   final List<QuestionRevision> questions;
+
+  /// « J'écris » : une lettre qui revient aujourd'hui (ou un mot avec elle), ou null.
+  final TraceExercice? ecriture;
 
   /// Un [QuestionRevision] (Écoute et retrouve) ou un [OrdreRevision], ou null.
   final Object? bonus;
 
-  int get taille => questions.length + (bonus == null ? 0 : 1);
+  int get taille => questions.length + (ecriture == null ? 0 : 1) + (bonus == null ? 0 : 1);
 
   static final _latin = RegExp(r'[A-Za-zÀ-ÿ]');
 
@@ -105,6 +108,7 @@ class SeanceRevision {
     }
     // Les lettres arabes qui reviennent aujourd'hui : une ou deux questions (models/atelier.dart).
     if (questions.isNotEmpty) questions.addAll(await questionsLettresDues(r));
+    final ecriture = questions.isEmpty ? null : await ecritureDue(r);
     Object? bonus;
     try {
       // À tour de rôle : « Écoute et retrouve », « Remets dans l'ordre », « Écoute et touche la lettre ».
@@ -116,7 +120,7 @@ class SeanceRevision {
     } catch (_) {
       bonus = null;
     }
-    return SeanceRevision(questions, bonus);
+    return SeanceRevision(questions, bonus, ecriture);
   }
 
   /// La question d'une leçon, selon ce que l'enfant en sait déjà.

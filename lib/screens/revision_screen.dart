@@ -6,6 +6,7 @@ import '../models/revision_seance.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/question_choix.dart';
+import '../widgets/tracage.dart';
 import '../widgets/voix.dart';
 
 part 'revision/ordre.dart';
@@ -75,6 +76,21 @@ class _RevisionScreenState extends State<RevisionScreen> {
                 dernier: _index + 1 >= s.taille,
                 onFini: (juste) => _suivant(s, juste: juste),
               );
+            } else if (s.ecriture != null && _index == s.questions.length) {
+              final t = s.ecriture!;
+              corps = TracageLettre(
+                key: const ValueKey('ecriture'),
+                texte: t.texte,
+                mode: t.mode,
+                consigne: t.consigne,
+                voixConsigne: t.voixConsigne,
+                voix: t.voix,
+                couleur: _bleu,
+                onFini: (juste) {
+                  if (t.lettre != null) revisions.repondreLettre(t.lettre!, juste: juste);
+                  _suivant(s, juste: juste);
+                },
+              );
             } else if (s.bonus case final QuestionRevision q) {
               corps = QuestionChoix(
                   key: const ValueKey('bonus'), q: q, dernier: true, onFini: (juste) => _suivant(s, juste: juste));
@@ -85,6 +101,8 @@ class _RevisionScreenState extends State<RevisionScreen> {
                   onFini: (juste) => _suivant(s, juste: juste));
             }
             return ListView(
+              // Pendant « J'écris », l'écran ne défile pas : le doigt dessine.
+              physics: corps is TracageLettre ? const NeverScrollableScrollPhysics() : null,
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
               children: [_EnTete(index: _index, total: s.taille), const SizedBox(height: 6), corps],
             );

@@ -61,6 +61,22 @@ Le porteur du projet a trouvé les ateliers trop répétitifs. Ce qui change :
 - **Le rappel :** dans chaque atelier, 2 exercices sur 7 portent sur les lettres d'avant (celles qui reviennent aujourd'hui d'abord), ou sur les questions écrites des ateliers d'avant.
 - **« Je me souviens »** pose aussi une ou deux questions sur les lettres qui reviennent ce jour-là (en plus des leçons).
 
+## « J'écris » : de plus en plus difficile (décidé le 9 décembre 2026)
+
+À la fin de chaque atelier (et dans « Je me souviens »), l'enfant écrit au doigt. Ce qu'il écrit n'utilise que des lettres déjà apprises, et la difficulté monte avec le niveau (champ `ecriture` de `assets/arabe/ateliers.json`) :
+
+| Niveau | J'écris |
+| --- | --- |
+| 1 | la lettre, puis la syllabe, par-dessus le modèle |
+| 2 | la lettre, la syllabe, puis un petit mot (بَاب) par-dessus le modèle |
+| 3 | la lettre et un mot par-dessus le modèle ; recopier une syllabe sans modèle dessous |
+| 4 | un mot par-dessus, puis recopier des mots |
+| 5 | recopier, et la dictée (entendre le mot et l'écrire de mémoire) |
+
+Pour recopier et la dictée, l'appli remet le tracé de l'enfant à la place et à la taille du modèle, puis compare (`recaler` dans `lib/models/trace_score.dart`), avec plus d'indulgence. « Je me souviens » fait écrire une lettre qui revient ce jour-là (ou un mot avec elle). Un tracé réussi fait avancer la fiche de la lettre ; un tracé abandonné la fait revenir le lendemain.
+
+À venir : « Je dis » (s'enregistrer et se comparer au modèle), les mini-jeux arabes, puis un essai de correction automatique de la voix, sur le téléphone.
+
 ## La révision lettre par lettre
 
 - Chaque lettre (et chaque signe : voyelles, soukoun, chadda…) a sa **fiche**, comme les leçons dans « Je me souviens » : boîtes 1, 3, 7, 21, 60 jours.

@@ -1,5 +1,5 @@
 {
- "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « trace » : « Je trace ».",
+ "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée).",
  "reussi": 5,
  "exercices": 7,
  "ateliers": [
@@ -21,8 +21,11 @@
     "debut",
     "son-debut",
     "sens",
-    "ecrite",
-    "trace"
+    "ecrite"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "lettre:dessus"
    ]
   },
   {
@@ -45,8 +48,11 @@
     "sens",
     "ecrite",
     "jumelles",
-    "intrus",
-    "trace"
+    "intrus"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "lettre:dessus"
    ]
   },
   {
@@ -63,6 +69,10 @@
     "points",
     "son-debut",
     "vrai-faux"
+   ],
+   "ecriture": [
+    "syllabe:dessus",
+    "syllabe:dessus"
    ]
   },
   {
@@ -89,8 +99,12 @@
     "intrus",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "syllabe:dessus",
+    "mot:dessus"
    ]
   },
   {
@@ -116,8 +130,12 @@
     "intrus",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "syllabe:dessus",
+    "mot:dessus"
    ]
   },
   {
@@ -145,8 +163,12 @@
     "intrus",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "syllabe:dessus",
+    "mot:dessus"
    ]
   },
   {
@@ -174,8 +196,12 @@
     "intrus",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "mot:dessus",
+    "syllabe:copie"
    ]
   },
   {
@@ -203,8 +229,12 @@
     "intrus",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "mot:dessus",
+    "syllabe:copie"
    ]
   },
   {
@@ -233,8 +263,12 @@
     "ordre",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "mot:dessus",
+    "syllabe:copie"
    ]
   },
   {
@@ -262,8 +296,12 @@
     "ordre",
     "ecoute-syllabe",
     "lire",
-    "signe",
-    "trace"
+    "signe"
+   ],
+   "ecriture": [
+    "lettre:dessus",
+    "mot:dessus",
+    "syllabe:copie"
    ]
   },
   {
@@ -280,6 +318,10 @@
     "jumelles",
     "son-debut",
     "devinette"
+   ],
+   "ecriture": [
+    "mot:dessus",
+    "mot:copie"
    ]
   },
   {
@@ -295,6 +337,10 @@
     "ecrite",
     "son-debut",
     "signe"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:copie"
    ]
   },
   {
@@ -308,6 +354,10 @@
     "place",
     "ecrite",
     "son-debut"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:copie"
    ]
   },
   {
@@ -321,6 +371,10 @@
     "place",
     "ecrite",
     "son-debut"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:dictee"
    ]
   },
   {
@@ -334,6 +388,10 @@
     "place",
     "ecrite",
     "son-debut"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:dictee"
    ]
   }
  ]

@@ -212,6 +212,12 @@ def main():
         'questions/atelier-trace': 'Trace la lettre avec ton doigt. Commence à droite ! La lettre…',
         'questions/atelier-trace-bravo': 'Bravo, belle lettre !',
         'questions/atelier-trace-encore': 'Encore un petit bout ! Suis bien la lettre grise.',
+        'questions/atelier-trace-syllabe': 'Écris la syllabe avec ton doigt, avec son petit signe. Commence à droite !',
+        'questions/atelier-trace-mot': 'Écris le mot avec ton doigt, par-dessus le modèle. Commence à droite ! Le mot…',
+        'questions/atelier-copie': 'Regarde bien le mot, puis recopie-le dans le cadre. Commence à droite ! Le mot…',
+        'questions/atelier-copie-lettre': 'Regarde bien la lettre, puis recopie-la dans le cadre. La lettre…',
+        'questions/atelier-copie-syllabe': 'Regarde bien la syllabe, puis recopie-la dans le cadre, avec son petit signe.',
+        'questions/atelier-dictee': 'Dictée ! Écoute bien le mot, puis écris-le dans le cadre, sans modèle.',
     })
     # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.
     for t in json.loads((ROOT / 'assets' / 'tresors.json').read_text(encoding='utf-8'))['tresors']:

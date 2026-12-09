@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../models/atelier.dart';
 import '../models/progress.dart';
+import '../models/revision.dart';
 import '../models/revision_seance.dart';
 import '../models/universes.dart';
 import '../theme.dart';
@@ -84,7 +85,7 @@ class _AtelierScreenState extends State<AtelierScreen> {
             }
             final item = questions[_index];
             return ListView(
-              // Pendant « Je trace », l'écran ne défile pas : le doigt dessine.
+              // Pendant « J'écris », l'écran ne défile pas : le doigt dessine.
               physics: item is TraceExercice ? const NeverScrollableScrollPhysics() : null,
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
               children: [
@@ -111,11 +112,16 @@ class _AtelierScreenState extends State<AtelierScreen> {
                 if (item is TraceExercice)
                   TracageLettre(
                     key: ValueKey('t$_tour-$_index'),
-                    lettre: item.lettre.lettre,
-                    nom: item.lettre.nom,
-                    voixNom: item.lettre.voixNom,
+                    texte: item.texte,
+                    mode: item.mode,
+                    consigne: item.consigne,
+                    voixConsigne: item.voixConsigne,
+                    voix: item.voix,
                     couleur: couleur,
-                    onFini: (juste) => _suivant(def, questions.length, juste),
+                    onFini: (juste) {
+                      if (item.lettre != null) revisions.repondreLettre(item.lettre!, juste: juste);
+                      _suivant(def, questions.length, juste);
+                    },
                   )
                 else
                   QuestionChoix(
