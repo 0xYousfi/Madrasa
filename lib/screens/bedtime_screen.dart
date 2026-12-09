@@ -15,6 +15,7 @@ import '../models/quran.dart';
 import '../models/tresors.dart';
 import '../theme.dart';
 import '../widgets/ecoute.dart';
+import '../widgets/sourate_verset.dart';
 import '../widgets/surah_card.dart';
 import '../widgets/voix.dart';
 import '../content/contenu.dart';
@@ -41,6 +42,9 @@ const _night = Color(0xFF16213E);
 const _card = Color(0xFF22305A);
 const _soft = Color(0xFFC9D3EE);
 const _gold = Color(0xFFF4E3A1);
+
+/// Le bleu des versets de la veillée (assez clair sur le ciel de nuit).
+const _bleuVeillee = Color(0xFF4C6BC0);
 
 class _Veillee {
   _Veillee(this.json);

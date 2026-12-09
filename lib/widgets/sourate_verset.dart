@@ -12,30 +12,75 @@ import 'surah_card.dart' show quranStyle;
 
 /// La sourate d'une leçon, un verset à la fois (maquette 17) : le verset en grand, son sens
 /// dessous, « Écouter » et « Je répète » (on réécoute pour répéter après le récitant), des points
-/// pour savoir où on en est, puis « Verset suivant ». « Tout écouter » la récite d'un trait.
+/// pour savoir où on en est, puis « Verset suivant » (et la flèche pour revenir). Une sourate entière
+/// (leçons) ou quelques versets d'une grande sourate (le Coran du soir).
 class SourateVerset extends StatefulWidget {
-  const SourateVerset({super.key, required this.number, required this.color, required this.onFini});
+  const SourateVerset({
+    super.key,
+    required this.number,
+    required this.color,
+    this.onFini,
+    this.finLabel = 'À toi de répondre',
+    this.de,
+    this.a,
+    this.versets,
+    this.sens,
+    this.nom,
+    this.nomAr,
+    this.encre = AppColors.ink,
+  });
 
   final int number;
   final Color color;
 
-  /// Après le dernier verset : la suite de la leçon.
-  final VoidCallback onFini;
+  /// Après le dernier verset : la suite (null : rien après, on reste sur le dernier verset).
+  final VoidCallback? onFini;
+  final String finLabel;
+
+  /// Quelques versets seulement (le Coran du soir) : du verset [de] au verset [a], avec leur
+  /// texte et leur sens donnés ici (sinon ceux de la sourate entière).
+  final int? de;
+  final int? a;
+  final List<String>? versets;
+  final List<String>? sens;
+  final String? nom;
+  final String? nomAr;
+
+  /// La couleur du titre (blanc sur le ciel de la veillée).
+  final Color encre;
 
   @override
   State<SourateVerset> createState() => _SourateVersetState();
 }
 
 class _SourateVersetState extends State<SourateVerset> {
-  late final Future<Surah> _surah = Surah.load(widget.number);
+  late final Future<_Donnees> _donnees = _charger();
+
+  Future<_Donnees> _charger() async {
+    final w = widget;
+    if (w.versets != null) {
+      final de = w.de ?? 1;
+      return _Donnees(w.nom ?? '', w.nomAr ?? '', [
+        for (var k = 0; k < w.versets!.length; k++)
+          (de + k, uthmani(w.versets![k]), w.sens != null && k < w.sens!.length ? withoutNoteMarks(w.sens![k]) : null),
+      ]);
+    }
+    final s = await Surah.load(w.number);
+    final de = w.de ?? 1, a = w.a ?? s.verses.length;
+    return _Donnees(s.name, s.nameAr, [
+      if (s.basmala != null && w.de == null) (0, s.basmala!, null),
+      for (var v = de; v <= a; v++)
+        (v, s.verses[v - 1], s.translation == null ? null : withoutNoteMarks(s.translation![v - 1])),
+    ]);
+  }
   final _player = AudioPlayer();
   late final StreamSubscription<void> _fin;
 
-  /// Le verset montré : 0 = Bismillah (si la sourate l'a à part), puis 1, 2…
-  int _ici = -1;
+  /// La place du verset montré dans la liste (le Bismillah à part compte pour un).
+  int _ici = 0;
   bool _lit = false;
   bool _tout = false;
-  int _dernier = 0;
+  List<(int, String, String?)> _liste = const [];
 
   @override
   void initState() {
@@ -51,13 +96,14 @@ class _SourateVersetState extends State<SourateVerset> {
     super.dispose();
   }
 
-  Future<void> _lire(int i, {bool tout = false}) async {
+  Future<void> _lire(int place, {bool tout = false}) async {
     setState(() {
-      _ici = i;
+      _ici = place;
       _lit = true;
       _tout = tout;
     });
-    final fichier = i == 0 ? QuranAudio.asset(1, 1) : QuranAudio.asset(widget.number, i);
+    final numero = _liste[place].$1;
+    final fichier = numero == 0 ? QuranAudio.asset(1, 1) : QuranAudio.asset(widget.number, numero);
     Ecoute.prendre(this, () {
       _player.stop();
       if (mounted) setState(() => _lit = _tout = false);
@@ -72,37 +118,35 @@ class _SourateVersetState extends State<SourateVerset> {
 
   void _apres() {
     if (!mounted) return;
-    if (_tout && _ici < _dernier) {
+    if (_tout && _ici < _liste.length - 1) {
       _lire(_ici + 1, tout: true);
       return;
     }
-    if (_tout) tresors.noter('sourate');
+    if (_lit && _ici == _liste.length - 1) tresors.noter('sourate');
     setState(() => _lit = _tout = false);
   }
 
   @override
   Widget build(BuildContext context) {
     final c = widget.color;
-    return FutureBuilder<Surah>(
-      future: _surah,
+    return FutureBuilder<_Donnees>(
+      future: _donnees,
       builder: (context, snap) {
-        final s = snap.data;
-        if (s == null) return const SizedBox(height: 200, child: Center(child: CircularProgressIndicator()));
-        final premier = s.basmala != null ? 0 : 1;
-        _dernier = s.verses.length;
-        if (_ici < 0) _ici = premier;
-        final i = _ici;
-        final texte = i == 0 ? s.basmala! : s.verses[i - 1];
-        final sens = i == 0 || s.translation == null ? null : withoutNoteMarks(s.translation![i - 1]);
-        final total = _dernier - premier + 1;
-        final rang = i - premier;
+        final d = snap.data;
+        if (d == null || d.versets.isEmpty) {
+          return const SizedBox(height: 200, child: Center(child: CircularProgressIndicator()));
+        }
+        _liste = d.versets;
+        final i = _ici.clamp(0, _liste.length - 1);
+        final (numero, texte, sens) = _liste[i];
+        final dernier = i >= _liste.length - 1;
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             Row(
               children: [
-                Expanded(child: Text(s.name, style: titleStyle(25))),
-                Text(s.nameAr, textDirection: TextDirection.rtl, style: quranStyle(28, color: c).copyWith(height: 1.4)),
+                Expanded(child: Text(d.nom, style: titleStyle(25, color: widget.encre))),
+                Text(d.nomAr, textDirection: TextDirection.rtl, style: quranStyle(28, color: widget.encre == AppColors.ink ? c : widget.encre).copyWith(height: 1.4)),
               ],
             ),
             const SizedBox(height: 18),
@@ -159,6 +203,7 @@ class _SourateVersetState extends State<SourateVerset> {
                             style: OutlinedButton.styleFrom(
                               minimumSize: const Size(0, 52),
                               foregroundColor: c,
+                              backgroundColor: Colors.white,
                               side: BorderSide(color: c, width: 3),
                               shape: const StadiumBorder(),
                               textStyle: bodyStyle(16, weight: FontWeight.w800),
@@ -178,7 +223,7 @@ class _SourateVersetState extends State<SourateVerset> {
                     height: 40,
                     alignment: Alignment.center,
                     decoration: BoxDecoration(color: c, shape: BoxShape.circle, border: Border.all(color: Colors.white, width: 3)),
-                    child: Text(i == 0 ? '•' : '$i', style: bodyStyle(16, weight: FontWeight.w800, color: Colors.white)),
+                    child: Text(numero == 0 ? '•' : '$numero', style: bodyStyle(16, weight: FontWeight.w800, color: Colors.white)),
                   ),
                 ),
               ],
@@ -186,18 +231,19 @@ class _SourateVersetState extends State<SourateVerset> {
             const SizedBox(height: 14),
             // Où on en est.
             Semantics(
-              label: 'Verset ${rang + 1} sur $total',
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
+              label: 'Verset ${i + 1} sur ${_liste.length}',
+              child: Wrap(
+                alignment: WrapAlignment.center,
+                runSpacing: 6,
                 children: [
-                  for (var k = 0; k < total; k++)
+                  for (var k = 0; k < _liste.length; k++)
                     AnimatedContainer(
                       duration: const Duration(milliseconds: 250),
-                      width: k == rang ? 22 : 10,
+                      width: k == i ? 22 : 10,
                       height: 10,
                       margin: const EdgeInsets.symmetric(horizontal: 3),
                       decoration: BoxDecoration(
-                        color: k <= rang ? c : c.withValues(alpha: 0.18),
+                        color: k <= i ? c : c.withValues(alpha: 0.18),
                         borderRadius: BorderRadius.circular(5),
                       ),
                     ),
@@ -207,54 +253,73 @@ class _SourateVersetState extends State<SourateVerset> {
             const SizedBox(height: 18),
             Row(
               children: [
-                Expanded(
-                  flex: 10,
-                  child: OutlinedButton(
-                    onPressed: () => _lire(premier, tout: true),
-                    style: OutlinedButton.styleFrom(
-                      minimumSize: const Size.fromHeight(58),
-                      foregroundColor: AppColors.muted,
-                      side: const BorderSide(color: AppColors.line, width: 2),
-                      shape: const StadiumBorder(),
-                      textStyle: bodyStyle(15, weight: FontWeight.w800),
-                    ),
-                    child: const Text('Tout écouter'),
-                  ),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  flex: 13,
-                  child: FilledButton(
-                    onPressed: () {
-                      if (i >= _dernier) {
-                        widget.onFini();
-                      } else {
+                if (i > 0) ...[
+                  SizedBox(
+                    width: 58,
+                    height: 58,
+                    child: OutlinedButton(
+                      onPressed: () {
                         _player.stop();
                         setState(() {
-                          _ici = i + 1;
+                          _ici = i - 1;
                           _lit = _tout = false;
                         });
-                      }
-                    },
-                    style: FilledButton.styleFrom(
-                      minimumSize: const Size.fromHeight(58),
-                      backgroundColor: c,
-                      shape: const StadiumBorder(),
-                      textStyle: bodyStyle(17, weight: FontWeight.w800),
+                      },
+                      style: OutlinedButton.styleFrom(
+                        padding: EdgeInsets.zero,
+                        backgroundColor: Colors.white,
+                        side: const BorderSide(color: AppColors.line, width: 2),
+                        shape: const CircleBorder(),
+                      ),
+                      child: const Icon(Icons.arrow_back_rounded, color: AppColors.muted),
                     ),
-                    child: Text(i >= _dernier ? 'À toi de répondre' : 'Verset suivant'),
                   ),
+                  const SizedBox(width: 10),
+                ],
+                Expanded(
+                  child: dernier && widget.onFini == null
+                      ? const SizedBox(height: 58)
+                      : FilledButton(
+                          onPressed: () {
+                            if (dernier) {
+                              widget.onFini!();
+                            } else {
+                              _player.stop();
+                              setState(() {
+                                _ici = i + 1;
+                                _lit = _tout = false;
+                              });
+                            }
+                          },
+                          style: FilledButton.styleFrom(
+                            minimumSize: const Size.fromHeight(58),
+                            backgroundColor: c,
+                            shape: const StadiumBorder(),
+                            textStyle: bodyStyle(17, weight: FontWeight.w800),
+                          ),
+                          child: Text(dernier ? widget.finLabel : 'Verset suivant'),
+                        ),
                 ),
               ],
             ),
             const SizedBox(height: 8),
             Text('Récitation : ${QuranAudio.reciter}'
-                '${s.translation != null ? ' · Sens : Muhammad Hamidullah, Complexe du Roi Fahd (Médine)' : ''}',
+                '${_liste.any((v) => v.$3 != null) ? ' · Sens : Muhammad Hamidullah, Complexe du Roi Fahd (Médine)' : ''}',
                 textAlign: TextAlign.center,
-                style: bodyStyle(11, weight: FontWeight.w500, color: AppColors.muted)),
+                style: bodyStyle(11, weight: FontWeight.w500, color: widget.encre == AppColors.ink ? AppColors.muted : widget.encre)),
           ],
         );
       },
     );
   }
+}
+
+class _Donnees {
+  const _Donnees(this.nom, this.nomAr, this.versets);
+
+  final String nom;
+  final String nomAr;
+
+  /// (numéro du verset, 0 pour le Bismillah ; texte ; sens)
+  final List<(int, String, String?)> versets;
 }
