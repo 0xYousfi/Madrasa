@@ -102,6 +102,7 @@ class _QuestionChoixState extends State<QuestionChoix> {
         key: ValueKey('c$i'),
         texte: q.choix[i].texte,
         etat: _etat(i),
+        fete: _choisi == i && q.choix[i].juste,
         grande: grande,
         onTap: () => _repondre(i),
       );

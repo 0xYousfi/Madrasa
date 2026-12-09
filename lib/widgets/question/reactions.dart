@@ -8,10 +8,14 @@ enum _EtatChoix { libre, lu, juste, faux, efface }
 /// et des étoiles jaillissent. Fausse : elle se secoue doucement et devient couleur sable
 /// (jamais rouge) ; la bonne s'allume en vert. Les autres s'effacent.
 class _Choix extends StatelessWidget {
-  const _Choix({super.key, required this.texte, required this.etat, required this.grande, required this.onTap});
+  const _Choix(
+      {super.key, required this.texte, required this.etat, required this.grande, required this.onTap, this.fete = false});
 
   final String texte;
   final _EtatChoix etat;
+
+  /// L'enfant a trouvé : les étoiles jaillissent (pas quand on montre la bonne après une erreur).
+  final bool fete;
   final bool grande;
   final VoidCallback onTap;
 
@@ -42,7 +46,7 @@ class _Choix extends StatelessWidget {
           textDirection: arabe ? TextDirection.rtl : null,
           style: style),
     );
-    if (!reduit && etat == _EtatChoix.juste) {
+    if (!reduit && fete) {
       tuile = Stack(
         clipBehavior: Clip.none,
         children: [
@@ -196,7 +200,8 @@ class _Bandeau extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(juste ? 'Bravo !' : 'Presque !', style: titleStyle(24, color: juste ? Colors.white : brun)),
-                      Text(retour,
+                      // « Bravo ! » est déjà écrit au-dessus : on ne le répète pas.
+                      Text(retour.replaceFirst(RegExp(r'^(Bravo|Presque)\s*[!,.]\s*'), ''),
                           style: bodyStyle(15, weight: FontWeight.w700, color: juste ? Colors.white : const Color(0xFF5A3A00))),
                     ],
                   ),
