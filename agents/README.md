@@ -48,3 +48,9 @@ La chaîne : **Concepteur de jeux → Pédagogue** (grille de la charte, sans le
 | Enseignant d'arabe | `agents/enseignant-arabe.md` | Tenir le programme d'arabe (lettres, sons, signes, mots, révision), écrire les ateliers, donner à Scénario la fiche d'arabe de chaque leçon | `docs/arabe/programme.md`, `docs/arabe/fiches/<id>.md`, `assets/ateliers/<id>.json` |
 
 La chaîne d'une leçon d'arabe : **Enseignant d'arabe → Scénario → Sources → Pédagogue → Réalisateur → Comité**. Les ateliers : **Enseignant d'arabe → Concepteur de jeux → Pédagogue**.
+
+## L'agent du design pour enfants
+
+| Agent | Fichier | Rôle | Ce qu'il produit |
+| --- | --- | --- | --- |
+| Designer d'applis pour enfants et de jeux | `agents/designer-enfant.md` | Rendre chaque écran simple, beau et vivant sur le téléphone : moins chargé, plus animé, des récompenses qu'on a envie de collectionner | Revue écran par écran (captures sur 390 × 844), maquettes, puis vérification après construction |
