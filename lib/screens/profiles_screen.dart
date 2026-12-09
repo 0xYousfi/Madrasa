@@ -78,22 +78,27 @@ class ProfilesScreen extends StatelessWidget {
                         textAlign: TextAlign.center,
                         style: bodyStyle(15, color: AppColors.muted)),
                     const SizedBox(height: 22),
-                    GridView.count(
-                      crossAxisCount: 2,
-                      shrinkWrap: true,
-                      physics: const NeverScrollableScrollPhysics(),
-                      mainAxisSpacing: 14,
-                      crossAxisSpacing: 14,
-                      childAspectRatio: 0.68,
-                      children: [
-                        for (final p in profiles)
-                          _ProfileCard(
-                            profile: p,
-                            leaves: stats[p.id]!.leaves,
-                            onTap: () => _play(context, p),
-                          ),
-                      ],
-                    ),
+                    // Une seule carte reste au centre ; deux par rang ensuite.
+                    LayoutBuilder(builder: (context, box) {
+                      final w = (box.maxWidth - 14) / 2;
+                      return Wrap(
+                        alignment: WrapAlignment.center,
+                        spacing: 14,
+                        runSpacing: 14,
+                        children: [
+                          for (final p in profiles)
+                            SizedBox(
+                              width: w,
+                              height: w / 0.68,
+                              child: _ProfileCard(
+                                profile: p,
+                                leaves: stats[p.id]!.leaves,
+                                onTap: () => _play(context, p),
+                              ),
+                            ),
+                        ],
+                      );
+                    }),
                     const SizedBox(height: 8),
                     Center(child: _AddCard(onTap: () => _add(context))),
                     const SizedBox(height: 20),

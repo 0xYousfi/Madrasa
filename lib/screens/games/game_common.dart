@@ -209,7 +209,7 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
 
   String? get _levelLine {
     // Sur le chemin, chaque pause-jeu a son niveau fixe.
-    if (widget.fromPath && widget.ok) return null;
+    if (widget.fromPath) return null;
     if (widget.change > 0) return 'Tu passes au niveau ${widget.level + 1} !';
     if (widget.change < 0) return 'On revient au niveau ${widget.level - 1}, plus doux, pour t\'entraîner.';
     if (widget.ok && widget.level < GameStats.maxOf(widget.game)) {
@@ -330,7 +330,7 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
                   ],
                   if (widget.fromPath && !ok) ...[
                     const SizedBox(height: 8),
-                    Text('Pour continuer ton chemin, gagne cette partie. Le jeu devient plus doux si c\'est difficile.',
+                    Text('Gagne cette partie pour continuer ton chemin.',
                         textAlign: TextAlign.center, style: bodyStyle(14, weight: FontWeight.w700, color: AppColors.muted)),
                   ],
                   if (widget.facts.length > 1)
@@ -343,15 +343,15 @@ class _GameEndState extends State<GameEnd> with TickerProviderStateMixin {
                     ),
                   const SizedBox(height: 22),
                   if (widget.fromPath && ok) ...[
-                    PillButton(label: 'Continuer mon chemin', height: 62, onPressed: () => backToPath(context)),
+                    SizedBox(width: double.infinity, child: PillButton(label: 'Continuer mon chemin', height: 62, onPressed: () => backToPath(context))),
                     const SizedBox(height: 10),
                     _Secondaire(label: 'Rejouer', color: c, onTap: widget.onReplay),
                   ] else if (widget.fromPath) ...[
-                    PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c),
+                    SizedBox(width: double.infinity, child: PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c)),
                     const SizedBox(height: 10),
                     _Secondaire(label: 'Revenir au chemin', color: c, onTap: () => backToPath(context)),
                   ] else ...[
-                    PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c),
+                    SizedBox(width: double.infinity, child: PillButton(label: 'Rejouer', height: 62, onPressed: widget.onReplay, background: c)),
                     const SizedBox(height: 10),
                     _Secondaire(label: 'Revenir', color: c, onTap: () => Navigator.of(context).maybePop()),
                   ],

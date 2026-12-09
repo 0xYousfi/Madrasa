@@ -83,8 +83,14 @@ class TreeScreen extends StatelessWidget {
                                 child: LayoutBuilder(
                                   builder: (context, box) {
                                     final cote = math.min(box.maxWidth, box.maxHeight).clamp(200.0, 380.0);
-                                    return GrowingTree(
-                                        stats: stats, size: Size(cote, cote), animated: true, seenLeaves: seen);
+                                    // Un petit arbre est dessiné plus grand, pour remplir le ciel.
+                                    final zoom = const [1.6, 1.8, 1.35, 1.12, 1.0][stats.stage.clamp(0, 4)];
+                                    return Transform.scale(
+                                      scale: zoom,
+                                      alignment: Alignment.bottomCenter,
+                                      child: GrowingTree(
+                                          stats: stats, size: Size(cote, cote), animated: true, seenLeaves: seen),
+                                    );
                                   },
                                 ),
                               ),
