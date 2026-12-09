@@ -1,5 +1,6 @@
 {
   "id": "pratique-01-pourquoi-ablutions",
+  "video": "pratique-01-pourquoi-ablutions",
   "universe": "pratique",
   "order": 4,
   "age_group": "6-7",
@@ -15,7 +16,7 @@
     "illustration": "eau_robinet",
     "illustration_alt": "Un robinet d'où coule de l'eau, une serviette et un tapis de prière"
   },
-  "story": "Avant de prier, on fait les **ablutions** : en arabe, le **wudu'**. On se lave avec de l'eau, dans un ordre précis. Allah l'a enseigné dans le Coran, dans la sourate al-Ma'ida. Ainsi, on se présente propre devant Allah. Le Prophète ﷺ a enseigné que les petites fautes partent avec l'eau des ablutions.",
+  "story": "Avant de prier, on fait les **ablutions** : en arabe, le **wudu'**. On se lave avec de l'eau, dans un ordre précis. Allah l'a enseigné dans le Coran, dans la sourate al-Ma'ida. Ainsi, on se présente propre devant Allah. Le Prophète ﷺ a enseigné que les fautes partent avec l'eau des ablutions. **Avant de prier, je fais mes ablutions.**",
   "sources": [
     {
       "type": "coran",
@@ -32,14 +33,14 @@
     "prompt": "Pourquoi fait-on les ablutions avant la prière ?",
     "choices": [
       {
-        "text": "Parce qu'il fait chaud",
+        "text": "Pour sentir bon",
         "correct": false,
-        "feedback": "On fait les ablutions même quand il fait froid ! Pense à la prière. Essaie encore !"
+        "feedback": "Être propre, oui ! Mais devant qui se présente-t-on ? Réfléchis encore !"
       },
       {
         "text": "Pour être propre devant Allah, comme Il l'a demandé",
         "correct": true,
-        "feedback": "Bravo ! On se lave pour se présenter propre devant Allah, et les petites fautes partent avec l'eau."
+        "feedback": "Bravo ! On se lave pour se présenter propre devant Allah, et les fautes partent avec l'eau."
       },
       {
         "text": "Pour s'amuser avec l'eau",
@@ -80,5 +81,5 @@
     }
   ],
   "mission": "Aujourd'hui, regarde Papa ou Maman faire les ablutions et nomme chaque partie qui est lavée.",
-  "parent_tip": "Faites les ablutions côte à côte : il nomme chaque étape à voix haute avant de la faire. Ensuite, il pourra jouer au jeu des ablutions."
+  "parent_tip": "Faites les ablutions côte à côte : votre enfant nomme chaque étape à voix haute avant de la faire. Ensuite, place au jeu des ablutions."
 }

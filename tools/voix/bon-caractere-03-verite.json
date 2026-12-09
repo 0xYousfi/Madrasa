@@ -1,0 +1,59 @@
+{
+  "video": "bon-caractere-03-verite",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu as cassé le vase de Maman en jouant au ballon. Tu as peur qu'elle te gronde…",
+      "dit": "Tu as cassé le vase de Maman en jouant au ballon. Tu as peur qu'elle te gronde…"
+    },
+    {
+      "id": "02",
+      "ecrit": "Le Prophète ﷺ était surnommé al-Amin, « le digne de confiance ».",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "était surnommé"
+        ],
+        [
+          "enreg",
+          "al_amin",
+          "al-Amine"
+        ],
+        [
+          "fr",
+          ", « le digne de confiance »."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Les gens de sa tribu ont dit qu'il n'avait jamais menti.",
+      "dit": "Les gens de sa tribu ont dit qu'il n'avait jamais menti."
+    },
+    {
+      "id": "04",
+      "ecrit": "Il a enseigné que dire la vérité mène vers le bien.",
+      "dit": "Il a enseigné que dire la vérité mène vers le bien."
+    },
+    {
+      "id": "05",
+      "ecrit": "Je dis la vérité, même quand j'ai peur.",
+      "dit": "Je dis la vérité, même quand j'ai peur."
+    },
+    {
+      "id": "06",
+      "ecrit": "Que dois-tu faire ?",
+      "dit": "Que dois-tu faire ?"
+    }
+  ]
+}

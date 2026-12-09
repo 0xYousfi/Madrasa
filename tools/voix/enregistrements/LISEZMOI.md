@@ -235,3 +235,27 @@ Puis `python3 tools/contenu.py` (le manifeste), et pousser.
 - Déposer les fichiers dans ce dossier, dans n'importe quel format (m4a, mp3, wav) : Claude les convertit en `.wav`.
 
 Dès que tous les mots d'une phrase sont là, GitHub refabrique la voix de cette phrase avec ces enregistrements. Tant qu'il en manque un, la phrase garde la voix française seule.
+
+## À enregistrer (7 leçons du 9 décembre 2026)
+
+Les autres mots de ces leçons sont déjà dans le tableau du haut (`allah`, `saw`, `al_amin`, `ali`, `bab`, `bayt`, `fil`, `thalatha`, `syll_ba`, `syll_bi`, `syll_bu`, `lettre_alif`, `lettre_ba`, `lettre_dal`, `lettre_dhal`, `lettre_ra`, `lettre_zay`, `lettre_waw`, `lettre_ya`).
+
+| Fichier | Mot arabe voyellé | Sens | Vidéos |
+| --- | --- | --- | --- |
+| `wudu` | wuḍūʾ (وُضُوء) | les ablutions | Pourquoi faire les ablutions ? |
+| `al_maida` | al-Māʾida (الْمَائِدَة) | le nom de la sourate | Pourquoi faire les ablutions ? |
+| `wahid` | wāḥid (وَاحِد), le ح du fond de la gorge | un | Je compte de 1 à 5, de 6 à 10 |
+| `ithnan` | ithnān (اِثْنَان), le ث langue entre les dents | deux | Je compte de 1 à 5, de 6 à 10 |
+| `arbaa` | arbaʿa (أَرْبَعَة), avec le ع | quatre | Je compte de 1 à 5 |
+| `khamsa` | khamsa (خَمْسَة) | cinq | Je compte de 1 à 5, de 6 à 10 |
+| `sitta` | sitta (سِتَّة), le ت doublé : sit-ta | six | Je compte de 6 à 10 |
+| `saba` | sabʿa (سَبْعَة), avec le ع | sept | Je compte de 6 à 10 |
+| `thamaniya` | thamāniya (ثَمَانِيَة), le ث langue entre les dents | huit | Je compte de 6 à 10 |
+| `tisa` | tisʿa (تِسْعَة), avec le ع | neuf | Je compte de 6 à 10 |
+| `ashara` | ʿashara (عَشَرَة), avec le ع | dix | Je compte de 6 à 10 |
+| `nur` | nūr (نُور) | la lumière | Les voyelles longues |
+| `baa_long` | bā (بَا), son long : deux temps | la syllabe longue « baa » | Les voyelles longues |
+| `bii_long` | bī (بِي), son long : deux temps | la syllabe longue « bii » | Les voyelles longues |
+| `buu_long` | bū (بُو), son long : deux temps | la syllabe longue « bouu » | Les voyelles longues |
+
+Pour `baa_long`, `bii_long` et `buu_long`, enregistrer aussi `syll_ba`, `syll_bi`, `syll_bu` (déjà au tableau) avec la même voix : l'enfant doit entendre deux durées nettes, court puis long.

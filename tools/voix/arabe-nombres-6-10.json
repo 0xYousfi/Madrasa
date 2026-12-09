@@ -1,0 +1,201 @@
+{
+  "video": "arabe-nombres-6-10",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papi t'emmène au marché. Il veut dix oranges. Tu l'aides à compter, en arabe !",
+      "dit": "Papi t'emmène au marché. Il veut dix oranges. Tu l'aides à compter, en arabe !"
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu sais compter jusqu'à khamsa : cinq.",
+      "dit": [
+        [
+          "fr",
+          "Tu sais compter jusqu'à"
+        ],
+        [
+          "enreg",
+          "khamsa",
+          "khamsa"
+        ],
+        [
+          "fr",
+          ": cinq."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "On continue !",
+      "dit": "On continue !"
+    },
+    {
+      "id": "04",
+      "ecrit": "سِتَّة (sitta) : six.",
+      "dit": [
+        [
+          "enreg",
+          "sitta",
+          "sitta"
+        ],
+        [
+          "fr",
+          ": six."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "سَبْعَة (sab'a) : sept.",
+      "dit": [
+        [
+          "enreg",
+          "saba",
+          "sabaa"
+        ],
+        [
+          "fr",
+          ": sept."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "ثَمَانِيَة (thamaniya) : huit.",
+      "dit": [
+        [
+          "enreg",
+          "thamaniya",
+          "thamania"
+        ],
+        [
+          "fr",
+          ": huit."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "تِسْعَة (tis'a) : neuf.",
+      "dit": [
+        [
+          "enreg",
+          "tisa",
+          "tissaa"
+        ],
+        [
+          "fr",
+          ": neuf."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "عَشَرَة ('ashara) : dix.",
+      "dit": [
+        [
+          "enreg",
+          "ashara",
+          "achara"
+        ],
+        [
+          "fr",
+          ": dix."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Dix, comme les doigts de tes deux mains !",
+      "dit": "Dix, comme les doigts de tes deux mains !"
+    },
+    {
+      "id": "10",
+      "ecrit": "Papi met les oranges dans le panier, une par une.",
+      "dit": "Papi met les oranges dans le panier, une par une."
+    },
+    {
+      "id": "11",
+      "ecrit": "Wahid, ithnan…",
+      "dit": [
+        [
+          "enreg",
+          "wahid",
+          "ouahid"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "ithnan",
+          "ithnane"
+        ],
+        [
+          "fr",
+          "…"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Jusqu'où vas-tu compter ?",
+      "dit": "Jusqu'où vas-tu compter ?"
+    },
+    {
+      "id": "13",
+      "ecrit": "Jusqu'à 'ashara !",
+      "dit": [
+        [
+          "fr",
+          "Jusqu'à"
+        ],
+        [
+          "enreg",
+          "ashara",
+          "achara"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "De wahid à 'ashara, je compte jusqu'à dix en arabe !",
+      "dit": [
+        [
+          "fr",
+          "De"
+        ],
+        [
+          "enreg",
+          "wahid",
+          "ouahid"
+        ],
+        [
+          "fr",
+          "à"
+        ],
+        [
+          "enreg",
+          "ashara",
+          "achara"
+        ],
+        [
+          "fr",
+          ", je compte jusqu'à dix en arabe !"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Comment dit-on « dix » en arabe ?",
+      "dit": "Comment dit-on « dix » en arabe ?"
+    }
+  ]
+}

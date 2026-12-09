@@ -30,3 +30,7 @@
 ## Points forts
 - Prépare directement la lecture des vrais mots (atelier « début, milieu, fin »).
 - Le piège de بَاب (le dernier ب isolé) fait réfléchir.
+
+## Relecture du 9 décembre 2026 (après l'agent Sources et l'Enseignant d'arabe)
+- Note maintenue : **19 / 20**. Toutes les phrases font 15 mots au plus ; « tu » partout ; aucun accord pour l'enfant.
+- Changement : retour « Le premier ب tient la main du alif. » → « Le premier ب tient la main de l'alif. »

@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10183239,
+ "taille_totale": 10184003,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -951,8 +951,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-lettres-se-lient.json",
-   "taille": 3036,
-   "empreinte": "b97c303ffd2e6ebf"
+   "taille": 3055,
+   "empreinte": "9c8c33caa922f32b"
   },
   {
    "chemin": "assets/lessons/arabe-mots-coran.json",
@@ -961,13 +961,13 @@
   },
   {
    "chemin": "assets/lessons/arabe-nombres-1-5.json",
-   "taille": 2972,
-   "empreinte": "6ad92883db7fd208"
+   "taille": 3030,
+   "empreinte": "720e7e3a384b0ef5"
   },
   {
    "chemin": "assets/lessons/arabe-nombres-6-10.json",
-   "taille": 2595,
-   "empreinte": "444c1932f71dd882"
+   "taille": 2638,
+   "empreinte": "8c2ed8e382953beb"
   },
   {
    "chemin": "assets/lessons/arabe-premieres-phrases.json",
@@ -986,8 +986,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-voyelles-longues.json",
-   "taille": 2790,
-   "empreinte": "4080fe0e63579d61"
+   "taille": 2842,
+   "empreinte": "7fe85f7a74ffc024"
   },
   {
    "chemin": "assets/lessons/arabe-voyelles.json",
@@ -996,8 +996,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-03-verite.json",
-   "taille": 2965,
-   "empreinte": "53480a19ec76d897"
+   "taille": 3373,
+   "empreinte": "dda9a6a01746b347"
   },
   {
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
@@ -1286,8 +1286,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
-   "taille": 3267,
-   "empreinte": "82a676fcbc2ed88a"
+   "taille": 3322,
+   "empreinte": "870edd7016b70c48"
   },
   {
    "chemin": "assets/lessons/pratique-adhan.json",
@@ -1376,8 +1376,8 @@
   },
   {
    "chemin": "assets/lessons/sira-04-al-amin.json",
-   "taille": 3758,
-   "empreinte": "670bf128db6fd0cd"
+   "taille": 3887,
+   "empreinte": "a85625177d69b57d"
   },
   {
    "chemin": "assets/lessons/sira-05-pierre-noire.json",

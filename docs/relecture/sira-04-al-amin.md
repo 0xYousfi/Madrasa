@@ -8,13 +8,13 @@ Amana : garder ce qu'on nous confie.
 ## Texte de la leçon
 - **Valeur :** Amana, garder ce qu'on nous confie.
 - **Situation :** {enfant}, le voisin part en vacances. Il confie sa clé à ta famille, pour arroser ses plantes. Papa te la donne : « C'est toi qui t'en occupes. »
-- **Histoire :** Quand il était jeune homme, le Prophète ﷺ était connu de toute La Mecque. Les gens lui confiaient leurs objets précieux à garder. Il les rendait toujours, sans rien abîmer. Alors tout le monde l'appelait al-Amin : « le digne de confiance ». Plus tard, même des gens qui refusaient son message lui confiaient encore leurs biens. Dans le Coran, Allah demande de rendre ce qu'on nous a confié à son propriétaire.
+- **Histoire :** Jeune homme, le Prophète ﷺ était le plus digne de confiance de son peuple. Son peuple l'appelait al-Amin : « le digne de confiance ». Plus tard, même ceux qui refusaient son message lui confiaient leurs objets précieux. Avant de partir à Médine, il a demandé à Ali de tout leur rendre. Dans le Coran, Allah demande de rendre ce qu'on nous a confié à son propriétaire. Ce qu'on me confie, je le garde et je le rends.
 - **Question :** « Que dois-tu faire avec la clé du voisin ? »
   - Entrer chez le voisin pour jouer avec ses affaires (faux)
-  - La prêter à une copine qui veut visiter (faux)
+  - Arroser les plantes, puis garder la clé au cas où (faux)
   - **Arroser les plantes, puis rendre la clé au voisin (bonne réponse)**
-- **Mission :** Aujourd'hui, demande à Papa ou Maman de te confier une petite mission, et fais-la jusqu'au bout.
-- **Conseil aux parents :** Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet), puis remerciez-le en lui disant : « Tu es digne de confiance, comme al-Amin. »
+- **Mission :** Aujourd'hui, demande à Papa ou Maman une petite mission. Fais-la jusqu'au bout.
+- **Conseil aux parents :** Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet). Ensuite, remerciez votre enfant : « Tu es digne de confiance, comme al-Amin. »
 - **Illustration :** Un coffre en bois fermé et une grande clé posée devant (aucun personnage).
 
 ## Sources

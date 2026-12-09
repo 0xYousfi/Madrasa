@@ -1,0 +1,107 @@
+{
+  "video": "pratique-01-pourquoi-ablutions",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Avant la prière, Papa se lave les mains, le visage, les bras et les pieds. Tu le regardes et tu demandes : pourquoi ?",
+      "dit": "Avant la prière, Papa se lave les mains, le visage, les bras et les pieds. Tu le regardes et tu demandes : pourquoi ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Avant de prier, on fait les ablutions : en arabe, le wudu'.",
+      "dit": [
+        [
+          "fr",
+          "Avant de prier, on fait les ablutions : en arabe, le"
+        ],
+        [
+          "enreg",
+          "wudu",
+          "woudou'"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "On se lave avec de l'eau, dans un ordre précis.",
+      "dit": "On se lave avec de l'eau, dans un ordre précis."
+    },
+    {
+      "id": "04",
+      "ecrit": "Allah l'a enseigné dans le Coran, dans la sourate al-Ma'ida.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "l'a enseigné dans le Coran, dans la sourate"
+        ],
+        [
+          "enreg",
+          "al_maida",
+          "al-Maïda"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Ainsi, on se présente propre devant Allah.",
+      "dit": [
+        [
+          "fr",
+          "Ainsi, on se présente propre devant"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le Prophète ﷺ a enseigné que les fautes partent avec l'eau des ablutions.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a enseigné que les fautes partent avec l'eau des ablutions."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Avant de prier, je fais mes ablutions.",
+      "dit": "Avant de prier, je fais mes ablutions."
+    },
+    {
+      "id": "08",
+      "ecrit": "Pourquoi fait-on les ablutions avant la prière ?",
+      "dit": "Pourquoi fait-on les ablutions avant la prière ?"
+    }
+  ]
+}

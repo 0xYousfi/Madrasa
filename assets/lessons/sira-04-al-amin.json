@@ -1,5 +1,6 @@
 {
   "id": "sira-04-al-amin",
+  "video": "sira-04-al-amin",
   "universe": "sira",
   "order": 5,
   "age_group": "6-7",
@@ -15,7 +16,7 @@
     "illustration": "coffre_cle",
     "illustration_alt": "Un coffre en bois fermé et une grande clé posée devant"
   },
-  "story": "Quand il était jeune homme, le Prophète ﷺ était connu de toute La Mecque. Les gens lui confiaient leurs objets précieux à garder. Il les rendait toujours, sans rien abîmer. Alors tout le monde l'appelait **al-Amin** : « le digne de confiance ». Plus tard, même des gens qui refusaient son message lui confiaient encore leurs biens. Dans le Coran, Allah demande de rendre ce qu'on nous a confié à son propriétaire.",
+  "story": "Jeune homme, le Prophète ﷺ était le plus digne de confiance de son peuple. Son peuple l'appelait **al-Amin** : « le digne de confiance ». Plus tard, même ceux qui refusaient son message lui confiaient leurs objets précieux. Avant de partir à Médine, il a demandé à Ali de tout leur rendre. Dans le Coran, Allah demande de rendre ce qu'on nous a confié à son propriétaire. **Ce qu'on me confie, je le garde et je le rends.**",
   "sources": [
     {
       "type": "sira",
@@ -42,9 +43,9 @@
         "feedback": "La clé sert à arroser les plantes, pas à jouer. Le voisin nous fait confiance. Réfléchis encore !"
       },
       {
-        "text": "La prêter à une copine qui veut visiter",
+        "text": "Arroser les plantes, puis garder la clé au cas où",
         "correct": false,
-        "feedback": "Le voisin a confié la clé à ta famille, pas à quelqu'un d'autre. Essaie encore !"
+        "feedback": "La clé n'est pas à toi. Que fait al-Amin avec ce qu'on lui confie ? Réfléchis encore !"
       },
       {
         "text": "Arroser les plantes, puis rendre la clé au voisin",
@@ -57,22 +58,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisaient les gens de La Mecque avec leurs objets précieux ?",
+      "prompt": "Que faisaient les Mecquois, même ceux qui refusaient son message ?",
       "choices": [
         {
-          "text": "Ils les confiaient au Prophète ﷺ",
+          "text": "Ils lui confiaient leurs objets précieux",
           "correct": true,
-          "feedback": "Oui ! Il les rendait toujours, sans rien abîmer."
+          "feedback": "Oui ! Et avant de partir, il a tout fait rendre."
         },
         {
-          "text": "Ils les cachaient dans le désert",
+          "text": "Ils cachaient leurs objets dans le désert",
           "correct": false,
-          "feedback": "Non ! À qui les confiaient-ils ?"
+          "feedback": "Pas tout à fait ! À qui confiaient-ils leurs objets précieux ?"
         },
         {
-          "text": "Ils les jetaient",
+          "text": "Ils jetaient leurs objets",
           "correct": false,
-          "feedback": "Non ! À qui les confiaient-ils ?"
+          "feedback": "Pas tout à fait ! À qui confiaient-ils leurs objets précieux ?"
         }
       ]
     },
@@ -84,6 +85,6 @@
       "feedback": "C'est vrai : tout le monde savait qu'il était digne de confiance."
     }
   ],
-  "mission": "Aujourd'hui, demande à Papa ou Maman de te confier une petite mission, et fais-la jusqu'au bout.",
-  "parent_tip": "Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet), puis remerciez-le en lui disant : « Tu es digne de confiance, comme al-Amin. »"
+  "mission": "Aujourd'hui, demande à Papa ou Maman une petite mission. Fais-la jusqu'au bout.",
+  "parent_tip": "Confiez-lui une vraie responsabilité adaptée à son âge (arroser une plante, garder un objet). Ensuite, remerciez votre enfant : « Tu es digne de confiance, comme al-Amin. »"
 }

@@ -8,13 +8,13 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Ilm, lire la langue du Coran.
 - **Situation :** {enfant}, Papa écrit بَيْت sur une feuille. Tu connais ب… mais elle n'a pas la même forme !
-- **Histoire :** Dans un mot, les lettres se donnent la main. Pour se tenir, elles changent un peu de forme. Regarde ب. Au début d'un mot, elle devient بـ. Au milieu : ـبـ. À la fin : ـب. Mais son point reste toujours en dessous ! C'est lui qui t'aide à la reconnaître. Six lettres lâchent toujours la main de la suivante : ا د ذ ر ز و. Dans بَاب, la porte, le alif lâche la main. Alors, le dernier ب reste tout seul. Tu le vois ? Les lettres se donnent la main, et les points ne bougent pas !
+- **Histoire :** Dans un mot, les lettres se donnent la main. Pour se tenir, elles changent un peu de forme. Regarde ب. Au début d'un mot, elle devient بـ. Au milieu : ـبـ. À la fin : ـب. Mais son point reste toujours en dessous ! C'est lui qui t'aide à la reconnaître. Six lettres lâchent toujours la main de la suivante : ا د ذ ر ز و. Dans بَاب, la porte, l'alif lâche la main. Alors, le dernier ب reste tout seul. Tu le vois ? Les lettres se donnent la main, et les points ne bougent pas !
 - **Question :** « Dans بَاب, quelle lettre lâche la main ? »
-  - **Le alif ا (bonne réponse)**
+  - **L'alif ا (bonne réponse)**
   - Le premier ب (faux)
   - Le dernier ب (faux)
-- **Mission :** Aujourd'hui, trouve trois fois la lettre ب dans le Coran de la maison, avec un grand.
-- **Conseil aux parents :** Écrivez بَيْت en grand. Il entoure ب, puis cherche-la dans d'autres mots : au début, au milieu ou à la fin ?
+- **Mission :** Aujourd'hui, avec un grand, trouve ب au début, au milieu et à la fin.
+- **Conseil aux parents :** Écrivez بَيْت en grand. Votre enfant entoure ب, puis la cherche dans d'autres mots : début, milieu ou fin ?
 - **Illustration :** La lettre ب écrite au début, au milieu et à la fin d'un mot (aucun personnage).
 
 ## Sources

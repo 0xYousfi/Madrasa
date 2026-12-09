@@ -1,0 +1,102 @@
+{
+  "video": "sira-04-al-amin",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le voisin part en vacances. Il confie sa clé à ta famille, pour arroser ses plantes. Papa te la donne : « C'est toi qui t'en occupes. »",
+      "dit": "Le voisin part en vacances. Il confie sa clé à ta famille, pour arroser ses plantes. Papa te la donne : « C'est toi qui t'en occupes. »"
+    },
+    {
+      "id": "02",
+      "ecrit": "Jeune homme, le Prophète ﷺ était le plus digne de confiance de son peuple.",
+      "dit": [
+        [
+          "fr",
+          "Jeune homme, le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "était le plus digne de confiance de son peuple."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Son peuple l'appelait al-Amin : « le digne de confiance ».",
+      "dit": [
+        [
+          "fr",
+          "Son peuple l'appelait"
+        ],
+        [
+          "enreg",
+          "al_amin",
+          "al-Amine"
+        ],
+        [
+          "fr",
+          ": « le digne de confiance »."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Plus tard, même ceux qui refusaient son message lui confiaient leurs objets précieux.",
+      "dit": "Plus tard, même ceux qui refusaient son message lui confiaient leurs objets précieux."
+    },
+    {
+      "id": "05",
+      "ecrit": "Avant de partir à Médine, il a demandé à Ali de tout leur rendre.",
+      "dit": [
+        [
+          "fr",
+          "Avant de partir à Médine, il a demandé à"
+        ],
+        [
+          "enreg",
+          "ali",
+          "Ali"
+        ],
+        [
+          "fr",
+          "de tout leur rendre."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Dans le Coran, Allah demande de rendre ce qu'on nous a confié à son propriétaire.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "demande de rendre ce qu'on nous a confié à son propriétaire."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Ce qu'on me confie, je le garde et je le rends.",
+      "dit": "Ce qu'on me confie, je le garde et je le rends."
+    },
+    {
+      "id": "08",
+      "ecrit": "Que dois-tu faire avec la clé du voisin ?",
+      "dit": "Que dois-tu faire avec la clé du voisin ?"
+    }
+  ]
+}

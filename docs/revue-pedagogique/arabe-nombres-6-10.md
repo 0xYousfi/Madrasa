@@ -30,3 +30,7 @@
 ## Points forts
 - Reprend 1 à 5 et continue : programme en spirale.
 - Le marché avec Papi : une scène de vie.
+
+## Relecture du 9 décembre 2026 (après l'agent Sources et l'Enseignant d'arabe)
+- Note maintenue : **19 / 20**. Toutes les phrases font 15 mots au plus ; « tu » partout ; aucun accord pour l'enfant ; famille conforme.
+- Aucun changement nécessaire.

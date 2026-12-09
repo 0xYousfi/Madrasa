@@ -1,5 +1,6 @@
 {
   "id": "arabe-nombres-1-5",
+  "video": "arabe-nombres-1-5",
   "universe": "arabe",
   "order": 17,
   "age_group": "6-7",
@@ -15,7 +16,7 @@
     "illustration": "nombres_1_5",
     "illustration_alt": "Cinq dattes alignées sur une assiette"
   },
-  "story": "En arabe aussi, on compte sur ses doigts. Écoute bien. **وَاحِد** (wahid) : un. **اِثْنَان** (ithnan) : deux. **ثَلَاثَة** (thalatha) : trois. **أَرْبَعَة** (arba'a) : quatre. **خَمْسَة** (khamsa) : cinq. Cinq, comme les doigts d'une main. Et comme les cinq prières de la journée ! Mamie pose les dattes, une par une. Lève une main, et compte avec elle. Combien de doigts as-tu levés ? **Wahid, ithnan, thalatha, arba'a, khamsa : je compte en arabe !**",
+  "story": "En arabe aussi, on compte sur ses doigts. Écoute bien. **وَاحِد** (wahid) : un. **اِثْنَان** (ithnan) : deux. **ثَلَاثَة** (thalatha) : trois. **أَرْبَعَة** (arba'a) : quatre. **خَمْسَة** (khamsa) : cinq. Cinq, comme les doigts d'une main. Et comme les cinq prières du jour et de la nuit ! Mamie pose les dattes, une par une. Lève une main, et compte avec elle. Combien de doigts as-tu levés ? **Wahid, ithnan, thalatha, arba'a, khamsa : je compte en arabe !**",
   "sources": [
     {
       "type": "autre",
@@ -80,5 +81,5 @@
     }
   ],
   "mission": "Aujourd'hui, compte tes dattes ou tes fruits en arabe, de wahid à khamsa.",
-  "parent_tip": "Montrez des doigts : il dit le nombre en arabe. Puis inversez les rôles : il montre, vous dites."
+  "parent_tip": "Montrez des doigts : votre enfant dit le nombre en arabe. Puis inversez : votre enfant montre, vous dites le nombre."
 }

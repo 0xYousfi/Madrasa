@@ -1,0 +1,17 @@
+{
+ "01": "[[[\"fr\", \"Papi t'emmène au marché. Il veut dix oranges. Tu l'aides à compter, en arabe !\"]], []]",
+ "02": "[[[\"fr\", \"Tu sais compter jusqu'à\"], [\"enreg\", \"khamsa\", \"khamsa\"], [\"fr\", \": cinq.\"]], []]",
+ "03": "[[[\"fr\", \"On continue !\"]], []]",
+ "04": "[[[\"enreg\", \"sitta\", \"sitta\"], [\"fr\", \": six.\"]], []]",
+ "05": "[[[\"enreg\", \"saba\", \"sabaa\"], [\"fr\", \": sept.\"]], []]",
+ "06": "[[[\"enreg\", \"thamaniya\", \"thamania\"], [\"fr\", \": huit.\"]], []]",
+ "07": "[[[\"enreg\", \"tisa\", \"tissaa\"], [\"fr\", \": neuf.\"]], []]",
+ "08": "[[[\"enreg\", \"ashara\", \"achara\"], [\"fr\", \": dix.\"]], []]",
+ "09": "[[[\"fr\", \"Dix, comme les doigts de tes deux mains !\"]], []]",
+ "10": "[[[\"fr\", \"Papi met les oranges dans le panier, une par une.\"]], []]",
+ "11": "[[[\"enreg\", \"wahid\", \"ouahid\"], [\"fr\", \",\"], [\"enreg\", \"ithnan\", \"ithnane\"], [\"fr\", \"…\"]], []]",
+ "12": "[[[\"fr\", \"Jusqu'où vas-tu compter ?\"]], []]",
+ "13": "[[[\"fr\", \"Jusqu'à\"], [\"enreg\", \"ashara\", \"achara\"], [\"fr\", \"!\"]], []]",
+ "14": "[[[\"fr\", \"De\"], [\"enreg\", \"wahid\", \"ouahid\"], [\"fr\", \"à\"], [\"enreg\", \"ashara\", \"achara\"], [\"fr\", \", je compte jusqu'à dix en arabe !\"]], []]",
+ "15": "[[[\"fr\", \"Comment dit-on « dix » en arabe ?\"]], []]"
+}

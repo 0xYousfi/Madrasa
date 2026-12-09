@@ -30,3 +30,7 @@
 ## Points forts
 - « Écoute : ba, puis baa » : l'enfant compare lui-même.
 - Prépare la lecture du Coran (madd).
+
+## Relecture du 9 décembre 2026 (après l'agent Sources et l'Enseignant d'arabe)
+- Note maintenue : **19 / 20**. Toutes les phrases font 15 mots au plus ; « tu » partout ; aucun accord pour l'enfant ; famille conforme.
+- Aucun changement nécessaire.

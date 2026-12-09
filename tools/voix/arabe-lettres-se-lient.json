@@ -1,0 +1,219 @@
+{
+  "video": "arabe-lettres-se-lient",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papa écrit بَيْت sur une feuille. Tu connais ب… mais elle n'a pas la même forme !",
+      "dit": [
+        [
+          "fr",
+          "Papa écrit"
+        ],
+        [
+          "enreg",
+          "bayt",
+          "bayt"
+        ],
+        [
+          "fr",
+          "sur une feuille. Tu connais"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "… mais elle n'a pas la même forme !"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Dans un mot, les lettres se donnent la main.",
+      "dit": "Dans un mot, les lettres se donnent la main."
+    },
+    {
+      "id": "03",
+      "ecrit": "Pour se tenir, elles changent un peu de forme.",
+      "dit": "Pour se tenir, elles changent un peu de forme."
+    },
+    {
+      "id": "04",
+      "ecrit": "Regarde ب.",
+      "dit": [
+        [
+          "fr",
+          "Regarde"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Au début d'un mot, elle devient بـ.",
+      "dit": "Au début d'un mot, elle devient…"
+    },
+    {
+      "id": "06",
+      "ecrit": "Au milieu : ـبـ.",
+      "dit": "Au milieu…"
+    },
+    {
+      "id": "07",
+      "ecrit": "À la fin : ـب.",
+      "dit": "À la fin…"
+    },
+    {
+      "id": "08",
+      "ecrit": "Mais son point reste toujours en dessous !",
+      "dit": "Mais son point reste toujours en dessous !"
+    },
+    {
+      "id": "09",
+      "ecrit": "C'est lui qui t'aide à la reconnaître.",
+      "dit": "C'est lui qui t'aide à la reconnaître."
+    },
+    {
+      "id": "10",
+      "ecrit": "Six lettres lâchent toujours la main de la suivante : ا د ذ ر ز و.",
+      "dit": [
+        [
+          "fr",
+          "Six lettres lâchent toujours la main de la suivante :"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_dhal",
+          "dhal"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_ra",
+          "ra"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_zay",
+          "zay"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_waw",
+          "waw"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Dans بَاب, la porte, l'alif lâche la main.",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "bab",
+          "bab"
+        ],
+        [
+          "fr",
+          ", la porte, l'alif lâche la main."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Alors, le dernier ب reste tout seul.",
+      "dit": [
+        [
+          "fr",
+          "Alors, le dernier"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          "reste tout seul."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Tu le vois ?",
+      "dit": "Tu le vois ?"
+    },
+    {
+      "id": "14",
+      "ecrit": "Les lettres se donnent la main, et les points ne bougent pas !",
+      "dit": "Les lettres se donnent la main, et les points ne bougent pas !"
+    },
+    {
+      "id": "15",
+      "ecrit": "Dans بَاب, quelle lettre lâche la main ?",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "bab",
+          "bab"
+        ],
+        [
+          "fr",
+          ", quelle lettre lâche la main ?"
+        ]
+      ]
+    }
+  ]
+}

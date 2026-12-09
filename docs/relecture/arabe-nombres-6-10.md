@@ -14,7 +14,7 @@ Statut : brouillon, en attente du comité.
   - Sab'a (faux)
   - Sitta (faux)
 - **Mission :** Aujourd'hui, compte jusqu'à 'ashara en arabe, sur tes deux mains.
-- **Conseil aux parents :** Jouez au marché : il compte les fruits en arabe jusqu'à dix. Puis comptez à l'envers, de 'ashara à wahid.
+- **Conseil aux parents :** Jouez au marché : votre enfant compte les fruits en arabe jusqu'à dix. Puis comptez à l'envers, de 'ashara à wahid.
 - **Illustration :** Dix oranges dans un panier (aucun personnage).
 
 ## Sources

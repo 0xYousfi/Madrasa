@@ -30,3 +30,7 @@
 ## Points forts
 - Les doigts et les dattes : on compte avec le corps.
 - Le lien « cinq doigts, cinq prières » relie la langue et la pratique.
+
+## Relecture du 9 décembre 2026 (après l'agent Sources et l'Enseignant d'arabe)
+- Note maintenue : **19 / 20**. Toutes les phrases font 15 mots au plus ; « tu » partout ; aucun accord pour l'enfant ; famille conforme.
+- Aucun changement nécessaire.

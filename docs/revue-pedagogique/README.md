@@ -23,11 +23,11 @@ Revues écrites par l'agent pédagogique (`agents/pedagogue.md`) selon la grille
 | [La lettre ث](arabe-lettre-tha.md) | Arabe | nouvelle chaîne | 18 / 20 | **Voix arabophone pour le son ث** |
 | [La lettre ا](arabe-01-lettre-alif.md) | Arabe | nouvelle | 19 / 20 | Son de la lettre par une vraie voix |
 | [La lettre ب](arabe-02-lettre-ba.md) | Arabe | 17 / 20 | 19 / 20 | Son de la lettre par une vraie voix |
-| [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 19 / 20 | « Mène vers le bien » reste un peu abstrait |
-| [Pourquoi faire les ablutions ?](pratique-01-pourquoi-ablutions.md) | Pratique | nouvelle | 19 / 20 | Question un peu facile |
+| [Dire la vérité](bon-caractere-03-verite.md) | Bon Caractère | 16 / 20 | 18 / 20 | Phrase à retenir en gras et question au milieu (9 déc.) |
+| [Pourquoi faire les ablutions ?](pratique-01-pourquoi-ablutions.md) | Pratique | nouvelle | 18 / 20 | Phrase à retenir en gras ; question un peu facile (9 déc.) |
 | [Les ablutions dans l'ordre](jeu-ablutions.md) | Pratique | 16 / 20 | 19 / 20 | Ordre simplifié à valider par le comité |
 | [L'orphelin de La Mecque](sira-01-orphelin.md) | Sira | 17 / 20 | **18 / 20 (nouvelle chaîne)** | Avis du comité sur l'image forte (la place à l'ombre de la Kaaba) |
-| [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 19 / 20 | Un mauvais choix trop visible |
+| [Al-Amin, le digne de confiance](sira-04-al-amin.md) | Sira | nouvelle | 18 / 20 | Phrase à retenir en gras ; un mauvais choix trop visible (9 déc.) |
 | [La Pierre noire](sira-05-pierre-noire.md) | Sira | 17 / 20 | 19 / 20 | Réécrite le 4 décembre 2026 (style du chemin, valeur sulh) ; passage d'Ibn Hicham |
 | [Allah voit et entend tout](croire-allah-entend-voit.md) | Ma Foi | nouvelle chaîne (niveau 2) | 18 / 20 | Traduction de Ta-Ha 20:46 |
 | [An-Nas](coran-an-nas.md) | Coran | nouvelle chaîne (niveau 2) | 18 / 20 | **Récitation audio par une vraie voix** |

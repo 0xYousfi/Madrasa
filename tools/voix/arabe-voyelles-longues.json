@@ -1,0 +1,284 @@
+{
+  "video": "arabe-voyelles-longues",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. Les formes de lettres et les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu écoutes Papi réciter. Certains sons durent plus longtemps. Pourquoi ?",
+      "dit": "Tu écoutes Papi réciter. Certains sons durent plus longtemps. Pourquoi ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais les voyelles courtes : ba, bi, bou.",
+      "dit": [
+        [
+          "fr",
+          "Tu connais les voyelles courtes :"
+        ],
+        [
+          "enreg",
+          "syll_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_bi",
+          "bi"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "syll_bu",
+          "bou"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Parfois, une lettre vient les allonger.",
+      "dit": "Parfois, une lettre vient les allonger."
+    },
+    {
+      "id": "04",
+      "ecrit": "La fatha avec un ا : on dit « baa », plus long.",
+      "dit": [
+        [
+          "fr",
+          "La fatha avec un"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ": on dit"
+        ],
+        [
+          "enreg",
+          "baa_long",
+          "bâ"
+        ],
+        [
+          "fr",
+          ", plus long."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Comme dans بَاب, bab, la porte.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "bab",
+          "bab"
+        ],
+        [
+          "fr",
+          ", la porte."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "La kasra avec un ي : on dit « bii ».",
+      "dit": [
+        [
+          "fr",
+          "La kasra avec un"
+        ],
+        [
+          "enreg",
+          "lettre_ya",
+          "ya"
+        ],
+        [
+          "fr",
+          ": on dit"
+        ],
+        [
+          "enreg",
+          "bii_long",
+          "bî"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Comme dans فِيل, fil, l'éléphant.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "fil",
+          "fil"
+        ],
+        [
+          "fr",
+          ", l'éléphant."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "La damma avec un و : on dit « bouu ».",
+      "dit": [
+        [
+          "fr",
+          "La damma avec un"
+        ],
+        [
+          "enreg",
+          "lettre_waw",
+          "waw"
+        ],
+        [
+          "fr",
+          ": on dit"
+        ],
+        [
+          "enreg",
+          "buu_long",
+          "boû"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Comme dans نُور, nour, la lumière.",
+      "dit": [
+        [
+          "fr",
+          "Comme dans"
+        ],
+        [
+          "enreg",
+          "nur",
+          "nour"
+        ],
+        [
+          "fr",
+          ", la lumière."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Écoute : ba, puis baa.",
+      "dit": [
+        [
+          "fr",
+          "Écoute :"
+        ],
+        [
+          "enreg",
+          "syll_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ", puis"
+        ],
+        [
+          "enreg",
+          "baa_long",
+          "bâ"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Tu entends la différence ?",
+      "dit": "Tu entends la différence ?"
+    },
+    {
+      "id": "12",
+      "ecrit": "Dans le Coran, tu entends très souvent ces sons longs.",
+      "dit": "Dans le Coran, tu entends très souvent ces sons longs."
+    },
+    {
+      "id": "13",
+      "ecrit": "Alif, waw, ya : ils allongent la voix !",
+      "dit": [
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_waw",
+          "waw"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "lettre_ya",
+          "ya"
+        ],
+        [
+          "fr",
+          ": ils allongent la voix !"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Dans نُور, quelle lettre allonge le son « ou » ?",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "nur",
+          "nour"
+        ],
+        [
+          "fr",
+          ", quelle lettre allonge le son « ou » ?"
+        ]
+      ]
+    }
+  ]
+}

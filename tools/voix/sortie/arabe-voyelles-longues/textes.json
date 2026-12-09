@@ -1,0 +1,16 @@
+{
+ "01": "[[[\"fr\", \"Tu écoutes Papi réciter. Certains sons durent plus longtemps. Pourquoi ?\"]], []]",
+ "02": "[[[\"fr\", \"Tu connais les voyelles courtes :\"], [\"enreg\", \"syll_ba\", \"ba\"], [\"fr\", \",\"], [\"enreg\", \"syll_bi\", \"bi\"], [\"fr\", \",\"], [\"enreg\", \"syll_bu\", \"bou\"], [\"fr\", \".\"]], []]",
+ "03": "[[[\"fr\", \"Parfois, une lettre vient les allonger.\"]], []]",
+ "04": "[[[\"fr\", \"La fatha avec un\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \": on dit\"], [\"enreg\", \"baa_long\", \"bâ\"], [\"fr\", \", plus long.\"]], []]",
+ "05": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"bab\", \"bab\"], [\"fr\", \", la porte.\"]], []]",
+ "06": "[[[\"fr\", \"La kasra avec un\"], [\"enreg\", \"lettre_ya\", \"ya\"], [\"fr\", \": on dit\"], [\"enreg\", \"bii_long\", \"bî\"], [\"fr\", \".\"]], []]",
+ "07": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"fil\", \"fil\"], [\"fr\", \", l'éléphant.\"]], []]",
+ "08": "[[[\"fr\", \"La damma avec un\"], [\"enreg\", \"lettre_waw\", \"waw\"], [\"fr\", \": on dit\"], [\"enreg\", \"buu_long\", \"boû\"], [\"fr\", \".\"]], []]",
+ "09": "[[[\"fr\", \"Comme dans\"], [\"enreg\", \"nur\", \"nour\"], [\"fr\", \", la lumière.\"]], []]",
+ "10": "[[[\"fr\", \"Écoute :\"], [\"enreg\", \"syll_ba\", \"ba\"], [\"fr\", \", puis\"], [\"enreg\", \"baa_long\", \"bâ\"], [\"fr\", \".\"]], []]",
+ "11": "[[[\"fr\", \"Tu entends la différence ?\"]], []]",
+ "12": "[[[\"fr\", \"Dans le Coran, tu entends très souvent ces sons longs.\"]], []]",
+ "13": "[[[\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \",\"], [\"enreg\", \"lettre_waw\", \"waw\"], [\"fr\", \",\"], [\"enreg\", \"lettre_ya\", \"ya\"], [\"fr\", \": ils allongent la voix !\"]], []]",
+ "14": "[[[\"fr\", \"Dans\"], [\"enreg\", \"nur\", \"nour\"], [\"fr\", \", quelle lettre allonge le son « ou » ?\"]], []]"
+}

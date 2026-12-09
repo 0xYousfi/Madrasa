@@ -8,13 +8,13 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Ilm, parler la langue du Coran.
 - **Situation :** {enfant}, Mamie prépare des dattes pour le goûter. Elle te demande de les compter… en arabe !
-- **Histoire :** En arabe aussi, on compte sur ses doigts. Écoute bien. وَاحِد (wahid) : un. اِثْنَان (ithnan) : deux. ثَلَاثَة (thalatha) : trois. أَرْبَعَة (arba'a) : quatre. خَمْسَة (khamsa) : cinq. Cinq, comme les doigts d'une main. Et comme les cinq prières de la journée ! Mamie pose les dattes, une par une. Lève une main, et compte avec elle. Combien de doigts as-tu levés ? Wahid, ithnan, thalatha, arba'a, khamsa : je compte en arabe !
+- **Histoire :** En arabe aussi, on compte sur ses doigts. Écoute bien. وَاحِد (wahid) : un. اِثْنَان (ithnan) : deux. ثَلَاثَة (thalatha) : trois. أَرْبَعَة (arba'a) : quatre. خَمْسَة (khamsa) : cinq. Cinq, comme les doigts d'une main. Et comme les cinq prières du jour et de la nuit ! Mamie pose les dattes, une par une. Lève une main, et compte avec elle. Combien de doigts as-tu levés ? Wahid, ithnan, thalatha, arba'a, khamsa : je compte en arabe !
 - **Question :** « Combien de doigts sur une main ? Dis-le en arabe ! »
   - Thalatha (faux)
   - **Khamsa (bonne réponse)**
   - Arba'a (faux)
 - **Mission :** Aujourd'hui, compte tes dattes ou tes fruits en arabe, de wahid à khamsa.
-- **Conseil aux parents :** Montrez des doigts : il dit le nombre en arabe. Puis inversez les rôles : il montre, vous dites.
+- **Conseil aux parents :** Montrez des doigts : votre enfant dit le nombre en arabe. Puis inversez : votre enfant montre, vous dites le nombre.
 - **Illustration :** Cinq dattes alignées sur une assiette (aucun personnage).
 
 ## Sources

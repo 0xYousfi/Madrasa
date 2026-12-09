@@ -1,5 +1,6 @@
 {
   "id": "arabe-nombres-6-10",
+  "video": "arabe-nombres-6-10",
   "universe": "arabe",
   "order": 18,
   "age_group": "6-7",
@@ -75,5 +76,5 @@
     }
   ],
   "mission": "Aujourd'hui, compte jusqu'à 'ashara en arabe, sur tes deux mains.",
-  "parent_tip": "Jouez au marché : il compte les fruits en arabe jusqu'à dix. Puis comptez à l'envers, de 'ashara à wahid."
+  "parent_tip": "Jouez au marché : votre enfant compte les fruits en arabe jusqu'à dix. Puis comptez à l'envers, de 'ashara à wahid."
 }

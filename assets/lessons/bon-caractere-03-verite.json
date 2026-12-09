@@ -1,5 +1,6 @@
 {
   "id": "bon-caractere-03-verite",
+  "video": "bon-caractere-03-verite",
   "universe": "bon_caractere",
   "order": 4,
   "age_group": "6-7",
@@ -15,7 +16,7 @@
     "illustration": "vase_casse",
     "illustration_alt": "Un salon : un vase cassé par terre près d'une table"
   },
-  "story": "Le Prophète ﷺ était surnommé **al-Amin**, « le digne de confiance ». Il disait toujours la vérité, même quand c'était difficile. Il a enseigné que dire la vérité mène vers le bien.",
+  "story": "Le Prophète ﷺ était surnommé **al-Amin**, « le digne de confiance ». Les gens de sa tribu ont dit qu'il n'avait jamais menti. Il a enseigné que dire la vérité mène vers le bien. **Je dis la vérité, même quand j'ai peur.**",
   "sources": [
     {
       "type": "hadith",
@@ -26,15 +27,20 @@
       "type": "sira",
       "reference": "Sira d'Ibn Hicham",
       "note": "Le surnom al-Amin donné au Prophète ﷺ avant la révélation."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4770 ; Sahih Muslim 208 (Ibn 'Abbas)",
+      "note": "Sur le mont Safa, son peuple lui dit : nous ne t'avons jamais vu mentir. Appuie la phrase « les gens de sa tribu ont dit qu'il n'avait jamais menti »."
     }
   ],
   "question": {
     "prompt": "Que dois-tu faire ?",
     "choices": [
       {
-        "text": "Cacher les morceaux sous le canapé",
+        "text": "Attendre que Maman le découvre toute seule",
         "correct": false,
-        "feedback": "Hmm… et si Maman marchait sur un morceau ? Réfléchis encore !"
+        "feedback": "Attendre, c'est cacher la vérité un peu plus longtemps. Réfléchis encore !"
       },
       {
         "text": "Dire que c'est le chat qui l'a cassé",
@@ -44,7 +50,7 @@
       {
         "text": "Aller voir Maman et lui dire la vérité",
         "correct": true,
-        "feedback": "Bravo ! Dire la vérité, c'est être courageux. Maman pardonne, et ton cœur devient tout léger."
+        "feedback": "Bravo ! Dire la vérité, c'est du courage. Maman pardonne, et ton cœur devient tout léger."
       }
     ]
   },
@@ -57,17 +63,17 @@
         {
           "text": "Le digne de confiance",
           "correct": true,
-          "feedback": "Oui ! Le Prophète ﷺ disait toujours la vérité."
+          "feedback": "Oui ! Son peuple ne l'avait jamais vu mentir."
         },
         {
           "text": "Le plus fort",
           "correct": false,
-          "feedback": "Non ! C'est un surnom de confiance. Que veut-il dire ?"
+          "feedback": "Pas tout à fait ! C'est un surnom de confiance. Que veut-il dire ?"
         },
         {
           "text": "Le plus riche",
           "correct": false,
-          "feedback": "Non ! Que veut dire al-Amin ?"
+          "feedback": "Pas tout à fait ! Écoute encore : que veut dire al-Amin ?"
         }
       ]
     },
@@ -79,6 +85,6 @@
       "feedback": "C'est vrai : le Prophète ﷺ l'a enseigné."
     }
   ],
-  "mission": "Ce soir, raconte à Papa ou Maman une fois où tu as dit la vérité alors que c'était difficile.",
-  "parent_tip": "Quand il vous raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison."
+  "mission": "Ce soir, parle à Papa ou Maman. Raconte une fois où dire la vérité était difficile.",
+  "parent_tip": "Quand votre enfant raconte, félicitez son courage plutôt que de revenir sur la bêtise. Dire la vérité doit rester facile à la maison."
 }
