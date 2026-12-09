@@ -30,8 +30,18 @@
     },
     {
       "type": "coran",
-      "reference": "Sourates Quraych (106:3), al-'Asr (103:1) et al-Falaq (113:1)",
-      "note": "Les mots الْبَيْت, الْعَصْر et الْفَلَق, que l'enfant lit seul (question, révision, mission), lus seuls à la pause. Dans le mushaf de l'appli : ٱلۡبَيۡتِ (106:3), وَٱلۡعَصۡرِ (103:1, avec و devant), ٱلۡفَلَقِ (113:1) (vérifié)."
+      "reference": "Sourate Quraych (106), verset 3",
+      "note": "Le mot الْبَيْت, que l'enfant lit seul. Les mots الْبَيْت, الْعَصْر et الْفَلَق, que l'enfant lit seul (question, révision, mission), lus seuls à la pause. Dans le mushaf de l'appli : ٱلۡبَيۡتِ (106:3), وَٱلۡعَصۡرِ (103:1, avec و devant), ٱلۡفَلَقِ (113:1) (vérifié)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-'Asr (103), verset 1",
+      "note": "Le mot الْعَصْر, que l'enfant lit seul."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Falaq (113), verset 1",
+      "note": "Le mot الْفَلَق, que l'enfant lit seul."
     },
     {
       "type": "autre",

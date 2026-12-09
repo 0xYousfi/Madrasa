@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-09",
  "schema": 1,
- "taille_totale": 10290909,
+ "taille_totale": 10301281,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -911,8 +911,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-al-lunaire.json",
-   "taille": 6742,
-   "empreinte": "ae06438dd4eff3f6"
+   "taille": 7069,
+   "empreinte": "1441acc282240e8c"
   },
   {
    "chemin": "assets/lessons/arabe-lettre-ta.json",
@@ -1171,8 +1171,8 @@
   },
   {
    "chemin": "assets/lessons/coran-houd.json",
-   "taille": 6660,
-   "empreinte": "41e0eda823b7598c"
+   "taille": 6795,
+   "empreinte": "6c3445971f4a498a"
   },
   {
    "chemin": "assets/lessons/coran-ibrahim-kaaba.json",
@@ -1591,8 +1591,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 87583,
-   "empreinte": "dc0b5368f0af787e"
+   "taille": 97493,
+   "empreinte": "84065fd23f6c6e30"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",
