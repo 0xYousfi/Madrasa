@@ -119,6 +119,7 @@ class Exercices {
     final types = [for (final t in def.types) if (t != 'trace') t];
     final out = <QuestionRevision>[];
     final dans = <String>{};
+    final idees = <String>{};
     // Les places du rappel (2 sur 7), et des questions écrites à la main.
     final places = [for (var i = 0; i < n; i++) i]..shuffle(r);
     final rappels = places.take(n >= 5 ? 2 : 0).toSet();
@@ -142,6 +143,11 @@ class Exercices {
         if (q == null) continue;
         final cle = q.cle ?? q.prompt + (q.affiche ?? '');
         if (dans.contains(cle)) continue;
+        // Deux questions qui demandent la même chose (« bâton tout droit » écrite à la main,
+        // puis la devinette ; ou deux fois les points de la même lettre) : pas dans la même série.
+        final idee = _idee(q);
+        if (idee != null && idees.contains(idee) && essai < 35) continue;
+        if (idee != null) idees.add(idee);
         if (vues.contains(cle) && essai < 30) continue;
         dans.add(cle);
         dejaTypes.add(type);
@@ -152,6 +158,16 @@ class Exercices {
     }
     rappel = false;
     return out;
+  }
+
+  /// Ce que la question fait chercher, sur quelle lettre : sa forme, ou ses points.
+  static String? _idee(QuestionRevision q) {
+    final l = q.lettre;
+    if (l == null) return null;
+    final cle = q.cle ?? '';
+    if (cle.startsWith('devinette:') || q.prompt.contains('Qui suis-je')) return 'forme:$l';
+    if (cle.startsWith('points:') || cle.startsWith('dessus:') || q.prompt.contains('point')) return 'points:$l';
+    return null;
   }
 
   /// Les questions écrites à la main pour cet atelier.

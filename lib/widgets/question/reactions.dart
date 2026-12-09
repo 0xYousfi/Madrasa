@@ -62,7 +62,7 @@ class _Choix extends StatelessWidget {
             },
             child: tuile,
           ),
-          const Positioned.fill(child: IgnorePointer(child: _Jaillit())),
+          const Positioned.fill(child: IgnorePointer(child: Jaillit())),
         ],
       );
     } else if (!reduit && etat == _EtatChoix.faux) {
@@ -94,8 +94,8 @@ class _Choix extends StatelessWidget {
 }
 
 /// Des étoiles qui jaillissent de la bonne réponse.
-class _Jaillit extends StatelessWidget {
-  const _Jaillit();
+class Jaillit extends StatelessWidget {
+  const Jaillit({super.key});
 
   @override
   Widget build(BuildContext context) => TweenAnimationBuilder<double>(
@@ -140,8 +140,9 @@ class _EtoilesPainter extends CustomPainter {
 
 /// Le bandeau qui monte après la réponse. Juste : vert, « Bravo ! » et la flèche pour continuer.
 /// Pas tout à fait : couleur sable, jamais rouge ; on montre la bonne, on peut la réécouter.
-class _Bandeau extends StatelessWidget {
-  const _Bandeau({
+class BandeauReponse extends StatelessWidget {
+  const BandeauReponse({
+    super.key,
     required this.juste,
     required this.retour,
     required this.dernier,

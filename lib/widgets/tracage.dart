@@ -7,6 +7,7 @@ import 'package:google_fonts/google_fonts.dart';
 import '../models/trace_score.dart';
 import '../theme.dart';
 import 'common.dart';
+import 'question_choix.dart' show BandeauReponse, Jaillit;
 import 'voix.dart';
 
 /// « J'écris » : l'enfant écrit au doigt une lettre, une syllabe ou un mot arabe.
@@ -162,8 +163,11 @@ class _TracageLettreState extends State<TracageLettre> {
         LayoutBuilder(builder: (context, box) {
           final cote = box.maxWidth.clamp(200.0, 420.0);
           _cote = cote;
+          final fete = _reussi == true && !MediaQuery.of(context).disableAnimations;
           return Center(
-            child: Container(
+            child: Stack(
+              children: [
+                Container(
               width: cote,
               height: cote,
               decoration: BoxDecoration(
@@ -200,13 +204,22 @@ class _TracageLettreState extends State<TracageLettre> {
                 ),
               ),
             ),
+                // La même fête qu'une bonne réponse : les étoiles jaillissent de la lettre.
+                if (fete) const Positioned.fill(child: IgnorePointer(child: Jaillit())),
+              ],
+            ),
           );
         }),
         const SizedBox(height: 12),
         if (_reussi == true) ...[
-          Text('Bravo, c\'est bien écrit !', textAlign: TextAlign.center, style: titleStyle(20, color: AppColors.green)),
-          const SizedBox(height: 12),
-          PillButton(label: 'Suivant', background: widget.couleur, onPressed: () => widget.onFini(true)),
+          // Le bandeau vert monte, comme pour une bonne réponse.
+          BandeauReponse(
+            juste: true,
+            retour: 'C\'est bien écrit !',
+            dernier: false,
+            reecouter: const [],
+            onSuite: () => widget.onFini(true),
+          ),
         ] else ...[
           if (_reussi == false)
             Padding(

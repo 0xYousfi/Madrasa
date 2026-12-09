@@ -124,8 +124,7 @@ void openStop(BuildContext context, PathStep step, StopState state,
     case StopState.open:
       if (step.lessonId != null && state != StopState.done && revisions.bloque) {
         // Trois nouvelles leçons sans réviser : d'abord « Je me souviens » (models/revision.dart).
-        say('Avant ta prochaine leçon : souviens-toi de tes leçons !');
-        Navigator.of(context).pushNamed('/revision');
+        _avantDeReviser(context);
       } else if (step.lessonId != null) {
         Navigator.of(context).pushNamed('/lecon', arguments: step.lessonId);
       } else if (step.isAtelier) {
@@ -138,4 +137,50 @@ void openStop(BuildContext context, PathStep step, StopState state,
         Navigator.of(context).pushNamed('/defi', arguments: step.challengeLevel);
       }
   }
+}
+
+/// Trois nouvelles leçons sans réviser : la montgolfière « Je me souviens » descend,
+/// en grand, et propose 3 questions avant la leçon (au lieu d'un petit texte en bas).
+void _avantDeReviser(BuildContext context) {
+  final nav = Navigator.of(context);
+  showModalBottomSheet<void>(
+    context: context,
+    backgroundColor: Colors.transparent,
+    builder: (sheet) => SafeArea(
+      child: Container(
+        margin: const EdgeInsets.fromLTRB(14, 0, 14, 14),
+        padding: const EdgeInsets.fromLTRB(20, 22, 20, 18),
+        decoration: BoxDecoration(color: const Color(0xFFFFF6E6), borderRadius: BorderRadius.circular(28)),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            TweenAnimationBuilder<double>(
+              tween: Tween(begin: -60, end: 0),
+              duration: const Duration(milliseconds: 700),
+              curve: Curves.easeOutBack,
+              builder: (context, y, child) => Transform.translate(offset: Offset(0, y), child: child),
+              child: const Montgolfiere(height: 96),
+            ),
+            const SizedBox(height: 10),
+            Text('D\'abord, je me souviens !', textAlign: TextAlign.center, style: titleStyle(24, color: const Color(0xFFB0562A))),
+            const SizedBox(height: 4),
+            Text('3 petites questions, puis ta leçon.', textAlign: TextAlign.center, style: bodyStyle(16, color: AppColors.muted)),
+            const SizedBox(height: 16),
+            SizedBox(
+              width: double.infinity,
+              height: 56,
+              child: FilledButton(
+                onPressed: () {
+                  Navigator.of(sheet).pop();
+                  nav.pushNamed('/revision');
+                },
+                style: FilledButton.styleFrom(backgroundColor: const Color(0xFFE08A5A), shape: const StadiumBorder()),
+                child: Text('On y va !', style: bodyStyle(18, weight: FontWeight.w800, color: Colors.white)),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
 }

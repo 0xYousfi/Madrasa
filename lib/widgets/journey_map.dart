@@ -11,6 +11,7 @@ import '../models/revision.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import 'avatar.dart';
+import 'montgolfiere.dart';
 import 'sky.dart';
 
 part 'map/arrets.dart';

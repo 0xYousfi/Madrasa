@@ -159,7 +159,7 @@ class _QuestionChoixState extends State<QuestionChoix> {
             Padding(padding: const EdgeInsets.only(bottom: 12), child: _tuile(i, grande: false)),
         if (choisi != null) ...[
           const SizedBox(height: 6),
-          _Bandeau(
+          BandeauReponse(
             juste: q.choix[choisi].juste,
             retour: q.choix[choisi].retour,
             dernier: widget.dernier,
