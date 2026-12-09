@@ -8,9 +8,12 @@ import 'surah_card.dart' show quranStyle;
 /// « Pour les parents », sous chaque leçon : l'idée pour prolonger à la maison,
 /// les sources de la leçon et son état de relecture par le comité.
 class ParentsPanel extends StatelessWidget {
-  const ParentsPanel({super.key, required this.lesson});
+  const ParentsPanel({super.key, required this.lesson, this.ouvert = false});
 
   final Lesson lesson;
+
+  /// Déjà ouvert (dans la feuille « Pour les parents » de la leçon).
+  final bool ouvert;
 
   static const _types = {
     'coran': 'Coran',
@@ -32,10 +35,11 @@ class ParentsPanel extends StatelessWidget {
         // Sans les traits de séparation par défaut d'ExpansionTile.
         data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
         child: ExpansionTile(
+          initiallyExpanded: ouvert,
           tilePadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
           childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
           expandedCrossAxisAlignment: CrossAxisAlignment.start,
-          leading: const Icon(Icons.family_restroom_rounded, color: AppColors.muted),
+          leading: const Icon(Icons.lock_outline_rounded, color: AppColors.muted),
           title: Text('Pour les parents', style: titleStyle(17)),
           subtitle: Text('Une idée pour la maison, et les sources',
               style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted)),

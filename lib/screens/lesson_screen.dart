@@ -196,6 +196,11 @@ class _LessonViewState extends State<_LessonView> {
           Expanded(
             child: AnimatedSwitcher(
               duration: const Duration(milliseconds: 250),
+              // Chaque moment commence en haut de l'écran (pas centré).
+              layoutBuilder: (actuel, avant) => Stack(
+                alignment: Alignment.topCenter,
+                children: [...avant, if (actuel != null) actuel],
+              ),
               child: SingleChildScrollView(
                 key: ValueKey(_moment),
                 padding: const EdgeInsets.fromLTRB(18, 10, 18, 16),

@@ -12,7 +12,7 @@ import 'surah_card.dart' show quranStyle;
 
 /// La sourate d'une leçon, un verset à la fois (maquette 17) : le verset en grand, son sens
 /// dessous, « Écouter » et « Je répète » (on réécoute pour répéter après le récitant), des points
-/// pour savoir où on en est, puis « Verset suivant ». « Toute la sourate » la récite d'un trait.
+/// pour savoir où on en est, puis « Verset suivant ». « Tout écouter » la récite d'un trait.
 class SourateVerset extends StatefulWidget {
   const SourateVerset({super.key, required this.number, required this.color, required this.onFini});
 
@@ -218,7 +218,7 @@ class _SourateVersetState extends State<SourateVerset> {
                       shape: const StadiumBorder(),
                       textStyle: bodyStyle(15, weight: FontWeight.w800),
                     ),
-                    child: const Text('Toute la sourate'),
+                    child: const Text('Tout écouter'),
                   ),
                 ),
                 const SizedBox(width: 10),

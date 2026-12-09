@@ -55,10 +55,13 @@ extension _Moments on _LessonViewState {
     );
   }
 
-  Widget _basHistoire() => PillButton(
-        label: lesson.surah != null ? 'La sourate' : 'À toi de répondre',
-        height: 62,
-        onPressed: () => _aller(lesson.surah != null ? _Moment.sourate : _Moment.question),
+  Widget _basHistoire() => SizedBox(
+        width: double.infinity,
+        child: PillButton(
+          label: lesson.surah != null ? 'La sourate' : 'À toi de répondre',
+          height: 62,
+          onPressed: () => _aller(lesson.surah != null ? _Moment.sourate : _Moment.question),
+        ),
       );
 
   /// La sourate de la leçon, un verset à la fois.
@@ -282,7 +285,7 @@ void _pourLesParents(BuildContext context, Lesson lesson) {
         constraints: BoxConstraints(maxHeight: MediaQuery.of(sheet).size.height * 0.8),
         child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
-          child: ParentsPanel(lesson: lesson),
+          child: ParentsPanel(lesson: lesson, ouvert: true),
         ),
       ),
     ),
