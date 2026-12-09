@@ -76,10 +76,7 @@ class _NavItem extends StatelessWidget {
       button: true,
       selected: active,
       label: label,
-      child: Tooltip(
-        message: label,
-        excludeFromSemantics: true,
-        child: InkWell(
+      child: InkWell(
           borderRadius: BorderRadius.circular(24),
           onTap: onTap,
           child: Container(
@@ -90,7 +87,6 @@ class _NavItem extends StatelessWidget {
             child: Icon(icon, color: color, size: 26),
           ),
         ),
-      ),
     );
   }
 }

@@ -72,14 +72,19 @@ class _JeDisState extends State<JeDis> {
 
   Future<void> _demarrer() async {
     try {
-      if (!await _rec.hasPermission()) {
+      // Si le navigateur ne répond pas (autorisation du micro jamais donnée), on ne reste
+      // pas bloqué : au bout de 4 s, l'enfant le dit à voix haute et touche « Je l'ai dit ».
+      if (!await _rec.hasPermission().timeout(const Duration(seconds: 4), onTimeout: () => false)) {
+        if (!mounted) return;
         setState(() => _pasDeMicro = true);
         return;
       }
       await Voix.arreter();
       await _player.stop();
       final chemin = kIsWeb ? '' : '${Directory.systemTemp.path}/je-dis-${DateTime.now().millisecondsSinceEpoch}.wav';
-      await _rec.start(const RecordConfig(encoder: AudioEncoder.wav, numChannels: 1), path: chemin);
+      await _rec
+          .start(const RecordConfig(encoder: AudioEncoder.wav, numChannels: 1), path: chemin)
+          .timeout(const Duration(seconds: 4));
       HapticFeedback.selectionClick();
       // Au plus 6 secondes (assez pour une phrase), avec le décompte affiché.
       setState(() {

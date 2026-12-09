@@ -15,6 +15,7 @@ import '../widgets/narrator.dart';
 import '../widgets/parents_panel.dart';
 import '../widgets/surah_card.dart';
 import '../widgets/porte.dart';
+import '../widgets/question_choix.dart' show arabeGrand;
 import '../widgets/voix.dart';
 
 part 'lesson/choix.dart';

@@ -29,7 +29,9 @@ class _Choix extends StatelessWidget {
       _EtatChoix.faux => (const Color(0xFFFFF1E0), const Color(0xFFE8C9A0), const Color(0xFFE2C29A), const Color(0xFFB98A5A)),
     };
     final arabe = RegExp(r'[؀-ۿ]').hasMatch(texte);
-    final style = arabe ? arabeGrand(grande ? 54 : 30).copyWith(color: encre) : bodyStyle(17, weight: FontWeight.w800, color: encre);
+    final style = arabe
+        ? arabeGrand(grande ? 54 : 30).copyWith(color: encre)
+        : (grande ? titleStyle(28, color: encre) : bodyStyle(17, weight: FontWeight.w800, color: encre));
     Widget tuile = AnimatedContainer(
       duration: const Duration(milliseconds: 220),
       height: grande ? 132 : null,
@@ -239,10 +241,10 @@ class _Bandeau extends StatelessWidget {
     if (reduit) return corps;
     return TweenAnimationBuilder<double>(
       tween: Tween(begin: 0, end: 1),
-      duration: const Duration(milliseconds: 380),
-      curve: Curves.easeOutBack,
+      duration: const Duration(milliseconds: 260),
+      curve: Curves.easeOut,
       builder: (context, t, child) =>
-          Opacity(opacity: t.clamp(0.0, 1.0), child: Transform.translate(offset: Offset(0, 40 * (1 - t)), child: child)),
+          Opacity(opacity: t.clamp(0.0, 1.0), child: Transform.translate(offset: Offset(0, 14 * (1 - t)), child: child)),
       child: corps,
     );
   }

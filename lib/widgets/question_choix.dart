@@ -89,7 +89,9 @@ class _QuestionChoixState extends State<QuestionChoix> {
   /// Des réponses courtes en arabe (lettres, syllabes, mots) : de grosses tuiles, deux par deux.
   bool get _enTuiles =>
       q.choix.length <= 4 &&
-      q.choix.every((c) => RegExp(r'[؀-ۿ]').hasMatch(c.texte) && c.texte.replaceAll(RegExp(r'[ً-ْ\s]'), '').length <= 6);
+      q.choix.every((c) => RegExp(r'[؀-ۿ]').hasMatch(c.texte)
+          ? c.texte.replaceAll(RegExp(r'[ً-ْ\s]'), '').length <= 6
+          : c.texte.length <= 9 && !c.texte.contains(' '));
 
   _EtatChoix _etat(int i) {
     final choisi = _choisi;

@@ -34,12 +34,13 @@ class _ChoiceButton extends StatelessWidget {
           constraints: const BoxConstraints(minHeight: 56),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-            child: Align(
-              alignment: Alignment.centerLeft,
-              child: _arabic.hasMatch(label) && !RegExp(r'[A-Za-z]').hasMatch(label)
-                  ? Text(label, style: titleStyle(28).copyWith(height: 1.4))
-                  : Text(label, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
-            ),
+            // Un mot arabe seul : au milieu, en grand, écrit de droite à gauche.
+            child: _arabic.hasMatch(label) && !RegExp(r'[A-Za-z]').hasMatch(label)
+                ? Center(child: Text(label, textDirection: TextDirection.rtl, style: arabeGrand(34)))
+                : Align(
+                    alignment: Alignment.centerLeft,
+                    child: Text(label, style: bodyStyle(16, weight: FontWeight.w800, height: 1.3)),
+                  ),
           ),
         ),
       ),
