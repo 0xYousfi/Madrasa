@@ -1,5 +1,5 @@
 {
- "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée).",
+ "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée). « dire » : « Je dis » (un élément tiré au hasard dans la liste).",
  "reussi": 5,
  "exercices": 7,
  "ateliers": [
@@ -26,6 +26,10 @@
    "ecriture": [
     "lettre:dessus",
     "lettre:dessus"
+   ],
+   "dire": [
+    "lettre",
+    "phrase"
    ]
   },
   {
@@ -53,6 +57,10 @@
    "ecriture": [
     "lettre:dessus",
     "lettre:dessus"
+   ],
+   "dire": [
+    "lettre",
+    "phrase"
    ]
   },
   {
@@ -73,6 +81,10 @@
    "ecriture": [
     "syllabe:dessus",
     "syllabe:dessus"
+   ],
+   "dire": [
+    "syllabe",
+    "phrase"
    ]
   },
   {
@@ -105,6 +117,11 @@
     "lettre:dessus",
     "syllabe:dessus",
     "mot:dessus"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -136,6 +153,11 @@
     "lettre:dessus",
     "syllabe:dessus",
     "mot:dessus"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -169,6 +191,11 @@
     "lettre:dessus",
     "syllabe:dessus",
     "mot:dessus"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -202,6 +229,11 @@
     "lettre:dessus",
     "mot:dessus",
     "syllabe:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -235,6 +267,11 @@
     "lettre:dessus",
     "mot:dessus",
     "syllabe:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -269,6 +306,11 @@
     "lettre:dessus",
     "mot:dessus",
     "syllabe:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -302,6 +344,11 @@
     "lettre:dessus",
     "mot:dessus",
     "syllabe:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -322,6 +369,11 @@
    "ecriture": [
     "mot:dessus",
     "mot:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -341,6 +393,11 @@
    "ecriture": [
     "mot:copie",
     "mot:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -358,6 +415,11 @@
    "ecriture": [
     "mot:copie",
     "mot:copie"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -375,6 +437,11 @@
    "ecriture": [
     "mot:copie",
     "mot:dictee"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   },
   {
@@ -392,6 +459,11 @@
    "ecriture": [
     "mot:copie",
     "mot:dictee"
+   ],
+   "dire": [
+    "mot",
+    "mot",
+    "phrase"
    ]
   }
  ]

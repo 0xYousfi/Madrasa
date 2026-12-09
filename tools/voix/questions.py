@@ -217,6 +217,9 @@ def main():
         'questions/atelier-copie': 'Regarde bien le mot, puis recopie-le dans le cadre. Commence à droite ! Le mot…',
         'questions/atelier-copie-lettre': 'Regarde bien la lettre, puis recopie-la dans le cadre. La lettre…',
         'questions/atelier-copie-syllabe': 'Regarde bien la syllabe, puis recopie-la dans le cadre, avec son petit signe.',
+        'questions/atelier-je-dis': 'Je dis ! Écoute bien, puis dis-le à ton tour, en touchant le micro.',
+        'questions/atelier-je-dis-toi': 'Écoute ta voix…',
+        'questions/atelier-je-dis-modele': 'Et maintenant, le modèle :',
         'questions/atelier-dictee': 'Dictée ! Écoute bien le mot, puis écris-le dans le cadre, sans modèle.',
     })
     # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.

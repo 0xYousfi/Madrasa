@@ -1,5 +1,5 @@
 {
- "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité.",
+ "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité. Thème « phrases » : les phrases utiles à dire (« Je dis »).",
  "mots": [
   {
    "mot": "أَب",
@@ -1224,6 +1224,78 @@
    "dit": "fam",
    "sens": "la bouche",
    "theme": "lecons"
+  },
+  {
+   "mot": "بِسْمِ اللَّهِ",
+   "dit": "bismillah",
+   "sens": "au nom d'Allah",
+   "theme": "phrases"
+  },
+  {
+   "mot": "الْحَمْدُ لِلَّهِ",
+   "dit": "al-hamdou lillah",
+   "sens": "la louange est à Allah",
+   "theme": "phrases"
+  },
+  {
+   "mot": "السَّلَامُ عَلَيْكُمْ",
+   "dit": "as-salamou 'alaykoum",
+   "sens": "que la paix soit sur vous",
+   "theme": "phrases"
+  },
+  {
+   "mot": "وَعَلَيْكُمُ السَّلَامُ",
+   "dit": "wa 'alaykoumou s-salam",
+   "sens": "et sur vous la paix",
+   "theme": "phrases"
+  },
+  {
+   "mot": "شُكْرًا",
+   "dit": "choukran",
+   "sens": "merci",
+   "theme": "phrases"
+  },
+  {
+   "mot": "مَعَ السَّلَامَةِ",
+   "dit": "ma'a s-salama",
+   "sens": "au revoir",
+   "theme": "phrases"
+  },
+  {
+   "mot": "إِنْ شَاءَ اللَّهُ",
+   "dit": "in cha Allah",
+   "sens": "si Allah le veut",
+   "theme": "phrases"
+  },
+  {
+   "mot": "مَا شَاءَ اللَّهُ",
+   "dit": "ma cha Allah",
+   "sens": "c'est ce qu'Allah a voulu",
+   "theme": "phrases"
+  },
+  {
+   "mot": "سُبْحَانَ اللَّهِ",
+   "dit": "soubhana Allah",
+   "sens": "gloire à Allah",
+   "theme": "phrases"
+  },
+  {
+   "mot": "اللَّهُ أَكْبَرُ",
+   "dit": "Allahou akbar",
+   "sens": "Allah est le plus grand",
+   "theme": "phrases"
+  },
+  {
+   "mot": "صَبَاحُ الْخَيْرِ",
+   "dit": "sabahou l-khayr",
+   "sens": "bonjour, le matin",
+   "theme": "phrases"
+  },
+  {
+   "mot": "أَنَا بِخَيْرٍ",
+   "dit": "ana bikhayr",
+   "sens": "je vais bien",
+   "theme": "phrases"
   }
  ]
 }

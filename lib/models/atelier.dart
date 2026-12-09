@@ -9,6 +9,7 @@ import 'revision_seance.dart';
 
 export 'arabe.dart';
 
+part 'atelier/dire.dart';
 part 'atelier/ecriture.dart';
 part 'atelier/lettres.dart';
 part 'atelier/mots.dart';
@@ -177,11 +178,24 @@ Future<(AtelierDef, List<Object>)?> preparerAtelier(String id, {Random? hasard})
       // Pas de mot assez court avec ces lettres : on passe.
     }
   }
+  // « Je dis » : un mot, une syllabe ou une phrase utile, à dire et à comparer au modèle.
+  DisExercice? dis;
+  if (def.dire.isNotEmpty) {
+    try {
+      dis = ex.dire(def.dire[ex.r.nextInt(def.dire.length)]);
+    } catch (_) {
+      dis = null;
+    }
+  }
   revisions.noterVues(id, [
     for (final q in questions) q.cle ?? q.prompt + (q.affiche ?? ''),
     for (final t in ecritures) t.cle,
+    if (dis != null) dis.cle,
   ]);
-  return (def, <Object>[...questions, ...ecritures]);
+  // Le « Je dis » se glisse au milieu des questions, pour varier.
+  final items = <Object>[...questions];
+  if (dis != null) items.insert(items.isEmpty ? 0 : 1 + ex.r.nextInt(items.length), dis);
+  return (def, <Object>[...items, ...ecritures]);
 }
 
 /// « Je me souviens » : écrire une lettre qui revient aujourd'hui (ou un mot avec elle).
@@ -195,6 +209,21 @@ Future<TraceExercice?> ecritureDue(Random r) async {
     final ex = Exercices(a, connues, focus: [cibles[r.nextInt(cibles.length)]], hasard: r);
     final spec = connues.length >= 28 ? 'mot:copie' : (connues.length >= 11 ? 'mot:dessus' : 'lettre:dessus');
     return ex.ecrire(spec);
+  } catch (_) {
+    return null;
+  }
+}
+
+/// « Je me souviens » : dire une lettre qui revient aujourd'hui (ou un mot avec elle).
+Future<DisExercice?> direDue(Random r) async {
+  try {
+    final a = await Arabe.load();
+    final connues = a.connuesDe(progressStore.done);
+    final dues = {for (final id in revisions.lettresDues()) id};
+    final cibles = [for (final l in connues) if (dues.contains(l.id)) l];
+    if (cibles.isEmpty) return null;
+    final ex = Exercices(a, connues, focus: [cibles[r.nextInt(cibles.length)]], hasard: r);
+    return ex.dire(connues.length >= 6 ? 'mot' : 'syllabe');
   } catch (_) {
     return null;
   }

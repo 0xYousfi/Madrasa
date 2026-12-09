@@ -7,6 +7,7 @@ import '../models/revision_seance.dart';
 import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
 import '../widgets/voix.dart';
@@ -109,7 +110,20 @@ class _AtelierScreenState extends State<AtelierScreen> {
                   ],
                 ),
                 const SizedBox(height: 6),
-                if (item is TraceExercice)
+                if (item is DisExercice)
+                  JeDis(
+                    key: ValueKey('d$_tour-$_index'),
+                    texte: item.texte,
+                    dit: item.dit,
+                    sens: item.sens,
+                    voix: item.voix,
+                    couleur: couleur,
+                    onFini: (juste) {
+                      if (item.lettre != null) revisions.repondreLettre(item.lettre!, juste: juste);
+                      _suivant(def, questions.length, juste);
+                    },
+                  )
+                else if (item is TraceExercice)
                   TracageLettre(
                     key: ValueKey('t$_tour-$_index'),
                     texte: item.texte,

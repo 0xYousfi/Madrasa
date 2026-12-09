@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
 
+import '../models/atelier.dart';
 import '../models/revision.dart';
 import '../models/revision_seance.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
 import '../widgets/voix.dart';
@@ -76,8 +78,20 @@ class _RevisionScreenState extends State<RevisionScreen> {
                 dernier: _index + 1 >= s.taille,
                 onFini: (juste) => _suivant(s, juste: juste),
               );
-            } else if (s.ecriture != null && _index == s.questions.length) {
-              final t = s.ecriture!;
+            } else if (s.pratique case final DisExercice d when _index == s.questions.length) {
+              corps = JeDis(
+                key: const ValueKey('dire'),
+                texte: d.texte,
+                dit: d.dit,
+                sens: d.sens,
+                voix: d.voix,
+                couleur: _bleu,
+                onFini: (juste) {
+                  if (d.lettre != null) revisions.repondreLettre(d.lettre!, juste: juste);
+                  _suivant(s, juste: juste);
+                },
+              );
+            } else if (s.pratique case final TraceExercice t when _index == s.questions.length) {
               corps = TracageLettre(
                 key: const ValueKey('ecriture'),
                 texte: t.texte,

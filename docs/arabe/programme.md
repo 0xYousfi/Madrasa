@@ -75,7 +75,14 @@ Le porteur du projet a trouvé les ateliers trop répétitifs. Ce qui change :
 
 Pour recopier et la dictée, l'appli remet le tracé de l'enfant à la place et à la taille du modèle, puis compare (`recaler` dans `lib/models/trace_score.dart`), avec plus d'indulgence. « Je me souviens » fait écrire une lettre qui revient ce jour-là (ou un mot avec elle). Un tracé réussi fait avancer la fiche de la lettre ; un tracé abandonné la fait revenir le lendemain.
 
-À venir : « Je dis » (s'enregistrer et se comparer au modèle), les mini-jeux arabes, puis un essai de correction automatique de la voix, sur le téléphone.
+## « Je dis » (décidé le 9 décembre 2026)
+
+Dans chaque atelier (un « Je dis » glissé au milieu des questions) et dans « Je me souviens » (une séance sur deux, à la place de « J'écris ») : l'enfant écoute le modèle, touche le micro et le dit, puis entend **sa voix, puis le modèle**. Il compare lui-même : « C'était pareil ! » ou « Je réessaie » (après 3 essais, il peut passer). Ce qu'il dit : une lettre ou une syllabe au niveau 1, puis des mots et les **phrases utiles** (Bismillah, al-hamdou lillah, as-salamou 'alaykoum, choukran, in cha Allah… thème « phrases » de `mots.json`).
+
+- **Vie privée :** l'enregistrement reste sur l'appareil, n'est jamais envoyé, et s'efface en quittant l'écran. Sur iPhone, l'appli demande l'accès au micro (« Je dis ») ; sans micro, l'enfant le dit à voix haute et touche « Je l'ai dit ».
+- Code : `lib/widgets/je_dis.dart`, `lib/models/atelier/dire.dart` ; paquet `record`.
+
+À venir : les mini-jeux arabes, puis un essai de correction automatique de la voix, sur le téléphone (modèle de reconnaissance hors ligne, testé avec un enfant avant d'être activé).
 
 ## La révision lettre par lettre
 

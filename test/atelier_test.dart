@@ -88,6 +88,8 @@ void main() {
       'lib/models/atelier/lettres.dart',
       'lib/models/atelier/mots.dart',
       'lib/models/atelier/ecriture.dart',
+      'lib/models/atelier/dire.dart',
+      'lib/widgets/je_dis.dart',
       'lib/screens/atelier_screen.dart',
       'lib/widgets/tracage.dart',
     ].map((f) => File(f).readAsStringSync()).join();
@@ -230,6 +232,22 @@ void main() {
         // Ce qu'on écrit n'utilise que des lettres déjà apprises.
         final connues = {for (final l in arabe.connuesA(def)) l.lettre};
         expect(arabe.lettresDu(t.texte).every(connues.contains), isTrue, reason: '${def.id} : ${t.texte}');
+      }
+    }
+  });
+
+  test('« Je dis » : chaque atelier a quelque chose à dire, avec son modèle', () async {
+    await progressStore.load(profileId: 'at5');
+    final voix = {for (final m in arabe.mots) m.voix} ;
+    expect(arabe.mots.where((m) => m.theme == 'phrases').length, greaterThanOrEqualTo(10));
+    for (final def in arabe.ateliers) {
+      expect(def.dire, isNotEmpty, reason: def.id);
+      final ex = Exercices(arabe, arabe.connuesA(def),
+          focus: [for (final n in def.nouvelles) arabe.lettre(n)!], voyelles: def.voyelles, atelier: def, hasard: Random(5));
+      for (final quoi in def.dire) {
+        final d = ex.dire(quoi);
+        expect(d, isNotNull, reason: '${def.id} : $quoi');
+        expect(File('medias/audio/${d!.voix}').existsSync() || voix.contains(d.voix), isTrue, reason: d.voix);
       }
     }
   });

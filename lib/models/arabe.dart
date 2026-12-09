@@ -83,7 +83,8 @@ class QuestionEcrite {
 }
 
 class AtelierDef {
-  const AtelierDef(this.id, this.titre, this.nouvelles, this.voyelles, this.types, [this.ecriture = const []]);
+  const AtelierDef(this.id, this.titre, this.nouvelles, this.voyelles, this.types,
+      [this.ecriture = const [], this.dire = const []]);
 
   final String id;
   final String titre;
@@ -93,6 +94,9 @@ class AtelierDef {
 
   /// « J'écris » : ce qu'on écrit à la fin de l'atelier (« lettre:dessus », « mot:copie »…).
   final List<String> ecriture;
+
+  /// « Je dis » : ce qu'on dit dans l'atelier (« lettre », « syllabe », « mot », « phrase »).
+  final List<String> dire;
 
   String get cle => 'atelier:$id';
 }
@@ -150,7 +154,7 @@ class Arabe {
       [
         for (final x in a['ateliers'] as List)
           AtelierDef(x['id'], x['titre'], liste(x['nouvelles']), x['voyelles'] as bool, liste(x['types']),
-              liste(x['ecriture'] ?? const [])),
+              liste(x['ecriture'] ?? const []), liste(x['dire'] ?? const [])),
       ],
       l['voix_arabe'] as bool? ?? false,
       a['reussi'] as int,
