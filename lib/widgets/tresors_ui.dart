@@ -10,13 +10,14 @@ import 'journey_map.dart' show Review;
 import 'niche.dart';
 import 'voix.dart';
 
-/// Les icônes des trésors (champ « icone » de assets/tresors.json).
+/// Les icônes des trésors (champ « icone » de assets/tresors.json). Règle de l'appli : aucune
+/// personne, aucun visage, aucune main ; les noms gardent ceux de Material, l'icône montrée est un objet.
 const iconesTresors = <String, IconData>{
   'abc': Icons.abc_rounded,
   'auto_stories': Icons.auto_stories_rounded,
   'bedtime': Icons.bedtime_rounded,
   'calendar_month': Icons.calendar_month_rounded,
-  'directions_walk': Icons.directions_walk_rounded,
+  'directions_walk': Icons.flag_rounded,
   'eco': Icons.eco_rounded,
   'emoji_events': Icons.emoji_events_rounded,
   'event_available': Icons.event_available_rounded,
@@ -26,26 +27,26 @@ const iconesTresors = <String, IconData>{
   'forest': Icons.forest_rounded,
   'graphic_eq': Icons.graphic_eq_rounded,
   'grass': Icons.grass_rounded,
-  'hearing': Icons.hearing_rounded,
+  'hearing': Icons.graphic_eq_rounded,
   'lightbulb': Icons.lightbulb_rounded,
   'local_florist': Icons.local_florist_rounded,
   'menu_book': Icons.menu_book_rounded,
   'military_tech': Icons.military_tech_rounded,
   'mosque': Icons.mosque_rounded,
-  'nature_people': Icons.nature_people_rounded,
+  'nature_people': Icons.nature_rounded,
   'nightlight': Icons.nightlight_rounded,
   'park': Icons.park_rounded,
-  'psychology': Icons.psychology_rounded,
-  'psychology_alt': Icons.psychology_alt_rounded,
+  'psychology': Icons.lightbulb_circle_rounded,
+  'psychology_alt': Icons.tips_and_updates_rounded,
   'route': Icons.route_rounded,
   'sailing': Icons.sailing_rounded,
-  'self_improvement': Icons.self_improvement_rounded,
+  'self_improvement': Icons.wb_twilight_rounded,
   'spa': Icons.spa_rounded,
   'star': Icons.star_rounded,
   'timeline': Icons.timeline_rounded,
-  'volunteer_activism': Icons.volunteer_activism_rounded,
+  'volunteer_activism': Icons.card_giftcard_rounded,
   'water_drop': Icons.water_drop_rounded,
-  'waving_hand': Icons.waving_hand_rounded,
+  'waving_hand': Icons.forum_rounded,
   'yard': Icons.yard_rounded,
 };
 

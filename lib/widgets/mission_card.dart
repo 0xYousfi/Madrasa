@@ -244,7 +244,7 @@ class _Steps extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     const labels = ['Je la fais', 'Je dis : c\'est fait', 'Papa ou Maman valide : une fleur'];
-    const icons = [Icons.directions_run_rounded, Icons.record_voice_over_rounded, Icons.local_florist_rounded];
+    const icons = [Icons.flag_rounded, Icons.campaign_rounded, Icons.local_florist_rounded];
     return Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [

@@ -218,7 +218,7 @@ class _JeDisState extends State<JeDis> {
                   actif: _enregistre,
                   onTap: _enregistre ? _arreter : _demarrer),
               _rond(
-                  icone: _ecoute ? Icons.graphic_eq_rounded : Icons.person_rounded,
+                  icone: _ecoute ? Icons.graphic_eq_rounded : Icons.play_circle_rounded,
                   texte: 'Ma voix',
                   couleur: const Color(0xFF7A5AA6),
                   actif: _maVoix != null && !_enregistre && !_ecoute,

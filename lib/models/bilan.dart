@@ -55,10 +55,10 @@ class BilanContent {
     'table': Icons.restaurant_rounded,
     'repas': Icons.lunch_dining_rounded,
     'sourire': Icons.sentiment_satisfied_alt_rounded,
-    'salam': Icons.waving_hand_rounded,
+    'salam': Icons.forum_rounded,
     'jouets': Icons.toys_rounded,
     'coeur': Icons.favorite_rounded,
-    'partager': Icons.volunteer_activism_rounded,
+    'partager': Icons.card_giftcard_rounded,
     'invocation': Icons.auto_awesome_rounded,
     'eau': Icons.water_drop_rounded,
   };

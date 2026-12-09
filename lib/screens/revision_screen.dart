@@ -6,6 +6,7 @@ import '../models/revision.dart';
 import '../models/revision_seance.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
+import '../widgets/montgolfiere.dart';
 import '../widgets/je_dis.dart';
 import '../widgets/question_choix.dart';
 import '../widgets/tracage.dart';
@@ -168,7 +169,7 @@ class _EnTete extends StatelessWidget {
         ),
         Row(
           children: [
-            const Icon(Icons.psychology_alt_rounded, color: AppColors.sunInk, size: 26),
+            const Montgolfiere(height: 30),
             const SizedBox(width: 8),
             Text('Je me souviens', style: titleStyle(24, color: AppColors.sunInk)),
           ],

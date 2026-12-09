@@ -29,7 +29,7 @@ class _BarreHaut extends StatelessWidget {
                 ),
                 child: profileStore.active != null
                     ? Avatar(id: profileStore.active!.avatar, size: 40)
-                    : const Icon(Icons.face_rounded, color: AppColors.green),
+                    : const Icon(Icons.eco_rounded, color: AppColors.green),
               ),
             ),
           ),
