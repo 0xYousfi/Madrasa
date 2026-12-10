@@ -48,6 +48,26 @@ void main() {
   test('les renvois aux notes sont retirés', () {
     expect(withoutNoteMarks('Que périssent les deux mains d’Abû-Lahab [1105] et que lui-même périsse'),
         'Que périssent les deux mains d’Abû-Lahab et que lui-même périsse');
+    expect(withoutNoteMarks('Et par le Mont Sinin [ 1077] !'), 'Et par le Mont Sinin !');
+    expect(withoutNoteMarks('C’est Toi [Seul] que nous adorons'), 'C’est Toi [Seul] que nous adorons');
+  });
+
+  test('aucun verset traduit affiché ne garde un renvoi de note « [ nombre ] »', () {
+    final renvoi = RegExp(r'\[\s*\d');
+    final dossier = Directory('assets/quran/traduction_fr');
+    var versets = 0;
+    for (final f in dossier.listSync().whereType<File>().where((f) => f.path.endsWith('.json'))) {
+      final raw = jsonDecode(f.readAsStringSync()) as Map<String, dynamic>;
+      final textes = <String>[
+        ...((raw['versets'] as List?) ?? const []).cast<String>(),
+        for (final p in ((raw['passages'] as Map<String, dynamic>?) ?? const {}).values) ...(p as List).cast<String>(),
+      ];
+      for (final t in textes) {
+        versets++;
+        expect(withoutNoteMarks(t), isNot(contains(renvoi)), reason: '${f.path} : $t');
+      }
+    }
+    expect(versets, greaterThan(100));
   });
 
   test('chaque leçon avec une sourate a son texte', () {

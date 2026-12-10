@@ -308,6 +308,8 @@ class _Welcome extends StatelessWidget {
 }
 
 /// Sur « Qui joue ? », personne ne joue : le temps d'écran ne compte pas.
+/// Seulement si cet écran est vraiment au-dessus : sur le web, un rechargement de #/carte
+/// construit aussi « Qui joue ? » en dessous, et l'enfant continue de jouer (son temps compte).
 class _EndSession extends StatefulWidget {
   const _EndSession({required this.child});
 
@@ -321,7 +323,10 @@ class _EndSessionState extends State<_EndSession> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => screenTime.useProfile(null));
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      if (ModalRoute.of(context)?.isCurrent ?? true) screenTime.useProfile(null);
+    });
   }
 
   @override

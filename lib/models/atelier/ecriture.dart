@@ -27,6 +27,15 @@ class TraceExercice {
 /// Ce qu'on écrit, selon le niveau (champ « ecriture » de assets/arabe/ateliers.json) :
 /// « lettre:dessus », « syllabe:dessus », « mot:dessus », « syllabe:copie », « mot:copie », « mot:dictee ».
 extension EcritureAtelier on Exercices {
+  /// Les lettres que la voix française provisoire ne fait pas entendre (ح ع ه dites « a »,
+  /// خ ق « ka », ص « sa », ط ث « ta », ض ذ ظ « da » ; mesuré à la recette du 10 décembre 2026) :
+  /// tant que voix_arabe est false, jamais de dictée d'un mot qui en contient une.
+  static const malEntendues = {'ح', 'خ', 'ع', 'ه', 'ق', 'ص', 'ط', 'ض', 'ث', 'ذ', 'ظ'};
+
+  /// Un mot qu'on peut écrire sous la dictée : on l'entend, et chacune de ses lettres aussi.
+  bool _dictable(Mot m) =>
+      arabe.audible(m) && (arabe.voixArabe || !arabe.lettresDu(m.mot).any(malEntendues.contains));
+
   TraceExercice? ecrire(String spec) {
     final [quoi, mode] = spec.split(':');
     for (var essai = 0; essai < 12; essai++) {
@@ -75,7 +84,7 @@ extension EcritureAtelier on Exercices {
     final max = mode == 'dessus' ? 4 : 5;
     final lisibles = [
       for (final m in arabe.motsLisibles(connues))
-        if (arabe.lettresDu(m.mot).length <= max && (mode != 'dictee' || arabe.audible(m))) m,
+        if (arabe.lettresDu(m.mot).length <= max && (mode != 'dictee' || _dictable(m))) m,
     ];
     if (lisibles.isEmpty) return null;
     final focusLettres = {for (final f in focus) f.lettre};

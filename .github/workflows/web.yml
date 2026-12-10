@@ -10,8 +10,10 @@ permissions:
   pages: write
   id-token: write
 
+# Un groupe par branche : un envoi sur une autre branche n'annule plus la construction de main.
+# La publication elle-même a son propre groupe, jamais annulé (voir deploy).
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -64,6 +66,9 @@ jobs:
     needs: build
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

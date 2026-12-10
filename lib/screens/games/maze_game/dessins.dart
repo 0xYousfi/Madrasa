@@ -2,6 +2,27 @@ part of '../maze_game_screen.dart';
 
 // Le dessin du labyrinthe.
 
+const _distance = 14.0;
+const _maxLean = 0.08;
+
+V3 _view(V3 p, int tx, int ty, double lean) => p.rotY(-tx * lean).rotX(-0.95 + ty * lean);
+
+/// Les coins du plateau (sol et haut des blocs), tels qu'ils peuvent apparaître à l'écran :
+/// à plat et penchés au plus dans les quatre sens. La caméra (fitCamera) les fait tous tenir,
+/// et son échelle ne bouge pas pendant la glissade.
+List<V3> boardOutline(int n) {
+  final half = n / 2 + 0.15;
+  return [
+    for (final (tx, ty) in const [(0, 0), (1, 0), (-1, 0), (0, 1), (0, -1)])
+      for (final x in [-half, half])
+        for (final y in const [0.0, 0.7])
+          for (final z in [-half, half]) _view(V3(x, y, z), tx, ty, tx == 0 && ty == 0 ? 0.0 : _maxLean),
+  ];
+}
+
+/// Le labyrinthe dessiné dans [size] : la caméra qui le fait tenir (pour les tests).
+Camera3 boardCamera(int n, Size size) => fitCamera(boardOutline(n), size, distance: _distance);
+
 /// Le plateau en relief, vu un peu de haut ; il penche dans le sens où la datte glisse.
 class _BoardPainter extends CustomPainter {
   _BoardPainter(this.board, this.date, this.tilt, this.t, this.won);
@@ -15,11 +36,11 @@ class _BoardPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final n = board.n;
-    final cam = Camera3(center: Offset(size.width / 2, size.height * 0.52), scale: math.min(size.width, size.height) / (n + 1.4), distance: 14);
+    final cam = boardCamera(n, size);
     // Le plateau penche un peu pendant la glissade (le relief se voit).
-    final lean = math.sin(math.pi * t) * 0.08;
+    final lean = math.sin(math.pi * t) * _maxLean;
     final (tx, ty) = tilt?.d ?? (0, 0);
-    V3 view(V3 p) => p.rotY(-tx * lean).rotX(-0.95 + ty * lean);
+    V3 view(V3 p) => _view(p, tx, ty, lean);
     V3 cell(double x, double y, double h) => V3(x - (n - 1) / 2, h, (n - 1) / 2 - y);
     Offset pr(V3 p) => cam.project(view(p));
     // Le sol.

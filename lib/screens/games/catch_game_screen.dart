@@ -39,6 +39,13 @@ const _levels = <int, ({double fall, double stones, bool twin, bool brown})>{
 
 const _count = 16;
 
+/// Les dattes d'une partie au niveau [level] (les autres objets sont des cailloux), et
+/// l'objectif pour gagner : 80 % de ces dattes, arrondi au-dessus (11 sur 13 au niveau 1).
+({int dates, int goal}) catchGoal(int level) {
+  final dates = _count - (_count * _levels[level]!.stones).round();
+  return (dates: dates, goal: (dates * 0.8).ceil());
+}
+
 /// Les vies : chaque caillou touché en retire une ; à 2 cailloux, la partie s'arrête, perdue.
 const _lives = 2;
 
@@ -106,7 +113,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
 
   int get _dates => _items.where((i) => !i.stone).length;
 
-  /// Pour gagner : 8 dattes sur 10 dans le panier, sans toucher 2 cailloux.
+  /// Pour gagner : 80 % des dattes dans le panier (catchGoal), sans toucher 2 cailloux.
   int get _goal => (_dates * 0.8).ceil();
 
   int get _left => _items.where((i) => i.fate == _Fate.falling).length;
@@ -230,7 +237,7 @@ class _CatchGameScreenState extends State<CatchGameScreen> with SingleTickerProv
                       fromPath: _pause != null,
                     )
                   : !_playing
-                      ? _Intro(onStart: _start, color: info.color)
+                      ? _Intro(onStart: _start, color: info.color, goal: catchGoal(_level))
                       : Column(children: [
                           _Hud(
                             caught: _caught,

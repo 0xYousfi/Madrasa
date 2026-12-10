@@ -18,7 +18,7 @@ class MemoryGameScreen extends StatefulWidget {
 }
 
 /// Niveaux : nombre de paires, colonnes, essais maximum pour réussir, couleurs proches.
-const _levels = <int, ({int pairs, int cols, int maxTries, bool close})>{
+const memoryLevels = <int, ({int pairs, int cols, int maxTries, bool close})>{
   1: (pairs: 3, cols: 3, maxTries: 6, close: false),
   2: (pairs: 4, cols: 4, maxTries: 8, close: false),
   3: (pairs: 6, cols: 4, maxTries: 11, close: false),
@@ -42,6 +42,17 @@ const _colors = [
 /// Couleurs proches (niveaux 5, 7 et suivants) : il faut bien regarder.
 const _closeColors = [Color(0xFF3FA36B), Color(0xFF2E8B57), Color(0xFF4C7BD0), Color(0xFF3A66B8)];
 
+/// Le dessin de chaque paire : (rang de la forme, rang de la couleur), tous différents.
+/// Mode normal : 8 formes × 8 couleurs ; la couleur glisse d'un cran à chaque tour des
+/// formes (paire 8 : forme 0, couleur 1), donc jusqu'à 64 paires sans doublon.
+/// Couleurs proches : 4 formes × 4 couleurs, jusqu'à 16 paires.
+List<({int shape, int color})> memoryDesigns(int pairs, {required bool close}) {
+  final n = close ? 4 : GameShape.values.length;
+  final colors = close ? _closeColors.length : _colors.length;
+  assert(pairs <= n * colors);
+  return [for (var p = 0; p < pairs; p++) (shape: p % n, color: (p + p ~/ n) % colors)];
+}
+
 class _Card {
   _Card(this.shape, this.color, this.pair);
 
@@ -59,6 +70,10 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
   final List<int> _shown = [];
   int _tries = 0;
   bool _busy = false;
+
+  /// La partie est finie (la fin s'affiche 700 ms plus tard) : plus aucune carte ne se retourne,
+  /// pour ne pas compter la partie deux fois.
+  bool _over = false;
   ({int level, bool record, int change})? _result;
   bool _ok = false;
   Timer? _flipBack;
@@ -92,13 +107,14 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
   /// Une nouvelle partie, au niveau actuel de l'enfant.
   void _deal() {
     _level = gameStats.levelFor(_info, _pause);
-    final cfg = _levels[_level]!;
+    final cfg = memoryLevels[_level]!;
     final rnd = math.Random();
     final pairs = <_Card>[];
     final shapes = [...GameShape.values]..shuffle(rnd);
+    final designs = memoryDesigns(cfg.pairs, close: cfg.close);
     for (var p = 0; p < cfg.pairs; p++) {
-      final shape = cfg.close ? shapes[p % 4] : shapes[p % shapes.length];
-      final color = cfg.close ? _closeColors[(p ~/ 4 + p) % _closeColors.length] : _colors[p % _colors.length];
+      final shape = shapes[designs[p].shape];
+      final color = (cfg.close ? _closeColors : _colors)[designs[p].color];
       pairs
         ..add(_Card(shape, color, p))
         ..add(_Card(shape, color, p));
@@ -109,12 +125,13 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
     _shown.clear();
     _tries = 0;
     _busy = false;
+    _over = false;
     _result = null;
   }
 
   void _tap(int i) {
     final card = _cards[i];
-    if (_busy || card.open || card.found || _result != null) return;
+    if (_over || _busy || card.open || card.found || _result != null) return;
     setState(() {
       card.open = true;
       _shown.add(i);
@@ -131,7 +148,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
       });
       if (_cards.every((c) => c.found)) {
         _finish();
-      } else if (_tries >= _levels[_level]!.maxTries) {
+      } else if (_tries >= memoryLevels[_level]!.maxTries) {
         _finish(); // plus d'essais : la partie s'arrête
       }
     } else {
@@ -144,13 +161,16 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
           _shown.clear();
           _busy = false;
         });
-        if (_tries >= _levels[_level]!.maxTries) _finish(); // plus d'essais : la partie s'arrête
+        if (_tries >= memoryLevels[_level]!.maxTries) _finish(); // plus d'essais : la partie s'arrête
       });
     }
   }
 
   void _finish() {
-    final cfg = _levels[_level]!;
+    if (_over) return;
+    _over = true;
+    _flipBack?.cancel();
+    final cfg = memoryLevels[_level]!;
     _ok = _cards.every((c) => c.found) && _tries <= cfg.maxTries;
     // Une pause-jeu ne compte que gagnée (progressStore.markPause).
     if (_pause != null) progressStore.markPause(_pause!, ok: _ok);
@@ -162,7 +182,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final cfg = _levels[_level]!;
+    final cfg = memoryLevels[_level]!;
     final r = _result;
     return Scaffold(
       body: SafeArea(
@@ -186,7 +206,7 @@ class _MemoryGameScreenState extends State<MemoryGameScreen> {
                           : 'Pour gagner, souviens-toi où sont les cartes déjà retournées : tu feras moins d\'essais.',
                       facts: [
                         GameFact('Tes essais', '$_tries', good: _ok),
-                        GameFact('Pour gagner', '${_levels[_level]!.maxTries} essais ou moins'),
+                        GameFact('Pour gagner', '${memoryLevels[_level]!.maxTries} essais ou moins'),
                       ],
                       level: _level,
                       game: _info,

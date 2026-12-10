@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'app_state.dart';
 import 'screens/frise_screen.dart';
 import 'screens/ablutions_game_screen.dart';
 import 'screens/add_profile_screen.dart';
@@ -37,6 +38,11 @@ Future<void> main() async {
   await profileStore.load();
   await progressStore.load(profileId: profileStore.active?.id);
   await screenTime.load();
+  // Sur le web, un rechargement rouvre la page en cours (#/carte…) sans repasser par
+  // « Qui joue ? » : l'enfant actif reprend tout de suite son temps d'écran du jour.
+  // Si l'appli s'ouvre sur « Qui joue ? », cet écran remet « personne » (profiles_screen.dart).
+  screenTime.useProfile(profileStore.active?.id);
+  appState.childName = profileStore.active?.name ?? '';
   screenTime.start();
   // Les trésors se gagnent en avançant (models/tresors.dart).
   tresors.brancher();
@@ -60,43 +66,7 @@ class ExplorateursApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: buildTheme(),
       initialRoute: '/',
-      routes: {
-        '/': (_) => const ProfilesScreen(),
-        '/carte': (_) => const HomeScreen(),
-        '/arbre': (_) => const TreeScreen(),
-        '/soir': (_) => const BedtimeScreen(),
-        '/profil/nouveau': (_) => const AddProfileScreen(),
-        '/lecon': (context) {
-          final a = ModalRoute.of(context)?.settings.arguments;
-          return LessonScreen(
-            lessonId: a is Review ? a.id : (a as String? ?? 'bon-caractere-03-verite'),
-            review: a is Review,
-            porte: a is String,
-          );
-        },
-        '/univers': (context) => UniverseMapScreen(
-              universeId: ModalRoute.of(context)?.settings.arguments as String? ?? 'sira',
-            ),
-        '/bibliotheque': (_) => const LibraryScreen(),
-        '/frise': (_) => const FriseScreen(),
-        '/papi': (_) => const PapiScreen(),
-        '/revision': (_) => const RevisionScreen(),
-        '/tresors': (_) => const TresorsScreen(),
-        '/atelier': (context) => AtelierScreen(
-              atelierId: ModalRoute.of(context)?.settings.arguments as String? ?? 'a01-alif-ba',
-            ),
-        '/defi': (context) => ChallengeScreen(
-              levelId: ModalRoute.of(context)?.settings.arguments as String? ?? 'graine',
-            ),
-        '/jeu': (_) => const AblutionsGameScreen(),
-        '/parents': (_) => const ParentsScreen(),
-        '/jeux': (_) => const GamesRoomScreen(),
-        '/jeux/paires': (_) => const MemoryGameScreen(),
-        '/jeux/dattes': (_) => const CatchGameScreen(),
-        '/jeux/cubes': (_) => const TowerGameScreen(),
-        '/jeux/cube': (_) => const CubeGameScreen(),
-        '/jeux/labyrinthe': (_) => const MazeGameScreen(),
-      },
+      routes: appRoutes(),
       // Sur un grand écran (ordinateur), on garde la largeur d'une tablette.
       builder: (context, child) {
         return ColoredBox(
@@ -125,4 +95,66 @@ class ExplorateursApp extends StatelessWidget {
       },
     );
   }
+}
+
+/// Les écrans de l'appli, par adresse.
+/// Sur le web, l'adresse (#/lecon…) survit au rechargement, mais pas l'argument : sans lui,
+/// /lecon, /atelier et /defi reviennent à la carte au lieu d'ouvrir une autre leçon.
+Map<String, WidgetBuilder> appRoutes() => {
+      '/': (_) => const ProfilesScreen(),
+      '/carte': (_) => const HomeScreen(),
+      '/arbre': (_) => const TreeScreen(),
+      '/soir': (_) => const BedtimeScreen(),
+      '/profil/nouveau': (_) => const AddProfileScreen(),
+      '/lecon': (context) {
+        final a = ModalRoute.of(context)?.settings.arguments;
+        if (a is Review) return LessonScreen(lessonId: a.id, review: true, porte: false);
+        if (a is String) return LessonScreen(lessonId: a, review: false, porte: true);
+        return const RetourCarte();
+      },
+      '/univers': (context) => UniverseMapScreen(
+            universeId: ModalRoute.of(context)?.settings.arguments as String? ?? 'sira',
+          ),
+      '/bibliotheque': (_) => const LibraryScreen(),
+      '/frise': (_) => const FriseScreen(),
+      '/papi': (_) => const PapiScreen(),
+      '/revision': (_) => const RevisionScreen(),
+      '/tresors': (_) => const TresorsScreen(),
+      '/atelier': (context) {
+        final a = ModalRoute.of(context)?.settings.arguments;
+        return a is String ? AtelierScreen(atelierId: a) : const RetourCarte();
+      },
+      '/defi': (context) {
+        final a = ModalRoute.of(context)?.settings.arguments;
+        return a is String ? ChallengeScreen(levelId: a) : const RetourCarte();
+      },
+      '/jeu': (_) => const AblutionsGameScreen(),
+      '/parents': (_) => const ParentsScreen(),
+      '/jeux': (_) => const GamesRoomScreen(),
+      '/jeux/paires': (_) => const MemoryGameScreen(),
+      '/jeux/dattes': (_) => const CatchGameScreen(),
+      '/jeux/cubes': (_) => const TowerGameScreen(),
+      '/jeux/cube': (_) => const CubeGameScreen(),
+      '/jeux/labyrinthe': (_) => const MazeGameScreen(),
+    };
+
+/// Une page rechargée sans son argument : on remplace tout de suite l'écran par la carte.
+class RetourCarte extends StatefulWidget {
+  const RetourCarte({super.key});
+
+  @override
+  State<RetourCarte> createState() => _RetourCarteState();
+}
+
+class _RetourCarteState extends State<RetourCarte> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) Navigator.of(context).pushReplacementNamed('/carte');
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => const Scaffold(body: SizedBox.shrink());
 }

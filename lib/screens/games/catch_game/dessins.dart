@@ -4,10 +4,13 @@ part of '../catch_game_screen.dart';
 
 /// La consigne, en images : une datte (oui), un caillou (non).
 class _Intro extends StatelessWidget {
-  const _Intro({required this.onStart, required this.color});
+  const _Intro({required this.onStart, required this.color, required this.goal});
 
   final VoidCallback onStart;
   final Color color;
+
+  /// L'objectif réel du niveau (catchGoal) : ce qui s'affiche ici est ce que compte le jeu.
+  final ({int dates, int goal}) goal;
 
   @override
   Widget build(BuildContext context) {
@@ -32,7 +35,7 @@ class _Intro extends StatelessWidget {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(color: color.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(14)),
               child: Text(
-                'Pour gagner : attrape presque toutes les dattes (8 sur 10).\nTu as $_lives vies : à $_lives cailloux touchés, c\'est perdu !',
+                'Pour gagner : attrape au moins ${goal.goal} dattes sur ${goal.dates}.\nTu as $_lives vies : à $_lives cailloux touchés, c\'est perdu !',
                 textAlign: TextAlign.center,
                 style: bodyStyle(15, weight: FontWeight.w700, height: 1.4),
               ),

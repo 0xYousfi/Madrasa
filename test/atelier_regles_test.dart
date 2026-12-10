@@ -137,6 +137,41 @@ void main() {
     }
   });
 
+  test('la dictée ne donne que des mots dont chaque lettre s\'entend avec la voix provisoire', () async {
+    await progressStore.load(profileId: 'regles10');
+    final ateliersDictee = [for (final a in arabe.ateliers) if (a.ecriture.contains('mot:dictee')) a];
+    expect(ateliersDictee, isNotEmpty);
+    expect(arabe.voixArabe, isFalse);
+    // Avec la voix arabe (enregistrements humains), ces lettres reviennent dans la dictée.
+    final avecVoix = Arabe.parse(
+      File('assets/arabe/lettres.json').readAsStringSync().replaceFirst('"voix_arabe": false', '"voix_arabe": true'),
+      File('assets/arabe/mots.json').readAsStringSync(),
+      File('assets/arabe/questions.json').readAsStringSync(),
+      File('assets/arabe/ateliers.json').readAsStringSync(),
+    );
+    expect(avecVoix.voixArabe, isTrue);
+    var revenues = 0;
+    for (final def in ateliersDictee) {
+      final dictes = <String>{};
+      for (var g = 0; g < 60; g++) {
+        final t = exercices(def, g).ecrire('mot:dictee')!;
+        expect(t.mode, 'dictee', reason: def.id);
+        dictes.add(t.texte);
+        final mal = arabe.lettresDu(t.texte).where(EcritureAtelier.malEntendues.contains);
+        expect(mal, isEmpty, reason: '${def.id} : ${t.texte}');
+        final v = Exercices(avecVoix, avecVoix.connuesA(def),
+                focus: [for (final n in def.nouvelles) avecVoix.lettre(n)!],
+                voyelles: def.voyelles,
+                atelier: def,
+                hasard: Random(g))
+            .ecrire('mot:dictee')!;
+        if (avecVoix.lettresDu(v.texte).any(EcritureAtelier.malEntendues.contains)) revenues++;
+      }
+      expect(dictes.length, greaterThan(2), reason: '${def.id} : la dictée doit varier');
+    }
+    expect(revenues, greaterThan(0));
+  });
+
   group('les exercices sur la notion (a11, a13 à a15)', () {
     const tatweel = 'ـ';
     List<QuestionRevision> tirer(String atelier, String type, {int n = 60}) {

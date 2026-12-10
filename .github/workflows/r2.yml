@@ -12,6 +12,11 @@ on:
     branches: [main]
     paths: ['web/videos/**', 'medias/audio/**', '.github/workflows/r2.yml']
   workflow_dispatch:
+    inputs:
+      tout:
+        description: 'Renvoyer tous les fichiers, même inchangés'
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -41,21 +46,33 @@ jobs:
             exit 1
           fi
 
-      # --size-only : un fichier déjà envoyé, de même taille, n'est pas renvoyé (la date des
-      # fichiers change à chaque checkout). Les vidéos refaites changent de taille.
-      - name: Envoyer les vidéos et les affiches
+      # Comparaison par empreinte : pour chaque fichier, le md5 local est comparé à l'ETag de
+      # l'objet sur R2 (le md5, pour un envoi en une seule fois). Seuls les fichiers nouveaux
+      # ou changés partent, même si leur taille n'a pas bougé (voix corrigée à débit constant).
+      # Le seuil d'envoi en plusieurs parties est relevé à 64 Mo pour que l'ETag reste un md5
+      # (vidéo ≤ 4 Mo, histoire ≤ 1 Mo). Le premier passage renvoie donc aussi les voix restées
+      # périmées sous l'ancien « --size-only » (14 repérées le 10 décembre 2026).
+      # « tout » (lancement à la main) renvoie tous les fichiers.
+      - name: Envoyer les vidéos, les affiches et les sons
+        env:
+          TOUT: ${{ github.event_name == 'workflow_dispatch' && inputs.tout && '--tout' || '' }}
         run: |
-          aws s3 sync web/videos "s3://media/videos" \
-            --endpoint-url "https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com" \
-            --size-only --no-progress \
-            --cache-control "public, max-age=86400"
-
-      - name: Envoyer les sons (histoires du soir, voix des questions)
-        run: |
-          aws s3 sync medias/audio "s3://media/audio" \
-            --endpoint-url "https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com" \
-            --size-only --no-progress \
-            --cache-control "public, max-age=86400"
+          set -euo pipefail
+          aws configure set default.s3.multipart_threshold 64MB
+          aws configure set default.s3.multipart_chunksize 64MB
+          E="https://${R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          envoyer() {  # $1 dossier local, $2 préfixe sur R2
+            liste="$RUNNER_TEMP/liste-$2.json"; envoi="$RUNNER_TEMP/envoi-$2"
+            aws s3api list-objects-v2 --bucket media --prefix "$2/" --endpoint-url "$E" \
+              --query 'Contents[].[Key,ETag,Size]' --output json > "$liste"
+            python3 tools/r2_a_envoyer.py "$1" "$liste" "$envoi" $TOUT
+            if [ -d "$envoi" ]; then
+              aws s3 cp "$envoi" "s3://media/$2" --recursive --endpoint-url "$E" \
+                --no-progress --cache-control "public, max-age=86400"
+            fi
+          }
+          envoyer web/videos videos
+          envoyer medias/audio audio
 
       - name: Vérifier une vidéo en ligne
         run: |

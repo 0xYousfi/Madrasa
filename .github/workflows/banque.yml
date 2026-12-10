@@ -118,7 +118,11 @@ jobs:
       - name: Vérifier les règles (transaction annulée, rien n'est gardé)
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        # pipefail : sans lui, le code de sortie serait celui de sed, et une règle en échec
+        # laisserait l'étape au vert.
+        shell: bash
         run: |
+          set -o pipefail
           psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/tests/regles.sql 2>&1 | sed 's/^psql:[^ ]* //; s/^NOTICE:  //'
 
       - name: Ce que contient la base

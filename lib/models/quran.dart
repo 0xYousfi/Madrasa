@@ -60,9 +60,11 @@ class Surah {
   }
 }
 
-/// Retire les renvois aux notes de bas de page, par exemple « [1105] ».
+/// Retire les renvois aux notes de bas de page, par exemple « [1105] » ou « [ 1077] »
+/// (la source met parfois des espaces dans les crochets). Les ajouts du traducteur entre
+/// crochets, comme « [Seul] », restent : ce sont des mots, pas des nombres.
 String withoutNoteMarks(String text) =>
-    text.replaceAll(RegExp(r'\s*\[\d+\]'), '').trim();
+    text.replaceAll(RegExp(r'\s*\[\s*\d+\s*\]'), '').trim();
 
 /// La récitation, verset par verset : Ali al-Hudhaify (enregistrement du Complexe du Roi Fahd).
 /// Les fichiers sont hébergés avec l'appli, dans `assets/audio/quran/`, et récupérés par
