@@ -72,3 +72,41 @@ jobs:
             esac
           done
           echo "Connexion OK : le projet Supabase est branché."
+
+  base:
+    needs: connexion
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Appliquer les nouvelles migrations (une seule fois chacune)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          sudo apt-get install -y -qq postgresql-client > /dev/null 2>&1 || true
+          P="psql $SUPABASE_DB_URL -v ON_ERROR_STOP=1 -q -tA"
+          $P -c "create schema if not exists outils; create table if not exists outils.migrations (nom text primary key, le timestamptz not null default now()); revoke all on schema outils from anon, authenticated;"
+          for f in supabase/migrations/*.sql; do
+            nom=$(basename "$f")
+            if [ "$($P -c "select 1 from outils.migrations where nom = '$nom'")" = "1" ]; then
+              echo "déjà appliquée : $nom"
+            else
+              echo "j'applique : $nom"
+              $P -1 -f "$f" -c "insert into outils.migrations (nom) values ('$nom')"
+            fi
+          done
+
+      - name: Vérifier les règles (transaction annulée, rien n'est gardé)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/tests/regles.sql 2>&1 | sed 's/^psql:[^ ]* //; s/^NOTICE:  //'
+
+      - name: Ce que contient la base
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -c "
+            select c.relname as tiroir, c.reltuples::bigint as lignes_environ, obj_description(c.oid) as role
+              from pg_class c join pg_namespace n on n.oid = c.relnamespace
+             where n.nspname = 'public' and c.relkind = 'r' order by 1;"

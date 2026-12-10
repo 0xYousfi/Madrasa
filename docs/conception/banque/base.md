@@ -1,0 +1,32 @@
+# La base de la banque (Supabase) : ce qui est construit
+
+*Étape 2, validée le 10 décembre 2026. Fichier : `supabase/migrations/0001_banque.sql`, appliqué par `.github/workflows/banque.yml`.*
+
+## Les tiroirs
+
+| Tiroir | Contenu |
+| --- | --- |
+| `lecons` | Les leçons du chemin (id de l'appli, titre, univers, niveau, place). |
+| `faits` | Un fait sourcé : énoncé, type de source, référence, passage, ce que la source ne dit pas, niveau minimal, statut (`propose`, `verifie`, `valide_comite`, `a_verifier`, `refuse`), version. |
+| `questions` | Une question : réserve (`lecon`, `revision`, `atelier`), type (19 types du Pédagogue), difficulté 1-4, énoncé, affichage, vrai/faux, étapes (ordre), retour, fait principal, clé, statut (`proposee`, `verifiee`, `a_valider`, `validee`, `refusee`, `a_revoir`), quasi-doublon repéré, version. |
+| `reponses` | Les réponses d'une question à choix : 1 bonne, 2 à 6 mauvaises, chacune avec son retour. |
+| `question_faits` | Les faits qui justifient chaque question. |
+| `avis` | Les avis et signalements des relecteurs. |
+| `historique` | Qui a fait quoi, quand (écrit par la base). |
+| `personnes` | Les comptes et leur rôle (`administrateur`, `relecteur`). |
+
+## Les règles tenues par la base
+
+1. Pas de question « à valider » ou « validée » sans fait sourcé.
+2. Une question a une seule réserve ; une leçon a une seule question « leçon ».
+3. La clé (fait principal + type) est unique dans toute la banque : jamais deux fois la même chose.
+4. Une formulation trop proche d'une autre (similarité ≥ 0,6 après normalisation) est repérée (`proche_de`) et bloquée tant que l'administrateur n'a pas tranché (`doublon_accepte`).
+5. Un fait corrigé, à vérifier ou refusé renvoie ses questions « à revoir » ; un texte de question modifié repasse « à valider ».
+
+Une question validée doit avoir exactement une bonne réponse et au moins deux mauvaises (sauf vrai/faux et ordre).
+
+## Sécurité
+
+Sans compte : aucun accès. Avec un compte absent de `personnes` : rien de visible. Relecteur : lit et donne son avis. Administrateur : écrit. Les agents et GitHub passent par la connexion de la base (secret `SUPABASE_DB_URL`). L'appli des enfants ne se connecte jamais à la base.
+
+`supabase/tests/regles.sql` vérifie chaque règle sur la vraie base, dans une transaction annulée.
