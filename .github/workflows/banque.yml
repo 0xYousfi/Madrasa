@@ -1,0 +1,63 @@
+# Banque de questions (Supabase).
+# Étape 1 : vérifier que le projet est bien branché. Lecture seule : rien n'est créé ni modifié.
+# Les clés viennent uniquement des secrets GitHub ; elles ne sont jamais affichées.
+name: Banque de questions (Supabase)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/banque.yml'
+      - 'supabase/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  connexion:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Les quatre secrets sont là
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          manque=0
+          for n in SUPABASE_URL SUPABASE_PUBLISHABLE_KEY SUPABASE_SECRET_KEY SUPABASE_DB_URL; do
+            if [ -z "${!n}" ]; then echo "::error::Secret manquant : $n"; manque=1; else echo "✓ $n"; fi
+          done
+          exit $manque
+
+      - name: La base répond (lecture seule)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          case "$SUPABASE_DB_URL" in
+            *YOUR-PASSWORD*) echo "::error::SUPABASE_DB_URL contient encore [YOUR-PASSWORD] : remplace-le par le mot de passe de la base."; exit 1;;
+            postgresql://*|postgres://*) ;;
+            *) echo "::error::SUPABASE_DB_URL doit commencer par postgresql://"; exit 1;;
+          esac
+          case "$SUPABASE_DB_URL" in
+            *pooler.supabase.com*) echo "✓ adresse du pooler" ;;
+            *) echo "::warning::L'adresse ne semble pas être celle du Session pooler : GitHub ne joint pas toujours la connexion directe." ;;
+          esac
+          sudo apt-get install -y -qq postgresql-client > /dev/null 2>&1 || true
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -tA \
+            -c "set default_transaction_read_only = on; select 'Base : ' || split_part(version(), ',', 1);" \
+            -c "select 'Tables publiques existantes : ' || count(*) from information_schema.tables where table_schema = 'public';"
+
+      - name: L'API répond avec les deux clés
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          base="${SUPABASE_URL%/}"
+          for n in SUPABASE_PUBLISHABLE_KEY SUPABASE_SECRET_KEY; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$base/auth/v1/settings" -H "apikey: ${!n}")
+            if [ "$code" = "200" ]; then echo "✓ $n acceptée"; else echo "::error::$n refusée par l'API (code $code)"; exit 1; fi
+          done
+          echo "Connexion OK : le projet Supabase est branché."
