@@ -1,6 +1,6 @@
 {
  "01": "[[[\"fr\", \"Une lettre de Mamie arrive pour toi. Sur l'enveloppe, il y a des mots en arabe. Tu les montres à Papa : Qu'est-ce que c'est ?\"]], []]",
- "02": "[[[\"fr\", \"Papa lit :\"], [\"enreg\", \"bismillah_complet\", \"Bismillah, ar-Rahmane, ar-Rahim.\"]], []]",
+ "02": "[[[\"fr\", \"Papa lit :\"], [\"enreg\", \"bismillah_complet\", \"Bismillah, ar-Rahmane, ar-Rahim.\"]], [\"bismillah_complet\"]]",
  "03": "[[[\"fr\", \"Cela veut dire : au nom d'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \", le Tout Miséricordieux, le Très Miséricordieux.\"]], []]",
  "04": "[[[\"fr\", \"Le Coran commence par ces mots.\"]], []]",
  "05": "[[[\"fr\", \"Presque toutes ses sourates aussi !\"]], []]",
