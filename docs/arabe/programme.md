@@ -96,7 +96,7 @@ Dans chaque atelier (un « Je dis » glissé au milieu des questions) et dans «
 Le narrateur français ne sait pas dire ع, ح, ق ou ض. Il faut **une voix arabe** pour chaque lettre, chaque syllabe (28 lettres × 3 voyelles, plus les voyelles longues et le tanwin) et chaque mot d'exemple : environ 250 petits sons.
 
 - **Décidé :** la voix française provisoire en attendant les enregistrements du porteur du projet (`tools/voix/arabe.py`, sortie `medias/audio/arabe/`, même nom de fichier pour chaque son).
-- Tant que `"voix_arabe"` vaut `false` dans `assets/arabe/lettres.json`, deux lettres que la voix française dit pareil (ح et ه, ق et ك, ص et س, ط et ت, ض et د, ظ ذ et ز, ع et ا) ne sont jamais ensemble dans un exercice d'écoute : on les distingue à la vue. Quand les vrais sons sont là, on passe `"voix_arabe"` à `true`.
+- Tant que `"voix_arabe"` vaut `false` dans `assets/arabe/lettres.json`, deux lettres que la voix française dit pareil (ح et ه, ق et ك, ص et س, ط et ت, ض et د, ظ ذ et ز, ع et ا) ne sont jamais ensemble dans un exercice d'écoute : on les distingue à la vue. La recette du 10 décembre 2026 a mesuré les sons : la voix dit ذ et ظ « da » (comme د), et خ « ka » (comme ك) ; leur champ « oreille » est donc « d », « d », « k » (à remettre à « z », « z », « kh » avec les vrais sons). La dictée ne propose que des mots dont chaque lettre s'entend : aucun mot avec ح خ ع ه ق ص ط ض ث ذ ظ (`malEntendues` dans `lib/models/atelier/ecriture.dart`). Quand les vrais sons sont là, on passe `"voix_arabe"` à `true`.
 
 ## Niveau 6 · Je lis (environ 26 étapes)
 

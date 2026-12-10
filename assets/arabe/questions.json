@@ -310,7 +310,7 @@
     "Faux"
    ],
    "bon": 0,
-   "explication": "un point dessous pour ج, un point dessus pour خ.",
+   "explication": "un point dans le ventre pour ج, un point dessus pour خ.",
    "lettre": null
   },
   {
@@ -329,14 +329,14 @@
   {
    "id": "a04-21",
    "atelier": "a04-crochet",
-   "prompt": "Je mets le point de خ dessous. Qui devient-elle ?",
+   "prompt": "Je mets le point de خ dans son ventre. Qui devient-elle ?",
    "affiche": "خ",
    "choix": [
     "ج",
     "ح"
    ],
    "bon": 0,
-   "explication": "un point dessous : c'est ج.",
+   "explication": "un point dans le ventre : c'est ج.",
    "lettre": "jim"
   },
   {

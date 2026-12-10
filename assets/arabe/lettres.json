@@ -1,5 +1,5 @@
 {
- "note": "Les lettres et les mots des ateliers d'arabe (agent Enseignant d'arabe, docs/arabe/programme.md). « dit » : ce que dit la voix française provisoire. « oreille » : les lettres que la voix française dit pareil ne sont jamais mises ensemble dans un exercice d'écoute, tant que voix_arabe est false.",
+ "note": "Les lettres et les mots des ateliers d'arabe (agent Enseignant d'arabe, docs/arabe/programme.md). « dit » : ce que dit la voix française provisoire. « oreille » : les lettres que la voix française dit pareil ne sont jamais mises ensemble dans un exercice d'écoute, tant que voix_arabe est false. Recette du 10 décembre 2026 (sons mesurés) : la voix française dit ذ et ظ comme د, et خ comme ك ; leur « oreille » est donc « d », « d » et « k ». Quand les enregistrements humains arriveront (voix_arabe : true), remettre les vraies valeurs : ذ « z », ظ « z », خ « kh ». « forme » : la devinette ; deux lettres sans point ont toujours des formes bien différentes (و la virgule, م la queue tout droit, ل le grand bâton, ح le crochet). « famille » : ن et ي forment la famille « bol », pas « barque » (la leçon ث dit que la barque, c'est ب ت ث).",
  "voix_arabe": false,
  "lettres": [
   {
@@ -138,7 +138,7 @@
    "id": "kha",
    "lettre": "خ",
    "nom": "kha",
-   "oreille": "kh",
+   "oreille": "k",
    "famille": "crochet",
    "lie": true,
    "lecon": "arabe-lettres-jim-ha-kha",
@@ -182,7 +182,7 @@
    "id": "dhal",
    "lettre": "ذ",
    "nom": "dhal",
-   "oreille": "z",
+   "oreille": "d",
    "famille": "coin",
    "lie": false,
    "lecon": "arabe-lettres-dal-dhal",
@@ -358,7 +358,7 @@
    "id": "dha",
    "lettre": "ظ",
    "nom": "dha",
-   "oreille": "z",
+   "oreille": "d",
    "famille": "boucle-baton",
    "lie": true,
    "lecon": "arabe-lettres-sad-dad-ta-dha",
@@ -506,7 +506,7 @@
    },
    "points": 0,
    "ou": null,
-   "forme": "un grand crochet"
+   "forme": "un grand bâton avec un crochet en bas"
   },
   {
    "id": "mim",
@@ -528,14 +528,14 @@
    },
    "points": 0,
    "ou": null,
-   "forme": "une petite boule avec une queue"
+   "forme": "une petite boule avec une queue tout droit"
   },
   {
    "id": "nun",
    "lettre": "ن",
    "nom": "noun",
    "oreille": "n",
-   "famille": "barque",
+   "famille": "bol",
    "lie": true,
    "lecon": "arabe-lettres-kaf-lam-mim-nun",
    "syllabes": {
@@ -594,14 +594,14 @@
    },
    "points": 0,
    "ou": null,
-   "forme": "une petite tête avec une queue"
+   "forme": "une petite boucle avec une queue, comme une virgule"
   },
   {
    "id": "ya",
    "lettre": "ي",
    "nom": "ya",
    "oreille": "y",
-   "famille": "barque",
+   "famille": "bol",
    "lie": true,
    "lecon": "arabe-lettres-ha-waw-ya",
    "syllabes": {

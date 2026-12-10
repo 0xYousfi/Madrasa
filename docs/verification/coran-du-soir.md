@@ -41,3 +41,5 @@
 - [ ] Al-Fil : « voulait détruire la Kaaba » vient du tafsir (l'armée d'Abraha), pas du texte de la sourate.
 - [ ] Numéros des hadiths cités (Abu Mas'ud al-Ansari : fin d'al-Baqara ; Ibn 'Abbas : Al 'Imran 190 la nuit).
 - [ ] Récitation et traduction des passages : elles arrivent au prochain passage de GitHub Actions (« Récupérer la récitation et la traduction du Coran »). En attendant, l'appli affiche « arrive bientôt ».
+
+- Recette étape 1 (10 décembre 2026, lot textes) : messages ramenés à 15 mots par phrase (soirs 93, 17:23, 20:25, 31:18, 106, 21:87, 110, 107, 3:190, 2:285) ; 31:18 sans « ne sois pas fier » (accord) ; 109 : « Ma religion, c'est l'islam. »

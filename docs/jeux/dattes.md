@@ -43,7 +43,7 @@ Le niveau atteint et le record (le plus de dattes) à chaque niveau.
 Ce qui n'allait pas sur téléphone : la couronne du palmier débordait sur le titre, un grand vide sans repère, une seule information (le nombre dans le panier), rien quand une datte tombe à terre, et des parties trop longues (20 objets).
 
 - **En haut, un bandeau clair** : « 5 / 13 dattes » avec une barre jusqu'à l'objectif (verte quand il est atteint), les **2 cailloux permis** (gris, puis rouges quand on en touche un), et « reste N ».
-- **La consigne de victoire dès le départ** : « attrape presque toutes les dattes (8 sur 10), et touche 2 cailloux au plus ».
+- **La consigne de victoire dès le départ** : « attrape presque toutes les dattes (80 % des dattes du niveau), et touche 2 cailloux au plus ».
 - **Le décor tient dans l'aire de jeu** : un palmier avec son tronc et ses grappes, le sable, le panier posé au sol.
 - **Plus gros** : dattes de 30 px de rayon, 70 px autour du doigt pour les attraper.
 - **Des retours à chaque geste** : « +1 » qui s'envole, la datte qui saute dans le panier ; une datte ratée se pose sur le sable puis s'efface ; « Oups, un caillou ! » dans une bulle lisible.

@@ -87,3 +87,5 @@
 | Qui a fait le bien aujourd'hui ? (`compagnons`) | **Muslim 1028** (les quatre bonnes actions d'Abou Bakr en un jour, vérifié par recherche) | — | Rien de nouveau |
 
 **Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-huppe papi-younous-peuple papi-issa-oiseaux papi-souraqa papi-tronc papi-portes papi-abou-bakr`.
+
+- Recette étape 1 (10 décembre 2026, lot textes) : toutes les phrases ramenées à 15 mots au plus (27 histoires) ; papi-younous-peuple : « Alors, n'attends pas pour demander pardon à Allah » ; papi-al-amin aligné sur la leçon corrigée ; papi-portes et papi-abou-bakr : intentions prêtées retirées. Voix medias/audio/soir/<id>.mp3 à refaire.

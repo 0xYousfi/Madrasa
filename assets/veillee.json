@@ -16,7 +16,7 @@
     {
       "id": "bilan",
       "titre": "Le petit bilan",
-      "intro": "Ce soir, on fait le point avec papa ou maman : ma journée, mon cœur, et ma bonne intention pour demain."
+      "intro": "Ce soir, on fait le point avec papa ou maman. Ma journée, mon cœur, et ma bonne intention pour demain."
     },
     {
       "id": "invocations",
@@ -33,40 +33,40 @@
       "demain": "Demain, inch'Allah",
       "bravo": "Bravo ! Papa ou maman pourra la valider : une fleur poussera sur ton arbre.",
       "plus_tard": "D'accord : demain, tu pourras la faire.",
-      "aucune": "Raconte ta journée à papa ou maman : ce que tu as fait, ce que tu as aimé."
+      "aucune": "Raconte ta journée à papa ou maman. Ce que tu as fait, ce que tu as aimé."
     },
     "coeur": {
       "titre": "Mon cœur ce soir",
-      "question": "Et ton cœur, ce soir ? Touche le visage qui te ressemble."
+      "question": "Et dans ton cœur, ce soir ? Touche ce que tu ressens."
     },
     "coeurs": [
       {
         "id": "content",
-        "nom": "Content",
+        "nom": "Joie",
         "icone": "content",
         "couleur": "F4C542",
-        "phrase": "Tu es content ? Dis « al-hamdu lillah » : merci, Allah ! Puis raconte ce qui t'a rendu heureux."
+        "phrase": "De la joie ? Dis « al-hamdu lillah » : merci, Allah ! Puis raconte ce qui t'a fait plaisir."
       },
       {
         "id": "fatigue",
-        "nom": "Fatigué",
+        "nom": "Fatigue",
         "icone": "fatigue",
         "couleur": "A99BE0",
-        "phrase": "Tu es fatigué ? Ton corps a bien travaillé aujourd'hui. C'est l'heure de bien dormir."
+        "phrase": "De la fatigue ? Ton corps a bien travaillé aujourd'hui. C'est l'heure de bien dormir."
       },
       {
         "id": "triste",
-        "nom": "Triste",
+        "nom": "Tristesse",
         "icone": "triste",
         "couleur": "6FA8DC",
-        "phrase": "Tu es triste ? Raconte à papa ou maman ce qui s'est passé. Tu peux aussi le dire à Allah : Il entend tout."
+        "phrase": "De la tristesse ? Raconte à papa ou maman ce qui s'est passé. Tu peux aussi le dire à Allah : Il entend tout."
       },
       {
         "id": "fache",
-        "nom": "Fâché",
+        "nom": "Colère",
         "icone": "fache",
         "couleur": "E8705F",
-        "phrase": "Tu es fâché ? Respire doucement, puis raconte. Demain, on peut pardonner, ou demander pardon."
+        "phrase": "De la colère ? Respire doucement, puis raconte. Demain, on peut pardonner, ou demander pardon."
       }
     ],
     "parler": {
@@ -148,7 +148,7 @@
     {
       "id": "trois-sourates",
       "titre": "Les trois dernières sourates dans les mains",
-      "geste": "Joins tes mains, souffle doucement dedans, récite al-Ikhlas, al-Falaq et an-Nas, puis passe tes mains sur ton corps. Trois fois.",
+      "geste": "Joins tes mains, et souffle doucement dedans. Récite al-Ikhlas, al-Falaq et an-Nas. Puis passe tes mains sur ton corps. Trois fois.",
       "sourates": [
         112,
         113,
@@ -160,7 +160,7 @@
     {
       "id": "ayat-al-kursi",
       "titre": "Ayat al-Kursi",
-      "geste": "Avant de dormir, on récite Ayat al-Kursi. Écoute-le, et répète doucement.",
+      "geste": "Avant de dormir, on récite Ayat al-Kursi. Écoute-la, et répète doucement.",
       "verset": "Sourate al-Baqara (2), verset 255",
       "source": "Sahih al-Bukhari, hadith d'Abu Hurayra",
       "note": "Numéro du hadith à vérifier par le comité. Récitation (al-Hudhaify) et traduction officielle récupérées par tools/sources_coran.py."

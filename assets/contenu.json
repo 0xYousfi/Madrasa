@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-10",
  "schema": 1,
- "taille_totale": 10364991,
+ "taille_totale": 10379982,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -11,8 +11,8 @@
   },
   {
    "chemin": "assets/arabe/lettres.json",
-   "taille": 10592,
-   "empreinte": "cf172523435f8d06"
+   "taille": 11227,
+   "empreinte": "0daf697170509993"
   },
   {
    "chemin": "assets/arabe/mots.json",
@@ -21,183 +21,183 @@
   },
   {
    "chemin": "assets/arabe/questions.json",
-   "taille": 27266,
-   "empreinte": "65564d980ad02940"
+   "taille": 27288,
+   "empreinte": "3cddf5550d5ce412"
   },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
-   "taille": 44426,
-   "empreinte": "3e1820f30532359c"
+   "taille": 44739,
+   "empreinte": "80411099b844ee46"
   },
   {
    "chemin": "assets/audio/bilan/coeur-fache.mp3",
-   "taille": 48344,
-   "empreinte": "5d315cb77139ff3e"
+   "taille": 51792,
+   "empreinte": "fca6e216bc512a38"
   },
   {
    "chemin": "assets/audio/bilan/coeur-fatigue.mp3",
-   "taille": 38940,
-   "empreinte": "e81c41c7870bf6a0"
+   "taille": 37373,
+   "empreinte": "0dff22023a8cae38"
   },
   {
    "chemin": "assets/audio/bilan/coeur-triste.mp3",
-   "taille": 45993,
-   "empreinte": "d1c9ba871b716c6d"
+   "taille": 48971,
+   "empreinte": "1a10fdb7571756ea"
   },
   {
    "chemin": "assets/audio/bilan/coeur.mp3",
-   "taille": 27969,
-   "empreinte": "9121bb3d0006615a"
+   "taille": 26245,
+   "empreinte": "ea92462414601290"
   },
   {
    "chemin": "assets/audio/bilan/coucher-fr.mp3",
-   "taille": 18408,
-   "empreinte": "5acf8dd96d1548a4"
+   "taille": 19505,
+   "empreinte": "f4ebf75df3ab5182"
   },
   {
    "chemin": "assets/audio/bilan/intention-bismillah.mp3",
-   "taille": 15587,
-   "empreinte": "ed39490944c14230"
+   "taille": 16997,
+   "empreinte": "69d9125088ff391d"
   },
   {
    "chemin": "assets/audio/bilan/intention-eau.mp3",
-   "taille": 11825,
-   "empreinte": "5924d4dc71e3af8e"
+   "taille": 11355,
+   "empreinte": "66026a7d18fc5ae3"
   },
   {
    "chemin": "assets/audio/bilan/intention-hadith-fr.mp3",
    "taille": 17781,
-   "empreinte": "3857119393b502b8"
+   "empreinte": "a68e5545d8ed89ca"
   },
   {
    "chemin": "assets/audio/bilan/intention-invocation.mp3",
-   "taille": 15117,
-   "empreinte": "63051dfdb4600eba"
+   "taille": 15273,
+   "empreinte": "8717668db6054641"
   },
   {
    "chemin": "assets/audio/bilan/intention-merci.mp3",
-   "taille": 14646,
-   "empreinte": "6e1e9d71db45a9f1"
+   "taille": 14019,
+   "empreinte": "496d8e4bcbd32b31"
   },
   {
    "chemin": "assets/audio/bilan/intention-partager.mp3",
-   "taille": 13706,
-   "empreinte": "32a23d846e9a96e2"
+   "taille": 13392,
+   "empreinte": "825c10a2ec028a6e"
   },
   {
    "chemin": "assets/audio/bilan/intention-ranger.mp3",
    "taille": 10885,
-   "empreinte": "8a5315c8a9db19eb"
+   "empreinte": "ac91e19ebc6fa532"
   },
   {
    "chemin": "assets/audio/bilan/intention-salam.mp3",
-   "taille": 13392,
-   "empreinte": "df4d3d53a4278cde"
+   "taille": 12609,
+   "empreinte": "0ff0e1b5929f2b16"
   },
   {
    "chemin": "assets/audio/bilan/intention-sourire.mp3",
-   "taille": 10885,
-   "empreinte": "722a4e5f5765c5fd"
+   "taille": 10571,
+   "empreinte": "9aa10e7ed7e940e3"
   },
   {
    "chemin": "assets/audio/bilan/intention-table.mp3",
-   "taille": 13706,
-   "empreinte": "a98ec0f318c26235"
+   "taille": 12766,
+   "empreinte": "4bfb371d71d1ec26"
   },
   {
    "chemin": "assets/audio/bilan/intention.mp3",
-   "taille": 14803,
-   "empreinte": "d6fb1730d126f95a"
+   "taille": 13549,
+   "empreinte": "04899735a3112d24"
   },
   {
    "chemin": "assets/audio/bilan/journee-aucune.mp3",
-   "taille": 29066,
-   "empreinte": "57ca86911cfe2e2b"
+   "taille": 35806,
+   "empreinte": "35f20b835a7b8065"
   },
   {
    "chemin": "assets/audio/bilan/journee-bravo.mp3",
-   "taille": 37373,
-   "empreinte": "5990d0ab140844f1"
+   "taille": 35492,
+   "empreinte": "c188aec3728d69ca"
   },
   {
    "chemin": "assets/audio/bilan/journee-plus-tard.mp3",
-   "taille": 19505,
-   "empreinte": "4cfca43d17926e2a"
+   "taille": 18721,
+   "empreinte": "d9890137a52821af"
   },
   {
    "chemin": "assets/audio/bilan/journee.mp3",
-   "taille": 30947,
-   "empreinte": "69b8010211379b4f"
+   "taille": 32044,
+   "empreinte": "e59e883eef9709c2"
   },
   {
    "chemin": "assets/audio/bilan/question-0.mp3",
-   "taille": 15430,
-   "empreinte": "c96a1b7ad692e517"
+   "taille": 15587,
+   "empreinte": "ae8f0c407252a161"
   },
   {
    "chemin": "assets/audio/bilan/question-1.mp3",
-   "taille": 14333,
-   "empreinte": "6e7b71ecb2169306"
+   "taille": 14490,
+   "empreinte": "0be64b2ab7cf6df9"
   },
   {
    "chemin": "assets/audio/bilan/question-2.mp3",
-   "taille": 14019,
-   "empreinte": "2d245270688f1df4"
+   "taille": 14960,
+   "empreinte": "310dff3f0342db13"
   },
   {
    "chemin": "assets/audio/bilan/question-3.mp3",
-   "taille": 19975,
-   "empreinte": "3681fbcd53e56bd7"
+   "taille": 20759,
+   "empreinte": "6973d676222b0d81"
   },
   {
    "chemin": "assets/audio/bilan/question-4.mp3",
-   "taille": 11198,
-   "empreinte": "98b13bd628042734"
+   "taille": 12139,
+   "empreinte": "fd6dafb574dd939a"
   },
   {
    "chemin": "assets/audio/bilan/question-5.mp3",
-   "taille": 23894,
-   "empreinte": "63174e57851ff1ba"
+   "taille": 24207,
+   "empreinte": "f6226bd69439913f"
   },
   {
    "chemin": "assets/audio/bilan/question-6.mp3",
-   "taille": 12766,
-   "empreinte": "b105960614060859"
+   "taille": 13706,
+   "empreinte": "4edba51847dafe06"
   },
   {
    "chemin": "assets/audio/bilan/question-7.mp3",
-   "taille": 15430,
-   "empreinte": "4b38384d476bd395"
+   "taille": 14333,
+   "empreinte": "de0962f8d7bb9d0e"
   },
   {
    "chemin": "assets/audio/bilan/question-8.mp3",
-   "taille": 13392,
-   "empreinte": "7e0d69db44af6c15"
+   "taille": 12609,
+   "empreinte": "ec25ad8a4813d21c"
   },
   {
    "chemin": "assets/audio/bilan/question-9.mp3",
-   "taille": 23110,
-   "empreinte": "3c8c4f108931390f"
+   "taille": 23267,
+   "empreinte": "06614e23705f7c50"
   },
   {
    "chemin": "assets/audio/bilan/veillee-bilan.mp3",
-   "taille": 48658,
-   "empreinte": "2efe829654acc111"
+   "taille": 53203,
+   "empreinte": "572fea16b3b5e9e3"
   },
   {
    "chemin": "assets/audio/bilan/veillee-coran.mp3",
-   "taille": 46934,
-   "empreinte": "44b81bcf4c7285c0"
+   "taille": 46620,
+   "empreinte": "87b6611df5024581"
   },
   {
    "chemin": "assets/audio/bilan/veillee-histoire.mp3",
-   "taille": 51792,
-   "empreinte": "179a6b55bf4a919d"
+   "taille": 52733,
+   "empreinte": "d168396198f33403"
   },
   {
    "chemin": "assets/audio/bilan/veillee-invocations.mp3",
-   "taille": 53360,
-   "empreinte": "8770442950b57c3a"
+   "taille": 53517,
+   "empreinte": "71c93b8dc0244887"
   },
   {
    "chemin": "assets/audio/chapitres/chapitre-arbre-fleurs.mp3",
@@ -886,8 +886,8 @@
   },
   {
    "chemin": "assets/coran_du_soir.json",
-   "taille": 13653,
-   "empreinte": "a402f375cc06f28e"
+   "taille": 13627,
+   "empreinte": "dc14de7a526a2076"
   },
   {
    "chemin": "assets/frise.json",
@@ -896,8 +896,8 @@
   },
   {
    "chemin": "assets/histoires_soir.json",
-   "taille": 64493,
-   "empreinte": "9dbca8aa5f54c5f9"
+   "taille": 64341,
+   "empreinte": "466dcb5d0d8d225a"
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
@@ -951,8 +951,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-lettres-jim-ha-kha.json",
-   "taille": 3108,
-   "empreinte": "3b634982f720f3ea"
+   "taille": 3155,
+   "empreinte": "2ae7eead20b3466a"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-kaf-lam-mim-nun.json",
@@ -1141,8 +1141,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
-   "taille": 4240,
-   "empreinte": "03e3cb6d10bb70ce"
+   "taille": 4276,
+   "empreinte": "0733fef6e623b9a1"
   },
   {
    "chemin": "assets/lessons/coran-al-humaza.json",
@@ -1156,8 +1156,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-kafirun.json",
-   "taille": 4257,
-   "empreinte": "2f395f589157e1eb"
+   "taille": 4223,
+   "empreinte": "ffea9706495767d2"
   },
   {
    "chemin": "assets/lessons/coran-al-kawthar.json",
@@ -1211,8 +1211,8 @@
   },
   {
    "chemin": "assets/lessons/coran-issa-maryam.json",
-   "taille": 4126,
-   "empreinte": "2ecc4d8be8c21e4f"
+   "taille": 4138,
+   "empreinte": "9b4f6d0306a4a81e"
   },
   {
    "chemin": "assets/lessons/coran-luqman.json",
@@ -1466,8 +1466,8 @@
   },
   {
    "chemin": "assets/lessons/sira-grand-pardon.json",
-   "taille": 4438,
-   "empreinte": "30e4931dcd7bdaad"
+   "taille": 4443,
+   "empreinte": "334f036384c717cf"
   },
   {
    "chemin": "assets/lessons/sira-grotte-hira.json",
@@ -1521,8 +1521,8 @@
   },
   {
    "chemin": "assets/lessons/sira-quatre-compagnons.json",
-   "taille": 4355,
-   "empreinte": "30c579fdbe078fa2"
+   "taille": 4387,
+   "empreinte": "42773dbaede4b70a"
   },
   {
    "chemin": "assets/lessons/sira-taif.json",
@@ -1741,8 +1741,8 @@
   },
   {
    "chemin": "assets/veillee.json",
-   "taille": 7447,
-   "empreinte": "76f8ebccdab9769d"
+   "taille": 7441,
+   "empreinte": "fa7ad89858fcd132"
   }
  ]
 }

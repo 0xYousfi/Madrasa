@@ -27,3 +27,5 @@ Retirés avant écriture : l'ange devant Maryam (pas de représentation), les re
 - [ ] « Sans papa » : formulation pour 6-7 ans de 3:47 et 19:20.
 - [ ] 19:35 réservé au conseil aux parents.
 - [ ] Traduction à choisir.
+
+- Recette étape 1 (10 décembre 2026, lot textes) : « Allah lui a dit de manger des dattes » → « Une voix lui a dit… » (19:24 : on l'appela d'en dessous d'elle), dans l'histoire et les 3 retours de la révision 1. Voix réplique 07 corrigée ; vidéo à refaire.

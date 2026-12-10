@@ -25,3 +25,5 @@ Retiré avant écriture : « une année toi, une année nous » (détail d'une a
 - [ ] Le titre « al-Kafirun » n'est pas traduit dans l'histoire (pour éviter un mot dur pour les camarades) ; à valider.
 - [ ] Al-Mumtahana (60), 8 pour la bonté envers les non-musulmans qui ne nous combattent pas.
 - [ ] Passage d'Ibn Hicham à vérifier.
+
+- Recette étape 1 (10 décembre 2026, lot textes) : le retour de « Je refuse de jouer avec lui » ne s'appuie plus sur 109:6 → « Allah aime ceux qui sont justes. Avec ce voisin, on reste juste et bon. Que fais-tu ? » (60:8). Le message du Coran du soir (109) devient « Ma religion, c'est l'islam. »

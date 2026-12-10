@@ -14,3 +14,5 @@
 | Les neuf bonnes intentions (aider, bismillah, sourire, salam, ranger, merci, partager, invocation, eau) | Cadre | Gestes déjà vus dans les leçons | — |
 
 **Règle :** tant que le comité n'a pas validé, la veillée reste au statut « brouillon » dans `assets/veillee.json`.
+
+- Recette étape 1 (10 décembre 2026, lot textes) : le cœur du soir sans accord de genre (Joie, Fatigue, Tristesse, Colère ; « De la joie ? »…), « Touche ce que tu ressens », phrases de 15 mots au plus, « Écoute-la » (Ayat al-Kursi). Voix assets/audio/bilan/ à refaire : coeur, coeur-*, veillee-bilan, journee-aucune.

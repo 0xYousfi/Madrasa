@@ -20,7 +20,7 @@ Tawakkul : se fier à Allah, qui protège.
   - Une grande armée (faux)
   - **Des oiseaux, par groupes (bonne réponse)**
   - D'autres éléphants (faux)
-- **Mission :** Aujourd'hui, récite al-Fil avec Papa ou Maman. Et quand tu te sens petit, dis-toi : Allah me protège.
+- **Mission :** Aujourd'hui, récite al-Fil avec Papa ou Maman. Et quand les autres te paraissent très grands et très forts, dis-toi : Allah me protège.
 - **Conseil aux parents :** Bien plus tard, à al-Hudaybiya, la chamelle du Prophète ﷺ s'est arrêtée près de La Mecque. Il a dit qu'elle était retenue par Celui qui a retenu l'éléphant (al-Bukhari 2731). Restez sur la protection d'Allah, sans détailler le sort de l'armée.
 - **Illustration :** Des vols d'oiseaux dans le ciel au-dessus de la Kaaba (aucun personnage).
 
@@ -43,3 +43,5 @@ Détail phrase par phrase : `docs/verification/coran-al-fil.md`. Revue : `docs/r
 ## Décision
 - [ ] Validée par : ……  le : ……
 - [ ] À corriger : ……
+
+- Recette étape 1 (10 décembre 2026, lot textes) : mission « quand tu te sens petit » (accord de genre) → « quand les autres te paraissent très grands et très forts ».

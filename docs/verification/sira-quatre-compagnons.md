@@ -26,3 +26,5 @@ Retirés avant écriture : les morts des califes, les conflits, et le contexte g
 - [ ] Une qualité par compagnon, chacune liée à un hadith authentique.
 - [ ] Khaybar : seul l'éloge est cité, pas le combat.
 - [ ] Aucun conflit entre compagnons.
+
+- Recette étape 1 (10 décembre 2026, lot textes) : « Le Prophète ﷺ l'a vu en rêve boire du lait » → « En rêve, le Prophète ﷺ a bu du lait. Puis il en a donné le reste à 'Umar : c'était le savoir. » (Bukhari 82). Voix tools/voix réplique 06 corrigée ; vidéo à refaire.

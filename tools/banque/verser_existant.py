@@ -6,13 +6,18 @@ Chaque question reçoit un fait provisoire (cree_par = 'versement') : les vrais 
 seront extraits leçon par leçon à l'étape 5.
 
 Lancer depuis la racine du dépôt :  python3 tools/banque/verser_existant.py
+Mise à jour après des corrections de l'appli :  python3 tools/banque/verser_existant.py --maj <nom>
+  écrit supabase/donnees/<nom>.sql : les textes changés sont mis à jour (les questions restent
+  validées, la base garde la version et l'historique), les questions disparues passent « refusee ».
 """
+import sys
 import json
 import re
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
-SORTIE = RACINE / 'supabase' / 'donnees' / '0001_existant.sql'
+MAJ = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == '--maj' else None
+SORTIE = RACINE / 'supabase' / 'donnees' / ((MAJ or '0001_existant') + '.sql')
 
 
 def q(t):
@@ -70,6 +75,7 @@ def main():
               "set local banque.versement = 'oui';", '']
     nb = {'lecons': 0, 'lecon': 0, 'revision': 0, 'atelier': 0}
     types = {}
+    vus = []
 
     def lecon(id_, titre, univers, niveau, ordre):
         lignes.append(
@@ -88,10 +94,21 @@ def main():
         lignes.append(
             'insert into public.questions (id, lecon, reserve, atelier, type, difficulte, enonce, affiche, vrai, etapes, retour, fait_principal, origine) values '
             f'({q(id_)}, {q(lec)}, {q(reserve)}, {q(atelier)}, {q(t)}, {difficulte}, {q(enonce)}, {q(affiche)}, {q(vrai)}, '
-            f"{tableau(etapes) if etapes else 'null'}, {q(retour)}, {q(fait)}, 'appli') on conflict (id) do nothing;")
+            f"{tableau(etapes) if etapes else 'null'}, {q(retour)}, {q(fait)}, 'appli') on conflict (id) do "
+            + ("update set type = excluded.type, difficulte = excluded.difficulte, enonce = excluded.enonce, affiche = excluded.affiche, "
+               "vrai = excluded.vrai, etapes = excluded.etapes, retour = excluded.retour "
+               "where (questions.type, questions.difficulte, questions.enonce, questions.affiche, questions.vrai, questions.etapes, questions.retour) "
+               "is distinct from (excluded.type, excluded.difficulte, excluded.enonce, excluded.affiche, excluded.vrai, excluded.etapes, excluded.retour);"
+               if MAJ else 'nothing;'))
+        vus.append(id_)
+        if MAJ:
+            lignes.append(f'delete from public.reponses where question = {q(id_)} and rang > {len(reponses)};')
         for i, (texte, bonne, ret) in enumerate(reponses, 1):
-            lignes.append(f'insert into public.reponses values ({q(id_)}, {i}, {q(texte)}, {q(bonne)}, {q(ret)}) on conflict do nothing;')
-        lignes.append(f"update public.questions set statut = 'validee' where id = {q(id_)} and statut = 'proposee';")
+            lignes.append(f'insert into public.reponses values ({q(id_)}, {i}, {q(texte)}, {q(bonne)}, {q(ret)}) on conflict (question, rang) do '
+                          + ('update set texte = excluded.texte, correcte = excluded.correcte, retour = excluded.retour '
+                             'where (reponses.texte, reponses.correcte, reponses.retour) is distinct from (excluded.texte, excluded.correcte, excluded.retour);'
+                             if MAJ else 'nothing;'))
+        lignes.append(f"update public.questions set statut = 'validee' where id = {q(id_)} and statut in ('proposee', 'a_valider');")
         nb[reserve] += 1
 
     for f in sorted((RACINE / 'assets/lessons').glob('*.json')):
@@ -129,6 +146,9 @@ def main():
                      None, [(c, k == x['bon'], x['explication']) for k, c in enumerate(x['choix'])],
                      'Programme d\'arabe (docs/arabe/programme.md)')
 
+    if MAJ:
+        lignes.append("update public.questions set statut = 'refusee' where origine = 'appli' and statut <> 'refusee' and id not in ("
+                      + ', '.join(q(i) for i in vus) + ');')
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     SORTIE.write_text('\n'.join(lignes) + '\n')
     print(f"{SORTIE.relative_to(RACINE)} : {nb['lecons']} leçons et ateliers, "

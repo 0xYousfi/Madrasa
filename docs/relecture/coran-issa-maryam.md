@@ -15,7 +15,7 @@ Tawhid : Issa est un grand prophète, le serviteur d'Allah.
 ## Texte de la leçon
 - **Valeur :** Tawhid, Issa est un grand prophète, le serviteur d'Allah.
 - **Situation :** {enfant}, Maman te montre une photo de toi bébé. Tu ne savais même pas parler !
-- **Histoire :** Maryam était une femme très pieuse. Allah l'avait choisie parmi toutes les femmes. Allah lui a annoncé qu'elle aurait un bébé, sans papa. C'est un miracle : quand Allah veut une chose, Il dit « Sois », et elle est. Maryam a mis au monde son bébé, Issa, sous un palmier. Allah lui a dit de manger des dattes et de boire l'eau d'un ruisseau. Quand les gens ont posé des questions, Maryam a montré le bébé. Et le bébé a parlé ! Il a dit : je suis le serviteur d'Allah. Il m'a donné le Livre, et Il a fait de moi un prophète. Issa est le serviteur d'Allah et Son prophète.
+- **Histoire :** Maryam était une femme très pieuse. Allah l'avait choisie parmi toutes les femmes. Allah lui a annoncé qu'elle aurait un bébé, sans papa. C'est un miracle : quand Allah veut une chose, Il dit « Sois », et elle est. Maryam a mis au monde son bébé, Issa, sous un palmier. Une voix lui a dit de manger des dattes et de boire l'eau d'un ruisseau. Quand les gens ont posé des questions, Maryam a montré le bébé. Et le bébé a parlé ! Il a dit : je suis le serviteur d'Allah. Il m'a donné le Livre, et Il a fait de moi un prophète. Issa est le serviteur d'Allah et Son prophète.
 - **Question :** « Qu'a dit le bébé Issa quand il a parlé ? »
   - Ô mon père, j'ai vu onze étoiles (faux)
   - **Je suis le serviteur d'Allah (bonne réponse)**

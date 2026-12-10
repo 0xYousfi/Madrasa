@@ -16,7 +16,7 @@
     "illustration": "kaaba_lumiere",
     "illustration_alt": "La Kaaba au matin, dans une lumière douce"
   },
-  "story": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les a fait tomber. Il disait : la vérité est venue, le faux a disparu. Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. **Même quand c'est moi qui gagne, je choisis de pardonner.**",
+  "story": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les frappait avec un bâton. Il disait : la vérité est venue, le faux a disparu. Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. **Même quand c'est moi qui gagne, je choisis de pardonner.**",
   "sources": [
     {
       "type": "hadith",
@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que disait le Prophète ﷺ en faisant tomber les idoles, à La Mecque ?",
+      "prompt": "Que disait le Prophète ﷺ en frappant les idoles avec un bâton ?",
       "choices": [
         {
           "text": "La vérité est venue, le faux a disparu",

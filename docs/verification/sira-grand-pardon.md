@@ -27,3 +27,5 @@ Retirés avant écriture : les exceptions au pardon général et les combats de 
 - [ ] « Allez, vous êtes libres » : Ibn Hicham, chaîne à vérifier.
 - [ ] « Presque sans combat » : quelques accrochages ne sont pas racontés.
 - [ ] Bukhari 4287 : le bâton n'est pas mentionné (« les a fait tomber »).
+
+- Recette étape 1 (10 décembre 2026, lot textes) : « les a fait tomber » → « les frappait avec un bâton » (Bukhari 4287), dans l'histoire et la révision 1. Voix réplique 05 corrigée ; vidéo à refaire (l'animation montre encore les idoles qui tombent).
