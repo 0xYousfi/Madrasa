@@ -1,0 +1,22 @@
+{
+ "01": "[[[\"fr\", \"Papi récite la sourate\"], [\"enreg\", \"an_nas\", \"an-Nass\"], [\"fr\", \".\"], [\"coran\", \"114001\"], [\"fr\", \"Tu lis ce mot avec lui, mais tu entends\"], [\"enreg\", \"an_nas\", \"an-nass\"], [\"fr\", \". Où est passé le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"?\"]], []]",
+ "02": "[[[\"fr\", \"Tu connais\"], [\"enreg\", \"shams\", \"chamss\"], [\"fr\", \", un soleil.\"]], []]",
+ "03": "[[[\"fr\", \"Ajoute\"], [\"enreg\", \"al\", \"al\"], [\"fr\", \"devant, puis regarde la lettre juste après :\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \".\"]], []]",
+ "04": "[[[\"fr\", \"Sur\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \", il y a une\"], [\"enreg\", \"shadda\", \"chadda\"], [\"fr\", \", le petit w.\"]], []]",
+ "05": "[[[\"fr\", \"Et sur le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"?\"]], []]",
+ "06": "[[[\"fr\", \"Aucun signe !\"]], []]",
+ "07": "[[[\"fr\", \"Alors, comment lire ce mot, à ton avis ?\"]], []]",
+ "08": "[[[\"fr\", \"Le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"se tait, et\"], [\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \"se dit deux fois :\"], [\"enreg\", \"ash_shams\", \"ach-chamss\"], [\"fr\", \", le soleil.\"]], []]",
+ "09": "[[[\"fr\", \"On ne dit pas : al-chamss ! Le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"est écrit, mais on ne l'entend pas.\"]], []]",
+ "10": "[[[\"enreg\", \"lettre_shin\", \"chine\"], [\"fr\", \"est une lettre solaire, comme dans\"], [\"enreg\", \"ash_shams\", \"ach-chamss\"], [\"fr\", \".\"]], []]",
+ "11": "[[[\"fr\", \"Tu en lis déjà dans le Coran.\"]], []]",
+ "12": "[[[\"fr\", \"Dans la sourate\"], [\"enreg\", \"an_nas\", \"an-Nass\"], [\"fr\", \":\"], [\"enreg\", \"an_nas\", \"an-nass\"], [\"fr\", \", les gens.\"]], []]",
+ "13": "[[[\"fr\", \"Dans\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \":\"], [\"enreg\", \"as_samad\", \"as-samad\"], [\"fr\", \".\"]], []]",
+ "14": "[[[\"fr\", \"Le repère ne change pas : regarde la lettre juste après\"], [\"enreg\", \"al\", \"al\"], [\"fr\", \".\"]], []]",
+ "15": "[[[\"fr\", \"Le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"porte un\"], [\"enreg\", \"sukun\", \"soukoune\"], [\"fr\", \"?\"]], []]",
+ "16": "[[[\"fr\", \"On l'entend : c'est une lettre lunaire.\"]], []]",
+ "17": "[[[\"fr\", \"La lettre d'après porte une\"], [\"enreg\", \"shadda\", \"chadda\"], [\"fr\", \"?\"]], []]",
+ "18": "[[[\"fr\", \"Le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"se tait : c'est une lettre solaire.\"]], []]",
+ "19": "[[[\"fr\", \"Une\"], [\"enreg\", \"shadda\", \"chadda\"], [\"fr\", \"après\"], [\"enreg\", \"al\", \"al\"], [\"fr\", \": le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"se tait !\"]], []]",
+ "20": "[[[\"fr\", \"Pourquoi lit-on\"], [\"enreg\", \"an_nas\", \"an-nass\"], [\"fr\", \", sans le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \"?\"]], []]"
+}

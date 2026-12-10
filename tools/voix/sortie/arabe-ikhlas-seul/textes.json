@@ -1,0 +1,18 @@
+{
+ "01": "[[[\"fr\", \"Tu récites\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \"par cœur.\"], [\"coran\", \"112001\"], [\"coran\", \"112002\"], [\"coran\", \"112003\"], [\"coran\", \"112004\"], [\"fr\", \"Mais saurais-tu la lire, mot à mot, dans le mous'haf ? Ses petits signes ne sont pas ceux de l'école.\"]], []]",
+ "02": "[[[\"fr\", \"Ouvre la sourate\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \": aujourd'hui, tu ne la récites pas, tu la lis.\"]], []]",
+ "03": "[[[\"fr\", \"Le mous'haf, le livre du Coran, a ses petits signes à lui.\"]], []]",
+ "04": "[[[\"fr\", \"Regarde\"], [\"enreg\", \"qul\", \"koul\"], [\"fr\", \": sur le\"], [\"enreg\", \"lettre_lam\", \"lam\"], [\"fr\", \", un petit signe.\"]], []]",
+ "05": "[[[\"fr\", \"C'est le\"], [\"enreg\", \"sukun\", \"soukoune\"], [\"fr\", \"du mous'haf : la lettre se repose, comme avant.\"]], []]",
+ "06": "[[[\"fr\", \"Maintenant, regarde ce mot : l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"porte un petit signe.\"]], []]",
+ "07": "[[[\"fr\", \"Que fait cet alif, à ton avis ?\"]], []]",
+ "08": "[[[\"fr\", \"Quand un mot vient juste avant, il se tait :\"], [\"enreg\", \"houwa_llahu\", \"houwa llahou\"], [\"fr\", \".\"]], []]",
+ "09": "[[[\"fr\", \"Et au bout du verset ?\"]], []]",
+ "10": "[[[\"fr\", \"On s'arrête : la dernière lettre perd sa voyelle.\"]], []]",
+ "11": "[[[\"enreg\", \"ahadun\", \"ahadoune\"], [\"fr\", \"devient\"], [\"enreg\", \"ahad_arret\", \"ahad\"], [\"fr\", \", et\"], [\"enreg\", \"as_samadu\", \"as-samadou\"], [\"fr\", \"devient\"], [\"enreg\", \"as_samad\", \"as-samad\"], [\"fr\", \".\"]], []]",
+ "12": "[[[\"fr\", \"Dans le dernier verset, deux petits signes sont pour plus tard : écoute le récitant.\"], [\"coran\", \"112004\"]], []]",
+ "13": "[[[\"fr\", \"Pour lire sans aide, écoute un verset, lis-le toi-même, puis réécoute pour vérifier.\"], [\"coran\", \"112003\"], [\"coran\", \"112003\"]], []]",
+ "14": "[[[\"fr\", \"Ensuite, un parent te montre des mots au hasard : tu les lis.\"]], []]",
+ "15": "[[[\"fr\", \"Je ne récite pas : je lis !\"]], []]",
+ "16": "[[[\"fr\", \"Pourquoi lit-on\"], [\"enreg\", \"houwa_llahu\", \"houwa llahou\"], [\"fr\", \", sans dire l'\"], [\"enreg\", \"lettre_alif\", \"alif\"], [\"fr\", \"?\"]], []]"
+}
