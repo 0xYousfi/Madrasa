@@ -22,7 +22,7 @@ from v_fruits_1 import coin
 from v_jeune_arbre_1 import glow, label
 from v_jeune_arbre_2 import lantern
 from v_jeune_arbre_3 import mushaf
-from v_lettres import ORANGE, PECHE, peach
+from v_lettres import ORANGE, PECHE, faconner, peach
 from v_pousse_1 import VIOLET, LAV, SIRA, SIRA_BG
 from v_pousse_2 import BON, BON_BG
 
@@ -336,6 +336,7 @@ def three_words(c, t, d, m):
 
 
 def plan_mots(film):
+    faconner(film.video)
     return [
         ('01_coran', quran_page, ['01', '02', '03'], 0.8, 0.6, dict(top=True)),
         ('02_mots', three_words, ['04', '05', '06', '07', '08', '09'], 0.5, 1.2, dict(top=True)),

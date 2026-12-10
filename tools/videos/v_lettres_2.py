@@ -273,6 +273,7 @@ def plan_voyelles(film):
 
 def plan(video):
     film = Film(video)
+    V.faconner(video)
     if video == 'arabe-lettres-sad-dad-ta-dha':
         return film, plan_lourdes(film)
     if video == 'arabe-voyelles':

@@ -207,18 +207,40 @@ def mecca_arrive(c, t, d, m):
     mecca(c, t, pan=0.2 * clamp01(t / d), warm=0.6, dawn=0.4)
 
 
+def staff(c, x, y, a=255):
+    """Le bâton de l'histoire (Bukhari 4287), seul : il entre par le bord de l'image, rien d'autre n'est dessiné."""
+    dx, dy = 0.55, -1.0
+    c.drawLine(x, y, x + dx * 900, y + dy * 900, paint(0x7A4E2A, a, stroke=14))
+    c.drawLine(x + dx * 6, y + dy * 6, x + dx * 900, y + dy * 900, paint(0x9C6A3E, a, stroke=6))
+
+
+IDOLS = [120 + k * 95 for k in range(12) if not 520 < 120 + k * 95 < 760]
+
+
 def idols(c, t, d, m):
+    """Les idoles restent debout ; le bâton les touche l'une après l'autre (« il les frappait avec un bâton »)."""
     mecca(c, t, warm=0.5)
-    fall = ap(t, m, '05')
-    for k in range(12):
-        x = 120 + k * 95
-        if 520 < x < 760:
-            continue
-        ang = 80 * clamp01(fall * 3 - (k % 4) * 0.4)
-        c.save(); c.translate(x, 600); c.rotate(ang if k % 2 else -ang)
+    n = len(IDOLS)
+    t0 = m['05'][0] if '05' in m else 0.0
+    t1 = m['06'][1] if '06' in m else d
+    p = clamp01((t - t0) / max(0.1, t1 - t0)) * n   # combien d'idoles le bâton a déjà touchées
+    for k, x in enumerate(IDOLS):
+        dt = (p - (k + 0.5)) * (t1 - t0) / n
+        ang = 7 * math.exp(-3.5 * dt) * math.sin(dt * 14) if dt > 0 else 0.0
+        c.save(); c.translate(x, 600); c.rotate(ang)
         rrect(c, -16, -70, 16, 0, 6, 0x8C8C8C)
         c.drawCircle(0, -82, 18, paint(0x8C8C8C))
         c.restore()
+    vis = ap(t, m, '05') * (1 - clamp01((t - t1 + 0.6) / 0.6))
+    if vis > 0:
+        k = min(n - 1, int(p))
+        f = clamp01(p - k)
+        x0 = IDOLS[k] + 18
+        x1 = IDOLS[min(n - 1, k + 1)] + 18
+        hit = clamp01(1 - abs(f - 0.5) * 4)      # le bâton descend au milieu de chaque pas
+        x = lerp(x0, x1, ease(clamp01((f - 0.6) / 0.4))) if f > 0.6 else x0
+        y = 560 - 45 * (1 - hit)
+        staff(c, x, y, int(255 * vis))
     a = ap(t, m, '06')
     if a > 0:
         rrect(c, 290, 210, 990, 300, 20, 0xFFFFFF, a=int(230 * a))
@@ -473,6 +495,46 @@ NAMES = (('03', 'Abou Bakr', 'أَبُو بَكْرٍ'), ('05', '\'Umar', 'عُ�
          ('09', '\'Ali', 'عَلِيٌّ'))
 
 
+def milk_bowl(c, x, y, s, level, a=1.0):
+    """Un bol de terre vu un peu de haut ; level = 0 (vide) à 1 (plein)."""
+    A = int(255 * a)
+    c.save(); c.translate(x, y); c.scale(s, s)
+    body = skia.Path(); body.addArc(skia.Rect(-90, -70, 90, 70), 0, 180); body.close()
+    c.drawPath(body, paint(0xC8875A, A))
+    c.drawOval(skia.Rect(-90, -18, 90, 18), paint(0x8A5A3A, A))
+    if level > 0.02:
+        k = 0.55 + 0.45 * level
+        c.drawOval(skia.Rect(-84 * k, -15 * k + (1 - level) * 22, 84 * k, 15 * k + (1 - level) * 22), paint(0xFFFDF5, A))
+    c.drawOval(skia.Rect(-90, -18, 90, 18), paint(0x6E4528, A, stroke=4))
+    c.restore()
+
+
+def milk_dream(c, t, span, a):
+    """Un panneau de rêve : le bol de lait baisse (la première part), puis le reste va dans un petit bol pour 'Umar."""
+    s0, s1 = span
+    u = clamp01((t - s0) / max(0.1, s1 - s0))
+    A = int(255 * a)
+    rrect(c, 300, 185, 980, 505, 30, 0x3A3466, a=int(255 * a))
+    rrect(c, 300, 185, 980, 505, 30, 0xD8CFE6, a=int(160 * a), stroke=3)
+    for k in range(9):
+        c.drawCircle(340 + (k * 173) % 600, 215 + (k * 61) % 60, 3, paint(0xFFF2C6, int(A * (0.5 + 0.5 * math.sin(t * 2 + k)))))
+    drank = ease(clamp01((u - 0.12) / 0.3))     # « a bu du lait »
+    give = ease(clamp01((u - 0.5) / 0.25))       # « il en a donné le reste à 'Umar »
+    milk_bowl(c, 470, 330, 1.0, 1 - 0.6 * drank - 0.4 * give, a)
+    if give > 0:
+        milk_bowl(c, 810, 345, 0.7, give, a)
+        if give < 1:
+            for k in range(7):
+                q = (give * 1.6 - k * 0.1)
+                if 0 < q < 1:
+                    x, y = lerp(545, 800, q), lerp(300, 320, q) - 110 * math.sin(math.pi * q)
+                    c.drawCircle(x, y, 9, paint(0xFFFDF5, A))
+        label(c, 'pour \'Umar', 810, 425, 32, 0xFFFFFF, a=a * give)
+    ca = a * ease(clamp01((u - 0.72) / 0.15))
+    if ca > 0:
+        label(c, 'Le lait du rêve : le savoir', 640, 482, 36, 0xFFE08A, a=ca)
+
+
 def four_lamps(c, t, d, m):
     vgrad(c, 0x2A3F6E, 0x6A5A8A)
     stars(c, t, n=30, seed=11, ymax=200)
@@ -483,11 +545,9 @@ def four_lamps(c, t, d, m):
         label(c, fr, x, 540, 36, 0xFFFFFF, a=0.35 + 0.65 * lit)
         if lit > 0:
             draw_arabic(c, ar, x, 610, 40, 0xFFE08A, int(255 * lit))
-    a = ap(t, m, '06')
-    if a > 0 and ap(t, m, '07') <= 0:   # le lait du rêve : le savoir
-        c.save(); c.translate(510, 260)
-        rrect(c, -30, -40 * a, 30, 40 * a, 8, 0xFFFFFF)
-        c.restore()
+    a = ap(t, m, '06') * (1 - ap(t, m, '07'))
+    if a > 0 and '06' in m:   # le rêve du lait (Bukhari 82) : aucune personne, seulement le lait
+        milk_dream(c, t, m['06'], a)
 
 
 def plan_compagnons(film):
@@ -496,7 +556,7 @@ def plan_compagnons(film):
         ('02_lampes', four_lamps, ['02', '03', '04', '05', '06', '07', '08', '09', '10', '11'], 0.4, 1.0, dict(top=True)),
         ('03_retenir', R('J\'aime les compagnons, et je prends exemple sur eux.', SIRA, SIRA_BG), ['12'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('04_question', Q(['Que représentait le lait', 'dans le rêve sur \'Umar ?']), ['13'], 0.5, 2.2,
+        ('04_question', Q(['Que représentait le lait dans le rêve', 'du Prophète ﷺ sur \'Umar ?']), ['13'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

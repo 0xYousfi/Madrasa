@@ -19,7 +19,7 @@ from v_fleurs_1 import FOI, FOI_BG, Q, R, rrect
 from v_fleurs_3 import ap
 from v_jeune_arbre_1 import glow, label
 from v_jeune_arbre_3 import ant
-from v_lettres import ORANGE, PECHE, peach
+from v_lettres import ORANGE, PECHE, faconner, peach
 from v_pousse_1 import VIOLET, LAV, heart
 from v_pousse_2 import BON, BON_BG, PRAT, PRAT_BG
 
@@ -92,6 +92,7 @@ def door_pic(c, t):
 
 
 def plan_syllabes(film):
+    faconner(film.video)
     return [
         ('01_papier', paper, ['01'], 0.8, 0.8, dict(top=True)),
         ('02_coller', letters_vowels, ['02', '03'], 0.5, 0.6, dict(top=True)),

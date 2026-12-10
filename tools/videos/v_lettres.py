@@ -710,7 +710,7 @@ def hook_word(key, rid, rid_word, word, picture, name):
         fall = clamp01((t - t0 - 0.4) / 0.8)
         hook_letter(c, key, 340, 360, 300, dot_a=[clamp01(fall * 3)], drop=(1 - ease(fall)) * 260)
         label(c, name, 340, 660, 60, a=int(255 * clamp01((t - t0) / 0.5)))
-        if key == 'ha':   # le souffle doux
+        if key == 'ha':   # le souffle (fort, gorge serrée)
             for k in range(4):
                 f = ((t * 0.6 + k / 4) % 1)
                 c.drawLine(520 + f * 120, 300 + k * 24, 560 + f * 120, 300 + k * 24, paint(0x7EC4E8, int(200 * (1 - f)), stroke=5))
@@ -937,8 +937,21 @@ def pair_family(c, t, d, m):
 
 # ---------- Les plans de chaque lettre ----------
 
+# Les vidéos dont les sous-titres et les cartes montrent des mots arabes de plusieurs lettres :
+# on les dessine façonnés (lettres liées, de droite à gauche), comme dans v_arabe_compter.py.
+FACONNE = {'arabe-lettres-jim-ha-kha', 'arabe-lettres-dal-dhal', 'arabe-lettres-ra-zay-sin-shin',
+           'arabe-lettres-sad-dad-ta-dha', 'arabe-syllabes', 'arabe-mots-coran'}
+
+
+def faconner(video):
+    """Installe le texte arabe façonné de v_arabe_compter (kit/decors : draw_text, measure, wrap)."""
+    if video in FACONNE:
+        import v_arabe_compter  # noqa: F401  (l'import remplace les fonctions de texte)
+
+
 def plan(video):
     film = Film(video)
+    faconner(video)
     R = lambda txt: (lambda c, t, d, m: refrain(c, t, txt, color=ORANGE, bg=(PECHE, 0xFFF8F1)))
     Q = lambda lines, key: (lambda c, t, d, m: question_card(c, t, lines, figure(key)))
     if video == 'arabe-01-lettre-alif':
