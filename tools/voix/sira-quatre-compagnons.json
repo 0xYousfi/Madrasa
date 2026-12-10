@@ -91,11 +91,11 @@
     },
     {
       "id": "06",
-      "ecrit": "Le Prophète ﷺ l'a vu en rêve boire du lait : c'était le savoir.",
+      "ecrit": "En rêve, le Prophète ﷺ a bu du lait. Puis il en a donné le reste à 'Umar : c'était le savoir.",
       "dit": [
         [
           "fr",
-          "Le Prophète"
+          "En rêve, le Prophète"
         ],
         [
           "enreg",
@@ -104,7 +104,16 @@
         ],
         [
           "fr",
-          "l'a vu en rêve boire du lait : c'était le savoir."
+          "a bu du lait. Puis il en a donné le reste à"
+        ],
+        [
+          "enreg",
+          "umar",
+          "Omar"
+        ],
+        [
+          "fr",
+          ": c'était le savoir."
         ]
       ]
     },

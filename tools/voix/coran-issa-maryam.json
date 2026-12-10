@@ -97,18 +97,8 @@
     },
     {
       "id": "07",
-      "ecrit": "Allah lui a dit de manger des dattes et de boire l'eau d'un ruisseau.",
-      "dit": [
-        [
-          "enreg",
-          "allah",
-          "Allah"
-        ],
-        [
-          "fr",
-          "lui a dit de manger des dattes et de boire l'eau d'un ruisseau."
-        ]
-      ]
+      "ecrit": "Une voix lui a dit de manger des dattes et de boire l'eau d'un ruisseau.",
+      "dit": "Une voix lui a dit de manger des dattes et de boire l'eau d'un ruisseau."
     },
     {
       "id": "08",

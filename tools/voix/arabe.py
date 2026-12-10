@@ -48,7 +48,8 @@ HARAKAT = re.compile('[\u064B-\u0652\u0670]')
 
 def parlable(texte, lettres, mots):
     """Le texte d'une question, dit par la voix française : une lettre arabe devient son nom
-    (ب → « ba »), une syllabe devient son son (بِ → « bi »), un mot connu devient ce qu'on entend."""
+    (ب → « ba »), une syllabe devient son son (بِ → « bi »), un mot connu devient ce qu'on entend,
+    et l'article ال seul devient « alif-lam »."""
     par_lettre = {l['lettre']: l for l in lettres}
     par_lettre.update({'أ': par_lettre['ا'], 'إ': par_lettre['ا']})
     par_mot = {m['mot']: m['dit'] for m in mots}
@@ -58,6 +59,8 @@ def parlable(texte, lettres, mots):
         if t in par_mot:
             return par_mot[t]
         nu = HARAKAT.sub('', t)
+        if nu in ('ال', 'ٱل'):
+            return 'alif-lam'  # l'article seul : sans cela, la voix le saute (recette du 10 décembre 2026)
         if len(nu) == 1 and nu in par_lettre:
             l = par_lettre[nu]
             for v, sig in (('a', '\u064e'), ('i', '\u0650'), ('u', '\u064f')):
