@@ -213,6 +213,20 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 
 Les versets du Coran ne sont pas enregistrés ici : les vidéos utilisent la récitation d'al-Hudhaify (`assets/audio/quran/`).
 
+## Paroles du Coran : extraits de la récitation (10 décembre 2026)
+
+Une parole du Coran n'est jamais dite par la voix de synthèse. Ces trois fichiers ne sont donc pas des enregistrements de parent : ce sont des **extraits de la récitation d'Ali al-Hudhaify** (enregistrement du Complexe du Roi Fahd, voir `docs/coran-texte-et-audio.md`), découpés dans `assets/audio/quran/` avec ffmpeg, puis mis en wav mono 22 050 Hz (fondu de 15 ms à l'entrée, 80 ms à la sortie). Les coupes tombent sur les pauses du récitant (repérées avec `silencedetect`, n = -40 dB, d = 0,15 s), ou au début d'une consonne quand le passage demandé commence au milieu d'une phrase récitée.
+
+| Fichier | Ce qu'on entend | Source | Découpe | Durée |
+| --- | --- | --- | --- | --- |
+| `dua_younous.wav` | lā ilāha illā anta subḥānaka innī kuntu mina ẓ-ẓālimīn (fin de 21:87) | `021087.mp3` (30,2 s) | 15,10 s → 30,12 s. Le verset a une seule pause (12,51-13,12 s), après « ʿalayhi ». La seconde phrase, « fa nādā fī ẓ-ẓulumāti an lā ilāha… », est d'un seul souffle : la coupe est posée dans le ل doublé de « an lā » (idgham, creux d'énergie à 15,12 s), juste après l'attaque de « an » (14,77 s) et avant le long madd de « lā » (15,2-18,2 s). Le repère est recoupé par la hamza de « ilāha » (18,22 s, retrouvée aussi par comparaison avec « lā ilāha illā » de 2:255), le madd de « illā » (19,1-21,8 s), « anta » (21,85 s) et le س de « subḥānaka » (22,94 s). | 15,0 s |
+| `bismillah_complet.wav` | bismi Llāhi r-raḥmāni r-raḥīm (1:1, verset entier) | `001001.mp3` (7,1 s) | 0,82 s → 7,05 s (seul le silence du début est retiré) | 6,2 s |
+| `subhana_lladhi_sakhkhara.wav` | subḥāna lladhī sakhkhara lanā hādhā wa mā kunnā lahū muqrinīn (fin de 43:13) | `043013.mp3` (23,0 s) | 13,51 s → 22,95 s. Le verset a une pause (11,54-12,37 s) après « ʿalayhi » ; la coupe est posée au début du س de « subḥāna » (13,55 s, premier bruit de friction après la pause, juste après « wa taqūlū »). Le س de « sakhkhara » est à 15,20 s. | 9,4 s |
+
+`dua_younous` et `subhana_lladhi_sakhkhara` ont été placés par analyse du signal (pauses, frictions, hamzas, longueurs des madds), sans transcription automatique : **une écoute par une personne qui connaît la récitation reste à faire** avant de valider la coupe. Si elle ne convient pas, il suffit de remplacer le fichier (ou de prendre le verset entier), puis de relancer `synthese.py` et le rendu des vidéos.
+
+Comme pour tout enregistrement, `synthese.py` insère ces fichiers tels quels dans la phrase française (« Il a dit : » + extrait). Pour `subhana_lladhi_sakhkhara`, le sous-titre de la réplique 03 de `pratique-voyage-eternuement` dit aussi « wa ma kounna lahou mouqrinin » ; le texte de la leçon (`assets/lessons/pratique-voyage-eternuement.json`) est à aligner. `bismillah_complet` sert aussi à la leçon « Ar-Rahman, ar-Rahim » si elle l'utilise un jour.
+
 **Pour les lettres, ces enregistrements sont indispensables** : la voix française ne sait pas dire ث (elle dit « ta »), et un enfant apprend un son en l'imitant.
 
 ## Les hadiths et invocations de la veillée, en arabe

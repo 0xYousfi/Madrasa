@@ -95,8 +95,22 @@
     },
     {
       "id": "08",
-      "ecrit": "Et Il leur dit : adorez donc le Seigneur de cette Maison !",
-      "dit": "Et Il leur dit : adorez donc le Seigneur de cette Maison !"
+      "ecrit": "Et Il dit : « Qu'ils adorent donc le Seigneur de cette Maison (la Kaaba). »",
+      "dit": [
+        [
+          "fr",
+          "Et Il dit : Qu'ils adorent donc le Seigneur de cette Maison, la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
     },
     {
       "id": "09",

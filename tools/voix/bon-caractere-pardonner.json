@@ -100,12 +100,12 @@
     },
     {
       "id": "07",
-      "ecrit": "Il dit : qu'ils pardonnent, et qu'ils passent l'éponge.",
-      "dit": "Il dit : qu'ils pardonnent, et qu'ils passent l'éponge."
+      "ecrit": "Il y demande de pardonner. Il dit :",
+      "dit": "Il y demande de pardonner. Il dit :"
     },
     {
       "id": "08",
-      "ecrit": "N'aimez-vous pas qu'Allah vous pardonne ?",
+      "ecrit": "« N'aimez-vous pas qu'Allah vous pardonne ? »",
       "dit": [
         [
           "fr",

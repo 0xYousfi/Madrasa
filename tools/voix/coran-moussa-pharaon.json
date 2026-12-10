@@ -91,7 +91,7 @@
     },
     {
       "id": "09",
-      "ecrit": "Les gens de Moussa ont eu peur : nous allons être rattrapés !",
+      "ecrit": "Les gens de Moussa ont eu peur d'être rattrapés !",
       "dit": [
         [
           "fr",
@@ -104,13 +104,13 @@
         ],
         [
           "fr",
-          "ont eu peur : nous allons être rattrapés !"
+          "ont eu peur d'être rattrapés !"
         ]
       ]
     },
     {
       "id": "10",
-      "ecrit": "Moussa a répondu : non !",
+      "ecrit": "Moussa a répondu : « Jamais,",
       "dit": [
         [
           "enreg",
@@ -119,14 +119,14 @@
         ],
         [
           "fr",
-          "a répondu : non !"
+          "a répondu : Jamais,"
         ]
       ]
     },
     {
       "id": "11",
-      "ecrit": "Mon Seigneur est avec moi, Il va me guider.",
-      "dit": "Mon Seigneur est avec moi, Il va me guider."
+      "ecrit": "car j'ai avec moi mon Seigneur qui va me guider. »",
+      "dit": "car j'ai avec moi mon Seigneur qui va me guider."
     },
     {
       "id": "12",

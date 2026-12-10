@@ -62,13 +62,13 @@
     },
     {
       "id": "06",
-      "ecrit": "Plusieurs fois, il lui a dit : ô mon père.",
-      "dit": "Plusieurs fois, il lui a dit : ô mon père."
+      "ecrit": "Plusieurs fois, il lui a dit : « Ô mon cher père ! »",
+      "dit": "Plusieurs fois, il lui a dit : Ô mon cher père !"
     },
     {
       "id": "07",
-      "ecrit": "Pourquoi adores-tu ce qui n'entend pas et ne voit pas ?",
-      "dit": "Pourquoi adores-tu ce qui n'entend pas et ne voit pas ?"
+      "ecrit": "Puis : « Pourquoi adores-tu ce qui n'entend ni ne voit… »",
+      "dit": "Puis : Pourquoi adores-tu ce qui n'entend ni ne voit…"
     },
     {
       "id": "08",
@@ -101,8 +101,8 @@
     },
     {
       "id": "11",
-      "ecrit": "Il lui a dit : la paix sur toi.",
-      "dit": "Il lui a dit : la paix sur toi."
+      "ecrit": "Il lui a dit : « Paix sur toi. »",
+      "dit": "Il lui a dit : Paix sur toi."
     },
     {
       "id": "12",

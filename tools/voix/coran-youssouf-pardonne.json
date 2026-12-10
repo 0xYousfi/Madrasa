@@ -77,11 +77,11 @@
     },
     {
       "id": "08",
-      "ecrit": "Plus tard, il leur a dit : je suis Youssouf.",
+      "ecrit": "Plus tard, il leur a dit qu'il était Youssouf.",
       "dit": [
         [
           "fr",
-          "Plus tard, il leur a dit : je suis"
+          "Plus tard, il leur a dit qu'il était"
         ],
         [
           "enreg",
@@ -101,8 +101,8 @@
     },
     {
       "id": "10",
-      "ecrit": "Ils ont avoué : nous avons fait une faute.",
-      "dit": "Ils ont avoué : nous avons fait une faute."
+      "ecrit": "Ils ont avoué qu'ils avaient fait une faute.",
+      "dit": "Ils ont avoué qu'ils avaient fait une faute."
     },
     {
       "id": "11",
@@ -121,16 +121,16 @@
     },
     {
       "id": "12",
-      "ecrit": "Mais il leur a dit : aujourd'hui, aucun reproche contre vous.",
-      "dit": "Mais il leur a dit : aujourd'hui, aucun reproche contre vous."
+      "ecrit": "Mais il ne leur a fait aucun reproche.",
+      "dit": "Mais il ne leur a fait aucun reproche."
     },
     {
       "id": "13",
-      "ecrit": "Et il a demandé à Allah de leur pardonner.",
+      "ecrit": "Il leur a dit : « Qu'Allah vous pardonne. »",
       "dit": [
         [
           "fr",
-          "Et il a demandé à"
+          "Il leur a dit : Qu'"
         ],
         [
           "enreg",
@@ -139,7 +139,7 @@
         ],
         [
           "fr",
-          "de leur pardonner."
+          "vous pardonne."
         ]
       ]
     },

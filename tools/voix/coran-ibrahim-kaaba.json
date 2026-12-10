@@ -124,13 +124,23 @@
     },
     {
       "id": "08",
-      "ecrit": "Notre Seigneur, accepte cela de notre part !",
-      "dit": "Notre Seigneur, accepte cela de notre part !"
+      "ecrit": "« Ô notre Seigneur ! Accepte ceci de notre part ! »",
+      "dit": "Ô notre Seigneur ! Accepte ceci de notre part !"
     },
     {
       "id": "09",
-      "ecrit": "Tu es Celui qui entend, Celui qui sait.",
-      "dit": "Tu es Celui qui entend, Celui qui sait."
+      "ecrit": "Allah entend tout, et Il sait tout.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "entend tout, et Il sait tout."
+        ]
+      ]
     },
     {
       "id": "10",
