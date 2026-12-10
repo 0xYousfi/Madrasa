@@ -74,9 +74,12 @@ def road_dua(c, t, d, m):
     car(c, 380, 560, t=t * 3)
     a = ap(t, m, '03')
     if a > 0:
-        rrect(c, 240, 200, 1040, 380, 24, 0xFFFFFF, a=int(235 * a))
-        draw_arabic(c, 'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا', 640, 300, 56, PRAT, int(255 * a))
-        label(c, 'Soubhana lladhi sakhkhara lana hadha', 640, 360, 30, INK, a=ap(t, m, '04'))
+        # 43:13, la fin du verset : ce que l'on entend (extrait de la récitation d'al-Hudhaify).
+        rrect(c, 200, 222, 1080, 436, 24, 0xFFFFFF, a=int(235 * a))
+        draw_arabic(c, 'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا', 640, 294, 48, PRAT, int(255 * a))
+        draw_arabic(c, 'وَمَا كُنَّا لَهُ مُقْرِنِينَ', 640, 364, 48, PRAT, int(255 * a))
+        label(c, 'Soubhana lladhi sakhkhara lana hadha, wa ma kounna lahou mouqrinin', 640, 418, 26, INK,
+              a=ap(t, m, '04'))
 
 
 def tissues(c, x, y):
