@@ -73,7 +73,10 @@ extension EcritureAtelier on Exercices {
 
   TraceExercice? _motAEcrire(String mode) {
     final max = mode == 'dessus' ? 4 : 5;
-    final lisibles = [for (final m in arabe.motsLisibles(connues)) if (arabe.lettresDu(m.mot).length <= max) m];
+    final lisibles = [
+      for (final m in arabe.motsLisibles(connues))
+        if (arabe.lettresDu(m.mot).length <= max && (mode != 'dictee' || arabe.audible(m))) m,
+    ];
     if (lisibles.isEmpty) return null;
     final focusLettres = {for (final f in focus) f.lettre};
     final avecFocus = [for (final m in lisibles) if (arabe.lettresDu(m.mot).any(focusLettres.contains)) m];

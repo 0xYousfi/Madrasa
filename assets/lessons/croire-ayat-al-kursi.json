@@ -1,0 +1,134 @@
+{
+  "id": "croire-ayat-al-kursi",
+  "video": "croire-ayat-al-kursi",
+  "universe": "croire",
+  "order": 13,
+  "age_group": "6-7",
+  "title": "Ayat al-Kursi",
+  "value": {
+    "name": "Al-Hayy al-Qayyum",
+    "meaning": "Allah est le Vivant, Il ne dort jamais et prend soin de tout"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, le soir, Maman éteint la lumière. Toute la maison va dormir. Tu demandes tout bas : « Et qui reste réveillé ? »",
+    "illustration": "chambre_nuit",
+    "illustration_alt": "Une chambre d'enfant dans la nuit, une veilleuse allumée, la fenêtre ouverte sur les étoiles"
+  },
+  "story": "Toi, tu vas dormir. Maman aussi va dormir. Mais Quelqu'un ne dort jamais. Devine qui ? Écoute le plus grand verset du Coran : Ayat al-Kursi. Il est dans la sourate al-Baqara. Il commence ainsi : Allah, il n'y a pas de dieu à part Lui. Il est al-Hayy, le Vivant. Il est al-Qayyum : Il prend soin de tout ce qui existe. Il n'a jamais sommeil, et Il ne dort jamais. Tout ce qui est dans les cieux et sur la terre est à Lui. Il sait tout ce qui a été, et tout ce qui va venir. Garder les cieux et la terre ne Le fatigue pas. Un jour, Abou Hourayra a reçu un conseil pour le soir. Le Prophète ﷺ a dit que ce conseil était vrai. Qui récite ce verset en se couchant a, de la part d'Allah, un gardien jusqu'au matin. Alors ferme les yeux, tout doux. **Allah ne dort jamais, Il garde tout.**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Baqara (2), verset 255",
+      "note": "Ayat al-Kursi. Allah, pas de divinité à part Lui, le Vivant (al-Hayy), Celui qui subsiste par Lui-même et fait subsister toute chose (al-Qayyum, as-Sa'di : Il prend soin de toutes les créatures) ; ni somnolence ni sommeil ne Le saisissent ; à Lui ce qui est dans les cieux et sur la terre ; Il sait ce qui est devant eux et derrière eux (as-Sa'di : le passé et l'avenir) ; leur garde ne Lui coûte aucune peine ; Il est le Très-Haut, le Très-Grand. Sens selon as-Sa'di, en mots d'enfant ; « Il n'a jamais sommeil, et Il ne dort jamais » rend « لا تأخذه سنة ولا نوم » (ni somnolence ni sommeil). Vérifié (agent Sources, 10 décembre 2026). Non racontés : l'intercession, et le Kursi lui-même (le mot n'est ni traduit ni décrit ; la veillée dit désormais « Ayat al-Kursi », comme la leçon). Pas de champ « surah » : la sourate al-Baqara n'est pas dans assets/quran/ ; le texte arabe du verset est déjà dans assets/quran/cites/versets.json. Traduction officielle à choisir par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 810, hadith d'Ubayy ibn Ka'b",
+      "note": "Le Prophète ﷺ demande à Ubayy quel est le plus grand verset du Livre d'Allah ; Ubayy répond : Allah, pas de divinité à part Lui, le Vivant, Celui qui subsiste par Lui-même ; le Prophète ﷺ l'en félicite. Texte arabe relu sur sunnah.com : « أَتَدْرِي أَىُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ » ; Ubayy répond d'abord « Allah et Son Messager savent mieux », puis « اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ » ; le Prophète ﷺ lui frappe la poitrine et dit « لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ ». Appuie « le plus grand verset du Coran ». Vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 2311, hadith d'Abu Hurayra",
+      "note": "« إذا أويت إلى فراشك فاقرأ آية الكرسي … لن يزال عليك من الله حافظ … حتى تصبح » : quand tu te mets au lit, récite Ayat al-Kursi, un gardien de la part d'Allah restera auprès de toi jusqu'au matin. Cette parole n'est pas du Prophète ﷺ : elle est dite à Abu Hurayra par celui qui venait prendre les dattes de l'aumône, et le Prophète ﷺ la confirme (« صدقك », il t'a dit vrai). La leçon dit donc « Abou Hourayra a reçu un conseil » et « le Prophète ﷺ a dit que ce conseil était vrai » (corrigé par l'agent Sources : l'ancienne phrase « le Prophète ﷺ nous a appris » attribuait la parole au Prophète ﷺ). Omis, pour ne pas faire peur : qui était cet homme, le vol, la suite « وهو كذوب » et la mention du démon (omission permise, rien d'ajouté). Numéro 2311 (sunnah.com, livre 40, hadith 11), vérifié. Dans al-Bukhari, ce hadith est mu'allaq (« وقال عثمان بن الهيثم », forme affirmative) ; sa chaîne complète chez an-Nasa'i (as-Sunan al-Kubra) : à vérifier par le comité. La veillée (assets/veillee.json) cite le même hadith (« numéro à vérifier ») : c'est 2311."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi peux-tu t'endormir tranquille ?",
+    "choices": [
+      {
+        "text": "Parce que la veilleuse reste allumée",
+        "correct": false,
+        "feedback": "La veilleuse est douce, c'est vrai ! Mais Qui ne dort jamais ?"
+      },
+      {
+        "text": "Parce que Maman reste réveillée toute la nuit",
+        "correct": false,
+        "feedback": "Maman aussi a besoin de dormir ! Le verset parle de Quelqu'un qui ne dort jamais. Qui ?"
+      },
+      {
+        "text": "Parce qu'Allah ne dort jamais, et Il garde tout",
+        "correct": true,
+        "feedback": "Oui ! Al-Hayy al-Qayyum veille sur tout, toute la nuit."
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Que veut dire al-Hayy ?",
+      "choices": [
+        {
+          "text": "Le Vivant",
+          "correct": true,
+          "feedback": "Oui ! Allah est le Vivant, et Il ne dort jamais."
+        },
+        {
+          "text": "Le Créateur",
+          "correct": false,
+          "feedback": "C'est un beau nom d'Allah ! Mais al-Hayy veut dire autre chose. Quoi ?"
+        },
+        {
+          "text": "Le Généreux",
+          "correct": false,
+          "feedback": "Allah est généreux, c'est vrai ! Mais que veut dire al-Hayy ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Garder les cieux et la terre fatigue Allah.",
+      "vrai": false,
+      "feedback": "C'est faux : le verset dit que les garder ne Le fatigue pas."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Quand réciter Ayat al-Kursi pour avoir un gardien jusqu'au matin ?",
+      "choices": [
+        {
+          "text": "En se couchant",
+          "correct": true,
+          "feedback": "Oui ! Au lit, avant de dormir."
+        },
+        {
+          "text": "En se réveillant",
+          "correct": false,
+          "feedback": "Le gardien reste jusqu'au matin ! Alors, à quel moment la réciter ?"
+        },
+        {
+          "text": "Avant de manger",
+          "correct": false,
+          "feedback": "Avant de manger, on dit bismillah ! Et Ayat al-Kursi, c'est quand ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre du verset : qu'entend-on d'abord, puis ensuite ?",
+      "choices": [
+        {
+          "text": "Pas de dieu à part Lui → Il ne dort jamais → garder les cieux ne Le fatigue pas",
+          "correct": true,
+          "feedback": "Oui ! C'est l'ordre du verset, du début vers la fin."
+        },
+        {
+          "text": "Il ne dort jamais → garder les cieux ne Le fatigue pas → pas de dieu à part Lui",
+          "correct": false,
+          "feedback": "Le verset commence par le nom d'Allah ! Que dit-il en premier ?"
+        },
+        {
+          "text": "Garder les cieux ne Le fatigue pas → pas de dieu à part Lui → Il ne dort jamais",
+          "correct": false,
+          "feedback": "Ça, c'est vers la fin du verset ! Par quoi commence-t-il ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Ce soir, au lit, écoute Ayat al-Kursi dans la veillée avec Maman. Puis répète tout bas : « Allah, il n'y a pas de dieu à part Lui. »",
+  "parent_tip": "Ayat al-Kursi est déjà dans la veillée du soir : écoutez-la ensemble au coucher toute cette semaine. Elle est longue : l'enfant n'a pas encore à la réciter seul ; l'écouter chaque soir l'aidera à l'apprendre. Le mot « Kursi » n'est pas expliqué dans la leçon, et il ne se traduit pas par « Trône » : dites simplement qu'Allah est le Très-Haut, le Très-Grand."
+}

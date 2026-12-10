@@ -27,6 +27,11 @@ const _levels = <int, ({int pairs, int cols, int maxTries, bool close})>{
   6: (pairs: 10, cols: 4, maxTries: 19, close: false),
   7: (pairs: 10, cols: 4, maxTries: 20, close: true),
   8: (pairs: 12, cols: 4, maxTries: 24, close: true),
+  // Niveaux 9 à 12 (niveaux 6 à 10 du chemin) : la même grille, avec moins d'essais.
+  9: (pairs: 12, cols: 4, maxTries: 22, close: true),
+  10: (pairs: 12, cols: 4, maxTries: 21, close: true),
+  11: (pairs: 12, cols: 4, maxTries: 20, close: true),
+  12: (pairs: 12, cols: 4, maxTries: 19, close: true),
 };
 
 const _colors = [
@@ -34,7 +39,7 @@ const _colors = [
   Color(0xFF8E6CC9), Color(0xFF0F6B63), Color(0xFFC0504D), Color(0xFF5B8DB8),
 ];
 
-/// Couleurs proches (niveaux 5, 7 et 8) : il faut bien regarder.
+/// Couleurs proches (niveaux 5, 7 et suivants) : il faut bien regarder.
 const _closeColors = [Color(0xFF3FA36B), Color(0xFF2E8B57), Color(0xFF4C7BD0), Color(0xFF3A66B8)];
 
 class _Card {

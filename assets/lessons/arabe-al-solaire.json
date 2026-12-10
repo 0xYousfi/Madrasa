@@ -1,0 +1,166 @@
+{
+  "id": "arabe-al-solaire",
+  "video": "arabe-al-solaire",
+  "universe": "arabe",
+  "order": 22,
+  "age_group": "6-7",
+  "title": "ال : les lettres solaires",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire la langue du Coran"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papi récite la sourate an-Nas. Tu lis النَّاس avec lui, mais tu entends « an-nas ». Où est passé le ل ?",
+    "illustration": "al_chams",
+    "illustration_alt": "Le mot الشَّمْس écrit en grand, sous un soleil levant"
+  },
+  "story": "Tu connais **شَمْس** : chams, un soleil. Ajoute ال devant, puis regarde la lettre juste après : ش. Sur ش, il y a une **chadda**, le petit « w ». Et sur le ل ? Aucun signe ! Alors, comment lire ce mot, à ton avis ? Le ل se tait, et ش se dit deux fois : **الشَّمْس**, ach-chams, le soleil. On ne dit pas « al-chams » : le ل est écrit, mais on ne l'entend pas. ش est une lettre **solaire**, comme dans ach-chams. Tu en lis déjà dans le Coran. Dans la sourate an-Nas : **النَّاس**, an-nas, les gens. Dans al-Ikhlas : **الصَّمَد**, as-samad. Le repère ne change pas : regarde la lettre juste après ال. Le ل porte un soukoun ? On l'entend : c'est une lettre lunaire. La lettre d'après porte une chadda ? Le ل se tait : c'est une lettre solaire. **Une chadda après ال : le ل se tait !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nas (114), verset 1",
+      "note": "Le mot النَّاس, lu seul à la pause (an-nas). Dans le mushaf de l'appli : بِرَبِّ ٱلنَّاسِ (assets/quran/114.json) ; le mot revient aux versets 2, 3, 5 et 6. Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), verset 2",
+      "note": "Le mot الصَّمَد, lu seul (as-samad). Dans le mushaf de l'appli : ٱللَّهُ ٱلصَّمَدُ. Le sens n'est pas donné dans la leçon : il viendra avec al-Ikhlas, traduction à choisir par le comité. Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), verset 3",
+      "note": "Le mot الرَّحِيم, que l'enfant lit sans aide (révision, mission). Dans le mushaf de l'appli : ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ (aussi dans la basmala, 1:1). Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe : l'article ال devant une lettre solaire (le ل ne se prononce pas, la lettre suivante porte une chadda et se dit deux fois)",
+      "note": "Leçon de langue, fiche de l'Enseignant d'arabe (docs/arabe/fiches/arabe-al-solaire.md). Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi lit-on النَّاس « an-nas », sans le ل ?",
+    "choices": [
+      {
+        "text": "Parce que le ل porte un soukoun",
+        "correct": false,
+        "feedback": "Regarde bien le ل : il n'a aucun signe. Avec un soukoun, on l'entendrait, comme dans al-qamar."
+      },
+      {
+        "text": "Parce qu'après ال vient ن, avec une chadda",
+        "correct": true,
+        "feedback": "Oui ! ن est une lettre solaire : le ل se tait, et ن se dit deux fois. An-nas !"
+      },
+      {
+        "text": "Parce que ن est une lettre lunaire",
+        "correct": false,
+        "feedback": "Avec une lettre lunaire, on entend le ل : al-qamar. Ici, on ne l'entend pas. Alors ?"
+      },
+      {
+        "text": "Parce que c'est un mot du Coran",
+        "correct": false,
+        "feedback": "الْحَمْدُ est aussi dans le Coran, et on entend le ل. Quelle lettre faut-il regarder ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "À toi de lire, sans aide : comment se lit الرَّحِيم ?",
+      "choices": [
+        {
+          "text": "al-rahim",
+          "correct": false,
+          "feedback": "Regarde la lettre après ال : ر porte une chadda. Alors, le ل se dit-il ?"
+        },
+        {
+          "text": "ar-rahim",
+          "correct": true,
+          "feedback": "Bravo ! ر est une lettre solaire : ar-rahim, comme dans la Fatiha."
+        },
+        {
+          "text": "rahim",
+          "correct": false,
+          "feedback": "Ça, c'est le mot sans ال. Ici, ال est devant : qu'entend-on avant « rahim » ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Dans lequel de ces mots le ل se tait-il ?",
+      "choices": [
+        {
+          "text": "الْقَمَر",
+          "correct": false,
+          "feedback": "Le ل de al-qamar porte un soukoun : on l'entend. Cherche une chadda après ال."
+        },
+        {
+          "text": "النَّاس",
+          "correct": true,
+          "feedback": "Oui ! ن porte une chadda : le ل se tait. An-nas."
+        },
+        {
+          "text": "الْحَمْدُ",
+          "correct": false,
+          "feedback": "Dans al-hamdou, on entend le ل : ح est lunaire. Cherche une chadda après ال."
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "On lit الشَّمْس « al-chams ».",
+      "vrai": false,
+      "feedback": "C'est faux : ش porte une chadda, alors le ل se tait. On dit ach-chams."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Quel signe te montre que le ل se tait ?",
+      "choices": [
+        {
+          "text": "Le soukoun sur le ل",
+          "correct": false,
+          "feedback": "Le soukoun, c'est pour les lunaires : on entend le ل. Et pour les solaires ?"
+        },
+        {
+          "text": "La chadda sur la lettre après ال",
+          "correct": true,
+          "feedback": "Oui ! Une chadda après ال : le ل se tait."
+        },
+        {
+          "text": "Aucun : il faut le deviner",
+          "correct": false,
+          "feedback": "Pas besoin de deviner ! Regarde la lettre juste après ال : quel signe porte-t-elle ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Pour lire الصَّمَد, remets les étapes dans l'ordre.",
+      "choices": [
+        {
+          "text": "Je trouve ال, je vois la chadda sur ص, puis je dis as-samad",
+          "correct": true,
+          "feedback": "Oui ! On regarde d'abord, puis on lit."
+        },
+        {
+          "text": "Je dis al-samad, puis je cherche la chadda",
+          "correct": false,
+          "feedback": "Si on lit avant de regarder, on se trompe ! Que regardes-tu en premier ?"
+        },
+        {
+          "text": "Je lis ص, puis je regarde ال",
+          "correct": false,
+          "feedback": "On lit de droite à gauche : ال vient en premier. Et ensuite ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, lis à un parent الشَّمْس, النَّاس et الرَّحِيم. Pour chaque mot, montre la chadda après ال.",
+  "parent_tip": "Écoutez votre enfant : devant une lettre solaire, il ne dit pas le ل (« an-nas », pas « al-nas »). Dans votre mushaf, ces mots s'écrivent ٱلنَّاسِ, ٱلرَّحِيمِ : la même chadda, d'autres petits signes, appris avec al-Ikhlas."
+}

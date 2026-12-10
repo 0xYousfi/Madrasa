@@ -1,5 +1,5 @@
 {
- "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée). « dire » : « Je dis » (un élément tiré au hasard dans la liste).",
+ "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée). « dire » : « Je dis » (un élément tiré au hasard dans la liste). « mots » : les thèmes de mots.json travaillés seuls dans cet atelier ; un thème nommé n'apparaît jamais avant le premier atelier qui le nomme (Arabe.motsPour).",
  "reussi": 5,
  "exercices": 7,
  "ateliers": [
@@ -484,6 +484,57 @@
    "dire": [
     "mot",
     "mot"
+   ],
+   "mots": [
+    "al"
+   ]
+  },
+  {
+   "id": "a17-chams",
+   "titre": "الشَّمْس",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens",
+    "place",
+    "ecrite"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:dictee"
+   ],
+   "dire": [
+    "mot",
+    "mot"
+   ],
+   "mots": [
+    "chams",
+    "al"
+   ]
+  },
+  {
+   "id": "a18-tanwin",
+   "titre": "كِتَابٌ",
+   "nouvelles": [],
+   "voyelles": true,
+   "types": [
+    "lire-mot",
+    "sens",
+    "place",
+    "ecrite"
+   ],
+   "ecriture": [
+    "mot:copie",
+    "mot:dictee"
+   ],
+   "dire": [
+    "mot",
+    "mot"
+   ],
+   "mots": [
+    "tanwin",
+    "al"
    ]
   }
  ]

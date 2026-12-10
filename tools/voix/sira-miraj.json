@@ -1,0 +1,281 @@
+{
+  "video": "sira-miraj",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papa t'appelle pour la prière. Tu joues encore, et tu soupires : « Encore une prière ? » Le soir, Papi ouvre son livre.",
+      "dit": "Papa t'appelle pour la prière. Tu joues encore, et tu soupires : Encore une prière ? Le soir, Papi ouvre son livre."
+    },
+    {
+      "id": "02",
+      "ecrit": "Te souviens-tu du voyage de nuit ? dit Papi.",
+      "dit": "Te souviens-tu du voyage de nuit ? dit Papi."
+    },
+    {
+      "id": "03",
+      "ecrit": "Cette nuit-là, le voyage a continué, vers le ciel.",
+      "dit": "Cette nuit-là, le voyage a continué, vers le ciel."
+    },
+    {
+      "id": "04",
+      "ecrit": "L'ange Jibril est monté avec le Prophète ﷺ jusqu'au premier ciel.",
+      "dit": [
+        [
+          "fr",
+          "L'ange"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "est monté avec le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "jusqu'au premier ciel."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Il a demandé qu'on ouvre la porte.",
+      "dit": "Il a demandé qu'on ouvre la porte."
+    },
+    {
+      "id": "06",
+      "ecrit": "On a demandé : « Qui est avec toi ? »",
+      "dit": "On a demandé : Qui est avec toi ?"
+    },
+    {
+      "id": "07",
+      "ecrit": "Il a répondu : « Muhammad ﷺ. »",
+      "dit": [
+        [
+          "fr",
+          "Il a répondu :"
+        ],
+        [
+          "enreg",
+          "muhammad_saw",
+          "Mouhammad, salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Et la porte s'est ouverte.",
+      "dit": "Et la porte s'est ouverte."
+    },
+    {
+      "id": "09",
+      "ecrit": "Au premier ciel, Adam l'a salué : « Bienvenue au fils vertueux et au prophète vertueux ! »",
+      "dit": [
+        [
+          "fr",
+          "Au premier ciel,"
+        ],
+        [
+          "enreg",
+          "adam",
+          "Adam"
+        ],
+        [
+          "fr",
+          "l'a salué : Bienvenue au fils vertueux et au prophète vertueux !"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis, de porte en porte : Yahya et Issa, Youssouf, Idris au quatrième ciel, Haroun, Moussa.",
+      "dit": [
+        [
+          "fr",
+          "Puis, de porte en porte :"
+        ],
+        [
+          "enreg",
+          "yahya",
+          "Yahya"
+        ],
+        [
+          "fr",
+          "et"
+        ],
+        [
+          "enreg",
+          "issa",
+          "Issa"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "yusuf",
+          "Youssouf"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "idris",
+          "Idris"
+        ],
+        [
+          "fr",
+          "au quatrième ciel,"
+        ],
+        [
+          "enreg",
+          "haroun",
+          "Haroun"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Chacun a dit : « Bienvenue au frère vertueux et au prophète vertueux ! »",
+      "dit": "Chacun a dit : Bienvenue au frère vertueux et au prophète vertueux !"
+    },
+    {
+      "id": "12",
+      "ecrit": "Au septième ciel, Ibrahim l'a salué comme un fils.",
+      "dit": [
+        [
+          "fr",
+          "Au septième ciel,"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "l'a salué comme un fils."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Là-haut, Allah a donné un cadeau : cinquante prières chaque jour.",
+      "dit": [
+        [
+          "fr",
+          "Là-haut,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a donné un cadeau : cinquante prières chaque jour."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "En redescendant, Moussa lui a conseillé de demander moins.",
+      "dit": [
+        [
+          "fr",
+          "En redescendant,"
+        ],
+        [
+          "enreg",
+          "moussa",
+          "Moussa"
+        ],
+        [
+          "fr",
+          "lui a conseillé de demander moins."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Que va-t-il se passer ?",
+      "dit": "Que va-t-il se passer ?"
+    },
+    {
+      "id": "16",
+      "ecrit": "Le Prophète ﷺ est retourné demander, plusieurs fois, jusqu'à cinq prières.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "est retourné demander, plusieurs fois, jusqu'à cinq prières."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Et Allah a dit : « Elles sont cinq, et elles valent cinquante. »",
+      "dit": [
+        [
+          "fr",
+          "Et"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a dit : Elles sont cinq, et elles valent cinquante."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "La prière, un cadeau reçu au-dessus du ciel.",
+      "dit": "La prière, un cadeau reçu au-dessus du ciel."
+    },
+    {
+      "id": "19",
+      "ecrit": "Pourquoi dit-on que les cinq prières sont un cadeau ?",
+      "dit": "Pourquoi dit-on que les cinq prières sont un cadeau ?"
+    }
+  ]
+}

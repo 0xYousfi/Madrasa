@@ -221,3 +221,14 @@ lecon:bon-caractere-promesse
 lecon:pratique-visiter-malade
 lecon:coran-houd
 lecon:creation-graine-s-ouvre
+lecon:sira-miraj
+lecon:arabe-al-solaire
+atelier:a17-chams
+lecon:coran-ach-charh
+lecon:bon-caractere-bien-ou-silence
+pause:grand-arbre-2
+lecon:coran-salih
+lecon:croire-ayat-al-kursi
+lecon:arabe-tanwin
+atelier:a18-tanwin
+lecon:arabe-ikhlas-seul

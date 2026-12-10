@@ -1,0 +1,295 @@
+{
+  "video": "coran-salih",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Il fait chaud au parc. Devant la fontaine, des enfants attendent leur tour. Tu as très soif, et tu as envie de passer devant…",
+      "dit": "Il fait chaud au parc. Devant la fontaine, des enfants attendent leur tour. Tu as très soif, et tu as envie de passer devant…"
+    },
+    {
+      "id": "02",
+      "ecrit": "Viens près de moi, dit Papi.",
+      "dit": "Viens près de moi, dit Papi."
+    },
+    {
+      "id": "03",
+      "ecrit": "Ce soir, je te raconte l'histoire de Salih.",
+      "dit": [
+        [
+          "fr",
+          "Ce soir, je te raconte l'histoire de"
+        ],
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Après le peuple de 'Ad, Allah a placé sur la terre le peuple de Thamoud.",
+      "dit": [
+        [
+          "fr",
+          "Après le peuple de"
+        ],
+        [
+          "enreg",
+          "ad_peuple",
+          "Ad"
+        ],
+        [
+          "fr",
+          ","
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a placé sur la terre le peuple de"
+        ],
+        [
+          "enreg",
+          "thamud",
+          "Thamoud"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Allah leur avait donné des jardins, des sources et des palmiers.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur avait donné des jardins, des sources et des palmiers."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Allah leur a envoyé Salih, un homme de leur peuple : leur frère.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur a envoyé"
+        ],
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          ", un homme de leur peuple : leur frère."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Salih leur a rappelé les bienfaits d'Allah.",
+      "dit": [
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "leur a rappelé les bienfaits d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il les a appelés à adorer Allah seul.",
+      "dit": [
+        [
+          "fr",
+          "Il les a appelés à adorer"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Ils lui ont demandé un signe.",
+      "dit": "Ils lui ont demandé un signe."
+    },
+    {
+      "id": "10",
+      "ecrit": "Alors Allah leur a donné un signe : une chamelle.",
+      "dit": [
+        [
+          "fr",
+          "Alors"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "leur a donné un signe : une chamelle."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Salih a demandé de ne pas lui faire de mal.",
+      "dit": [
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "a demandé de ne pas lui faire de mal."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Et l'eau ?",
+      "dit": "Et l'eau ?"
+    },
+    {
+      "id": "13",
+      "ecrit": "Comment la partager ?",
+      "dit": "Comment la partager ?"
+    },
+    {
+      "id": "14",
+      "ecrit": "Devine ce que Salih a dit…",
+      "dit": [
+        [
+          "fr",
+          "Devine ce que"
+        ],
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "a dit…"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "« Elle a son tour de boire, et vous avez le vôtre, à un jour fixé. »",
+      "dit": "Elle a son tour de boire, et vous avez le vôtre, à un jour fixé."
+    },
+    {
+      "id": "16",
+      "ecrit": "Un jour pour la chamelle, un jour pour le peuple.",
+      "dit": "Un jour pour la chamelle, un jour pour le peuple."
+    },
+    {
+      "id": "17",
+      "ecrit": "Certains ont cru avec Salih.",
+      "dit": [
+        [
+          "fr",
+          "Certains ont cru avec"
+        ],
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Allah a sauvé Salih et les croyants, par Sa miséricorde.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a sauvé"
+        ],
+        [
+          "enreg",
+          "salih",
+          "Salih"
+        ],
+        [
+          "fr",
+          "et les croyants, par Sa miséricorde."
+        ]
+      ]
+    },
+    {
+      "id": "19",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "20",
+      "ecrit": "Devant la fontaine aussi, chacun a son tour.",
+      "dit": "Devant la fontaine aussi, chacun a son tour."
+    },
+    {
+      "id": "21",
+      "ecrit": "Chacun son tour, chacun sa part !",
+      "dit": "Chacun son tour, chacun sa part !"
+    },
+    {
+      "id": "22",
+      "ecrit": "Pourquoi un jour pour la chamelle, et un jour pour le peuple ?",
+      "dit": "Pourquoi un jour pour la chamelle, et un jour pour le peuple ?"
+    }
+  ]
+}

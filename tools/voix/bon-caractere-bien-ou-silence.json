@@ -1,0 +1,177 @@
+{
+  "video": "bon-caractere-bien-ou-silence",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Au parc, un enfant tombe en courant et tout le monde le regarde. Un mot moqueur arrive au bout de ta langue…",
+      "dit": "Au parc, un enfant tombe en courant et tout le monde le regarde. Un mot moqueur arrive au bout de ta langue…"
+    },
+    {
+      "id": "02",
+      "ecrit": "Un mot, c'est comme un petit oiseau.",
+      "dit": "Un mot, c'est comme un petit oiseau."
+    },
+    {
+      "id": "03",
+      "ecrit": "Une fois envolé, il ne revient plus dans ta main.",
+      "dit": "Une fois envolé, il ne revient plus dans ta main."
+    },
+    {
+      "id": "04",
+      "ecrit": "Le Prophète ﷺ a donné trois conseils.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a donné trois conseils."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Chacun commence par les mêmes mots : celui qui croit en Allah et au Jour dernier…",
+      "dit": [
+        [
+          "fr",
+          "Chacun commence par les mêmes mots : celui qui croit en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "et au Jour dernier…"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Le premier : qu'il ne fasse pas de mal à son voisin.",
+      "dit": "Le premier : qu'il ne fasse pas de mal à son voisin."
+    },
+    {
+      "id": "07",
+      "ecrit": "Le deuxième : qu'il honore son invité.",
+      "dit": "Le deuxième : qu'il honore son invité."
+    },
+    {
+      "id": "08",
+      "ecrit": "Et le troisième ?",
+      "dit": "Et le troisième ?"
+    },
+    {
+      "id": "09",
+      "ecrit": "Devine ce qu'il a dit sur nos paroles…",
+      "dit": "Devine ce qu'il a dit sur nos paroles…"
+    },
+    {
+      "id": "10",
+      "ecrit": "« Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise. »",
+      "dit": [
+        [
+          "fr",
+          "Que celui qui croit en"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "et au Jour dernier dise du bien ou se taise."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Abou Hourayra, un compagnon, a rapporté ces paroles.",
+      "dit": [
+        [
+          "enreg",
+          "abu_hurayra",
+          "Abou Hourayra"
+        ],
+        [
+          "fr",
+          ", un compagnon, a rapporté ces paroles."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Il y a donc deux bons chemins.",
+      "dit": "Il y a donc deux bons chemins."
+    },
+    {
+      "id": "13",
+      "ecrit": "Dire un mot qui fait du bien.",
+      "dit": "Dire un mot qui fait du bien."
+    },
+    {
+      "id": "14",
+      "ecrit": "Ou garder le silence.",
+      "dit": "Ou garder le silence."
+    },
+    {
+      "id": "15",
+      "ecrit": "Le mot qui blesse n'est pas sur la liste !",
+      "dit": "Le mot qui blesse n'est pas sur la liste !"
+    },
+    {
+      "id": "16",
+      "ecrit": "Dans le Coran aussi, Allah demande de dire les plus belles paroles.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran aussi,"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "demande de dire les plus belles paroles."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "18",
+      "ecrit": "Le mot moqueur est au bout de ta langue.",
+      "dit": "Le mot moqueur est au bout de ta langue."
+    },
+    {
+      "id": "19",
+      "ecrit": "Avant de parler, demande-toi : ce mot fait-il du bien ?",
+      "dit": "Avant de parler, demande-toi : ce mot fait-il du bien ?"
+    },
+    {
+      "id": "20",
+      "ecrit": "Je dis du bien, ou je me tais.",
+      "dit": "Je dis du bien, ou je me tais."
+    },
+    {
+      "id": "21",
+      "ecrit": "Pourquoi se taire est-il aussi un bon choix ?",
+      "dit": "Pourquoi se taire est-il aussi un bon choix ?"
+    }
+  ]
+}

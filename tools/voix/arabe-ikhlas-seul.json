@@ -1,0 +1,281 @@
+{
+  "video": "arabe-ikhlas-seul",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu récites al-Ikhlas par cœur. Mais saurais-tu la lire, mot à mot, dans le mushaf ? Ses petits signes ne sont pas ceux de l'école.",
+      "dit": [
+        [
+          "fr",
+          "Tu récites"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          "par cœur."
+        ],
+        [
+          "coran",
+          "112001"
+        ],
+        [
+          "coran",
+          "112002"
+        ],
+        [
+          "coran",
+          "112003"
+        ],
+        [
+          "coran",
+          "112004"
+        ],
+        [
+          "fr",
+          "Mais saurais-tu la lire, mot à mot, dans le mous'haf ? Ses petits signes ne sont pas ceux de l'école."
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Ouvre la sourate al-Ikhlas : aujourd'hui, tu ne la récites pas, tu la lis.",
+      "dit": [
+        [
+          "fr",
+          "Ouvre la sourate"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          ": aujourd'hui, tu ne la récites pas, tu la lis."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Le mushaf, le livre du Coran, a ses petits signes à lui.",
+      "dit": "Le mous'haf, le livre du Coran, a ses petits signes à lui."
+    },
+    {
+      "id": "04",
+      "ecrit": "Regarde قُلۡ : sur le ل, un petit signe ۡ.",
+      "dit": [
+        [
+          "fr",
+          "Regarde"
+        ],
+        [
+          "enreg",
+          "qul",
+          "koul"
+        ],
+        [
+          "fr",
+          ": sur le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          ", un petit signe."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "C'est le soukoun du mushaf : la lettre se repose, comme avant.",
+      "dit": [
+        [
+          "fr",
+          "C'est le"
+        ],
+        [
+          "enreg",
+          "sukun",
+          "soukoune"
+        ],
+        [
+          "fr",
+          "du mous'haf : la lettre se repose, comme avant."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Maintenant, regarde ٱللَّهُ : l'alif porte un petit signe, ٱ.",
+      "dit": [
+        [
+          "fr",
+          "Maintenant, regarde ce mot : l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "porte un petit signe."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Que fait cet alif, à ton avis ?",
+      "dit": "Que fait cet alif, à ton avis ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Quand un mot vient juste avant, il se tait : هُوَ ٱللَّهُ, « houwa llahou ».",
+      "dit": [
+        [
+          "fr",
+          "Quand un mot vient juste avant, il se tait :"
+        ],
+        [
+          "enreg",
+          "houwa_llahu",
+          "houwa llahou"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Et au bout du verset ?",
+      "dit": "Et au bout du verset ?"
+    },
+    {
+      "id": "10",
+      "ecrit": "On s'arrête : la dernière lettre perd sa voyelle.",
+      "dit": "On s'arrête : la dernière lettre perd sa voyelle."
+    },
+    {
+      "id": "11",
+      "ecrit": "أَحَدٌ devient « ahad », et ٱلصَّمَدُ devient « as-samad ».",
+      "dit": [
+        [
+          "enreg",
+          "ahadun",
+          "ahadoune"
+        ],
+        [
+          "fr",
+          "devient"
+        ],
+        [
+          "enreg",
+          "ahad_arret",
+          "ahad"
+        ],
+        [
+          "fr",
+          ", et"
+        ],
+        [
+          "enreg",
+          "as_samadu",
+          "as-samadou"
+        ],
+        [
+          "fr",
+          "devient"
+        ],
+        [
+          "enreg",
+          "as_samad",
+          "as-samad"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Dans le dernier verset, deux petits signes, ۥ et ۢ, sont pour plus tard : écoute le récitant.",
+      "dit": [
+        [
+          "fr",
+          "Dans le dernier verset, deux petits signes sont pour plus tard : écoute le récitant."
+        ],
+        [
+          "coran",
+          "112004"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Pour lire sans aide, écoute un verset, lis-le toi-même, puis réécoute pour vérifier.",
+      "dit": [
+        [
+          "fr",
+          "Pour lire sans aide, écoute un verset, lis-le toi-même, puis réécoute pour vérifier."
+        ],
+        [
+          "coran",
+          "112003"
+        ],
+        [
+          "coran",
+          "112003"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Ensuite, un parent te montre des mots au hasard : tu les lis.",
+      "dit": "Ensuite, un parent te montre des mots au hasard : tu les lis."
+    },
+    {
+      "id": "15",
+      "ecrit": "Je ne récite pas : je lis !",
+      "dit": "Je ne récite pas : je lis !"
+    },
+    {
+      "id": "16",
+      "ecrit": "Pourquoi lit-on هُوَ ٱللَّهُ « houwa llahou », sans dire l'alif ٱ ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi lit-on"
+        ],
+        [
+          "enreg",
+          "houwa_llahu",
+          "houwa llahou"
+        ],
+        [
+          "fr",
+          ", sans dire l'"
+        ],
+        [
+          "enreg",
+          "lettre_alif",
+          "alif"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

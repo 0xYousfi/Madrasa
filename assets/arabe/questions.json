@@ -1,5 +1,5 @@
 {
- "note": "Questions écrites à la main pour les ateliers d'arabe (agent Enseignant d'arabe, relues par le Pédagogue). Lot 1 : ateliers a01 à a06. « bon » : l'index du bon choix. Voix : tools/voix/arabe.py (medias/audio/arabe/q/). Atelier a16-qamar (niveau 6, ال lunaire) : 9 décembre 2026.",
+ "note": "Questions écrites à la main pour les ateliers d'arabe (agent Enseignant d'arabe, relues par le Pédagogue). Lot 1 : ateliers a01 à a06. « bon » : l'index du bon choix. Voix : tools/voix/arabe.py (medias/audio/arabe/q/). Atelier a16-qamar (niveau 6, ال lunaire) : 9 décembre 2026. Ateliers a17-chams (ال solaire) et a18-tanwin (le tanwin), niveau 6, série 2 : 9 décembre 2026. Aucune question d'écoute sur ces deux notions tant que voix_arabe vaut false.",
  "questions": [
   {
    "id": "a01-01",
@@ -2134,6 +2134,615 @@
    "bon": 0,
    "explication": "كِتَاب, un livre ; الْكِتَاب, le livre.",
    "lettre": null
+  },
+  {
+   "id": "a17-01",
+   "atelier": "a17-chams",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "الشَّمْس",
+   "choix": [
+    "ach-chams",
+    "al-chams",
+    "chams"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ش, avec une chadda : le ل se tait. Ach-chams, le soleil.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a17-02",
+   "atelier": "a17-chams",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "النُّور",
+   "choix": [
+    "an-nour",
+    "al-nour",
+    "nour"
+   ],
+   "bon": 0,
+   "explication": "ن porte une chadda : le ل se tait. An-nour, la lumière.",
+   "lettre": "nun"
+  },
+  {
+   "id": "a17-03",
+   "atelier": "a17-chams",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "السَّمَك",
+   "choix": [
+    "as-samak",
+    "al-samak",
+    "samak"
+   ],
+   "bon": 0,
+   "explication": "س porte une chadda : le ل se tait. As-samak, le poisson.",
+   "lettre": "sin"
+  },
+  {
+   "id": "a17-04",
+   "atelier": "a17-chams",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "التَّمْر",
+   "choix": [
+    "at-tamr",
+    "al-tamr",
+    "tamr"
+   ],
+   "bon": 0,
+   "explication": "ت porte une chadda : le ل se tait. At-tamr, les dattes.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a17-05",
+   "atelier": "a17-chams",
+   "prompt": "Ajoute ال, « al », devant شَمْس. Quel mot obtiens-tu ?",
+   "affiche": null,
+   "choix": [
+    "الشَّمْس",
+    "الْقَمَر",
+    "شَمْس"
+   ],
+   "bon": 0,
+   "explication": "ال devant شَمْس, et une chadda sur ش : ach-chams, le soleil.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a17-06",
+   "atelier": "a17-chams",
+   "prompt": "Quel petit signe porte la lettre juste après ال, « al » ?",
+   "affiche": "الشَّمْس",
+   "choix": [
+    "La chadda",
+    "Le soukoun",
+    "La kasra"
+   ],
+   "bon": 0,
+   "explication": "ش porte une chadda : le ل se tait, ach-chams.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a17-07",
+   "atelier": "a17-chams",
+   "prompt": "Quel petit signe porte le lam dans ce mot ?",
+   "affiche": "النَّاس",
+   "choix": [
+    "Aucun signe",
+    "Le soukoun",
+    "La chadda"
+   ],
+   "bon": 0,
+   "explication": "le ل n'a aucun signe : il se tait. La chadda est sur ن : an-nas.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a17-08",
+   "atelier": "a17-chams",
+   "prompt": "Regarde la lettre juste après ال, « al ». Laquelle est-ce ?",
+   "affiche": "الذَّهَب",
+   "choix": [
+    "ذ",
+    "د",
+    "ز"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ذ, une lettre solaire : adh-dhahab, l'or.",
+   "lettre": "dhal"
+  },
+  {
+   "id": "a17-09",
+   "atelier": "a17-chams",
+   "prompt": "Regarde la lettre juste après ال, « al ». Laquelle est-ce ?",
+   "affiche": "الزَّيْت",
+   "choix": [
+    "ز",
+    "ر",
+    "ذ"
+   ],
+   "bon": 0,
+   "explication": "après ال vient ز, une lettre solaire : az-zayt, l'huile.",
+   "lettre": "zay"
+  },
+  {
+   "id": "a17-10",
+   "atelier": "a17-chams",
+   "prompt": "Dans quel mot le lam se tait-il ?",
+   "affiche": null,
+   "choix": [
+    "الشَّمْس",
+    "الْقَمَر",
+    "الْبَيْت"
+   ],
+   "bon": 0,
+   "explication": "dans ach-chams, la chadda sur ش fait taire le ل.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a17-11",
+   "atelier": "a17-chams",
+   "prompt": "Dans quel mot entend-on le lam ?",
+   "affiche": null,
+   "choix": [
+    "الْقَمَر",
+    "الشَّمْس",
+    "النُّور"
+   ],
+   "bon": 0,
+   "explication": "le ل de al-qamar porte un soukoun : on l'entend.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a17-12",
+   "atelier": "a17-chams",
+   "prompt": "Ce mot est dans la sourate an-Nas. Comment se lit-il ?",
+   "affiche": "النَّاس",
+   "choix": [
+    "an-nas",
+    "al-nas",
+    "nas"
+   ],
+   "bon": 0,
+   "explication": "ن est une lettre solaire : an-nas, les gens.",
+   "lettre": "nun"
+  },
+  {
+   "id": "a17-13",
+   "atelier": "a17-chams",
+   "prompt": "Ce mot est dans la sourate al-Ikhlas. Comment se lit-il ?",
+   "affiche": "الصَّمَد",
+   "choix": [
+    "as-samad",
+    "al-samad",
+    "samad"
+   ],
+   "bon": 0,
+   "explication": "ص porte une chadda : le ل se tait, as-samad.",
+   "lettre": "sad"
+  },
+  {
+   "id": "a17-14",
+   "atelier": "a17-chams",
+   "prompt": "Ce mot est dans la Fatiha. Comment se lit-il ?",
+   "affiche": "الرَّحِيم",
+   "choix": [
+    "ar-rahim",
+    "al-rahim",
+    "rahim"
+   ],
+   "bon": 0,
+   "explication": "ر est une lettre solaire : ar-rahim, le Très Miséricordieux.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a17-15",
+   "atelier": "a17-chams",
+   "prompt": "Que veut dire ce mot ?",
+   "affiche": "الشَّمْس",
+   "choix": [
+    "le soleil",
+    "la lune",
+    "l'étoile"
+   ],
+   "bon": 0,
+   "explication": "ach-chams : le soleil.",
+   "lettre": null
+  },
+  {
+   "id": "a17-16",
+   "atelier": "a17-chams",
+   "prompt": "Vrai ou faux : ce mot se lit « al-nadjm ».",
+   "affiche": "النَّجْم",
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 1,
+   "explication": "ن porte une chadda : le ل se tait. On dit an-nadjm, l'étoile.",
+   "lettre": "nun"
+  },
+  {
+   "id": "a17-17",
+   "atelier": "a17-chams",
+   "prompt": "Lunaire ou solaire ? Regarde la lettre juste après ال, « al ».",
+   "affiche": "الْقَمَر",
+   "choix": [
+    "Lunaire : on entend le lam",
+    "Solaire : le lam se tait"
+   ],
+   "bon": 0,
+   "explication": "le ل porte un soukoun, et ق est une lettre lunaire : al-qamar.",
+   "lettre": "qaf"
+  },
+  {
+   "id": "a17-18",
+   "atelier": "a17-chams",
+   "prompt": "Lunaire ou solaire ? Regarde la lettre juste après ال, « al ».",
+   "affiche": "الشَّمْس",
+   "choix": [
+    "Lunaire : on entend le lam",
+    "Solaire : le lam se tait"
+   ],
+   "bon": 1,
+   "explication": "ش porte une chadda : c'est une lettre solaire, ach-chams.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a17-19",
+   "atelier": "a17-chams",
+   "prompt": "Lunaire ou solaire ? Regarde la lettre juste après ال, « al ».",
+   "affiche": "الْبَاب",
+   "choix": [
+    "Lunaire : on entend le lam",
+    "Solaire : le lam se tait"
+   ],
+   "bon": 0,
+   "explication": "le ل porte un soukoun, et ب est une lettre lunaire : al-bab.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a17-20",
+   "atelier": "a17-chams",
+   "prompt": "Lunaire ou solaire ? Regarde la lettre juste après ال, « al ».",
+   "affiche": "التِّين",
+   "choix": [
+    "Lunaire : on entend le lam",
+    "Solaire : le lam se tait"
+   ],
+   "bon": 1,
+   "explication": "ت porte une chadda : c'est une lettre solaire, at-tine.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a17-21",
+   "atelier": "a17-chams",
+   "prompt": "Un seul de ces mots est lunaire. Lequel ?",
+   "affiche": null,
+   "choix": [
+    "الْفِيل",
+    "الرَّمْل",
+    "السَّرِير"
+   ],
+   "bon": 0,
+   "explication": "dans al-fil, on entend le ل. Les deux autres ont une chadda après « al ».",
+   "lettre": "fa"
+  },
+  {
+   "id": "a17-22",
+   "atelier": "a17-chams",
+   "prompt": "Le nom d'Allah commence aussi par ال, « al ». Quelle lettre vient juste après ?",
+   "affiche": "اللَّه",
+   "choix": [
+    "ل, avec une chadda",
+    "ه, sans chadda",
+    "ا, sans signe"
+   ],
+   "bon": 0,
+   "explication": "après ال vient un autre ل, avec une chadda : on dit Allah.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a18-01",
+   "atelier": "a18-tanwin",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "كِتَابٌ",
+   "choix": [
+    "kitaboun",
+    "kitab",
+    "al-kitab"
+   ],
+   "bon": 0,
+   "explication": "deux dammas sur ب : on entend « oun ». Kitaboun, un livre.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a18-02",
+   "atelier": "a18-tanwin",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "قَمَرٌ",
+   "choix": [
+    "qamaroun",
+    "qamar",
+    "qamarin"
+   ],
+   "bon": 0,
+   "explication": "deux dammas sur ر : « oun ». Qamaroun, une lune.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a18-03",
+   "atelier": "a18-tanwin",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "بَيْتٌ",
+   "choix": [
+    "baytoun",
+    "baytan",
+    "bayt"
+   ],
+   "bon": 0,
+   "explication": "deux dammas sur ت : « oun ». Baytoun, une maison.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a18-04",
+   "atelier": "a18-tanwin",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "كِتَابًا",
+   "choix": [
+    "kitaban",
+    "kitaboun",
+    "kitabi"
+   ],
+   "bon": 0,
+   "explication": "deux fathas : « an ». L'alif d'après ne s'allonge pas : kitaban.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a18-05",
+   "atelier": "a18-tanwin",
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "بَيْتٍ",
+   "choix": [
+    "baytin",
+    "baytoun",
+    "bayti"
+   ],
+   "bon": 0,
+   "explication": "deux kasras sous ت : « in ». Baytin.",
+   "lettre": "ta"
+  },
+  {
+   "id": "a18-06",
+   "atelier": "a18-tanwin",
+   "prompt": "Combien de dammas vois-tu sur la dernière lettre ?",
+   "affiche": "قَلَمٌ",
+   "choix": [
+    "Deux",
+    "Une",
+    "Aucune"
+   ],
+   "bon": 0,
+   "explication": "deux dammas : c'est le tanwin. Qalamoun, un crayon.",
+   "lettre": "mim"
+  },
+  {
+   "id": "a18-07",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel « n » entends-tu à la fin de ce mot ?",
+   "affiche": "وَلَدٌ",
+   "choix": [
+    "« oun »",
+    "« in »",
+    "« an »"
+   ],
+   "bon": 0,
+   "explication": "deux dammas : « oun ». Waladoun, un garçon.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a18-08",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel « n » entends-tu à la fin de ce mot ?",
+   "affiche": "حَاسِدٍ",
+   "choix": [
+    "« in »",
+    "« oun »",
+    "« an »"
+   ],
+   "bon": 0,
+   "explication": "deux kasras sous د : « in ». Hasidin, dans la sourate al-Falaq.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a18-09",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel « n » entends-tu à la fin de ce mot ?",
+   "affiche": "طَيْرًا",
+   "choix": [
+    "« an »",
+    "« in »",
+    "« oun »"
+   ],
+   "bon": 0,
+   "explication": "deux fathas : « an ». Tayran, des oiseaux, dans la sourate al-Fil.",
+   "lettre": "ra"
+  },
+  {
+   "id": "a18-10",
+   "atelier": "a18-tanwin",
+   "prompt": "Le « n » du tanwin est-il écrit avec la lettre noun ?",
+   "affiche": null,
+   "choix": [
+    "Non : on l'entend sans le voir",
+    "Oui : à la fin du mot"
+   ],
+   "bon": 0,
+   "explication": "il n'y a pas de ن écrit : deux petits signes suffisent.",
+   "lettre": "nun"
+  },
+  {
+   "id": "a18-11",
+   "atelier": "a18-tanwin",
+   "prompt": "Lequel de ces mots a un tanwin ?",
+   "affiche": null,
+   "choix": [
+    "بَابٌ",
+    "الْبَاب",
+    "بَاب"
+   ],
+   "bon": 0,
+   "explication": "le dernier ب porte deux dammas : baboun, une porte.",
+   "lettre": "ba"
+  },
+  {
+   "id": "a18-12",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel mot veut dire « une lune » ?",
+   "affiche": null,
+   "choix": [
+    "قَمَرٌ",
+    "الْقَمَر",
+    "الشَّمْس"
+   ],
+   "bon": 0,
+   "explication": "qamaroun, c'est une lune. Al-qamar, c'est la lune.",
+   "lettre": "qaf"
+  },
+  {
+   "id": "a18-13",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel mot veut dire « la maison » ?",
+   "affiche": null,
+   "choix": [
+    "الْبَيْت",
+    "بَيْتٌ",
+    "الْبَاب"
+   ],
+   "bon": 0,
+   "explication": "« al » veut dire « la » : al-bayt, la maison. Baytoun, c'est une maison.",
+   "lettre": null
+  },
+  {
+   "id": "a18-14",
+   "atelier": "a18-tanwin",
+   "prompt": "Ce mot est dans al-Ikhlas. Comment se lit-il, tout seul ?",
+   "affiche": "أَحَدٌ",
+   "choix": [
+    "ahadoun",
+    "ahadan",
+    "ahadin"
+   ],
+   "bon": 0,
+   "explication": "deux dammas : ahadoun. À la fin du verset, on s'arrête : ahad.",
+   "lettre": "dal"
+  },
+  {
+   "id": "a18-15",
+   "atelier": "a18-tanwin",
+   "prompt": "Ce mot est dans al-Ikhlas. Comment se lit-il ?",
+   "affiche": "كُفُوًا",
+   "choix": [
+    "koufouwan",
+    "koufouwoun",
+    "koufou"
+   ],
+   "bon": 0,
+   "explication": "deux fathas : « an ». Koufouwan, égal.",
+   "lettre": "waw"
+  },
+  {
+   "id": "a18-16",
+   "atelier": "a18-tanwin",
+   "prompt": "Ce mot est dans la sourate Quraych. Comment se lit-il, tout seul ?",
+   "affiche": "قُرَيْشٍ",
+   "choix": [
+    "qourayshin",
+    "qourayshoun",
+    "qourayshan"
+   ],
+   "bon": 0,
+   "explication": "deux kasras sous ش : « in ». Qourayshin. À la fin du verset, on s'arrête : qouraysh.",
+   "lettre": "shin"
+  },
+  {
+   "id": "a18-17",
+   "atelier": "a18-tanwin",
+   "prompt": "Remets dans l'ordre les syllabes de ce mot.",
+   "affiche": "كِتَابٌ",
+   "choix": [
+    "ki – ta – boun",
+    "boun – ta – ki",
+    "ta – ki – boun"
+   ],
+   "bon": 0,
+   "explication": "on lit de droite à gauche : ki, ta, boun.",
+   "lettre": "kaf"
+  },
+  {
+   "id": "a18-18",
+   "atelier": "a18-tanwin",
+   "prompt": "Remets dans l'ordre les syllabes de ce mot.",
+   "affiche": "قَمَرٌ",
+   "choix": [
+    "qa – ma – roun",
+    "roun – ma – qa",
+    "ma – qa – roun"
+   ],
+   "bon": 0,
+   "explication": "on lit de droite à gauche : qa, ma, roun.",
+   "lettre": "qaf"
+  },
+  {
+   "id": "a18-19",
+   "atelier": "a18-tanwin",
+   "prompt": "Vrai ou faux : قَمَرٌ veut dire « la lune ».",
+   "affiche": null,
+   "choix": [
+    "Vrai",
+    "Faux"
+   ],
+   "bon": 1,
+   "explication": "qamaroun, c'est une lune. La lune, c'est al-qamar.",
+   "lettre": null
+  },
+  {
+   "id": "a18-20",
+   "atelier": "a18-tanwin",
+   "prompt": "Avec quelles voyelles fait-on le tanwin « in » ?",
+   "affiche": null,
+   "choix": [
+    "Deux kasras",
+    "Deux fathas",
+    "Deux dammas"
+   ],
+   "bon": 0,
+   "explication": "deux kasras, sous la dernière lettre : « in ».",
+   "lettre": null
+  },
+  {
+   "id": "a18-21",
+   "atelier": "a18-tanwin",
+   "prompt": "Sur quelle lettre sont les deux dammas ?",
+   "affiche": "جَمَلٌ",
+   "choix": [
+    "ل",
+    "م",
+    "ج"
+   ],
+   "bon": 0,
+   "explication": "le tanwin est sur la dernière lettre, ل : djamaloun, un chameau.",
+   "lettre": "lam"
+  },
+  {
+   "id": "a18-22",
+   "atelier": "a18-tanwin",
+   "prompt": "Quel mot se lit « nadjmoun » ?",
+   "affiche": null,
+   "choix": [
+    "نَجْمٌ",
+    "النَّجْم",
+    "نَجْم"
+   ],
+   "bon": 0,
+   "explication": "deux dammas sur م : nadjmoun, une étoile.",
+   "lettre": "nun"
   }
  ]
 }

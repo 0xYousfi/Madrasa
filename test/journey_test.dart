@@ -34,8 +34,8 @@ void main() {
           ['graine', 'pousse', 'jeune-arbre', 'arbre-fleurs', 'arbre-fruits', 'grand-arbre']);
       final total = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => !s.isPause).length);
       final ateliers = levels.fold<int>(0, (n, l) => n + l.steps.where((s) => s.isAtelier).length);
-      expect(ateliers, 16, reason: 'les ateliers d\'arabe (docs/arabe/programme.md)');
-      expect(total - ateliers, 145, reason: '106 étapes + 4 leçons d\'arabe + 8 leçons et 21 étapes à venir du niveau 6 + 6 défis (sans pauses ni ateliers)');
+      expect(ateliers, 18, reason: 'les ateliers d\'arabe (docs/arabe/programme.md)');
+      expect(total - ateliers, 145, reason: '106 étapes + 4 leçons d\'arabe + 16 leçons et 13 étapes à venir du niveau 6 + 6 défis (sans pauses ni ateliers)');
     });
 
     test('identifiants de niveaux uniques', () {

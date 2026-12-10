@@ -1,0 +1,451 @@
+{
+  "video": "arabe-al-solaire",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Papi récite la sourate an-Nas. Tu lis النَّاس avec lui, mais tu entends « an-nas ». Où est passé le ل ?",
+      "dit": [
+        [
+          "fr",
+          "Papi récite la sourate"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "114001"
+        ],
+        [
+          "fr",
+          "Tu lis ce mot avec lui, mais tu entends"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-nass"
+        ],
+        [
+          "fr",
+          ". Où est passé le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu connais شَمْس : chams, un soleil.",
+      "dit": [
+        [
+          "fr",
+          "Tu connais"
+        ],
+        [
+          "enreg",
+          "shams",
+          "chamss"
+        ],
+        [
+          "fr",
+          ", un soleil."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Ajoute ال devant, puis regarde la lettre juste après : ش.",
+      "dit": [
+        [
+          "fr",
+          "Ajoute"
+        ],
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          "devant, puis regarde la lettre juste après :"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Sur ش, il y a une chadda, le petit « w ».",
+      "dit": [
+        [
+          "fr",
+          "Sur"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          ", il y a une"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          ", le petit w."
+        ]
+      ]
+    },
+    {
+      "id": "05",
+      "ecrit": "Et sur le ل ?",
+      "dit": [
+        [
+          "fr",
+          "Et sur le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Aucun signe !",
+      "dit": "Aucun signe !"
+    },
+    {
+      "id": "07",
+      "ecrit": "Alors, comment lire ce mot, à ton avis ?",
+      "dit": "Alors, comment lire ce mot, à ton avis ?"
+    },
+    {
+      "id": "08",
+      "ecrit": "Le ل se tait, et ش se dit deux fois : الشَّمْس, ach-chams, le soleil.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "se tait, et"
+        ],
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          "se dit deux fois :"
+        ],
+        [
+          "enreg",
+          "ash_shams",
+          "ach-chamss"
+        ],
+        [
+          "fr",
+          ", le soleil."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "On ne dit pas « al-chams » : le ل est écrit, mais on ne l'entend pas.",
+      "dit": [
+        [
+          "fr",
+          "On ne dit pas : al-chamss ! Le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "est écrit, mais on ne l'entend pas."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "ش est une lettre solaire, comme dans ach-chams.",
+      "dit": [
+        [
+          "enreg",
+          "lettre_shin",
+          "chine"
+        ],
+        [
+          "fr",
+          "est une lettre solaire, comme dans"
+        ],
+        [
+          "enreg",
+          "ash_shams",
+          "ach-chamss"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Tu en lis déjà dans le Coran.",
+      "dit": "Tu en lis déjà dans le Coran."
+    },
+    {
+      "id": "12",
+      "ecrit": "Dans la sourate an-Nas : النَّاس, an-nas, les gens.",
+      "dit": [
+        [
+          "fr",
+          "Dans la sourate"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-Nass"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-nass"
+        ],
+        [
+          "fr",
+          ", les gens."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Dans al-Ikhlas : الصَّمَد, as-samad.",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "as_samad",
+          "as-samad"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Le repère ne change pas : regarde la lettre juste après ال.",
+      "dit": [
+        [
+          "fr",
+          "Le repère ne change pas : regarde la lettre juste après"
+        ],
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Le ل porte un soukoun ?",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "porte un"
+        ],
+        [
+          "enreg",
+          "sukun",
+          "soukoune"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "On l'entend : c'est une lettre lunaire.",
+      "dit": "On l'entend : c'est une lettre lunaire."
+    },
+    {
+      "id": "17",
+      "ecrit": "La lettre d'après porte une chadda ?",
+      "dit": [
+        [
+          "fr",
+          "La lettre d'après porte une"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Le ل se tait : c'est une lettre solaire.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "se tait : c'est une lettre solaire."
+        ]
+      ]
+    },
+    {
+      "id": "19",
+      "ecrit": "Une chadda après ال : le ل se tait !",
+      "dit": [
+        [
+          "fr",
+          "Une"
+        ],
+        [
+          "enreg",
+          "shadda",
+          "chadda"
+        ],
+        [
+          "fr",
+          "après"
+        ],
+        [
+          "enreg",
+          "al",
+          "al"
+        ],
+        [
+          "fr",
+          ": le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "se tait !"
+        ]
+      ]
+    },
+    {
+      "id": "20",
+      "ecrit": "Pourquoi lit-on النَّاس « an-nas », sans le ل ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi lit-on"
+        ],
+        [
+          "enreg",
+          "an_nas",
+          "an-nass"
+        ],
+        [
+          "fr",
+          ", sans le"
+        ],
+        [
+          "enreg",
+          "lettre_lam",
+          "lam"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

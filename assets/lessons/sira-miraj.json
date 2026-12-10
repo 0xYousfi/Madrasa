@@ -1,0 +1,134 @@
+{
+  "id": "sira-miraj",
+  "video": "sira-miraj",
+  "universe": "sira",
+  "order": 17,
+  "age_group": "6-7",
+  "title": "Mi'raj : le cadeau des prières",
+  "value": {
+    "name": "Salat",
+    "meaning": "la prière, un cadeau d'Allah"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, Papa t'appelle pour la prière. Tu joues encore, et tu soupires : « Encore une prière ? » Le soir, Papi ouvre son livre.",
+    "illustration": "sept_portes",
+    "illustration_alt": "Sept portes de lumière, l'une au-dessus de l'autre, dans un ciel de nuit, sans aucun personnage"
+  },
+  "story": "Te souviens-tu du voyage de nuit ? dit Papi. Cette nuit-là, le voyage a continué, vers le ciel. L'ange Jibril est monté avec le Prophète ﷺ jusqu'au premier ciel. Il a demandé qu'on ouvre la porte. On a demandé : « Qui est avec toi ? » Il a répondu : « Muhammad ﷺ. » Et la porte s'est ouverte. Au premier ciel, Adam l'a salué : « Bienvenue au fils vertueux et au prophète vertueux ! » Puis, de porte en porte : Yahya et Issa, Youssouf, Idris au quatrième ciel, Haroun, Moussa. Chacun a dit : « Bienvenue au frère vertueux et au prophète vertueux ! » Au septième ciel, Ibrahim l'a salué comme un fils. Là-haut, Allah a donné un cadeau : cinquante prières chaque jour. En redescendant, Moussa lui a conseillé de demander moins. Que va-t-il se passer ? Le Prophète ﷺ est retourné demander, plusieurs fois, jusqu'à cinq prières. Et Allah a dit : « Elles sont cinq, et elles valent cinquante. » **La prière, un cadeau reçu au-dessus du ciel.**",
+  "sources": [
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3887, hadith de Malik ibn Sa'sa'a",
+      "note": "La montée avec Jibril ; à chaque ciel, Jibril demande qu'on ouvre ; « Qui est-ce ? — Jibril. — Et qui est avec toi ? — Muhammad ﷺ » ; on lui souhaite la bienvenue. L'ordre des cieux : Adam (1er), Yahya et Issa (2e), Youssouf (3e), Idris (4e), Haroun (5e), Moussa (6e), Ibrahim (7e). Salut d'Adam et d'Ibrahim : « مرحبا بالابن الصالح والنبي الصالح » ; des autres : « مرحبا بالأخ الصالح والنبي الصالح ». Cinquante prières « chaque jour » (خمسون صلاة كل يوم), puis le conseil de Moussa et les retours. Non racontés, comme le demande docs/conception/niveaux-6-10.md : l'ouverture de la poitrine, Bouraq, les pleurs de Moussa, le Lotus de la limite et les boissons, les chiffres intermédiaires. Relu phrase par phrase par l'agent Sources (10 décembre 2026) : « فاستفتح … قيل ومن معك؟ قال محمد … ففتح » appuie la porte, la question et la réponse ; Adam et Ibrahim disent « fils », les autres « frère » ; « خمسين صلاة كل يوم » ; Moussa : « ارجع إلى ربك فاسأله التخفيف ». Dans 3887, la parole finale vient d'« un appel » (منادٍ) et ne contient pas « cinq qui valent cinquante » : la leçon cite 349 et Muslim 162 pour cette phrase. Vérifié."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 349, hadith d'Abu Dharr",
+      "note": "Allah prescrit cinquante prières à la communauté ; sur le conseil de Moussa, le Prophète ﷺ revient demander ; à la fin : « هي خمس وهي خمسون » (elles sont cinq, et elles valent cinquante). Cette formule n'est pas dans 3887. Ce hadith place Ibrahim au 6e ciel : la leçon suit 3887 et Muslim 162 (7e ciel). La phrase est dite par Allah : le Prophète ﷺ revient vers son Seigneur (« فراجعته فقال »), et la suite « لا يبدل القول لدي » est une parole d'Allah ; d'où « Allah a dit ». Vérifié (agent Sources, 9 et 10 décembre 2026)."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 162, hadith d'Anas ibn Malik",
+      "note": "Même ordre des cieux que 3887 (Ibrahim au 7e) ; la montée suit directement le passage à Jérusalem (« ثم عرج بنا إلى السماء ») : appuie « Cette nuit-là, le voyage a continué, vers le ciel ». Chaque prière compte pour dix, d'où cinq qui valent cinquante. Les réductions de cinq en cinq et la description de Youssouf ne sont pas racontées. Dans Muslim 162, Allah dit Lui-même : « يا محمد إنهن خمس صلوات كل يوم وليلة لكل صلاة عشر فذلك خمسون صلاة ». Vérifié (agent Sources, 9 et 10 décembre 2026)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi dit-on que les cinq prières sont un cadeau ?",
+    "choices": [
+      {
+        "text": "Parce qu'elles sont courtes et vite finies",
+        "correct": false,
+        "feedback": "Elles peuvent être courtes, c'est vrai ! Mais où le Prophète ﷺ les a-t-il reçues ?"
+      },
+      {
+        "text": "Parce qu'Allah les a données au-dessus du ciel, et elles valent cinquante",
+        "correct": true,
+        "feedback": "Oui ! Un cadeau reçu là-haut, et chaque prière compte pour dix. Al-hamdu lillah !"
+      },
+      {
+        "text": "Parce que Moussa les a choisies pour nous",
+        "correct": false,
+        "feedback": "Moussa a donné un conseil. Mais qui a donné les prières ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel prophète le Prophète ﷺ a-t-il rencontré au quatrième ciel ?",
+      "choices": [
+        {
+          "text": "Idris",
+          "correct": true,
+          "feedback": "Oui ! Idris, au quatrième ciel."
+        },
+        {
+          "text": "Adam",
+          "correct": false,
+          "feedback": "Adam était au tout premier ciel ! Et au quatrième ?"
+        },
+        {
+          "text": "Ibrahim",
+          "correct": false,
+          "feedback": "Ibrahim était au septième ciel, le plus haut ! Et au quatrième ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Les cinq prières valent combien de prières ?",
+      "choices": [
+        {
+          "text": "Cinquante",
+          "correct": true,
+          "feedback": "Oui ! Elles sont cinq, et elles valent cinquante."
+        },
+        {
+          "text": "Cinq",
+          "correct": false,
+          "feedback": "On en fait cinq, c'est vrai ! Mais Allah a dit qu'elles valent… combien ?"
+        },
+        {
+          "text": "Dix",
+          "correct": false,
+          "feedback": "Presque ! Chacune compte pour dix. Alors cinq prières valent… ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "À chaque porte du ciel, on a demandé à Jibril : « Qui est avec toi ? »",
+      "vrai": true,
+      "feedback": "C'est vrai ! Jibril a répondu : « Muhammad ﷺ », et la porte s'est ouverte."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre : que s'est-il passé cette nuit-là, au ciel ?",
+      "choices": [
+        {
+          "text": "Les portes s'ouvrent, Allah donne cinquante prières, puis il en reste cinq qui valent cinquante",
+          "correct": true,
+          "feedback": "Oui ! Les portes, le cadeau, puis cinq qui valent cinquante."
+        },
+        {
+          "text": "Allah donne cinq prières, les portes s'ouvrent, puis il y en a cinquante",
+          "correct": false,
+          "feedback": "Le cadeau est venu tout en haut, après les portes ! Et combien au début ?"
+        },
+        {
+          "text": "Moussa donne un conseil, les portes s'ouvrent, puis Allah donne cinquante prières",
+          "correct": false,
+          "feedback": "Le conseil de Moussa est venu en redescendant ! Qu'est-ce qui s'est passé d'abord ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, avant chaque prière, dis-toi tout bas : « C'est un cadeau. » Ce soir, compte avec Papa les prières de la journée.",
+  "parent_tip": "Reprenez avec votre enfant les prophètes des sept cieux : il en connaît déjà presque tous (Adam, Youssouf, Moussa, Issa, Ibrahim…). Au coucher, jouez à « Qui était au quatrième ciel ? ». Si on vous demande à quoi ils ressemblaient : on ne les décrit pas, on retient leur salut."
+}

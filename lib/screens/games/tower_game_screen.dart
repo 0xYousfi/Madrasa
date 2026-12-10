@@ -28,6 +28,10 @@ const _levels = <int, ({int min, int max, int w, int d, int h, int choices})>{
   6: (min: 11, max: 15, w: 3, d: 3, h: 4, choices: 4),
   7: (min: 13, max: 17, w: 4, d: 3, h: 4, choices: 5),
   8: (min: 15, max: 20, w: 4, d: 4, h: 4, choices: 5),
+  9: (min: 17, max: 22, w: 4, d: 4, h: 4, choices: 5),
+  10: (min: 19, max: 25, w: 4, d: 4, h: 5, choices: 5),
+  11: (min: 22, max: 28, w: 4, d: 4, h: 5, choices: 5),
+  12: (min: 25, max: 32, w: 5, d: 4, h: 5, choices: 5),
 };
 
 const _rounds = 5;

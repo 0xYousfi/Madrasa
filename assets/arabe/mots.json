@@ -1,5 +1,5 @@
 {
- "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité. Thème « phrases » : les phrases utiles à dire (« Je dis »). Thème « al » : les mots avec ال lunaire (atelier a16-qamar, niveau 6), en écriture d'école ; les mots du Coran sont lus seuls, à la pause (الْحَمْدُ 1:2, الْفِيل 105:1, الْعَصْر 103:1, الْفَلَق 113:1, الْكَوْثَر 108:1).",
+ "note": "Les mots des ateliers d'arabe (agent Enseignant d'arabe). Voyellés, avec le sens et ce que dit la voix française provisoire (« dit »). Lot 1 : niveaux 1 et 2 (9 décembre 2026), à relire par le comité. Thème « phrases » : les phrases utiles à dire (« Je dis »). Thème « al » : les mots avec ال lunaire (atelier a16-qamar, niveau 6), en écriture d'école ; les mots du Coran sont lus seuls, à la pause (الْحَمْدُ 1:2, الْفِيل 105:1, الْعَصْر 103:1, الْفَلَق 113:1, الْكَوْثَر 108:1). Thème « chams » : les mots avec ال solaire (atelier a17-chams), en écriture d'école ; du Coran, lus seuls : النَّاس 114:1, الرَّحِيم 1:3. Thème « tanwin » : les mots avec le tanwin (atelier a18-tanwin), lus seuls, comme on les dit quand on continue ; du Coran : أَحَدٌ 112:1, كُفُوًا 112:4, حَاسِدٍ 113:5, طَيْرًا 105:3, قُرَيْشٍ 106:1. Ces deux thèmes ne sont jamais dans une écoute, une dictée ou un « Je dis » tant que voix_arabe vaut false.",
  "mots": [
   {
    "mot": "أَب",
@@ -1386,6 +1386,186 @@
    "dit": "al-kawthar",
    "sens": "le grand bien, une rivière du Paradis",
    "theme": "al"
+  },
+  {
+   "mot": "الشَّمْس",
+   "dit": "ach-chams",
+   "sens": "le soleil",
+   "theme": "chams"
+  },
+  {
+   "mot": "النُّور",
+   "dit": "an-nour",
+   "sens": "la lumière",
+   "theme": "chams"
+  },
+  {
+   "mot": "النَّجْم",
+   "dit": "an-nadjm",
+   "sens": "l'étoile",
+   "theme": "chams"
+  },
+  {
+   "mot": "السَّمَك",
+   "dit": "as-samak",
+   "sens": "le poisson",
+   "theme": "chams"
+  },
+  {
+   "mot": "الشَّاي",
+   "dit": "ach-chay",
+   "sens": "le thé",
+   "theme": "chams"
+  },
+  {
+   "mot": "الذَّهَب",
+   "dit": "adh-dhahab",
+   "sens": "l'or",
+   "theme": "chams"
+  },
+  {
+   "mot": "الزَّيْت",
+   "dit": "az-zayt",
+   "sens": "l'huile",
+   "theme": "chams"
+  },
+  {
+   "mot": "التَّمْر",
+   "dit": "at-tamr",
+   "sens": "les dattes",
+   "theme": "chams"
+  },
+  {
+   "mot": "التِّين",
+   "dit": "at-tine",
+   "sens": "la figue",
+   "theme": "chams"
+  },
+  {
+   "mot": "الثَّوْب",
+   "dit": "ath-thawb",
+   "sens": "le vêtement",
+   "theme": "chams"
+  },
+  {
+   "mot": "السَّرِير",
+   "dit": "as-sarir",
+   "sens": "le lit",
+   "theme": "chams"
+  },
+  {
+   "mot": "الرَّمْل",
+   "dit": "ar-raml",
+   "sens": "le sable",
+   "theme": "chams"
+  },
+  {
+   "mot": "الطَّبْل",
+   "dit": "at-tabl",
+   "sens": "le tambour",
+   "theme": "chams"
+  },
+  {
+   "mot": "النَّاس",
+   "dit": "an-nas",
+   "sens": "les gens",
+   "theme": "chams"
+  },
+  {
+   "mot": "الرَّحِيم",
+   "dit": "ar-rahim",
+   "sens": "le Très Miséricordieux",
+   "theme": "chams"
+  },
+  {
+   "mot": "كِتَابٌ",
+   "dit": "kitaboun",
+   "sens": "un livre",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "قَمَرٌ",
+   "dit": "qamaroun",
+   "sens": "une lune",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "بَيْتٌ",
+   "dit": "baytoun",
+   "sens": "une maison",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "قَلَمٌ",
+   "dit": "qalamoun",
+   "sens": "un crayon",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "وَلَدٌ",
+   "dit": "waladoun",
+   "sens": "un garçon",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "بَابٌ",
+   "dit": "baboun",
+   "sens": "une porte",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "جَمَلٌ",
+   "dit": "djamaloun",
+   "sens": "un chameau",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "نَجْمٌ",
+   "dit": "nadjmoun",
+   "sens": "une étoile",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "بَحْرٌ",
+   "dit": "bahroun",
+   "sens": "une mer",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "فِيلٌ",
+   "dit": "filoun",
+   "sens": "un éléphant",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "أَحَدٌ",
+   "dit": "ahadoun",
+   "sens": "un, unique",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "كُفُوًا",
+   "dit": "koufouwan",
+   "sens": "égal",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "حَاسِدٍ",
+   "dit": "hasidin",
+   "sens": "un envieux",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "طَيْرًا",
+   "dit": "tayran",
+   "sens": "des oiseaux",
+   "theme": "tanwin"
+  },
+  {
+   "mot": "قُرَيْشٍ",
+   "dit": "qourayshin",
+   "sens": "Quraych, la tribu",
+   "theme": "tanwin"
   }
  ]
 }

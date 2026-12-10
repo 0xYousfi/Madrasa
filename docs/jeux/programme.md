@@ -52,7 +52,14 @@
 
 ## La difficulté par étape (décidé le 8 décembre 2026)
 
-Avant, une pause-jeu se jouait au niveau adaptatif de l'enfant : elle restait souvent au même niveau d'un bout à l'autre du chemin. Maintenant, **chaque pause-jeu a son niveau** (champ `niveau` dans `assets/path.json`), et ce niveau monte le long du chemin. Les quatre jeux du chemin (paires, dattes, tour de cubes, labyrinthe) ont désormais **8 niveaux** ; le cube des formes en garde 5.
+Avant, une pause-jeu se jouait au niveau adaptatif de l'enfant : elle restait souvent au même niveau d'un bout à l'autre du chemin. Maintenant, **chaque pause-jeu a son niveau** (champ `niveau` dans `assets/path.json`), et ce niveau monte le long du chemin. Les quatre jeux du chemin (paires, dattes, tour de cubes, labyrinthe) ont désormais **12 niveaux** (9 décembre 2026 : les niveaux 9 à 12 servent aux niveaux 6 à 10 du chemin) ; le cube des formes en garde 5. La fourchette de chaque niveau du chemin est dans `assets/niveaux.json` (champ `jeux`), et un test vérifie que chaque pause-jeu y reste.
+
+| Niveau | Paires | Dattes | Tour de cubes | Labyrinthe |
+| --- | --- | --- | --- | --- |
+| 9 | 12 paires, 22 essais | chute 1,35 s | 17 à 22 cubes | 8×8, 9 à 12 coups |
+| 10 | 12 paires, 21 essais | chute 1,25 s | 19 à 25 cubes, 5 étages | 9×9, 10 à 13 coups |
+| 11 | 12 paires, 20 essais | chute 1,15 s | 22 à 28 cubes | 9×9, 11 à 15 coups |
+| 12 | 12 paires, 19 essais | chute 1,05 s | 25 à 32 cubes | 10×10, 12 à 16 coups |
 
 | Chapitre | Pauses-jeux et niveau |
 | --- | --- |

@@ -160,7 +160,7 @@
     {
       "id": "ayat-al-kursi",
       "titre": "Ayat al-Kursi",
-      "geste": "Avant de dormir, on récite le Verset du Trône. Écoute-le, et répète doucement.",
+      "geste": "Avant de dormir, on récite Ayat al-Kursi. Écoute-le, et répète doucement.",
       "verset": "Sourate al-Baqara (2), verset 255",
       "source": "Sahih al-Bukhari, hadith d'Abu Hurayra",
       "note": "Numéro du hadith à vérifier par le comité. Récitation (al-Hudhaify) et traduction officielle récupérées par tools/sources_coran.py."

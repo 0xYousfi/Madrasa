@@ -1,13 +1,13 @@
 {
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
- "version": "2026-12-09",
+ "version": "2026-12-10",
  "schema": 1,
- "taille_totale": 10301281,
+ "taille_totale": 10392559,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
-   "taille": 7341,
-   "empreinte": "84650fc3d079fdf6"
+   "taille": 8166,
+   "empreinte": "f91428b0943e1f7c"
   },
   {
    "chemin": "assets/arabe/lettres.json",
@@ -16,13 +16,13 @@
   },
   {
    "chemin": "assets/arabe/mots.json",
-   "taille": 24067,
-   "empreinte": "c9e79b89b08528ca"
+   "taille": 27698,
+   "empreinte": "92d595db3b35ade5"
   },
   {
    "chemin": "assets/arabe/questions.json",
-   "taille": 43987,
-   "empreinte": "c64cc11b77a70e89"
+   "taille": 58587,
+   "empreinte": "2edf8bad99757490"
   },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -915,6 +915,16 @@
    "empreinte": "1441acc282240e8c"
   },
   {
+   "chemin": "assets/lessons/arabe-al-solaire.json",
+   "taille": 7473,
+   "empreinte": "83eda7f01767231b"
+  },
+  {
+   "chemin": "assets/lessons/arabe-ikhlas-seul.json",
+   "taille": 8969,
+   "empreinte": "84841933ecc7b92a"
+  },
+  {
    "chemin": "assets/lessons/arabe-lettre-ta.json",
    "taille": 3044,
    "empreinte": "ac8a3c6bf37e1f49"
@@ -995,6 +1005,11 @@
    "empreinte": "fd717b0b6c2465e0"
   },
   {
+   "chemin": "assets/lessons/arabe-tanwin.json",
+   "taille": 7328,
+   "empreinte": "0c947b4600c556cd"
+  },
+  {
    "chemin": "assets/lessons/arabe-voyelles-longues.json",
    "taille": 2842,
    "empreinte": "7fe85f7a74ffc024"
@@ -1023,6 +1038,11 @@
    "chemin": "assets/lessons/bon-caractere-animaux-nature.json",
    "taille": 3989,
    "empreinte": "7b4c4c04d18a6d2b"
+  },
+  {
+   "chemin": "assets/lessons/bon-caractere-bien-ou-silence.json",
+   "taille": 7319,
+   "empreinte": "69912002eb920475"
   },
   {
    "chemin": "assets/lessons/bon-caractere-colere.json",
@@ -1088,6 +1108,11 @@
    "chemin": "assets/lessons/bon-caractere-voisins.json",
    "taille": 3534,
    "empreinte": "51937c701eec3980"
+  },
+  {
+   "chemin": "assets/lessons/coran-ach-charh.json",
+   "taille": 7445,
+   "empreinte": "58bf9efa3635aa22"
   },
   {
    "chemin": "assets/lessons/coran-ad-duha.json",
@@ -1215,6 +1240,11 @@
    "empreinte": "d183d7c7fec8dda0"
   },
   {
+   "chemin": "assets/lessons/coran-salih.json",
+   "taille": 8865,
+   "empreinte": "d10f3c3fdd6a06a6"
+  },
+  {
    "chemin": "assets/lessons/coran-souleymane-fourmi.json",
    "taille": 3740,
    "empreinte": "7d5ce8bd21ea006c"
@@ -1275,6 +1305,11 @@
    "empreinte": "994f3049e34d576d"
   },
   {
+   "chemin": "assets/lessons/croire-ayat-al-kursi.json",
+   "taille": 8499,
+   "empreinte": "c10fd7c4835cb493"
+  },
+  {
    "chemin": "assets/lessons/croire-bien-ne-se-perd-pas.json",
    "taille": 6740,
    "empreinte": "6070cd94fde67555"
@@ -1316,8 +1351,8 @@
   },
   {
    "chemin": "assets/lessons/index.json",
-   "taille": 3503,
-   "empreinte": "7e8968be1b487021"
+   "taille": 3721,
+   "empreinte": "80905b9bbb8ecb9f"
   },
   {
    "chemin": "assets/lessons/pratique-01-pourquoi-ablutions.json",
@@ -1460,6 +1495,11 @@
    "empreinte": "0cc2c6c34832debf"
   },
   {
+   "chemin": "assets/lessons/sira-miraj.json",
+   "taille": 8193,
+   "empreinte": "5b8899f0e8d16371"
+  },
+  {
    "chemin": "assets/lessons/sira-moqueries.json",
    "taille": 4817,
    "empreinte": "d7e143ff57ebc55a"
@@ -1496,8 +1536,8 @@
   },
   {
    "chemin": "assets/path.json",
-   "taille": 19181,
-   "empreinte": "927a9136a17a80f5"
+   "taille": 19725,
+   "empreinte": "d9c0b2d6e93a0fba"
   },
   {
    "chemin": "assets/quran/1.json",
@@ -1591,8 +1631,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 97493,
-   "empreinte": "84065fd23f6c6e30"
+   "taille": 104868,
+   "empreinte": "bf6c0b273ff772cc"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",
@@ -1701,8 +1741,8 @@
   },
   {
    "chemin": "assets/veillee.json",
-   "taille": 7453,
-   "empreinte": "2053f6921596e51c"
+   "taille": 7447,
+   "empreinte": "76f8ebccdab9769d"
   }
  ]
 }

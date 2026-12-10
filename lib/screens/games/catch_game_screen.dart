@@ -31,6 +31,10 @@ const _levels = <int, ({double fall, double stones, bool twin, bool brown})>{
   6: (fall: 1.8, stones: 0.45, twin: true, brown: true),
   7: (fall: 1.6, stones: 0.5, twin: true, brown: true),
   8: (fall: 1.45, stones: 0.5, twin: true, brown: true),
+  9: (fall: 1.35, stones: 0.55, twin: true, brown: true),
+  10: (fall: 1.25, stones: 0.55, twin: true, brown: true),
+  11: (fall: 1.15, stones: 0.6, twin: true, brown: true),
+  12: (fall: 1.05, stones: 0.6, twin: true, brown: true),
 };
 
 const _count = 16;

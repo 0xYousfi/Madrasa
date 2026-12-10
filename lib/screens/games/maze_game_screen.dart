@@ -33,6 +33,11 @@ const _levels = <int, ({int n, int minMoves, int maxMoves, int walls})>{
   6: (n: 7, minMoves: 6, maxMoves: 8, walls: 16),
   7: (n: 8, minMoves: 7, maxMoves: 9, walls: 20),
   8: (n: 8, minMoves: 8, maxMoves: 11, walls: 22),
+  // Niveaux 9 à 12 : réglés par simulation du générateur (un plateau trouvé à chaque fois).
+  9: (n: 8, minMoves: 9, maxMoves: 12, walls: 24),
+  10: (n: 9, minMoves: 10, maxMoves: 13, walls: 28),
+  11: (n: 9, minMoves: 11, maxMoves: 15, walls: 30),
+  12: (n: 10, minMoves: 12, maxMoves: 16, walls: 36),
 };
 
 const _boards = 3;

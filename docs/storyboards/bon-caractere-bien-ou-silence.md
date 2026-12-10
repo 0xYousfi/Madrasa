@@ -1,0 +1,42 @@
+# Storyboard : Dis du bien ou tais-toi
+
+**Durée :** environ 2 min 15 (sans les choix de la question) · **Image forte :** plan 5 · **Couleurs :** Le Bon Caractère (fond `#FFE3E3`, accent `#B4232A`)
+
+**Intention de mise en scène :** des objets, des oiseaux et des mots, aucun personnage (ni le Prophète ﷺ, ni Abou Hourayra, ni l'enfant qui tombe, ni les enfants du parc, ni l'enfant : pas de main, pas de silhouette, pas d'ombre). L'enfant qui tombe n'est pas montré : on voit sa casquette et son ballon. Le **mot moqueur** est une petite bulle de parole avec une épine dedans. Le **mot** de l'image du narrateur est un **petit oiseau** qui s'envole d'un nichoir et ne revient pas. La voix, les sons naturels et des silences, sans musique.
+
+**La bulle** (plans 1, 9) : une bulle de parole blanche arrondie, contour gris `#8A8A8A`, petite queue vers le bas ; dedans, une épine gris foncé `#4A4A4A`, courbe et pointue. Elle sort du bas de l'écran (du point de vue de l'enfant) et tremble à peine.
+
+**L'oiseau** (plans 2, 9) : un petit oiseau rond rouge-orangé `#E2703A`, ventre crème, bec jaune, posé sur le bord d'un nichoir en bois clair `#C9A27A` à toit vert, accroché à une branche.
+
+| Plan | Cadrage | Image | Son | Texte dit | Durée |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Plan moyen, à hauteur d'enfant | Le parc : une allée de gravier, un banc vert, un toboggan jaune au fond. Sur l'allée, une casquette bleue tombée à l'envers et un ballon rouge qui roule doucement puis s'arrête ; sur le gravier, une petite trace de glissade. Sur le banc, quatre pigeons gris tournent la tête tous ensemble vers la casquette. Puis, en bas de l'écran, **la bulle avec l'épine** monte et reste au bord, comme au bout de la langue. | Gravier, ballon qui roule, roucoulement bref ; puis silence | 01 « Au parc, un enfant tombe en courant et tout le monde le regarde. Un mot moqueur arrive au bout de ta langue… » | 11 s |
+| 2 | Plan moyen | Une branche au soleil, le nichoir, le petit oiseau posé au bord. Il s'envole (2 s) en battant des ailes, monte dans le ciel bleu `#BFE3FF` et devient un petit point qui disparaît derrière un nuage. Le nichoir reste vide ; la caméra attend 1 s sur l'ouverture vide. | Battement d'ailes, vent léger | 02 « Un mot, c'est comme un petit oiseau. » 03 « Une fois envolé, il ne revient plus dans ta main. » | 9 s |
+| 3 | Plan moyen | Une table de bois clair au soleil, fond rose pâle. Trois rouleaux de papier crème, fermés par un ruban rouge `#B4232A`, numérotés 1, 2, 3 sur une petite étiquette. Sur 05, au-dessus des trois rouleaux s'écrit en bordeaux la même ligne pour tous : « Celui qui croit en Allah et au Jour dernier… », et trois traits la relient à chaque rouleau. | Papier qu'on déroule doucement | 04 « Le Prophète ﷺ a donné trois conseils. » 05 « Chacun commence par les mêmes mots : celui qui croit en Allah et au Jour dernier… » | 12 s |
+| 4 | Plan moyen | Le rouleau 1 se déroule : dessus, deux maisons côte à côte, un muret bas entre elles, une jardinière fleurie à chaque fenêtre, un portillon ouvert. Le rouleau 2 se déroule : un plateau d'invité, deux verres de thé fumants, une assiette de dattes, un coussin brodé posé devant. Le rouleau 3 reste fermé, son ruban rouge serré, un point d'interrogation bordeaux à côté. Après « Devine ce qu'il a dit sur nos paroles… » : **2 s de silence** sur le rouleau fermé. | Papier, petit tintement de verre de thé posé ; silence 2 s | 06 « Le premier : qu'il ne fasse pas de mal à son voisin. » 07 « Le deuxième : qu'il honore son invité. » 08 « Et le troisième ? » 09 « Devine ce qu'il a dit sur nos paroles… » | 15 s |
+| 5 ★ | Gros plan, le plus soigné | Le ruban du rouleau 3 se dénoue et le rouleau s'ouvre en grand, plein écran. La parole s'écrit en bordeaux sur le papier crème : « Que celui qui croit en Allah et au Jour dernier **dise du bien** ou **se taise**. » ; « dise du bien » et « se taise » en rouge `#B4232A`. Dessous, plus petit, en arabe : « فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ ». En bas, étiquette : « Sahih al-Bukhari 6018 · Sahih Muslim 47 ». | Papier qui se déroule, puis voix seule | 10 « « Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise. » » 11 « Abou Hourayra, un compagnon, a rapporté ces paroles. » | 13 s |
+| 6 | Plan large | Dans le parc, un panneau de bois avec deux flèches à un carrefour. Flèche de gauche « dire du bien » : un chemin ensoleillé vers un massif de fleurs, avec une bulle de parole où pousse une fleur rose. Flèche de droite « se taire » : un chemin vers un petit étang calme, l'eau lisse, une bulle de parole vide et paisible, aux pointillés doux. Sur 15, une petite feuille de papier punaisée sur le panneau, avec deux lignes cochées en vert (« dire du bien ✓ », « se taire ✓ ») ; la bulle à épine, posée par terre au pied du panneau, n'est pas sur la feuille et pâlit à 30 %. | Oiseaux, eau calme | 12 « Il y a donc deux bons chemins. » 13 « Dire un mot qui fait du bien. » 14 « Ou garder le silence. » 15 « Le mot qui blesse n'est pas sur la liste ! » | 15 s |
+| 7 | Plan moyen | Un mushaf ouvert sur un support en bois, fond rose pâle. Sur la page, en grand, le début du verset : وَقُل لِّعِبَادِي يَقُولُواْ ٱلَّتِي هِيَ أَحۡسَنُ ; « ٱلَّتِي هِيَ أَحۡسَنُ » en rouge `#B4232A`. Étiquette : « Sourate al-Isra (17), verset 53 ». | Page qu'on tourne | 16 « Dans le Coran aussi, Allah demande de dire les plus belles paroles. » | 7 s |
+| 8 | Plan moyen, à hauteur d'enfant | Retour au parc du plan 1 : la casquette sur l'allée, les pigeons sur le banc. La bulle à épine remonte au bas de l'écran. Sur 19, elle s'arrête, immobile 1 s ; puis l'épine s'efface et, dans la bulle, pousse une petite fleur rose. Le ballon rouge roule doucement jusqu'à la casquette. Un pigeon descend du banc et picore, tranquille. | Gravier, roucoulement doux | 17 « Et toi ? » 18 « Le mot moqueur est au bout de ta langue. » 19 « Avant de parler, demande-toi : ce mot fait-il du bien ? » | 13 s |
+| 9 | Gros plan sur les mots | Le nichoir sur sa branche ; le petit oiseau revient se poser **sur la branche** (pas dans une main). La phrase à retenir s'écrit, accent `#B4232A`. | Voix seule, petit chant d'oiseau à la fin | 20 « Je dis du bien, ou je me tais. » | 6 s |
+| 10 | Plan fixe | Carte-question (`question_card`) : le panneau aux deux chemins, la fleur et l'étang calme. | Silence | 21 « Pourquoi se taire est-il aussi un bon choix ? » | 10 s + choix |
+
+## Illustrations à créer
+| Nom | Description (accessibilité) |
+| --- | --- |
+| `parc_casquette` | Une allée de parc : une casquette tombée, un ballon, des pigeons sur un banc ; une bulle de parole avec une épine |
+| `oiseau_nichoir` | Un petit oiseau s'envole d'un nichoir vers le ciel, au-dessus d'un banc de parc vide (proposé à la place de `oiseau_nichoir`, voir plus bas) |
+| `trois_rouleaux` | Trois rouleaux de papier numérotés, liés par la même phrase |
+| `voisin_invite` | Deux maisons voisines fleuries ; un plateau de thé et de dattes pour un invité ; un troisième rouleau fermé |
+| `dis_du_bien_ou_tais_toi` | La parole du Prophète ﷺ écrite sur un rouleau ouvert, « dise du bien » et « se taise » en rouge |
+| `deux_chemins` | Un panneau à deux flèches : un chemin fleuri, un étang calme ; la bulle à épine reste par terre |
+| `mushaf_isra_53` | Le début du verset 53 de la sourate al-Isra |
+| `bulle_fleur` | La bulle de parole : l'épine s'efface et une fleur pousse |
+
+## Points à vérifier
+- [ ] **L'illustration de la situation `oiseau_nichoir` montre une main** (« une main ouverte d'où un petit oiseau s'envole ») : contraire à la règle « aucune main ». Proposé au comité : `oiseau_nichoir` (même oiseau, même banc, un nichoir à la place de la main). Le texte de la leçon (« il ne revient plus dans ta main ») ne change pas. Le champ `illustration` de la leçon n'est pas modifié ici.
+- [ ] Plan 1 : **l'enfant qui tombe n'est pas montré** (casquette, ballon, trace de glissade) ; les pigeons qui tournent la tête remplacent « tout le monde le regarde ».
+- [ ] Plan 5 : le texte arabe « فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ » (al-Bukhari 6018) est à vérifier par l'agent Sources ; sinon, ne garder que le français.
+- [ ] Plan 6 : la petite liste cochée illustre « n'est pas sur la liste » : image du narrateur (cadre), à valider.
+- [ ] Plan 7 : texte du verset recopié depuis `assets/quran/cites/versets.json` (« Sourate al-Isra (17), verset 53 »), seulement le début ; pas de récitation (le verset n'est pas dans `assets/audio/quran/`).
+- [ ] Enregistrement nouveau : `abu_hurayra`.

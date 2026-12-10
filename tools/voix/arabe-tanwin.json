@@ -1,0 +1,378 @@
+{
+  "video": "arabe-tanwin",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Dans al-Ikhlas, tu vois أَحَدٌ : deux petites dammas sur le د. Pourquoi deux ?",
+      "dit": [
+        [
+          "fr",
+          "Dans"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          ", tu vois ce mot : deux petites dammas sur le"
+        ],
+        [
+          "enreg",
+          "lettre_dal",
+          "dal"
+        ],
+        [
+          "fr",
+          ". Pourquoi deux ?"
+        ]
+      ]
+    },
+    {
+      "id": "02",
+      "ecrit": "Tu sais lire كِتَاب : kitab, un livre.",
+      "dit": [
+        [
+          "fr",
+          "Tu sais lire"
+        ],
+        [
+          "enreg",
+          "kitab",
+          "kitab"
+        ],
+        [
+          "fr",
+          ", un livre."
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Regarde maintenant كِتَابٌ : sur le ب, il y a deux dammas !",
+      "dit": [
+        [
+          "fr",
+          "Regarde maintenant ce mot : sur le"
+        ],
+        [
+          "enreg",
+          "lettre_ba",
+          "ba"
+        ],
+        [
+          "fr",
+          ", il y a deux dammas !"
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Comment le lire, à ton avis ?",
+      "dit": "Comment le lire, à ton avis ?"
+    },
+    {
+      "id": "05",
+      "ecrit": "On dit kitaboun : un « n » arrive à la fin.",
+      "dit": [
+        [
+          "fr",
+          "On dit"
+        ],
+        [
+          "enreg",
+          "kitabun",
+          "kitaboune"
+        ],
+        [
+          "fr",
+          ": un n arrive à la fin."
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Ce « n », on l'entend, mais on ne voit aucun ن !",
+      "dit": [
+        [
+          "fr",
+          "Ce n, on l'entend, mais on ne voit aucun"
+        ],
+        [
+          "enreg",
+          "lettre_nun",
+          "noune"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Ces voyelles doubles s'appellent le tanwin.",
+      "dit": [
+        [
+          "fr",
+          "Ces voyelles doubles s'appellent le"
+        ],
+        [
+          "enreg",
+          "tanwin",
+          "tanwine"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il y en a trois, comme les voyelles.",
+      "dit": "Il y en a trois, comme les voyelles."
+    },
+    {
+      "id": "09",
+      "ecrit": "Deux dammas : « oun ».",
+      "dit": [
+        [
+          "fr",
+          "Deux dammas :"
+        ],
+        [
+          "enreg",
+          "tanwin_un",
+          "oune"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Deux kasras : « in ».",
+      "dit": [
+        [
+          "fr",
+          "Deux kasras :"
+        ],
+        [
+          "enreg",
+          "tanwin_in",
+          "ine"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Deux fathas : « an ».",
+      "dit": [
+        [
+          "fr",
+          "Deux fathas :"
+        ],
+        [
+          "enreg",
+          "tanwin_an",
+          "anne"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Avec deux fathas, un alif vient souvent après : il ne s'allonge pas.",
+      "dit": "Avec deux fathas, un alif vient souvent après : il ne s'allonge pas."
+    },
+    {
+      "id": "13",
+      "ecrit": "Tu en lis dans al-Ikhlas : كُفُوًا, koufouwan, égal.",
+      "dit": [
+        [
+          "fr",
+          "Tu en lis dans"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "kufuwan",
+          "koufouwane"
+        ],
+        [
+          "fr",
+          ", égal."
+        ],
+        [
+          "coran",
+          "112004"
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "ecrit": "Et dans la sourate al-Falaq : حَاسِدٍ, hasidin, un envieux.",
+      "dit": [
+        [
+          "fr",
+          "Et dans la sourate"
+        ],
+        [
+          "enreg",
+          "al_falaq",
+          "al-Falak"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "hasidin",
+          "hassidine"
+        ],
+        [
+          "fr",
+          ", un envieux."
+        ],
+        [
+          "coran",
+          "113005"
+        ]
+      ]
+    },
+    {
+      "id": "15",
+      "ecrit": "Lu tout seul, أَحَدٌ se dit ahadoun : Allah est Un.",
+      "dit": [
+        [
+          "fr",
+          "Lu tout seul, ce mot se dit"
+        ],
+        [
+          "enreg",
+          "ahadun",
+          "ahadoune"
+        ],
+        [
+          "fr",
+          ":"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "est Un."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Mais au bout d'un verset, on s'arrête, et le « n » ne se dit pas.",
+      "dit": "Mais au bout d'un verset, on s'arrête, et le n ne se dit pas."
+    },
+    {
+      "id": "17",
+      "ecrit": "Tu verras ça avec al-Ikhlas.",
+      "dit": [
+        [
+          "fr",
+          "Tu verras ça avec"
+        ],
+        [
+          "enreg",
+          "al_ikhlas",
+          "al-Ikhlass"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Le tanwin veut souvent dire « un, une » : قَمَرٌ, une lune ; الْقَمَر, la lune.",
+      "dit": [
+        [
+          "fr",
+          "Le"
+        ],
+        [
+          "enreg",
+          "tanwin",
+          "tanwine"
+        ],
+        [
+          "fr",
+          "veut souvent dire un, une :"
+        ],
+        [
+          "enreg",
+          "qamarun",
+          "kamaroune"
+        ],
+        [
+          "fr",
+          ", une lune ;"
+        ],
+        [
+          "enreg",
+          "al_qamar",
+          "al-kamar"
+        ],
+        [
+          "fr",
+          ", la lune."
+        ]
+      ]
+    },
+    {
+      "id": "19",
+      "ecrit": "Deux petits signes : j'entends un « n » !",
+      "dit": "Deux petits signes : j'entends un n !"
+    },
+    {
+      "id": "20",
+      "ecrit": "Pourquoi entend-on un « n » à la fin de كِتَابٌ ?",
+      "dit": [
+        [
+          "fr",
+          "Pourquoi entend-on un n à la fin de"
+        ],
+        [
+          "enreg",
+          "kitabun",
+          "kitaboune"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    }
+  ]
+}

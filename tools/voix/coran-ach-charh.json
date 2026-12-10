@@ -1,0 +1,258 @@
+{
+  "video": "coran-ach-charh",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Tu apprends à faire du vélo sans petites roues. Tu tombes encore une fois. Tu as envie d'abandonner, et Papa ramasse le vélo.",
+      "dit": "Tu apprends à faire du vélo sans petites roues. Tu tombes encore une fois. Tu as envie d'abandonner, et Papa ramasse le vélo."
+    },
+    {
+      "id": "02",
+      "ecrit": "Te souviens-tu d'ad-Duha ?",
+      "dit": [
+        [
+          "fr",
+          "Te souviens-tu d'"
+        ],
+        [
+          "enreg",
+          "ad_duha",
+          "ad-Douha"
+        ],
+        [
+          "fr",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "03",
+      "ecrit": "Dans le Coran, juste après elle, vient ach-Charh.",
+      "dit": [
+        [
+          "fr",
+          "Dans le Coran, juste après elle, vient"
+        ],
+        [
+          "enreg",
+          "ach_charh",
+          "ach-Charh"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "04",
+      "ecrit": "Elle a huit versets.",
+      "dit": "Elle a huit versets."
+    },
+    {
+      "id": "05",
+      "ecrit": "Elle aussi rappelle au Prophète ﷺ les cadeaux d'Allah.",
+      "dit": [
+        [
+          "fr",
+          "Elle aussi rappelle au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "les cadeaux d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "094001"
+        ],
+        [
+          "coran",
+          "094002"
+        ],
+        [
+          "coran",
+          "094003"
+        ],
+        [
+          "coran",
+          "094004"
+        ],
+        [
+          "coran",
+          "094005"
+        ],
+        [
+          "coran",
+          "094006"
+        ],
+        [
+          "coran",
+          "094007"
+        ],
+        [
+          "coran",
+          "094008"
+        ]
+      ]
+    },
+    {
+      "id": "06",
+      "ecrit": "Allah lui a ouvert le cœur : un cœur large, prêt pour le bien.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "lui a ouvert le cœur : un cœur large, prêt pour le bien."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il lui a enlevé un fardeau lourd, qui pesait sur son dos.",
+      "dit": "Il lui a enlevé un fardeau lourd, qui pesait sur son dos."
+    },
+    {
+      "id": "08",
+      "ecrit": "Et Il a élevé son nom.",
+      "dit": "Et Il a élevé son nom."
+    },
+    {
+      "id": "09",
+      "ecrit": "Écoute l'appel à la prière : après le nom d'Allah, on entend le nom du Prophète ﷺ !",
+      "dit": [
+        [
+          "fr",
+          "Écoute l'appel à la prière : après le nom d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", on entend le nom du Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "!"
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Puis vient une phrase très forte : avec la difficulté vient la facilité.",
+      "dit": "Puis vient une phrase très forte : avec la difficulté vient la facilité."
+    },
+    {
+      "id": "11",
+      "ecrit": "Combien de fois Allah la dit-Il ?",
+      "dit": [
+        [
+          "fr",
+          "Combien de fois"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "la dit-Il ?"
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "ecrit": "Deux fois, l'une après l'autre !",
+      "dit": [
+        [
+          "fr",
+          "Deux fois, l'une après l'autre !"
+        ],
+        [
+          "coran",
+          "094005"
+        ],
+        [
+          "coran",
+          "094006"
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "ecrit": "Enfin, quand tu as fini ton travail, prie et demande à ton Seigneur.",
+      "dit": "Enfin, quand tu as fini ton travail, prie et demande à ton Seigneur."
+    },
+    {
+      "id": "14",
+      "ecrit": "Et toi ?",
+      "dit": "Et toi ?"
+    },
+    {
+      "id": "15",
+      "ecrit": "Le vélo est difficile aujourd'hui.",
+      "dit": "Le vélo est difficile aujourd'hui."
+    },
+    {
+      "id": "16",
+      "ecrit": "Mais avec la difficulté, la facilité arrive.",
+      "dit": "Mais avec la difficulté, la facilité arrive."
+    },
+    {
+      "id": "17",
+      "ecrit": "Alors tu te relèves, tu dis bismillah, et tu essaies encore.",
+      "dit": [
+        [
+          "fr",
+          "Alors tu te relèves, tu dis"
+        ],
+        [
+          "enreg",
+          "bismillah",
+          "bismillah"
+        ],
+        [
+          "fr",
+          ", et tu essaies encore."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Avec la difficulté vient la facilité.",
+      "dit": "Avec la difficulté vient la facilité."
+    },
+    {
+      "id": "19",
+      "ecrit": "Pourquoi peux-tu remonter sur ton vélo sans perdre courage ?",
+      "dit": "Pourquoi peux-tu remonter sur ton vélo sans perdre courage ?"
+    }
+  ]
+}

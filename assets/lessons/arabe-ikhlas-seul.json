@@ -1,0 +1,195 @@
+{
+  "id": "arabe-ikhlas-seul",
+  "video": "arabe-ikhlas-seul",
+  "universe": "arabe",
+  "order": 24,
+  "age_group": "6-7",
+  "title": "Je lis al-Ikhlas sans aide",
+  "value": {
+    "name": "'Ilm",
+    "meaning": "lire le Coran sans aide"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu récites al-Ikhlas par cœur. Mais saurais-tu la lire, mot à mot, dans le mushaf ? Ses petits signes ne sont pas ceux de l'école.",
+    "illustration": "ikhlas_mushaf",
+    "illustration_alt": "La sourate al-Ikhlas dans l'écriture du mushaf, un doigt d'enfant sous un mot"
+  },
+  "story": "Ouvre la sourate al-Ikhlas : aujourd'hui, tu ne la récites pas, tu la **lis**. Le mushaf, le livre du Coran, a ses petits signes à lui. Regarde **قُلۡ** : sur le ل, un petit signe ۡ. C'est le **soukoun** du mushaf : la lettre se repose, comme avant. Maintenant, regarde **ٱللَّهُ** : l'alif porte un petit signe, ٱ. Que fait cet alif, à ton avis ? Quand un mot vient juste avant, il **se tait** : هُوَ ٱللَّهُ, « houwa llahou ». Et au bout du verset ? On **s'arrête** : la dernière lettre perd sa voyelle. أَحَدٌ devient « ahad », et ٱلصَّمَدُ devient « as-samad ». Dans le dernier verset, deux petits signes, ۥ et ۢ, sont pour plus tard : écoute le récitant. Pour lire sans aide, écoute un verset, lis-le toi-même, puis réécoute pour vérifier. Ensuite, un parent te montre des mots au hasard : tu les lis. **Je ne récite pas : je lis !**",
+  "surah": 112,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), verset 1",
+      "note": "Mots cités tels quels du mushaf de l'appli (assets/quran/112.json, jamais modifié) : قُلۡ (soukoun ۡ), هُوَ ٱللَّهُ (l'alif ٱ se tait, « houwa llahou »), أَحَدٌ (lu « ahad » à l'arrêt). Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), verset 2",
+      "note": "ٱللَّهُ ٱلصَّمَدُ : au début du verset, après l'arrêt, on dit l'alif (« Allahou ») ; celui de ٱلصَّمَدُ se tait (« s-samad »). Lu seul à l'arrêt : « as-samad ». Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), verset 3",
+      "note": "Les mots لَمۡ et يُولَدۡ, que l'enfant lit sans aide (révision), avec le soukoun du mushaf ۡ. Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Ikhlas (112), verset 4",
+      "note": "Les deux petits signes « pour plus tard » : le petit و ۥ de لَّهُۥ, et le signe ۢ de أَحَدُۢ (niveau 9). S'y ajoute, sans signe à voir, le ن de يَكُن (sans soukoun) qui se fond dans le ل. L'enfant les entend dans la récitation humaine (Ali al-Hudhaify, docs/coran-texte-et-audio.md), jamais une voix de synthèse. Orthographe relue dans assets/quran/ : vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "autre",
+      "reference": "Lecture de l'arabe : l'écriture du mushaf de Médine (le soukoun ۡ, l'alif ٱ qui se tait quand un mot vient avant, l'arrêt en fin de verset)",
+      "note": "Leçon de langue, fiche de l'Enseignant d'arabe (docs/arabe/fiches/arabe-ikhlas-seul.md). Prononciation à faire vérifier par l'enseignant."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi lit-on هُوَ ٱللَّهُ « houwa llahou », sans dire l'alif ٱ ?",
+    "choices": [
+      {
+        "text": "Parce qu'au bout du verset, on s'arrête",
+        "correct": false,
+        "feedback": "L'arrêt, c'est à la fin du verset. Ici, on est au milieu : quel mot vient juste avant ٱ ?"
+      },
+      {
+        "text": "Parce que l'alif porte un soukoun ۡ",
+        "correct": false,
+        "feedback": "Regarde bien : le signe de l'alif est ٱ, pas ۡ. Que fait cet alif quand un mot vient avant ?"
+      },
+      {
+        "text": "Parce qu'un mot vient juste avant : l'alif ٱ se tait",
+        "correct": true,
+        "feedback": "Oui ! Après هُوَ, l'alif ٱ se tait : houwa llahou."
+      },
+      {
+        "text": "Parce que l'alif ٱ se tait toujours",
+        "correct": false,
+        "feedback": "Pas toujours ! Au début du verset 2, on dit « Allahou ». Qu'est-ce qui change ici ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Dans le mushaf, que veut dire le petit signe ۡ de لَمۡ ?",
+      "choices": [
+        {
+          "text": "C'est le soukoun : la lettre se repose",
+          "correct": true,
+          "feedback": "Oui ! Une autre forme, le même soukoun : lam."
+        },
+        {
+          "text": "C'est une chadda : la lettre se dit deux fois",
+          "correct": false,
+          "feedback": "La chadda ressemble à un petit « w ». Ce signe-là, que fait-il ?"
+        },
+        {
+          "text": "La lettre ne se dit pas",
+          "correct": false,
+          "feedback": "On dit bien le م : lam. Que fait une lettre qui se repose ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Lis ce mot d'al-Ikhlas, sans réciter : يُولَدۡ",
+      "choices": [
+        {
+          "text": "yalid",
+          "correct": false,
+          "feedback": "Celui-là, c'est يَلِدۡ. Regarde la première lettre et sa voyelle : يُ."
+        },
+        {
+          "text": "youlad",
+          "correct": true,
+          "feedback": "Bravo ! يُو : you, puis lad. Youlad."
+        },
+        {
+          "text": "walam",
+          "correct": false,
+          "feedback": "Walam commence par و. Regarde bien la première lettre, à droite."
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Le verset 2 finit par ٱلصَّمَدُ. Comment le récitant le dit-il, en s'arrêtant ?",
+      "choices": [
+        {
+          "text": "as-samad",
+          "correct": true,
+          "feedback": "Oui ! Le ل se tait, et à l'arrêt la dernière lettre perd sa voyelle : as-samad."
+        },
+        {
+          "text": "as-samadou",
+          "correct": false,
+          "feedback": "Tu lis bien le ص ! Mais au bout du verset, on s'arrête. Que devient la damma ?"
+        },
+        {
+          "text": "al-samad",
+          "correct": false,
+          "feedback": "Regarde la lettre après ال : ص porte une chadda. Le ل se dit-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Pour lire sans aide, je récite de mémoire, sans regarder les mots.",
+      "vrai": false,
+      "feedback": "C'est faux : lire, c'est regarder chaque mot et ses signes. Réciter, c'est de mémoire."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Pour lire un verset sans aide, remets les étapes dans l'ordre.",
+      "choices": [
+        {
+          "text": "Je le récite de mémoire, puis je ferme le mushaf",
+          "correct": false,
+          "feedback": "Réciter n'est pas lire ! Que fais-tu avec tes yeux ?"
+        },
+        {
+          "text": "J'écoute le verset, je le lis moi-même, puis je réécoute",
+          "correct": true,
+          "feedback": "Oui ! Écouter, lire, vérifier."
+        },
+        {
+          "text": "Je lis le dernier mot, puis j'écoute le premier",
+          "correct": false,
+          "feedback": "On commence au début du verset, à droite. Et d'abord, on écoute."
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Pourquoi ne dit-on pas le ل de ٱلصَّمَدُ ?",
+      "choices": [
+        {
+          "text": "Parce que l'alif ٱ se tait",
+          "correct": false,
+          "feedback": "L'alif se tait, oui. Mais le ل ? Regarde la lettre juste après."
+        },
+        {
+          "text": "Parce qu'après le ل vient ص, avec une chadda",
+          "correct": true,
+          "feedback": "Oui ! ص est une lettre solaire : as-samad."
+        },
+        {
+          "text": "Parce qu'on s'arrête à la fin du verset",
+          "correct": false,
+          "feedback": "L'arrêt touche la dernière lettre, pas le ل. Regarde la lettre après ال."
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, ouvre al-Ikhlas avec un parent. Il montre des mots au hasard : lis chacun sans aide.",
+  "parent_tip": "Montrez les mots dans le désordre : ainsi, votre enfant lit au lieu de réciter. Au verset 4, les petits signes ۥ et ۢ (لَّهُۥ, أَحَدُۢ), et le ن de يَكُن qui se fond dans le ل, viendront plus tard ; ici, l'écoute du récitant suffit.",
+  "illustration_alt": "La sourate al-Ikhlas dans l'écriture du mushaf, un anneau doré autour d'un mot"
+}

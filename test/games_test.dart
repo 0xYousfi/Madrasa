@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:math' as math;
 
@@ -100,7 +101,7 @@ void main() {
           final n = GameStats.pauseLevels[s.pause];
           expect(n, isNotNull, reason: 'niveau manquant pour la pause ${s.pause}');
           expect(n! >= previous, isTrue, reason: 'la pause ${s.pause} est plus facile que la précédente');
-          expect(n <= 8, isTrue);
+          expect(n <= 12, isTrue);
           previous = n;
           count++;
         }
@@ -126,9 +127,25 @@ void main() {
       expect(gameStats.levelOf('paires') >= 5, isTrue);
     });
 
-    test('les quatre jeux du chemin ont 8 niveaux', () {
+    test('les quatre jeux du chemin ont 12 niveaux (jusqu\'au niveau 10 du chemin)', () {
       for (final g in ['paires', 'dattes', 'cubes', 'labyrinthe']) {
-        expect(GameStats.maxOf(g), 8, reason: g);
+        expect(GameStats.maxOf(g), 12, reason: g);
+      }
+    });
+
+    test('chaque pause-jeu reste dans la fourchette de son niveau (assets/niveaux.json)', () {
+      final regles = {
+        for (final n in (jsonDecode(File('assets/niveaux.json').readAsStringSync())['niveaux'] as List))
+          if ((n as Map)['id'] != null) n['id'] as String: (n['jeux'] as List).cast<int>(),
+      };
+      for (final l in levels) {
+        final f = regles[l.id];
+        expect(f, isNotNull, reason: 'niveau ${l.id} absent de assets/niveaux.json');
+        for (final s in l.steps) {
+          if (!s.isPause) continue;
+          final n = GameStats.pauseLevels[s.pause]!;
+          expect(n >= f![0] && n <= f[1], isTrue, reason: 'pause ${s.pause} au niveau $n, hors de $f');
+        }
       }
     });
   });

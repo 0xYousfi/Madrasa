@@ -1,0 +1,154 @@
+{
+  "id": "coran-salih",
+  "video": "coran-salih",
+  "universe": "coran",
+  "order": 30,
+  "age_group": "6-7",
+  "title": "Salih et le partage de l'eau",
+  "value": {
+    "name": "Insaf",
+    "meaning": "partager avec justice et respecter le tour de chacun"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, il fait chaud au parc. Devant la fontaine, des enfants attendent leur tour. Tu as très soif, et tu as envie de passer devant…",
+    "illustration": "puits_montagnes",
+    "illustration_alt": "Un puits de pierre et un abreuvoir au pied de montagnes, sous un ciel clair, sans personne ni animal"
+  },
+  "story": "Viens près de moi, dit Papi. Ce soir, je te raconte l'histoire de Salih. Après le peuple de 'Ad, Allah a placé sur la terre le peuple de Thamoud. Allah leur avait donné des jardins, des sources et des palmiers. Allah leur a envoyé Salih, un homme de leur peuple : leur frère. Salih leur a rappelé les bienfaits d'Allah. Il les a appelés à adorer Allah seul. Ils lui ont demandé un signe. Alors Allah leur a donné un signe : une chamelle. Salih a demandé de ne pas lui faire de mal. Et l'eau ? Comment la partager ? Devine ce que Salih a dit… « Elle a son tour de boire, et vous avez le vôtre, à un jour fixé. » Un jour pour la chamelle, un jour pour le peuple. Certains ont cru avec Salih. Allah a sauvé Salih et les croyants, par Sa miséricorde. Et toi ? Devant la fontaine aussi, chacun a son tour. **Chacun son tour, chacun sa part !**",
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate al-A'raf (7), versets 73-74",
+      "note": "Salih, leur frère, envoyé aux Thamoud ; adorer Allah seul ; la chamelle d'Allah, un signe ; « laissez-la manger sur la terre d'Allah et ne lui faites pas de mal » (7:73) ; successeurs après 'Ad, maisons taillées dans les montagnes, souvenez-vous des bienfaits d'Allah (7:74). La fin de 7:73 (la menace) n'est pas racontée. Ne pas dire « le prophète après Houd » (plan niveaux 6-10). Traduction officielle à choisir par le comité. Vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate ash-Shou'ara (26), versets 141-156",
+      "note": "Leur frère Salih (26:142) ; aucun salaire (26:145) ; jardins et sources (26:147), cultures et palmiers (26:148), maisons taillées dans les montagnes (26:149) ; ils demandent un signe (26:154) ; « Voici une chamelle : elle a son tour de boire, et vous avez le vôtre, à un jour fixé » (26:155) ; ne lui faites pas de mal (début de 26:156). La fin de 26:156 et les versets 157-158 (la chamelle tuée, le châtiment) ne sont pas racontés. Sens de 26:155 selon as-Sa'di : la chamelle boit l'eau du puits un jour, et le peuple boit son lait ; le lendemain, le peuple boit au puits (relu sur quran.com). Traduction de la phrase citée à choisir par le comité. Vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Qamar (54), verset 28",
+      "note": "« Et informe-les que l'eau est partagée entre eux : chaque tour de boire sera respecté (muhtadar). » Appuie « un jour pour la chamelle, un jour pour le peuple ». Le verset 27 (la chamelle comme épreuve) et les versets 29-31 ne sont pas racontés. Traduction officielle à choisir par le comité. Vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Houd (11), verset 61",
+      "note": "Salih, leur frère ; « adorez Allah, vous n'avez pas d'autre divinité que Lui » ; Il vous a établis sur la terre. Traduction officielle à choisir par le comité. Vérifié (agent Sources, 10 décembre 2026)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Houd (11), verset 66",
+      "note": "« Nous avons sauvé Salih et ceux qui avaient cru avec lui, par une miséricorde venant de Nous. » Seul le salut est raconté (même formule et même choix que « Houd », 11:58). Le début du verset (« quand Notre ordre vint ») et la fin (« et de l'ignominie de ce jour-là ») ne sont pas racontés. Agent Sources (10 décembre 2026) : la phrase peut rester ; elle ne dit rien de ce qui est arrivé aux autres, et aucune phrase de la leçon (histoire, question, révision, mission) ne parle de la chamelle tuée ni de la fin des Thamoud. Vérifié ; si un enfant demande « sauvés de quoi ? », la réponse est laissée au parent (voir le conseil aux parents)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-A'raf (7), verset 75",
+      "note": "« Certains ont cru avec Salih » : les gens faibles qui avaient cru, à qui les orgueilleux parlent. Seul le fait qu'il y avait des croyants est retenu. Vérifié (agent Sources, 10 décembre 2026)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi un jour pour la chamelle, et un jour pour le peuple ?",
+    "choices": [
+      {
+        "text": "Pour que le peuple garde l'eau pour lui seul",
+        "correct": false,
+        "feedback": "Non : la chamelle aussi avait son jour. Que veut dire « chacun son tour » ?"
+      },
+      {
+        "text": "Pour que chacun ait sa part d'eau, à son tour",
+        "correct": true,
+        "feedback": "Oui ! L'eau était partagée : chacun avait son jour pour boire."
+      },
+      {
+        "text": "Parce que la chamelle avait peur du peuple",
+        "correct": false,
+        "feedback": "L'histoire ne dit pas ça. Écoute encore la phrase de Salih : de quoi parle-t-elle ?"
+      },
+      {
+        "text": "Parce qu'il n'y avait plus d'eau du tout",
+        "correct": false,
+        "feedback": "Il y avait de l'eau ! Mais il fallait la partager. Comment ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Quel signe Allah a-t-Il donné au peuple de Thamoud ?",
+      "choices": [
+        {
+          "text": "Une chamelle",
+          "correct": true,
+          "feedback": "Oui ! Une chamelle, à qui il ne fallait pas faire de mal."
+        },
+        {
+          "text": "Un grand bateau",
+          "correct": false,
+          "feedback": "Ça, c'est l'histoire de Nouh ! Ici, le signe est un animal. Lequel ?"
+        },
+        {
+          "text": "Une étoile qui brille",
+          "correct": false,
+          "feedback": "Ça fait penser à Ibrahim ! Ici, le signe boit de l'eau. Qui est-ce ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Salih a demandé à son peuple de ne pas faire de mal à la chamelle.",
+      "vrai": true,
+      "feedback": "C'est vrai : la chamelle était un signe d'Allah. Salih a demandé de ne pas lui faire de mal."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Quel peuple vivait sur la terre avant les Thamoud ?",
+      "choices": [
+        {
+          "text": "Le peuple de 'Ad, celui de Houd",
+          "correct": true,
+          "feedback": "Oui ! Les Thamoud sont venus après les 'Ad."
+        },
+        {
+          "text": "Le peuple de Moussa",
+          "correct": false,
+          "feedback": "Non. Souviens-toi d'une autre histoire de Papi : les jardins, les sources, et Houd…"
+        },
+        {
+          "text": "Personne, ils étaient les premiers",
+          "correct": false,
+          "feedback": "Non. Un autre peuple était là avant eux. Celui de quel prophète ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets l'histoire de Salih dans l'ordre.",
+      "choices": [
+        {
+          "text": "Le peuple demande un signe, la chamelle arrive, puis l'eau est partagée",
+          "correct": true,
+          "feedback": "Oui ! Le signe demandé, la chamelle, puis chacun son tour pour boire."
+        },
+        {
+          "text": "L'eau est partagée, le peuple demande un signe, puis la chamelle arrive",
+          "correct": false,
+          "feedback": "Pour partager l'eau avec la chamelle, il faut qu'elle soit déjà là ! Qu'est-ce qui vient d'abord ?"
+        },
+        {
+          "text": "La chamelle arrive, l'eau est partagée, puis le peuple demande un signe",
+          "correct": false,
+          "feedback": "La chamelle, c'est la réponse à une demande. Laquelle ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Aujourd'hui, laisse passer quelqu'un avant toi : à la fontaine, au jeu ou à table. Ce soir, raconte-le à Papa ou à Maman.",
+  "parent_tip": "Salih a transmis à son peuple le partage de l'eau : un jour pour la chamelle, un jour pour eux (ash-Shou'ara 26:155, al-Qamar 54:28). Ce soir, faites un tour de parole à table : chacun parle à son tour, sans couper l'autre. La suite de l'histoire est dans les sourates al-A'raf et Houd : vous pourrez la lire ensemble quand votre enfant sera plus grand."
+}

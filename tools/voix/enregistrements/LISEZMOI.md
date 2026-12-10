@@ -286,3 +286,38 @@ Les autres mots de ces leçons sont déjà dans les tableaux du haut (`allah`, `
 | `al` | al (الْ), le ل avec soukoun : on l'entend | « le », « la » | ال : les lettres lunaires |
 | `al_qamar` | al-qamar (الْقَمَر), le ل bien entendu | la lune | ال : les lettres lunaires |
 | `al_hamdu` | al-ḥamdu (الْحَمْدُ), seul, sans « lillāh » | la louange | ال : les lettres lunaires |
+
+## À enregistrer (niveau 6, série 2)
+
+Les autres mots de ces leçons sont déjà dans les tableaux du haut (`allah`, `saw`, `muhammad_saw`, `jibril`, `adam`, `issa`, `yusuf`, `haroun`, `moussa`, `ibrahim`, `ad_duha`, `ad_peuple`, `bismillah`, `an_nas`, `al_ikhlas`, `al_falaq`, `al`, `al_qamar`, `shams`, `kitab`, `qul`, `sukun`, `shadda`, `lettre_alif`, `lettre_ba`, `lettre_dal`, `lettre_lam`, `lettre_nun`, `lettre_shin`). Les versets récités viennent d'al-Hudhaify (`assets/audio/quran/`) : 2:255, 94:1-8, 112:1-4, 113:5, 114:1.
+
+| Fichier | Mot arabe voyellé | Sens | Vidéos |
+| --- | --- | --- | --- |
+| `yahya` | Yaḥyā (يَحْيَى) | le prophète Yahya | Mi'raj : le cadeau des prières |
+| `idris` | Idrīs (إِدْرِيس) | le prophète Idris | Mi'raj : le cadeau des prières |
+| `ayat_al_kursi` | Āyat al-Kursī (آيَةُ الْكُرْسِيّ) | le verset du Trône | Ayat al-Kursi |
+| `al_baqara` | al-Baqara (الْبَقَرَة), le nom de la sourate | la vache | Ayat al-Kursi |
+| `al_hayy` | al-Ḥayy (الْحَيّ), le ح du milieu de la gorge | le Vivant | Ayat al-Kursi |
+| `al_qayyum` | al-Qayyūm (الْقَيُّوم), le ي doublé | Celui qui prend soin de tout | Ayat al-Kursi |
+| `abu_hurayra` | Abū Hurayra (أَبُو هُرَيْرَة) | le compagnon | Ayat al-Kursi, Dis du bien ou tais-toi |
+| `ach_charh` | ash-Sharḥ (الشَّرْح), le nom de la sourate | l'ouverture | Ach-Charh |
+| `salih` | Ṣāliḥ (صَالِح) | le prophète Salih | Salih et le partage de l'eau |
+| `thamud` | Thamūd (ثَمُود), le ث langue entre les dents | le peuple de Salih | Salih et le partage de l'eau |
+| `ash_shams` | ash-shams (الشَّمْس), le ل ne se dit pas, ش doublé | le soleil | ال : les lettres solaires |
+| `as_samad` | aṣ-ṣamad (الصَّمَد), lu seul, à l'arrêt | as-samad | ال : les lettres solaires, Je lis al-Ikhlas sans aide |
+| `as_samadu` | aṣ-ṣamadu (ٱلصَّمَدُ), avec sa voyelle finale | as-samadou | Je lis al-Ikhlas sans aide |
+| `tanwin` | at-tanwīn (التَّنْوِين) | le tanwin | Le tanwin |
+| `tanwin_un` | « un » (ـٌ), le son seul | deux dammas | Le tanwin |
+| `tanwin_in` | « in » (ـٍ), le son seul | deux kasras | Le tanwin |
+| `tanwin_an` | « an » (ـً), le son seul | deux fathas | Le tanwin |
+| `kitabun` | kitābun (كِتَابٌ) | un livre | Le tanwin |
+| `qamarun` | qamarun (قَمَرٌ) | une lune | Le tanwin |
+| `kufuwan` | kufuwan (كُفُوًا), lu seul | égal | Le tanwin |
+| `hasidin` | ḥāsidin (حَاسِدٍ), lu seul | un envieux | Le tanwin |
+| `ahadun` | aḥadun (أَحَدٌ), lu seul, avec le « n » | un | Le tanwin, Je lis al-Ikhlas sans aide |
+| `ahad_arret` | aḥad (أَحَدْ), à l'arrêt, sans le « n » | un | Je lis al-Ikhlas sans aide |
+| `houwa_llahu` | huwa Llāhu (هُوَ ٱللَّهُ), l'alif ne se dit pas | Lui, Allah | Je lis al-Ikhlas sans aide |
+
+**Un son, pas un mot :** `adhan_chahada` : les deux phrases de la chahada de l'appel à la prière, chantées par un muezzin (أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّه، أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّه), une fois chacune. Il est placé au montage sous le plan 5 d'Ach-Charh (« Écoute l'appel à la prière »), pas dans une phrase. Jamais de voix de synthèse.
+
+Pour `ahadun` et `ahad_arret`, et pour `as_samadu` et `as_samad`, la même voix, l'un après l'autre : l'enfant doit entendre la différence entre le mot lu seul et le mot à l'arrêt.

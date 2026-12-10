@@ -1,0 +1,232 @@
+{
+  "video": "croire-ayat-al-kursi",
+  "note": "Voir tools/voix/sira-01-orphelin.json et tools/voix/enregistrements/LISEZMOI.md. [\"enreg\", nom, secours] = mot arabe enregistré par une vraie voix ; tant qu'il manque, la phrase est dite par la voix française avec le texte de secours. [\"coran\", \"SSSVVV\"] = verset récité (fichier assets/audio/quran/), ajouté au montage. Les mots arabes écrits dans « ecrit » sont montrés à l'écran, jamais lus par la voix française.",
+  "repliques": [
+    {
+      "id": "01",
+      "ecrit": "Le soir, Maman éteint la lumière. Toute la maison va dormir. Tu demandes tout bas : « Et qui reste réveillé ? »",
+      "dit": "Le soir, Maman éteint la lumière. Toute la maison va dormir. Tu demandes tout bas : Et qui reste réveillé ?"
+    },
+    {
+      "id": "02",
+      "ecrit": "Toi, tu vas dormir.",
+      "dit": "Toi, tu vas dormir."
+    },
+    {
+      "id": "03",
+      "ecrit": "Maman aussi va dormir.",
+      "dit": "Maman aussi va dormir."
+    },
+    {
+      "id": "04",
+      "ecrit": "Mais Quelqu'un ne dort jamais.",
+      "dit": "Mais Quelqu'un ne dort jamais."
+    },
+    {
+      "id": "05",
+      "ecrit": "Devine qui ?",
+      "dit": "Devine qui ?"
+    },
+    {
+      "id": "06",
+      "ecrit": "Écoute le plus grand verset du Coran : Ayat al-Kursi.",
+      "dit": [
+        [
+          "fr",
+          "Écoute le plus grand verset du Coran :"
+        ],
+        [
+          "enreg",
+          "ayat_al_kursi",
+          "Ayat al-Koursi"
+        ],
+        [
+          "fr",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "07",
+      "ecrit": "Il est dans la sourate al-Baqara.",
+      "dit": [
+        [
+          "fr",
+          "Il est dans la sourate"
+        ],
+        [
+          "enreg",
+          "al_baqara",
+          "al-Baqara"
+        ],
+        [
+          "fr",
+          "."
+        ],
+        [
+          "coran",
+          "002255"
+        ]
+      ]
+    },
+    {
+      "id": "08",
+      "ecrit": "Il commence ainsi : Allah, il n'y a pas de dieu à part Lui.",
+      "dit": [
+        [
+          "fr",
+          "Il commence ainsi :"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", il n'y a pas de dieu à part Lui."
+        ]
+      ]
+    },
+    {
+      "id": "09",
+      "ecrit": "Il est al-Hayy, le Vivant.",
+      "dit": [
+        [
+          "fr",
+          "Il est"
+        ],
+        [
+          "enreg",
+          "al_hayy",
+          "al-Hayy"
+        ],
+        [
+          "fr",
+          ", le Vivant."
+        ]
+      ]
+    },
+    {
+      "id": "10",
+      "ecrit": "Il est al-Qayyum : Il prend soin de tout ce qui existe.",
+      "dit": [
+        [
+          "fr",
+          "Il est"
+        ],
+        [
+          "enreg",
+          "al_qayyum",
+          "al-Qayyoum"
+        ],
+        [
+          "fr",
+          ": Il prend soin de tout ce qui existe."
+        ]
+      ]
+    },
+    {
+      "id": "11",
+      "ecrit": "Il n'a jamais sommeil, et Il ne dort jamais.",
+      "dit": "Il n'a jamais sommeil, et Il ne dort jamais."
+    },
+    {
+      "id": "12",
+      "ecrit": "Tout ce qui est dans les cieux et sur la terre est à Lui.",
+      "dit": "Tout ce qui est dans les cieux et sur la terre est à Lui."
+    },
+    {
+      "id": "13",
+      "ecrit": "Il sait tout ce qui a été, et tout ce qui va venir.",
+      "dit": "Il sait tout ce qui a été, et tout ce qui va venir."
+    },
+    {
+      "id": "14",
+      "ecrit": "Garder les cieux et la terre ne Le fatigue pas.",
+      "dit": "Garder les cieux et la terre ne Le fatigue pas."
+    },
+    {
+      "id": "15",
+      "ecrit": "Un jour, Abou Hourayra a reçu un conseil pour le soir.",
+      "dit": [
+        [
+          "fr",
+          "Un jour,"
+        ],
+        [
+          "enreg",
+          "abu_hurayra",
+          "Abou Hourayra"
+        ],
+        [
+          "fr",
+          "a reçu un conseil pour le soir."
+        ]
+      ]
+    },
+    {
+      "id": "16",
+      "ecrit": "Le Prophète ﷺ a dit que ce conseil était vrai.",
+      "dit": [
+        [
+          "fr",
+          "Le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "a dit que ce conseil était vrai."
+        ]
+      ]
+    },
+    {
+      "id": "17",
+      "ecrit": "Qui récite ce verset en se couchant a, de la part d'Allah, un gardien jusqu'au matin.",
+      "dit": [
+        [
+          "fr",
+          "Qui récite ce verset en se couchant a, de la part d'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", un gardien jusqu'au matin."
+        ]
+      ]
+    },
+    {
+      "id": "18",
+      "ecrit": "Alors ferme les yeux, tout doux.",
+      "dit": "Alors ferme les yeux, tout doux."
+    },
+    {
+      "id": "19",
+      "ecrit": "Allah ne dort jamais, Il garde tout.",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "ne dort jamais, Il garde tout."
+        ]
+      ]
+    },
+    {
+      "id": "20",
+      "ecrit": "Pourquoi peux-tu t'endormir tranquille ?",
+      "dit": "Pourquoi peux-tu t'endormir tranquille ?"
+    }
+  ]
+}

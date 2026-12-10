@@ -158,3 +158,18 @@ Limites du niveau 6 (`assets/niveaux.json`) : phrases de 17 mots, histoire de 16
 | [Rendre visite à un malade](pratique-visiter-malade.md) | Pratique | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Transcription « La ba's, tahourun » et voix (enseignant) |
 | [Houd rappelle les cadeaux d'Allah](coran-houd.md) | Coran | 18 / 20 (pas de question « ordre », choix trop faciles) | 19 / 20 | Traduction (comité) ; aucune silhouette des 'Ad |
 | [La graine qui s'ouvre](creation-graine-s-ouvre.md) | Création | 18 / 20 (pas de question « ordre ») | 19 / 20 | Traduction de 6:95 (comité) |
+
+## Le niveau 6, série 2 (10 décembre 2026)
+
+Mêmes limites que la série 1 (phrases de 17 mots, histoire de 160 mots), vérifiées par script sur la situation, l'histoire, les questions, les choix et les retours. Chaque leçon a déjà sa question « Remets dans l'ordre » (difficulté 3). Point commun corrigé : l'écran des leçons ne mélange pas les choix de la question « pourquoi ? » (`lesson_screen.dart`), et le bon choix était le premier dans cinq leçons sur huit ; il change maintenant de place d'une leçon à l'autre.
+
+| Étape | Univers | Avant corrections | Maintenant | Ce qui reste |
+| --- | --- | --- | --- | --- |
+| [Mi'raj : le cadeau des prières](sira-miraj.md) | Sira | 18 / 20 (bon choix toujours en 1ʳᵉ place) | 19 / 20 | Comité : « Allah a donné un cadeau », saluts ; huit noms de prophètes (exception décidée dans la conception) |
+| [ال : les lettres solaires (+ atelier a17-chams)](arabe-al-solaire.md) | Arabe | 19 / 20 (atelier : un vrai/faux trop facile) | 19 / 20 | Voix arabophone ; voix de la question a17-16 à refaire |
+| [Ach-Charh](coran-ach-charh.md) | Coran | 18 / 20 (un choix faux sans avoir écouté) | 19 / 20 | Traduction (comité) |
+| [Dis du bien ou tais-toi](bon-caractere-bien-ou-silence.md) | Bon Caractère | 18 / 20 (choix pour rire, retour « Ha ha ! ») | 19 / 20 | Ordre du hadith (comité) |
+| [Salih et le partage de l'eau](coran-salih.md) | Coran | 18 / 20 (un retour de 19 mots) | 19 / 20 | Traduction (comité) ; ne pas dessiner la chamelle |
+| [Ayat al-Kursi](croire-ayat-al-kursi.md) | Ma Foi | 18 / 20 (choix « ordre » de 19 mots) | 19 / 20 | Traduction ; le conseil d'Abou Hourayra (comité) |
+| [Le tanwin (+ atelier a18-tanwin)](arabe-tanwin.md) | Arabe | 19 / 20 (atelier : une question qui se devine) | 19 / 20 | Leçon dense, à observer ; voix arabophone ; voix de a18-21 à refaire |
+| [Je lis al-Ikhlas sans aide](arabe-ikhlas-seul.md) | Arabe | 18 / 20 (« deux signes » / trois dans la note ; question copiée de la leçon d'avant) | 19 / 20 | Sources et Enseignant relisent la nouvelle question et la révision ; récitation humaine |

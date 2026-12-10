@@ -1,0 +1,130 @@
+{
+  "id": "coran-ach-charh",
+  "video": "coran-ach-charh",
+  "universe": "coran",
+  "order": 29,
+  "age_group": "6-7",
+  "title": "Ach-Charh",
+  "value": {
+    "name": "Raja'",
+    "meaning": "garder espoir : avec la difficulté vient la facilité"
+  },
+  "status": "brouillon",
+  "validated_by": null,
+  "situation": {
+    "text": "{enfant}, tu apprends à faire du vélo sans petites roues. Tu tombes encore une fois. Tu as envie d'abandonner, et Papa ramasse le vélo.",
+    "illustration": "velo_herbe",
+    "illustration_alt": "Un petit vélo couché dans l'herbe, au soleil, ses petites roues posées à côté"
+  },
+  "story": "Te souviens-tu d'ad-Duha ? Dans le Coran, juste après elle, vient ach-Charh. Elle a huit versets. Elle aussi rappelle au Prophète ﷺ les cadeaux d'Allah. Allah lui a ouvert le cœur : un cœur large, prêt pour le bien. Il lui a enlevé un fardeau lourd, qui pesait sur son dos. Et Il a élevé son nom. Écoute l'appel à la prière : après le nom d'Allah, on entend le nom du Prophète ﷺ ! Puis vient une phrase très forte : avec la difficulté vient la facilité. Combien de fois Allah la dit-Il ? Deux fois, l'une après l'autre ! Enfin, quand tu as fini ton travail, prie et demande à ton Seigneur. Et toi ? Le vélo est difficile aujourd'hui. Mais avec la difficulté, la facilité arrive. Alors tu te relèves, tu dis bismillah, et tu essaies encore. **Avec la difficulté vient la facilité.**",
+  "surah": 94,
+  "sources": [
+    {
+      "type": "coran",
+      "reference": "Sourate ach-Charh (94), versets 1-8",
+      "note": "N'avons-Nous pas ouvert pour toi ta poitrine (v. 1 ; as-Sa'di : Nous l'avons élargie pour les lois de la religion, l'appel à Allah et le bon caractère) ; Nous t'avons déchargé du fardeau qui accablait ton dos (v. 2-3) ; Nous avons élevé ta renommée (v. 4) ; avec la difficulté, une facilité, deux fois (v. 5-6 ; as-Sa'di : chaque fois qu'il y a une difficulté, la facilité l'accompagne, ce qui appuie le retour à l'enfant) ; quand tu as fini, applique-toi (à l'adoration et à l'invocation, as-Sa'di), et vers ton Seigneur aspire (v. 7-8). « Poitrine » est dite « cœur », au sens d'as-Sa'di, sans aucun lien avec l'ouverture de la poitrine du récit du Mi'raj (al-Bukhari 3887), qui n'est pas racontée. Le fardeau n'est pas expliqué (as-Sa'di : les fautes pardonnées, comme al-Fath 48:2). « Huit versets » et « juste après ad-Duha » : texte et ordre du mushaf (assets/quran/94.json). Sens selon as-Sa'di, relu sur quran.com (v. 1 : « نوسعه لشرائع الدين والدعوة إلى الله، والاتصاف بمكارم الأخلاق » ; v. 5 : « كلما وجد عسر وصعوبة، فإن اليسر يقارنه ويصاحبه » ; v. 7 : « إذا تفرغت من أشغالك … فاجتهد في العبادة والدعاء »). Vérifié (agent Sources, 10 décembre 2026). Traduction officielle à choisir par le comité (Hamidullah : « À côté de la difficulté est, certes, une facilité » ; la leçon dit « avec la difficulté vient la facilité »)."
+    },
+    {
+      "type": "autre",
+      "reference": "Tafsir d'as-Sa'di (Taysir al-Karim ar-Rahman), sourate ach-Charh, verset 4",
+      "note": "« Nous avons élevé ta renommée » : Allah n'est mentionné qu'avec Son Messager ﷺ, comme dans l'entrée en islam, l'appel à la prière (adhan) et l'iqama. Appuie « après le nom d'Allah, on entend le nom du Prophète ﷺ ». Texte relu sur quran.com : « فلا يذكر الله إلا ذكر معه رسوله … وفي الأذان، والإقامة، والخطب ». Vérifié (agent Sources, 10 décembre 2026)."
+    }
+  ],
+  "question": {
+    "prompt": "Pourquoi peux-tu remonter sur ton vélo sans perdre courage ?",
+    "choices": [
+      {
+        "text": "Parce que le vélo deviendra facile tout seul, sans essayer",
+        "correct": false,
+        "feedback": "Il faut quand même te relever ! Quelle phrase de la sourate te donne courage ?"
+      },
+      {
+        "text": "Parce qu'Allah dit : avec la difficulté vient la facilité",
+        "correct": true,
+        "feedback": "Oui ! Allah l'a dit deux fois : la facilité arrive."
+      },
+      {
+        "text": "Parce qu'Allah dit : la facilité vient d'abord, puis la difficulté",
+        "correct": false,
+        "feedback": "Écoute bien la phrase : la facilité vient avec quoi ?"
+      }
+    ]
+  },
+  "revision": [
+    {
+      "type": "choix",
+      "difficulte": 2,
+      "prompt": "Combien de fois la sourate dit-elle : « avec la difficulté vient la facilité » ?",
+      "choices": [
+        {
+          "text": "Deux fois",
+          "correct": true,
+          "feedback": "Oui ! Deux fois, l'une après l'autre."
+        },
+        {
+          "text": "Une fois",
+          "correct": false,
+          "feedback": "Écoute bien les versets 5 et 6 ! Combien de fois ?"
+        },
+        {
+          "text": "Trois fois",
+          "correct": false,
+          "feedback": "Un peu moins ! Combien de fois l'as-tu entendue ?"
+        }
+      ]
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Dans l'appel à la prière, quel nom entend-on après celui d'Allah ?",
+      "choices": [
+        {
+          "text": "Le nom du Prophète Muhammad ﷺ",
+          "correct": true,
+          "feedback": "Oui ! Allah a élevé son nom."
+        },
+        {
+          "text": "Le nom d'Ibrahim",
+          "correct": false,
+          "feedback": "Ibrahim est un grand prophète ! Mais de qui Allah a-t-Il élevé le nom ?"
+        },
+        {
+          "text": "Le nom de l'ange Jibril",
+          "correct": false,
+          "feedback": "Jibril apportait le Coran ! Mais quel nom entend-on dans l'appel ?"
+        }
+      ]
+    },
+    {
+      "type": "vrai_faux",
+      "difficulte": 3,
+      "prompt": "Dans le Coran, ach-Charh vient juste avant ad-Duha.",
+      "vrai": false,
+      "feedback": "C'est faux : ach-Charh vient juste après ad-Duha."
+    },
+    {
+      "type": "choix",
+      "difficulte": 3,
+      "prompt": "Remets dans l'ordre de la sourate : qu'entend-on d'abord, puis ensuite ?",
+      "choices": [
+        {
+          "text": "Le cœur ouvert, puis « avec la difficulté vient la facilité », puis « prie et demande à ton Seigneur »",
+          "correct": true,
+          "feedback": "Oui ! Elle s'ouvre sur un cadeau et se ferme sur la prière."
+        },
+        {
+          "text": "« Avec la difficulté vient la facilité », puis le cœur ouvert, puis « prie et demande à ton Seigneur »",
+          "correct": false,
+          "feedback": "La sourate commence par un cadeau fait au Prophète ﷺ ! Lequel ?"
+        },
+        {
+          "text": "« Prie et demande à ton Seigneur », puis le cœur ouvert, puis « avec la difficulté vient la facilité »",
+          "correct": false,
+          "feedback": "La prière, c'est à la toute fin ! Par quoi commence la sourate ?"
+        }
+      ]
+    }
+  ],
+  "mission": "Cette semaine, quand une chose est difficile, dis « Avec la difficulté vient la facilité », et essaie encore. Chaque soir, raconte-le à Papa.",
+  "parent_tip": "Rappelez à votre enfant une chose difficile devenue facile : marcher, lire une lettre, nager. Ach-Charh suit ad-Duha : récitez-les à la suite, un ou deux versets par jour. Le premier verset parle d'un cœur ouvert au bien : pas besoin d'en dire plus."
+}

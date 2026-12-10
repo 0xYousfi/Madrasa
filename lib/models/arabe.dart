@@ -84,7 +84,7 @@ class QuestionEcrite {
 
 class AtelierDef {
   const AtelierDef(this.id, this.titre, this.nouvelles, this.voyelles, this.types,
-      [this.ecriture = const [], this.dire = const []]);
+      [this.ecriture = const [], this.dire = const [], this.mots = const []]);
 
   final String id;
   final String titre;
@@ -97,6 +97,10 @@ class AtelierDef {
 
   /// « Je dis » : ce qu'on dit dans l'atelier (« lettre », « syllabe », « mot », « phrase »).
   final List<String> dire;
+
+  /// Les thèmes de mots.json travaillés dans cet atelier (« al », « chams », « tanwin »), seuls ;
+  /// vide : tous les mots déjà permis. Un thème nommé ici n'apparaît pas avant cet atelier.
+  final List<String> mots;
 
   String get cle => 'atelier:$id';
 }
@@ -154,7 +158,7 @@ class Arabe {
       [
         for (final x in a['ateliers'] as List)
           AtelierDef(x['id'], x['titre'], liste(x['nouvelles']), x['voyelles'] as bool, liste(x['types']),
-              liste(x['ecriture'] ?? const []), liste(x['dire'] ?? const [])),
+              liste(x['ecriture'] ?? const []), liste(x['dire'] ?? const []), liste(x['mots'] ?? const [])),
       ],
       l['voix_arabe'] as bool? ?? false,
       a['reussi'] as int,
@@ -192,22 +196,33 @@ class Arabe {
   /// Les mots qui commencent par une lettre connue (pour écouter, pas encore pour lire).
   List<Mot> motsDebutConnu(List<Lettre> connues) {
     final ok = {for (final x in connues) x.lettre};
-    return [for (final m in mots) if (ok.contains(lettresDu(m.mot).first)) m];
+    return [for (final m in mots) if (ok.contains(lettresDu(m.mot).first) && audible(m)) m];
   }
 
-  /// L'atelier qui fait lire les mots avec ال lunaire (thème « al » de mots.json, niveau 6).
-  static const atelierAl = 'a16-qamar';
+  /// Les thèmes que la voix française provisoire ne sait pas dire (ال solaire : « ach-chams » ;
+  /// le tanwin) : ni écoute, ni dictée, ni « Je dis » avec eux tant que [voixArabe] est faux.
+  static const themesVoixArabe = {'chams', 'tanwin'};
 
-  /// Les mots d'un atelier (ou de « Je me souviens », sans atelier) : les mots avec ال ne
-  /// viennent pas avant l'atelier الْقَمَر ; dans cet atelier, on ne travaille qu'eux ; après
-  /// lui, tous les mots.
+  /// Un mot qu'on peut faire entendre (écouter, écrire sous la dictée, répéter).
+  bool audible(Mot m) => voixArabe || !themesVoixArabe.contains(m.theme);
+
+  /// Les mots d'un atelier (ou de « Je me souviens », sans atelier). Un thème de mots arrive
+  /// avec le premier atelier qui le nomme (champ « mots » : « al » avec a16-qamar, « chams » avec
+  /// a17-chams, « tanwin » avec a18-tanwin) : avant lui, ses mots ne sont jamais montrés ; dans
+  /// un atelier qui nomme des thèmes, on ne travaille qu'eux ; ensuite, ils rejoignent les autres.
   Arabe motsPour(AtelierDef? def) {
-    final al = ateliers.indexWhere((a) => a.id == atelierAl);
+    final arrive = <String, int>{};
+    for (var i = 0; i < ateliers.length; i++) {
+      for (final t in ateliers[i].mots) {
+        arrive.putIfAbsent(t, () => i);
+      }
+    }
     final ici = def == null ? -1 : ateliers.indexWhere((a) => a.id == def.id);
-    if (al < 0 || ici > al) return this;
-    final garde = ici == al
-        ? [for (final m in mots) if (m.theme == 'al') m]
-        : [for (final m in mots) if (m.theme != 'al') m];
+    final seuls = ici < 0 ? const <String>[] : ateliers[ici].mots;
+    final garde = seuls.isNotEmpty
+        ? [for (final m in mots) if (seuls.contains(m.theme)) m]
+        : [for (final m in mots) if ((arrive[m.theme] ?? -1) <= ici) m];
+    if (garde.length == mots.length) return this;
     return Arabe(lettres, garde, questions, ateliers, voixArabe, reussi, exercices);
   }
 
