@@ -203,14 +203,18 @@ class _ParentsScreenState extends State<ParentsScreen> {
                         const SizedBox(height: 10),
                         _UniverseProgress(store: _store),
                         const Divider(height: 20),
-                        SwitchListTile(
-                          contentPadding: EdgeInsets.zero,
-                          title: Text('Débloquer toutes les étapes', style: bodyStyle(15)),
-                          subtitle: Text('Sinon, chaque étape s\'ouvre quand la précédente est terminée.',
-                              style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted)),
-                          value: _store.unlockAll,
-                          activeTrackColor: AppColors.green,
-                          onChanged: _store.setUnlockAll,
+                        // Son propre Material : la carte a un fond, qui cacherait l'effet du toucher.
+                        Material(
+                          type: MaterialType.transparency,
+                          child: SwitchListTile(
+                            contentPadding: EdgeInsets.zero,
+                            title: Text('Débloquer toutes les étapes', style: bodyStyle(15)),
+                            subtitle: Text('Sinon, chaque étape s\'ouvre quand la précédente est terminée.',
+                                style: bodyStyle(13, weight: FontWeight.w500, color: AppColors.muted)),
+                            value: _store.unlockAll,
+                            activeTrackColor: AppColors.green,
+                            onChanged: _store.setUnlockAll,
+                          ),
                         ),
                       ],
                     ),
