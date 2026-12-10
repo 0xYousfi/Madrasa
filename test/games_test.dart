@@ -138,13 +138,16 @@ void main() {
         for (final n in (jsonDecode(File('assets/niveaux.json').readAsStringSync())['niveaux'] as List))
           if ((n as Map)['id'] != null) n['id'] as String: (n['jeux'] as List).cast<int>(),
       };
-      for (final l in levels) {
-        final f = regles[l.id];
-        expect(f, isNotNull, reason: 'niveau ${l.id} absent de assets/niveaux.json');
-        for (final s in l.steps) {
-          if (!s.isPause) continue;
-          final n = GameStats.pauseLevels[s.pause]!;
-          expect(n >= f![0] && n <= f[1], isTrue, reason: 'pause ${s.pause} au niveau $n, hors de $f');
+      final chemin = jsonDecode(File('assets/path.json').readAsStringSync()) as Map<String, dynamic>;
+      for (final l in chemin['levels'] as List) {
+        final id = (l as Map<String, dynamic>)['id'] as String;
+        final f = regles[id];
+        expect(f, isNotNull, reason: 'niveau $id absent de assets/niveaux.json');
+        for (final s in l['steps'] as List) {
+          final step = s as Map<String, dynamic>;
+          if (step['pause'] is! String || step['niveau'] is! int) continue;
+          final n = step['niveau'] as int;
+          expect(n >= f![0] && n <= f[1], isTrue, reason: 'pause ${step['pause']} au niveau $n, hors de $f');
         }
       }
     });

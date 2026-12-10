@@ -4,6 +4,7 @@ import 'dart:math';
 
 import 'package:explorateurs/models/atelier.dart';
 import 'package:explorateurs/models/progress.dart';
+import 'package:explorateurs/models/revision_seance.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
