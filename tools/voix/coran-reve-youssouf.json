@@ -163,8 +163,22 @@
     },
     {
       "id": "15",
-      "ecrit": "Que fait-on après un mauvais rêve ?",
-      "dit": "Que fait-on après un mauvais rêve ?"
+      "ecrit": "D'après le Prophète ﷺ, à qui raconte-t-on un beau rêve ?",
+      "dit": [
+        [
+          "fr",
+          "D'après le Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          ", à qui raconte-t-on un beau rêve ?"
+        ]
+      ]
     }
   ]
 }

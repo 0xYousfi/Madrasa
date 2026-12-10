@@ -154,7 +154,7 @@ PLAN = [
     ('04_ciel_terre', sky_and_earth, ['11', '12', '13'], 2.0, 1.4, dict(top=True)),
     ('05_retenir', lambda c, t, d, m: refrain(c, t, 'Allah est Un, Il ne disparaît jamais.', color=OR,
                                               bg=(JAUNE, 0xFFFBEB)), ['14'], 0.6, 1.8, dict(no_caption=True)),
-    ('06_question', lambda c, t, d, m: question_card(c, t, ["Qu'a montré Ibrahim", 'en regardant le ciel ?'], figure_question),
+    ('06_question', lambda c, t, d, m: question_card(c, t, ["Dans l'histoire d'Ibrahim, qu'ont fait", "l'étoile, la lune et le soleil ?"], figure_question),
      ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
 ]
 

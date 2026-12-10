@@ -662,12 +662,14 @@ def difficulte(film):
         vt = verse_times(film, '12', m)
         two = ap(t, m, '12')
         if two <= 0:
-            cote(c, 640, 330)
+            cote(c, 640, 370)   # assez bas pour que le soleil ne passe pas sous le sous-titre de deux lignes
         else:
-            cote(c, lerp(640, 360, ease(two)), 340, lerp(1.0, 0.8, ease(two)))
+            cote(c, lerp(640, 360, ease(two)), lerp(370, 340, ease(two)), lerp(1.0, 0.8, ease(two)))
             cote(c, 920, 340, 0.8, a=int(255 * two))
         if two <= 0:
-            label(c, 'avec la difficulté vient la facilité', 640, 600, 44, CORAN, a=ap(t, m, '10'))
+            # 94:5, traduction Hamidullah, mot pour mot
+            label(c, '« A côté de la difficulté', 640, 585, 42, CORAN, a=ap(t, m, '10'))
+            label(c, 'est, certes, une facilité ! »', 640, 640, 42, CORAN, a=ap(t, m, '10'))
         if vt:
             for k, (x, vi) in enumerate(((360, 4), (920, 5))):
                 if k < len(vt) and t >= vt[k][0] - 0.1:

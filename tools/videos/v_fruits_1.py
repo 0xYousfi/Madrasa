@@ -308,10 +308,12 @@ def night_leave(c, t, d, m):
     for k in range(10):
         rrect(c, 60 + k * 60, 480, 100 + k * 60, 520, 3, 0x3A3F6E)
     u = clamp01((t - (m['04'][0] if '04' in m else 0)) / 5)
-    for k in range(2):
-        x = lerp(300 + k * 30, 900 + k * 24, u)
-        y = lerp(560, 420, u)
-        glow(c, x, y, 20, color=0xFFF2C6, a=230)
+    # le chemin vers la montagne se trace peu à peu (plus de lumières qui joueraient les voyageurs)
+    n = int(18 * u)
+    for k in range(n):
+        f0, f1 = k / 18, (k + 0.5) / 18
+        c.drawLine(lerp(300, 900, f0), lerp(560, 420, f0), lerp(300, 900, f1), lerp(560, 420, f1),
+                   paint(0xC9B98A, 200, stroke=6))
 
 
 def cave(c, t, d, m):
@@ -319,8 +321,7 @@ def cave(c, t, d, m):
     stars(c, t, n=50, seed=9, ymax=300)
     poly(c, [(0, 320), (300, 200), (700, 260), (1000, 180), (W, 300), (W, H), (0, H)], 0x3A3550)
     c.drawOval(skia.Rect(480, 420, 800, 640), paint(0x15121F))
-    glow(c, 620, 560, 40, color=0xFFF2C6, a=200)
-    glow(c, 660, 560, 40, color=0xFFF2C6, a=200)
+    # (plus de petites lumières dans la grotte : une lumière ne joue jamais le rôle d'une personne)
     steps = ap(t, m, '07')
     if steps > 0:   # des ombres de pas juste au-dessus
         for k in range(6):
@@ -329,7 +330,7 @@ def cave(c, t, d, m):
     w = ap(t, m, '09')
     if w > 0:
         glow(c, 640, 560, 260 * w, color=0xFFF2C6, a=160)
-        label(c, 'Allah est avec nous', 640, 200, 54, 0xFFF2C6, a=ap(t, m, '10'))
+        label(c, 'Allah est avec nous', 640, 232, 54, 0xFFF2C6, a=ap(t, m, '10'))   # sous un sous-titre de deux lignes
 
 
 def medina_joy(c, t, d, m):

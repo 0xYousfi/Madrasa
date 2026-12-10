@@ -410,7 +410,7 @@ def plan_ayyoub(film):
         ('05_refleurit', bloom_back, ['12', '13', '14'], 0.5, 1.0, dict(top=True)),
         ('06_retenir', R('Quand c\'est difficile, je patiente et je parle à Allah.', VIOLET, (LAV, 0xF8F4FF)), ['15'], 0.6,
          1.8, dict(no_caption=True)),
-        ('07_question', Q(['Qu\'a fait Ayyoub', 'quand il était malade ?']), ['16'], 0.5, 2.2,
+        ('07_question', Q(['Tu es malade, et tu dois', 'rester à la maison.', 'Que fais-tu, comme Ayyoub ?']), ['16'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

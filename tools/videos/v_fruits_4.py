@@ -12,6 +12,7 @@ import skia
 
 from decors import mecca
 from film import Film
+from kit import TF_TITLE, measure
 from kit import W, H, INK, clamp01, draw_arabic, ease, hills, lerp, mix, paint, palm, poly, pop, vgrad
 from v_croire_allah_unique import stars
 from v_fleurs_1 import Q, R, dates, rrect
@@ -168,7 +169,7 @@ def cradle(c, t, d, m):
     a = ap(t, m, '10')
     if a > 0:
         draw_arabic(c, 'إِنِّي عَبْدُ اللَّهِ', 640, 320, 70, VIOLET, int(255 * a))
-        label(c, '« Je suis le serviteur d\'Allah » (19:30)', 640, 380, 30, INK, a=a)
+        label(c, '« Je suis vraiment le serviteur d\'Allah. » (19:30)', 640, 380, 30, INK, a=a)
 
 
 def plan_issa(film):
@@ -246,8 +247,10 @@ def idols(c, t, d, m):
         staff(c, x, y, int(255 * vis))
     a = ap(t, m, '06')
     if a > 0:
-        rrect(c, 290, 210, 990, 300, 20, 0xFFFFFF, a=int(230 * a))
-        label(c, 'La vérité est venue, le faux a disparu.', 640, 268, 36, SIRA, a=a)
+        rrect(c, 250, 196, 1030, 336, 20, 0xFFFFFF, a=int(230 * a))
+        # 17:81, traduction Hamidullah, mot pour mot
+        label(c, '« La Vérité (l\'Islam) est venue', 640, 256, 36, SIRA, a=a)
+        label(c, 'et l\'Erreur a disparu. »', 640, 306, 36, SIRA, a=a)
 
 
 def town_night(c, t, d, m):
@@ -277,7 +280,7 @@ def plan_pardon(film):
         ('04_pardon', town_night, ['07', '08', '09', '10', '11', '12'], 0.4, 1.2, dict(top=True)),
         ('05_retenir', R('Même quand c\'est moi qui gagne, je choisis de pardonner.', SIRA, SIRA_BG), ['13'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Qu\'a fait le Prophète ﷺ avec', 'ceux qui lui avaient fait du mal ?']), ['14'], 0.5, 2.2,
+        ('06_question', Q(['Les gens de La Mecque avaient peur.', "Qu'a fait le Prophète ﷺ ?"]), ['14'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -453,8 +456,9 @@ def seed_rock(c, t, d, m):
 
 def advice(c, t, d, m):
     vgrad(c, *VLAV)
-    items = (('07', 'Accomplis la prière'), ('08', 'Ordonne le bien, patiente'), ('09', 'Pas d\'orgueil'),
-             ('10', 'Marche tranquillement, voix douce'))
+    # les mots de la leçon (31:17-19 redits sans guillemets)
+    items = (('07', 'Accomplir la prière'), ('08', 'Ordonner le bien, et patienter'), ('09', 'Pas d\'orgueil'),
+             ('10', 'Marcher tranquillement, baisser sa voix'))
     for k, (rid, txt) in enumerate(items):
         a = ap(t, m, rid)
         if a <= 0:
@@ -463,7 +467,7 @@ def advice(c, t, d, m):
         rrect(c, 260, y - 44, 1020, y + 44, 22, 0xFFFFFF, a=int(255 * a))
         c.drawCircle(320, y, 26, paint(VIOLET, int(255 * a)))
         label(c, str(k + 1), 320, y + 13, 34, 0xFFFFFF, a=a)
-        label(c, txt, 670, y + 14, 38, VIOLET, a=a)
+        label(c, txt, 685, y + 14, min(38, 38 * 600 / measure(txt, 38, TF_TITLE)), VIOLET, a=a)
 
 
 def plan_luqman(film):
@@ -474,7 +478,7 @@ def plan_luqman(film):
         ('04_conseils', advice, ['07', '08', '09', '10', '11'], 0.4, 1.0, dict(top=True)),
         ('05_retenir', R('Comme le fils de Luqman, j\'écoute les bons conseils.', VIOLET, VLAV), ['12'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Que voit Allah,', 'd\'après Luqman ?']), ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+        ('06_question', Q(["D'après Luqman, où était cachée", "la graine qu'Allah voit ?"]), ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 
 
@@ -661,7 +665,7 @@ def plan_ciel(film):
         ('04_verset', verse_sky, ['08', '09', '10'], 0.4, 1.0, dict(top=True)),
         ('05_retenir', R('Quand je regarde le ciel, je pense à Allah qui l\'a créé.', CREA, CREA_BG), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['À quoi servent les étoiles,', 'd\'après le Coran ?']), ['12'], 0.5, 2.2,
+        ('06_question', Q(['À quoi servent', 'les étoiles ?']), ['12'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

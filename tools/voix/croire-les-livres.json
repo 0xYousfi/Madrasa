@@ -219,20 +219,11 @@
     },
     {
       "id": "14",
-      "ecrit": "Quel livre Allah a-t-Il donné au Prophète Muhammad ﷺ ?",
+      "ecrit": "Quel livre le Prophète Muhammad ﷺ a-t-il reçu ?",
       "dit": [
         [
           "fr",
-          "Quel livre"
-        ],
-        [
-          "enreg",
-          "allah",
-          "Allah"
-        ],
-        [
-          "fr",
-          "a-t-Il donné au Prophète"
+          "Quel livre le Prophète"
         ],
         [
           "enreg",
@@ -246,7 +237,7 @@
         ],
         [
           "fr",
-          "?"
+          "a-t-il reçu ?"
         ]
       ]
     }

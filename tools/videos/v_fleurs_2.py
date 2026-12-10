@@ -471,7 +471,7 @@ def plan_fil(film):
         ('04_sourate', mushaf(film, 105, '11'), ['10', '11'], 0.6, 0.8, dict(top=True)),
         ('05_retenir', R('Allah protège Sa maison : Il est plus fort que tout.', VIOLET, (LAV, 0xF8F4FF)), ['12'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Qu\'a envoyé Allah', 'pour protéger la Kaaba ?']), ['13'], 0.5, 2.2,
+        ('06_question', Q(["Qu'est-ce qui est venu contre", "l'armée aux éléphants ?"]), ['13'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

@@ -181,11 +181,11 @@
     },
     {
       "id": "16",
-      "ecrit": "Qu'a fait Ayyoub quand il était malade ?",
+      "ecrit": "Tu es malade, et tu dois rester à la maison. Que fais-tu, comme Ayyoub ?",
       "dit": [
         [
           "fr",
-          "Qu'a fait"
+          "Tu es malade, et tu dois rester à la maison. Que fais-tu, comme"
         ],
         [
           "enreg",
@@ -194,7 +194,7 @@
         ],
         [
           "fr",
-          "quand il était malade ?"
+          "?"
         ]
       ]
     }

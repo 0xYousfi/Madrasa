@@ -132,20 +132,11 @@
     },
     {
       "id": "13",
-      "ecrit": "Que voit Allah, d'après Luqman ?",
+      "ecrit": "D'après Luqman, où était cachée la graine qu'Allah voit ?",
       "dit": [
         [
           "fr",
-          "Que voit"
-        ],
-        [
-          "enreg",
-          "allah",
-          "Allah"
-        ],
-        [
-          "fr",
-          ", d'après"
+          "D'après"
         ],
         [
           "enreg",
@@ -154,7 +145,16 @@
         ],
         [
           "fr",
-          "?"
+          ", où était cachée la graine qu'"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "voit ?"
         ]
       ]
     }

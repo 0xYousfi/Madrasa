@@ -26,7 +26,7 @@ NEW_Q = {
     'bon-caractere-partager': ['Tu as quatre biscuits,', "et ton copain n'a rien.", 'Que peux-tu faire ?'],
     'croire-allah-entend-voit': ['Tu parles à Allah tout bas.', "Est-ce qu'Allah t'entend ?"],
     'coran-al-falaq': ['Tu as peur du noir.', 'Que peux-tu faire ?'],
-    'bon-caractere-respecter-parents': ['Tu as envie de dire « Pfff ! ».', 'Que dit le Coran ?'],
+    'bon-caractere-respecter-parents': ['Tu as envie de dire « Pfff ! » à Maman.', 'Que faut-il faire ?'],
     'bon-caractere-garder-secret': ['Les copains veulent connaître', 'la surprise de ta copine.', 'Que fais-tu ?'],
     'bon-caractere-etre-juste': ['Tu as six bonbons et deux cousines.', 'Que fais-tu pour être juste ?'],
     'sira-05-pierre-noire': ['Comment peux-tu', 'régler la dispute ?'],

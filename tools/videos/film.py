@@ -4,6 +4,7 @@ Chaque vidéo décrit ses plans : [(nom, dessin, [répliques], pause avant, fin,
 dessin(c, t, d, m) : t = temps dans le plan, d = durée du plan,
 m = {id de réplique: (début, fin)} dans le plan, pour caler l'animation sur la voix.
 """
+import functools
 import glob
 import json
 import re
@@ -18,6 +19,7 @@ GAP = 0.6         # silence entre deux répliques
 GAP_VERSET = 0.3  # silence autour d'un verset récité
 
 
+@functools.lru_cache(maxsize=None)   # appelée à chaque image par certains plans : on ne relit pas le fichier
 def duree_fichier(p):
     if p.endswith('.wav'):
         with wave.open(p) as w:

@@ -121,11 +121,11 @@
     },
     {
       "id": "15",
-      "ecrit": "Comment Ibrahim parle-t-il à son père, même quand celui-ci se fâche ?",
+      "ecrit": "Le père d'Ibrahim se fâche très fort. Que lui répond Ibrahim ?",
       "dit": [
         [
           "fr",
-          "Comment"
+          "Le père d'"
         ],
         [
           "enreg",
@@ -134,7 +134,16 @@
         ],
         [
           "fr",
-          "parle-t-il à son père, même quand celui-ci se fâche ?"
+          "se fâche très fort. Que lui répond"
+        ],
+        [
+          "enreg",
+          "ibrahim",
+          "Ibrahim"
+        ],
+        [
+          "fr",
+          "?"
         ]
       ]
     }

@@ -189,11 +189,20 @@
     },
     {
       "id": "16",
-      "ecrit": "Quel est le premier mot du Coran qu'a reçu le Prophète ﷺ ?",
+      "ecrit": "Dans la grotte, quel est le premier mot que Jibril a dit au Prophète ﷺ ?",
       "dit": [
         [
           "fr",
-          "Quel est le premier mot du Coran qu'a reçu le Prophète"
+          "Dans la grotte, quel est le premier mot que"
+        ],
+        [
+          "enreg",
+          "jibril",
+          "Jibril"
+        ],
+        [
+          "fr",
+          "a dit au Prophète"
         ],
         [
           "enreg",

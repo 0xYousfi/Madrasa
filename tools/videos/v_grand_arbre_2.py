@@ -797,7 +797,7 @@ def plan_graine(film):
         ('08_chemin', chemin_arbres, ['17', '18'], 0.6, 1.4, dict(top=True)),
         ('09_carnet', carnet, ['19', '20'], 0.5, 0.6, dict(top=True)),
         ('10_retenir', R, ['21'], 0.5, 1.8, dict(no_caption=True)),
-        ('11_question', lambda c, t, d, m: question_card(c, t, ["Pourquoi la graine s'ouvre-t-elle,", "d'après le Coran ?"],
+        ('11_question', lambda c, t, d, m: question_card(c, t, ['Tu arroses ta graine,', 'et le soleil la chauffe.', 'Mais qui ouvre la graine ?'],
                                                          fig_graine), ['22'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

@@ -354,7 +354,7 @@ def plan_animaux(film):
         ('05_arbre', tree_bird, ['12'], 0.5, 1.4, dict(top=True)),
         ('06_retenir', R('Je prends soin des animaux et des plantes : c\'est une sadaqa.', BON, BON_BG), ['13'], 0.6,
          1.8, dict(no_caption=True)),
-        ('07_question', Q(['Pourquoi Allah a-t-Il pardonné', 'à l\'homme du puits ?']), ['14'], 0.5, 2.2,
+        ('07_question', Q(["Allah a remercié l'homme du puits,", 'et Il lui a pardonné.', "Qu'avait-il fait ?"]), ['14'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -381,11 +381,11 @@ def world_paths(c, t, d, m):
     mk = (700, 380)
     glow(c, *mk, 60, color=0xFFF2C6, a=230)
     c.drawRect(skia.Rect(mk[0] - 10, mk[1] - 10, mk[0] + 10, mk[1] + 10), paint(INK))
-    for k, (x, y) in enumerate(((120, 200), (300, 560), (1100, 160), (1180, 600), (500, 120), (900, 660))):
+    for k, (x, y) in enumerate(((120, 200), (300, 560), (1100, 160), (1180, 600), (500, 120), (960, 600))):   # le dernier chemin s'arrête au-dessus du texte
         u = clamp01(t * 0.3 - k * 0.15)
         p = skia.Path(); p.moveTo(x, y); p.lineTo(lerp(x, mk[0], u), lerp(y, mk[1], u))
         c.drawPath(p, paint(0xF2C14E, 200, stroke=5))
-    label(c, 'Ibrahim : ils viendront de partout', 640, 690, 40, PRAT, a=ap(t, m, '05'))
+    label(c, 'Les gens viendraient de partout', 640, 690, 40, PRAT, a=ap(t, m, '05'))   # comme la leçon (22:27, sans guillemets)
 
 
 def ihram(c, t, d, m):

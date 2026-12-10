@@ -126,8 +126,20 @@ def wrap(text, size, maxw, tf=TF_TEXT):
         if measure(test, size, tf) <= maxw or not cur:
             cur = test
         else:
-            lines.append(cur)
-            cur = w
+            # pas de « » », « ! » ou « ? » seul en début de ligne, ni de « « » seul en fin de ligne :
+            # le mot d'avant (ou le guillemet ouvrant) passe à la ligne suivante
+            head, tail = cur.split(' '), [w]
+            if not w.strip('»!?:;.,…') or head[-1] == '«':
+                while len(head) > 1 and not head[-1].strip('»!?:;.,…«'):
+                    tail.insert(0, head.pop())
+                if len(head) > 1 and not w.strip('»!?:;.,…'):
+                    tail.insert(0, head.pop())
+            if len(tail) > 1:
+                lines.append(' '.join(head))
+                cur = ' '.join(tail)
+            else:
+                lines.append(cur)
+                cur = w
     if cur:
         lines.append(cur)
     return lines

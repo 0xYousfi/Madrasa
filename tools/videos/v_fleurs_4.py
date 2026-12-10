@@ -623,7 +623,9 @@ def sea_front(c, t, d, m):
     sea_trap(c, t, d, m, open_=0.0)
     w = ap(t, m, '11')
     if w > 0:
-        label(c, 'Mon Seigneur est avec moi', 640, 200, 52, VIOLET, a=w)
+        # 26:62, traduction Hamidullah, mot pour mot (la réplique 10 dit « Jamais, »)
+        label(c, '« Jamais, car j\'ai avec moi mon Seigneur', 640, 190, 44, VIOLET, a=w)
+        label(c, 'qui va me guider. »', 640, 246, 44, VIOLET, a=w)
 
 
 def sea_open(c, t, d, m):
@@ -640,7 +642,7 @@ def plan_moussa(film):
         ('05_chemin', sea_open, ['12', '13', '14'], 0.5, 1.4, dict(top=True)),
         ('06_retenir', R('Avec Allah, je n\'ai pas peur : Il est avec moi.', VIOLET, VLAV), ['15'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(['Qu\'a dit Moussa', 'quand ses gens ont eu peur ?']), ['16'], 0.5, 2.2,
+        ('07_question', Q(["Devant la mer, avec l'armée derrière,", "pourquoi Moussa n'avait-il pas peur ?"]), ['16'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -773,7 +775,7 @@ def body_icons(c, t, d, m):
         glow(c, 1040, 360, 110, color=0xFFF2C6, a=200 * h)
         heart(c, 1040, 360, 0.6 * h, 0xE24C4C)
         label(c, 'comprendre', 1040, 500, 44, CREA, a=h)
-    label(c, 'la plus belle forme', 640, 200, 50, CREA, a=ap(t, m, '02'))
+    label(c, 'la plus belle forme', 640, 224, 50, CREA, a=ap(t, m, '02'))   # sous un sous-titre de deux lignes
 
 
 def thanks(c, t, d, m):

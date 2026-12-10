@@ -704,7 +704,7 @@ def plan_ibrahim(film):
          ['10', '11', '12', '13'], 1.6, 1.4, dict(top=True)),
         ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Même en colère, je parle avec douceur.', color=VIOLET, bg=(LAV, 0xF8F4FF)),
          ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', lambda c, t, d, m: question_card(c, t, ['Comment Ibrahim parle-t-il', 'à son père ?'], fig(INES)),
+        ('07_question', lambda c, t, d, m: question_card(c, t, ["Le père d'Ibrahim se fâche très fort.", 'Que lui répond Ibrahim ?'], fig(INES)),
          ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -818,7 +818,7 @@ def plan_eau(film):
         ('06_ferme', lambda c, t, d, m: sink(c, t, d, m, running=False), [], 0.6, 2.0, dict(top=True)),
         ('07_retenir', lambda c, t, d, m: refrain(c, t, 'L\'eau est un cadeau : je ne la gaspille pas.', color=CREA, bg=CREA_BG),
          ['11'], 0.6, 1.8, dict(no_caption=True)),
-        ('08_question', lambda c, t, d, m: question_card(c, t, ['Pourquoi faut-il faire attention', 'à l\'eau ?'], fig(YANIS)),
+        ('08_question', lambda c, t, d, m: question_card(c, t, ['Le robinet coule pendant que', 'tu te brosses les dents.', 'Que fais-tu ?'], fig(YANIS)),
          ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

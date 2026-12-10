@@ -473,12 +473,13 @@ def vignettes(c, t, d, m):
     for k, (rid, fn, v) in enumerate((('12', vignette_soupe, 8), ('13', vignette_porte, 9), ('14', vignette_bulle, 10))):
         x = 1060 - k * 420   # de droite à gauche, comme les versets
         a = ap(t, m, rid)
-        rrect(c, x - 180, 150, x + 180, 560, 30, 0xFFFFFF, a=int(120 + 135 * a))
+        # sous le sous-titre, qui peut tenir sur deux lignes
+        rrect(c, x - 180, 190, x + 180, 590, 30, 0xFFFFFF, a=int(120 + 135 * a))
         if a > 0:
-            c.saveLayer(skia.Rect(x - 180, 150, x + 180, 560), paint(0xFFFFFF, int(255 * a)))
-            fn(c, x, 380)
+            c.saveLayer(skia.Rect(x - 180, 190, x + 180, 590), paint(0xFFFFFF, int(255 * a)))
+            fn(c, x, 400)
             c.restore()
-            draw_arabic(c, DUHA['verses'][v], x, 640, 30, CORAN, int(255 * a))
+            draw_arabic(c, DUHA['verses'][v], x, 660, 30, CORAN, int(255 * a))
 
 
 def telephone(c, t, d, m):

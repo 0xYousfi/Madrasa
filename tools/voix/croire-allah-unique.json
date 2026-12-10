@@ -142,11 +142,11 @@
     },
     {
       "id": "15",
-      "ecrit": "Qu'a montré Ibrahim en regardant le ciel ?",
+      "ecrit": "Dans l'histoire d'Ibrahim, qu'ont fait l'étoile, la lune et le soleil ?",
       "dit": [
         [
           "fr",
-          "Qu'a montré"
+          "Dans l'histoire d'"
         ],
         [
           "enreg",
@@ -155,7 +155,7 @@
         ],
         [
           "fr",
-          "en regardant le ciel ?"
+          ", qu'ont fait l'étoile, la lune et le soleil ?"
         ]
       ]
     }

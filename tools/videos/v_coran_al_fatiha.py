@@ -111,7 +111,7 @@ PLAN = [
     ('06_conversation', conversation, ['11'], 0.6, 1.2, {}),
     ('07_retenir', lambda c, t, d, m: refrain(c, t, 'Avec al-Fatiha, je parle à Allah.', color=VIOLET,
                                               bg=(LAV, 0xF8F4FF)), ['12'], 0.6, 1.8, dict(no_caption=True)),
-    ('08_question', lambda c, t, d, m: question_card(c, t, ['Quand on récite al-Fatiha dans la prière,', 'que fait Allah ?'], figure_question),
+    ('08_question', lambda c, t, d, m: question_card(c, t, ['Réciter al-Fatiha dans la prière,', "c'est comme…"], figure_question),
      ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
 ]
 

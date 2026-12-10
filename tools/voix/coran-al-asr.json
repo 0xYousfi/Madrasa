@@ -134,22 +134,8 @@
     },
     {
       "id": "15",
-      "ecrit": "Selon al-'Asr, qui ne perd pas son temps ?",
-      "dit": [
-        [
-          "fr",
-          "Selon al-"
-        ],
-        [
-          "enreg",
-          "asr",
-          "Asr"
-        ],
-        [
-          "fr",
-          ", qui ne perd pas son temps ?"
-        ]
-      ]
+      "ecrit": "Qui ne perd pas son temps ?",
+      "dit": "Qui ne perd pas son temps ?"
     }
   ]
 }
