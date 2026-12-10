@@ -96,6 +96,25 @@ jobs:
             fi
           done
 
+      - name: Verser les données (une seule fois chacune)
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          P="psql $SUPABASE_DB_URL -v ON_ERROR_STOP=1 -q -tA"
+          for f in supabase/donnees/*.sql; do
+            [ -e "$f" ] || continue
+            nom="donnees/$(basename "$f")"
+            if [ "$($P -c "select 1 from outils.migrations where nom = '$nom'")" = "1" ]; then
+              echo "déjà versé : $nom"
+            else
+              echo "je verse : $nom"
+              $P -1 -f "$f" -c "insert into outils.migrations (nom) values ('$nom')"
+            fi
+          done
+          echo "Questions dans la banque, par réserve et par statut :"
+          psql "$SUPABASE_DB_URL" -q -c "select reserve, statut, count(*) as questions from public.questions group by 1, 2 order by 1, 2;"
+          psql "$SUPABASE_DB_URL" -q -tA -c "select 'Leçons et ateliers : ' || count(*) from public.lecons;" -c "select 'Réponses : ' || count(*) from public.reponses;" -c "select 'Formulations trop proches d''une autre (étape 4) : ' || count(*) from public.questions where proche_de is not null;"
+
       - name: Vérifier les règles (transaction annulée, rien n'est gardé)
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}

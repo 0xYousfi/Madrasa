@@ -23,7 +23,11 @@
 4. Une formulation trop proche d'une autre (similarité ≥ 0,6 après normalisation) est repérée (`proche_de`) et bloquée tant que l'administrateur n'a pas tranché (`doublon_accepte`).
 5. Un fait corrigé, à vérifier ou refusé renvoie ses questions « à revoir » ; un texte de question modifié repasse « à valider ».
 
-Une question validée doit avoir exactement une bonne réponse et au moins deux mauvaises (sauf vrai/faux et ordre).
+Une question validée doit avoir exactement une bonne réponse et au moins une mauvaise (sauf vrai/faux et ordre) ; les nouvelles questions visent 5 ou 6 mauvaises réponses validées.
+
+## Étape 3 : l'existant versé (10 décembre 2026)
+
+`tools/banque/verser_existant.py` écrit `supabase/donnees/0001_existant.sql` : 125 leçons et 18 ateliers, 125 questions « leçon », 284 « révision », 87 « atelier », toutes **validées** (décision du porteur du projet ; on revoit ensuite). Chaque question a un **fait provisoire** (`cree_par = 'versement'`) en attendant les vrais faits de l'étape 5. Le type de chaque question est deviné d'après son énoncé (à corriger au besoin dans l'admin). Pendant le versement, un quasi-doublon est noté mais ne bloque pas (`0002_versement.sql`).
 
 ## Sécurité
 
