@@ -62,6 +62,15 @@ class ProgressStore extends ChangeNotifier {
   static Set<String> doneOf(SharedPreferences prefs, String profileId) =>
       (prefs.getStringList(keyFor(profileId, _doneBase)) ?? const <String>[]).toSet();
 
+  /// Les dates (AAAA-MM-JJ) d'un profil, sans le charger (models/missions.dart).
+  static Map<String, String> datesOf(SharedPreferences prefs, String profileId) {
+    try {
+      return Map<String, String>.from(jsonDecode(prefs.getString(keyFor(profileId, _datesBase)) ?? '{}') as Map);
+    } catch (_) {
+      return const {};
+    }
+  }
+
   final Set<String> _done = {};
   final Set<String> _opened = {};
 
@@ -94,6 +103,7 @@ class ProgressStore extends ChangeNotifier {
 
   /// Le jour (AAAA-MM-JJ) où une étape a été terminée.
   String? doneOn(String key) => _dates[key];
+  Map<String, String> get dates => Map.unmodifiable(_dates);
 
   /// Charge la progression du profil donné.
   Future<void> load({String? profileId}) async {
@@ -168,10 +178,11 @@ class ProgressStore extends ChangeNotifier {
   bool isValidated(String lessonId) => _done.contains(missionKey(lessonId));
 
   /// Missions que l'enfant dit avoir faites, en attente du parent.
-  List<String> get pendingMissions => [
-        for (final k in _done)
-          if (k.startsWith('mission-faite:') && !_done.contains('mission:${k.substring(14)}'))
-            k.substring(14),
+  List<String> get pendingMissions => pendingIn(_done);
+
+  static List<String> pendingIn(Set<String> done) => [
+        for (final k in done)
+          if (k.startsWith('mission-faite:') && !done.contains('mission:${k.substring(14)}')) k.substring(14),
       ];
 
   /// Missions validées par le parent.
@@ -182,9 +193,19 @@ class ProgressStore extends ChangeNotifier {
 
   void claimMission(String lessonId) => _addFlag(claimKey(lessonId));
 
-  void validateMission(String lessonId) {
-    _done.add(claimKey(lessonId));
-    _addFlag(missionKey(lessonId));
+  void validateMission(String lessonId) => validateMissions([lessonId]);
+
+  /// Le parent valide plusieurs missions d'un coup (« Tout valider », « Valider la sélection »).
+  void validateMissions(Iterable<String> lessonIds) {
+    final avant = _done.length;
+    for (final id in lessonIds) {
+      _done.add(claimKey(id));
+      if (_done.add(missionKey(id))) _dates.putIfAbsent(missionKey(id), () => _day(DateTime.now()));
+    }
+    if (_done.length == avant) return;
+    _prefs?.setString(_k(_datesBase), jsonEncode(_dates));
+    _prefs?.setStringList(_k(_doneBase), _done.toList());
+    notifyListeners();
   }
 
   void cancelValidation(String lessonId) {
@@ -203,13 +224,7 @@ class ProgressStore extends ChangeNotifier {
   }
 
   /// Feu vert du parent pour un niveau (sans changer la « dernière étape »).
-  void approve(String key) {
-    if (_done.add(key)) {
-      _stamp(key);
-      _prefs?.setStringList(_k(_doneBase), _done.toList());
-      notifyListeners();
-    }
-  }
+  void approve(String key) => _addFlag(key);
 
   void setUnlockAll(bool value) {
     _unlockAll = value;

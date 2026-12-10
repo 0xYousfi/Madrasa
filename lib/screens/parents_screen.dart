@@ -6,6 +6,7 @@ import '../app_state.dart';
 import '../models/curriculum.dart';
 import '../models/journey.dart';
 import '../models/lesson.dart';
+import '../models/missions.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
 import '../models/revision.dart';
@@ -16,8 +17,10 @@ import '../models/universes.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
 import '../widgets/common.dart';
+import '../widgets/repere_parent.dart';
 
 part 'parents/cartes.dart';
+part 'parents/missions.dart';
 part 'parents/progression.dart';
 part 'parents/sauvegarde.dart';
 
@@ -125,6 +128,26 @@ class _ParentsScreenState extends State<ParentsScreen> {
     if (mounted) _view(next.first.id);
   }
 
+  /// « n missions attendent votre validation », pour toute la famille, en haut de l'espace parents.
+  Widget _bandeau(List<ChildProfile> profiles) {
+    final prefs = progressStore.prefs;
+    final parEnfant = {
+      for (final p in profiles)
+        p: p.id == _store.profileId
+            ? RelanceParent.duStore(_store)
+            : (p.id == progressStore.profileId
+                ? RelanceParent.duStore(progressStore)
+                : (prefs == null ? RelanceParent.rien : RelanceParent.duProfil(prefs, p.id))),
+    };
+    final attente = [for (final e in parEnfant.entries) if (e.value.enAttente > 0) e];
+    return BandeauRelance(
+      relance: RelanceParent.famille(parEnfant.values),
+      detail: profiles.length > 1 && attente.isNotEmpty
+          ? attente.map((e) => '${e.key.name} : ${e.value.enAttente}').join(' · ')
+          : null,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -147,6 +170,7 @@ class _ParentsScreenState extends State<ParentsScreen> {
                   ],
                 ),
                 const SizedBox(height: 12),
+                _bandeau(profiles),
                 Wrap(
                   spacing: 8,
                   runSpacing: 8,
@@ -164,7 +188,7 @@ class _ParentsScreenState extends State<ParentsScreen> {
                 if (viewed == null)
                   Text('Aucun profil pour l\'instant.', style: bodyStyle(15, color: AppColors.muted))
                 else ...[
-                  _MissionsCard(store: _store, profile: viewed, border: _border),
+                  _MissionsCard(key: ValueKey(viewed.id), store: _store, profile: viewed),
                   const SizedBox(height: 12),
                   _FamilyCard(border: _border, name: viewed.name),
                   const SizedBox(height: 12),

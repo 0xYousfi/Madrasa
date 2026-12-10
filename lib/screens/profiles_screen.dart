@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../app_state.dart';
 import '../models/journey.dart';
+import '../models/missions.dart';
 import '../models/profiles.dart';
 import '../models/progress.dart';
 import '../models/screen_time.dart';
@@ -9,6 +10,7 @@ import '../models/tree_stats.dart';
 import '../theme.dart';
 import '../widgets/avatar.dart';
 import '../widgets/niche.dart';
+import '../widgets/repere_parent.dart';
 import '../widgets/tree.dart';
 import 'parent_gate.dart';
 
@@ -68,6 +70,11 @@ class ProfilesScreen extends StatelessWidget {
                         : TreeStats.of(levels, ProgressStore.doneOf(prefs, p.id)),
                 };
                 final family = stats.values.fold<int>(0, (n, s) => n + s.leaves);
+                // Le repère du parent : les missions de toute la famille s'accumulent.
+                final relance = RelanceParent.famille([
+                  for (final p in profiles) prefs == null ? RelanceParent.rien : RelanceParent.duProfil(prefs, p.id),
+                ]);
+                final signal = relance.aRelancer(DateTime.now());
                 return ListView(
                   padding: const EdgeInsets.fromLTRB(20, 28, 20, 24),
                   children: [
@@ -124,16 +131,20 @@ class ProfilesScreen extends StatelessWidget {
                       ),
                     const SizedBox(height: 20),
                     Center(
-                      child: OutlinedButton.icon(
-                        onPressed: () => _parents(context),
-                        icon: const Icon(Icons.lock_outline_rounded),
-                        label: const Text('Parents'),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: AppColors.ink,
-                          backgroundColor: Colors.white.withValues(alpha: 0.75),
-                          minimumSize: const Size(140, 48),
-                          side: const BorderSide(color: AppColors.line, width: 2),
-                          textStyle: bodyStyle(15, weight: FontWeight.w800),
+                      child: _AvecRepere(
+                        n: signal ? relance.enAttente : 0,
+                        semantique: signal ? 'Parents : ${relance.phrase}' : null,
+                        child: OutlinedButton.icon(
+                          onPressed: () => _parents(context),
+                          icon: const Icon(Icons.lock_outline_rounded),
+                          label: const Text('Parents'),
+                          style: OutlinedButton.styleFrom(
+                            foregroundColor: AppColors.ink,
+                            backgroundColor: Colors.white.withValues(alpha: 0.75),
+                            minimumSize: const Size(140, 48),
+                            side: const BorderSide(color: AppColors.line, width: 2),
+                            textStyle: bodyStyle(15, weight: FontWeight.w800),
+                          ),
                         ),
                       ),
                     ),
@@ -331,4 +342,19 @@ class _EndSessionState extends State<_EndSession> {
 
   @override
   Widget build(BuildContext context) => widget.child;
+}
+
+/// Le bouton « Parents » avec son repère quand des missions s'accumulent (models/missions.dart).
+class _AvecRepere extends StatelessWidget {
+  const _AvecRepere({required this.n, required this.child, this.semantique});
+
+  final int n;
+  final String? semantique;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    if (n == 0) return child;
+    return Semantics(label: semantique, child: RepereParent(n: n, child: child));
+  }
 }

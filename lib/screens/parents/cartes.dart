@@ -1,6 +1,7 @@
 part of '../parents_screen.dart';
 
-// Les cartes du tableau de bord : temps d'écran, missions, niveaux et feux verts.
+// Les cartes du tableau de bord : temps d'écran, niveaux et feux verts, trésors
+// (les missions sont dans missions.dart).
 
 /// Le temps d'écran par jour de cet enfant : une limite au choix, et le temps joué aujourd'hui.
 class _ScreenTimeCard extends StatelessWidget {
@@ -46,74 +47,6 @@ class _ScreenTimeCard extends StatelessWidget {
   }
 }
 
-/// Les missions que l'enfant dit avoir faites : le parent les valide (une fleur sur l'arbre).
-class _MissionsCard extends StatelessWidget {
-  const _MissionsCard({required this.store, required this.profile, required this.border});
-
-  final ProgressStore store;
-  final ChildProfile profile;
-  final Color border;
-
-  @override
-  Widget build(BuildContext context) {
-    final pending = store.pendingMissions;
-    final validated = store.validatedMissions.length;
-    return SoftCard(
-      color: AppColors.sunBg,
-      borderColor: AppColors.sunLine,
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text('MISSIONS À VALIDER',
-              style: bodyStyle(13, weight: FontWeight.w800, color: AppColors.sunInk)),
-          const SizedBox(height: 8),
-          if (pending.isEmpty)
-            Text(
-              '${profile.name} n\'a pas de mission en attente. $validated mission${validated > 1 ? 's' : ''} validée${validated > 1 ? 's' : ''} : autant de fleurs sur son arbre.',
-              style: bodyStyle(15, weight: FontWeight.w700, height: 1.35),
-            )
-          else
-            FutureBuilder<List<Lesson>>(
-              future: LessonRepository.all(),
-              builder: (context, snap) {
-                final lessons = {for (final l in snap.data ?? const <Lesson>[]) l.id: l};
-                return Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    for (final id in pending)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 10),
-                        child: Row(
-                          children: [
-                            Expanded(
-                              child: Text(
-                                '${profile.name} dit avoir fait : ${lessons[id]?.mission ?? id}',
-                                style: bodyStyle(15, weight: FontWeight.w800, height: 1.3),
-                              ),
-                            ),
-                            const SizedBox(width: 10),
-                            FilledButton(
-                              style: FilledButton.styleFrom(
-                                backgroundColor: AppColors.green,
-                                shape: const StadiumBorder(),
-                                minimumSize: const Size(0, 44),
-                              ),
-                              onPressed: () => store.validateMission(id),
-                              child: const Text('Valider'),
-                            ),
-                          ],
-                        ),
-                      ),
-                  ],
-                );
-              },
-            ),
-        ],
-      ),
-    );
-  }
-}
-
 /// Les niveaux du chemin : le niveau suivant s'ouvre quand 75 % des missions sont validées ;
 /// le parent peut aussi l'ouvrir lui-même.
 class _LevelsCard extends StatelessWidget {
@@ -151,12 +84,14 @@ class _LevelsCard extends StatelessWidget {
     );
   }
 
+  static String _missions(int n) => n > 1 ? '$n missions validées' : '$n mission validée';
+
   Widget _row(LevelView v, int i) {
     final status = switch (v.status) {
       LevelStatus.locked => 'Pas encore ouvert',
       LevelStatus.active => 'En cours',
       LevelStatus.waitingParent =>
-        'Défi réussi : ${v.level.missionsValidated(store.done)} mission(s) validée(s) sur ${v.level.missionsNeeded} nécessaires',
+        'Défi réussi : ${_missions(v.level.missionsValidated(store.done))} sur ${v.level.missionsNeeded} nécessaires',
       LevelStatus.complete => 'Terminé',
     };
     return Padding(

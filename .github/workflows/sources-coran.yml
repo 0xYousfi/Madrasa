@@ -1,13 +1,18 @@
 name: Récupérer la récitation et la traduction du Coran
 
 # Télécharge, depuis les sources officielles, la récitation verset par verset et la
-# traduction française, les enregistre dans le dépôt, puis relance la publication du site.
+# traduction française (sourates de l'appli, passages du soir, versets cités par les leçons),
+# les enregistre dans le dépôt, puis relance la publication du site.
+# Le commit est fait avec le jeton de GitHub Actions : il ne relance pas ce workflow.
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - 'tools/sources_coran.py'
+      - 'tools/test_sources_coran.py'
+      - 'tools/versets_cites.py'
+      - 'assets/quran/cites/**'
       - 'assets/quran/*.json'
       - 'assets/coran_du_soir.json'
       - 'assets/veillee.json'
@@ -23,6 +28,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Tester le script hors ligne
+        run: python3 -m unittest discover -s tools -p "test_*.py" -v
+
       - name: Télécharger la récitation et la traduction
         run: python3 tools/sources_coran.py
 
@@ -31,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/audio/quran assets/quran/traduction_fr docs/coran-sources.json
+          git add assets/audio/quran assets/quran/traduction_fr assets/quran/cites docs/coran-sources.json
           if git diff --cached --quiet; then
             echo "Rien de nouveau."
             exit 0

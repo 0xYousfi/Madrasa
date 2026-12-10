@@ -32,4 +32,23 @@ void main() {
       }
     }
   });
+
+  // La traduction officielle (Hamidullah, QuranEnc) des versets cités, produite par
+  // tools/sources_coran.py sur GitHub Actions : absente tant que le workflow n'a pas tourné.
+  final fr = File('assets/quran/cites/traduction_fr.json');
+  test('chaque verset cité a sa traduction officielle, avec sa provenance', () {
+    final doc = jsonDecode(fr.readAsStringSync()) as Map<String, dynamic>;
+    expect(doc['source'] as String, contains('Hamidullah'));
+    expect(doc['empreinte'], isNotEmpty);
+    final traductions = doc['references'] as Map<String, dynamic>;
+    for (final e in refs.entries) {
+      final t = traductions[e.key] as List?;
+      if (t == null) {
+        // Une référence ajoutée depuis le dernier relevé : le workflow la complétera.
+        continue;
+      }
+      expect(t.length, (e.value['versets'] as List).length, reason: e.key);
+      expect(t.every((v) => (v as String).trim().isNotEmpty), isTrue, reason: e.key);
+    }
+  }, skip: fr.existsSync() ? false : 'traduction_fr.json pas encore produit par GitHub Actions');
 }

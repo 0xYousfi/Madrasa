@@ -18,12 +18,6 @@ Future<String?> derniereLecon() async {
   return last;
 }
 
-/// Missions des leçons faites que l'enfant n'a pas encore dit avoir faites.
-int missionsAFaire() => [
-      for (final k in progressStore.done)
-        if (!k.contains(':') && !progressStore.isClaimed(k)) k,
-    ].length;
-
 /// Toutes les missions de l'enfant qui attendent encore : celles des leçons terminées,
 /// pas encore validées par le parent. L'enfant dit « Je l'ai faite ! », puis le parent valide
 /// (un signal l'attend sur le bouton de l'espace parents). Ces missions comptent pour ouvrir

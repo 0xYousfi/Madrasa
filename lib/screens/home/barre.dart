@@ -40,9 +40,10 @@ class _BarreHaut extends StatelessWidget {
           ListenableBuilder(
             listenable: progressStore,
             builder: (context, _) {
-              final n = missionsAFaire();
+              // Les missions validées par Papa ou Maman : un nombre qui monte, jamais une dette.
+              final n = bonnesActions(progressStore);
               return _Pastille(
-                label: n > 0 ? 'Mes bonnes actions : $n à faire' : 'Mes bonnes actions',
+                label: 'Mes bonnes actions : $n',
                 encre: const Color(0xFFB4232A),
                 ombre: const Color(0xFFF0C9C9),
                 icone: const Icon(Icons.favorite_rounded, size: 22, color: Color(0xFFD8484E)),
@@ -55,10 +56,12 @@ class _BarreHaut extends StatelessWidget {
           ListenableBuilder(
             listenable: progressStore,
             builder: (context, _) {
-              final attente = progressStore.pendingMissions.length;
+              // Le repère du parent : des missions s'accumulent (models/missions.dart).
+              final relance = RelanceParent.duStore(progressStore);
+              final signal = relance.aRelancer(DateTime.now());
               final bouton = Semantics(
                 button: true,
-                label: attente > 0 ? 'Espace parents : $attente en attente' : 'Espace parents',
+                label: signal ? 'Espace parents : ${relance.phrase}' : 'Espace parents',
                 child: GestureDetector(
                   onTap: () async {
                     if (await openParentGate(context) && context.mounted) {
@@ -73,10 +76,7 @@ class _BarreHaut extends StatelessWidget {
                   ),
                 ),
               );
-              // Le signal pour le parent : des missions attendent sa validation.
-              return attente == 0
-                  ? bouton
-                  : Badge(label: Text('$attente'), backgroundColor: const Color(0xFFE8705F), child: bouton);
+              return signal ? RepereParent(n: relance.enAttente, child: bouton) : bouton;
             },
           ),
         ],
