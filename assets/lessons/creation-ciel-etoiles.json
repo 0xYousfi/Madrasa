@@ -16,12 +16,12 @@
     "illustration": "ciel_etoile",
     "illustration_alt": "Un ciel nocturne rempli d'étoiles au-dessus de collines"
   },
-  "story": "Regarde toutes ces étoiles ! C'est Allah qui les a créées. Le Coran dit : Nous avons orné le ciel le plus proche avec des lampes. Les étoiles sont comme des lampes qui décorent la nuit. Elles servent aussi à trouver son chemin. Autrefois, les voyageurs les regardaient pour savoir où aller. Une nuit, le Prophète ﷺ s'est levé, et il a regardé le ciel. Il a récité : la création des cieux et de la terre est un signe. Un signe pour ceux qui réfléchissent. **Quand je regarde le ciel, je pense à Allah qui l'a créé.**",
+  "story": "Regarde toutes ces étoiles ! C'est Allah qui les a créées. Le Coran dit : « Nous avons effectivement embelli le ciel le plus proche avec des lampes… » Les étoiles sont comme des lampes qui décorent la nuit. Elles servent aussi à trouver son chemin. Autrefois, les voyageurs les regardaient pour savoir où aller. Une nuit, le Prophète ﷺ s'est levé, et il a regardé le ciel. Il a récité un verset. Il dit que le ciel et la terre sont des signes, pour ceux qui réfléchissent. **Quand je regarde le ciel, je pense à Allah qui l'a créé.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate al-Mulk (67), verset 5",
-      "note": "Nous avons orné le ciel le plus proche de lampes. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "« Nous avons effectivement embelli le ciel le plus proche avec des lampes [des étoiles]… » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd). L'histoire cite le début du verset, mot pour mot."
     },
     {
       "type": "coran",
@@ -31,7 +31,7 @@
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari 4569, hadith d'Ibn 'Abbas",
-      "note": "Au dernier tiers de la nuit, il se leva, regarda vers le ciel et récita : « Dans la création des cieux et de la terre… il y a des signes pour les doués d'intelligence » (3:190). Numéro vérifié sur sunnah.com."
+      "note": "Au dernier tiers de la nuit, il se leva, regarda vers le ciel et récita : « En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence » (3:190, traduction Hamidullah ; la leçon le redit sans guillemets). Numéro vérifié sur sunnah.com."
     },
     {
       "type": "coran",
@@ -50,7 +50,7 @@
       {
         "text": "À décorer le ciel et à guider",
         "correct": true,
-        "feedback": "Oui ! Le Coran le dit : des lampes dans la nuit, et des repères pour les voyageurs."
+        "feedback": "Oui ! Le Coran parle de lampes dans la nuit, et de repères pour les voyageurs."
       },
       {
         "text": "À annoncer la pluie et le vent",
@@ -85,7 +85,7 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le verset récité dit : la création des cieux et de la terre est un signe.",
+      "prompt": "Le verset récité dit que la création des cieux et de la terre est un signe.",
       "vrai": true,
       "feedback": "C'est vrai : un signe pour ceux qui réfléchissent. Regarder le ciel fait penser à Allah."
     }

@@ -21,12 +21,12 @@
     {
       "type": "coran",
       "reference": "Sourate al-Isra (17), verset 34",
-      "note": "« Et tenez l'engagement, car on sera interrogé sur l'engagement. » Sens selon as-Sa'di : on sera interrogé sur l'engagement, tenu ou non (vérifié). Seule la fin du verset est utilisée (le début parle des biens de l'orphelin). Traduction officielle à choisir par le comité."
+      "note": "« Et remplissez l'engagement, car on sera interrogé au sujet des engagements. » Sens selon as-Sa'di : on sera interrogé sur l'engagement, tenu ou non (vérifié). Seule la fin du verset est utilisée (le début parle des biens de l'orphelin). Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "coran",
       "reference": "Sourate al-Ma'ida (5), verset 1",
-      "note": "« Ô vous qui croyez, remplissez vos engagements. » Vérifié dans le plan des niveaux 6-10. Traduction officielle à choisir par le comité."
+      "note": "« Ô les croyants ! Remplissez fidèlement vos engagements. » Vérifié dans le plan des niveaux 6-10. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
@@ -92,7 +92,7 @@
         {
           "text": "Je la tiens : on me demandera si je l'ai tenue",
           "correct": true,
-          "feedback": "Oui ! Allah le dit dans le Coran : on nous demandera si nous avons tenu nos engagements."
+          "feedback": "Oui ! Allah dit dans le Coran qu'on nous demandera si nous avons tenu nos engagements."
         },
         {
           "text": "Je l'oublie : une petite promesse ne compte pas",

@@ -15,11 +15,11 @@ Tawakkul : se savoir avec Allah, même dans le danger.
 ## Texte de la leçon
 - **Valeur :** Tawakkul, se savoir avec Allah, même dans le danger.
 - **Situation :** {enfant}, ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.
-- **Histoire :** À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ. Allah lui a permis de partir à Médine. Il est parti la nuit, avec son ami Abou Bakr. Ils se sont cachés dans une grotte, la grotte de Thawr. Les Qouraych les cherchaient partout ! Ils sont arrivés juste au-dessus de la grotte. Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront ! Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ? Ne sois pas triste, Allah est avec nous. Puis ils sont arrivés à Médine. Les gens de Médine étaient fous de joie ! Quand Allah est avec moi, je n'ai rien à craindre.
+- **Histoire :** À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ. Allah lui a permis de partir à Médine. Il est parti la nuit, avec son ami Abou Bakr. Ils se sont cachés dans une grotte, la grotte de Thawr. Les Qouraych les cherchaient partout ! Ils sont arrivés juste au-dessus de la grotte. Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront ! Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ? « Ne t'afflige pas, car Allah est avec nous. » Cela veut dire : ne sois pas triste. Puis ils sont arrivés à Médine. Les gens de Médine étaient fous de joie ! Quand Allah est avec moi, je n'ai rien à craindre.
 - **Question :** « Qu'a dit le Prophète ﷺ à Abou Bakr dans la grotte ? »
   - Lis ! (faux)
-  - **Ne sois pas triste, Allah est avec nous (bonne réponse)**
-  - La vérité est venue, le faux a disparu (faux)
+  - **Ne t'afflige pas, car Allah est avec nous (bonne réponse)**
+  - La Vérité (l'Islam) est venue et l'Erreur a disparu (faux)
 - **Mission :** Quand quelque chose de nouveau te fait peur, dis : Allah est avec moi.
 - **Conseil aux parents :** La Hijra marque le début du calendrier musulman : profitez du nouvel an de l'Hégire pour la raconter. Les histoires de l'araignée et des colombes sur la grotte ne sont pas authentiques : on ne les raconte pas ici.
 - **Illustration :** L'entrée d'une grotte dans la montagne, sous un ciel étoilé (aucun personnage).

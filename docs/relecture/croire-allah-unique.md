@@ -15,7 +15,7 @@ Tawhid : croire qu'Allah est Un, et que rien ne Lui ressemble.
 ## Texte de la leçon
 - **Valeur :** Tawhid, croire qu'Allah est Un, et que rien ne Lui ressemble.
 - **Situation :** {enfant}, le soir, tu es sur le balcon avec Papa. Une étoile brille très fort. « Elle est belle, hein ? » dit Papa.
-- **Histoire :** Il y a très longtemps, le peuple d'Ibrahim adorait plusieurs dieux. Ibrahim voulait leur montrer la vérité. Un soir, il a regardé une étoile qui brillait. Puis l'étoile a disparu. Ibrahim a dit : je n'aime pas ceux qui disparaissent. Ensuite, la lune s'est levée… puis elle a disparu. Le matin, le grand soleil s'est levé… puis il s'est couché. Alors Ibrahim s'est tourné vers Celui qui a créé le ciel et la terre. Allah, Lui, ne disparaît jamais. Il est Un, Il n'a besoin de personne, et rien ne Lui ressemble. Allah est Un, Il ne disparaît jamais.
+- **Histoire :** Il y a très longtemps, le peuple d'Ibrahim adorait plusieurs dieux. Ibrahim voulait leur montrer la vérité. Un soir, il a regardé une étoile qui brillait. Puis l'étoile a disparu. Ibrahim a dit : « Je n'aime pas les choses qui disparaissent. » Ensuite, la lune s'est levée… puis elle a disparu. Le matin, le grand soleil s'est levé… puis il s'est couché. Alors Ibrahim s'est tourné vers Celui qui a créé le ciel et la terre. Allah, Lui, ne disparaît jamais. Il est Un, Il n'a besoin de personne, et rien ne Lui ressemble. Allah est Un, Il ne disparaît jamais.
 - **Question :** « Dans l'histoire d'Ibrahim, qu'ont fait l'étoile, la lune et le soleil ? »
   - Ils ont parlé à Ibrahim (faux)
   - Ils sont restés toute la nuit (faux)

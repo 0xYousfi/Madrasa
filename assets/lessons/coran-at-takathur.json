@@ -16,13 +16,13 @@
     "illustration": "cartes_tas",
     "illustration_alt": "Un énorme tas de cartes à jouer, et une petite assiette de fruits à côté"
   },
-  "story": "At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits. **Je ne cherche pas à avoir plus que les autres : je remercie Allah.**",
+  "story": "At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. La sourate se termine ainsi : « Puis, assurément, vous serez interrogés, ce jour-là, sur les délices. » **Je ne cherche pas à avoir plus que les autres : je remercie Allah.**",
   "surah": 102,
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate at-Takathur (102), versets 1-8",
-      "note": "La course à l'accumulation vous distrait… ; puis vous serez interrogés, ce jour-là, sur les délices (v. 8). Les versets 2 et 6-7 (les tombes, le feu) ne sont pas détaillés pour les 6-7 ans. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "La course à l'accumulation vous distrait… ; puis vous serez interrogés, ce jour-là, sur les délices (v. 8). Les versets 2 et 6-7 (les tombes, le feu) ne sont pas détaillés pour les 6-7 ans. Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd). Le verset 8 est cité mot pour mot."
     },
     {
       "type": "hadith",
@@ -76,7 +76,7 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La sourate at-Takathur se termine ainsi : vous serez interrogés sur les bienfaits.",
+      "prompt": "La sourate at-Takathur se termine ainsi : « vous serez interrogés, ce jour-là, sur les délices ».",
       "vrai": true,
       "feedback": "C'est vrai : c'est son dernier verset."
     }

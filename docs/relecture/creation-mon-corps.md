@@ -15,7 +15,7 @@ Amana : mon corps est un dépôt confié par Allah : j'en prends soin.
 ## Texte de la leçon
 - **Valeur :** Amana, mon corps est un dépôt confié par Allah : j'en prends soin.
 - **Situation :** {enfant}, tu cours dans le parc. Ton cœur bat vite, tes jambes vont vite. Comment tout ça marche ?
-- **Histoire :** Allah a créé l'être humain dans la plus belle forme. Il t'a donné deux yeux pour voir le ciel. Une langue et deux lèvres pour parler. Des oreilles pour entendre, et un cœur pour comprendre. Dans le Coran, Allah dit : Il vous a donné l'ouïe, la vue et le cœur. C'est pour que vous soyez reconnaissants ! Ton corps est un cadeau, et un dépôt confié par Allah. Le Prophète ﷺ a dit : ton corps a un droit sur toi. Alors on en prend soin : on dort, on mange bien, on se lave. Et on l'utilise pour faire le bien. Mon corps est un cadeau d'Allah : j'en prends soin.
+- **Histoire :** Allah a créé l'être humain dans la plus belle forme. Il t'a donné deux yeux pour voir le ciel. Une langue et deux lèvres pour parler. Des oreilles pour entendre, et un cœur pour comprendre. Dans le Coran, Allah dit qu'Il nous a donné l'ouïe, la vue et le cœur. C'est pour que nous soyons reconnaissants ! Ton corps est un cadeau, et un dépôt confié par Allah. Le Prophète ﷺ a dit : ton corps a un droit sur toi. Alors on en prend soin : on dort, on mange bien, on se lave. Et on l'utilise pour faire le bien. Mon corps est un cadeau d'Allah : j'en prends soin.
 - **Question :** « Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ? »
   - Pour qu'on gagne à tous les jeux (faux)
   - **Pour qu'on dise merci à Allah (bonne réponse)**

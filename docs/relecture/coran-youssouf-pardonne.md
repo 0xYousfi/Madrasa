@@ -15,7 +15,7 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Afw, pardonner de bon cœur à celui qui regrette.
 - **Situation :** {enfant}, ton copain a raconté ton secret à toute la classe. Le lendemain, il vient s'excuser, tout gêné.
-- **Histoire :** Tu te souviens de Youssouf et de ses frères jaloux ? Des années plus tard, Youssouf est devenu un homme important en Égypte. Il s'occupait des réserves de nourriture. Un jour, ses frères sont venus chercher à manger. Youssouf les a reconnus. Eux ne l'ont pas reconnu ! Plus tard, il leur a dit : je suis Youssouf. Ses frères ont eu honte. Ils ont avoué : nous avons fait une faute. Youssouf aurait pu se venger. Mais il leur a dit : aujourd'hui, aucun reproche contre vous. Et il a demandé à Allah de leur pardonner. Comme Youssouf, je pardonne de bon cœur.
+- **Histoire :** Tu te souviens de Youssouf et de ses frères jaloux ? Des années plus tard, Youssouf est devenu un homme important en Égypte. Il s'occupait des réserves de nourriture. Un jour, ses frères sont venus chercher à manger. Youssouf les a reconnus. Eux ne l'ont pas reconnu ! Plus tard, il leur a dit qu'il était Youssouf. Ses frères ont eu honte. Ils ont avoué qu'ils avaient fait une faute. Youssouf aurait pu se venger. Mais il ne leur a fait aucun reproche. Il leur a dit : « Qu'Allah vous pardonne. » Comme Youssouf, je pardonne de bon cœur.
 - **Question :** « Quand ses frères ont avoué leur faute, qu'a fait Youssouf ? »
   - Il est parti voir le roi (faux)
   - **Il leur a pardonné (bonne réponse)**

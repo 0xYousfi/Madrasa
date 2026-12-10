@@ -15,7 +15,7 @@ Adab : se préparer et écouter avec respect.
 ## Texte de la leçon
 - **Valeur :** Adab, se préparer et écouter avec respect.
 - **Situation :** {enfant}, ce vendredi, Papa met du parfum et sa plus belle tenue. Il t'emmène à la mosquée.
-- **Histoire :** Le vendredi est un jour spécial pour les musulmans. Le Prophète ﷺ a dit que c'est le meilleur jour de la semaine. Ce jour-là, à midi, il y a une prière spéciale : la Joumou'a. Avant, on se lave, on se brosse les dents et on met du parfum. Dans le Coran, Allah dit : quand on appelle à la prière du vendredi, accourez ! L'imam fait d'abord un discours : la khoutba. Pendant la khoutba, on écoute en silence. Même dire « chut » à son voisin, c'est déjà trop ! Le vendredi, il y a aussi un moment où Allah exauce les invocations. Le vendredi, je me prépare et j'écoute en silence.
+- **Histoire :** Le vendredi est un jour spécial pour les musulmans. Le Prophète ﷺ a dit que c'est le meilleur jour de la semaine. Ce jour-là, à midi, il y a une prière spéciale : la Joumou'a. Avant, on se lave, on se brosse les dents et on met du parfum. Dans le Coran, Allah demande d'accourir à la prière du vendredi, quand on appelle. L'imam fait d'abord un discours : la khoutba. Pendant la khoutba, on écoute en silence. Même dire « chut » à son voisin, c'est déjà trop ! Le vendredi, il y a aussi un moment où Allah exauce les invocations. Le vendredi, je me prépare et j'écoute en silence.
 - **Question :** « Que fait-on pendant la khoutba ? »
   - On discute avec son voisin (faux)
   - **On écoute en silence (bonne réponse)**

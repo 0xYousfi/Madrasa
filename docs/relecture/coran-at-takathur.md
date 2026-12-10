@@ -15,7 +15,7 @@ Qana'a : se contenter, et remercier pour ce qu'on a.
 ## Texte de la leçon
 - **Valeur :** Qana'a, se contenter, et remercier pour ce qu'on a.
 - **Situation :** {enfant}, à la récré, tout le monde compte ses cartes. Qui en a le plus ?
-- **Histoire :** At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits. Je ne cherche pas à avoir plus que les autres : je remercie Allah.
+- **Histoire :** At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. La sourate se termine ainsi : « Puis, assurément, vous serez interrogés, ce jour-là, sur les délices. » Je ne cherche pas à avoir plus que les autres : je remercie Allah.
 - **Question :** « Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ? »
   - Tout ce qu'on garde dans sa chambre (faux)
   - **Ce qu'on a mangé, porté, et donné (bonne réponse)**

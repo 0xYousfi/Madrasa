@@ -16,17 +16,17 @@
     "illustration": "palmier_ruisseau",
     "illustration_alt": "Un palmier chargé de dattes au-dessus d'un petit ruisseau"
   },
-  "story": "Maryam était une femme très pieuse. Allah l'avait choisie parmi toutes les femmes. Allah lui a annoncé qu'elle aurait un bébé, sans papa. C'est un miracle : quand Allah veut une chose, Il dit « Sois », et elle est. Maryam a mis au monde son bébé, Issa, sous un palmier. Une voix lui a dit de manger des dattes et de boire l'eau d'un ruisseau. Quand les gens ont posé des questions, Maryam a montré le bébé. Et le bébé a parlé ! Il a dit : je suis le serviteur d'Allah. Il m'a donné le Livre, et Il a fait de moi un prophète. **Issa est le serviteur d'Allah et Son prophète.**",
+  "story": "Maryam était une femme très pieuse. Allah l'avait choisie parmi toutes les femmes. Allah lui a annoncé qu'elle aurait un bébé, sans papa. C'est un miracle : quand Allah veut une chose, Il dit « Sois », et elle est. Maryam a mis au monde son bébé, Issa, sous un palmier. Une voix lui a dit de manger des dattes et de boire l'eau d'un ruisseau. Quand les gens ont posé des questions, Maryam a montré le bébé. Et le bébé a parlé ! Il a dit : « Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné Prophète. » **Issa est le serviteur d'Allah et Son prophète.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate Al 'Imran (3), versets 42-47",
-      "note": "Allah a choisi Maryam au-dessus des femmes des mondes (v. 42) ; l'annonce d'un fils, Issa ; « Comment aurais-je un enfant, alors qu'aucun homme ne m'a touchée ? » ; « Quand Il décide une chose, Il dit seulement : Sois, et elle est » (v. 47). Sens selon as-Sa'di."
+      "note": "Allah a choisi Maryam au-dessus des femmes des mondes (v. 42) ; l'annonce d'un fils, Issa ; « Comment aurais-je un enfant, alors qu'aucun homme ne m'a touchée ? » ; « Quand Il décide d'une chose, Il lui dit seulement : \"Sois !\" ; et elle est aussitôt. » (v. 47). Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd). La leçon garde seulement le mot « Sois »."
     },
     {
       "type": "coran",
       "reference": "Sourate Maryam (19), versets 22-33",
-      "note": "La naissance au pied du palmier ; secoue le palmier, il fera tomber des dattes fraîches ; le ruisseau ; mange, bois ; elle le montre ; il parle au berceau : « Je suis le serviteur d'Allah ; Il m'a donné le Livre et m'a fait prophète. » Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "La naissance au pied du palmier ; secoue le palmier, il fera tomber des dattes fraîches ; le ruisseau ; mange, bois ; elle le montre ; il parle au berceau : « Je suis vraiment le serviteur d'Allah. Il m'a donné le Livre et m'a désigné Prophète. » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "coran",
@@ -38,12 +38,12 @@
     "prompt": "Qu'a dit le bébé Issa quand il a parlé ?",
     "choices": [
       {
-        "text": "Ô mon père, j'ai vu onze étoiles",
+        "text": "Ô mon père ! J'ai vu [en songe], onze étoiles",
         "correct": false,
         "feedback": "Ça, c'est Youssouf, qui parlait à son père ! Et le bébé Issa ?"
       },
       {
-        "text": "Je suis le serviteur d'Allah",
+        "text": "Je suis vraiment le serviteur d'Allah",
         "correct": true,
         "feedback": "Oui ! Issa est le serviteur d'Allah et Son prophète."
       },

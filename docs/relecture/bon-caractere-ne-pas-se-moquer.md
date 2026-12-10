@@ -15,7 +15,7 @@ Ihtiram : respecter chacun, sans se moquer.
 ## Texte de la leçon
 - **Valeur :** Ihtiram, respecter chacun, sans se moquer.
 - **Situation :** {enfant}, à la récré, des enfants rient des grosses lunettes d'un camarade. Tu as envie de rire aussi…
-- **Histoire :** 'Abdallah ibn Mas'oud était un compagnon du Prophète ﷺ. Il avait des jambes très fines. Un jour, il est monté dans un arbre pour cueillir un siwak. C'est une petite branche pour se brosser les dents. Le vent le faisait se balancer. Des gens ont ri de ses jambes fines. Qu'a dit le Prophète ﷺ, à ton avis ? Il a dit : auprès d'Allah, elles pèsent plus lourd que la montagne d'Ouhoud ! Allah ne regarde pas nos corps : Il regarde nos cœurs et nos actions. Et dans le Coran, Il dit : ne vous moquez pas les uns des autres. Je ne me moque de personne.
+- **Histoire :** 'Abdallah ibn Mas'oud était un compagnon du Prophète ﷺ. Il avait des jambes très fines. Un jour, il est monté dans un arbre pour cueillir un siwak. C'est une petite branche pour se brosser les dents. Le vent le faisait se balancer. Des gens ont ri de ses jambes fines. Qu'a dit le Prophète ﷺ, à ton avis ? Il a dit : auprès d'Allah, elles pèsent plus lourd que la montagne d'Ouhoud ! Allah ne regarde pas nos corps : Il regarde nos cœurs et nos actions. Dans le Coran, Il nous demande de ne pas nous moquer les uns des autres. Je ne me moque de personne.
 - **Question :** « Des enfants rient des lunettes d'un camarade. Que fais-tu ? »
   - Je ris avec eux (faux)
   - **Je ne ris pas, et je vais jouer avec lui (bonne réponse)**

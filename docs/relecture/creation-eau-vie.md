@@ -15,7 +15,7 @@ Shukr : remercier Allah pour l'eau en la respectant.
 ## Texte de la leçon
 - **Valeur :** Shukr, remercier Allah pour l'eau en la respectant.
 - **Situation :** {enfant}, tu te brosses les dents… et le robinet coule, coule, coule, tout le temps.
-- **Histoire :** As-tu déjà vu un jardin après la pluie ? Tout redevient vert ! Dans le Coran, Allah dit qu'Il a fait de l'eau toute chose vivante. Les plantes, les animaux, et toi aussi : tous ont besoin d'eau. Allah fait descendre la pluie du ciel. Avec elle, on boit, et les plantes poussent. Allah dit aussi : regarde comment Il redonne vie à la terre sèche. Et le Prophète ﷺ ? Il faisait ses ablutions avec très peu d'eau. L'eau est un cadeau : je ne la gaspille pas.
+- **Histoire :** As-tu déjà vu un jardin après la pluie ? Tout redevient vert ! Dans le Coran, Allah dit qu'Il a fait de l'eau toute chose vivante. Les plantes, les animaux, et toi aussi : tous ont besoin d'eau. Allah fait descendre la pluie du ciel. Avec elle, on boit, et les plantes poussent. Allah nous invite aussi à regarder comment Il redonne vie à la terre sèche. Et le Prophète ﷺ ? Il faisait ses ablutions avec très peu d'eau. L'eau est un cadeau : je ne la gaspille pas.
 - **Question :** « Le robinet coule pendant que tu te brosses les dents. Que fais-tu ? »
   - Je laisse couler : il y en a plein (faux)
   - **Je ferme le robinet en me brossant (bonne réponse)**

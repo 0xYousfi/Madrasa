@@ -16,12 +16,12 @@
     "illustration_alt": "Des pierres taillées posées au pied d'un mur en construction, dans une vallée entre des montagnes"
   },
   "video": "coran-ibrahim-kaaba",
-  "story": "Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la **Kaaba**. Ibrahim et son fils **Ismaïl** se sont mis au travail. Ismaïl apportait les pierres. Ibrahim les posait, une par une. Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer. Et pendant qu'ils travaillaient, que disaient-ils ? Notre Seigneur, accepte cela de notre part ! Tu es Celui qui entend, Celui qui sait. Ils ne voulaient pas de bravos. Ils voulaient qu'Allah accepte leur travail. **Je fais de mon mieux, et je demande à Allah d'accepter.**",
+  "story": "Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la **Kaaba**. Ibrahim et son fils **Ismaïl** se sont mis au travail. Ismaïl apportait les pierres. Ibrahim les posait, une par une. Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer. Et pendant qu'ils travaillaient, que disaient-ils ? « Ô notre Seigneur ! Accepte ceci de notre part ! » Allah entend tout, et Il sait tout. Ils ne voulaient pas de bravos. Ils voulaient qu'Allah accepte leur travail. **Je fais de mon mieux, et je demande à Allah d'accepter.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate al-Baqara (2), versets 127-128",
-      "note": "Ibrahim et Ismaïl élèvent les assises de la Maison : « Notre Seigneur, accepte ceci de notre part ; c'est Toi l'Audient, l'Omniscient. » Paroles redites sans guillemets ; traduction officielle à choisir par le comité. Sens selon le tafsir d'as-Sa'di."
+      "note": "Ibrahim et Ismaïl élèvent les assises de la Maison : « Ô notre Seigneur ! Accepte ceci de notre part ! Car c'est Toi l'Audient, l'Omniscient. » Traduction : Hamidullah (Complexe du Roi Fahd). L'histoire cite le début mot pour mot ; la fin est redite simplement par le narrateur (Allah entend tout, et Il sait tout). Sens selon le tafsir d'as-Sa'di."
     },
     {
       "type": "coran",
@@ -31,7 +31,7 @@
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari 3364, hadith d'Ibn 'Abbas",
-      "note": "Ismaïl apportait les pierres et Ibrahim bâtissait ; quand la construction s'éleva, il apporta une pierre pour se tenir dessus ; ils disaient : « Notre Seigneur, accepte ceci de notre part. » Numéro 3364 : vérifié sur sunnah.com."
+      "note": "Ismaïl apportait les pierres et Ibrahim bâtissait ; quand la construction s'éleva, il apporta une pierre pour se tenir dessus ; ils disaient : « Ô notre Seigneur ! Accepte ceci de notre part ! » (2:127, traduction Hamidullah). Numéro 3364 : vérifié sur sunnah.com."
     }
   ],
   "question": {
@@ -50,7 +50,7 @@
       {
         "text": "Qu'Allah accepte leur travail",
         "correct": true,
-        "feedback": "Oui ! Ils disaient : Notre Seigneur, accepte cela de notre part ! Ils ne voulaient pas de bravos."
+        "feedback": "Oui ! Ils disaient : « Ô notre Seigneur ! Accepte ceci de notre part ! » Ils ne voulaient pas de bravos."
       }
     ]
   },
@@ -85,6 +85,6 @@
       "feedback": "C'est vrai : il est monté sur une pierre pour continuer à bâtir."
     }
   ],
-  "mission": "Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna », notre Seigneur, accepte de nous.",
+  "mission": "Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna » (ô notre Seigneur, accepte de notre part).",
   "parent_tip": "Apprenez-lui « Rabbana taqabbal minna » et dites-le ensemble après une bonne action ou une prière. La leçon prolonge « Ibrahim et son père » : le même Ibrahim, cette fois avec son fils."
 }

@@ -16,12 +16,12 @@
     "illustration": "chambre_nuit",
     "illustration_alt": "Une chambre d'enfant dans la nuit, une veilleuse allumée, la fenêtre ouverte sur les étoiles"
   },
-  "story": "Toi, tu vas dormir. Maman aussi va dormir. Mais Quelqu'un ne dort jamais. Devine qui ? Écoute le plus grand verset du Coran : Ayat al-Kursi. Il est dans la sourate al-Baqara. Il commence ainsi : Allah, il n'y a pas de dieu à part Lui. Il est al-Hayy, le Vivant. Il est al-Qayyum : Il prend soin de tout ce qui existe. Il n'a jamais sommeil, et Il ne dort jamais. Tout ce qui est dans les cieux et sur la terre est à Lui. Il sait tout ce qui a été, et tout ce qui va venir. Garder les cieux et la terre ne Le fatigue pas. Un jour, Abou Hourayra a reçu un conseil pour le soir. Le Prophète ﷺ a dit que ce conseil était vrai. Qui récite ce verset en se couchant a, de la part d'Allah, un gardien jusqu'au matin. Alors ferme les yeux, tout doux. **Allah ne dort jamais, Il garde tout.**",
+  "story": "Toi, tu vas dormir. Maman aussi va dormir. Mais Quelqu'un ne dort jamais. Devine qui ? Écoute le plus grand verset du Coran : Ayat al-Kursi. Il est dans la sourate al-Baqara. Il commence ainsi : « Allah ! Point de divinité à part Lui… » Il est al-Hayy, le Vivant. Il est al-Qayyum : Il prend soin de tout ce qui existe. Il n'a jamais sommeil, et Il ne dort jamais. Tout ce qui est dans les cieux et sur la terre est à Lui. Il sait tout ce qui a été, et tout ce qui va venir. Garder les cieux et la terre ne Le fatigue pas. Un jour, Abou Hourayra a reçu un conseil pour le soir. Le Prophète ﷺ a dit que ce conseil était vrai. Qui récite ce verset en se couchant a, de la part d'Allah, un gardien jusqu'au matin. Alors ferme les yeux, tout doux. **Allah ne dort jamais, Il garde tout.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate al-Baqara (2), verset 255",
-      "note": "Ayat al-Kursi. Allah, pas de divinité à part Lui, le Vivant (al-Hayy), Celui qui subsiste par Lui-même et fait subsister toute chose (al-Qayyum, as-Sa'di : Il prend soin de toutes les créatures) ; ni somnolence ni sommeil ne Le saisissent ; à Lui ce qui est dans les cieux et sur la terre ; Il sait ce qui est devant eux et derrière eux (as-Sa'di : le passé et l'avenir) ; leur garde ne Lui coûte aucune peine ; Il est le Très-Haut, le Très-Grand. Sens selon as-Sa'di, en mots d'enfant ; « Il n'a jamais sommeil, et Il ne dort jamais » rend « لا تأخذه سنة ولا نوم » (ni somnolence ni sommeil). Vérifié (agent Sources, 10 décembre 2026). Non racontés : l'intercession, et le Kursi lui-même (le mot n'est ni traduit ni décrit ; la veillée dit désormais « Ayat al-Kursi », comme la leçon). Pas de champ « surah » : la sourate al-Baqara n'est pas dans assets/quran/ ; le texte arabe du verset est déjà dans assets/quran/cites/versets.json. Traduction officielle à choisir par le comité."
+      "note": "Ayat al-Kursi. Allah, pas de divinité à part Lui, le Vivant (al-Hayy), Celui qui subsiste par Lui-même et fait subsister toute chose (al-Qayyum, as-Sa'di : Il prend soin de toutes les créatures) ; ni somnolence ni sommeil ne Le saisissent ; à Lui ce qui est dans les cieux et sur la terre ; Il sait ce qui est devant eux et derrière eux (as-Sa'di : le passé et l'avenir) ; leur garde ne Lui coûte aucune peine ; Il est le Très-Haut, le Très-Grand. Sens selon as-Sa'di, en mots d'enfant ; « Il n'a jamais sommeil, et Il ne dort jamais » rend « لا تأخذه سنة ولا نوم » (ni somnolence ni sommeil). Vérifié (agent Sources, 10 décembre 2026). Non racontés : l'intercession, et le Kursi lui-même (le mot n'est ni traduit ni décrit ; la veillée dit désormais « Ayat al-Kursi », comme la leçon). Pas de champ « surah » : la sourate al-Baqara n'est pas dans assets/quran/ ; le texte arabe du verset est déjà dans assets/quran/cites/versets.json. Traduction : Hamidullah (Complexe du Roi Fahd). La leçon cite le début mot pour mot (« Allah ! Point de divinité à part Lui ») ; la suite est redite sans guillemets, en mots d'enfant. Hamidullah traduit le Kursi par « Son Trône « Kursîy » » : le conseil aux parents (« il ne se traduit pas par Trône ») est à trancher par le comité."
     },
     {
       "type": "hadith",
@@ -115,9 +115,9 @@
         "Il ne dort jamais",
         "Garder tout ne Le fatigue pas"
       ],
-      "feedback": "Le verset commence par « Allah, pas de dieu à part Lui ». « Garder ne Le fatigue pas » vient vers la fin."
+      "feedback": "Le verset commence par « Allah ! Point de divinité à part Lui ». La garde des cieux et de la terre vient vers la fin."
     }
   ],
-  "mission": "Ce soir, au lit, écoute Ayat al-Kursi dans la veillée avec Maman. Puis répète tout bas : « Allah, il n'y a pas de dieu à part Lui. »",
+  "mission": "Ce soir, au lit, écoute Ayat al-Kursi dans la veillée avec Maman. Puis répète tout bas : « Allah ! Point de divinité à part Lui… »",
   "parent_tip": "Ayat al-Kursi est déjà dans la veillée du soir : écoutez-la ensemble au coucher toute cette semaine. Elle est longue : l'enfant n'a pas encore à la réciter seul ; l'écouter chaque soir l'aidera à l'apprendre. Le mot « Kursi » n'est pas expliqué dans la leçon, et il ne se traduit pas par « Trône » : dites simplement qu'Allah est le Très-Haut, le Très-Grand."
 }

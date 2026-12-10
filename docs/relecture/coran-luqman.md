@@ -15,7 +15,7 @@ Hikma : la sagesse : écouter les bons conseils.
 ## Texte de la leçon
 - **Valeur :** Hikma, la sagesse : écouter les bons conseils.
 - **Situation :** {enfant}, Papi pose son livre. Il te dit : viens, j'ai des conseils importants pour toi.
-- **Histoire :** Luqman était un homme très sage. Allah lui avait donné la sagesse. Un jour, il a donné des conseils à son fils. Mon fils, n'adore rien d'autre qu'Allah. Allah voit tout, même une graine minuscule cachée dans un rocher. Accomplis la prière. Ordonne le bien, et patiente quand c'est difficile. Ne détourne pas ton visage des gens, par orgueil. Marche tranquillement, et baisse ta voix. Allah a mis ces conseils dans le Coran, pour nous aussi ! Comme le fils de Luqman, j'écoute les bons conseils.
+- **Histoire :** Luqman était un homme très sage. Allah lui avait donné la sagesse. Un jour, il a donné des conseils à son fils. N'adorer rien d'autre qu'Allah. Allah voit tout, même une graine minuscule cachée dans un rocher. Accomplir la prière. Ordonner le bien, et patienter quand c'est difficile. Ne pas détourner son visage des gens, par orgueil. Marcher tranquillement, et baisser sa voix. Allah a mis ces conseils dans le Coran, pour nous aussi ! Comme le fils de Luqman, j'écoute les bons conseils.
 - **Question :** « D'après Luqman, où était cachée la graine qu'Allah voit ? »
   - **Dans un rocher (bonne réponse)**
   - Dans une poche (faux)

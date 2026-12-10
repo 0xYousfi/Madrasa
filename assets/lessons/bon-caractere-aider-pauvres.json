@@ -16,12 +16,12 @@
     "illustration": "sac_courses",
     "illustration_alt": "Un sac de courses rempli de pâtes, de riz et de fruits"
   },
-  "story": "Le Coran décrit des gens très bons. Ils donnent à manger au pauvre, à l'orphelin. Pourtant, eux aussi aiment cette nourriture ! Et ils disent : nous vous nourrissons pour Allah. Nous ne voulons ni récompense, ni merci ! Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ? Il a répondu : donner à manger, et saluer tout le monde. Il a dit aussi : Allah aide celui qui aide son frère. Alors chaque sac, chaque repas partagé, chaque salam compte. **J'aide les pauvres pour Allah, sans attendre de merci.**",
+  "story": "Le Coran décrit des gens très bons. Ils donnent à manger au pauvre, à l'orphelin. Pourtant, eux aussi aiment cette nourriture ! Et ils disent qu'ils les nourrissent pour Allah, sans vouloir ni récompense ni merci ! Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ? Il a répondu : donner à manger, et saluer tout le monde. Il a dit aussi : Allah aide celui qui aide son frère. Alors chaque sac, chaque repas partagé, chaque salam compte. **J'aide les pauvres pour Allah, sans attendre de merci.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate al-Insan (76), versets 8-9",
-      "note": "Ils donnent la nourriture, malgré leur amour pour elle, au pauvre, à l'orphelin et au captif : « Nous vous nourrissons pour le visage d'Allah ; nous ne voulons de vous ni récompense ni remerciement. » Le captif n'est pas cité aux 6-7 ans. Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "Ils donnent la nourriture, malgré leur amour pour elle, au pauvre, à l'orphelin et au captif : « C'est pour le visage d'Allah que nous vous nourrissons : nous ne voulons de vous ni récompense ni gratitude. » Le captif n'est pas cité aux 6-7 ans. Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
@@ -40,7 +40,7 @@
       {
         "text": "Pour qu'on les remercie",
         "correct": false,
-        "feedback": "Ils disent justement : ni récompense, ni merci ! Pour qui le font-ils ?"
+        "feedback": "Ils disent justement qu'ils ne veulent ni récompense ni merci ! Pour qui le font-ils ?"
       },
       {
         "text": "Pour Allah",
@@ -86,5 +86,5 @@
     }
   ],
   "mission": "Aujourd'hui, choisis avec Papa ou Maman un aliment que tu aimes, et donne-le à quelqu'un qui en a besoin.",
-  "parent_tip": "Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré leur amour pour elle » : donner ce qu'on aime, pas ce dont on ne veut plus."
+  "parent_tip": "Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré son amour » (traduction Hamidullah) : donner ce qu'on aime, pas ce dont on ne veut plus."
 }

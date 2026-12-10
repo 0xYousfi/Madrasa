@@ -16,17 +16,17 @@
     "illustration": "kaaba_lumiere",
     "illustration_alt": "La Kaaba au matin, dans une lumière douce"
   },
-  "story": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les frappait avec un bâton. Il disait : la vérité est venue, le faux a disparu. Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. **Même quand c'est moi qui gagne, je choisis de pardonner.**",
+  "story": "Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les frappait avec un bâton. Il disait : « La Vérité (l'Islam) est venue et l'Erreur a disparu. » Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. **Même quand c'est moi qui gagne, je choisis de pardonner.**",
   "sources": [
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari 4287, hadith de 'Abdullah ibn Mas'ud",
-      "note": "Le jour de la conquête, trois cent soixante idoles autour de la Kaaba ; il les frappait avec un bâton en disant : « La vérité est venue et le faux a disparu. » Numéro vérifié sur sunnah.com."
+      "note": "Le jour de la conquête, trois cent soixante idoles autour de la Kaaba ; il les frappait avec un bâton en disant : « La Vérité (l'Islam) est venue et l'Erreur a disparu. » (17:81, traduction Hamidullah). Numéro vérifié sur sunnah.com."
     },
     {
       "type": "coran",
       "reference": "Sourate al-Isra (17), verset 81",
-      "note": "La vérité est venue et le faux a disparu ; le faux est voué à disparaître. Sens selon as-Sa'di."
+      "note": "« La Vérité (l'Islam) est venue et l'Erreur a disparu. Car l'Erreur est destinée à disparaître. » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "sira",
@@ -66,17 +66,17 @@
       "prompt": "Que disait le Prophète ﷺ en frappant les idoles avec un bâton ?",
       "choices": [
         {
-          "text": "La vérité est venue, le faux a disparu",
+          "text": "La Vérité (l'Islam) est venue et l'Erreur a disparu",
           "correct": true,
           "feedback": "Oui ! Autour de la Kaaba."
         },
         {
-          "text": "Ne sois pas triste, Allah est avec nous",
+          "text": "Ne t'afflige pas, car Allah est avec nous",
           "correct": false,
           "feedback": "Ça, il l'a dit à Abou Bakr, dans la grotte ! Et devant les idoles ?"
         },
         {
-          "text": "Avec la difficulté vient la facilité",
+          "text": "A côté de la difficulté est, certes, une facilité",
           "correct": false,
           "feedback": "C'est un verset d'ach-Charh ! Devant les idoles, il parlait de la vérité."
         }

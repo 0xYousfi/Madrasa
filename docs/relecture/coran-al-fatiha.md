@@ -15,7 +15,7 @@ Du'a : parler à Allah.
 ## Texte de la leçon
 - **Valeur :** Du'a, parler à Allah.
 - **Situation :** {enfant}, tu regardes Papa prier. Debout, il murmure des mots. Après la prière, tu lui demandes : « Qu'est-ce que tu disais, Papa ? »
-- **Histoire :** Papa disait al-Fatiha, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : louange à Allah, le Seigneur de tous les mondes. Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : guide-nous sur le droit chemin. Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. Avec al-Fatiha, je parle à Allah.
+- **Histoire :** Papa disait al-Fatiha, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : « Louange à Allah, Seigneur de l'Univers. » Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : « Guide-nous dans le droit chemin. » Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. Avec al-Fatiha, je parle à Allah.
 - **Question :** « Réciter al-Fatiha dans la prière, c'est comme… »
   - Une chanson pour s'amuser (faux)
   - Une leçon de lecture (faux)

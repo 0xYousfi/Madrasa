@@ -16,12 +16,12 @@
     "illustration": "graine_moutarde",
     "illustration_alt": "Une minuscule graine posée sur un rocher, éclairée par un rayon"
   },
-  "story": "Luqman était un homme très sage. Allah lui avait donné la sagesse. Un jour, il a donné des conseils à son fils. Mon fils, n'adore rien d'autre qu'Allah. Allah voit tout, même une graine minuscule cachée dans un rocher. Accomplis la prière. Ordonne le bien, et patiente quand c'est difficile. Ne détourne pas ton visage des gens, par orgueil. Marche tranquillement, et baisse ta voix. Allah a mis ces conseils dans le Coran, pour nous aussi ! **Comme le fils de Luqman, j'écoute les bons conseils.**",
+  "story": "Luqman était un homme très sage. Allah lui avait donné la sagesse. Un jour, il a donné des conseils à son fils. N'adorer rien d'autre qu'Allah. Allah voit tout, même une graine minuscule cachée dans un rocher. Accomplir la prière. Ordonner le bien, et patienter quand c'est difficile. Ne pas détourner son visage des gens, par orgueil. Marcher tranquillement, et baisser sa voix. Allah a mis ces conseils dans le Coran, pour nous aussi ! **Comme le fils de Luqman, j'écoute les bons conseils.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate Luqman (31), versets 12-19",
-      "note": "La sagesse donnée à Luqman (v. 12) ; ne rien associer à Allah (v. 13) ; le poids d'un grain de moutarde dans un rocher, Allah le fait venir (v. 16) ; la prière, ordonner le bien, la patience (v. 17) ; ne pas détourner la joue avec dédain, ne pas marcher avec arrogance (v. 18) ; la mesure dans la marche, baisser la voix (v. 19). Les parents (v. 14-15) sont laissés à la leçon du respect des parents (niveau 2). Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "La sagesse donnée à Luqman (v. 12) ; ne rien associer à Allah (v. 13) ; le poids d'un grain de moutarde dans un rocher, Allah le fait venir (v. 16) ; la prière, ordonner le bien, la patience (v. 17) ; ne pas détourner la joue avec dédain, ne pas marcher avec arrogance (v. 18) ; la mesure dans la marche, baisser la voix (v. 19). Les parents (v. 14-15) sont laissés à la leçon du respect des parents (niveau 2). Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd). L'histoire redit les conseils sans guillemets ; la révision cite 31:19 mot pour mot."
     }
   ],
   "question": {
@@ -48,7 +48,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Luqman a dit à son fils : marche tranquillement, et … ta voix. Quel mot manque ?",
+      "prompt": "Luqman a dit à son fils : « Sois modeste dans ta démarche, et … ta voix. » Quel mot manque ?",
       "choices": [
         {
           "text": "lève",
@@ -63,7 +63,7 @@
         {
           "text": "baisse",
           "correct": true,
-          "feedback": "Oui ! Marche tranquillement, et baisse ta voix."
+          "feedback": "Oui ! « Sois modeste dans ta démarche, et baisse ta voix… »"
         }
       ]
     },

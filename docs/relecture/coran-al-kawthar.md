@@ -15,7 +15,7 @@ Shukr : remercier Allah en priant.
 ## Texte de la leçon
 - **Valeur :** Shukr, remercier Allah en priant.
 - **Situation :** {enfant}, pour ton anniversaire, Papi t'offre un très beau cadeau. Tu ne sais pas comment dire merci.
-- **Histoire :** Al-Kawthar est la plus petite sourate du Coran : trois versets seulement ! Un jour, le Prophète ﷺ a levé la tête en souriant. Il a dit : une sourate vient de descendre. Et il a récité al-Kawthar. Puis il a demandé : savez-vous ce qu'est al-Kawthar ? Qu'en penses-tu ? C'est un fleuve au Paradis, qu'Allah lui a promis. Il y a en lui beaucoup de bien. Allah lui a donné beaucoup. Alors Il lui dit : prie pour ton Seigneur. Quand on reçoit beaucoup, on remercie Allah. Allah me donne beaucoup : je Le remercie en priant.
+- **Histoire :** Al-Kawthar est la plus petite sourate du Coran : trois versets seulement ! Un jour, le Prophète ﷺ a levé la tête en souriant. Il a dit : une sourate vient de descendre. Et il a récité al-Kawthar. Puis il a demandé : savez-vous ce qu'est al-Kawthar ? Qu'en penses-tu ? C'est un fleuve au Paradis, qu'Allah lui a promis. Il y a en lui beaucoup de bien. Allah lui a donné beaucoup. Alors Il lui demande de prier pour son Seigneur. Quand on reçoit beaucoup, on remercie Allah. Allah me donne beaucoup : je Le remercie en priant.
 - **Question :** « Qu'est-ce qu'al-Kawthar ? »
   - Une ville près de La Mecque (faux)
   - **Un fleuve au Paradis, plein de bien (bonne réponse)**

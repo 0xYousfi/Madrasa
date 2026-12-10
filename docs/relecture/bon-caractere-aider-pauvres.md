@@ -15,13 +15,13 @@ It'am : nourrir et aider ceux qui en ont besoin, pour Allah.
 ## Texte de la leçon
 - **Valeur :** It'am, nourrir et aider ceux qui en ont besoin, pour Allah.
 - **Situation :** {enfant}, avec Maman, tu remplis un sac de courses. C'est pour une famille qui en a besoin.
-- **Histoire :** Le Coran décrit des gens très bons. Ils donnent à manger au pauvre, à l'orphelin. Pourtant, eux aussi aiment cette nourriture ! Et ils disent : nous vous nourrissons pour Allah. Nous ne voulons ni récompense, ni merci ! Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ? Il a répondu : donner à manger, et saluer tout le monde. Il a dit aussi : Allah aide celui qui aide son frère. Alors chaque sac, chaque repas partagé, chaque salam compte. J'aide les pauvres pour Allah, sans attendre de merci.
+- **Histoire :** Le Coran décrit des gens très bons. Ils donnent à manger au pauvre, à l'orphelin. Pourtant, eux aussi aiment cette nourriture ! Et ils disent qu'ils les nourrissent pour Allah, sans vouloir ni récompense ni merci ! Un jour, on a demandé au Prophète ﷺ : quel est le meilleur islam ? Il a répondu : donner à manger, et saluer tout le monde. Il a dit aussi : Allah aide celui qui aide son frère. Alors chaque sac, chaque repas partagé, chaque salam compte. J'aide les pauvres pour Allah, sans attendre de merci.
 - **Question :** « Pourquoi les gens du Coran donnent-ils à manger aux pauvres ? »
   - Pour qu'on les remercie (faux)
   - **Pour Allah (bonne réponse)**
   - Parce qu'ils n'aiment pas cette nourriture (faux)
 - **Mission :** Aujourd'hui, choisis avec Papa ou Maman un aliment que tu aimes, et donne-le à quelqu'un qui en a besoin.
-- **Conseil aux parents :** Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré leur amour pour elle » : donner ce qu'on aime, pas ce dont on ne veut plus.
+- **Conseil aux parents :** Associez votre enfant aux dons concrets : banque alimentaire, maraude, colis de Ramadan. Le verset 76:8 insiste sur « malgré son amour » (traduction Hamidullah) : donner ce qu'on aime, pas ce dont on ne veut plus.
 - **Illustration :** Un sac de courses rempli de pâtes, de riz et de fruits (aucun personnage).
 
 ## Sources

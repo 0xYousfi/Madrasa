@@ -15,7 +15,7 @@ Hikma : savoir à qui confier ce qu'on vit.
 ## Texte de la leçon
 - **Valeur :** Hikma, savoir à qui confier ce qu'on vit.
 - **Situation :** {enfant}, au réveil, tu as envie de raconter ton rêve à Maman. Tu as rêvé que tu volais au-dessus de ta ville !
-- **Histoire :** Youssouf était un jeune garçon, fils du prophète Ya'qoub. Une nuit, il a fait un rêve étonnant. Il a vu onze étoiles, le soleil et la lune se prosterner devant lui ! Au matin, il l'a raconté à son père. Ya'qoub a compris que c'était un beau rêve, un signe d'Allah. Il lui a dit : ne raconte pas ton rêve à tes frères. Que va-t-il se passer ? Toute l'histoire est dans la sourate Youssouf ! Le Prophète ﷺ a dit : un beau rêve vient d'Allah. On le raconte à ceux qu'on aime. Après un mauvais rêve, on demande à Allah de nous protéger. Puis on se tourne de l'autre côté. Un beau rêve se raconte à ceux qu'on aime.
+- **Histoire :** Youssouf était un jeune garçon, fils du prophète Ya'qoub. Une nuit, il a fait un rêve étonnant. Il a vu onze étoiles, le soleil et la lune se prosterner devant lui ! Au matin, il l'a raconté à son père. Ya'qoub a compris que c'était un beau rêve, un signe d'Allah. Il lui a dit : « Ne raconte pas ta vision à tes frères… » Que va-t-il se passer ? Toute l'histoire est dans la sourate Youssouf ! Le Prophète ﷺ a dit : un beau rêve vient d'Allah. On le raconte à ceux qu'on aime. Après un mauvais rêve, on demande à Allah de nous protéger. Puis on se tourne de l'autre côté. Un beau rêve se raconte à ceux qu'on aime.
 - **Question :** « D'après le Prophète ﷺ, à qui raconte-t-on un beau rêve ? »
   - **À ceux qu'on aime (bonne réponse)**
   - À des gens qu'on ne connaît pas (faux)

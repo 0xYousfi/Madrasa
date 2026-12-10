@@ -16,12 +16,12 @@
     "illustration_alt": "Un jeu de société posé sur un tapis, des pions renversés"
   },
   "video": "coran-ibrahim-pere",
-  "story": "Il y a très longtemps, le père d'**Ibrahim** adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : ô mon père. Pourquoi adores-tu ce qui n'entend pas et ne voit pas ? Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : la paix sur toi. Il n'a pas crié. Il est resté doux. **Même en colère, je parle avec douceur.**",
+  "story": "Il y a très longtemps, le père d'**Ibrahim** adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : « Ô mon cher père ! » Puis : « Pourquoi adores-tu ce qui n'entend ni ne voit… » Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : « Paix sur toi. » Il n'a pas crié. Il est resté doux. **Même en colère, je parle avec douceur.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate Maryam (19), versets 41-48",
-      "note": "Ibrahim parle à son père en l'appelant quatre fois « ô mon père » (v. 42-45) ; son père se fâche et lui dit de s'éloigner (v. 46) ; Ibrahim répond « Paix sur toi » (v. 47). Sens selon le tafsir d'as-Sa'di, qui relève la douceur de ses paroles. Traduction à choisir par le comité."
+      "note": "Ibrahim parle à son père en l'appelant quatre fois « Ô mon cher père ! » (v. 42-45) ; son père se fâche et lui dit de s'éloigner (v. 46) ; Ibrahim répond « Paix sur toi » (v. 47). Sens selon le tafsir d'as-Sa'di, qui relève la douceur de ses paroles. Traduction : Hamidullah (Complexe du Roi Fahd)."
     }
   ],
   "question": {
@@ -38,7 +38,7 @@
         "feedback": "Al-hamdu lillah, c'est pour remercier Allah. Qu'a dit Ibrahim à son père ?"
       },
       {
-        "text": "« La paix sur toi »",
+        "text": "« Paix sur toi »",
         "correct": true,
         "feedback": "Oui ! Il n'a pas crié. Il est resté doux."
       }
@@ -61,7 +61,7 @@
           "feedback": "Ce n'est pas ça. Il lui parlait avec tendresse : comment ?"
         },
         {
-          "text": "« Ô mon père »",
+          "text": "« Ô mon cher père »",
           "correct": true,
           "feedback": "Oui ! Avec douceur, plusieurs fois."
         }

@@ -15,7 +15,7 @@ Labbayk : répondre à l'appel d'Allah.
 ## Texte de la leçon
 - **Valeur :** Labbayk, répondre à l'appel d'Allah.
 - **Situation :** {enfant}, Mamie revient de La Mecque. Elle t'offre une petite bouteille d'eau de Zamzam.
-- **Histoire :** Le Hajj est le cinquième pilier de l'islam. Une fois dans sa vie, celui qui le peut va à La Mecque. Des musulmans arrivent du monde entier ! Allah l'avait annoncé à Ibrahim : ils viendront de partout. Les hommes portent deux tissus blancs : tout le monde se ressemble. Ils disent : Labbayka Llahoumma labbayk ! Me voici, ô Allah, me voici ! Ils tournent sept fois autour de la Kaaba. Ils marchent entre Safa et Marwa, comme Hajar. Ils se tiennent à Arafat, et ils invoquent Allah. Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis. Labbayka Llahoumma labbayk : me voici, ô Allah !
+- **Histoire :** Le Hajj est le cinquième pilier de l'islam. Une fois dans sa vie, celui qui le peut va à La Mecque. Des musulmans arrivent du monde entier ! Allah avait annoncé à Ibrahim que les gens viendraient de partout. Les hommes portent deux tissus blancs : tout le monde se ressemble. Ils disent : Labbayka Llahoumma labbayk ! Me voici, ô Allah, me voici ! Ils tournent sept fois autour de la Kaaba. Ils marchent entre Safa et Marwa, comme Hajar. Ils se tiennent à Arafat, et ils invoquent Allah. Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis. Labbayka Llahoumma labbayk : me voici, ô Allah !
 - **Question :** « Que disent les pèlerins pendant le Hajj ? »
   - Yarhamouka Llah (faux)
   - **Labbayka Llahoumma labbayk (bonne réponse)**

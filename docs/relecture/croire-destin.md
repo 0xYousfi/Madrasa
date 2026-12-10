@@ -15,7 +15,7 @@ Iman bil-qadar : faire de son mieux, puis faire confiance à Allah.
 ## Texte de la leçon
 - **Valeur :** Iman bil-qadar, faire de son mieux, puis faire confiance à Allah.
 - **Situation :** {enfant}, il pleut le jour du pique-nique. Tu avais tout préparé avec Papa. Quelle déception !
-- **Histoire :** Croire au destin, c'est le sixième pilier de la foi. Allah sait tout, avant même que ça arrive. Dans le Coran, Allah dit : Nous avons créé toute chose avec une mesure. Mais alors, on ne fait rien ? Si ! Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande l'aide d'Allah. Ne baisse pas les bras ! Et si quelque chose ne marche pas, ne dis pas : si seulement j'avais fait autrement… Dis plutôt : qaddara Llahou wa ma cha'a fa'al. Allah l'a décidé, et Il fait ce qu'Il veut. Je fais de mon mieux, et je fais confiance à Allah.
+- **Histoire :** Croire au destin, c'est le sixième pilier de la foi. Allah sait tout, avant même que ça arrive. Dans le Coran, Allah dit : « Nous avons créé toute chose avec mesure. » Mais alors, on ne fait rien ? Si ! Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande l'aide d'Allah. Ne baisse pas les bras ! Et si quelque chose ne marche pas, ne dis pas : si seulement j'avais fait autrement… Dis plutôt : qaddara Llahou wa ma cha'a fa'al. Allah l'a décidé, et Il fait ce qu'Il veut. Je fais de mon mieux, et je fais confiance à Allah.
 - **Question :** « Que dit-on quand quelque chose ne marche pas ? »
   - Si seulement j'avais fait autrement ! (faux)
   - **Qaddara Llahou wa ma cha'a fa'al (bonne réponse)**

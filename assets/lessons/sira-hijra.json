@@ -16,12 +16,12 @@
     "illustration": "grotte_thawr",
     "illustration_alt": "L'entrée d'une grotte dans la montagne, sous un ciel étoilé"
   },
-  "story": "À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ. Allah lui a permis de partir à Médine. Il est parti la nuit, avec son ami Abou Bakr. Ils se sont cachés dans une grotte, la grotte de Thawr. Les Qouraych les cherchaient partout ! Ils sont arrivés juste au-dessus de la grotte. Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront ! Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ? Ne sois pas triste, Allah est avec nous. Puis ils sont arrivés à Médine. Les gens de Médine étaient fous de joie ! **Quand Allah est avec moi, je n'ai rien à craindre.**",
+  "story": "À La Mecque, les Qouraych voulaient faire du mal au Prophète ﷺ. Allah lui a permis de partir à Médine. Il est parti la nuit, avec son ami Abou Bakr. Ils se sont cachés dans une grotte, la grotte de Thawr. Les Qouraych les cherchaient partout ! Ils sont arrivés juste au-dessus de la grotte. Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront ! Le Prophète ﷺ a répondu : que penses-tu de deux, quand Allah est le troisième ? « Ne t'afflige pas, car Allah est avec nous. » Cela veut dire : ne sois pas triste. Puis ils sont arrivés à Médine. Les gens de Médine étaient fous de joie ! **Quand Allah est avec moi, je n'ai rien à craindre.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate at-Tawba (9), verset 40",
-      "note": "Le second de deux, quand ils étaient dans la grotte ; « Ne t'attriste pas, Allah est avec nous. » Sens selon as-Sa'di. Traduction officielle à choisir par le comité."
+      "note": "Le second de deux, quand ils étaient dans la grotte ; « Ne t'afflige pas, car Allah est avec nous. » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
@@ -48,12 +48,12 @@
         "feedback": "« Lis ! », c'est Jibril qui l'a dit, dans la grotte de Hira. Et dans la grotte de Thawr ?"
       },
       {
-        "text": "Ne sois pas triste, Allah est avec nous",
+        "text": "Ne t'afflige pas, car Allah est avec nous",
         "correct": true,
         "feedback": "Oui ! Avec Allah, ils n'étaient pas seuls."
       },
       {
-        "text": "La vérité est venue, le faux a disparu",
+        "text": "La Vérité (l'Islam) est venue et l'Erreur a disparu",
         "correct": false,
         "feedback": "Ça, il l'a dit plus tard, devant la Kaaba ! Et à Abou Bakr, dans la grotte ?"
       }

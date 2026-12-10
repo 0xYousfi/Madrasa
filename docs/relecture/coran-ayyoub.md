@@ -15,7 +15,7 @@ Sabr : patienter dans l'épreuve en parlant à Allah.
 ## Texte de la leçon
 - **Valeur :** Sabr, patienter dans l'épreuve en parlant à Allah.
 - **Situation :** {enfant}, tu as la varicelle. Tu dois rester à la maison toute la semaine. Et ça gratte !
-- **Histoire :** Ayyoub était un prophète. Allah lui avait donné une famille et beaucoup de biens. Puis Ayyoub est tombé très malade, pendant longtemps. Il a perdu beaucoup de choses. Mais il est resté patient. Il a invoqué Allah : le mal m'a touché, et Tu es le plus miséricordieux. Allah a répondu à son appel. Il lui a dit de frapper le sol avec son pied. Une source d'eau fraîche a jailli ! Ayyoub s'y est lavé, il en a bu, et il a guéri. Allah lui a rendu sa famille, et encore plus. Allah dit de lui : Nous l'avons trouvé patient. Quel bon serviteur ! Quand c'est difficile, je patiente et je parle à Allah.
+- **Histoire :** Ayyoub était un prophète. Allah lui avait donné une famille et beaucoup de biens. Puis Ayyoub est tombé très malade, pendant longtemps. Il a perdu beaucoup de choses. Mais il est resté patient. Il a invoqué Allah : « Le mal m'a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux ! » Allah a répondu à son appel. Il lui a dit de frapper le sol avec son pied. Une source d'eau fraîche a jailli ! Ayyoub s'y est lavé, il en a bu, et il a guéri. Allah lui a rendu sa famille, et encore plus. Allah dit de lui : « Oui, Nous l'avons trouvé vraiment endurant. Quel bon serviteur ! » Endurant : très patient. Quand c'est difficile, je patiente et je parle à Allah.
 - **Question :** « Tu es malade, et tu dois rester à la maison. Que fais-tu, comme Ayyoub ? »
   - Je râle toute la journée (faux)
   - Je refuse mon médicament (faux)

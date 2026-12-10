@@ -16,12 +16,12 @@
     "illustration_alt": "Une file de fourmis sur le sol et une abeille sur une fleur, en gros plan"
   },
   "video": "creation-fourmi-abeille",
-  "story": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite **fourmi** l'a vue arriver. Elle a dit aux autres : rentrez vite chez vous, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'**abeille** ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, de toutes les couleurs. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. **Comme la fourmi et l'abeille, je pense aux autres.**",
+  "story": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite **fourmi** l'a vue arriver. Elle a dit aux autres de rentrer vite chez elles, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'**abeille** ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, de toutes les couleurs. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. **Comme la fourmi et l'abeille, je pense aux autres.**",
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate an-Naml (27), versets 18-19",
-      "note": "La fourmi prévient les autres : « Entrez dans vos demeures, que Soulaymane et ses armées ne vous écrasent pas sans s'en rendre compte » ; il sourit, amusé de ses paroles, et remercie Allah. Sens selon le tafsir d'as-Sa'di (Allah lui avait appris le langage des animaux, 27:16)."
+      "note": "La fourmi prévient les autres : « Ô fourmis ! Entrez dans vos demeures, [de peur] que Salomon et ses armées ne vous écrasent [sous leurs pieds] sans s'en rendre compte ! » (traduction Hamidullah ; la leçon le redit sans guillemets) ; il sourit, amusé de ses paroles, et remercie Allah. Sens selon le tafsir d'as-Sa'di (Allah lui avait appris le langage des animaux, 27:16)."
     },
     {
       "type": "coran",
@@ -35,7 +35,7 @@
       {
         "text": "Elle a prévenu les autres fourmis",
         "correct": true,
-        "feedback": "Oui ! Elle a prévenu les autres : rentrez vite chez vous !"
+        "feedback": "Oui ! Elle a prévenu les autres de rentrer vite chez elles !"
       },
       {
         "text": "Elle a fait du miel",
