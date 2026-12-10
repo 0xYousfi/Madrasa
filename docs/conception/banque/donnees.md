@@ -22,14 +22,14 @@ Chaque question a un identifiant qui ne change jamais : la révision de l'enfant
 
 ## 3. Où vivent les données
 
-**Proposition : une base en ligne pour le travail, un paquet hors ligne pour l'enfant.**
+**Décidé : une base en ligne (Supabase) pour le travail, un paquet hors ligne pour l'enfant.**
 
 - **La base** (par exemple Supabase, une base PostgreSQL hébergée) garde les faits, les questions, les statuts et l'historique. L'écran d'administration lit et écrit dedans. Seuls les validateurs y ont accès, avec un compte chacun.
 - **Le paquet** : à chaque publication, un outil exporte **seulement les questions validées**, par réserve et par thème, en fichiers JSON, et les dépose sur R2 (là où sont déjà les vidéos). L'appli télécharge le paquet de son niveau, le garde sur le téléphone et fonctionne **sans connexion**.
 - **Les données de l'enfant restent sur le téléphone**, comme aujourd'hui (progression, révision). Rien sur un enfant ne part en ligne à cette étape. Une synchronisation entre appareils serait une décision séparée (données de mineurs : consentement du parent, RGPD).
 - Avantages : on ajoute des questions **sans publier une nouvelle version** de l'appli ; une question retirée disparaît au paquet suivant ; l'appli reste rapide et hors ligne.
 
-**Alternative plus simple pour le pilote** : les questions restent des fichiers JSON dans le dépôt, avec un champ `statut`, et l'écran d'administration est une page privée qui les modifie par l'intermédiaire de GitHub. Pas de base à créer, mais moins confortable au-delà de quelques milliers de questions.
+**Administration** : sur le web seulement, page privée, un compte par personne, deux rôles (administrateur, relecteur qualifié). L'appli des enfants ne contient aucun outil d'administration.
 
 ## 4. La voix
 
@@ -41,7 +41,7 @@ Chaque question a un identifiant qui ne change jamais : la révision de l'enfant
 ## 5. Ce qui change dans l'appli
 
 1. Un petit module « banque » : télécharge, vérifie et garde les paquets ; donne à chaque écran les questions de **sa** réserve.
-2. Les leçons gardent leur question principale ; leur petite révision devient la réserve « leçon ».
+2. Les leçons gardent leur question principale, fixe, liée à la vidéo (réserve « leçon »). Leurs 287 petites questions de révision passent dans la réserve « révision ».
 3. Les ateliers piochent dans la réserve « atelier ». Les exercices fabriqués par le moteur d'arabe restent possibles là où ils sont exacts par construction (voir `arabe.md`).
 4. « Je me souviens » pioche **uniquement** dans la réserve « révision », avec les boîtes de répétition (voir `pedagogue.md`).
 5. Un test refuse toute question vue dans deux réserves.
@@ -55,6 +55,5 @@ Chaque question a un identifiant qui ne change jamais : la révision de l'enfant
 
 ## 7. Décisions qui te reviennent
 
-- Base en ligne (Supabase ou équivalent) ou fichiers dans le dépôt pour le pilote.
-- Qui sont les administrateurs, et qui forme le comité consulté.
-- Le thème du pilote.
+- Les relecteurs qualifiés.
+- Le pilote (la Sira est proposée).

@@ -18,6 +18,17 @@
 | [`arabe.md`](arabe.md) | Ce qui peut rester fabriqué par le moteur d'arabe (exact par construction) et ce qui doit être écrit et validé ; 15 modèles ; la séparation par modèle ; environ 1 200 enregistrements arabes. |
 | [`donnees.md`](donnees.md) | Ce qu'on stocke, la clé qui garantit la séparation, base en ligne + paquet hors ligne, la voix, ce qui change dans l'appli, l'ordre de travail. |
 
+## Décisions du 10 décembre 2026 (validées par le porteur du projet)
+
+- **Leçon : une seule question, fixe**, liée à la vidéo. Pas de variation : l'enfant ne fait la leçon qu'une fois, ou la revoit volontairement.
+- **La variété est dans les ateliers (s'entraîner) et la révision (se souvenir).**
+- **Les 287 petites questions de révision déjà écrites dans les leçons** deviennent le début de la réserve « révision » (en retirant celles qui répètent la question de leur leçon, par exemple sira-taif).
+- **Pas de « thème »** : chaque question est **rattachée à sa leçon**. L'appli ne la pose que si l'enfant a fait cette leçon, et la révision sait quelle leçon s'oublie.
+- **Base : Supabase** (PostgreSQL). Le porteur du projet crée le compte ; les clés vont seulement dans les secrets GitHub.
+- **Administration sur le web seulement**, page privée, un compte par personne. Deux rôles : **administrateur** (valide, corrige, refuse, publie) et **relecteur qualifié** (donne son avis, signale ; ne publie pas). Administrateur au départ : le porteur du projet.
+
+Ces décisions priment sur les parties ci-dessous quand elles diffèrent (par exemple la « taille par thème » de la réserve leçon dans `pedagogue.md`).
+
 ## Les points qui touchent l'existant
 
 - « Je me souviens » reprend aujourd'hui la petite révision des leçons et des exercices fabriqués comme ceux des ateliers. **La réserve « révision » est donc à écrire en premier.**
@@ -26,8 +37,6 @@
 
 ## Les décisions qui restent au porteur du projet
 
-1. Valider ce principe et ces règles.
-2. Ce qu'on appelle un « thème » (le Pédagogue propose : une leçon et ses sources).
-3. Base en ligne (par exemple Supabase) ou fichiers dans le dépôt pour le pilote.
-4. Qui sont les administrateurs et le comité consulté.
-5. Le thème du pilote (proposé : la Sira).
+1. Les relecteurs qualifiés (à trouver).
+2. Le pilote : la Sira est proposée.
+3. La maquette de l'écran d'administration (prochaine étape).
