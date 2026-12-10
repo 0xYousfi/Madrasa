@@ -1,0 +1,22 @@
+{
+ "01": "[[[\"fr\", \"Dans\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \", tu vois ce mot : deux petites dammas sur le\"], [\"enreg\", \"lettre_dal\", \"dal\"], [\"fr\", \". Pourquoi deux ?\"]], []]",
+ "02": "[[[\"fr\", \"Tu sais lire\"], [\"enreg\", \"kitab\", \"kitab\"], [\"fr\", \", un livre.\"]], []]",
+ "03": "[[[\"fr\", \"Regarde maintenant ce mot : sur le\"], [\"enreg\", \"lettre_ba\", \"ba\"], [\"fr\", \", il y a deux dammas !\"]], []]",
+ "04": "[[[\"fr\", \"Comment le lire, à ton avis ?\"]], []]",
+ "05": "[[[\"fr\", \"On dit\"], [\"enreg\", \"kitabun\", \"kitaboune\"], [\"fr\", \": un n arrive à la fin.\"]], []]",
+ "06": "[[[\"fr\", \"Ce n, on l'entend, mais on ne voit aucun\"], [\"enreg\", \"lettre_nun\", \"noune\"], [\"fr\", \"!\"]], []]",
+ "07": "[[[\"fr\", \"Ces voyelles doubles s'appellent le\"], [\"enreg\", \"tanwin\", \"tanwine\"], [\"fr\", \".\"]], []]",
+ "08": "[[[\"fr\", \"Il y en a trois, comme les voyelles.\"]], []]",
+ "09": "[[[\"fr\", \"Deux dammas :\"], [\"enreg\", \"tanwin_un\", \"oune\"], [\"fr\", \".\"]], []]",
+ "10": "[[[\"fr\", \"Deux kasras :\"], [\"enreg\", \"tanwin_in\", \"ine\"], [\"fr\", \".\"]], []]",
+ "11": "[[[\"fr\", \"Deux fathas :\"], [\"enreg\", \"tanwin_an\", \"anne\"], [\"fr\", \".\"]], []]",
+ "12": "[[[\"fr\", \"Avec deux fathas, un alif vient souvent après : il ne s'allonge pas.\"]], []]",
+ "13": "[[[\"fr\", \"Tu en lis dans\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \":\"], [\"enreg\", \"kufuwan\", \"koufouwane\"], [\"fr\", \", égal.\"], [\"coran\", \"112004\"]], []]",
+ "14": "[[[\"fr\", \"Et dans la sourate\"], [\"enreg\", \"al_falaq\", \"al-Falak\"], [\"fr\", \":\"], [\"enreg\", \"hasidin\", \"hassidine\"], [\"fr\", \", un envieux.\"], [\"coran\", \"113005\"]], []]",
+ "15": "[[[\"fr\", \"Lu tout seul, ce mot se dit\"], [\"enreg\", \"ahadun\", \"ahadoune\"], [\"fr\", \":\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"est Un.\"]], []]",
+ "16": "[[[\"fr\", \"Mais au bout d'un verset, on s'arrête, et le n ne se dit pas.\"]], []]",
+ "17": "[[[\"fr\", \"Tu verras ça avec\"], [\"enreg\", \"al_ikhlas\", \"al-Ikhlass\"], [\"fr\", \".\"]], []]",
+ "18": "[[[\"fr\", \"Le\"], [\"enreg\", \"tanwin\", \"tanwine\"], [\"fr\", \"veut souvent dire un, une :\"], [\"enreg\", \"qamarun\", \"kamaroune\"], [\"fr\", \", une lune ;\"], [\"enreg\", \"al_qamar\", \"al-kamar\"], [\"fr\", \", la lune.\"]], []]",
+ "19": "[[[\"fr\", \"Deux petits signes : j'entends un n !\"]], []]",
+ "20": "[[[\"fr\", \"Pourquoi entend-on un n à la fin de\"], [\"enreg\", \"kitabun\", \"kitaboune\"], [\"fr\", \"?\"]], []]"
+}
