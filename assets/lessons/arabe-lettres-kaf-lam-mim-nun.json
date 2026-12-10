@@ -70,9 +70,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La lettre ن a un point en dessous.",
-      "vrai": false,
-      "feedback": "C'est faux : ن est un bol avec un point au-dessus."
+      "prompt": "ل (lam) est une grande lettre, avec un crochet en bas.",
+      "vrai": true,
+      "feedback": "C'est vrai : lam est grande, comme dans لَيْمُون, le citron."
     }
   ],
   "mission": "Aujourd'hui, cherche dans la maison un livre, un citron ou une banane, et dis leur nom en arabe.",

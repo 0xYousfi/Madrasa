@@ -68,31 +68,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Comment s'appelle le geste où l'on s'incline, les mains sur les genoux ?",
+      "prompt": "Dans la prière, que fait-on juste après le roukou' ?",
       "choices": [
         {
-          "text": "Le roukou'",
+          "text": "On se relève",
           "correct": true,
-          "feedback": "Oui ! Puis on se relève."
+          "feedback": "Oui ! On se relève, puis on pose le front par terre : c'est le soujoud."
         },
         {
-          "text": "Le soujoud",
+          "text": "On dit le salam",
           "correct": false,
-          "feedback": "Le soujoud, c'est le front par terre ! Et s'incliner ?"
+          "feedback": "Le salam, c'est tout à la fin. Juste après s'être incliné, que fait-on ?"
         },
         {
-          "text": "Le salam",
+          "text": "On s'assoit",
           "correct": false,
-          "feedback": "Le salam, c'est à la fin ! Et s'incliner ?"
+          "feedback": "On s'assoit plus tard, après le soujoud. Juste après s'être incliné, que fait-on ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "À la fin de la prière, on dit le salam à droite, puis à gauche.",
+      "prompt": "Le Prophète ﷺ terminait la prière par le salam à droite, puis à gauche.",
       "vrai": true,
-      "feedback": "C'est vrai : à droite, puis à gauche."
+      "feedback": "C'est vrai : à la fin, il disait le salam à droite, puis à gauche."
     }
   ],
   "mission": "Aujourd'hui, prie à côté d'un parent, et fais les mêmes gestes que lui.",

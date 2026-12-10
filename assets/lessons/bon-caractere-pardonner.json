@@ -38,19 +38,19 @@
     "prompt": "Qu'a fait Abou Bakr après le verset ?",
     "choices": [
       {
-        "text": "Il a continué à bouder",
-        "correct": false,
-        "feedback": "Il aurait pu ! Mais le verset l'a touché. Qu'a-t-il dit ?"
-      },
-      {
-        "text": "Il a pardonné, et il a recommencé à aider Mistah",
+        "text": "Il a recommencé à aider Mistah",
         "correct": true,
         "feedback": "Oui ! Il aimait qu'Allah lui pardonne, alors il a pardonné."
       },
       {
-        "text": "Il est parti loin de Médine",
+        "text": "Il est parti en voyage",
         "correct": false,
-        "feedback": "Abou Bakr est resté. Qu'a-t-il fait pour Mistah ?"
+        "feedback": "Ce n'est pas ce que dit l'histoire. Après le verset, qu'a dit Abou Bakr ?"
+      },
+      {
+        "text": "Il a construit une nouvelle maison",
+        "correct": false,
+        "feedback": "Ce n'est pas ce que dit l'histoire. Après le verset, qu'a dit Abou Bakr ?"
       }
     ]
   },
@@ -63,17 +63,17 @@
         {
           "text": "Mistah",
           "correct": true,
-          "feedback": "Oui ! Abou Bakr lui a pardonné."
+          "feedback": "Oui ! Abou Bakr lui a pardonné, et il a recommencé à l'aider."
         },
         {
           "text": "Bilal",
           "correct": false,
-          "feedback": "Non ! Comment s'appelait-il ?"
+          "feedback": "Bilal appelait à la prière. Le parent d'Abou Bakr avait un autre nom : lequel ?"
         },
         {
           "text": "Zayd",
           "correct": false,
-          "feedback": "Non ! Comment s'appelait-il ?"
+          "feedback": "Zayd vivait chez le Prophète ﷺ. Le parent d'Abou Bakr avait un autre nom : lequel ?"
         }
       ]
     },

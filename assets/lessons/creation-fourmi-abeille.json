@@ -35,7 +35,7 @@
       {
         "text": "Elle a prévenu les autres fourmis",
         "correct": true,
-        "feedback": "Oui ! Elle a pensé aux autres avant elle."
+        "feedback": "Oui ! Elle a prévenu les autres : rentrez vite chez vous !"
       },
       {
         "text": "Elle a fait du miel",
@@ -45,7 +45,7 @@
       {
         "text": "Elle s'est cachée toute seule",
         "correct": false,
-        "feedback": "Elle ne s'est pas cachée seule : elle a pensé aux autres. Qu'a-t-elle fait ?"
+        "feedback": "Elle ne s'est pas cachée sans les autres. Qu'a-t-elle fait ?"
       }
     ]
   },
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a fait Soulaymane après avoir entendu la fourmi ?",
+      "prompt": "D'après le Coran, où l'abeille fait-elle sa maison ?",
       "choices": [
         {
-          "text": "Il a souri, puis il a remercié Allah",
+          "text": "Dans les montagnes et les arbres",
           "correct": true,
-          "feedback": "Oui ! Il a souri, et il a remercié Allah."
+          "feedback": "Oui ! Allah lui a appris à faire sa maison dans les montagnes et les arbres."
         },
         {
-          "text": "Il s'est fâché",
+          "text": "Sous la terre, comme les fourmis",
           "correct": false,
-          "feedback": "Non ! Il a souri. Et ensuite ?"
+          "feedback": "Sous la terre, ce sont plutôt les fourmis. Et l'abeille, où Allah lui a-t-Il appris à vivre ?"
         },
         {
-          "text": "Il n'a rien entendu",
+          "text": "Au fond des rivières",
           "correct": false,
-          "feedback": "Il l'a entendue ! Qu'a-t-il fait ?"
+          "feedback": "L'abeille vole, elle ne vit pas dans l'eau. Où Allah lui a-t-Il appris à faire sa maison ?"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "difficulte": 3,
       "prompt": "D'après le Coran, le miel soigne les gens.",
       "vrai": true,
-      "feedback": "C'est vrai ! Et il est de toutes les couleurs."
+      "feedback": "C'est vrai ! Et le miel a des couleurs variées."
     }
   ],
   "mission": "Aujourd'hui, observe des fourmis ou une abeille (de loin !), et fais une chose utile pour quelqu'un.",

@@ -63,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a conseillé le Prophète ﷺ ?",
+      "prompt": "Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande… quoi ?",
       "choices": [
         {
-          "text": "Cherche ce qui t'est utile, et demande l'aide d'Allah",
+          "text": "L'aide d'Allah",
           "correct": true,
           "feedback": "Oui ! Et ne baisse pas les bras."
         },
         {
-          "text": "Ne fais rien, tout est déjà écrit",
+          "text": "L'aide d'un ami",
           "correct": false,
-          "feedback": "Non ! Il a dit de faire de son mieux. Quel conseil ?"
+          "feedback": "Un ami peut aider ! Mais le Prophète ﷺ a parlé d'une aide plus grande. Laquelle ?"
         },
         {
-          "text": "Abandonne vite",
+          "text": "L'aide d'un grand",
           "correct": false,
-          "feedback": "Au contraire ! Quel conseil ?"
+          "feedback": "Un grand peut aider ! Mais le Prophète ﷺ a parlé d'une aide plus grande. Laquelle ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand quelque chose ne marche pas, il faut dire : si seulement j'avais fait autrement !",
-      "vrai": false,
-      "feedback": "C'est faux : on dit plutôt, qaddara Llahou wa ma cha'a fa'al."
+      "prompt": "Allah sait tout, avant même que ça arrive.",
+      "vrai": true,
+      "feedback": "C'est vrai : Allah sait tout, avant même que ça arrive. L'histoire le dit au début."
     }
   ],
   "mission": "Aujourd'hui, si quelque chose rate, dis : qaddara Llahou wa ma cha'a fa'al. Puis essaie encore.",

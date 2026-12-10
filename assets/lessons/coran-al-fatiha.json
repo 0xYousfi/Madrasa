@@ -36,22 +36,22 @@
     }
   ],
   "question": {
-    "prompt": "Quand on récite al-Fatiha dans la prière, que fait Allah ?",
+    "prompt": "Réciter al-Fatiha dans la prière, c'est comme…",
     "choices": [
       {
-        "text": "Il nous écoute et Il nous répond",
+        "text": "Une chanson pour s'amuser",
+        "correct": false,
+        "feedback": "Al-Fatiha n'est pas un jeu. Souviens-toi du secret : quand tu récites, qui te répond ?"
+      },
+      {
+        "text": "Une leçon de lecture",
+        "correct": false,
+        "feedback": "Ce n'est pas seulement apprendre des mots. Quand tu dis un verset, qui te répond ?"
+      },
+      {
+        "text": "Une conversation avec Allah",
         "correct": true,
-        "feedback": "Oui ! Al-Fatiha est une conversation avec Allah. Il entend chacun de tes mots."
-      },
-      {
-        "text": "Rien, c'est seulement pour apprendre des mots",
-        "correct": false,
-        "feedback": "Ce ne sont pas que des mots à apprendre. Souviens-toi du secret : qui répond ?"
-      },
-      {
-        "text": "Il attend la fin de la prière pour écouter",
-        "correct": false,
-        "feedback": "Allah n'attend pas : Il répond à chaque verset. Écoute encore l'histoire !"
+        "feedback": "Oui ! Tu dis un verset, et Allah te répond. Tu parles à Allah."
       }
     ]
   },
@@ -67,14 +67,14 @@
           "feedback": "Oui ! Al-Fatiha a sept versets."
         },
         {
-          "text": "Trois",
+          "text": "Quatre",
           "correct": false,
-          "feedback": "Un peu plus ! Combien ?"
+          "feedback": "Quatre, c'est al-Ikhlas. Al-Fatiha en a un peu plus. Combien ?"
         },
         {
-          "text": "Cent",
+          "text": "Dix",
           "correct": false,
-          "feedback": "Beaucoup moins ! Combien ?"
+          "feedback": "Un peu moins ! Combien ?"
         }
       ]
     },

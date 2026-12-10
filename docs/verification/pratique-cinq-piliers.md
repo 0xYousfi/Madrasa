@@ -14,14 +14,14 @@ Aucune phrase sans source.
 | 4 | C'est la chahada. | C | Nom du pilier |
 | 5 | Le deuxième : la prière. | F | Même hadith |
 | 6 | Le troisième : la zakat, donner aux pauvres une part de ses biens. | F | Même hadith ; définition simplifiée |
-| 7 | Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent. | F | Même hadith ; Al 'Imran (3), 97 |
-| 8 | Le cinquième : le jeûne du mois de Ramadan. | F | Même hadith |
+| 7 | Le quatrième : le jeûne du mois de Ramadan. | F | Même hadith |
+| 8 | Le cinquième : le pèlerinage à La Mecque, pour ceux qui le peuvent. | F | Même hadith ; Al 'Imran (3), 97 |
 | 9 | Toi, tu les apprends déjà, petit à petit ! | C | Encouragement du narrateur |
-| 10 | Chahada, prière, zakat, pèlerinage, jeûne. | F | Phrase à retenir, dans l'ordre du hadith |
+| 10 | Chahada, prière, zakat, jeûne, pèlerinage. | F | Phrase à retenir, dans l'ordre du hadith |
 
 **Le reste de la leçon :** la situation, la question, les retours, la mission et le conseil aux parents sont du cadre, et ne prêtent aucune parole ni aucune émotion au Prophète ﷺ, à un prophète ou à un compagnon.
 
 ## Références à vérifier par le comité
-- [ ] Ordre des piliers : celui de la version de Bukhari (le pèlerinage avant le jeûne).
+- [x] Ordre des piliers : Décision du comité (10 décembre 2026) : le Hajj est le 5e pilier, partout dans l'appli (ordre : chahada, prière, zakat, jeûne, Hajj).
 - [ ] Définition de la zakat pour 6-7 ans : « donner aux pauvres une part de ses biens ».
 - [ ] La chahada est dite en français, sans la formule arabe : à enregistrer plus tard ?

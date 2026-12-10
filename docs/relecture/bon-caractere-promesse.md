@@ -17,10 +17,9 @@ Wafa' : tenir ce qu'on a promis.
 - **Situation :** {enfant}, tu as promis à Maman de ranger tes jouets avant le dîner. Mais dehors, tes copains t'appellent pour jouer !
 - **Histoire :** Un jour, le Prophète ﷺ était assis dans une maison. La maman de la maison a appelé son fils, un enfant. Elle lui a dit de venir : elle allait lui donner quelque chose. Que va faire le Prophète ﷺ ? Il a demandé à la maman ce qu'elle voulait lui donner. Elle a répondu : des dattes. Alors il lui a appris une chose importante. Si elle ne lui avait rien donné, cela aurait été écrit comme un mensonge. Une promesse compte, même petite, même faite à un enfant. Dans le Coran, Allah nous demande de tenir nos engagements. Il dit qu'on nous demandera si nous les avons tenus. Tenir sa promesse, c'est parfois difficile. On préférerait jouer, ou faire autre chose. Mais celui qui tient parole, on peut lui faire confiance. Et toi ? Tes copains t'appellent, et tu as promis à Maman. Que vas-tu faire ? Ce que je promets, je le fais.
 - **Question :** « Pourquoi la maman devait-elle vraiment donner les dattes à son fils ? »
-  - **Parce qu'elle l'avait promis, et une promesse se tient (bonne réponse)**
   - Parce que les dattes sont très bonnes (faux)
   - Parce que sinon, l'enfant allait pleurer (faux)
-  - Parce que son fils avait faim (faux)
+  - **Parce qu'elle l'avait promis, et une promesse se tient (bonne réponse)**
 - **Mission :** Aujourd'hui, fais une petite promesse à Papa ou à Maman, et tiens-la avant le coucher.
 - **Conseil aux parents :** Le Prophète ﷺ a appris à une maman à tenir sa promesse, même pour quelques dattes (Abu Dawud 4991, hasan selon al-Albani). Le plus fort exemple, c'est le vôtre : promettez peu, et tenez ce que vous promettez à votre enfant. Si vous ne pouvez pas, expliquez-lui pourquoi et demandez-lui pardon. Ce soir, demandez-lui : « Quelle promesse as-tu tenue aujourd'hui ? »
 - **Illustration :** Une petite coupelle avec quelques dattes, posée sur une table basse (aucun personnage).

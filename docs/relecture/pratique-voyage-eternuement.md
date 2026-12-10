@@ -17,9 +17,9 @@ Dhikr : penser à Allah dans chaque moment de la journée.
 - **Situation :** {enfant}, tu montes dans la voiture pour partir chez Mamie. Atchoum ! Papa éternue.
 - **Histoire :** Le Prophète ﷺ avait une invocation pour chaque moment. Quand il montait sur sa monture pour voyager, il disait : Soubhana lladhi sakhkhara lana hadha. Cela veut dire : gloire à Celui qui a mis ceci à notre service ! Car c'est Allah qui nous donne la voiture, le train et l'avion. Et quand on éternue ? On dit : al-hamdou lillah. Celui qui entend répond : yarhamouka Llah, qu'Allah te fasse miséricorde. Et on lui répond à son tour : yahdikoumou Llah, qu'Allah te guide. En voiture ou en éternuant, je pense à Allah.
 - **Question :** « Que dit-on quand on éternue ? »
+  - Yarhamouka Llah (faux)
+  - Bismillah (faux)
   - **Al-hamdou lillah (bonne réponse)**
-  - Bon appétit (faux)
-  - Rien du tout (faux)
 - **Mission :** Aujourd'hui, à chaque éternuement à la maison, dis la bonne réponse. Et au prochain trajet, dis l'invocation du voyage.
 - **Conseil aux parents :** Dites l'invocation du voyage à voix haute à chaque départ en voiture : votre enfant l'apprendra sans effort. La réponse complète à l'éternuement : « yahdikoumou Llah wa youslihou balakoum » (qu'Allah vous guide et améliore votre état).
 - **Illustration :** Une voiture sur une route de campagne, au soleil (aucun personnage).

@@ -43,9 +43,9 @@
     "prompt": "Qu'a dit le Prophète ﷺ à Abou Bakr dans la grotte ?",
     "choices": [
       {
-        "text": "Cours vite !",
+        "text": "Lis !",
         "correct": false,
-        "feedback": "Ils sont restés cachés, calmes. Qu'a-t-il dit ?"
+        "feedback": "« Lis ! », c'est Jibril qui l'a dit, dans la grotte de Hira. Et dans la grotte de Thawr ?"
       },
       {
         "text": "Ne sois pas triste, Allah est avec nous",
@@ -53,9 +53,9 @@
         "feedback": "Oui ! Avec Allah, ils n'étaient pas seuls."
       },
       {
-        "text": "Rentrons à La Mecque",
+        "text": "La vérité est venue, le faux a disparu",
         "correct": false,
-        "feedback": "Non, ils allaient à Médine ! Qu'a-t-il dit ?"
+        "feedback": "Ça, il l'a dit plus tard, devant la Kaaba ! Et à Abou Bakr, dans la grotte ?"
       }
     ]
   },
@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Dans quelle grotte se sont cachés le Prophète ﷺ et Abou Bakr ?",
+      "prompt": "Dans quelle grotte se sont cachés le Prophète ﷺ et Abou Bakr, pendant la Hijra ?",
       "choices": [
         {
           "text": "La grotte de Thawr",
@@ -76,9 +76,9 @@
           "feedback": "Hira, c'est là que Jibril est venu ! Et pour se cacher ?"
         },
         {
-          "text": "Une grotte au bord de la mer",
+          "text": "Une grotte près de Médine",
           "correct": false,
-          "feedback": "Non ! Quelle grotte ?"
+          "feedback": "Les Qouraych les cherchaient partout. Dans quelle grotte se cachaient-ils ?"
         }
       ]
     },

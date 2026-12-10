@@ -31,22 +31,22 @@
     }
   ],
   "question": {
-    "prompt": "Quand Allah donne la victoire, que faut-il faire ?",
+    "prompt": "Dans la sourate an-Nasr, que demande Allah au Prophète ﷺ quand la victoire arrive ?",
     "choices": [
       {
-        "text": "Se vanter devant tout le monde",
+        "text": "De faire une grande fête",
         "correct": false,
-        "feedback": "Se vanter, c'est oublier qui a aidé. Que demande la sourate ?"
+        "feedback": "La fête, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
       },
       {
-        "text": "Remercier Allah et Le glorifier",
+        "text": "De se reposer après l'effort",
+        "correct": false,
+        "feedback": "Se reposer, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
+      },
+      {
+        "text": "De Le glorifier et Lui demander pardon",
         "correct": true,
         "feedback": "Oui ! On glorifie Allah, on Le loue et on Lui demande pardon."
-      },
-      {
-        "text": "Oublier Allah, puisqu'on a gagné",
-        "correct": false,
-        "feedback": "On a gagné grâce à l'aide d'Allah ! Que demande la sourate ?"
       }
     ]
   },
@@ -64,7 +64,7 @@
         {
           "text": "La nuit",
           "correct": false,
-          "feedback": "Non ! Que veut dire an-Nasr ?"
+          "feedback": "Pas la nuit. Allah y annonce Son aide et… quoi ?"
         },
         {
           "text": "Le temps",

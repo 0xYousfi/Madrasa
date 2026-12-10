@@ -39,17 +39,17 @@
     "prompt": "Pourquoi Abou Lahab n'a-t-il rien gagné, même s'il était l'oncle du Prophète ﷺ ?",
     "choices": [
       {
-        "text": "Parce qu'il n'était pas assez riche",
+        "text": "Parce qu'il n'avait pas assez d'argent",
         "correct": false,
         "feedback": "Il était riche ! Sa richesse ne l'a pas aidé. Qu'est-ce qui compte ?"
       },
       {
-        "text": "Parce que ce qui compte, c'est la foi",
+        "text": "Parce qu'il n'a pas cru en Allah",
         "correct": true,
         "feedback": "Oui ! Ni la famille ni l'argent ne remplacent la foi et les bonnes actions."
       },
       {
-        "text": "Parce qu'il habitait loin",
+        "text": "Parce qu'il habitait trop loin",
         "correct": false,
         "feedback": "Il habitait à La Mecque, tout près ! Qu'est-ce qui compte vraiment ?"
       }
@@ -69,7 +69,7 @@
         {
           "text": "Ouhoud",
           "correct": false,
-          "feedback": "Non ! Sur quelle colline ?"
+          "feedback": "Ouhoud est une autre montagne. Sur quelle colline de La Mecque ?"
         },
         {
           "text": "Hira",

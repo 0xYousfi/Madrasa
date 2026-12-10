@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien de points a la lettre ت ?",
+      "prompt": "Complète la phrase de la leçon : « Deux points dessus, c'est… »",
       "choices": [
         {
-          "text": "Deux points au-dessus",
+          "text": "ت",
           "correct": true,
           "feedback": "Oui ! Deux points dessus : c'est ت."
         },
         {
-          "text": "Un point en dessous",
+          "text": "ب",
           "correct": false,
-          "feedback": "Ça, c'est ب ! Et ت ?"
+          "feedback": "ب a un seul point, dessous. Et deux points dessus ?"
         },
         {
-          "text": "Trois points au-dessus",
+          "text": "ث",
           "correct": false,
-          "feedback": "Ça, c'est ث ! Et ت ?"
+          "feedback": "ث en a trois. Et deux points dessus ?"
         }
       ]
     },

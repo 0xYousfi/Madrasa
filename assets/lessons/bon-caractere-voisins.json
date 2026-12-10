@@ -38,19 +38,19 @@
     "prompt": "Que conseille le Prophète ﷺ quand on fait une soupe ?",
     "choices": [
       {
-        "text": "La manger tout seul",
+        "text": "En garder pour le lendemain",
         "correct": false,
-        "feedback": "Le Prophète ﷺ pensait aux autres. Que conseille-t-il ?"
+        "feedback": "Garder, ce n'est pas partager ! À qui pensait le Prophète ﷺ ?"
+      },
+      {
+        "text": "En offrir seulement à ses amis",
+        "correct": false,
+        "feedback": "Les amis, c'est bien ! Mais le Prophète ﷺ a parlé de ceux qui habitent à côté."
       },
       {
         "text": "Ajouter de l'eau et en offrir aux voisins",
         "correct": true,
         "feedback": "Oui ! Un bol pour les voisins, et tout le monde est content."
-      },
-      {
-        "text": "La jeter",
-        "correct": false,
-        "feedback": "Jeter la nourriture, jamais ! Que conseille-t-il ?"
       }
     ]
   },
@@ -68,12 +68,12 @@
         {
           "text": "Abou Bakr",
           "correct": false,
-          "feedback": "Non, c'était un ange ! Lequel ?"
+          "feedback": "Abou Bakr était son ami, mais c'était un ange. Lequel ?"
         },
         {
-          "text": "Personne",
+          "text": "Un voisin du Prophète ﷺ",
           "correct": false,
-          "feedback": "Quelqu'un en parlait souvent ! Qui ?"
+          "feedback": "C'était un ange, venu du ciel ! Lequel ?"
         }
       ]
     },

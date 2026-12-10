@@ -16,10 +16,10 @@ Hikma : savoir à qui confier ce qu'on vit.
 - **Valeur :** Hikma, savoir à qui confier ce qu'on vit.
 - **Situation :** {enfant}, au réveil, tu as envie de raconter ton rêve à Maman. Tu as rêvé que tu volais au-dessus de ta ville !
 - **Histoire :** Youssouf était un jeune garçon, fils du prophète Ya'qoub. Une nuit, il a fait un rêve étonnant. Il a vu onze étoiles, le soleil et la lune se prosterner devant lui ! Au matin, il l'a raconté à son père. Ya'qoub a compris que c'était un beau rêve, un signe d'Allah. Il lui a dit : ne raconte pas ton rêve à tes frères. Que va-t-il se passer ? Toute l'histoire est dans la sourate Youssouf ! Le Prophète ﷺ a dit : un beau rêve vient d'Allah. On le raconte à ceux qu'on aime. Après un mauvais rêve, on demande à Allah de nous protéger. Puis on se tourne de l'autre côté. Un beau rêve se raconte à ceux qu'on aime.
-- **Question :** « Que fait-on après un mauvais rêve ? »
-  - On le raconte à tout le monde (faux)
-  - **On demande la protection d'Allah, et on se tourne sur l'autre côté (bonne réponse)**
-  - On reste réveillé toute la nuit (faux)
+- **Question :** « D'après le Prophète ﷺ, à qui raconte-t-on un beau rêve ? »
+  - **À ceux qu'on aime (bonne réponse)**
+  - À des gens qu'on ne connaît pas (faux)
+  - À personne : on le garde (faux)
 - **Mission :** Demain matin, raconte un beau rêve à un parent. Et si un mauvais rêve te réveille, demande la protection d'Allah.
 - **Conseil aux parents :** Apprenez-lui la formule courte « A'oudhou billahi mina ch-chaytani r-rajim ». Si votre enfant fait souvent des cauchemars, rassurez-le : on le dit à Allah, on se retourne, et on se rendort.
 - **Illustration :** Un ciel de nuit avec onze étoiles, la lune et le lever du soleil (aucun personnage).

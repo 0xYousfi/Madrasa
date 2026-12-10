@@ -38,17 +38,17 @@
     "prompt": "Pourquoi dit-on que les cinq prières sont un cadeau ?",
     "choices": [
       {
-        "text": "Parce qu'elles sont courtes et vite finies",
+        "text": "Parce qu'elles sont courtes et qu'on les finit vite",
         "correct": false,
         "feedback": "Elles peuvent être courtes, c'est vrai ! Mais où le Prophète ﷺ les a-t-il reçues ?"
       },
       {
-        "text": "Parce qu'Allah les a données au-dessus du ciel, et elles valent cinquante",
+        "text": "Parce qu'Allah les a données au ciel, et qu'elles valent cinquante",
         "correct": true,
         "feedback": "Oui ! Un cadeau reçu là-haut, et chaque prière compte pour dix. Al-hamdu lillah !"
       },
       {
-        "text": "Parce que Moussa les a choisies pour nous",
+        "text": "Parce que Moussa les a choisies pour nous, là-haut",
         "correct": false,
         "feedback": "Moussa a donné un conseil. Mais qui a donné les prières ?"
       }
@@ -80,22 +80,22 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Les cinq prières valent combien de prières ?",
+      "prompt": "Au premier ciel, comment Adam a-t-il accueilli le Prophète ﷺ ?",
       "choices": [
         {
-          "text": "Cinquante",
+          "text": "Comme un frère vertueux",
+          "correct": false,
+          "feedback": "Les autres prophètes ont dit « frère ». Adam a dit autre chose. Quoi ?"
+        },
+        {
+          "text": "Comme un fils vertueux",
           "correct": true,
-          "feedback": "Oui ! Elles sont cinq, et elles valent cinquante."
+          "feedback": "Oui ! « Bienvenue au fils vertueux et au prophète vertueux ! »"
         },
         {
-          "text": "Cinq",
+          "text": "Comme un voyageur inconnu",
           "correct": false,
-          "feedback": "On en fait cinq, c'est vrai ! Mais Allah a dit qu'elles valent… combien ?"
-        },
-        {
-          "text": "Dix",
-          "correct": false,
-          "feedback": "Presque ! Chacune compte pour dix. Alors cinq prières valent… ?"
+          "feedback": "Adam lui a souhaité la bienvenue, comme à quelqu'un de sa famille. Comme qui ?"
         }
       ]
     },
@@ -107,26 +107,15 @@
       "feedback": "C'est vrai ! Jibril a répondu : « Muhammad ﷺ », et la porte s'est ouverte."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre : que s'est-il passé cette nuit-là, au ciel ?",
-      "choices": [
-        {
-          "text": "Les portes s'ouvrent, Allah donne cinquante prières, puis il en reste cinq qui valent cinquante",
-          "correct": true,
-          "feedback": "Oui ! Les portes, le cadeau, puis cinq qui valent cinquante."
-        },
-        {
-          "text": "Allah donne cinq prières, les portes s'ouvrent, puis il y en a cinquante",
-          "correct": false,
-          "feedback": "Le cadeau est venu tout en haut, après les portes ! Et combien au début ?"
-        },
-        {
-          "text": "Moussa donne un conseil, les portes s'ouvrent, puis Allah donne cinquante prières",
-          "correct": false,
-          "feedback": "Le conseil de Moussa est venu en redescendant ! Qu'est-ce qui s'est passé d'abord ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre ce qui s'est passé cette nuit-là, au ciel.",
+      "etapes": [
+        "Les portes du ciel s'ouvrent",
+        "Allah donne cinquante prières",
+        "Moussa conseille de demander moins"
+      ],
+      "feedback": "Le cadeau est venu tout en haut, après les portes. Le conseil de Moussa, en redescendant."
     }
   ],
   "mission": "Aujourd'hui, avant chaque prière, dis-toi tout bas : « C'est un cadeau. » Ce soir, compte avec Papa les prières de la journée.",

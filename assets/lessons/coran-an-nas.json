@@ -54,31 +54,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisait le Prophète ﷺ chaque soir, au lit ?",
+      "prompt": "Chaque soir, le Prophète ﷺ soufflait dans ses mains. Que récitait-il ?",
       "choices": [
         {
-          "text": "Il soufflait dans ses mains et récitait les trois dernières sourates",
+          "text": "Les trois premières sourates du Coran",
+          "correct": false,
+          "feedback": "Ce ne sont pas les premières. Pense à an-Nas : où est-elle dans le Coran ?"
+        },
+        {
+          "text": "Les trois dernières sourates du Coran",
           "correct": true,
-          "feedback": "Oui ! Puis il passait ses mains sur son corps."
+          "feedback": "Oui ! Puis il passait ses mains sur son corps, trois fois."
         },
         {
-          "text": "Il regardait les étoiles toute la nuit",
+          "text": "Une seule très longue sourate",
           "correct": false,
-          "feedback": "Non ! Il faisait un geste avec ses mains. Lequel ?"
-        },
-        {
-          "text": "Il ne faisait rien de spécial",
-          "correct": false,
-          "feedback": "Il avait un beau geste ! Lequel ?"
+          "feedback": "Il en récitait plusieurs, toutes petites. Lesquelles ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand on se souvient d'Allah, le chuchoteur recule.",
+      "prompt": "Dans le Coran, la petite voix qui pousse à mal faire s'appelle le chuchoteur.",
       "vrai": true,
-      "feedback": "C'est vrai ! Le souvenir d'Allah le fait reculer."
+      "feedback": "C'est vrai ! Et avec an-Nas, on demande à Allah de nous protéger de lui."
     }
   ],
   "mission": "Ce soir, au lit, récite an-Nas avec un parent.",

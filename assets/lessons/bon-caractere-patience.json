@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Que se passe-t-il quand on s'efforce d'être patient ?",
+    "prompt": "Que se passe-t-il quand on s'efforce d'avoir de la patience ?",
     "choices": [
       {
-        "text": "On devient grognon",
-        "correct": false,
-        "feedback": "S'efforcer d'être patient, c'est le contraire ! Qu'a dit le Prophète ﷺ ?"
-      },
-      {
-        "text": "Allah nous rend patient",
+        "text": "Allah nous donne la patience",
         "correct": true,
-        "feedback": "Oui ! Celui qui essaie, Allah l'aide à devenir patient."
+        "feedback": "Oui ! Celui qui essaie, Allah lui donne la patience."
       },
       {
-        "text": "Rien du tout",
+        "text": "Le temps passe plus vite",
         "correct": false,
-        "feedback": "Il se passe quelque chose de très beau ! Qu'a dit le Prophète ﷺ ?"
+        "feedback": "Le temps ne va pas plus vite ! Mais le Prophète ﷺ a promis quelque chose de beau. Quoi ?"
+      },
+      {
+        "text": "On oublie ce qu'on attendait",
+        "correct": false,
+        "feedback": "On s'en souvient encore ! Mais le Prophète ﷺ a promis quelque chose de beau. Quoi ?"
       }
     ]
   },
@@ -68,7 +68,7 @@
         {
           "text": "Le sabr",
           "correct": true,
-          "feedback": "Oui ! Attendre sans se fâcher, continuer quand c'est difficile."
+          "feedback": "Oui ! Attendre sans se fâcher, et continuer quand c'est difficile."
         },
         {
           "text": "Le salam",
@@ -76,9 +76,9 @@
           "feedback": "Le salam, c'est la paix ! Et la patience ?"
         },
         {
-          "text": "Le sadaqa",
+          "text": "La sadaqa",
           "correct": false,
-          "feedback": "La sadaqa, c'est donner ! Et la patience ?"
+          "feedback": "La sadaqa, c'est donner pour Allah ! Et la patience ?"
         }
       ]
     },

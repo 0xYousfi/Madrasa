@@ -48,14 +48,14 @@
     "prompt": "Que représentait le lait dans le rêve du Prophète ﷺ sur 'Umar ?",
     "choices": [
       {
+        "text": "La force",
+        "correct": false,
+        "feedback": "'Umar était fort, c'est vrai ! Mais le lait du rêve voulait dire autre chose."
+      },
+      {
         "text": "Le savoir",
         "correct": true,
         "feedback": "Oui ! 'Umar avait reçu beaucoup de savoir."
-      },
-      {
-        "text": "Un goûter",
-        "correct": false,
-        "feedback": "C'était un rêve avec un sens caché ! Lequel ?"
       },
       {
         "text": "La richesse",

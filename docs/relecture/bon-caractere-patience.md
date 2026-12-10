@@ -16,10 +16,10 @@ Sabr : attendre et continuer sans se fâcher.
 - **Valeur :** Sabr, attendre et continuer sans se fâcher.
 - **Situation :** {enfant}, le gâteau cuit dans le four. Il sent si bon ! Maman dit : encore vingt minutes.
 - **Histoire :** Être patient, en arabe, c'est le sabr. C'est attendre sans se fâcher. C'est continuer, même quand c'est difficile. Le Prophète ﷺ a dit : celui qui s'efforce d'être patient, Allah le rend patient. Et personne n'a reçu un cadeau meilleur que la patience ! Dans le Coran, Allah dit qu'Il est avec les patients. Ayyoub a patienté dans la maladie. Le Prophète ﷺ a patienté face aux moqueries. Et toi, tu peux patienter dans la file, ou devant le four. Respire, attends, et souviens-toi : Allah est avec les patients. La patience, c'est un cadeau d'Allah.
-- **Question :** « Que se passe-t-il quand on s'efforce d'être patient ? »
-  - On devient grognon (faux)
-  - **Allah nous rend patient (bonne réponse)**
-  - Rien du tout (faux)
+- **Question :** « Que se passe-t-il quand on s'efforce d'avoir de la patience ? »
+  - **Allah nous donne la patience (bonne réponse)**
+  - Le temps passe plus vite (faux)
+  - On oublie ce qu'on attendait (faux)
 - **Mission :** Aujourd'hui, quand tu dois attendre, compte jusqu'à dix en respirant, et dis : Allah est avec les patients.
 - **Conseil aux parents :** La patience s'apprend comme un muscle : le hadith dit « celui qui s'efforce ». Félicitez l'effort, pas seulement le résultat (« tu as attendu sans crier, bravo ! »). Un sablier de cuisine aide beaucoup les petits.
 - **Illustration :** Un sablier devant un four où cuit un gâteau (aucun personnage).

@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Que faisait le Prophète ﷺ à la maison ?",
+    "prompt": "Le Prophète ﷺ a dit : celui qui est humble pour Allah… que fait Allah pour lui ?",
     "choices": [
       {
-        "text": "Il se faisait servir",
+        "text": "Il lui donne beaucoup d'argent",
         "correct": false,
-        "feedback": "Au contraire ! Que faisait-il pour sa famille ?"
+        "feedback": "L'argent ne rend pas grand ! Que fait Allah pour celui qui est humble ?"
       },
       {
-        "text": "Il aidait sa famille",
+        "text": "Il lui donne tout ce qu'il demande",
+        "correct": false,
+        "feedback": "Le Prophète ﷺ a parlé d'autre chose. Allah fait monter l'humble… comment ?"
+      },
+      {
+        "text": "Il l'élève",
         "correct": true,
-        "feedback": "Oui ! Le meilleur des hommes aidait à la maison."
-      },
-      {
-        "text": "Il dormait toute la journée",
-        "correct": false,
-        "feedback": "Il était très actif ! Que faisait-il pour sa famille ?"
+        "feedback": "Oui ! Celui qui est humble pour Allah, Allah l'élève."
       }
     ]
   },
@@ -66,23 +66,23 @@
           "feedback": "Oui ! L'humble, lui, ne regarde personne de haut."
         },
         {
-          "text": "Avoir de beaux habits",
+          "text": "Aimer porter de beaux habits",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il expliqué ?"
+          "feedback": "Le Prophète ﷺ n'a pas parlé d'habits. Qu'a-t-il expliqué ?"
         },
         {
-          "text": "Bien travailler à l'école",
+          "text": "Reconnaître qu'on s'est trompé",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il expliqué ?"
+          "feedback": "Reconnaître son erreur, c'est le contraire ! L'orgueilleux refuse… quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Celui qui est humble pour Allah, Allah l'élève.",
+      "prompt": "Être humble, c'est savoir que tout vient d'Allah.",
       "vrai": true,
-      "feedback": "C'est vrai : le Prophète ﷺ l'a dit."
+      "feedback": "C'est vrai : être humble, ce n'est pas se cacher. C'est savoir que tout vient d'Allah."
     }
   ],
   "mission": "Aujourd'hui, aide à la maison sans qu'on te le demande. Et si tu gagnes, félicite l'autre.",

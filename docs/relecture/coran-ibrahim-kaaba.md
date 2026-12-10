@@ -17,9 +17,9 @@ Ikhlas : faire de son mieux pour qu'Allah accepte.
 - **Situation :** {enfant}, avec Papa, tu ranges le garage. Tu portes les cartons un par un, et tu as très chaud !
 - **Histoire :** Autrefois, Allah a montré à Ibrahim où bâtir Sa maison : la Kaaba. Ibrahim et son fils Ismaïl se sont mis au travail. Ismaïl apportait les pierres. Ibrahim les posait, une par une. Quand le mur est devenu haut, Ibrahim est monté sur une pierre pour continuer. Et pendant qu'ils travaillaient, que disaient-ils ? Notre Seigneur, accepte cela de notre part ! Tu es Celui qui entend, Celui qui sait. Ils ne voulaient pas de bravos. Ils voulaient qu'Allah accepte leur travail. Je fais de mon mieux, et je demande à Allah d'accepter.
 - **Question :** « Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ? »
-  - Que tout le monde les applaudisse (faux)
+  - Qu'Allah leur envoie de la pluie (faux)
+  - Qu'Allah rende les pierres légères (faux)
   - **Qu'Allah accepte leur travail (bonne réponse)**
-  - De finir très vite (faux)
 - **Mission :** Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna », notre Seigneur, accepte de nous.
 - **Conseil aux parents :** Apprenez-lui « Rabbana taqabbal minna » et dites-le ensemble après une bonne action ou une prière. La leçon prolonge « Ibrahim et son père » : le même Ibrahim, cette fois avec son fils.
 - **Illustration :** Des pierres taillées posées au pied d'un mur en construction, dans une vallée entre des montagnes (aucun personnage).

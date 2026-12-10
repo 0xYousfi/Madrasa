@@ -45,7 +45,7 @@
       {
         "text": "Je ne ris pas, et je vais jouer avec lui",
         "correct": true,
-        "feedback": "Oui ! Pour Allah, ce qui compte, c'est le cœur."
+        "feedback": "Oui ! Allah regarde nos cœurs et nos actions."
       },
       {
         "text": "Je trouve un surnom drôle pour lui",
@@ -58,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Pourquoi 'Abdallah ibn Mas'oud était-il monté dans l'arbre ?",
+      "prompt": "Auprès d'Allah, les jambes de 'Abdallah ibn Mas'oud pèsent plus lourd que quoi ?",
       "choices": [
         {
-          "text": "Pour cueillir un siwak",
+          "text": "La montagne d'Ouhoud",
           "correct": true,
-          "feedback": "Oui ! Une petite branche pour se brosser les dents."
+          "feedback": "Oui ! Allah regarde nos cœurs et nos actions, pas nos corps."
         },
         {
-          "text": "Pour se cacher",
+          "text": "Le plus gros rocher",
           "correct": false,
-          "feedback": "Non ! Que voulait-il cueillir ?"
+          "feedback": "Bien plus lourd qu'un rocher ! Le Prophète ﷺ a parlé d'une montagne : laquelle ?"
         },
         {
-          "text": "Pour regarder la ville",
+          "text": "Un grand palmier",
           "correct": false,
-          "feedback": "Non ! Que voulait-il cueillir ?"
+          "feedback": "Bien plus lourd qu'un arbre ! Le Prophète ﷺ a parlé d'une montagne : laquelle ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Allah regarde nos corps plus que nos cœurs.",
-      "vrai": false,
-      "feedback": "C'est faux : Allah regarde nos cœurs et nos actions."
+      "prompt": "Allah ne regarde pas nos corps : Il regarde nos cœurs et nos actions.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit. Alors on ne se moque de personne."
     }
   ],
   "mission": "Aujourd'hui, si quelqu'un se moque d'un autre, ne ris pas, et dis un mot gentil à celui qu'on embête.",

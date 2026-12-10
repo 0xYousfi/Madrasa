@@ -54,31 +54,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien de versets a la sourate al-Kawthar ?",
+      "prompt": "Dans la sourate al-Kawthar, que demande Allah au Prophète ﷺ pour Le remercier ?",
       "choices": [
         {
-          "text": "Trois",
+          "text": "De prier pour son Seigneur",
           "correct": true,
-          "feedback": "Oui ! C'est la plus petite sourate du Coran."
+          "feedback": "Oui ! Allah lui a donné beaucoup : il Le remercie en priant."
         },
         {
-          "text": "Sept",
+          "text": "De jeûner toute une journée",
           "correct": false,
-          "feedback": "Sept, c'est al-Fatiha ! Et al-Kawthar ?"
+          "feedback": "Le jeûne n'est pas dans cette sourate. Quand on reçoit beaucoup, comment remercie-t-on Allah ?"
         },
         {
-          "text": "Quarante",
+          "text": "De donner tous ses biens",
           "correct": false,
-          "feedback": "Bien moins ! Combien ?"
+          "feedback": "Ce n'est pas dans cette sourate. Quand on reçoit beaucoup, comment remercie-t-on Allah ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand la sourate est descendue, le Prophète ﷺ a levé la tête en souriant.",
+      "prompt": "Quand la sourate al-Kawthar est descendue, le Prophète ﷺ a levé la tête en souriant.",
       "vrai": true,
-      "feedback": "C'est vrai : il a dit qu'une sourate venait de descendre."
+      "feedback": "C'est vrai : il a souri, et il a dit qu'une sourate venait de descendre."
     }
   ],
   "mission": "Aujourd'hui, récite al-Kawthar avec un parent, puis dis merci à Allah pour une chose qu'Il t'a donnée.",

@@ -33,17 +33,17 @@
     "prompt": "Qu'a conseillé le Prophète ﷺ à 'Umar pendant le repas ?",
     "choices": [
       {
-        "text": "Manger ce qu'il préfère, où il veut dans le plat",
-        "correct": false,
-        "feedback": "C'est justement ce que faisait 'Umar ! Qu'est-ce que le Prophète ﷺ lui a appris ?"
-      },
-      {
         "text": "Dire Bismillah, manger de la main droite, et devant soi",
         "correct": true,
         "feedback": "Bravo ! Trois conseils tout simples. Et après le repas : al-hamdu lillah !"
       },
       {
-        "text": "Manger sans dire un seul mot",
+        "text": "Manger ce qu'il préfère, où il veut dans le plat",
+        "correct": false,
+        "feedback": "C'est justement ce que faisait 'Umar ! Qu'est-ce que le Prophète ﷺ lui a appris ?"
+      },
+      {
+        "text": "Manger vite, sans parler, et finir son assiette",
         "correct": false,
         "feedback": "Ce n'était pas son conseil. Il a dit à 'Umar trois choses : lesquelles ?"
       }
@@ -53,31 +53,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que dit-on après le repas ?",
+      "prompt": "Dans l'histoire, quand dit-on al-hamdu lillah ?",
       "choices": [
         {
-          "text": "Al-hamdu lillah",
+          "text": "Avant de manger",
+          "correct": false,
+          "feedback": "Avant, on dit Bismillah ! Et quand on a fini de manger ?"
+        },
+        {
+          "text": "Pendant le repas",
+          "correct": false,
+          "feedback": "Pendant le repas, on mange de la main droite. Et à la fin ?"
+        },
+        {
+          "text": "Après le repas",
           "correct": true,
-          "feedback": "Oui ! Allah est satisfait de celui qui Le remercie."
-        },
-        {
-          "text": "Bismillah",
-          "correct": false,
-          "feedback": "Bismillah, c'est avant ! Et après ?"
-        },
-        {
-          "text": "Rien",
-          "correct": false,
-          "feedback": "Il y a une belle parole ! Laquelle ?"
+          "feedback": "Oui ! Allah est satisfait de celui qui mange, puis Le remercie."
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "'Umar a mangé ainsi depuis ce jour-là.",
+      "prompt": "Depuis ce jour, 'Umar a mangé comme le Prophète ﷺ le lui a appris.",
       "vrai": true,
-      "feedback": "C'est vrai ! Il a gardé les trois conseils toute sa vie."
+      "feedback": "C'est vrai ! Il a gardé les trois conseils depuis ce jour."
     }
   ],
   "mission": "À chaque repas aujourd'hui, dis « Bismillah » avant et « al-hamdu lillah » après, et mange de ta main droite.",

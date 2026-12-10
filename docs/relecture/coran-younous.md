@@ -17,9 +17,9 @@ Du'a : invoquer Allah, même dans le noir.
 - **Situation :** {enfant}, la lumière s'éteint d'un coup pendant l'orage. Il fait tout noir dans la chambre.
 - **Histoire :** Younous était un prophète. Il appelait les gens de sa ville à croire en Allah. Mais ils refusaient. Alors Younous est parti, fâché, sans attendre l'ordre d'Allah. Il est monté sur un bateau trop chargé. On a tiré au sort, et Younous a dû aller dans la mer. Un énorme poisson l'a avalé ! Dans le noir, Younous a invoqué Allah. Il a dit : la ilaha illa anta, soubhanaka, inni kountou mina dh-dhalimin. Allah l'a entendu, et Il l'a sauvé. Le poisson l'a déposé sur la plage. Puis Younous est retourné vers les siens, et ils ont cru. Même dans le noir, Allah entend mon invocation.
 - **Question :** « Qu'a fait Younous dans le ventre du poisson ? »
-  - Il a dormi (faux)
+  - Il est monté sur un bateau (faux)
   - **Il a invoqué Allah (bonne réponse)**
-  - Il a crié contre le poisson (faux)
+  - Il a mangé des dattes (faux)
 - **Mission :** Ce soir, apprends l'invocation de Younous avec Papa ou Maman : la ilaha illa anta, soubhanaka.
 - **Conseil aux parents :** Le Prophète ﷺ a dit qu'aucun musulman n'invoque avec les mots de Younous sans qu'Allah lui réponde (at-Tirmidhi 3505, sahih). Apprenez-la pour les moments de peur. La « baleine » est un grand poisson dans le Coran : le mot exact est « hout ».
 - **Illustration :** Une grande baleine sous la mer, la nuit, avec une petite lumière (aucun personnage).

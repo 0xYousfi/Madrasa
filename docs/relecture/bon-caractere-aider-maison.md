@@ -16,10 +16,10 @@ Khidma : aider les siens.
 - **Valeur :** Khidma, aider les siens.
 - **Situation :** {enfant}, après le repas, Maman débarrasse la table. Toi, tu files jouer : « Ce n'est pas mon travail ! »
 - **Histoire :** Sais-tu ce que faisait le Prophète ﷺ à la maison ? Un jour, quelqu'un a posé la question à 'Aïcha, sa femme. Elle a répondu : il aidait sa famille. Et quand venait l'heure de la prière, il sortait prier. Dans un autre récit, 'Aïcha raconte qu'il réparait lui-même ses sandales. Il recousait aussi ses vêtements. Il était le Messager d'Allah… et il aidait à la maison ! Alors, que vas-tu faire ? À la maison, j'aide comme le Prophète ﷺ.
-- **Question :** « Que faisait le Prophète ﷺ à la maison ? »
-  - Il attendait qu'on fasse tout pour lui (faux)
-  - **Il aidait sa famille et réparait ses affaires (bonne réponse)**
-  - Il restait toujours à la mosquée (faux)
+- **Question :** « Maman débarrasse la table après le repas. Que fais-tu, comme le Prophète ﷺ ? »
+  - Je file jouer : ce n'est pas mon travail (faux)
+  - J'attends qu'on m'appelle pour aider (faux)
+  - **Je l'aide à porter les assiettes (bonne réponse)**
 - **Mission :** Ce soir, aide à mettre ou à débarrasser la table, sans qu'on te le demande.
 - **Conseil aux parents :** Confiez-lui une petite tâche à lui, chaque jour (les verres, les chaussures). Remerciez-le avec « jazak Allahu khayran », comme dans la leçon « Dire merci ».
 - **Illustration :** Une table après le repas, des assiettes et des verres à ranger (aucun personnage).

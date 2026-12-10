@@ -58,19 +58,19 @@
     "prompt": "Que disent les pèlerins pendant le Hajj ?",
     "choices": [
       {
+        "text": "Yarhamouka Llah",
+        "correct": false,
+        "feedback": "Ça, c'est pour celui qui éternue ! Que disent les pèlerins à Allah ?"
+      },
+      {
         "text": "Labbayka Llahoumma labbayk",
         "correct": true,
         "feedback": "Oui ! Me voici, ô Allah, me voici !"
       },
       {
-        "text": "Au revoir, à bientôt",
+        "text": "Bismika Allahoumma amoutou wa ahya",
         "correct": false,
-        "feedback": "Ils répondent à l'appel d'Allah ! Que disent-ils ?"
-      },
-      {
-        "text": "Rien du tout",
-        "correct": false,
-        "feedback": "Ils parlent à Allah tout le temps ! Que disent-ils ?"
+        "feedback": "Ça, c'est pour s'endormir ! Que disent les pèlerins ?"
       }
     ]
   },
@@ -86,14 +86,14 @@
           "feedback": "Oui ! Sept fois autour de la Kaaba."
         },
         {
-          "text": "Une fois",
+          "text": "Trois fois",
           "correct": false,
-          "feedback": "Plus que ça ! Combien ?"
+          "feedback": "Plus que ça ! Autant que les jours de la semaine. Combien ?"
         },
         {
-          "text": "Cent fois",
+          "text": "Cinq fois",
           "correct": false,
-          "feedback": "Moins que ça ! Combien ?"
+          "feedback": "Cinq, ce sont les prières ! Ici, autant que les jours de la semaine."
         }
       ]
     },

@@ -16,10 +16,10 @@ Sabr : rester calme et penser à Allah quand on se moque de nous.
 - **Valeur :** Sabr, rester calme et penser à Allah quand on se moque de nous.
 - **Situation :** {enfant}, à la cantine, des copains rigolent parce que tu dis Bismillah avant de manger.
 - **Histoire :** À La Mecque, le Prophète ﷺ appelait les gens à adorer Allah seul. Beaucoup de Qouraych se moquaient de lui. Ils disaient : c'est un poète, c'est un magicien ! Ils refusaient même de dire son beau nom, Muhammad. Muhammad veut dire : celui qu'on loue. Alors ils l'appelaient Moudhammam : celui qu'on critique. Le Prophète ﷺ a dit à ses compagnons : voyez comme Allah me protège ! Ils insultent Moudhammam, et moi, je suis Muhammad ! Allah lui a dit de patienter, de Le glorifier et de prier. Il n'a pas répondu aux moqueries par des moqueries. Quand on se moque de moi, je patiente et je pense à Allah.
-- **Question :** « Que faisait le Prophète ﷺ quand on se moquait de lui ? »
-  - Il se moquait à son tour (faux)
-  - **Il patientait et pensait à Allah (bonne réponse)**
-  - Il arrêtait de prier (faux)
+- **Question :** « À la cantine, des copains rient parce que tu dis Bismillah. Que fais-tu ? »
+  - Je ne dis plus Bismillah (faux)
+  - **Je reste calme et je dis Bismillah (bonne réponse)**
+  - Je me moque d'eux à mon tour (faux)
 - **Mission :** Si on se moque de toi, réponds calmement ou éloigne-toi. Puis raconte-le à Papa ou Maman.
 - **Conseil aux parents :** Distinguez la moquerie d'un jour et le harcèlement : si les moqueries se répètent, parlez-en à l'école. Entraînez-vous à une réponse calme (« Je dis Bismillah, c'est ma religion »). Muhammad veut dire « celui qu'on loue » : c'est un beau sujet de discussion.
 - **Illustration :** Le nom Muhammad écrit en arabe, qui brille doucement (aucun personnage).

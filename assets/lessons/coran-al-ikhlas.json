@@ -36,7 +36,7 @@
     }
   ],
   "question": {
-    "prompt": "Pourquoi le compagnon récitait-il al-Ikhlas à chaque prière ?",
+    "prompt": "Pourquoi le compagnon terminait-il sa récitation par al-Ikhlas ?",
     "choices": [
       {
         "text": "Parce que c'était la seule sourate qu'il connaissait",
@@ -49,9 +49,9 @@
         "feedback": "Oui ! Il l'aimait parce qu'elle décrit Allah. Et le Prophète ﷺ a annoncé qu'Allah l'aimait."
       },
       {
-        "text": "Parce qu'elle est courte et qu'il voulait finir vite",
+        "text": "Parce qu'elle raconte l'histoire d'un prophète",
         "correct": false,
-        "feedback": "Ce n'était pas pour aller vite. Écoute encore sa réponse : qu'aimait-il ?"
+        "feedback": "Al-Ikhlas ne raconte pas d'histoire. Souviens-toi de sa réponse : qu'aimait-il ?"
       }
     ]
   },
@@ -67,23 +67,23 @@
           "feedback": "Oui ! Al-Ikhlas vaut le tiers du Coran."
         },
         {
-          "text": "Une seule lettre",
+          "text": "La moitié du Coran",
           "correct": false,
-          "feedback": "Bien plus que ça ! Combien ?"
+          "feedback": "Un peu moins ! Combien ?"
         },
         {
-          "text": "Rien de spécial",
+          "text": "Tout le Coran",
           "correct": false,
-          "feedback": "Elle est très spéciale ! Combien vaut-elle ?"
+          "feedback": "Beaucoup, mais pas tout ! Combien ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ a dit : annoncez-lui qu'Allah l'aime.",
+      "prompt": "Un compagnon aimait réciter al-Ikhlas. Le Prophète ﷺ a dit qu'Allah l'aimait.",
       "vrai": true,
-      "feedback": "C'est vrai ! Le compagnon aimait al-Ikhlas, et Allah l'aimait."
+      "feedback": "C'est vrai ! Il aimait al-Ikhlas parce qu'elle décrit Allah, et Allah l'aimait."
     }
   ],
   "mission": "Aujourd'hui, récite al-Ikhlas trois fois avec un parent.",

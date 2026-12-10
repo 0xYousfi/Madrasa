@@ -70,9 +70,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La lettre ف a deux points.",
-      "vrai": false,
-      "feedback": "C'est faux : ف a un point. C'est ق qui en a deux."
+      "prompt": "غ gratte dans la gorge, comme le « r » de « rat ».",
+      "vrai": true,
+      "feedback": "C'est vrai : ghayn gratte un peu, comme dans غَيْمَة, le nuage."
     }
   ],
   "mission": "Aujourd'hui, trace ف et ق côte à côte, et compte leurs points à voix haute.",

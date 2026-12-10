@@ -50,7 +50,7 @@
       {
         "text": "Je dis a'oudhou billah, et je m'assois",
         "correct": true,
-        "feedback": "Bravo ! Comme l'a appris le Prophète ﷺ : la colère redescend, et tu restes fort."
+        "feedback": "Bravo ! C'est ce qu'a appris le Prophète ﷺ : tu gardes ton calme."
       },
       {
         "text": "Je crie le plus fort possible",
@@ -73,12 +73,12 @@
         {
           "text": "Celui qui gagne à la bagarre",
           "correct": false,
-          "feedback": "Non ! Le Prophète ﷺ a dit autre chose. Qui ?"
+          "feedback": "Le Prophète ﷺ a dit que ce n'est pas la bagarre. Le vrai fort réussit une chose plus difficile : laquelle ?"
         },
         {
           "text": "Celui qui crie le plus fort",
           "correct": false,
-          "feedback": "Non ! Qui est le vrai fort ?"
+          "feedback": "Crier, ce n'est pas être fort. Le vrai fort garde quelque chose : quoi ?"
         }
       ]
     },

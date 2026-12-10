@@ -35,12 +35,12 @@
     }
   ],
   "question": {
-    "prompt": "Que fait Nouh quand les gens se moquent de lui ?",
+    "prompt": "Que fait Nouh pendant que les gens se moquent de lui ?",
     "choices": [
       {
-        "text": "Il arrête de construire l'arche",
+        "text": "Il construit une grande maison",
         "correct": false,
-        "feedback": "Ce serait plus facile… mais ce n'est pas ce qu'il a fait. Écoute encore !"
+        "feedback": "Ce n'est pas une maison. Qu'est-ce qu'Allah lui a demandé de construire ?"
       },
       {
         "text": "Il continue à construire l'arche",
@@ -48,9 +48,9 @@
         "feedback": "Oui ! Il a continué, et Allah l'a sauvé avec les croyants."
       },
       {
-        "text": "Il va construire l'arche en cachette",
+        "text": "Il plante un grand jardin",
         "correct": false,
-        "feedback": "Il n'a pas eu besoin de se cacher. Qu'a-t-il fait, même quand on se moquait ?"
+        "feedback": "Ce n'est pas un jardin. Qu'est-ce qu'Allah lui a demandé de construire ?"
       }
     ]
   },
@@ -61,19 +61,19 @@
       "prompt": "Qui est monté dans l'arche avec Nouh ?",
       "choices": [
         {
-          "text": "Les croyants, et un couple de chaque espèce d'animaux",
+          "text": "Les gens qui se moquaient de lui",
+          "correct": false,
+          "feedback": "Eux, ils se moquaient ! Qui a écouté Nouh et est monté ?"
+        },
+        {
+          "text": "Les croyants, et des animaux par couples",
           "correct": true,
           "feedback": "Oui ! Allah les a sauvés."
         },
         {
-          "text": "Toute la ville",
+          "text": "Les rois de la terre et leurs soldats",
           "correct": false,
-          "feedback": "Non, peu de gens l'ont écouté ! Qui est monté ?"
-        },
-        {
-          "text": "Personne",
-          "correct": false,
-          "feedback": "Il n'était pas seul ! Qui est monté ?"
+          "feedback": "Ce n'est pas dans l'histoire. Qui a écouté Nouh ?"
         }
       ]
     },

@@ -32,6 +32,11 @@
       "type": "hadith",
       "reference": "Sunan Abi Dawud 495, hadith d'Abdallah ibn 'Amr",
       "note": "« Ordonnez à vos enfants la prière à sept ans. » Jugé hasan sahih par al-Albani. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih Muslim 612, hadith de 'Abdullah ibn 'Amr",
+      "note": "Les temps des cinq prières : l'aube, quand le soleil passe le milieu du ciel, l'après-midi, le coucher du soleil, la nuit. Ajouté pour les heures des prières (remarque de l'agent Sources). Numéro à vérifier par le comité."
     }
   ],
   "question": {
@@ -58,22 +63,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quelle prière fait-on à l'aube ?",
+      "prompt": "À quel moment de la journée fait-on la prière du Dhouhr ?",
       "choices": [
         {
-          "text": "Le Fajr",
+          "text": "À l'aube",
+          "correct": false,
+          "feedback": "À l'aube, c'est le Fajr. Le Dhouhr vient plus tard : quand ?"
+        },
+        {
+          "text": "Vers midi",
           "correct": true,
-          "feedback": "Oui ! Le Fajr, à l'aube."
+          "feedback": "Oui ! Le Dhouhr, vers midi."
         },
         {
-          "text": "Le 'Icha",
+          "text": "Quand la nuit est tombée",
           "correct": false,
-          "feedback": "Le 'Icha, c'est la nuit ! Et à l'aube ?"
-        },
-        {
-          "text": "Le Dhouhr",
-          "correct": false,
-          "feedback": "Le Dhouhr, c'est vers midi ! Et à l'aube ?"
+          "feedback": "Quand la nuit est tombée, c'est le 'Icha. Et le Dhouhr ?"
         }
       ]
     },

@@ -38,6 +38,11 @@
     "prompt": "Qu'a proposé Sa'd à son frère 'Abd ar-Rahman ?",
     "choices": [
       {
+        "text": "De lui construire une maison",
+        "correct": false,
+        "feedback": "Sa'd a proposé encore plus que ça ! Quoi ?"
+      },
+      {
         "text": "La moitié de ce qu'il avait",
         "correct": true,
         "feedback": "Oui ! Un vrai frère partage."
@@ -46,11 +51,6 @@
         "text": "De repartir à La Mecque",
         "correct": false,
         "feedback": "Au contraire, il voulait l'aider à rester. Qu'a-t-il proposé ?"
-      },
-      {
-        "text": "Rien du tout",
-        "correct": false,
-        "feedback": "Sa'd était très généreux ! Qu'a-t-il proposé ?"
       }
     ]
   },
@@ -58,22 +58,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Avec quoi étaient faites les colonnes de la mosquée ?",
+      "prompt": "Qu'a demandé 'Abd ar-Rahman à son frère Sa'd ?",
       "choices": [
         {
-          "text": "Des troncs de palmiers",
+          "text": "De lui montrer le marché",
           "correct": true,
-          "feedback": "Oui ! Tout le monde a travaillé ensemble."
+          "feedback": "Oui ! Il a travaillé, et il s'est débrouillé."
         },
         {
-          "text": "Du marbre",
+          "text": "La moitié de ses biens",
           "correct": false,
-          "feedback": "Non ! Avec quoi ?"
+          "feedback": "Ça, c'est Sa'd qui l'a proposé ! Et 'Abd ar-Rahman, qu'a-t-il demandé ?"
         },
         {
-          "text": "Du verre",
+          "text": "De lui construire une maison",
           "correct": false,
-          "feedback": "Non ! Avec quoi ?"
+          "feedback": "Il n'a pas demandé de maison. Il voulait travailler. Que lui a-t-il demandé ?"
         }
       ]
     },

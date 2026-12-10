@@ -17,9 +17,9 @@ Chukr : se souvenir des cadeaux d'Allah et Le remercier.
 - **Situation :** {enfant}, c'est l'Aïd. Tu ouvres tes cadeaux si vite que tu oublies de dire merci.
 - **Histoire :** Viens près de moi, dit Papi. Ce soir, je te raconte l'histoire de Houd. Après le peuple de Nouh, Allah a placé sur la terre un autre peuple : les 'Ad. Allah leur avait donné beaucoup de cadeaux. Des troupeaux, des enfants, des jardins et des sources. Ils étaient grands et forts. Mais ils adoraient des idoles, et pas Allah seul, qui leur donnait tout. Alors Allah leur a envoyé Houd, un homme de leur peuple : leur frère. Que va-t-il leur dire ? Houd leur a demandé de se souvenir des bienfaits d'Allah. Il les a appelés à adorer Allah seul, et à Lui demander pardon. Et il ne leur a demandé aucun salaire. Beaucoup ont refusé de l'écouter. Mais certains ont cru avec lui. Allah a sauvé Houd et les croyants, par Sa miséricorde. Une sourate du Coran porte son nom : la sourate Houd. Et toi ? Tes cadeaux aussi viennent d'Allah. Je me souviens des cadeaux d'Allah : al-hamdou lillah !
 - **Question :** « Pourquoi Houd parle-t-il des troupeaux, des jardins et des sources ? »
-  - **Pour que son peuple se souvienne qu'ils viennent d'Allah (bonne réponse)**
-  - Pour qu'on lui en donne une partie (faux)
+  - Pour leur apprendre à cultiver la terre (faux)
   - Pour leur montrer qu'ils étaient plus forts que les autres (faux)
+  - **Pour que son peuple se souvienne qu'ils viennent d'Allah (bonne réponse)**
 - **Mission :** Ce soir, avec Papa ou Maman, cite trois cadeaux d'Allah reçus aujourd'hui. Pour chacun, dis : al-hamdou lillah.
 - **Conseil aux parents :** Houd rappelait à son peuple les cadeaux d'Allah : troupeaux, enfants, jardins, sources (ash-Shou'ara 26:132-134). Ce soir, faites la liste ensemble : l'eau, le repas, la maison, les yeux qui voient. La suite de l'histoire est dans la sourate Houd : vous pourrez la lire ensemble quand votre enfant sera plus grand.
 - **Illustration :** Des jardins verts, une source d'eau claire et des troupeaux au loin, sans personne (aucun personnage).

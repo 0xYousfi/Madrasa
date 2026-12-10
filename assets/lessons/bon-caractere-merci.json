@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Mamie a fait un gâteau pour toi. Que peux-tu dire ?",
+    "prompt": "Mamie a fait un gâteau pour toi. Que peux-tu lui dire ?",
     "choices": [
       {
-        "text": "Rien, j'ai déjà dit merci hier",
+        "text": "Rien, je cours vite jouer avec ma part",
         "correct": false,
-        "feedback": "Hier, c'était pour autre chose. Aujourd'hui, Mamie a fait un nouveau gâteau. Que dire ?"
-      },
-      {
-        "text": "« Jazak Allahu khayran, Mamie ! »",
-        "correct": true,
-        "feedback": "Bravo ! Tu remercies Mamie et tu demandes à Allah de la récompenser. Mamie est toute contente."
+        "feedback": "Mamie te regarde partir… Elle a fait ce gâteau pour toi. Que pourrais-tu lui dire d'abord ?"
       },
       {
         "text": "« Il est plus petit que la dernière fois »",
         "correct": false,
-        "feedback": "Ce n'est pas gentil pour Mamie, qui l'a fait avec amour. Que pourrais-tu dire ?"
+        "feedback": "Mamie l'a fait avec amour. Quel merci très spécial a appris le Prophète ﷺ ?"
+      },
+      {
+        "text": "« Jazak Allahu khayran, Mamie ! »",
+        "correct": true,
+        "feedback": "Bravo ! Tu remercies Mamie et tu demandes à Allah de la récompenser."
       }
     ]
   },
@@ -66,23 +66,23 @@
           "feedback": "Oui ! Un merci qui va jusqu'au ciel."
         },
         {
-          "text": "Au revoir",
+          "text": "Que la paix soit sur toi",
           "correct": false,
-          "feedback": "Non ! C'est un merci très spécial. Que veut-il dire ?"
+          "feedback": "Ça, c'est le sens du salam. Jazak Allahu khayran, c'est un merci : que demande-t-il à Allah ?"
         },
         {
-          "text": "Bon appétit",
+          "text": "Au nom d'Allah",
           "correct": false,
-          "feedback": "Non ! C'est un merci. Que veut-il dire ?"
+          "feedback": "Ça, c'est Bismillah. Jazak Allahu khayran, c'est un merci : que demande-t-il à Allah ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Celui qui ne remercie pas les gens remercie quand même Allah.",
-      "vrai": false,
-      "feedback": "C'est faux. Qui ne remercie pas les gens ne remercie pas Allah."
+      "prompt": "Quand on remercie les gens, on remercie aussi Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Le Prophète ﷺ l'a dit : qui ne remercie pas les gens ne remercie pas Allah."
     }
   ],
   "mission": "Aujourd'hui, dis « Jazak Allahu khayran » à trois personnes qui t'aident.",

@@ -17,9 +17,9 @@ Ihtiram : respecter les autres, et ne pas croire que l'argent rend plus importan
 - **Situation :** {enfant}, à la récré, un enfant imite un copain en grimaçant. Tout le monde rigole, sauf le copain.
 - **Histoire :** Al-Humaza est une sourate de neuf versets. Elle parle de celui qui se moque des gens. Il les critique avec des mots, ou avec des grimaces. Elle parle aussi de celui qui compte et recompte son argent. Il croit que son argent le gardera pour toujours. Mais non ! L'argent ne garde personne pour toujours. Allah n'aime pas qu'on blesse les autres, ni qu'on aime trop l'argent. Je ne me moque de personne, et je n'aime pas l'argent plus que tout.
 - **Question :** « De qui parle la sourate al-Humaza ? »
-  - **De celui qui se moque et qui aime trop l'argent (bonne réponse)**
-  - D'un prophète très patient (faux)
-  - D'un animal de la forêt (faux)
+  - De celui qui donne en cachette (faux)
+  - **De celui qui se moque des gens (bonne réponse)**
+  - De celui qui patiente quand il est malade (faux)
 - **Mission :** Aujourd'hui, si quelqu'un se moque d'un copain, ne ris pas avec lui. Va plutôt sourire au copain.
 - **Conseil aux parents :** La leçon « Ne pas se moquer » (niveau 3) en parlait déjà ; cette sourate ajoute l'amour de l'argent. Ne détaillez pas les versets sur le feu : restez sur les deux défauts, et sur le geste de soutien au copain moqué.
 - **Illustration :** Des pièces empilées qu'on compte, et une bulle de grimace barrée (aucun personnage).

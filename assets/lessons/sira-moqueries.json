@@ -55,22 +55,22 @@
     }
   ],
   "question": {
-    "prompt": "Que faisait le Prophète ﷺ quand on se moquait de lui ?",
+    "prompt": "À la cantine, des copains rient parce que tu dis Bismillah. Que fais-tu ?",
     "choices": [
       {
-        "text": "Il se moquait à son tour",
+        "text": "Je ne dis plus Bismillah",
         "correct": false,
-        "feedback": "Non : il ne répondait pas aux moqueries par des moqueries. Que faisait-il ?"
+        "feedback": "Le Prophète ﷺ, lui, a continué à adorer Allah malgré les moqueries. Et toi ?"
       },
       {
-        "text": "Il patientait et pensait à Allah",
+        "text": "Je reste calme et je dis Bismillah",
         "correct": true,
-        "feedback": "Oui ! Il patientait, il glorifiait Allah et il priait."
+        "feedback": "Oui ! Comme le Prophète ﷺ : tu patientes, et tu penses à Allah."
       },
       {
-        "text": "Il arrêtait de prier",
+        "text": "Je me moque d'eux à mon tour",
         "correct": false,
-        "feedback": "Au contraire ! Allah lui a dit de prier. Que faisait-il encore ?"
+        "feedback": "Le Prophète ﷺ ne répondait pas aux moqueries par des moqueries. Et toi ?"
       }
     ]
   },
@@ -93,16 +93,16 @@
         {
           "text": "Le roi",
           "correct": false,
-          "feedback": "Non ! Que veut dire Muhammad ?"
+          "feedback": "Pas le roi. C'est un beau nom, celui qu'on dit avec des louanges : que veut-il dire ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ répondait aux moqueries par des moqueries.",
-      "vrai": false,
-      "feedback": "C'est faux : il patientait, glorifiait Allah et priait."
+      "prompt": "Quand on se moquait de lui, le Prophète ﷺ patientait et glorifiait Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai : il patientait, il glorifiait Allah et il priait."
     }
   ],
   "mission": "Si on se moque de toi, réponds calmement ou éloigne-toi. Puis raconte-le à Papa ou Maman.",

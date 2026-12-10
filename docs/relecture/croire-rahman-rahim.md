@@ -17,9 +17,9 @@ Rahma : la miséricorde d'Allah, immense, et la douceur qu'Il met dans les cœur
 - **Situation :** {enfant}, tu as de la fièvre. Toute la nuit, Maman reste près de toi. Elle pose un linge frais sur ton front.
 - **Histoire :** Chaque fois que tu dis Bismillah, tu dis deux beaux noms d'Allah : ar-Rahman et ar-Rahim. Ils parlent tous les deux de Sa miséricorde. La miséricorde, c'est un amour plein de douceur, qui prend soin. Le Prophète ﷺ a raconté qu'Allah a partagé la miséricorde en cent parts. Il en a gardé quatre-vingt-dix-neuf. Il en a envoyé une seule sur la terre. Avec cette petite part, les créatures sont douces entre elles. Même la jument lève son sabot, pour ne pas blesser son petit ! Alors imagine les quatre-vingt-dix-neuf autres parts… Allah est ar-Rahman, ar-Rahim : Sa miséricorde est immense.
 - **Question :** « Allah a envoyé une seule part de Sa miséricorde sur la terre. Combien en a-t-Il gardé ? »
-  - Aucune (faux)
+  - Cinquante (faux)
+  - Quatre-vingts (faux)
   - **Quatre-vingt-dix-neuf (bonne réponse)**
-  - Une seule (faux)
 - **Mission :** Aujourd'hui, sois doux avec un plus petit que toi ou avec un animal. Et avant de manger, dis : Bismillah ar-Rahman ar-Rahim.
 - **Conseil aux parents :** La nuit de fièvre, les câlins, la patience : dites-lui que toute cette tendresse vient de la petite part de miséricorde qu'Allah a mise sur la terre. As-Sa'di distingue les deux noms : ar-Rahman, une miséricorde qui touche toute la création ; ar-Rahim, celle qui est réservée aux croyants.
 - **Illustration :** Un grand cercle de lumière fait de cent parts, dont une seule descend vers la terre (aucun personnage).

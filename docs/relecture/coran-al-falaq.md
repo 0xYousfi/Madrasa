@@ -16,10 +16,10 @@ Tawakkul : compter sur Allah quand on a peur.
 - **Valeur :** Tawakkul, compter sur Allah quand on a peur.
 - **Situation :** {enfant}, le soir, tu dois traverser le couloir tout noir pour aller boire. Tu as un peu peur.
 - **Histoire :** Le Seigneur de l'aube, c'est Celui qui fait venir la lumière après la nuit. Dans al-Falaq, on Lui demande Sa protection contre tout mal. Contre le mal de la nuit, quand elle devient très noire. Et contre le mal de celui qui est jaloux. Un jour, le Prophète ﷺ a parlé à un compagnon, 'Uqba. Il lui a dit : cette nuit, des versets sont descendus. On n'en a jamais vu de pareils ! Lesquels ? Al-Falaq et an-Nas. Alors, quand tu as peur du noir, récite al-Falaq. Dans le noir, je demande la protection d'Allah.
-- **Question :** « Tu as peur du noir. Que peux-tu faire ? »
-  - Crier très fort pour réveiller tout le monde (faux)
-  - **Réciter al-Falaq et demander la protection d'Allah (bonne réponse)**
-  - Ne plus jamais sortir de mon lit (faux)
+- **Question :** « Tu as peur du noir dans le couloir. Que peux-tu faire ? »
+  - **Réciter al-Falaq, et avancer (bonne réponse)**
+  - Crier pour réveiller toute la maison (faux)
+  - Rester sous la couverture jusqu'au matin (faux)
 - **Mission :** Ce soir, avant de dormir, récite al-Falaq avec un parent.
 - **Conseil aux parents :** S'il a peur du noir, récitez al-Falaq ensemble, puis laissez une petite lumière s'il en a besoin : la peur se respecte. Avec an-Nas et al-Ikhlas, il a maintenant les trois sourates du coucher.
 - **Illustration :** Un couloir de maison la nuit, une petite lumière au bout (aucun personnage).

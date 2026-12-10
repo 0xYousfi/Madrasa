@@ -16,10 +16,10 @@ Du'a : parler à Allah.
 - **Valeur :** Du'a, parler à Allah.
 - **Situation :** {enfant}, tu regardes Papa prier. Debout, il murmure des mots. Après la prière, tu lui demandes : « Qu'est-ce que tu disais, Papa ? »
 - **Histoire :** Papa disait al-Fatiha, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : louange à Allah, le Seigneur de tous les mondes. Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : guide-nous sur le droit chemin. Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. Avec al-Fatiha, je parle à Allah.
-- **Question :** « Quand on récite al-Fatiha dans la prière, que fait Allah ? »
-  - **Il nous écoute et Il nous répond (bonne réponse)**
-  - Rien, c'est seulement pour apprendre des mots (faux)
-  - Il attend la fin de la prière pour écouter (faux)
+- **Question :** « Réciter al-Fatiha dans la prière, c'est comme… »
+  - Une chanson pour s'amuser (faux)
+  - Une leçon de lecture (faux)
+  - **Une conversation avec Allah (bonne réponse)**
 - **Mission :** Ce soir, récite al-Fatiha avec Papa ou Maman avant de dormir, verset par verset.
 - **Conseil aux parents :** Récitez un verset, l'enfant le répète. Rappelez-lui que, dans la prière, Allah répond à chaque verset. Un verset de plus chaque soir suffit.
 - **Illustration :** Un tapis de prière dans un salon calme, la lumière du soir par la fenêtre (aucun personnage).

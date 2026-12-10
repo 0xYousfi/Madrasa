@@ -30,22 +30,22 @@
     }
   ],
   "question": {
-    "prompt": "Que faisait le Prophète ﷺ à la maison ?",
+    "prompt": "Maman débarrasse la table après le repas. Que fais-tu, comme le Prophète ﷺ ?",
     "choices": [
       {
-        "text": "Il attendait qu'on fasse tout pour lui",
+        "text": "Je file jouer : ce n'est pas mon travail",
         "correct": false,
-        "feedback": "On pourrait le croire, c'était le Messager d'Allah ! Mais écoute ce que raconte 'Aïcha…"
+        "feedback": "Le Prophète ﷺ était le Messager d'Allah… et il aidait sa famille. Et toi ?"
       },
       {
-        "text": "Il aidait sa famille et réparait ses affaires",
+        "text": "J'attends qu'on m'appelle pour aider",
+        "correct": false,
+        "feedback": "C'est bien d'aider quand on te le demande ! Le Prophète ﷺ, lui, aidait sa famille. Et toi ?"
+      },
+      {
+        "text": "Je l'aide à porter les assiettes",
         "correct": true,
-        "feedback": "Oui ! Il aidait les siens, et réparait lui-même ses sandales."
-      },
-      {
-        "text": "Il restait toujours à la mosquée",
-        "correct": false,
-        "feedback": "Il allait à la mosquée pour la prière. Mais avant, à la maison, que faisait-il ?"
+        "feedback": "Bravo ! Comme le Prophète ﷺ, tu aides ta famille à la maison."
       }
     ]
   },
@@ -53,31 +53,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que réparait le Prophète ﷺ lui-même ?",
+      "prompt": "D'après 'Aïcha, qu'est-ce que le Prophète ﷺ réparait lui-même ?",
       "choices": [
+        {
+          "text": "Sa maison en pierre",
+          "correct": false,
+          "feedback": "Ce n'est pas ce que raconte 'Aïcha. Pense à ce qu'il portait aux pieds !"
+        },
+        {
+          "text": "Les jouets des enfants",
+          "correct": false,
+          "feedback": "Ce ne sont pas des jouets. Pense à ce qu'il portait aux pieds !"
+        },
         {
           "text": "Ses sandales",
           "correct": true,
           "feedback": "Oui ! Il recousait aussi ses vêtements."
-        },
-        {
-          "text": "Sa voiture",
-          "correct": false,
-          "feedback": "Il n'y avait pas de voitures ! Que réparait-il ?"
-        },
-        {
-          "text": "Rien du tout",
-          "correct": false,
-          "feedback": "Il réparait lui-même ses affaires ! Lesquelles ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "À l'heure de la prière, le Prophète ﷺ continuait les tâches de la maison.",
-      "vrai": false,
-      "feedback": "C'est faux : quand venait l'heure de la prière, il sortait prier."
+      "prompt": "À l'heure de la prière, le Prophète ﷺ sortait prier.",
+      "vrai": true,
+      "feedback": "C'est vrai : quand venait l'heure de la prière, il sortait prier."
     }
   ],
   "mission": "Ce soir, aide à mettre ou à débarrasser la table, sans qu'on te le demande.",

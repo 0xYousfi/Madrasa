@@ -53,31 +53,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'est-ce qu'Allah a appris à Adam ?",
+      "prompt": "Qu'est-ce qu'Allah a appris à Adam, le premier homme ?",
       "choices": [
+        {
+          "text": "À construire une maison",
+          "correct": false,
+          "feedback": "Ce n'est pas ça. C'est un savoir que même les anges n'avaient pas. Lequel ?"
+        },
         {
           "text": "Le nom de toutes les choses",
           "correct": true,
           "feedback": "Oui ! Même les anges ne les connaissaient pas."
         },
         {
-          "text": "À nager",
+          "text": "À planter un jardin",
           "correct": false,
-          "feedback": "Non ! Quelque chose que même les anges ne savaient pas. Quoi ?"
-        },
-        {
-          "text": "À compter jusqu'à dix",
-          "correct": false,
-          "feedback": "Non ! Quelque chose de plus grand. Quoi ?"
+          "feedback": "Le jardin, Allah le lui a donné. Mais qu'est-ce qu'Il lui a appris ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Après son erreur, Adam a caché la vérité.",
-      "vrai": false,
-      "feedback": "C'est faux : Adam a reconnu son erreur et a demandé pardon."
+      "prompt": "Après leur erreur, Adam et sa femme ont demandé pardon à Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai : ils ont reconnu leur erreur. Et Allah a accepté le repentir d'Adam."
     }
   ],
   "mission": "Si tu te trompes aujourd'hui, dis pardon et « Astaghfirullah ».",

@@ -55,12 +55,7 @@
       {
         "text": "Pour que le peuple garde l'eau pour lui seul",
         "correct": false,
-        "feedback": "Non : la chamelle aussi avait son jour. Que veut dire « chacun son tour » ?"
-      },
-      {
-        "text": "Pour que chacun ait sa part d'eau, à son tour",
-        "correct": true,
-        "feedback": "Oui ! L'eau était partagée : chacun avait son jour pour boire."
+        "feedback": "La chamelle aussi avait son jour. Que veut dire « chacun son tour » ?"
       },
       {
         "text": "Parce que la chamelle avait peur du peuple",
@@ -68,9 +63,9 @@
         "feedback": "L'histoire ne dit pas ça. Écoute encore la phrase de Salih : de quoi parle-t-elle ?"
       },
       {
-        "text": "Parce qu'il n'y avait plus d'eau du tout",
-        "correct": false,
-        "feedback": "Il y avait de l'eau ! Mais il fallait la partager. Comment ?"
+        "text": "Pour que chacun ait sa part d'eau, à son tour",
+        "correct": true,
+        "feedback": "Oui ! L'eau était partagée : chacun avait son jour pour boire."
       }
     ]
   },
@@ -107,7 +102,7 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Quel peuple vivait sur la terre avant les Thamoud ?",
+      "prompt": "Les Thamoud sont arrivés après un autre peuple. Lequel ?",
       "choices": [
         {
           "text": "Le peuple de 'Ad, celui de Houd",
@@ -117,36 +112,25 @@
         {
           "text": "Le peuple de Moussa",
           "correct": false,
-          "feedback": "Non. Souviens-toi d'une autre histoire de Papi : les jardins, les sources, et Houd…"
+          "feedback": "Souviens-toi d'une autre histoire de Papi : les jardins, les sources, et Houd…"
         },
         {
-          "text": "Personne, ils étaient les premiers",
+          "text": "Le peuple de Younous",
           "correct": false,
-          "feedback": "Non. Un autre peuple était là avant eux. Celui de quel prophète ?"
+          "feedback": "Souviens-toi d'une autre histoire de Papi : les jardins, les sources, et Houd…"
         }
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
       "prompt": "Remets l'histoire de Salih dans l'ordre.",
-      "choices": [
-        {
-          "text": "Le peuple demande un signe, la chamelle arrive, puis l'eau est partagée",
-          "correct": true,
-          "feedback": "Oui ! Le signe demandé, la chamelle, puis chacun son tour pour boire."
-        },
-        {
-          "text": "L'eau est partagée, le peuple demande un signe, puis la chamelle arrive",
-          "correct": false,
-          "feedback": "Pour partager l'eau avec la chamelle, il faut qu'elle soit déjà là ! Qu'est-ce qui vient d'abord ?"
-        },
-        {
-          "text": "La chamelle arrive, l'eau est partagée, puis le peuple demande un signe",
-          "correct": false,
-          "feedback": "La chamelle, c'est la réponse à une demande. Laquelle ?"
-        }
-      ]
+      "etapes": [
+        "Le peuple demande un signe",
+        "Allah donne la chamelle",
+        "L'eau est partagée, chacun son tour"
+      ],
+      "feedback": "La chamelle répond à une demande. Et pour partager l'eau avec elle, il faut qu'elle soit déjà là."
     }
   ],
   "mission": "Aujourd'hui, laisse passer quelqu'un avant toi : à la fontaine, au jeu ou à table. Ce soir, raconte-le à Papa ou à Maman.",

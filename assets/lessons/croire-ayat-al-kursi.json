@@ -80,9 +80,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Garder les cieux et la terre fatigue Allah.",
-      "vrai": false,
-      "feedback": "C'est faux : le verset dit que les garder ne Le fatigue pas."
+      "prompt": "Ayat al-Kursi est le plus grand verset du Coran.",
+      "vrai": true,
+      "feedback": "C'est vrai : c'est le plus grand verset du Coran, dans la sourate al-Baqara."
     },
     {
       "type": "choix",
@@ -107,26 +107,15 @@
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre du verset : qu'entend-on d'abord, puis ensuite ?",
-      "choices": [
-        {
-          "text": "Pas de dieu à part Lui → Il ne dort jamais → garder les cieux ne Le fatigue pas",
-          "correct": true,
-          "feedback": "Oui ! C'est l'ordre du verset, du début vers la fin."
-        },
-        {
-          "text": "Il ne dort jamais → garder les cieux ne Le fatigue pas → pas de dieu à part Lui",
-          "correct": false,
-          "feedback": "Le verset commence par le nom d'Allah ! Que dit-il en premier ?"
-        },
-        {
-          "text": "Garder les cieux ne Le fatigue pas → pas de dieu à part Lui → Il ne dort jamais",
-          "correct": false,
-          "feedback": "Ça, c'est vers la fin du verset ! Par quoi commence-t-il ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre du verset.",
+      "etapes": [
+        "Pas de dieu à part Lui",
+        "Il ne dort jamais",
+        "Garder tout ne Le fatigue pas"
+      ],
+      "feedback": "Le verset commence par « Allah, pas de dieu à part Lui ». « Garder ne Le fatigue pas » vient vers la fin."
     }
   ],
   "mission": "Ce soir, au lit, écoute Ayat al-Kursi dans la veillée avec Maman. Puis répète tout bas : « Allah, il n'y a pas de dieu à part Lui. »",

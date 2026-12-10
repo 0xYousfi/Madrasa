@@ -17,8 +17,8 @@ Mahabba : aimer les compagnons du Prophète ﷺ et suivre leur exemple.
 - **Situation :** {enfant}, à l'école, chacun présente son meilleur ami. Et le Prophète ﷺ, qui étaient ses amis ?
 - **Histoire :** Le Prophète ﷺ avait des compagnons très proches. Abou Bakr était son ami fidèle, depuis le début. Le Prophète ﷺ a dit : c'est mon frère et mon compagnon. 'Umar était fort et juste. Le Prophète ﷺ l'a vu en rêve boire du lait : c'était le savoir. 'Uthman était très pudique et très généreux. Le Prophète ﷺ a dit que même les anges étaient pudiques devant lui. 'Ali était le cousin du Prophète ﷺ. Le Prophète ﷺ a dit de lui : il aime Allah et Son messager. Et ils l'aiment. J'aime les compagnons, et je prends exemple sur eux.
 - **Question :** « Que représentait le lait dans le rêve du Prophète ﷺ sur 'Umar ? »
+  - La force (faux)
   - **Le savoir (bonne réponse)**
-  - Un goûter (faux)
   - La richesse (faux)
 - **Mission :** Aujourd'hui, choisis une qualité d'un compagnon : la fidélité, la justice, la pudeur ou l'amour d'Allah. Et essaie de la vivre.
 - **Conseil aux parents :** Les quatre califes bien guidés, dans l'ordre : Abou Bakr, 'Umar, 'Uthman, 'Ali. Évitez les récits de conflits entre compagnons à cet âge : on apprend à tous les aimer. Une qualité par compagnon suffit.

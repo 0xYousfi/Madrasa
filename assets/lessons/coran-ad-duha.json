@@ -56,7 +56,7 @@
       {
         "text": "Pour lui demander de prier plus la nuit",
         "correct": false,
-        "feedback": "Non. Souviens-toi du verset : ton Seigneur ne t'a pas… quoi ?"
+        "feedback": "Souviens-toi du verset : ton Seigneur ne t'a pas… quoi ?"
       }
     ]
   },
@@ -113,31 +113,20 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Ad-Duha a été révélée après un moment où Jibril a tardé à venir.",
+      "prompt": "Dans ad-Duha, Allah jure par la nuit quand elle devient calme et sombre.",
       "vrai": true,
-      "feedback": "C'est vrai : Jibril a tardé, puis Allah a révélé ad-Duha."
+      "feedback": "C'est vrai : par la lumière du matin, et par la nuit quand elle devient calme et sombre."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre de la sourate : par quoi commence-t-elle, et par quoi finit-elle ?",
-      "choices": [
-        {
-          "text": "La lumière du matin, puis « ton Seigneur ne t'a pas abandonné », puis « parle des bienfaits »",
-          "correct": true,
-          "feedback": "Oui ! Elle s'ouvre sur la lumière et se ferme sur les bienfaits d'Allah."
-        },
-        {
-          "text": "« Parle des bienfaits », puis la lumière du matin, puis « ton Seigneur ne t'a pas abandonné »",
-          "correct": false,
-          "feedback": "Les bienfaits sont au dernier verset ! Et le premier ?"
-        },
-        {
-          "text": "« Ton Seigneur ne t'a pas abandonné », puis « parle des bienfaits », puis la lumière du matin",
-          "correct": false,
-          "feedback": "Le nom de la sourate est au tout début ! Lequel ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre de la sourate ad-Duha.",
+      "etapes": [
+        "Par la lumière du matin",
+        "Ton Seigneur ne t'a pas abandonné",
+        "Parle des bienfaits de ton Seigneur"
+      ],
+      "feedback": "Elle s'ouvre sur la lumière du matin et se ferme sur les bienfaits d'Allah."
     }
   ],
   "mission": "Ce soir, raconte à Papa un bienfait d'Allah dans ta journée, comme le dit le dernier verset.",

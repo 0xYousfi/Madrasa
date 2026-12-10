@@ -63,22 +63,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'utilisait le Prophète ﷺ pour se nettoyer les dents ?",
+      "prompt": "Comment s'appelle le petit bâton du Prophète ﷺ pour se nettoyer les dents ?",
       "choices": [
+        {
+          "text": "Le wudu'",
+          "correct": false,
+          "feedback": "Le wudu', ce sont les ablutions. Et le petit bâton pour les dents ?"
+        },
         {
           "text": "Le siwak",
           "correct": true,
-          "feedback": "Oui ! Un petit bâton pour se nettoyer les dents."
+          "feedback": "Oui ! Il l'utilisait souvent."
         },
         {
-          "text": "Une fourchette",
+          "text": "La zakat",
           "correct": false,
-          "feedback": "Non ! Un petit bâton spécial. Comment s'appelle-t-il ?"
-        },
-        {
-          "text": "Rien du tout",
-          "correct": false,
-          "feedback": "Il prenait soin de ses dents ! Avec quoi ?"
+          "feedback": "La zakat, c'est donner aux pauvres. Et le petit bâton pour les dents ?"
         }
       ]
     },

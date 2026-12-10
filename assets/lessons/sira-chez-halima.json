@@ -40,7 +40,7 @@
       {
         "text": "Elle choisit de prendre l'orphelin",
         "correct": true,
-        "feedback": "Oui ! Halima a pris celui que personne ne voulait. Et la baraka est venue chez elle."
+        "feedback": "Oui ! Halima a pris l'orphelin, et la baraka est venue chez elle."
       },
       {
         "text": "Elle attend qu'une autre femme le prenne",
@@ -53,31 +53,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'est-il arrivé à la vieille chamelle de Halima ?",
+      "prompt": "Après que Halima a pris le petit Muhammad ﷺ, qu'est-il arrivé à sa vieille chamelle ?",
       "choices": [
+        {
+          "text": "Elle s'est perdue dans le désert",
+          "correct": false,
+          "feedback": "Elle ne s'est pas perdue. Il s'est passé quelque chose de beau : quoi ?"
+        },
         {
           "text": "Elle s'est remplie de lait",
           "correct": true,
           "feedback": "Oui ! La baraka est venue."
         },
         {
-          "text": "Elle s'est enfuie",
+          "text": "Elle a eu un petit chamelon",
           "correct": false,
-          "feedback": "Non ! Il s'est passé quelque chose de beau. Quoi ?"
-        },
-        {
-          "text": "Rien du tout",
-          "correct": false,
-          "feedback": "Tout a changé ! Qu'est-il arrivé ?"
+          "feedback": "Ce n'est pas ça. Elle n'avait plus de lait… et ensuite ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les nourrices voulaient toutes prendre le petit orphelin.",
-      "vrai": false,
-      "feedback": "C'est faux : aucune ne le prenait. Seule Halima l'a choisi."
+      "prompt": "Au retour, l'ânesse de Halima, si lente à l'aller, dépassait toutes les autres.",
+      "vrai": true,
+      "feedback": "C'est vrai ! La baraka était venue avec le petit Muhammad ﷺ."
     }
   ],
   "mission": "Demain, invite à jouer un enfant qui est resté seul, puis raconte-le à un parent.",

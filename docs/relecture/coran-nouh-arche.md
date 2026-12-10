@@ -16,10 +16,10 @@ Sabr : continuer avec patience.
 - **Valeur :** Sabr, continuer avec patience.
 - **Situation :** {enfant}, tu apprends à faire du vélo avec Papa. Tu tombes, et tes cousins rigolent. Tu as envie de tout arrêter.
 - **Histoire :** Il y a très longtemps, Allah a envoyé le prophète Nouh à son peuple. Pendant très, très longtemps, il les a appelés à adorer Allah seul. Mais peu de gens l'ont écouté. Un jour, Allah lui a demandé de construire un grand bateau : l'arche. Chaque fois que des gens passaient, ils se moquaient de lui. Que va faire Nouh ? Il a continué à construire l'arche. Puis l'eau est venue, du ciel et de la terre. Nouh est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux. Allah les a sauvés. Même si on se moque, je continue.
-- **Question :** « Que fait Nouh quand les gens se moquent de lui ? »
-  - Il arrête de construire l'arche (faux)
+- **Question :** « Que fait Nouh pendant que les gens se moquent de lui ? »
+  - Il construit une grande maison (faux)
   - **Il continue à construire l'arche (bonne réponse)**
-  - Il va construire l'arche en cachette (faux)
+  - Il plante un grand jardin (faux)
 - **Mission :** Aujourd'hui, termine une chose difficile que tu voulais abandonner : un puzzle, un dessin ou un exercice.
 - **Conseil aux parents :** Racontez-lui une fois où vous avez continué malgré les moqueries ou la difficulté. Puis félicitez son effort, pas seulement le résultat.
 - **Illustration :** Un petit vélo posé dans l'herbe d'un parc (aucun personnage).

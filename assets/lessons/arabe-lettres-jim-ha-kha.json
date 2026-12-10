@@ -70,9 +70,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La lettre ح a un point au-dessus.",
-      "vrai": false,
-      "feedback": "C'est faux : ح n'a pas de point. Celle qui a un point au-dessus, c'est خ."
+      "prompt": "Le son de خ frotte un peu dans la gorge, comme dans خُبْز, le pain.",
+      "vrai": true,
+      "feedback": "C'est vrai : khubz, le pain. خ frotte dans la gorge."
     }
   ],
   "mission": "Aujourd'hui, trace ج, ح et خ, et montre à un parent où est le point de chacune.",

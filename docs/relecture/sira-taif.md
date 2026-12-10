@@ -16,10 +16,10 @@ Rahma : pardonner et espérer le bien, même pour ceux qui nous ont fait du mal.
 - **Valeur :** Rahma, pardonner et espérer le bien, même pour ceux qui nous ont fait du mal.
 - **Situation :** {enfant}, au foot, une équipe t'a dit : tu ne joues pas avec nous ! Tu rentres le cœur gros.
 - **Histoire :** Un jour, le Prophète ﷺ est allé à Taïf, une ville près de La Mecque. Il voulait appeler ses habitants à croire en Allah. Mais leur chef a refusé, et les gens l'ont chassé de la ville. Le Prophète ﷺ est reparti, très triste. Alors un nuage est apparu, avec l'ange Jibril. L'ange des montagnes était là aussi. Il a proposé de punir les gens de Taïf. Le Prophète ﷺ a dit non. Il a dit : j'espère que leurs enfants adoreront Allah seul. Il a pardonné, et il a pensé aux enfants de Taïf ! Et plus tard, les gens de Taïf sont devenus musulmans. Comme le Prophète ﷺ, je pardonne et j'espère le bien.
-- **Question :** « Qu'a répondu le Prophète ﷺ à l'ange des montagnes ? »
-  - Punis-les ! (faux)
-  - **Non : j'espère que leurs enfants adoreront Allah (bonne réponse)**
-  - Je ne veux plus jamais parler à personne (faux)
+- **Question :** « Après Taïf, l'ange des montagnes a proposé de punir son peuple. Qu'a répondu le Prophète ﷺ ? »
+  - Il n'a rien répondu à l'ange (faux)
+  - **Il a espéré le bien pour leurs enfants (bonne réponse)**
+  - Il a demandé à revenir plus tard (faux)
 - **Mission :** Aujourd'hui, fais une invocation pour quelqu'un qui t'a fait de la peine : qu'Allah le guide.
 - **Conseil aux parents :** Le Prophète ﷺ a dit que ce fut le jour le plus dur de sa vie (al-Bukhari 3231). On ne détaille pas les pierres lancées : « ils l'ont chassé » suffit. Faites remarquer le choix du pardon : il pense aux enfants de ceux qui l'ont blessé.
 - **Illustration :** Les montagnes de Taïf, et un nuage qui passe au-dessus (aucun personnage).

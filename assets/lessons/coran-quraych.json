@@ -76,9 +76,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dans le Coran, la sourate Quraych vient juste avant al-Fil.",
-      "vrai": false,
-      "feedback": "C'est faux : elle vient juste après al-Fil."
+      "prompt": "Allah nourrissait les Qouraych, et Il les protégeait de la peur.",
+      "vrai": true,
+      "feedback": "C'est vrai : ce sont Ses cadeaux. Et Il leur demande d'adorer le Seigneur de la Kaaba."
     }
   ],
   "mission": "Ce soir, avant de manger, dis : al-hamdu lillah, Allah m'a nourri. Et récite Quraych avec Papa ou Maman.",

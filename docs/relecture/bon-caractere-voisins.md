@@ -17,9 +17,9 @@ Ihsan al-jiwar : être bon avec ses voisins.
 - **Situation :** {enfant}, Maman fait une grande soupe. Elle remplit un bol de plus. Pour qui ?
 - **Histoire :** Le Prophète ﷺ a dit que Jibril lui parlait souvent des voisins. Il insistait tellement ! Le Prophète ﷺ a cru que les voisins allaient même hériter. Il a dit aussi : le croyant ne fait pas de mal à son voisin. Il a conseillé à Abou Dharr : quand tu fais une soupe, ajoute de l'eau. Puis offre-en à tes voisins ! Un bol de soupe, un bonjour, du calme le soir : voilà un bon voisin ! Avec mes voisins, je fais le bien, comme le Prophète ﷺ l'a demandé.
 - **Question :** « Que conseille le Prophète ﷺ quand on fait une soupe ? »
-  - La manger tout seul (faux)
+  - En garder pour le lendemain (faux)
+  - En offrir seulement à ses amis (faux)
   - **Ajouter de l'eau et en offrir aux voisins (bonne réponse)**
-  - La jeter (faux)
 - **Mission :** Aujourd'hui, dis bonjour à un voisin avec un grand sourire. Et propose à Maman de lui apporter quelque chose de bon.
 - **Conseil aux parents :** Les voisins non musulmans sont aussi des voisins. Un plat partagé, un mot pour un voisin âgé, du calme le soir : votre enfant apprend l'islam en le voyant vivre dans l'immeuble.
 - **Illustration :** Un bol de soupe fumant posé devant la porte d'un voisin (aucun personnage).

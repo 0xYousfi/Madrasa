@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a fait le Prophète ﷺ avec ceux qui lui avaient fait du mal ?",
+    "prompt": "Les gens de La Mecque avaient peur. Qu'a fait le Prophète ﷺ ?",
     "choices": [
       {
-        "text": "Il les a punis",
+        "text": "Il leur a raconté la Hijra",
         "correct": false,
-        "feedback": "Il aurait pu ! Mais il a choisi autre chose. Quoi ?"
+        "feedback": "Il ne leur a pas raconté d'histoire. Qu'a-t-il choisi de faire ?"
       },
       {
         "text": "Il leur a pardonné",
         "correct": true,
-        "feedback": "Oui ! Il a dit : allez, vous êtes libres."
+        "feedback": "Oui ! Il leur a pardonné, même après des années de mal."
       },
       {
-        "text": "Il les a chassés de La Mecque",
+        "text": "Il est reparti sans leur parler",
         "correct": false,
-        "feedback": "Personne n'a été chassé. Qu'a-t-il fait ?"
+        "feedback": "Il leur a parlé ! Et il a choisi quelque chose de très beau. Quoi ?"
       }
     ]
   },
@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que disait le Prophète ﷺ en faisant tomber les idoles ?",
+      "prompt": "Que disait le Prophète ﷺ en faisant tomber les idoles, à La Mecque ?",
       "choices": [
         {
           "text": "La vérité est venue, le faux a disparu",
@@ -71,23 +71,23 @@
           "feedback": "Oui ! Autour de la Kaaba."
         },
         {
-          "text": "Je suis le plus fort",
+          "text": "Ne sois pas triste, Allah est avec nous",
           "correct": false,
-          "feedback": "Non ! Que disait-il ?"
+          "feedback": "Ça, il l'a dit à Abou Bakr, dans la grotte ! Et devant les idoles ?"
         },
         {
-          "text": "Rien",
+          "text": "Avec la difficulté vient la facilité",
           "correct": false,
-          "feedback": "Il disait quelque chose ! Quoi ?"
+          "feedback": "C'est un verset d'ach-Charh ! Devant les idoles, il parlait de la vérité."
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ est entré à La Mecque en combattant.",
-      "vrai": false,
-      "feedback": "C'est faux : il était venu avec une grande armée, mais il est entré sans combattre."
+      "prompt": "Le Prophète ﷺ est venu à La Mecque avec une grande armée.",
+      "vrai": true,
+      "feedback": "C'est vrai : une grande armée. Et pourtant, il a choisi de pardonner."
     }
   ],
   "mission": "Aujourd'hui, si tu gagnes un jeu, ne te moque pas de l'autre. Félicite-le pour sa partie.",

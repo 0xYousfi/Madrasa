@@ -16,10 +16,10 @@ Statut : brouillon, en attente du comité.
 - **Valeur :** 'Afw, pardonner, même quand on a gagné.
 - **Situation :** {enfant}, ton cousin te taquine toute la journée. Le soir, tu gagnes la partie de cartes contre lui !
 - **Histoire :** Des années après la Hijra, le Prophète ﷺ est revenu à La Mecque. Il était venu avec une grande armée, mais il est entré sans combattre. Autour de la Kaaba, il y avait des idoles. Le Prophète ﷺ les a fait tomber. Il disait : la vérité est venue, le faux a disparu. Puis il a parlé aux gens de La Mecque. Beaucoup lui avaient fait du mal, pendant des années. Ils avaient peur. Il leur a demandé : que pensez-vous que je vais faire ? Puis il a dit : allez, vous êtes libres ! Il leur a pardonné. Même quand c'est moi qui gagne, je choisis de pardonner.
-- **Question :** « Qu'a fait le Prophète ﷺ avec ceux qui lui avaient fait du mal ? »
-  - Il les a punis (faux)
+- **Question :** « Les gens de La Mecque avaient peur. Qu'a fait le Prophète ﷺ ? »
+  - Il leur a raconté la Hijra (faux)
   - **Il leur a pardonné (bonne réponse)**
-  - Il les a chassés de La Mecque (faux)
+  - Il est reparti sans leur parler (faux)
 - **Mission :** Aujourd'hui, si tu gagnes un jeu, ne te moque pas de l'autre. Félicite-le pour sa partie.
 - **Conseil aux parents :** La phrase « allez, vous êtes libres » vient d'Ibn Hicham : le comité en vérifie la chaîne. Le fait du pardon général est bien connu. Faites le lien avec Youssouf (niveau 4) et Taïf : le Prophète ﷺ pardonne quand il est le plus faible, et aussi quand il est le plus fort.
 - **Illustration :** La Kaaba au matin, dans une lumière douce (aucun personnage).

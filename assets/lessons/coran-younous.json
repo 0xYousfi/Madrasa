@@ -38,9 +38,9 @@
     "prompt": "Qu'a fait Younous dans le ventre du poisson ?",
     "choices": [
       {
-        "text": "Il a dormi",
+        "text": "Il est monté sur un bateau",
         "correct": false,
-        "feedback": "Il a fait quelque chose de bien plus fort ! Quoi ?"
+        "feedback": "Le bateau, c'était avant ! Et dans le noir, dans le poisson ?"
       },
       {
         "text": "Il a invoqué Allah",
@@ -48,9 +48,9 @@
         "feedback": "Oui ! Même dans le noir, Allah l'a entendu et l'a sauvé."
       },
       {
-        "text": "Il a crié contre le poisson",
+        "text": "Il a mangé des dattes",
         "correct": false,
-        "feedback": "Il ne s'est pas fâché contre le poisson. Vers qui s'est-il tourné ?"
+        "feedback": "Les dattes, c'est l'histoire de Maryam ! Et Younous, dans le noir ?"
       }
     ]
   },
@@ -66,23 +66,23 @@
           "feedback": "Oui ! Et un énorme poisson l'a avalé."
         },
         {
-          "text": "Il voulait nager",
+          "text": "Le bateau s'était cassé",
           "correct": false,
-          "feedback": "Non ! Que s'est-il passé ?"
+          "feedback": "Le bateau n'était pas cassé, il était trop chargé. Qu'a-t-on fait alors ?"
         },
         {
-          "text": "Il cherchait un trésor",
+          "text": "Il voulait rejoindre une île",
           "correct": false,
-          "feedback": "Non ! Que s'est-il passé ?"
+          "feedback": "Le bateau était trop chargé : qu'a-t-on fait alors ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Après le poisson, Younous est retourné vers les siens, et ils ont cru.",
+      "prompt": "Après le poisson, Allah a envoyé Younous vers cent mille personnes, ou plus. Elles ont cru.",
       "vrai": true,
-      "feedback": "C'est vrai : toute sa ville a cru."
+      "feedback": "C'est vrai : le Coran dit cent mille, ou plus. Et elles ont cru."
     }
   ],
   "mission": "Ce soir, apprends l'invocation de Younous avec Papa ou Maman : la ilaha illa anta, soubhanaka.",

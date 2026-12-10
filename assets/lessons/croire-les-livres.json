@@ -73,31 +73,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quel livre Allah a-t-Il donné à Moussa ?",
+      "prompt": "À quel prophète Allah a-t-Il donné le Zabour ?",
       "choices": [
         {
-          "text": "La Tawrat",
+          "text": "Moussa",
+          "correct": false,
+          "feedback": "Moussa a reçu la Tawrat. Le Zabour, c'est pour un autre prophète : lequel ?"
+        },
+        {
+          "text": "Dawoud",
           "correct": true,
-          "feedback": "Oui ! À Dawoud, le Zabour ; à 'Issa, l'Injil."
+          "feedback": "Oui ! À Dawoud le Zabour, à Moussa la Tawrat, à 'Issa l'Injil."
         },
         {
-          "text": "Le Coran",
+          "text": "'Issa",
           "correct": false,
-          "feedback": "Le Coran, c'est pour Muhammad ﷺ ! Et pour Moussa ?"
-        },
-        {
-          "text": "L'Injil",
-          "correct": false,
-          "feedback": "L'Injil, c'est pour 'Issa ! Et pour Moussa ?"
+          "feedback": "'Issa a reçu l'Injil. Et le Zabour ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Coran est descendu d'un seul coup, en une fois.",
-      "vrai": false,
-      "feedback": "C'est faux : Jibril l'apportait petit à petit, verset après verset."
+      "prompt": "Jibril a apporté le Coran au Prophète ﷺ petit à petit, par parties.",
+      "vrai": true,
+      "feedback": "C'est vrai : Jibril l'apportait petit à petit, par parties."
     }
   ],
   "mission": "Aujourd'hui, redis à un parent les quatre livres, et à qui Allah les a donnés.",

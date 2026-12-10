@@ -30,22 +30,22 @@
     }
   ],
   "question": {
-    "prompt": "Qui a été la première à croire au Prophète ﷺ ?",
+    "prompt": "Qui a cru en premier au Prophète ﷺ ?",
     "choices": [
-      {
-        "text": "Khadija",
-        "correct": true,
-        "feedback": "Oui ! Khadija, sa femme, a été la première à croire."
-      },
       {
         "text": "Abou Bakr",
         "correct": false,
-        "feedback": "Abou Bakr a cru très tôt, et il a appelé ses amis. Mais quelqu'un a cru avant lui : qui ?"
+        "feedback": "Abou Bakr a cru très tôt, et il a appelé ses amis. Mais quelqu'un de la maison a cru avant lui : qui ?"
       },
       {
         "text": "Ali",
         "correct": false,
-        "feedback": "Ali, l'enfant, a cru très tôt. Mais une personne de sa maison a cru avant lui : qui ?"
+        "feedback": "Ali, l'enfant, a cru très tôt. Mais quelqu'un a cru avant lui : qui ?"
+      },
+      {
+        "text": "Khadija",
+        "correct": true,
+        "feedback": "Oui ! Khadija, sa femme, a été la première à croire."
       }
     ]
   },
@@ -63,7 +63,7 @@
         {
           "text": "Sur la place du marché",
           "correct": false,
-          "feedback": "Non, c'était en cachette ! Où ?"
+          "feedback": "Le marché, tout le monde les aurait vus ! Ils se cachaient dans une maison : laquelle ?"
         },
         {
           "text": "Dans la grotte de Hira",

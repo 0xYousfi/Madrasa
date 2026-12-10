@@ -17,9 +17,9 @@ Iman : ce qui compte, c'est la foi, pas la famille ou le rang.
 - **Situation :** {enfant}, à l'école, un grand se vante. Il dit : mon père est le directeur !
 - **Histoire :** Un jour, le Prophète ﷺ est monté sur la colline d'as-Safa. Il a appelé tous les gens de La Mecque. Il leur a demandé : si je vous disais qu'une armée arrive, me croiriez-vous ? Ils ont répondu : oui, tu n'as jamais menti ! Alors il les a appelés à croire en Allah. Mais son oncle, Abou Lahab, a dit une parole méchante. Puis il est parti. Alors Allah a révélé la sourate al-Masad. Elle annonce qu'Abou Lahab ne gagnera rien à combattre la vérité. Être l'oncle du Prophète ﷺ ne l'a pas aidé. Ce qui compte, c'est la foi et les bonnes actions.
 - **Question :** « Pourquoi Abou Lahab n'a-t-il rien gagné, même s'il était l'oncle du Prophète ﷺ ? »
-  - Parce qu'il n'était pas assez riche (faux)
-  - **Parce que ce qui compte, c'est la foi (bonne réponse)**
-  - Parce qu'il habitait loin (faux)
+  - Parce qu'il n'avait pas assez d'argent (faux)
+  - **Parce qu'il n'a pas cru en Allah (bonne réponse)**
+  - Parce qu'il habitait trop loin (faux)
 - **Mission :** Aujourd'hui, fais une bonne action sans dire à personne qui tu es ni ce que tu as.
 - **Conseil aux parents :** Cette sourate parle d'un oncle du Prophète ﷺ ennemi de l'islam : restez sur l'idée principale, sans insister sur la punition. Le Prophète ﷺ a dit à sa propre fille Fatima qu'il ne pouvait rien pour elle auprès d'Allah (al-Bukhari 2753) : chacun avance par sa foi.
 - **Illustration :** La colline d'as-Safa à La Mecque, au matin (aucun personnage).

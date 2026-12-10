@@ -38,19 +38,19 @@
     "prompt": "Que dit-on quand on éternue ?",
     "choices": [
       {
+        "text": "Yarhamouka Llah",
+        "correct": false,
+        "feedback": "Ça, c'est la réponse de celui qui t'entend ! Et toi, qui éternues ?"
+      },
+      {
+        "text": "Bismillah",
+        "correct": false,
+        "feedback": "Bismillah, c'est pour commencer ! Et quand on éternue ?"
+      },
+      {
         "text": "Al-hamdou lillah",
         "correct": true,
         "feedback": "Oui ! Et celui qui t'entend répond : yarhamouka Llah."
-      },
-      {
-        "text": "Bon appétit",
-        "correct": false,
-        "feedback": "Ça, c'est pour le repas ! Que dit-on en éternuant ?"
-      },
-      {
-        "text": "Rien du tout",
-        "correct": false,
-        "feedback": "Il y a une belle parole à dire ! Laquelle ?"
       }
     ]
   },
@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que répond-on à celui qui a dit « yarhamouka Llah » ?",
+      "prompt": "Tu as éternué. Quelqu'un te dit « yarhamouka Llah ». Que lui réponds-tu ?",
       "choices": [
         {
           "text": "Yahdikoumou Llah",
@@ -68,12 +68,12 @@
         {
           "text": "Bismillah",
           "correct": false,
-          "feedback": "Non ! Que répond-on ?"
+          "feedback": "Bismillah, c'est pour commencer ! On lui souhaite qu'Allah le guide. Comment ?"
         },
         {
-          "text": "Rien",
+          "text": "Al-hamdou lillah",
           "correct": false,
-          "feedback": "Il y a une belle réponse ! Laquelle ?"
+          "feedback": "Tu l'as déjà dit en éternuant ! Que réponds-tu maintenant ?"
         }
       ]
     },

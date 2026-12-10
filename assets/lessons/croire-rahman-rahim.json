@@ -38,19 +38,19 @@
     "prompt": "Allah a envoyé une seule part de Sa miséricorde sur la terre. Combien en a-t-Il gardé ?",
     "choices": [
       {
-        "text": "Aucune",
+        "text": "Cinquante",
         "correct": false,
-        "feedback": "Allah n'a rien perdu de Sa miséricorde ! Souviens-toi des cent parts."
+        "feedback": "Plus que ça ! Souviens-toi : cent parts, et une seule sur la terre. Combien auprès d'Allah ?"
+      },
+      {
+        "text": "Quatre-vingts",
+        "correct": false,
+        "feedback": "Presque ! Cent parts, et une seule sur la terre. Combien auprès d'Allah ?"
       },
       {
         "text": "Quatre-vingt-dix-neuf",
         "correct": true,
         "feedback": "Oui ! Une seule part sur la terre, et quatre-vingt-dix-neuf auprès d'Allah."
-      },
-      {
-        "text": "Une seule",
-        "correct": false,
-        "feedback": "Une seule part est descendue sur la terre. Et combien sont restées auprès d'Allah ?"
       }
     ]
   },
@@ -61,19 +61,19 @@
       "prompt": "Quels deux beaux noms d'Allah dit-on dans Bismillah ?",
       "choices": [
         {
+          "text": "Al-Kawthar et al-'Asr",
+          "correct": false,
+          "feedback": "Ce sont des noms de sourates ! Dans Bismillah, on dit deux noms qui parlent de miséricorde : lesquels ?"
+        },
+        {
           "text": "Ar-Rahman et ar-Rahim",
           "correct": true,
-          "feedback": "Oui ! Ils parlent de Sa miséricorde."
+          "feedback": "Oui ! Ils parlent tous les deux de Sa miséricorde."
         },
         {
           "text": "Al-Amin et as-Sadiq",
           "correct": false,
-          "feedback": "Non ! Ce sont deux noms d'Allah. Lesquels ?"
-        },
-        {
-          "text": "Il n'y en a pas",
-          "correct": false,
-          "feedback": "Il y en a deux ! Lesquels ?"
+          "feedback": "Al-Amin, c'est un surnom du Prophète ﷺ ! Dans Bismillah, on dit deux noms d'Allah : lesquels ?"
         }
       ]
     },

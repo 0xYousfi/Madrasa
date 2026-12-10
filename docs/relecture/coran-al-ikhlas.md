@@ -16,10 +16,10 @@ Tawhid : aimer la sourate qui décrit Allah.
 - **Valeur :** Tawhid, aimer la sourate qui décrit Allah.
 - **Situation :** {enfant}, dans la voiture, tu entends Papa réciter une toute petite sourate. Une fois, deux fois, trois fois. « Pourquoi tu la répètes ? »
 - **Histoire :** Papa récitait al-Ikhlas, une sourate de quatre versets. Elle dit qui est Allah : Il est Un, et rien ne Lui est égal. Le Prophète ﷺ a dit qu'elle vaut le tiers du Coran ! Un jour, un compagnon dirigeait la prière de ses amis. À chaque prière, il terminait par al-Ikhlas. Ses amis l'ont raconté au Prophète ﷺ. Il a dit : demandez-lui pourquoi. Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter. Que va dire le Prophète ﷺ ? Il a dit : annoncez-lui qu'Allah l'aime ! Al-Ikhlas : je la récite avec amour.
-- **Question :** « Pourquoi le compagnon récitait-il al-Ikhlas à chaque prière ? »
+- **Question :** « Pourquoi le compagnon terminait-il sa récitation par al-Ikhlas ? »
   - Parce que c'était la seule sourate qu'il connaissait (faux)
   - **Parce qu'elle parle d'Allah et qu'il aimait la réciter (bonne réponse)**
-  - Parce qu'elle est courte et qu'il voulait finir vite (faux)
+  - Parce qu'elle raconte l'histoire d'un prophète (faux)
 - **Mission :** Aujourd'hui, récite al-Ikhlas trois fois avec un parent.
 - **Conseil aux parents :** Récitez-la avec lui un verset à la fois. Puis demandez : « Que dit cette sourate sur Allah ? » Reprenez la leçon « Allah est Unique » s'il hésite.
 - **Illustration :** L'intérieur d'une voiture, une route et un ciel bleu par le pare-brise (aucun personnage).

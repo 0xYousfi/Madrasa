@@ -38,14 +38,14 @@
         "feedback": "Presque ! Celle-là, on la dit le soir, en se couchant. Et le matin ?"
       },
       {
-        "text": "Al-hamdou lillah, merci à Allah de nous avoir rendu la vie",
+        "text": "Al-hamdou lillahi lladhi ahyana",
         "correct": true,
-        "feedback": "Bravo ! Le matin, on remercie Allah de nous avoir réveillés."
+        "feedback": "Bravo ! On remercie Allah de nous avoir rendu la vie après le sommeil."
       },
       {
-        "text": "Rien, on se lève vite",
+        "text": "Bismillah ar-Rahman ar-Rahim",
         "correct": false,
-        "feedback": "On est parfois pressé le matin ! Mais il y a une petite phrase pour remercier Allah. Laquelle ?"
+        "feedback": "Ça, c'est pour commencer. Le matin, on remercie Allah : comment ?"
       }
     ]
   },
@@ -56,28 +56,28 @@
       "prompt": "Où le Prophète ﷺ posait-il sa main pour dormir ?",
       "choices": [
         {
+          "text": "Sur son cœur",
+          "correct": false,
+          "feedback": "Ce n'est pas là. Pense à ta tête sur l'oreiller : où mettait-il sa main ?"
+        },
+        {
           "text": "Sous sa joue",
           "correct": true,
           "feedback": "Oui ! Puis il disait : Bismika Allahoumma."
         },
         {
-          "text": "Sur sa tête",
+          "text": "Sur son front",
           "correct": false,
-          "feedback": "Non ! Où la posait-il ?"
-        },
-        {
-          "text": "Dans sa poche",
-          "correct": false,
-          "feedback": "Non ! Où la posait-il ?"
+          "feedback": "Ce n'est pas là. Pense à ta tête sur l'oreiller : où mettait-il sa main ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le sommeil ressemble à une petite mort.",
+      "prompt": "Le soir, en se couchant, le Prophète ﷺ disait : Bismika Allahoumma amoutou wa ahya.",
       "vrai": true,
-      "feedback": "C'est vrai : on ne voit plus, on n'entend plus. Et Allah nous rend la vie le matin."
+      "feedback": "C'est vrai ! Et le matin, il remerciait Allah : al-hamdou lillah."
     }
   ],
   "mission": "Ce soir et demain matin, dis les deux invocations avec un parent.",

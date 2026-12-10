@@ -43,19 +43,19 @@
     "prompt": "Pourquoi Houd parle-t-il des troupeaux, des jardins et des sources ?",
     "choices": [
       {
-        "text": "Pour que son peuple se souvienne qu'ils viennent d'Allah",
-        "correct": true,
-        "feedback": "Oui ! Se souvenir d'un cadeau, c'est le premier pas pour dire merci à Allah."
-      },
-      {
-        "text": "Pour qu'on lui en donne une partie",
+        "text": "Pour leur apprendre à cultiver la terre",
         "correct": false,
-        "feedback": "Non : Houd ne demandait aucun salaire. Alors, que voulait-il ?"
+        "feedback": "Houd ne parlait pas de culture ! Il voulait qu'ils pensent à Celui qui donne. Qui ?"
       },
       {
         "text": "Pour leur montrer qu'ils étaient plus forts que les autres",
         "correct": false,
         "feedback": "Ils étaient forts, c'est vrai ! Mais qui leur avait donné cette force ?"
+      },
+      {
+        "text": "Pour que son peuple se souvienne qu'ils viennent d'Allah",
+        "correct": true,
+        "feedback": "Oui ! Se souvenir d'un cadeau, c'est le premier pas pour dire merci à Allah."
       }
     ]
   },
@@ -63,22 +63,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qui Allah a-t-Il sauvé, par Sa miséricorde ?",
+      "prompt": "Qui était Houd pour le peuple des 'Ad ?",
       "choices": [
         {
-          "text": "Houd et ceux qui croyaient avec lui",
+          "text": "Un homme de leur peuple, leur frère",
           "correct": true,
-          "feedback": "Oui ! Allah a sauvé Houd et les croyants."
+          "feedback": "Oui ! Allah leur a envoyé l'un des leurs : leur frère."
         },
         {
-          "text": "Houd, tout seul",
+          "text": "Un roi venu d'un pays lointain",
           "correct": false,
-          "feedback": "Pas seulement lui. Certains avaient cru avec lui. Qui encore ?"
+          "feedback": "Houd n'était pas un roi étranger. Il venait de chez eux. Qui était-il pour eux ?"
         },
         {
-          "text": "Les troupeaux et les jardins",
+          "text": "Un ange descendu du ciel",
           "correct": false,
-          "feedback": "Non. Souviens-toi : Allah a sauvé des personnes. Lesquelles ?"
+          "feedback": "Houd était un homme. Il venait de leur peuple : qui était-il pour eux ?"
         }
       ]
     },
@@ -95,43 +95,32 @@
         {
           "text": "Le peuple de Moussa",
           "correct": false,
-          "feedback": "Non. Pense au grand bateau. Quel prophète l'a construit ?"
+          "feedback": "Pense au grand bateau. Quel prophète l'a construit ?"
         },
         {
           "text": "Le peuple d'Issa",
           "correct": false,
-          "feedback": "Non. Pense au grand bateau. Quel prophète l'a construit ?"
+          "feedback": "Pense au grand bateau. Quel prophète l'a construit ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Houd demandait un salaire à son peuple pour ses conseils.",
-      "vrai": false,
-      "feedback": "C'est faux : il ne leur demandait aucun salaire. Il voulait seulement leur bien."
+      "prompt": "Houd ne demandait aucun salaire à son peuple.",
+      "vrai": true,
+      "feedback": "C'est vrai : il ne leur demandait aucun salaire."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
       "prompt": "Remets l'histoire de Houd dans l'ordre.",
-      "choices": [
-        {
-          "text": "Les 'Ad reçoivent des cadeaux, Houd les appelle, puis Allah sauve les croyants",
-          "correct": true,
-          "feedback": "Oui ! Les cadeaux, l'appel de Houd, puis le salut par la miséricorde d'Allah."
-        },
-        {
-          "text": "Houd appelle les 'Ad, Allah sauve les croyants, puis les 'Ad reçoivent des cadeaux",
-          "correct": false,
-          "feedback": "Houd leur rappelait des cadeaux qu'ils avaient déjà. Qu'est-ce qui vient en premier ?"
-        },
-        {
-          "text": "Allah sauve les croyants, puis Houd appelle les 'Ad",
-          "correct": false,
-          "feedback": "Le salut vient à la fin de l'histoire. Que fait Houd avant ?"
-        }
-      ]
+      "etapes": [
+        "Allah donne des cadeaux aux 'Ad",
+        "Houd appelle à adorer Allah seul",
+        "Allah sauve Houd et les croyants"
+      ],
+      "feedback": "D'abord les cadeaux, puis l'appel de Houd. À la fin, Allah sauve les croyants, par Sa miséricorde."
     }
   ],
   "mission": "Ce soir, avec Papa ou Maman, cite trois cadeaux d'Allah reçus aujourd'hui. Pour chacun, dis : al-hamdou lillah.",

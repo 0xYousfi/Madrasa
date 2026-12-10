@@ -41,22 +41,22 @@
     }
   ],
   "question": {
-    "prompt": "Que répond la sourate al-Kafirun au marché des chefs de Quraych ?",
+    "prompt": "Ton voisin n'a pas la même religion que toi. Il t'invite à jouer au ballon. Que fais-tu ?",
     "choices": [
       {
-        "text": "D'accord, on échange",
-        "correct": false,
-        "feedback": "Non ! La sourate dit autre chose. Qui adore-t-on ?"
-      },
-      {
-        "text": "Je n'adore qu'Allah",
+        "text": "Je joue avec lui, gentiment",
         "correct": true,
-        "feedback": "Oui ! On n'adore qu'Allah, et on fait le bien avec tous."
+        "feedback": "Oui ! Je n'adore qu'Allah, et je reste juste et bon avec lui."
       },
       {
-        "text": "Je ne vous parle plus jamais",
+        "text": "Je refuse de jouer avec lui",
         "correct": false,
-        "feedback": "La sourate ne dit pas cela : avec tout le monde, on reste juste et bon."
+        "feedback": "La sourate dit : à vous votre religion, et à moi ma religion. Et avec ce voisin, on reste juste et bon. Que fais-tu ?"
+      },
+      {
+        "text": "Je joue, mais je me moque de lui",
+        "correct": false,
+        "feedback": "Se moquer blesse. Avec ce voisin, on reste juste et bon. Que fais-tu ?"
       }
     ]
   },
@@ -67,19 +67,19 @@
       "prompt": "Comment finit la sourate al-Kafirun ?",
       "choices": [
         {
+          "text": "Dis : Il est Allah, Unique",
+          "correct": false,
+          "feedback": "Ça, c'est le début d'al-Ikhlas ! Et la fin d'al-Kafirun ?"
+        },
+        {
           "text": "À vous votre religion, et à moi ma religion",
           "correct": true,
           "feedback": "Oui ! On n'adore qu'Allah, sans mélange."
         },
         {
-          "text": "Adorons les idoles ensemble",
+          "text": "Au nom d'Allah, ar-Rahman, ar-Rahim",
           "correct": false,
-          "feedback": "Au contraire ! Comment finit-elle ?"
-        },
-        {
-          "text": "Il n'y a pas de fin",
-          "correct": false,
-          "feedback": "Si ! Comment finit-elle ?"
+          "feedback": "Ça, c'est Bismillah, au début des sourates ! Et la fin d'al-Kafirun ?"
         }
       ]
     },

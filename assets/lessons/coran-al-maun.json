@@ -29,19 +29,19 @@
     "prompt": "Que veut dire al-Ma'un ?",
     "choices": [
       {
+        "text": "Les grands cadeaux qu'on offre",
+        "correct": false,
+        "feedback": "Pas de grands cadeaux : de toutes petites choses ! Lesquelles ?"
+      },
+      {
         "text": "Les petites choses qu'on se prête",
         "correct": true,
         "feedback": "Oui ! Un seau, une marmite, une gomme : on les prête volontiers."
       },
       {
-        "text": "Un grand trésor",
+        "text": "Les prières qu'on fait la nuit",
         "correct": false,
-        "feedback": "Pas un trésor : quelque chose de tout petit ! Quoi ?"
-      },
-      {
-        "text": "Une montagne",
-        "correct": false,
-        "feedback": "Rien d'aussi grand ! Pense aux petites aides."
+        "feedback": "La sourate parle de prière, mais son nom veut dire autre chose. Pense aux petites aides !"
       }
     ]
   },
@@ -49,22 +49,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien de versets a la sourate al-Ma'un ?",
+      "prompt": "Dans la sourate al-Ma'un, qui est repoussé ?",
       "choices": [
         {
-          "text": "Sept",
+          "text": "L'orphelin",
           "correct": true,
-          "feedback": "Oui ! Sept versets."
+          "feedback": "Oui ! Ils repoussent l'orphelin, et oublient le pauvre."
         },
         {
-          "text": "Trois",
+          "text": "Le voyageur",
           "correct": false,
-          "feedback": "Trois, c'est al-Kawthar ! Et al-Ma'un ?"
+          "feedback": "La sourate parle d'un enfant qui n'a plus son papa. Qui ?"
         },
         {
-          "text": "Cent",
+          "text": "Le vieux voisin",
           "correct": false,
-          "feedback": "Bien moins ! Combien ?"
+          "feedback": "Regarde bien : la sourate parle d'un enfant qui n'a plus son papa. Qui ?"
         }
       ]
     },

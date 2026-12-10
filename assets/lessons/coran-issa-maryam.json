@@ -38,19 +38,19 @@
     "prompt": "Qu'a dit le bébé Issa quand il a parlé ?",
     "choices": [
       {
+        "text": "Ô mon père, j'ai vu onze étoiles",
+        "correct": false,
+        "feedback": "Ça, c'est Youssouf, qui parlait à son père ! Et le bébé Issa ?"
+      },
+      {
         "text": "Je suis le serviteur d'Allah",
         "correct": true,
         "feedback": "Oui ! Issa est le serviteur d'Allah et Son prophète."
       },
       {
-        "text": "J'ai faim",
+        "text": "Allah est avec nous",
         "correct": false,
-        "feedback": "Le premier mot d'Issa était bien plus important ! Qu'a-t-il dit ?"
-      },
-      {
-        "text": "Il n'a rien dit",
-        "correct": false,
-        "feedback": "Il a parlé, c'est un miracle ! Qu'a-t-il dit ?"
+        "feedback": "Ça, c'est une parole de la Hijra ! Le bébé Issa a dit quelque chose de plus important."
       }
     ]
   },
@@ -68,12 +68,12 @@
         {
           "text": "Un olivier",
           "correct": false,
-          "feedback": "Non ! Sous quel arbre ?"
+          "feedback": "Allah lui a dit de manger les fruits de cet arbre : des dattes. Quel arbre ?"
         },
         {
           "text": "Un pommier",
           "correct": false,
-          "feedback": "Non ! Sous quel arbre ?"
+          "feedback": "Allah lui a dit de manger les fruits de cet arbre : des dattes. Quel arbre ?"
         }
       ]
     },

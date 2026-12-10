@@ -19,7 +19,7 @@ Raja' : garder espoir : avec la difficulté vient la facilité.
 - **Question :** « Pourquoi peux-tu remonter sur ton vélo sans perdre courage ? »
   - Parce que le vélo deviendra facile tout seul, sans essayer (faux)
   - **Parce qu'Allah dit : avec la difficulté vient la facilité (bonne réponse)**
-  - Parce qu'Allah dit : la facilité vient d'abord, puis la difficulté (faux)
+  - Parce que ton vélo est tout neuf (faux)
 - **Mission :** Cette semaine, quand une chose est difficile, dis « Avec la difficulté vient la facilité », et essaie encore. Chaque soir, raconte-le à Papa.
 - **Conseil aux parents :** Rappelez à votre enfant une chose difficile devenue facile : marcher, lire une lettre, nager. Ach-Charh suit ad-Duha : récitez-les à la suite, un ou deux versets par jour. Le premier verset parle d'un cœur ouvert au bien : pas besoin d'en dire plus.
 - **Illustration :** Un petit vélo couché dans l'herbe, au soleil, ses petites roues posées à côté (aucun personnage).

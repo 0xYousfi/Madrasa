@@ -58,9 +58,9 @@
         "feedback": "Oui ! On écoute l'imam, sans parler."
       },
       {
-        "text": "On joue avec ses chaussures",
+        "text": "On récite le Coran à voix haute",
         "correct": false,
-        "feedback": "Les chaussures attendent dehors ! Que fait-on pendant la khoutba ?"
+        "feedback": "Réciter, c'est très bien, mais pas pendant la khoutba. Que fait-on pendant que l'imam parle ?"
       }
     ]
   },

@@ -38,19 +38,19 @@
     "prompt": "Pourquoi Allah a-t-Il pardonné à l'homme du puits ?",
     "choices": [
       {
+        "text": "Parce qu'il était descendu boire au puits",
+        "correct": false,
+        "feedback": "Il a bu, c'est vrai ! Mais qu'a-t-il fait ensuite, pour un autre ?"
+      },
+      {
         "text": "Parce qu'il a fait boire un chien assoiffé",
         "correct": true,
-        "feedback": "Oui ! Il a eu pitié du chien, et Allah l'a remercié."
+        "feedback": "Oui ! Il a fait boire le chien ; Allah l'a remercié et lui a pardonné."
       },
       {
-        "text": "Parce qu'il courait très vite",
+        "text": "Parce qu'il marchait depuis longtemps",
         "correct": false,
-        "feedback": "La vitesse n'y est pour rien ! Qu'a-t-il fait pour le chien ?"
-      },
-      {
-        "text": "Parce qu'il a trouvé un trésor",
-        "correct": false,
-        "feedback": "Il n'y avait pas de trésor, seulement de l'eau. Qu'a-t-il fait ?"
+        "feedback": "Il marchait, c'est vrai. Mais qui a-t-il vu en remontant du puits ?"
       }
     ]
   },
@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Avec quoi l'homme a-t-il donné à boire au chien ?",
+      "prompt": "Avec quoi l'homme du puits a-t-il donné à boire au chien ?",
       "choices": [
         {
           "text": "Avec sa chaussure",
@@ -68,12 +68,12 @@
         {
           "text": "Avec un seau",
           "correct": false,
-          "feedback": "Non ! Il n'avait pas de seau. Avec quoi ?"
+          "feedback": "Il a pris autre chose : quelque chose qu'il portait aux pieds. Quoi ?"
         },
         {
           "text": "Avec ses mains",
           "correct": false,
-          "feedback": "Non ! Avec quoi ?"
+          "feedback": "Il a pris autre chose : quelque chose qu'il portait aux pieds. Quoi ?"
         }
       ]
     },

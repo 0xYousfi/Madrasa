@@ -43,19 +43,19 @@
     "prompt": "À quoi servent les étoiles, d'après le Coran ?",
     "choices": [
       {
-        "text": "À décorer le ciel et à trouver son chemin",
+        "text": "À compter les jours et les mois",
+        "correct": false,
+        "feedback": "Pas d'après ces versets ! Pense aux lampes et aux voyageurs."
+      },
+      {
+        "text": "À décorer le ciel et à guider",
         "correct": true,
         "feedback": "Oui ! Des lampes dans la nuit, et des repères pour les voyageurs."
       },
       {
-        "text": "À rien du tout",
+        "text": "À annoncer la pluie et le vent",
         "correct": false,
-        "feedback": "Rien n'est inutile dans la création d'Allah ! À quoi servent-elles ?"
-      },
-      {
-        "text": "À faire du bruit la nuit",
-        "correct": false,
-        "feedback": "Les étoiles sont silencieuses ! À quoi servent-elles ?"
+        "feedback": "Pas d'après ces versets ! Pense à la nuit, et à ceux qui cherchent leur chemin."
       }
     ]
   },
@@ -63,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Avec quoi Allah a-t-Il orné le ciel le plus proche ?",
+      "prompt": "Une nuit, qu'a fait le Prophète ﷺ en se levant ?",
       "choices": [
         {
-          "text": "Avec des lampes",
+          "text": "Il a regardé le ciel et récité un verset",
           "correct": true,
-          "feedback": "Oui ! Les étoiles décorent la nuit."
+          "feedback": "Oui ! Un verset sur la création des cieux et de la terre."
         },
         {
-          "text": "Avec des fleurs",
+          "text": "Il a compté les étoiles une par une",
           "correct": false,
-          "feedback": "Non ! Avec quoi ?"
+          "feedback": "Il a regardé le ciel, et il a dit quelque chose. Quoi ?"
         },
         {
-          "text": "Avec de la peinture",
+          "text": "Il a réveillé ses compagnons pour voyager",
           "correct": false,
-          "feedback": "Non ! Avec quoi ?"
+          "feedback": "Ce n'est pas ce que dit l'histoire. Il a regardé le ciel, et il a… ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Autrefois, les voyageurs regardaient les étoiles pour trouver leur chemin.",
+      "prompt": "Le verset récité dit : la création des cieux et de la terre est un signe.",
       "vrai": true,
-      "feedback": "C'est vrai : elles servent aussi à se guider."
+      "feedback": "C'est vrai : un signe pour ceux qui réfléchissent. Regarder le ciel fait penser à Allah."
     }
   ],
   "mission": "Ce soir, regarde le ciel quelques minutes avec Papa ou Maman, et dis : soubhana Llah.",

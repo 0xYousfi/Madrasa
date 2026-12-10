@@ -58,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisaient les Mecquois, même ceux qui refusaient son message ?",
+      "prompt": "Avant de partir à Médine, qui a rendu les objets confiés au Prophète ﷺ ?",
       "choices": [
         {
-          "text": "Ils lui confiaient leurs objets précieux",
+          "text": "Abou Bakr",
+          "correct": false,
+          "feedback": "Ce n'est pas lui. Écoute encore : à qui a-t-il demandé de tout rendre ?"
+        },
+        {
+          "text": "Ali",
           "correct": true,
-          "feedback": "Oui ! Et avant de partir, il a tout fait rendre."
+          "feedback": "Oui ! Ali a tout rendu à leurs propriétaires."
         },
         {
-          "text": "Ils cachaient leurs objets dans le désert",
+          "text": "Bilal",
           "correct": false,
-          "feedback": "Pas tout à fait ! À qui confiaient-ils leurs objets précieux ?"
-        },
-        {
-          "text": "Ils jetaient leurs objets",
-          "correct": false,
-          "feedback": "Pas tout à fait ! À qui confiaient-ils leurs objets précieux ?"
+          "feedback": "Ce n'est pas lui. Écoute encore : à qui a-t-il demandé de tout rendre ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Même des gens qui refusaient son message lui confiaient leurs biens.",
+      "prompt": "Même des gens qui refusaient le message du Prophète ﷺ lui confiaient leurs objets précieux.",
       "vrai": true,
-      "feedback": "C'est vrai : tout le monde savait qu'il était digne de confiance."
+      "feedback": "C'est vrai : ils savaient qu'il était al-Amin, le digne de confiance."
     }
   ],
   "mission": "Aujourd'hui, demande à Papa ou Maman une petite mission. Fais-la jusqu'au bout.",

@@ -18,8 +18,8 @@ Amana : être digne de confiance.
 - **Histoire :** À La Mecque vivait une femme respectée et riche : Khadija. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était Muhammad ﷺ. Elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. La confiance se gagne en étant honnête.
 - **Question :** « Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ? »
   - Parce qu'il était le plus fort (faux)
-  - **Parce qu'il était honnête et digne de confiance (bonne réponse)**
   - Parce qu'il était très riche (faux)
+  - **Parce qu'il était honnête (bonne réponse)**
 - **Mission :** Aujourd'hui, si on te confie de l'argent ou un objet, rapporte-le en entier.
 - **Conseil aux parents :** Confiez-lui une petite somme pour un achat, et laissez-le rapporter la monnaie et le ticket. Dites-lui : « Je te fais confiance. » Cette leçon prolonge « Dire la vérité » et « Al-Amin » : c'est l'honnêteté qui fait gagner la confiance.
 - **Illustration :** Une caravane de chameaux chargés de marchandises dans le désert, vue de loin, sans personne (aucun personnage).

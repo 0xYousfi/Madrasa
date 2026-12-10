@@ -17,9 +17,9 @@ Tazkiya : purifier son cœur en donnant ce qu'Allah demande.
 - **Situation :** {enfant}, Papa fait des calculs sur un papier. Il dit : c'est le moment de la zakat.
 - **Histoire :** La zakat est le troisième pilier de l'islam. Quand un adulte a assez d'argent, il en donne une petite part chaque année. Ce n'est pas un cadeau qu'on choisit : c'est un devoir, demandé par Allah. Dans le Coran, Allah dit que la zakat purifie. Elle rend l'argent propre, et le cœur aussi ! La zakat va aux pauvres et à ceux qui en ont besoin. Le Coran les nomme un par un. La sadaqa, on la donne quand on veut. La zakat, on la donne chaque année, à son heure. La zakat purifie mon cœur et aide les autres.
 - **Question :** « Qu'est-ce qui différencie la zakat de la sadaqa ? »
+  - La zakat, on la donne quand on veut (faux)
   - **La zakat est un devoir, chaque année (bonne réponse)**
-  - La zakat, c'est seulement un sourire (faux)
-  - Il n'y a aucune différence (faux)
+  - La zakat se donne une fois dans la vie (faux)
 - **Mission :** Aujourd'hui, demande à Papa ou Maman à qui va la zakat de la famille, et fais une invocation pour ces personnes.
 - **Conseil aux parents :** Associez votre enfant au calcul ou au versement de la zakat : il voit que l'islam s'occupe des pauvres. La zakat al-fitr, à la fin du Ramadan, est due aussi pour les enfants : c'est un bon moment pour la lui montrer.
 - **Illustration :** Une pile de pièces dont une petite part part vers des mains ouvertes, représentées par des bols (aucun personnage).

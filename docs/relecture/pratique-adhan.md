@@ -17,9 +17,9 @@ Salat : répondre à l'appel de la prière.
 - **Situation :** {enfant}, chez Mamie, tu entends une voix qui s'élève : « Allahou akbar ! » Tu te demandes ce que c'est.
 - **Histoire :** À Médine, les musulmans se réunissaient pour prier. Mais comment savoir que c'était l'heure ? Certains ont proposé une cloche. D'autres, une corne dans laquelle on souffle. 'Omar a dit : pourquoi pas un homme qui appelle à la prière ? Alors le Prophète ﷺ a dit : Bilal, lève-toi, et appelle à la prière ! Aujourd'hui encore, avant chaque prière, on entend l'adhan. « Allahou akbar » : Allah est le plus grand ! Et toi, que fais-tu quand tu l'entends ? Le Prophète ﷺ a dit : répétez ce que dit celui qui appelle. J'entends l'adhan, je le répète.
 - **Question :** « Que fait-on quand on entend l'adhan ? »
-  - On continue à jouer en criant (faux)
+  - On écoute sans rien dire (faux)
+  - On applaudit à la fin de l'appel (faux)
   - **On répète les mots de celui qui appelle (bonne réponse)**
-  - On se bouche les oreilles (faux)
 - **Mission :** Aujourd'hui, à l'heure d'une prière, écoute l'adhan et répète-le doucement.
 - **Conseil aux parents :** Si vous n'entendez pas l'adhan chez vous, faites-le écouter (une application, un enregistrement). Plus tard, apprenez-lui la réponse à « Hayya 'ala s-salah » : « La hawla wa la quwwata illa billah » (Muslim).
 - **Illustration :** Un minaret blanc dans la lumière du matin, des oiseaux autour (aucun personnage).

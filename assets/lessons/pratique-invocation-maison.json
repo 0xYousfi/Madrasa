@@ -38,19 +38,19 @@
     "prompt": "Que dit-on en sortant de la maison ?",
     "choices": [
       {
-        "text": "Rien, on part vite",
+        "text": "Al-hamdou lillah, rabbi l-'alamin",
         "correct": false,
-        "feedback": "On peut partir vite, mais d'abord deux petits mots ! Lesquels ?"
+        "feedback": "Al-hamdou lillah est une belle parole. Mais en sortant, on dit le nom d'Allah : comment ?"
+      },
+      {
+        "text": "Soubhana Llah wa bihamdih",
+        "correct": false,
+        "feedback": "Soubhana Llah est une belle parole. Mais en sortant, on dit le nom d'Allah : comment ?"
       },
       {
         "text": "Bismillah, tawakkaltou 'ala Allah",
         "correct": true,
         "feedback": "Oui ! Au nom d'Allah, je compte sur Allah."
-      },
-      {
-        "text": "Bonne nuit",
-        "correct": false,
-        "feedback": "Bonne nuit, c'est pour le soir ! Et en sortant de la maison ?"
       }
     ]
   },
@@ -58,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que se passe-t-il quand on dit le nom d'Allah en entrant chez soi ?",
+      "prompt": "On dit le nom d'Allah en entrant chez soi. Que se passe-t-il alors ?",
       "choices": [
         {
-          "text": "Le Chaytane ne trouve pas de place pour la nuit",
+          "text": "Le Chaytane ne trouve pas de place chez nous",
           "correct": true,
-          "feedback": "Oui ! Le Prophète ﷺ l'a dit."
+          "feedback": "Oui ! Le Chaytane ne trouve pas de place pour la nuit."
         },
         {
-          "text": "La porte s'ouvre toute seule",
+          "text": "On retrouve vite ses affaires perdues",
           "correct": false,
-          "feedback": "Non ! Le Prophète ﷺ a dit autre chose. Quoi ?"
+          "feedback": "Le Prophète ﷺ n'a pas parlé des affaires. Il a parlé de quelqu'un qui ne trouve pas de place : qui ?"
         },
         {
-          "text": "Il ne se passe rien",
+          "text": "Les voisins viennent nous dire bonjour",
           "correct": false,
-          "feedback": "Il se passe quelque chose ! Quoi ?"
+          "feedback": "Le Prophète ﷺ n'a pas parlé des voisins. Il a parlé de quelqu'un qui ne trouve pas de place : qui ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Celui qui dit « tawakkaltou 'ala Allah » en sortant est guidé et protégé.",
+      "prompt": "En rentrant à la maison, on dit Bismillah, puis on salue ceux qui sont là.",
       "vrai": true,
-      "feedback": "C'est vrai : on lui répond, tu es guidé et protégé."
+      "feedback": "C'est vrai : on dit le nom d'Allah, puis as-salamou 'alaykoum."
     }
   ],
   "mission": "Aujourd'hui, dis « Bismillah » en entrant et en sortant de la maison, à chaque fois.",

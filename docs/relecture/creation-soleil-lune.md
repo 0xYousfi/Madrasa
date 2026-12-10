@@ -17,9 +17,9 @@ Tafakkur : réfléchir à la création d'Allah.
 - **Situation :** {enfant}, ce soir, tu vois une lune toute fine dans le ciel. La semaine dernière, elle était ronde comme une assiette ! « Elle est cassée, la lune ? »
 - **Histoire :** Chaque matin, le soleil se lève. Chaque soir, il se couche. Qui lui a appris son chemin ? Dans le Coran, Allah dit que le soleil court vers un lieu qu'Il a fixé. Et la lune passe par des étapes, nuit après nuit. À la fin, elle devient toute fine et courbée, comme une vieille branche de palmier. Le soleil ne rattrape jamais la lune. La nuit ne passe jamais avant le jour. Chacun nage dans son orbite, comme un poisson dans l'eau ! C'est Allah, le Savant, qui a tout réglé. Le soleil, la lune : Allah a tout réglé.
 - **Question :** « Pourquoi la lune change-t-elle de forme ? »
-  - Parce qu'elle est cassée (faux)
+  - Parce qu'elle s'use un peu chaque nuit (faux)
   - **Parce qu'Allah lui a fixé des étapes (bonne réponse)**
-  - Parce que les nuages la mangent (faux)
+  - Parce qu'elle est cassée (faux)
 - **Mission :** Ce soir, regarde la lune avec un parent, dessine sa forme, et dis « Subhan Allah ».
 - **Conseil aux parents :** Pendant une semaine, dessinez la lune chaque soir sur le même papier. Expliquez-lui que c'est la lumière du soleil qui l'éclaire plus ou moins.
 - **Illustration :** Un fin croissant de lune dans un ciel du soir (aucun personnage).

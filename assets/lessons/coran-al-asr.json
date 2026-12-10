@@ -26,22 +26,22 @@
     }
   ],
   "question": {
-    "prompt": "Selon al-'Asr, qui ne perd pas son temps ?",
+    "prompt": "Selon la sourate al-'Asr, qui ne perd pas son temps ?",
     "choices": [
       {
-        "text": "Celui qui joue toute la journée",
+        "text": "Celui qui a beaucoup d'amis",
         "correct": false,
-        "feedback": "Jouer, c'est bien ! Mais la sourate parle de quatre choses. Lesquelles ?"
+        "feedback": "Les amis, c'est bien ! Mais la sourate parle de quatre choses. Te souviens-tu des deux premières ?"
       },
       {
-        "text": "Celui qui croit, fait le bien, et conseille la vérité et la patience",
+        "text": "Celui qui va toujours très vite",
+        "correct": false,
+        "feedback": "Aller vite ne suffit pas. La sourate parle de quatre choses. Lesquelles ?"
+      },
+      {
+        "text": "Celui qui croit et fait le bien",
         "correct": true,
-        "feedback": "Oui ! Les quatre choses de la sourate al-'Asr."
-      },
-      {
-        "text": "Celui qui dort beaucoup",
-        "correct": false,
-        "feedback": "Dormir est utile, mais ce n'est pas ce que dit la sourate. Souviens-toi des quatre choses !"
+        "feedback": "Oui ! Il croit, il fait le bien, et il conseille la vérité et la patience."
       }
     ]
   },
@@ -54,26 +54,26 @@
         {
           "text": "Par le temps",
           "correct": true,
-          "feedback": "Oui ! Le temps est précieux."
+          "feedback": "Oui ! Le temps est précieux : une minute passée ne revient jamais."
         },
         {
           "text": "Par la mer",
           "correct": false,
-          "feedback": "Non ! Par quoi ?"
+          "feedback": "Pas la mer. C'est quelque chose qui passe et ne revient jamais : quoi ?"
         },
         {
           "text": "Par la montagne",
           "correct": false,
-          "feedback": "Non ! Par quoi ?"
+          "feedback": "Pas la montagne. C'est quelque chose qui passe et ne revient jamais : quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Ceux qui ne perdent pas leur temps se conseillent la patience.",
+      "prompt": "Dans la sourate al-'Asr, ceux qui ne perdent pas leur temps se conseillent la patience.",
       "vrai": true,
-      "feedback": "C'est vrai : c'est une des quatre choses de la sourate."
+      "feedback": "C'est vrai : ils croient, ils font le bien, ils se conseillent la vérité… et la patience."
     }
   ],
   "mission": "Aujourd'hui, récite al-'Asr avec un parent, puis fais une bonne action avant le coucher.",

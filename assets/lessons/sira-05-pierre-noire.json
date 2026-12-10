@@ -53,31 +53,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Sur quoi le Prophète ﷺ a-t-il posé la Pierre noire ?",
+      "prompt": "Quand la Kaaba a été reconstruite, sur quoi a-t-on posé la Pierre noire ?",
       "choices": [
         {
           "text": "Sur un tissu",
           "correct": true,
-          "feedback": "Oui ! Chaque tribu a tenu un bord."
+          "feedback": "Oui ! Chaque tribu a tenu un bord du tissu, et ensemble, ils l'ont soulevée."
         },
         {
-          "text": "Sur un chameau",
+          "text": "Sur une planche de bois",
           "correct": false,
-          "feedback": "Non ! Sur quoi ?"
+          "feedback": "Pas une planche. Il fallait que chaque tribu puisse tenir un bord : un bord de quoi ?"
         },
         {
-          "text": "Par terre, tout seul",
+          "text": "Sur une grosse pierre plate",
           "correct": false,
-          "feedback": "Non ! Toutes les tribus ont aidé. Comment ?"
+          "feedback": "Pas une autre pierre. Chaque tribu a tenu un bord : un bord de quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ avait trente-cinq ans à ce moment-là.",
-      "vrai": true,
-      "feedback": "C'est vrai : les gens reconstruisaient la Kaaba."
+      "prompt": "Pour remettre la Pierre noire, une seule tribu a eu l'honneur de la soulever.",
+      "vrai": false,
+      "feedback": "C'est faux : chaque tribu a tenu un bord du tissu. Toutes l'ont soulevée ensemble, grâce à l'idée du Prophète ﷺ."
     }
   ],
   "mission": "Aujourd'hui, quand vous choisissez un jeu à plusieurs, propose une idée où chacun a sa part.",

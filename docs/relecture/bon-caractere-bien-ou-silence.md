@@ -20,7 +20,6 @@ Hifz al-lisan : garder sa langue : dire du bien, ou se taire.
   - Parce qu'il ne faut jamais parler (faux)
   - Parce qu'un mot moqueur, on peut toujours le reprendre (faux)
   - **Parce que se taire vaut mieux que dire un mot qui blesse (bonne réponse)**
-  - Parce qu'on peut se moquer dans sa tête (faux)
 - **Mission :** Aujourd'hui, quand un mot qui pique arrive, garde-le pour toi. Ce soir, raconte à Papa ou à Maman un mot gentil que tu as dit.
 - **Conseil aux parents :** Le Prophète ﷺ a dit : « Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise » (al-Bukhari 6018, Muslim 47). Ce soir, jouez au feu de la parole : vous dites une phrase, votre enfant répond « vert » si elle fait du bien, « rouge » si elle reste dans la bouche. Montrez l'exemple : si un mot dur vous échappe, dites-le et demandez pardon.
 - **Illustration :** Une main ouverte d'où un petit oiseau s'envole vers le ciel, au-dessus d'un banc de parc vide (aucun personnage).

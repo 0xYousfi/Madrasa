@@ -16,10 +16,10 @@ Dhikr : se souvenir d'Allah au début de chaque chose.
 - **Valeur :** Dhikr, se souvenir d'Allah au début de chaque chose.
 - **Situation :** {enfant}, une lettre de Mamie arrive pour toi. Sur l'enveloppe, il y a des mots en arabe. Tu les montres à Papa : « Qu'est-ce que c'est ? »
 - **Histoire :** Papa lit : Bismillah ar-Rahman ar-Rahim. Cela veut dire : au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Le Coran commence par ces mots. Presque toutes ses sourates aussi ! Dans le Coran, un prophète, Souleymane, écrit une lettre à une reine. Et sa lettre commence par Bismillah. Plus tard, le Prophète ﷺ a écrit à un grand roi. Devine par quoi commençait sa lettre ? Par Bismillah ! Avant de manger, le Prophète ﷺ a appris à un petit garçon à dire Bismillah. Bismillah, c'est comme ouvrir une porte avec le nom d'Allah. Je commence avec Bismillah.
-- **Question :** « Tu vas manger ton goûter. Que dis-tu d'abord ? »
-  - **Bismillah (bonne réponse)**
+- **Question :** « Tu commences un grand dessin. Que dis-tu d'abord ? »
   - Al-hamdu lillah (faux)
-  - Rien, j'ai trop faim (faux)
+  - **Bismillah (bonne réponse)**
+  - Jazak Allahu khayran (faux)
 - **Mission :** Aujourd'hui, dis « Bismillah » avant chaque repas et avant de commencer ton dessin ou tes devoirs.
 - **Conseil aux parents :** Écrivez ensemble « Bismillah » en grand sur une feuille et collez-la près de la table. À chaque repas, c'est l'enfant qui le dit en premier.
 - **Illustration :** Une enveloppe posée sur une table, avec une ligne écrite en arabe (aucun personnage).

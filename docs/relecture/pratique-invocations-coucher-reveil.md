@@ -18,8 +18,8 @@ Dhikr : se souvenir d'Allah en dormant et en se réveillant.
 - **Histoire :** Le Prophète ﷺ avait des gestes pour dormir. Le soir, il posait sa main sous sa joue. Puis il disait : Bismika Allahoumma amoutou wa ahya. C'est-à-dire : c'est avec Ton nom, ô Allah, que je meurs et que je vis. Le sommeil ressemble à une petite mort : on ne voit plus, on n'entend plus. Et le matin, Allah nous rend la vie ! Que disait-il en se réveillant ? Al-hamdou lillahi lladhi ahyana… Louange à Allah, qui nous a rendu la vie après le sommeil. Le soir Bismika, le matin al-hamdou lillah !
 - **Question :** « Que dit-on en se réveillant le matin ? »
   - Bismika Allahoumma amoutou wa ahya (faux)
-  - **Al-hamdou lillah, merci à Allah de nous avoir rendu la vie (bonne réponse)**
-  - Rien, on se lève vite (faux)
+  - **Al-hamdou lillahi lladhi ahyana (bonne réponse)**
+  - Bismillah ar-Rahman ar-Rahim (faux)
 - **Mission :** Ce soir et demain matin, dis les deux invocations avec un parent.
 - **Conseil aux parents :** Dites-les avec lui deux soirs et deux matins de suite. La main sous la joue aide à se souvenir de la phrase du soir. La veillée du soir les reprend aussi.
 - **Illustration :** Un lit avec un oreiller, une fenêtre à moitié nuit, à moitié matin (aucun personnage).

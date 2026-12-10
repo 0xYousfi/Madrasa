@@ -17,9 +17,9 @@ Dhikr : se souvenir d'Allah à chaque porte.
 - **Situation :** {enfant}, tu rentres de l'école en courant. Tu ouvres la porte, tu lances ton cartable, et tu files dans ta chambre !
 - **Histoire :** Quand on rentre à la maison, que dit-on ? Le Prophète ﷺ nous a appris à dire le nom d'Allah en entrant. Alors, a-t-il dit, le Chaytane ne trouve pas de place pour la nuit chez nous ! Puis on salue ceux qui sont là : as-salamou 'alaykoum. Et quand on sort ? On dit : Bismillah, tawakkaltou 'ala Allah. Au nom d'Allah, je compte sur Allah. Le Prophète ﷺ a dit qu'on lui répond alors : tu es guidé et protégé. Une porte, un nom : Allah, en entrant comme en sortant. J'entre avec Bismillah, je sors avec Bismillah.
 - **Question :** « Que dit-on en sortant de la maison ? »
-  - Rien, on part vite (faux)
+  - Al-hamdou lillah, rabbi l-'alamin (faux)
+  - Soubhana Llah wa bihamdih (faux)
   - **Bismillah, tawakkaltou 'ala Allah (bonne réponse)**
-  - Bonne nuit (faux)
 - **Mission :** Aujourd'hui, dis « Bismillah » en entrant et en sortant de la maison, à chaque fois.
 - **Conseil aux parents :** Collez un petit papier près de la porte : « Bismillah ». La formule complète pour sortir : « Bismillah, tawakkaltou 'ala Allah, la hawla wa la quwwata illa billah » ; apprenez-la ensemble, morceau par morceau.
 - **Illustration :** La porte d'entrée d'une maison, entrouverte, avec un paillasson et des chaussures rangées (aucun personnage).

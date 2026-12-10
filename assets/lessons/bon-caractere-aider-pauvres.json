@@ -58,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quel est le meilleur islam, d'après le Prophète ﷺ ?",
+      "prompt": "Le Prophète ﷺ a dit : Allah aide celui qui … son frère. Quel mot manque ?",
       "choices": [
         {
-          "text": "Donner à manger, et saluer tout le monde",
+          "text": "regarde",
+          "correct": false,
+          "feedback": "Regarder ne suffit pas ! Que faut-il faire pour son frère ?"
+        },
+        {
+          "text": "aide",
           "correct": true,
-          "feedback": "Oui ! Chaque repas partagé, chaque salam compte."
+          "feedback": "Oui ! Allah aide celui qui aide son frère."
         },
         {
-          "text": "Être le plus riche",
+          "text": "appelle",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il répondu ?"
-        },
-        {
-          "text": "Ne parler à personne",
-          "correct": false,
-          "feedback": "Au contraire ! Qu'a-t-il répondu ?"
+          "feedback": "Appeler, c'est bien, mais le Prophète ﷺ a dit plus. Que faire pour son frère ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les gens bons du Coran attendent un merci quand ils donnent.",
-      "vrai": false,
-      "feedback": "C'est faux : ils ne veulent ni récompense, ni merci. Ils donnent pour Allah."
+      "prompt": "Les gens bons du Coran aiment, eux aussi, la nourriture qu'ils donnent au pauvre.",
+      "vrai": true,
+      "feedback": "C'est vrai : eux aussi aiment cette nourriture, et ils la donnent quand même, pour Allah."
     }
   ],
   "mission": "Aujourd'hui, choisis avec Papa ou Maman un aliment que tu aimes, et donne-le à quelqu'un qui en a besoin.",

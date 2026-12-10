@@ -44,9 +44,9 @@
         "feedback": "Oui ! Allah l'a dit deux fois : la facilité arrive."
       },
       {
-        "text": "Parce qu'Allah dit : la facilité vient d'abord, puis la difficulté",
+        "text": "Parce que ton vélo est tout neuf",
         "correct": false,
-        "feedback": "Écoute bien la phrase : la facilité vient avec quoi ?"
+        "feedback": "Un vélo neuf ne suffit pas ! Quelle phrase de la sourate te donne courage ?"
       }
     ]
   },
@@ -103,26 +103,15 @@
       "feedback": "C'est faux : ach-Charh vient juste après ad-Duha."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre de la sourate : qu'entend-on d'abord, puis ensuite ?",
-      "choices": [
-        {
-          "text": "Le cœur ouvert, puis « avec la difficulté vient la facilité », puis « prie et demande à ton Seigneur »",
-          "correct": true,
-          "feedback": "Oui ! Elle s'ouvre sur un cadeau et se ferme sur la prière."
-        },
-        {
-          "text": "« Avec la difficulté vient la facilité », puis le cœur ouvert, puis « prie et demande à ton Seigneur »",
-          "correct": false,
-          "feedback": "La sourate commence par un cadeau fait au Prophète ﷺ ! Lequel ?"
-        },
-        {
-          "text": "« Prie et demande à ton Seigneur », puis le cœur ouvert, puis « avec la difficulté vient la facilité »",
-          "correct": false,
-          "feedback": "La prière, c'est à la toute fin ! Par quoi commence la sourate ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre de la sourate ach-Charh.",
+      "etapes": [
+        "Allah lui a ouvert le cœur",
+        "Avec la difficulté vient la facilité",
+        "Prie et demande à ton Seigneur"
+      ],
+      "feedback": "La sourate s'ouvre sur un cadeau fait au Prophète ﷺ et se ferme sur la prière."
     }
   ],
   "mission": "Cette semaine, quand une chose est difficile, dis « Avec la difficulté vient la facilité », et essaie encore. Chaque soir, raconte-le à Papa.",

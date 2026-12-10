@@ -58,22 +58,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qui a dit le tout premier salam ?",
+      "prompt": "À qui Allah a-t-Il demandé d'aller saluer les anges ?",
       "choices": [
         {
-          "text": "Adam, le premier homme",
+          "text": "Adam",
           "correct": true,
-          "feedback": "Oui ! Adam a salué les anges."
+          "feedback": "Oui ! Adam, le premier homme, a salué les anges."
         },
         {
-          "text": "Un oiseau",
+          "text": "Ibrahim",
           "correct": false,
-          "feedback": "Non, c'était un homme : le tout premier ! Qui ?"
+          "feedback": "Ibrahim est venu bien plus tard. Qui était le tout premier homme ?"
         },
         {
-          "text": "Personne",
+          "text": "Moussa",
           "correct": false,
-          "feedback": "Quelqu'un l'a dit en premier ! Qui ?"
+          "feedback": "Moussa est venu bien plus tard. Pense au tout premier homme !"
         }
       ]
     },

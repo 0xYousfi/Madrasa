@@ -48,22 +48,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que veut dire دُبّ (doubb) ?",
+      "prompt": "Pour dire ذ, que fais-tu ?",
       "choices": [
         {
-          "text": "L'ours",
+          "text": "La langue entre les dents, avec la voix",
           "correct": true,
-          "feedback": "Oui ! Comme د, sans point."
+          "feedback": "Oui ! Comme ث, mais avec la voix : dha."
         },
         {
-          "text": "L'or",
+          "text": "La langue entre les dents, sans la voix",
           "correct": false,
-          "feedback": "L'or, c'est ذَهَب ! Et دُبّ ?"
+          "feedback": "Sans la voix, c'est ث ! Et ذ ?"
         },
         {
-          "text": "La porte",
+          "text": "Les lèvres fermées",
           "correct": false,
-          "feedback": "La porte, c'est بَاب ! Et دُبّ ?"
+          "feedback": "Les lèvres fermées, on ne peut pas dire dha. Où va la langue ?"
         }
       ]
     },

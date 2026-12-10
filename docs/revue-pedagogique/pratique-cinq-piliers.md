@@ -8,7 +8,7 @@
 - Critères éliminatoires : aucun (agent Sources : conforme)
 - Phrases : 15 mots au plus · Histoire : 86 mots · Phrase à retenir : en gras
 - Lecture à voix haute : environ 40 s
-- Test de l'enfant : « L'islam a cinq piliers : chahada, prière, zakat, pèlerinage, jeûne. »
+- Test de l'enfant : « L'islam a cinq piliers : chahada, prière, zakat, jeûne, pèlerinage. »
 
 ## Grille
 | # | Critère | Note | Pourquoi |

@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Lequel de ces gestes est une sadaqa ?",
+    "prompt": "D'après le Prophète ﷺ, lequel de ces gestes est une sadaqa ?",
     "choices": [
-      {
-        "text": "Garder tous mes biscuits pour moi",
-        "correct": false,
-        "feedback": "Garder pour soi, ce n'est pas donner. Quel geste fait plaisir à l'autre ?"
-      },
       {
         "text": "Sourire à quelqu'un",
         "correct": true,
         "feedback": "Oui ! Même un sourire est une sadaqa."
       },
       {
-        "text": "Faire la tête toute la journée",
+        "text": "Gagner une course",
         "correct": false,
-        "feedback": "Faire la tête ne donne rien à personne. Quel geste est un cadeau ?"
+        "feedback": "Gagner, c'est pour soi. La sadaqa, c'est un cadeau pour quelqu'un d'autre. Lequel ?"
+      },
+      {
+        "text": "Avoir un nouveau jouet",
+        "correct": false,
+        "feedback": "Un jouet, c'est pour soi. La sadaqa, c'est un cadeau pour quelqu'un d'autre. Lequel ?"
       }
     ]
   },
@@ -68,17 +68,17 @@
         {
           "text": "À une graine qui donne sept épis",
           "correct": true,
-          "feedback": "Oui ! Et chaque épi porte cent grains."
+          "feedback": "Oui ! Et chaque épi porte cent grains : ce qu'on donne grandit."
         },
         {
-          "text": "À une pierre",
+          "text": "À un arbre qui perd ses feuilles",
           "correct": false,
-          "feedback": "Non ! À quoi ressemble-t-il ?"
+          "feedback": "Un arbre qui perd ses feuilles, ça diminue ! Ce qu'on donne pour Allah grandit. À quoi ressemble-t-il ?"
         },
         {
-          "text": "À un nuage",
+          "text": "À une rivière qui coule vers la mer",
           "correct": false,
-          "feedback": "Non ! À quoi ressemble-t-il ?"
+          "feedback": "Ce n'est pas l'image du Coran. Pense à quelque chose de petit qui pousse : quoi ?"
         }
       ]
     },

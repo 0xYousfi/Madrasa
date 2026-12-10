@@ -30,27 +30,22 @@
     }
   ],
   "question": {
-    "prompt": "Pourquoi le Prophète ﷺ disait-il « la ba's » au malade ?",
+    "prompt": "Que veut dire « la ba's », la parole du Prophète ﷺ au malade ?",
     "choices": [
       {
-        "text": "Pour le réconforter et lui donner espoir",
+        "text": "Bonjour, mon ami",
+        "correct": false,
+        "feedback": "Ce n'est pas un salut ! C'est une parole courte, qui réconforte. Que veut-elle dire ?"
+      },
+      {
+        "text": "Ce n'est pas grave",
         "correct": true,
-        "feedback": "Oui ! Une parole douce aide le malade à se sentir mieux dans son cœur."
+        "feedback": "Oui ! Une parole courte, qui réconforte le cœur."
       },
       {
-        "text": "Pour qu'il se lève tout de suite",
+        "text": "Repose-toi bien",
         "correct": false,
-        "feedback": "Le malade a besoin de repos. Que fait une parole douce dans son cœur ?"
-      },
-      {
-        "text": "Pour qu'il arrête de se plaindre",
-        "correct": false,
-        "feedback": "Non, ce n'était pas un reproche. Que veut dire « ce n'est pas grave » ?"
-      },
-      {
-        "text": "Parce que c'est une formule pour guérir tout de suite",
-        "correct": false,
-        "feedback": "C'est Allah qui guérit, quand Il le veut. Alors, à quoi sert cette parole ?"
+        "feedback": "C'est gentil, mais « la ba's » veut dire autre chose. Écoute : ce n'est pas… ?"
       }
     ]
   },
@@ -68,12 +63,12 @@
         {
           "text": "Dans un grand jardin de la ville",
           "correct": false,
-          "feedback": "Non. Le Prophète ﷺ a parlé d'un jardin bien plus beau. Lequel ?"
+          "feedback": "Le Prophète ﷺ a parlé d'un jardin bien plus beau. Lequel ?"
         },
         {
           "text": "Dans la mosquée",
           "correct": false,
-          "feedback": "Non. Le Prophète ﷺ a parlé d'un lieu avec des fruits. Lequel ?"
+          "feedback": "Le Prophète ﷺ a parlé d'un lieu avec des fruits. Lequel ?"
         }
       ]
     },
@@ -90,7 +85,7 @@
         {
           "text": "Un médicament",
           "correct": false,
-          "feedback": "Non. Écoute encore : ce n'est pas grave, c'est une…"
+          "feedback": "Pas un médicament. Écoute encore : ce n'est pas grave, c'est une…"
         },
         {
           "text": "Une guérison tout de suite",
@@ -100,33 +95,15 @@
       ]
     },
     {
-      "type": "vrai_faux",
-      "difficulte": 3,
-      "prompt": "Celui qui rend visite au malade reste dans la cueillette du Paradis seulement une minute.",
-      "vrai": false,
-      "feedback": "C'est faux : il y reste jusqu'à ce qu'il rentre chez lui."
-    },
-    {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
       "prompt": "Remets dans l'ordre la parole du Prophète ﷺ au malade.",
-      "choices": [
-        {
-          "text": "La ba's, puis tahourun, puis in cha Allah",
-          "correct": true,
-          "feedback": "Oui ! Ce n'est pas grave, c'est une purification, si Allah le veut."
-        },
-        {
-          "text": "Tahourun, puis in cha Allah, puis la ba's",
-          "correct": false,
-          "feedback": "Elle commence par « ce n'est pas grave ». Comment le dit-on en arabe ?"
-        },
-        {
-          "text": "In cha Allah, puis la ba's, puis tahourun",
-          "correct": false,
-          "feedback": "« In cha Allah » vient à la fin. Par quoi commence-t-elle ?"
-        }
-      ]
+      "etapes": [
+        "La ba's",
+        "Tahourun",
+        "In cha Allah"
+      ],
+      "feedback": "Elle commence par « ce n'est pas grave » et finit par « si Allah le veut »."
     }
   ],
   "mission": "Cette semaine, avec Papa ou Maman, rends visite à quelqu'un de malade, appelle-le ou dessine-lui une carte. Dis-lui : la ba's, tahourun in cha Allah.",

@@ -35,17 +35,17 @@
       {
         "text": "Parce qu'il était le plus fort",
         "correct": false,
-        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'avait-elle entendu sur lui ?"
-      },
-      {
-        "text": "Parce qu'il était honnête et digne de confiance",
-        "correct": true,
-        "feedback": "Oui ! Il disait la vérité : on pouvait lui confier ses biens."
+        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'avait-elle entendu dire de lui ?"
       },
       {
         "text": "Parce qu'il était très riche",
         "correct": false,
-        "feedback": "Il n'était pas riche ! Qu'avait-elle entendu dire de lui ?"
+        "feedback": "Ce n'est pas la richesse. Qu'avait-elle entendu dire de lui ?"
+      },
+      {
+        "text": "Parce qu'il était honnête",
+        "correct": true,
+        "feedback": "Oui ! Il disait la vérité : on pouvait lui confier ses biens."
       }
     ]
   },
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Vers quel pays est parti le voyage de commerce ?",
+      "prompt": "Vers quelle région Muhammad ﷺ a-t-il emporté les marchandises de Khadija ?",
       "choices": [
-        {
-          "text": "Le Cham",
-          "correct": true,
-          "feedback": "Oui ! Avec Maysara, le serviteur de Khadija."
-        },
         {
           "text": "Le Yémen",
           "correct": false,
-          "feedback": "Non ! Vers quel pays ?"
+          "feedback": "Pas le Yémen. Avec Maysara, il est parti vers un pays au nom très court : lequel ?"
+        },
+        {
+          "text": "Le Cham",
+          "correct": true,
+          "feedback": "Oui ! Avec Maysara, le serviteur de Khadija. Et le commerce a très bien marché."
         },
         {
           "text": "L'Égypte",
           "correct": false,
-          "feedback": "Non ! Vers quel pays ?"
+          "feedback": "Pas l'Égypte. Un nom très court, qui commence par « ch » : lequel ?"
         }
       ]
     },

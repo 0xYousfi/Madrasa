@@ -53,19 +53,19 @@
     "prompt": "Avec quoi le Prophète ﷺ rompait-il son jeûne ?",
     "choices": [
       {
-        "text": "Avec des bonbons",
-        "correct": false,
-        "feedback": "Les bonbons, c'est bon ! Mais le Prophète ﷺ choisissait autre chose. Quoi ?"
-      },
-      {
-        "text": "Avec des dattes, ou un peu d'eau",
+        "text": "Avec des dattes",
         "correct": true,
         "feedback": "Oui ! Des dattes fraîches, sinon des dattes sèches, sinon quelques gorgées d'eau."
       },
       {
-        "text": "Avec un grand gâteau",
+        "text": "Avec de la soupe",
         "correct": false,
-        "feedback": "Un grand gâteau, c'est pour une fête ! Le Prophète ﷺ commençait par quelque chose de plus simple."
+        "feedback": "La soupe sent bon ! Mais le Prophète ﷺ commençait par quelque chose de plus simple. Quoi ?"
+      },
+      {
+        "text": "Avec du pain",
+        "correct": false,
+        "feedback": "Le Prophète ﷺ commençait par un petit fruit très doux. Lequel ?"
       }
     ]
   },

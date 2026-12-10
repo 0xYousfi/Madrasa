@@ -75,9 +75,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dans le Coran, Allah demande de ne même pas dire « ouf » à ses parents.",
+      "prompt": "Après « ta mère », le Prophète ﷺ a aussi parlé du père.",
       "vrai": true,
-      "feedback": "C'est vrai : même un petit soupir, on le garde pour soi."
+      "feedback": "C'est vrai : trois fois la maman, puis le papa."
     }
   ],
   "mission": "Aujourd'hui, quand Papa ou Maman te demande quelque chose, réponds « oui » sans soupirer.",

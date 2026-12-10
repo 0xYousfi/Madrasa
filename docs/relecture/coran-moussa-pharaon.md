@@ -16,10 +16,10 @@ Tawakkul : avoir confiance en Allah, même devant la peur.
 - **Valeur :** Tawakkul, avoir confiance en Allah, même devant la peur.
 - **Situation :** {enfant}, ce soir, il y a de l'orage. Le tonnerre gronde, et tu as un peu peur.
 - **Histoire :** Pharaon était un roi très dur, en Égypte. Il faisait souffrir les Banou Israïl. Allah a envoyé Moussa pour les sauver. Une nuit, Moussa est parti avec eux. Mais Pharaon et son armée les ont poursuivis ! Devant eux, la mer. Derrière eux, l'armée. Les gens de Moussa ont eu peur : nous allons être rattrapés ! Moussa a répondu : non ! Mon Seigneur est avec moi, Il va me guider. Allah lui a dit de frapper la mer avec son bâton. La mer s'est ouverte, avec un chemin sec au milieu ! Moussa et les siens ont traversé, et Allah les a sauvés. Avec Allah, je n'ai pas peur : Il est avec moi.
-- **Question :** « Qu'a dit Moussa quand ses gens ont eu peur ? »
-  - Sauve qui peut ! (faux)
-  - **Mon Seigneur est avec moi, Il va me guider (bonne réponse)**
-  - Retournons voir Pharaon (faux)
+- **Question :** « Devant la mer, avec l'armée derrière, pourquoi Moussa n'avait-il pas peur ? »
+  - Parce qu'il avait un bateau (faux)
+  - **Parce qu'Allah était avec lui (bonne réponse)**
+  - Parce que l'armée était loin (faux)
 - **Mission :** Ce soir, si tu as peur, dis comme Moussa : mon Seigneur est avec moi.
 - **Conseil aux parents :** La fin de Pharaon (26:66) n'est pas racontée : restez sur le sauvetage. Le jour d'Achoura (10 mouharram), on jeûne en souvenir de ce jour où Allah a sauvé Moussa (al-Bukhari 2004) : une belle occasion d'en reparler.
 - **Illustration :** La mer ouverte en deux, avec un chemin sec au milieu (aucun personnage).

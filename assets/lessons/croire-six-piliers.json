@@ -63,21 +63,21 @@
         {
           "text": "Un marchand",
           "correct": false,
-          "feedback": "Non ! Le Prophète ﷺ a dit qui c'était. Qui ?"
+          "feedback": "Pas un marchand ! Le Prophète ﷺ a dit qui c'était. Qui ?"
         },
         {
           "text": "Abou Bakr",
           "correct": false,
-          "feedback": "Non, personne ne le connaissait ! Qui était-ce ?"
+          "feedback": "Pas Abou Bakr : personne ne le connaissait ! Qui était-ce ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Croire au destin fait partie des piliers de la foi.",
-      "vrai": true,
-      "feedback": "C'est vrai : le bien comme le mal, c'est le sixième pilier."
+      "prompt": "L'homme aux habits très blancs s'est assis loin du Prophète ﷺ, au fond.",
+      "vrai": false,
+      "feedback": "C'est faux : il s'est assis tout près du Prophète ﷺ, pour lui poser ses questions."
     }
   ],
   "mission": "Ce soir, compte les six piliers sur tes doigts avec Papa ou Maman.",

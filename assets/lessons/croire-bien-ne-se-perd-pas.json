@@ -38,24 +38,19 @@
     "prompt": "Pourquoi ton dessin, pas encore donné, n'est-il pas perdu ?",
     "choices": [
       {
-        "text": "Parce que ton cœur a voulu faire ce bien",
-        "correct": true,
-        "feedback": "Oui ! Un bien voulu, Allah l'écrit déjà comme un bien complet."
-      },
-      {
-        "text": "Parce que Mamie l'a vu en cachette",
-        "correct": false,
-        "feedback": "Mamie ne l'a pas vu ! Mais Quelqu'un connaît ton cœur. Qui ?"
-      },
-      {
         "text": "Il est perdu, puisqu'il n'est pas donné",
         "correct": false,
         "feedback": "On pourrait le croire ! Mais qu'écrit Allah pour un bien qu'on a voulu faire ?"
       },
       {
-        "text": "Parce qu'Allah compte seulement les grands biens",
+        "text": "Parce que ton cœur a voulu faire ce bien",
+        "correct": true,
+        "feedback": "Oui ! Un bien voulu, Allah l'écrit déjà comme un bien complet."
+      },
+      {
+        "text": "Parce que tu l'as bien rangé dans le tiroir",
         "correct": false,
-        "feedback": "Même du poids d'un atome, rien ne se perd ! Pourquoi alors ton dessin compte-t-il ?"
+        "feedback": "Le tiroir ne garde pas le bien ! Mais Allah connaît ton cœur. Qu'a-t-il voulu ?"
       }
     ]
   },
@@ -76,18 +71,18 @@
           "feedback": "Allah fait plus que ça ! Il la multiplie. Par combien ?"
         },
         {
-          "text": "Seulement si quelqu'un la voit",
+          "text": "Comme deux bonnes actions",
           "correct": false,
-          "feedback": "Allah voit tout, même ce que personne ne voit. Comment l'écrit-Il ?"
+          "feedback": "Plus que deux ! Le Prophète ﷺ a donné un nombre. Lequel ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Allah fait un tout petit tort aux gens, du poids d'un atome.",
-      "vrai": false,
-      "feedback": "C'est faux : Allah ne fait de tort à personne, pas même du poids d'un atome."
+      "prompt": "D'après le Coran, Allah ne fait de tort à personne, pas même du poids d'un atome.",
+      "vrai": true,
+      "feedback": "C'est vrai : Allah ne fait de tort à personne, même du poids d'un atome. Allah est juste."
     },
     {
       "type": "choix",
@@ -112,26 +107,15 @@
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
       "prompt": "Remets dans l'ordre, du plus petit au plus grand : comment Allah écrit-Il le bien ?",
-      "choices": [
-        {
-          "text": "Un bien voulu : un bien complet ; un bien fait : dix ; et jusqu'à sept cents",
-          "correct": true,
-          "feedback": "Oui ! Voulu, il compte déjà. Fait, il compte dix fois, et jusqu'à sept cents."
-        },
-        {
-          "text": "Un bien fait : un seul ; un bien voulu : dix ; et jusqu'à sept cents",
-          "correct": false,
-          "feedback": "Tu as inversé ! Lequel compte dix fois : le bien voulu ou le bien fait ?"
-        },
-        {
-          "text": "Sept cents d'abord, puis dix, puis un bien complet",
-          "correct": false,
-          "feedback": "C'est l'ordre à l'envers ! Commence par le plus petit : le bien voulu."
-        }
-      ]
+      "etapes": [
+        "Bien voulu : un bien complet",
+        "Bien fait : dix bonnes actions",
+        "Puis jusqu'à sept cents, et plus"
+      ],
+      "feedback": "Le bien voulu compte comme un bien complet. Le bien fait compte dix fois, et jusqu'à sept cents !"
     }
   ],
   "mission": "Cette semaine, chaque soir, dis à Papa ou à Maman un bien que tu as fait ou voulu faire.",

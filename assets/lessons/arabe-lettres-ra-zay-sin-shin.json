@@ -70,9 +70,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La lettre ش a trois points au-dessus.",
+      "prompt": "ر ز س ش forment deux familles : la vague et les dents.",
       "vrai": true,
-      "feedback": "C'est vrai : les dents de س, avec trois points au-dessus."
+      "feedback": "C'est vrai : ر et ز sont des vagues. س et ش ont trois dents."
     }
   ],
   "mission": "Aujourd'hui, trace س puis ش, et compte à voix haute les trois points de ش.",

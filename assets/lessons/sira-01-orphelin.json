@@ -50,7 +50,7 @@
       {
         "text": "Aller vers lui et l'inviter à jouer",
         "correct": true,
-        "feedback": "Bravo ! Comme ceux qui ont pris soin du petit Muhammad ﷺ, tu vas vers celui qui est seul."
+        "feedback": "Bravo ! Tu fais comme ceux qui ont aidé le petit Muhammad ﷺ. Tu vas vers celui qui est seul."
       },
       {
         "text": "Dire à la maîtresse de s'occuper de lui",
@@ -63,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qui a pris le petit Muhammad ﷺ avec lui après la mort de sa maman ?",
+      "prompt": "Après la mort de sa maman, qui a pris le petit Muhammad ﷺ avec lui ?",
       "choices": [
+        {
+          "text": "Son oncle, Abou Talib",
+          "correct": false,
+          "feedback": "Abou Talib l'a protégé plus tard. Et d'abord, qui l'a pris avec lui ?"
+        },
         {
           "text": "Son grand-père, Abd al-Muttalib",
           "correct": true,
           "feedback": "Oui ! Puis son oncle Abou Talib."
         },
         {
-          "text": "Personne",
+          "text": "Un marchand de La Mecque",
           "correct": false,
-          "feedback": "Allah ne l'a pas laissé seul ! Qui l'a pris ?"
-        },
-        {
-          "text": "Le roi de La Mecque",
-          "correct": false,
-          "feedback": "Non ! Quelqu'un de sa famille. Qui ?"
+          "feedback": "C'était quelqu'un de sa famille. Qui ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les grands fils du grand-père s'asseyaient sur sa place spéciale.",
-      "vrai": false,
-      "feedback": "C'est faux : ils s'asseyaient autour. Seul le petit Muhammad ﷺ s'y asseyait."
+      "prompt": "Le grand-père du Prophète ﷺ le laissait s'asseoir sur sa place spéciale.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Ses grands fils s'asseyaient autour, jamais dessus. Mais le petit Muhammad ﷺ, lui, s'y asseyait."
     }
   ],
   "mission": "Demain à la récré, cherche un enfant seul et propose-lui de jouer avec toi.",

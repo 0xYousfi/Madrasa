@@ -17,9 +17,9 @@ Tafakkur : regarder la création et penser à Allah.
 - **Situation :** {enfant}, en vacances, Papi t'emmène dehors la nuit. Il n'y a pas de lampadaires. Regarde le ciel !
 - **Histoire :** Regarde toutes ces étoiles ! C'est Allah qui les a créées. Le Coran dit : Nous avons orné le ciel le plus proche avec des lampes. Les étoiles sont comme des lampes qui décorent la nuit. Elles servent aussi à trouver son chemin. Autrefois, les voyageurs les regardaient pour savoir où aller. Une nuit, le Prophète ﷺ s'est levé, et il a regardé le ciel. Il a récité : la création des cieux et de la terre est un signe. Un signe pour ceux qui réfléchissent. Quand je regarde le ciel, je pense à Allah qui l'a créé.
 - **Question :** « À quoi servent les étoiles, d'après le Coran ? »
-  - **À décorer le ciel et à trouver son chemin (bonne réponse)**
-  - À rien du tout (faux)
-  - À faire du bruit la nuit (faux)
+  - À compter les jours et les mois (faux)
+  - **À décorer le ciel et à guider (bonne réponse)**
+  - À annoncer la pluie et le vent (faux)
 - **Mission :** Ce soir, regarde le ciel quelques minutes avec Papa ou Maman, et dis : soubhana Llah.
 - **Conseil aux parents :** Une nuit à la campagne, loin des lumières, est un cadeau éducatif. Évitez l'astrologie (les signes, l'horoscope) : les étoiles décorent et guident, elles ne prédisent rien. Récitez ensemble le verset 3:190.
 - **Illustration :** Un ciel nocturne rempli d'étoiles au-dessus de collines (aucun personnage).

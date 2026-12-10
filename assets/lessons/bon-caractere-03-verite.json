@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que veut dire « al-Amin » ?",
+      "prompt": "Le Prophète ﷺ était surnommé « al-Amin ». Que veut dire ce surnom ?",
       "choices": [
         {
           "text": "Le digne de confiance",
@@ -66,23 +66,23 @@
           "feedback": "Oui ! Son peuple ne l'avait jamais vu mentir."
         },
         {
-          "text": "Le plus fort",
+          "text": "Le plus fort de tous",
           "correct": false,
-          "feedback": "Pas tout à fait ! C'est un surnom de confiance. Que veut-il dire ?"
+          "feedback": "Ce n'est pas la force. Son peuple pouvait compter sur lui : que veut dire al-Amin ?"
         },
         {
-          "text": "Le plus riche",
+          "text": "Le plus riche de tous",
           "correct": false,
-          "feedback": "Pas tout à fait ! Écoute encore : que veut dire al-Amin ?"
+          "feedback": "Ce n'est pas l'argent. Son peuple ne l'avait jamais vu mentir : que veut dire al-Amin ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dire la vérité mène vers le bien.",
+      "prompt": "Les gens de sa tribu ont dit que le Prophète ﷺ n'avait jamais menti.",
       "vrai": true,
-      "feedback": "C'est vrai : le Prophète ﷺ l'a enseigné."
+      "feedback": "C'est vrai : ils ne l'avaient jamais vu mentir. On l'appelait al-Amin."
     }
   ],
   "mission": "Ce soir, parle à Papa ou Maman. Raconte une fois où dire la vérité était difficile.",

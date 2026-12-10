@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Tu parles à Allah tout bas. Est-ce qu'Allah t'entend ?",
+    "prompt": "Tu chuchotes une dou'a sous ta couverture, tout bas. Qui t'entend ?",
     "choices": [
       {
-        "text": "Non, il faut parler fort pour qu'Allah entende",
+        "text": "Maman, dans la cuisine",
         "correct": false,
-        "feedback": "On peut parler à Allah à voix haute, mais ce n'est pas obligé. Souviens-toi : Il connaît même le secret !"
+        "feedback": "Maman est loin : elle n'entend pas un murmure. Mais qui connaît même le secret ?"
       },
       {
-        "text": "Oui, Allah entend même ce qu'on dit tout bas",
+        "text": "Allah, même tout bas",
         "correct": true,
-        "feedback": "Bravo ! Allah entend tout, même un murmure, comme Il entendait Moussa et Haroun."
+        "feedback": "Bravo ! Allah entend tout, même un murmure. Comme Il entendait Moussa et Haroun."
       },
       {
-        "text": "Seulement si je suis à la mosquée",
+        "text": "Le voisin, derrière le mur",
         "correct": false,
-        "feedback": "La mosquée est un bel endroit pour prier. Mais tu es dans ton lit… Allah t'entend-Il là aussi ?"
+        "feedback": "Le voisin est trop loin pour entendre un murmure. Mais qui connaît même le secret ?"
       }
     ]
   },
@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quels prophètes Allah a-t-il envoyés parler à Pharaon ?",
+      "prompt": "Quels prophètes Allah a-t-Il envoyés parler à Pharaon ?",
       "choices": [
         {
           "text": "Moussa et Haroun",
@@ -73,7 +73,7 @@
         {
           "text": "Adam et Issa",
           "correct": false,
-          "feedback": "Non ! Deux frères. Lesquels ?"
+          "feedback": "Ce sont des prophètes, mais ils n'étaient pas frères. Lesquels ?"
         }
       ]
     },

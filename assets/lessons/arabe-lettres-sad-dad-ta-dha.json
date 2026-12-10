@@ -70,9 +70,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "On dit ces quatre lettres avec une petite voix fine.",
+      "prompt": "On dit les lettres ص ض ط ظ avec une petite voix fine.",
       "vrai": false,
-      "feedback": "C'est faux : ce sont des lettres lourdes, dites avec une grosse voix, la bouche ronde."
+      "feedback": "C'est faux : ces lettres sont lourdes. On les dit avec une grosse voix, la bouche ronde."
     }
   ],
   "mission": "Aujourd'hui, dis les quatre lettres avec ta plus grosse voix, puis trace ض et son point.",

@@ -17,10 +17,9 @@ Statut : brouillon, en attente du comité.
 - **Situation :** {enfant}, tu as fait un beau dessin pour Mamie. Mais elle est repartie avant que tu le donnes. Ce bien est-il perdu ?
 - **Histoire :** Ton dessin pour Mamie est resté dans le tiroir. Alors, ce bien est-il perdu ? Écoute ce qu'Allah dit dans le Coran. Allah ne fait de tort à personne, pas même du poids d'un atome. Un atome, c'est une chose toute petite, presque rien. Et une bonne action, Allah la multiplie. Le Prophète ﷺ nous a appris comment. Celui qui veut faire un bien sans pouvoir le faire : Allah l'écrit déjà. Il l'écrit comme un bien complet ! Celui qui fait le bien : Allah l'écrit comme dix bonnes actions. Et jusqu'à sept cents, et même bien plus ! Alors, devine : ton dessin compte-t-il ? Oui, car ton cœur a voulu ce bien. Et quand tu le donnes à Mamie, il compte encore plus. Un bien, Allah le multiplie.
 - **Question :** « Pourquoi ton dessin, pas encore donné, n'est-il pas perdu ? »
-  - **Parce que ton cœur a voulu faire ce bien (bonne réponse)**
-  - Parce que Mamie l'a vu en cachette (faux)
   - Il est perdu, puisqu'il n'est pas donné (faux)
-  - Parce qu'Allah compte seulement les grands biens (faux)
+  - **Parce que ton cœur a voulu faire ce bien (bonne réponse)**
+  - Parce que tu l'as bien rangé dans le tiroir (faux)
 - **Mission :** Cette semaine, chaque soir, dis à Papa ou à Maman un bien que tu as fait ou voulu faire.
 - **Conseil aux parents :** Chaque soir, écoutez le bien de la journée, même celui qui n'a pas pu se faire, et dites : « Allah l'a écrit. » Le même hadith ajoute qu'une mauvaise action qu'on décide de ne pas faire est aussi écrite comme un bien : vous pouvez le dire aux plus grands.
 - **Illustration :** Un dessin plié, posé dans un tiroir ouvert, avec un crayon à côté (aucun personnage).

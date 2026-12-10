@@ -17,9 +17,9 @@ Amana : mon corps est un dépôt confié par Allah : j'en prends soin.
 - **Situation :** {enfant}, tu cours dans le parc. Ton cœur bat vite, tes jambes vont vite. Comment tout ça marche ?
 - **Histoire :** Allah a créé l'être humain dans la plus belle forme. Il t'a donné deux yeux pour voir le ciel. Une langue et deux lèvres pour parler. Des oreilles pour entendre, et un cœur pour comprendre. Dans le Coran, Allah dit : Il vous a donné l'ouïe, la vue et le cœur. C'est pour que vous soyez reconnaissants ! Ton corps est un cadeau, et un dépôt confié par Allah. Le Prophète ﷺ a dit : ton corps a un droit sur toi. Alors on en prend soin : on dort, on mange bien, on se lave. Et on l'utilise pour faire le bien. Mon corps est un cadeau d'Allah : j'en prends soin.
 - **Question :** « Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ? »
-  - **Pour qu'on soit reconnaissants (bonne réponse)**
-  - Pour regarder des écrans toute la journée (faux)
-  - Pour rien (faux)
+  - Pour qu'on gagne à tous les jeux (faux)
+  - **Pour qu'on dise merci à Allah (bonne réponse)**
+  - Pour qu'on ait moins de travail (faux)
 - **Mission :** Ce soir, couche-toi à l'heure et dis : merci Allah pour mes yeux, mes oreilles et mon cœur.
 - **Conseil aux parents :** C'est le bon moment pour dire à votre enfant que son corps lui appartient comme un dépôt d'Allah : personne n'a le droit de toucher ses parties intimes, et s'il se passe quelque chose de bizarre, il peut toujours vous le dire. Le sommeil, l'eau et les fruits sont aussi des façons de dire merci.
 - **Illustration :** Des icônes : un œil, une oreille, un cœur, une bouche, entourés de lumière (aucun personnage).

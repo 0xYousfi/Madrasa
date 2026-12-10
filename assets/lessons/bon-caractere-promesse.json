@@ -38,11 +38,6 @@
     "prompt": "Pourquoi la maman devait-elle vraiment donner les dattes à son fils ?",
     "choices": [
       {
-        "text": "Parce qu'elle l'avait promis, et une promesse se tient",
-        "correct": true,
-        "feedback": "Oui ! Même une petite promesse à un enfant compte pour Allah."
-      },
-      {
         "text": "Parce que les dattes sont très bonnes",
         "correct": false,
         "feedback": "C'est vrai, elles sont délicieuses ! Mais qu'avait-elle dit à son fils ?"
@@ -53,9 +48,9 @@
         "feedback": "Peut-être… Mais le Prophète ﷺ a parlé d'autre chose. De quoi ?"
       },
       {
-        "text": "Parce que son fils avait faim",
-        "correct": false,
-        "feedback": "L'histoire ne parle pas de faim. Qu'avait dit la maman à son fils ?"
+        "text": "Parce qu'elle l'avait promis, et une promesse se tient",
+        "correct": true,
+        "feedback": "Oui ! Même une petite promesse à un enfant compte pour Allah."
       }
     ]
   },
@@ -73,7 +68,7 @@
         {
           "text": "Un jouet",
           "correct": false,
-          "feedback": "Non. C'était quelque chose à manger. Quoi ?"
+          "feedback": "Pas un jouet : c'était quelque chose à manger. Quoi ?"
         },
         {
           "text": "Un morceau de pain",
@@ -85,9 +80,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Une petite promesse faite à un enfant, ça ne compte pas.",
-      "vrai": false,
-      "feedback": "C'est faux : le Prophète ﷺ a montré qu'elle compte, même pour quelques dattes."
+      "prompt": "Si la maman n'avait rien donné, cela aurait été écrit comme un mensonge.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ le lui a appris. Une promesse non tenue est écrite comme un mensonge."
     },
     {
       "type": "choix",
@@ -102,36 +97,25 @@
         {
           "text": "De ne jamais rien promettre",
           "correct": false,
-          "feedback": "Non. On peut promettre. Mais ensuite, que faut-il faire ?"
+          "feedback": "On peut promettre ! Mais ensuite, que faut-il faire ?"
         },
         {
           "text": "De les tenir seulement avec les grands",
           "correct": false,
-          "feedback": "Non. Souviens-toi des dattes : même avec un enfant !"
+          "feedback": "Souviens-toi des dattes : même avec un enfant !"
         }
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
       "prompt": "Remets l'histoire dans l'ordre.",
-      "choices": [
-        {
-          "text": "La maman appelle son fils, le Prophète ﷺ la questionne, puis il lui apprend la leçon",
-          "correct": true,
-          "feedback": "Oui ! D'abord l'appel, puis la question, puis la leçon."
-        },
-        {
-          "text": "Le Prophète ﷺ apprend la leçon, puis la maman appelle son fils",
-          "correct": false,
-          "feedback": "La leçon vient à la fin ! Que fait la maman au début ?"
-        },
-        {
-          "text": "Le Prophète ﷺ pose une question, puis la maman appelle son fils",
-          "correct": false,
-          "feedback": "Il a posé sa question après l'appel. Qui parle en premier ?"
-        }
-      ]
+      "etapes": [
+        "La maman appelle son fils",
+        "Le Prophète ﷺ questionne la maman",
+        "Le Prophète ﷺ explique la promesse"
+      ],
+      "feedback": "D'abord l'appel de la maman, puis la question du Prophète ﷺ, puis la leçon."
     }
   ],
   "mission": "Aujourd'hui, fais une petite promesse à Papa ou à Maman, et tiens-la avant le coucher.",

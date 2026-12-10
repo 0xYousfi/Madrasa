@@ -43,9 +43,9 @@
     "prompt": "Quand ses frères ont avoué leur faute, qu'a fait Youssouf ?",
     "choices": [
       {
-        "text": "Il les a punis",
+        "text": "Il est parti voir le roi",
         "correct": false,
-        "feedback": "Il aurait pu ! Mais Youssouf a choisi autre chose. Quoi ?"
+        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'a-t-il dit à ses frères ?"
       },
       {
         "text": "Il leur a pardonné",
@@ -53,9 +53,9 @@
         "feedback": "Oui ! Aucun reproche : il a même demandé à Allah de leur pardonner."
       },
       {
-        "text": "Il ne leur a plus jamais parlé",
+        "text": "Il est retourné à son travail",
         "correct": false,
-        "feedback": "Youssouf n'a pas tourné le dos à ses frères. Qu'a-t-il fait ?"
+        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'a-t-il dit à ses frères ?"
       }
     ]
   },
@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisait Youssouf en Égypte ?",
+      "prompt": "Que faisait Youssouf, devenu un homme important en Égypte ?",
       "choices": [
         {
           "text": "Il s'occupait des réserves de nourriture",
@@ -71,14 +71,14 @@
           "feedback": "Oui ! Et ses frères sont venus chercher à manger."
         },
         {
-          "text": "Il gardait des moutons",
+          "text": "Il gardait les troupeaux du roi",
           "correct": false,
-          "feedback": "Non ! Il était devenu un homme important. Que faisait-il ?"
+          "feedback": "Ses frères sont venus le voir pour chercher à manger. De quoi s'occupait-il ?"
         },
         {
-          "text": "Il construisait des bateaux",
+          "text": "Il construisait les bateaux du roi",
           "correct": false,
-          "feedback": "Non ! Que faisait-il ?"
+          "feedback": "Ses frères sont venus le voir pour chercher à manger. De quoi s'occupait-il ?"
         }
       ]
     },

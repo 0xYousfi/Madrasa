@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Combien de fêtes de l'Aïd Allah nous a-t-Il données ?",
+    "prompt": "Par quoi Allah a-t-Il remplacé les deux jours de jeux des gens de Médine ?",
     "choices": [
       {
-        "text": "Une seule",
+        "text": "Par deux jours de jeûne",
         "correct": false,
-        "feedback": "Il y en a une de plus ! Une après le Ramadan, et l'autre ?"
+        "feedback": "Le jeûne, c'est le Ramadan. Le Prophète ﷺ a parlé de deux jours meilleurs, pour se réjouir : lesquels ?"
       },
       {
-        "text": "Deux : l'Aïd al-Fitr et l'Aïd al-Adha",
+        "text": "Par deux jours de repos",
+        "correct": false,
+        "feedback": "Le Prophète ﷺ a parlé de deux jours meilleurs, pour se réjouir : lesquels ?"
+      },
+      {
+        "text": "Par l'Aïd al-Fitr et l'Aïd al-Adha",
         "correct": true,
-        "feedback": "Oui ! Deux jours meilleurs, offerts par Allah."
-      },
-      {
-        "text": "Dix",
-        "correct": false,
-        "feedback": "C'est beaucoup ! Le Prophète ﷺ a parlé de deux jours. Lesquels ?"
+        "feedback": "Oui ! Nos deux fêtes, un cadeau d'Allah."
       }
     ]
   },
@@ -66,19 +66,19 @@
       "prompt": "Que mangeait le Prophète ﷺ le matin de l'Aïd al-Fitr, avant de sortir ?",
       "choices": [
         {
-          "text": "Des dattes, en nombre impair",
+          "text": "Des dattes",
           "correct": true,
-          "feedback": "Oui ! Une, trois, cinq…"
+          "feedback": "Oui ! Des dattes, en nombre impair : une, trois, cinq…"
         },
         {
-          "text": "Rien du tout",
+          "text": "Du pain",
           "correct": false,
-          "feedback": "Il mangeait quelque chose ! Quoi ?"
+          "feedback": "Pas du pain. Un petit fruit sucré, en nombre impair : lequel ?"
         },
         {
-          "text": "Un gâteau",
+          "text": "Des olives",
           "correct": false,
-          "feedback": "Non ! Quoi ?"
+          "feedback": "Pas des olives. Un petit fruit sucré, en nombre impair : lequel ?"
         }
       ]
     },

@@ -19,7 +19,7 @@ Adab : se préparer et écouter avec respect.
 - **Question :** « Que fait-on pendant la khoutba ? »
   - On discute avec son voisin (faux)
   - **On écoute en silence (bonne réponse)**
-  - On joue avec ses chaussures (faux)
+  - On récite le Coran à voix haute (faux)
 - **Mission :** Ce vendredi, prépare-toi comme le Prophète ﷺ : lave-toi, brosse-toi les dents, mets un peu de parfum. Et fais une invocation l'après-midi.
 - **Conseil aux parents :** La Joumou'a est obligatoire pour les hommes adultes ; l'enfant peut y aller pour apprendre. Avant, entraînez-vous au silence à la maison : « trois minutes sans parler, comme pendant la khoutba ». Le vendredi après-midi, faites ensemble une invocation.
 - **Illustration :** Une mosquée un vendredi midi, des chaussures bien rangées devant la porte (aucun personnage).

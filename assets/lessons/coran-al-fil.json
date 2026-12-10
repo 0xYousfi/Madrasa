@@ -46,7 +46,7 @@
       {
         "text": "Des oiseaux, par groupes",
         "correct": true,
-        "feedback": "Oui ! Des oiseaux, avec de petites pierres d'argile. Allah est plus fort que tout."
+        "feedback": "Oui ! Des oiseaux, avec des pierres d'argile durcie. Allah est plus fort que tout."
       },
       {
         "text": "D'autres éléphants",
@@ -59,31 +59,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que lançaient les oiseaux sur l'armée ?",
+      "prompt": "Que lançaient les oiseaux sur l'armée aux éléphants ?",
       "choices": [
         {
-          "text": "De petites pierres d'argile durcie",
+          "text": "Des pierres d'argile",
           "correct": true,
-          "feedback": "Oui ! Et le plan de l'armée a échoué."
+          "feedback": "Oui ! Des pierres d'argile durcie, et le plan de l'armée a échoué."
         },
         {
-          "text": "Des fleurs",
+          "text": "Des branches sèches",
           "correct": false,
-          "feedback": "Non ! Que lançaient-ils ?"
+          "feedback": "Pas des branches. Quelque chose de dur, fait d'argile : quoi ?"
         },
         {
-          "text": "De l'eau",
+          "text": "Des épines",
           "correct": false,
-          "feedback": "Non ! Que lançaient-ils ?"
+          "feedback": "Pas des épines. Quelque chose de dur, fait d'argile : quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La sourate al-Fil a cinq versets.",
-      "vrai": true,
-      "feedback": "C'est vrai : cinq versets, sur l'armée aux éléphants."
+      "prompt": "Les gens de La Mecque ont arrêté eux-mêmes l'armée aux éléphants.",
+      "vrai": false,
+      "feedback": "C'est faux : ils ne pouvaient pas l'arrêter. C'est Allah qui a protégé Sa maison."
     }
   ],
   "mission": "Aujourd'hui, récite al-Fil avec Papa ou Maman. Et quand tu te sens petit, dis-toi : Allah me protège.",

@@ -17,9 +17,9 @@ Qana'a : se contenter, et remercier pour ce qu'on a.
 - **Situation :** {enfant}, à la récré, tout le monde compte ses cartes. Qui en a le plus ?
 - **Histoire :** At-Takathur est une sourate de huit versets. Son nom veut dire : vouloir toujours plus que les autres. Allah dit que cette course nous distrait de ce qui compte vraiment. Un jour, le Prophète ﷺ récitait cette sourate. Puis il a dit : l'homme dit « mon argent, mon argent » ! Mais qu'est-ce qui est vraiment à toi ? Ce que tu as mangé, ce que tu as porté. Et ce que tu as donné. Et la sourate se termine ainsi : vous serez interrogés sur les bienfaits. Je ne cherche pas à avoir plus que les autres : je remercie Allah.
 - **Question :** « Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ? »
+  - Tout ce qu'on garde dans sa chambre (faux)
   - **Ce qu'on a mangé, porté, et donné (bonne réponse)**
-  - Toutes les cartes du monde (faux)
-  - Ce qu'on cache sous son lit (faux)
+  - Ce qu'on a de plus que les autres (faux)
 - **Mission :** Aujourd'hui, au lieu de compter ce que tu as, dis merci à Allah pour trois choses.
 - **Conseil aux parents :** Les cartes, les jouets, les écrans : la course au « toujours plus » commence tôt. Le hadith de Muslim 2958 donne une belle question pour le soir : « Qu'as-tu donné aujourd'hui ? »
 - **Illustration :** Un énorme tas de cartes à jouer, et une petite assiette de fruits à côté (aucun personnage).

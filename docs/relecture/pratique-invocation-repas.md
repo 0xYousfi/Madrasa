@@ -17,9 +17,9 @@ Shukr : manger en se souvenant d'Allah.
 - **Situation :** {enfant}, au dîner, tu pioches les frites partout dans le plat. Même devant Papa ! Papa sourit : « Je connais une histoire… »
 - **Histoire :** Il y a très longtemps, un petit garçon vivait chez le Prophète ﷺ. Il s'appelait 'Umar. Pendant le repas, sa main allait partout dans le plat. Le Prophète ﷺ lui a dit : Ô garçon, dis Bismillah. Mange de ta main droite, et mange ce qui est devant toi. Trois conseils, tout simples ! 'Umar a raconté qu'il a toujours mangé ainsi depuis ce jour. Et après le repas ? Le Prophète ﷺ a dit qu'Allah est satisfait de celui qui mange, puis Le remercie. On dit alors : al-hamdu lillah. Bismillah avant, al-hamdu lillah après.
 - **Question :** « Qu'a conseillé le Prophète ﷺ à 'Umar pendant le repas ? »
-  - Manger ce qu'il préfère, où il veut dans le plat (faux)
   - **Dire Bismillah, manger de la main droite, et devant soi (bonne réponse)**
-  - Manger sans dire un seul mot (faux)
+  - Manger ce qu'il préfère, où il veut dans le plat (faux)
+  - Manger vite, sans parler, et finir son assiette (faux)
 - **Mission :** À chaque repas aujourd'hui, dis « Bismillah » avant et « al-hamdu lillah » après, et mange de ta main droite.
 - **Conseil aux parents :** Au prochain repas, mettez un plat au centre et laissez-le rappeler à toute la famille les trois conseils. À la fin, c'est lui qui lance le « al-hamdu lillah ».
 - **Illustration :** Un grand plat de frites au milieu de la table du dîner (aucun personnage).

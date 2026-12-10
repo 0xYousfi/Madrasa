@@ -38,19 +38,19 @@
     "prompt": "Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ?",
     "choices": [
       {
-        "text": "Que tout le monde les applaudisse",
+        "text": "Qu'Allah leur envoie de la pluie",
         "correct": false,
-        "feedback": "Ils ne voulaient pas de bravos ! Que demandaient-ils à Allah ?"
+        "feedback": "Leur invocation ne parlait pas de pluie. Elle parlait de leur travail : que demandaient-ils ?"
+      },
+      {
+        "text": "Qu'Allah rende les pierres légères",
+        "correct": false,
+        "feedback": "Leur invocation ne parlait pas des pierres. Elle parlait de leur travail : que demandaient-ils ?"
       },
       {
         "text": "Qu'Allah accepte leur travail",
         "correct": true,
-        "feedback": "Oui ! Notre Seigneur, accepte cela de notre part."
-      },
-      {
-        "text": "De finir très vite",
-        "correct": false,
-        "feedback": "Ils ont travaillé pierre par pierre. Et que demandaient-ils ?"
+        "feedback": "Oui ! Ils disaient : Notre Seigneur, accepte cela de notre part ! Ils ne voulaient pas de bravos."
       }
     ]
   },
@@ -58,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisait Ismaïl pendant la construction ?",
+      "prompt": "Pendant que la Kaaba était bâtie, que faisait Ismaïl ?",
       "choices": [
         {
           "text": "Il apportait les pierres",
           "correct": true,
-          "feedback": "Oui ! Et Ibrahim les posait, une par une."
+          "feedback": "Oui ! Ismaïl apportait les pierres, et Ibrahim les posait, une par une."
         },
         {
-          "text": "Il dormait",
+          "text": "Il posait les pierres",
           "correct": false,
-          "feedback": "Non, il travaillait ! Que faisait-il ?"
+          "feedback": "C'est Ibrahim qui posait les pierres. Et son fils, que faisait-il ?"
         },
         {
-          "text": "Il dessinait des plans",
+          "text": "Il gardait les moutons",
           "correct": false,
-          "feedback": "Non ! Que faisait-il ?"
+          "feedback": "Ismaïl travaillait avec son père ! Que faisait-il ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand le mur est devenu haut, Ibrahim est monté sur une pierre.",
+      "prompt": "Quand le mur de la Kaaba est devenu haut, Ibrahim est monté sur une pierre.",
       "vrai": true,
-      "feedback": "C'est vrai : pour continuer à bâtir."
+      "feedback": "C'est vrai : il est monté sur une pierre pour continuer à bâtir."
     }
   ],
   "mission": "Aujourd'hui, aide un parent pour une tâche, puis dis : « Rabbana taqabbal minna », notre Seigneur, accepte de nous.",

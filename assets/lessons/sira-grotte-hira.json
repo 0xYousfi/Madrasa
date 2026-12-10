@@ -80,7 +80,7 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Khadija l'a rassuré : tu aides les faibles, Allah ne t'humiliera jamais.",
+      "prompt": "Khadija a rassuré le Prophète ﷺ : tu aides les faibles, Allah ne t'humiliera jamais.",
       "vrai": true,
       "feedback": "C'est vrai : elle lui a rappelé tout le bien qu'il faisait."
     }

@@ -17,9 +17,9 @@ Sabr : apprendre la patience en jeûnant pour Allah.
 - **Situation :** {enfant}, toute la maison sent bon la soupe. Papa regarde l'horloge et sourit : « Encore cinq minutes ! » Pourquoi attend-il ?
 - **Histoire :** Le Ramadan est un mois très spécial. Pendant ce mois, les grands jeûnent. De l'aube jusqu'au coucher du soleil, ils ne mangent pas et ne boivent pas. Allah l'a demandé dans le Coran, pour qu'on devienne pieux. C'est aussi pendant le Ramadan que le Coran a commencé à descendre. Au coucher du soleil, on rompt le jeûne : c'est l'iftar. Le Prophète ﷺ le rompait avec des dattes fraîches. Sinon, avec des dattes sèches. Sinon, avec quelques gorgées d'eau. Le Prophète ﷺ a dit que celui qui jeûne a deux joies. La première, quand il rompt son jeûne. La deuxième, quand il rencontrera son Seigneur. Au Ramadan, j'apprends la patience.
 - **Question :** « Avec quoi le Prophète ﷺ rompait-il son jeûne ? »
-  - Avec des bonbons (faux)
-  - **Avec des dattes, ou un peu d'eau (bonne réponse)**
-  - Avec un grand gâteau (faux)
+  - **Avec des dattes (bonne réponse)**
+  - Avec de la soupe (faux)
+  - Avec du pain (faux)
 - **Mission :** Aujourd'hui, renonce à une petite chose pour Allah : un bonbon, un écran, une dispute. Et ce soir, partage des dattes en famille.
 - **Conseil aux parents :** Avant la puberté, l'enfant n'est pas tenu de jeûner. Les compagnons entraînaient pourtant leurs enfants, avec des jouets pour les aider à patienter (al-Bukhari 1960). Une demi-journée, un goûter sauté : à son rythme, avec beaucoup d'encouragements.
 - **Illustration :** Une table d'iftar au coucher du soleil : des dattes, un verre d'eau et une soupe (aucun personnage).

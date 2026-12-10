@@ -33,24 +33,19 @@
     "prompt": "Pourquoi la graine s'ouvre-t-elle, d'après le Coran ?",
     "choices": [
       {
-        "text": "Parce qu'Allah la fend et la fait pousser",
-        "correct": true,
-        "feedback": "Oui ! L'eau et la terre aident, mais c'est Allah qui ouvre la graine."
-      },
-      {
         "text": "Parce que c'est moi qui l'arrose",
         "correct": false,
         "feedback": "Tu l'aides avec l'eau, c'est bien ! Mais qui l'ouvre vraiment ?"
       },
       {
+        "text": "Parce qu'Allah la fend et la fait pousser",
+        "correct": true,
+        "feedback": "Oui ! L'eau et la terre aident, mais c'est Allah qui ouvre la graine."
+      },
+      {
         "text": "Parce que le soleil la chauffe",
         "correct": false,
         "feedback": "Le soleil aide la plante. Mais qui a créé le soleil, et qui ouvre la graine ?"
-      },
-      {
-        "text": "Parce qu'elle décide toute seule de grandir",
-        "correct": false,
-        "feedback": "Une graine ne décide rien. Qui la fend, d'après le Coran ?"
       }
     ]
   },
@@ -63,17 +58,17 @@
         {
           "text": "La graine et le noyau",
           "correct": true,
-          "feedback": "Oui ! La petite graine et le noyau, comme celui de la datte."
+          "feedback": "Oui ! La petite graine, et le noyau, comme celui de la datte."
         },
         {
-          "text": "La pierre et le bois",
+          "text": "La terre et la pierre",
           "correct": false,
-          "feedback": "Non. Pense à ce qui pousse dans la terre. Quoi ?"
+          "feedback": "La graine est dans la terre, mais Allah fend ce qui est caché dedans. Quoi ?"
         },
         {
-          "text": "La pomme et la poire",
+          "text": "La tige et la feuille",
           "correct": false,
-          "feedback": "Presque : ce sont des fruits. Mais qu'y a-t-il dedans ?"
+          "feedback": "La tige et la feuille viennent après ! Qu'est-ce qu'Allah ouvre d'abord ?"
         }
       ]
     },
@@ -83,50 +78,39 @@
       "prompt": "Le noyau, qu'est-ce que c'est ?",
       "choices": [
         {
-          "text": "Le gros pépin dur, comme celui de la datte",
+          "text": "Le gros pépin dur d'un fruit",
           "correct": true,
-          "feedback": "Oui ! Et Allah le fend, comme la graine."
+          "feedback": "Oui ! Comme celui de la datte. Et Allah le fend, comme la graine."
         },
         {
-          "text": "La peau du fruit",
+          "text": "La peau fine d'un fruit",
           "correct": false,
-          "feedback": "Non. C'est ce qu'on trouve au milieu de la datte. Quoi ?"
+          "feedback": "Pense à la datte : qu'y a-t-il de dur au milieu ?"
         },
         {
-          "text": "Une feuille verte",
+          "text": "La petite racine blanche",
           "correct": false,
-          "feedback": "Non. C'est ce qu'on trouve au milieu de la datte. Quoi ?"
+          "feedback": "La racine sort de la graine. Pense à la datte : qu'y a-t-il de dur au milieu ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La plante, à son tour, donne de nouvelles graines.",
-      "vrai": true,
-      "feedback": "C'est vrai : de la graine sort la plante, et de la plante sortent les graines."
+      "prompt": "Quand la graine s'ouvre, la petite racine blanche monte vers la lumière.",
+      "vrai": false,
+      "feedback": "C'est faux : la racine descend. C'est la tige verte qui monte vers la lumière."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre ce que tu vois arriver à ta graine.",
-      "choices": [
-        {
-          "text": "La graine s'ouvre, une racine descend, puis une tige monte",
-          "correct": true,
-          "feedback": "Oui ! Regarde bien ta graine cette semaine : tu le verras."
-        },
-        {
-          "text": "Une tige monte, la graine s'ouvre, puis une racine descend",
-          "correct": false,
-          "feedback": "La tige vient en dernier. Que fait la graine d'abord ?"
-        },
-        {
-          "text": "Une racine descend, une tige monte, puis la graine s'ouvre",
-          "correct": false,
-          "feedback": "Pour qu'une racine sorte, il faut que la graine… ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre ce qui arrive à la graine.",
+      "etapes": [
+        "La graine s'ouvre",
+        "Une racine descend",
+        "Une tige monte"
+      ],
+      "feedback": "D'abord la graine s'ouvre, puis la racine sort. La tige vient en dernier."
     }
   ],
   "mission": "Aujourd'hui, avec Maman ou Papa, pose une graine sur du coton mouillé. Chaque jour de la semaine, dessine-la et montre ton dessin.",

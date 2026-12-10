@@ -29,19 +29,19 @@
     "prompt": "De qui parle la sourate al-Humaza ?",
     "choices": [
       {
-        "text": "De celui qui se moque et qui aime trop l'argent",
+        "text": "De celui qui donne en cachette",
+        "correct": false,
+        "feedback": "Donner en cachette, c'est beau ! Al-Humaza parle de quelqu'un qui blesse. Qui ?"
+      },
+      {
+        "text": "De celui qui se moque des gens",
         "correct": true,
-        "feedback": "Oui ! Allah n'aime ni les moqueries, ni l'amour de l'argent par-dessus tout."
+        "feedback": "Oui ! Et de celui qui aime trop son argent."
       },
       {
-        "text": "D'un prophète très patient",
+        "text": "De celui qui patiente quand il est malade",
         "correct": false,
-        "feedback": "Ça, c'était Ayyoub ! De qui parle al-Humaza ?"
-      },
-      {
-        "text": "D'un animal de la forêt",
-        "correct": false,
-        "feedback": "Pas d'animal dans cette sourate ! De qui parle-t-elle ?"
+        "feedback": "Ça, c'est Ayyoub ! Al-Humaza parle de quelqu'un qui blesse avec des mots."
       }
     ]
   },
@@ -49,7 +49,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que croit celui qui compte et recompte son argent ?",
+      "prompt": "Dans al-Humaza, que croit celui qui compte et recompte son argent ?",
       "choices": [
         {
           "text": "Que son argent le gardera pour toujours",
@@ -57,23 +57,23 @@
           "feedback": "Oui ! Mais l'argent ne garde personne pour toujours."
         },
         {
-          "text": "Qu'il doit tout donner",
+          "text": "Qu'il doit tout donner aux pauvres",
           "correct": false,
-          "feedback": "Non ! Que croit-il ?"
+          "feedback": "Il ne pense pas à donner ! Il croit que l'argent va le garder… combien de temps ?"
         },
         {
-          "text": "Rien du tout",
+          "text": "Qu'il n'a pas assez pour manger",
           "correct": false,
-          "feedback": "Il croit quelque chose de faux ! Quoi ?"
+          "feedback": "Il en a beaucoup ! Il croit que cet argent va le garder… combien de temps ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La sourate al-Humaza a neuf versets.",
+      "prompt": "Al-Humaza parle de celui qui critique avec des mots, ou avec des grimaces.",
       "vrai": true,
-      "feedback": "C'est vrai : neuf versets."
+      "feedback": "C'est vrai : avec des mots ou avec des grimaces, il blesse les gens."
     }
   ],
   "mission": "Aujourd'hui, si quelqu'un se moque d'un copain, ne ris pas avec lui. Va plutôt sourire au copain.",

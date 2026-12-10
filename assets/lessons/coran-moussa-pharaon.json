@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a dit Moussa quand ses gens ont eu peur ?",
+    "prompt": "Devant la mer, avec l'armée derrière, pourquoi Moussa n'avait-il pas peur ?",
     "choices": [
       {
-        "text": "Sauve qui peut !",
+        "text": "Parce qu'il avait un bateau",
         "correct": false,
-        "feedback": "Moussa n'a pas paniqué. Qu'a-t-il dit ?"
+        "feedback": "Il n'y avait pas de bateau ! Qu'a dit Moussa à ses gens ?"
       },
       {
-        "text": "Mon Seigneur est avec moi, Il va me guider",
+        "text": "Parce qu'Allah était avec lui",
         "correct": true,
-        "feedback": "Oui ! Moussa avait confiance en Allah, et Allah l'a sauvé."
+        "feedback": "Oui ! Il a dit : mon Seigneur est avec moi, Il va me guider."
       },
       {
-        "text": "Retournons voir Pharaon",
+        "text": "Parce que l'armée était loin",
         "correct": false,
-        "feedback": "Pharaon était dur ! Qu'a dit Moussa, plein de confiance ?"
+        "feedback": "L'armée était juste derrière eux ! Qu'a dit Moussa à ses gens ?"
       }
     ]
   },
@@ -63,22 +63,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a fait Moussa avec son bâton ?",
+      "prompt": "Devant la mer, qu'a fait Moussa avec son bâton ?",
       "choices": [
         {
           "text": "Il a frappé la mer",
           "correct": true,
-          "feedback": "Oui ! Et la mer s'est ouverte."
+          "feedback": "Oui ! Et la mer s'est ouverte, avec un chemin sec au milieu."
         },
         {
-          "text": "Il a frappé l'armée",
+          "text": "Il l'a planté dans le sable",
           "correct": false,
-          "feedback": "Non ! Allah lui a dit de frapper autre chose. Quoi ?"
+          "feedback": "Allah lui a dit de frapper quelque chose avec. Quoi ?"
         },
         {
-          "text": "Il l'a jeté",
+          "text": "Il l'a donné à ses gens",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il frappé ?"
+          "feedback": "Moussa a gardé son bâton : Allah lui a dit de frapper quelque chose avec. Quoi ?"
         }
       ]
     },

@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Où est le point de la lettre ب ?",
+      "prompt": "Quel mot, qui veut dire « au nom d'Allah », commence par ب ?",
       "choices": [
         {
-          "text": "En dessous",
+          "text": "بِسْمِ اللَّهِ (Bismillah)",
           "correct": true,
-          "feedback": "Oui ! ب a un point en dessous."
+          "feedback": "Oui ! Bismillah commence par ب, la petite barque."
         },
         {
-          "text": "Au-dessus",
+          "text": "اللَّه (Allah)",
           "correct": false,
-          "feedback": "Regarde bien la petite barque ! Où est le point ?"
+          "feedback": "Allah commence par l'alif, le bâton. Et « au nom d'Allah » ?"
         },
         {
-          "text": "Il n'y a pas de point",
+          "text": "أُمّ (oumm, maman)",
           "correct": false,
-          "feedback": "Il y en a un ! Où est-il ?"
+          "feedback": "Oumm commence par l'alif. Comment dit-on « au nom d'Allah » ?"
         }
       ]
     },

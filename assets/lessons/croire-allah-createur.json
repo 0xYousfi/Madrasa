@@ -63,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Pourquoi Allah nous a-t-il donné des oreilles, des yeux et un cœur ?",
+      "prompt": "D'après le Coran, pourquoi Allah nous a-t-Il donné des oreilles, des yeux et un cœur ?",
       "choices": [
+        {
+          "text": "Pour que nous soyons les plus forts",
+          "correct": false,
+          "feedback": "Ce n'est pas ce que dit le Coran. Que dit-on à Allah pour ces cadeaux ?"
+        },
         {
           "text": "Pour que nous Le remercions",
           "correct": true,
-          "feedback": "Oui ! Le Coran le dit : pour que tu Le remercies."
+          "feedback": "Oui ! Le Coran le dit : pour que tu Le remercies. Al-hamdu lillah !"
         },
         {
-          "text": "Pour regarder la télé",
+          "text": "Pour que nous soyons tous pareils",
           "correct": false,
-          "feedback": "Ce n'est pas ce que dit le Coran. Pour quoi faire ?"
-        },
-        {
-          "text": "Pour ne rien faire",
-          "correct": false,
-          "feedback": "Allah nous les a donnés pour une belle raison. Laquelle ?"
+          "feedback": "Ce n'est pas ce que dit le Coran. Que dit-on à Allah pour ces cadeaux ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "À ta naissance, tu savais déjà tout.",
-      "vrai": false,
-      "feedback": "C'est faux : à ta naissance, tu ne savais rien. Allah t'a tout donné."
+      "prompt": "Avant ta naissance, personne ne connaissait ton nom.",
+      "vrai": true,
+      "feedback": "C'est vrai : tu n'existais pas encore. Puis Allah t'a donné la vie."
     }
   ],
   "mission": "Ce soir, cite trois choses qu'Allah t'a données et dis « Al-hamdu lillah » pour chacune.",

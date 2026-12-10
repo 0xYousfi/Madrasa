@@ -83,65 +83,54 @@
         {
           "text": "L'eau",
           "correct": false,
-          "feedback": "Non, c'était une boisson blanche ! Laquelle ?"
+          "feedback": "Pas l'eau : c'était une boisson blanche ! Laquelle ?"
         },
         {
           "text": "Le jus de fruits",
           "correct": false,
-          "feedback": "Non ! Une boisson qu'on donne aussi aux bébés. Laquelle ?"
+          "feedback": "Pas de jus ! Une boisson qu'on donne aussi aux bébés. Laquelle ?"
         }
       ]
     },
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "À Jérusalem, qu'a fait le Prophète ﷺ en premier ?",
+      "prompt": "Cette nuit-là, qui le Prophète ﷺ a-t-il dirigés dans la prière ?",
       "choices": [
         {
-          "text": "Il a prié deux rak'a",
+          "text": "Les compagnons",
+          "correct": false,
+          "feedback": "Pas les compagnons ! Il a dirigé des envoyés d'Allah. Qui ?"
+        },
+        {
+          "text": "Les prophètes",
           "correct": true,
-          "feedback": "Oui ! D'abord la prière, ensuite le lait."
+          "feedback": "Oui ! Cette nuit-là, il a dirigé les prophètes dans la prière."
         },
         {
-          "text": "Il a choisi le lait",
+          "text": "Les gens de Jérusalem",
           "correct": false,
-          "feedback": "Le lait est venu ensuite ! Qu'a-t-il fait d'abord ?"
-        },
-        {
-          "text": "Il est rentré à La Mecque",
-          "correct": false,
-          "feedback": "Ça, c'est à la fin ! Et au début, à Jérusalem ?"
+          "feedback": "Pas les gens de la ville ! Il a dirigé des envoyés d'Allah. Qui ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Des gens ne l'ont pas cru. Allah lui a montré Jérusalem, et il l'a décrite en la regardant.",
+      "prompt": "De retour à La Mecque, des gens n'ont pas cru le Prophète ﷺ. Allah lui a alors montré Jérusalem, et il l'a décrite en la regardant.",
       "vrai": true,
-      "feedback": "C'est vrai : Allah lui a montré Jérusalem, et il l'a décrite."
+      "feedback": "C'est vrai : Allah lui a montré Jérusalem, et il l'a décrite en la regardant."
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets dans l'ordre : que s'est-il passé cette nuit-là, puis ensuite ?",
-      "choices": [
-        {
-          "text": "Il part de La Mecque, il prie à Jérusalem, puis il décrit Jérusalem",
-          "correct": true,
-          "feedback": "Oui ! Un voyage d'une seule nuit, aller et retour. Subhan Allah !"
-        },
-        {
-          "text": "Il prie à Jérusalem, il décrit Jérusalem, puis il part de La Mecque",
-          "correct": false,
-          "feedback": "Pour prier à Jérusalem, il faut d'abord y aller ! D'où est-il parti ?"
-        },
-        {
-          "text": "Il décrit Jérusalem, il part de La Mecque, puis il prie à Jérusalem",
-          "correct": false,
-          "feedback": "Il a décrit Jérusalem à son retour. Qu'a-t-il fait avant ?"
-        }
-      ]
+      "prompt": "Remets dans l'ordre ce qui s'est passé cette nuit-là.",
+      "etapes": [
+        "Il prie deux rak'a",
+        "Il choisit le lait",
+        "Il décrit Jérusalem"
+      ],
+      "feedback": "D'abord la prière à Jérusalem, ensuite le lait. Il décrit Jérusalem à son retour."
     }
   ],
   "mission": "Ce soir, regarde le ciel de nuit avec Papa. Dis « Subhan Allah » et nomme une chose que seul Allah peut faire.",

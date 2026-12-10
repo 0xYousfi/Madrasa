@@ -73,31 +73,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que disaient tous les messagers à leur peuple ?",
+      "prompt": "D'après le Prophète ﷺ, que sont les prophètes les uns pour les autres ?",
       "choices": [
         {
-          "text": "Adorez Allah, Lui seul",
+          "text": "Des frères",
           "correct": true,
-          "feedback": "Oui ! Un seul message."
+          "feedback": "Oui ! Des frères, avec un seul message : adorer Allah."
         },
         {
-          "text": "Construisez des maisons",
+          "text": "Des anges",
           "correct": false,
-          "feedback": "Non ! Quel était leur message ?"
+          "feedback": "Pas des anges. Le Prophète ﷺ a dit qu'ils étaient comme une famille : quoi ?"
         },
         {
-          "text": "Chacun disait autre chose",
+          "text": "Des voisins",
           "correct": false,
-          "feedback": "Non : ils disaient tous la même chose ! Quoi ?"
+          "feedback": "Plus proches que des voisins ! Ils sont comme une famille : quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Allah nous a raconté l'histoire de tous les prophètes.",
-      "vrai": false,
-      "feedback": "C'est faux : Allah nous a raconté l'histoire de certains, pas de tous."
+      "prompt": "Allah nous a raconté l'histoire de certains prophètes, pas de tous.",
+      "vrai": true,
+      "feedback": "C'est vrai : Allah nous a raconté l'histoire de certains, et pas des autres."
     }
   ],
   "mission": "Aujourd'hui, cite cinq prophètes à un parent, et ajoute « 'alayhi s-salam » après chaque nom.",

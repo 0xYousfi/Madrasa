@@ -33,19 +33,19 @@
     "prompt": "Pourquoi fait-on les ablutions avant la prière ?",
     "choices": [
       {
-        "text": "Pour sentir bon",
-        "correct": false,
-        "feedback": "Être propre, oui ! Mais devant qui se présente-t-on ? Réfléchis encore !"
-      },
-      {
-        "text": "Pour être propre devant Allah, comme Il l'a demandé",
+        "text": "Pour se présenter propre devant Allah",
         "correct": true,
-        "feedback": "Bravo ! On se lave pour se présenter propre devant Allah, et les fautes partent avec l'eau."
+        "feedback": "Bravo ! On se présente propre devant Allah, et les fautes partent avec l'eau."
       },
       {
-        "text": "Pour s'amuser avec l'eau",
+        "text": "Pour sentir bon avant de sortir",
         "correct": false,
-        "feedback": "L'eau, c'est agréable, mais les ablutions ont un but plus beau. Réfléchis encore !"
+        "feedback": "On peut sentir bon, mais ce n'est pas le but. Devant qui se présente-t-on ?"
+      },
+      {
+        "text": "Pour se rafraîchir quand il fait chaud",
+        "correct": false,
+        "feedback": "L'eau fait du bien, mais les ablutions ont un but plus beau. Devant qui va-t-on prier ?"
       }
     ]
   },
@@ -71,13 +71,6 @@
           "feedback": "La zakat, c'est donner aux pauvres ! Et les ablutions ?"
         }
       ]
-    },
-    {
-      "type": "vrai_faux",
-      "difficulte": 3,
-      "prompt": "Les ablutions se font dans n'importe quel ordre.",
-      "vrai": false,
-      "feedback": "C'est faux : on se lave dans un ordre précis, enseigné par Allah."
     }
   ],
   "mission": "Aujourd'hui, regarde Papa ou Maman faire les ablutions et nomme chaque partie qui est lavée.",

@@ -17,9 +17,9 @@ Salat : la prière, un cadeau d'Allah.
 - **Situation :** {enfant}, Papa t'appelle pour la prière. Tu joues encore, et tu soupires : « Encore une prière ? » Le soir, Papi ouvre son livre.
 - **Histoire :** Te souviens-tu du voyage de nuit ? dit Papi. Cette nuit-là, le voyage a continué, vers le ciel. L'ange Jibril est monté avec le Prophète ﷺ jusqu'au premier ciel. Il a demandé qu'on ouvre la porte. On a demandé : « Qui est avec toi ? » Il a répondu : « Muhammad ﷺ. » Et la porte s'est ouverte. Au premier ciel, Adam l'a salué : « Bienvenue au fils vertueux et au prophète vertueux ! » Puis, de porte en porte : Yahya et Issa, Youssouf, Idris au quatrième ciel, Haroun, Moussa. Chacun a dit : « Bienvenue au frère vertueux et au prophète vertueux ! » Au septième ciel, Ibrahim l'a salué comme un fils. Là-haut, Allah a donné un cadeau : cinquante prières chaque jour. En redescendant, Moussa lui a conseillé de demander moins. Que va-t-il se passer ? Le Prophète ﷺ est retourné demander, plusieurs fois, jusqu'à cinq prières. Et Allah a dit : « Elles sont cinq, et elles valent cinquante. » La prière, un cadeau reçu au-dessus du ciel.
 - **Question :** « Pourquoi dit-on que les cinq prières sont un cadeau ? »
-  - Parce qu'elles sont courtes et vite finies (faux)
-  - **Parce qu'Allah les a données au-dessus du ciel, et elles valent cinquante (bonne réponse)**
-  - Parce que Moussa les a choisies pour nous (faux)
+  - Parce qu'elles sont courtes et qu'on les finit vite (faux)
+  - **Parce qu'Allah les a données au ciel, et qu'elles valent cinquante (bonne réponse)**
+  - Parce que Moussa les a choisies pour nous, là-haut (faux)
 - **Mission :** Aujourd'hui, avant chaque prière, dis-toi tout bas : « C'est un cadeau. » Ce soir, compte avec Papa les prières de la journée.
 - **Conseil aux parents :** Reprenez avec votre enfant les prophètes des sept cieux : il en connaît déjà presque tous (Adam, Youssouf, Moussa, Issa, Ibrahim…). Au coucher, jouez à « Qui était au quatrième ciel ? ». Si on vous demande à quoi ils ressemblaient : on ne les décrit pas, on retient leur salut.
 - **Illustration :** Sept portes de lumière, l'une au-dessus de l'autre, dans un ciel de nuit, sans aucun personnage (aucun personnage).

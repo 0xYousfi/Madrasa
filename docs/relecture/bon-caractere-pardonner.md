@@ -17,9 +17,9 @@ Statut : brouillon, en attente du comité.
 - **Situation :** {enfant}, dans la file, un copain te bouscule. Ton goûter tombe par terre. Il s'excuse, mais tu boudes encore.
 - **Histoire :** Abou Bakr aidait un parent pauvre, qui s'appelait Mistah. Il lui donnait de quoi vivre. Un jour, Mistah a dit des choses très blessantes sur la famille d'Abou Bakr. Abou Bakr a juré de ne plus l'aider. Alors Allah a révélé un verset. Il dit : qu'ils pardonnent, et qu'ils passent l'éponge. N'aimez-vous pas qu'Allah vous pardonne ? Abou Bakr a dit : si, j'aime qu'Allah me pardonne ! Et il a recommencé à aider Mistah. Le Prophète ﷺ a dit : celui qui pardonne, Allah augmente son honneur. Je pardonne, comme j'aime qu'Allah me pardonne.
 - **Question :** « Qu'a fait Abou Bakr après le verset ? »
-  - Il a continué à bouder (faux)
-  - **Il a pardonné, et il a recommencé à aider Mistah (bonne réponse)**
-  - Il est parti loin de Médine (faux)
+  - **Il a recommencé à aider Mistah (bonne réponse)**
+  - Il est parti en voyage (faux)
+  - Il a construit une nouvelle maison (faux)
 - **Mission :** Aujourd'hui, pardonne à quelqu'un qui t'a fait de la peine. Puis demande à Allah de te pardonner aussi.
 - **Conseil aux parents :** Ne racontez pas le détail de l'affaire : « des paroles très blessantes » suffit à cet âge. Pardonner ne veut pas dire accepter d'être maltraité : si un enfant fait mal souvent, on en parle à un adulte. Le soir, demandez : « As-tu pardonné à quelqu'un aujourd'hui ? »
 - **Illustration :** Un sac de provisions posé devant une porte de Médine (aucun personnage).

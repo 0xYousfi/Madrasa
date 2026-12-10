@@ -38,14 +38,14 @@
         "feedback": "Ce n'est pas dans l'histoire. Souviens-toi des agneaux derrière les tentes !"
       },
       {
+        "text": "Il fabriquait des tentes",
+        "correct": false,
+        "feedback": "Les tentes étaient chez Halima. Mais que gardait-il derrière ?"
+      },
+      {
         "text": "Il gardait des moutons",
         "correct": true,
         "feedback": "Oui ! Comme tous les prophètes, il a été berger."
-      },
-      {
-        "text": "Il ne travaillait pas, il jouait",
-        "correct": false,
-        "feedback": "Il jouait aussi, bien sûr ! Mais il avait un travail. Lequel ?"
       }
     ]
   },
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a dit le Prophète ﷺ sur tous les prophètes ?",
+      "prompt": "Que recevait le jeune Muhammad ﷺ pour garder les moutons des gens de La Mecque ?",
       "choices": [
         {
-          "text": "Ils ont tous gardé des moutons",
+          "text": "Quelques pièces",
           "correct": true,
-          "feedback": "Oui ! Et lui aussi."
+          "feedback": "Oui ! Quelques pièces en échange."
         },
         {
-          "text": "Ils étaient tous rois",
+          "text": "Un mouton chaque jour",
           "correct": false,
-          "feedback": "Non ! Qu'avaient-ils tous fait ?"
+          "feedback": "Ce n'est pas ça. On lui donnait un peu d'argent : quoi ?"
         },
         {
-          "text": "Ils étaient tous pêcheurs",
+          "text": "Une grande maison",
           "correct": false,
-          "feedback": "Non ! Qu'avaient-ils tous fait ?"
+          "feedback": "C'était bien plus petit ! Que lui donnait-on ?"
         }
       ]
     },

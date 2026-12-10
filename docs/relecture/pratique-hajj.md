@@ -17,9 +17,9 @@ Labbayk : répondre à l'appel d'Allah.
 - **Situation :** {enfant}, Mamie revient de La Mecque. Elle t'offre une petite bouteille d'eau de Zamzam.
 - **Histoire :** Le Hajj est le cinquième pilier de l'islam. Une fois dans sa vie, celui qui le peut va à La Mecque. Des musulmans arrivent du monde entier ! Allah l'avait annoncé à Ibrahim : ils viendront de partout. Les hommes portent deux tissus blancs : tout le monde se ressemble. Ils disent : Labbayka Llahoumma labbayk ! Me voici, ô Allah, me voici ! Ils tournent sept fois autour de la Kaaba. Ils marchent entre Safa et Marwa, comme Hajar. Ils se tiennent à Arafat, et ils invoquent Allah. Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis. Labbayka Llahoumma labbayk : me voici, ô Allah !
 - **Question :** « Que disent les pèlerins pendant le Hajj ? »
+  - Yarhamouka Llah (faux)
   - **Labbayka Llahoumma labbayk (bonne réponse)**
-  - Au revoir, à bientôt (faux)
-  - Rien du tout (faux)
+  - Bismika Allahoumma amoutou wa ahya (faux)
 - **Mission :** Aujourd'hui, dis la talbiya avec Papa ou Maman : Labbayka Llahoumma labbayk.
 - **Conseil aux parents :** Si un proche part au Hajj, préparez avec votre enfant une liste d'invocations à lui confier. Le jour d'Arafat, les non-pèlerins peuvent jeûner : c'est l'occasion d'en parler. Rappelez l'histoire de Hajar et de Zamzam (Papi, niveau 3).
 - **Illustration :** La Kaaba et des cercles de lumière blanche qui tournent autour (aucun personnage).

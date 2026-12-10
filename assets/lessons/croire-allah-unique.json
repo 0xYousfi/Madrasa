@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a montré Ibrahim en regardant le ciel ?",
+    "prompt": "Dans l'histoire d'Ibrahim, qu'ont fait l'étoile, la lune et le soleil ?",
     "choices": [
       {
-        "text": "Que le soleil est le plus fort, alors c'est lui le chef",
+        "text": "Ils ont parlé à Ibrahim",
         "correct": false,
-        "feedback": "Le soleil est grand, mais le soir, il se couche. Qui ne disparaît jamais ?"
+        "feedback": "Ils n'ont pas parlé. Ibrahim les a regardés : que leur est-il arrivé ?"
       },
       {
-        "text": "Que seul Allah ne disparaît jamais",
+        "text": "Ils sont restés toute la nuit",
+        "correct": false,
+        "feedback": "Ils ne sont pas restés. Qu'a vu Ibrahim, l'un après l'autre ?"
+      },
+      {
+        "text": "Ils ont tous disparu",
         "correct": true,
-        "feedback": "Oui ! L'étoile, la lune et le soleil disparaissent. Allah, Lui, est toujours là."
-      },
-      {
-        "text": "Que la lune est plus belle que l'étoile",
-        "correct": false,
-        "feedback": "La lune est belle, mais elle aussi disparaît. Qu'a compris Ibrahim ?"
+        "feedback": "Oui ! Ils disparaissent tous. Seul Allah ne disparaît jamais."
       }
     ]
   },
@@ -71,23 +71,23 @@
           "feedback": "Oui ! Puis l'étoile a disparu."
         },
         {
-          "text": "Le soleil",
+          "text": "La lune",
           "correct": false,
-          "feedback": "Le soleil, c'était le matin ! Et le soir ?"
+          "feedback": "La lune s'est levée après. Et avant elle ?"
         },
         {
-          "text": "Un arbre",
+          "text": "Le soleil",
           "correct": false,
-          "feedback": "Il regardait le ciel ! Quoi d'abord ?"
+          "feedback": "Le soleil, c'était le matin ! Et le soir, d'abord ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le soleil, lui, ne disparaît jamais.",
-      "vrai": false,
-      "feedback": "C'est faux : le soleil se couche. Seul Allah ne disparaît jamais."
+      "prompt": "Ibrahim s'est tourné vers Celui qui a créé le ciel et la terre.",
+      "vrai": true,
+      "feedback": "C'est vrai : vers Allah, qui ne disparaît jamais."
     }
   ],
   "mission": "Aujourd'hui, explique à un parent avec tes mots qu'Allah est Unique.",

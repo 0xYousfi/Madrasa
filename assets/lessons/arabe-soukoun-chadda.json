@@ -51,9 +51,9 @@
       "prompt": "À quoi ressemble le soukoun ?",
       "choices": [
         {
-          "text": "À un petit rond au-dessus de la lettre",
+          "text": "À un petit rond",
           "correct": true,
-          "feedback": "Oui ! La lettre se repose."
+          "feedback": "Oui ! Un petit rond au-dessus : la lettre se repose."
         },
         {
           "text": "À un petit « w »",
@@ -61,7 +61,7 @@
           "feedback": "Ça, c'est la chadda ! Et le soukoun ?"
         },
         {
-          "text": "À un trait en dessous",
+          "text": "À un petit trait dessous",
           "correct": false,
           "feedback": "Ça, c'est la kasra ! Et le soukoun ?"
         }

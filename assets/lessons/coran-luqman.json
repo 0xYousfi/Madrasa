@@ -25,22 +25,22 @@
     }
   ],
   "question": {
-    "prompt": "Que voit Allah, d'après Luqman ?",
+    "prompt": "D'après Luqman, où était cachée la graine qu'Allah voit ?",
     "choices": [
       {
-        "text": "Seulement les grandes choses",
-        "correct": false,
-        "feedback": "Même les plus petites ! Que dit Luqman ?"
-      },
-      {
-        "text": "Tout, même une graine cachée dans un rocher",
+        "text": "Dans un rocher",
         "correct": true,
-        "feedback": "Oui ! Rien n'est caché pour Allah."
+        "feedback": "Oui ! Allah voit tout, même une graine cachée dans un rocher."
       },
       {
-        "text": "Seulement ce qui se passe le jour",
+        "text": "Dans une poche",
         "correct": false,
-        "feedback": "Allah voit aussi la nuit ! Que dit Luqman ?"
+        "feedback": "Luqman a parlé d'une cachette encore plus dure. Laquelle ?"
+      },
+      {
+        "text": "Dans un panier",
+        "correct": false,
+        "feedback": "Luqman a parlé d'une cachette très dure. Laquelle ?"
       }
     ]
   },
@@ -48,31 +48,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Lequel de ces conseils est un conseil de Luqman ?",
+      "prompt": "Luqman a dit à son fils : marche tranquillement, et … ta voix. Quel mot manque ?",
       "choices": [
         {
-          "text": "Marche tranquillement, et baisse ta voix",
+          "text": "lève",
+          "correct": false,
+          "feedback": "Luqman conseillait le calme ! Que faire de sa voix ?"
+        },
+        {
+          "text": "change",
+          "correct": false,
+          "feedback": "Luqman parlait du bruit qu'on fait. Que faire de sa voix ?"
+        },
+        {
+          "text": "baisse",
           "correct": true,
-          "feedback": "Oui ! C'est un des conseils de Luqman."
-        },
-        {
-          "text": "Parle toujours très fort",
-          "correct": false,
-          "feedback": "Au contraire ! Quel conseil a-t-il donné ?"
-        },
-        {
-          "text": "Ne prie jamais",
-          "correct": false,
-          "feedback": "Au contraire : accomplis la prière ! Quel conseil ?"
+          "feedback": "Oui ! Marche tranquillement, et baisse ta voix."
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Luqman a dit à son fils de détourner son visage des gens.",
-      "vrai": false,
-      "feedback": "C'est faux. Il lui a dit : ne détourne pas ton visage, par orgueil."
+      "prompt": "Luqman a conseillé à son fils d'accomplir la prière.",
+      "vrai": true,
+      "feedback": "C'est vrai : Luqman a dit à son fils d'accomplir la prière."
     }
   ],
   "mission": "Aujourd'hui, choisis un conseil de Luqman et applique-le : prier à l'heure, ou parler doucement.",

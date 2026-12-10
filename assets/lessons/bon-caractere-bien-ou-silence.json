@@ -40,7 +40,7 @@
       {
         "text": "Parce qu'il ne faut jamais parler",
         "correct": false,
-        "feedback": "Non : le premier bon chemin, c'est dire du bien ! Et si on n'a rien de bien à dire ?"
+        "feedback": "Le premier bon chemin, c'est dire du bien ! Et si on n'a rien de bien à dire ?"
       },
       {
         "text": "Parce qu'un mot moqueur, on peut toujours le reprendre",
@@ -51,11 +51,6 @@
         "text": "Parce que se taire vaut mieux que dire un mot qui blesse",
         "correct": true,
         "feedback": "Oui ! Quand le mot ne fait pas de bien, le silence est un bon chemin."
-      },
-      {
-        "text": "Parce qu'on peut se moquer dans sa tête",
-        "correct": false,
-        "feedback": "Hmm… La moquerie ne fait pas de bien, même cachée. Que vaut-il mieux faire ?"
       }
     ]
   },
@@ -63,31 +58,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien de conseils commencent par « celui qui croit en Allah et au Jour dernier » ?",
+      "prompt": "Dans l'histoire, à quoi ressemble un mot qu'on a dit ?",
       "choices": [
         {
-          "text": "Trois",
+          "text": "À un petit oiseau qui s'envole",
           "correct": true,
-          "feedback": "Oui ! Le voisin, l'invité, et nos paroles."
+          "feedback": "Oui ! Une fois envolé, il ne revient plus dans ta main."
         },
         {
-          "text": "Un seul",
+          "text": "À une bulle qui éclate",
           "correct": false,
-          "feedback": "Il y en avait plus. Pense au voisin et à l'invité…"
+          "feedback": "Une bulle disparaît. Le mot, lui, part et ne revient plus, comme… quoi ?"
         },
         {
-          "text": "Dix",
+          "text": "À une pierre qu'on ramasse",
           "correct": false,
-          "feedback": "Moins que ça ! Compte : le voisin, l'invité, et… ?"
+          "feedback": "Une pierre, on peut la ramasser ! Le mot, lui, ne revient pas. Comme quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand je n'ai rien de bien à dire, le mieux est de me taire.",
+      "prompt": "C'est Abou Hourayra, un compagnon, qui a rapporté les paroles « dire du bien ou se taire ».",
       "vrai": true,
-      "feedback": "C'est vrai : dire du bien, ou se taire. Les deux sont de bons chemins."
+      "feedback": "C'est vrai : Abou Hourayra, un compagnon, a rapporté ces paroles du Prophète ﷺ."
     },
     {
       "type": "choix",
@@ -102,7 +97,7 @@
         {
           "text": "De parler le moins possible, même pour dire merci",
           "correct": false,
-          "feedback": "Non : un merci, c'est une belle parole ! Que demande Allah ?"
+          "feedback": "Un merci, c'est une belle parole ! Que demande Allah ?"
         },
         {
           "text": "De dire tout ce qu'on pense",
@@ -112,26 +107,15 @@
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Remets les trois conseils dans l'ordre de l'histoire.",
-      "choices": [
-        {
-          "text": "Le voisin, puis l'invité, puis nos paroles",
-          "correct": true,
-          "feedback": "Oui ! Et le dernier conseil : dire du bien, ou se taire."
-        },
-        {
-          "text": "Nos paroles, puis le voisin, puis l'invité",
-          "correct": false,
-          "feedback": "Dans l'histoire, nos paroles viennent à la fin. Qui vient en premier ?"
-        },
-        {
-          "text": "L'invité, puis nos paroles, puis le voisin",
-          "correct": false,
-          "feedback": "Presque ! Le premier conseil parle de celui qui habite à côté. Qui ?"
-        }
-      ]
+      "prompt": "Remets les trois conseils du Prophète ﷺ dans l'ordre de l'histoire.",
+      "etapes": [
+        "Ne pas blesser son voisin",
+        "Honorer son invité",
+        "Dire du bien ou se taire"
+      ],
+      "feedback": "Le premier conseil parle de celui qui habite à côté ; le dernier, de nos paroles."
     }
   ],
   "mission": "Aujourd'hui, quand un mot qui pique arrive, garde-le pour toi. Ce soir, raconte à Papa ou à Maman un mot gentil que tu as dit.",

@@ -43,19 +43,19 @@
     "prompt": "Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ?",
     "choices": [
       {
-        "text": "Pour qu'on soit reconnaissants",
+        "text": "Pour qu'on gagne à tous les jeux",
+        "correct": false,
+        "feedback": "Gagner n'est pas le plus important. Que dit le Coran sur ces cadeaux ?"
+      },
+      {
+        "text": "Pour qu'on dise merci à Allah",
         "correct": true,
         "feedback": "Oui ! Ce sont des cadeaux : on dit merci à Allah, et on en prend soin."
       },
       {
-        "text": "Pour regarder des écrans toute la journée",
+        "text": "Pour qu'on ait moins de travail",
         "correct": false,
-        "feedback": "Les yeux méritent mieux ! Que dit le Coran ?"
-      },
-      {
-        "text": "Pour rien",
-        "correct": false,
-        "feedback": "Rien n'est pour rien dans la création d'Allah. Que dit le Coran ?"
+        "feedback": "Ce n'est pas ce que dit le Coran. Que fait-on quand on reçoit un cadeau ?"
       }
     ]
   },
@@ -63,22 +63,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Comment Allah a-t-Il créé l'être humain ?",
+      "prompt": "Complète : Allah a créé l'être humain dans la plus belle…",
       "choices": [
         {
-          "text": "Dans la plus belle forme",
+          "text": "forme",
           "correct": true,
-          "feedback": "Oui ! Ton corps est un cadeau."
+          "feedback": "Oui ! Dans la plus belle forme : ton corps est un cadeau."
         },
         {
-          "text": "Sans yeux",
+          "text": "maison",
           "correct": false,
-          "feedback": "Non ! Allah nous a donné deux yeux. Comment nous a-t-Il créés ?"
+          "feedback": "Ce n'est pas une maison. On parle de notre corps : la plus belle quoi ?"
         },
         {
-          "text": "Au hasard",
+          "text": "couleur",
           "correct": false,
-          "feedback": "Non ! Comment nous a-t-Il créés ?"
+          "feedback": "Ce n'est pas une couleur. On parle de notre corps : la plus belle quoi ?"
         }
       ]
     },
@@ -87,7 +87,7 @@
       "difficulte": 3,
       "prompt": "Le Prophète ﷺ a dit : ton corps a un droit sur toi.",
       "vrai": true,
-      "feedback": "C'est vrai : alors on dort, on mange bien, on se lave."
+      "feedback": "C'est vrai. Il a dit aussi de dormir, et de ne pas jeûner tous les jours."
     }
   ],
   "mission": "Ce soir, couche-toi à l'heure et dis : merci Allah pour mes yeux, mes oreilles et mon cœur.",

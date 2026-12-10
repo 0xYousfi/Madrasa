@@ -17,9 +17,9 @@ Ihsan : aider, même pour une toute petite chose.
 - **Situation :** {enfant}, ton voisin de table a oublié sa gomme. Toi, tu en as deux.
 - **Histoire :** Al-Ma'un est une sourate de sept versets. Elle parle de gens qui oublient les autres. Ils repoussent l'orphelin. Ils n'encouragent pas à nourrir le pauvre. Ils prient pour être vus, pas pour Allah. Et ils refusent même de prêter les petites choses ! Al-Ma'un, ce sont justement ces petites aides : un seau, une marmite, un peu de sel. Allah aime les cœurs généreux, même pour les petites choses. Je prête et j'aide, même pour une toute petite chose.
 - **Question :** « Que veut dire al-Ma'un ? »
+  - Les grands cadeaux qu'on offre (faux)
   - **Les petites choses qu'on se prête (bonne réponse)**
-  - Un grand trésor (faux)
-  - Une montagne (faux)
+  - Les prières qu'on fait la nuit (faux)
 - **Mission :** Aujourd'hui, prête quelque chose à quelqu'un : un crayon, une gomme, un jouet.
 - **Conseil aux parents :** La sourate relie la prière et la générosité : on ne prie pas pour être vu, et on aide les autres. Montrez l'exemple avec les voisins : prêter du sel ou un outil, c'est vivre al-Ma'un.
 - **Illustration :** Un seau, une marmite et une salière posés sur une étagère (aucun personnage).

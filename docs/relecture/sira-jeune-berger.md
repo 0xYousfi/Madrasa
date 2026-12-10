@@ -18,8 +18,8 @@ Amana : prendre soin de ce qu'on nous confie.
 - **Histoire :** Sais-tu quel a été le premier travail du Prophète ﷺ ? Tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. Je prends soin de ce qu'on me confie.
 - **Question :** « Quel travail faisait le Prophète ﷺ quand il était jeune ? »
   - Il construisait des maisons (faux)
+  - Il fabriquait des tentes (faux)
   - **Il gardait des moutons (bonne réponse)**
-  - Il ne travaillait pas, il jouait (faux)
 - **Mission :** Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou les courses avec Papa.
 - **Conseil aux parents :** Confiez-lui une vraie responsabilité pour la semaine (une plante, un animal, une tâche), et faites le point avec lui chaque soir. C'est la suite de l'histoire de Halima.
 - **Illustration :** Des moutons sur une colline près de La Mecque, sans personne (aucun personnage).

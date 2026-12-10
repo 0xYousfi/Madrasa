@@ -34,19 +34,19 @@
     "prompt": "Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ?",
     "choices": [
       {
+        "text": "Tout ce qu'on garde dans sa chambre",
+        "correct": false,
+        "feedback": "Ce n'est pas ce qu'a dit le Prophète ﷺ. Qu'est-ce qui est vraiment à nous ?"
+      },
+      {
         "text": "Ce qu'on a mangé, porté, et donné",
         "correct": true,
-        "feedback": "Oui ! Et ce qu'on donne, on le retrouve auprès d'Allah."
+        "feedback": "Oui ! C'est ce que le Prophète ﷺ a expliqué."
       },
       {
-        "text": "Toutes les cartes du monde",
+        "text": "Ce qu'on a de plus que les autres",
         "correct": false,
-        "feedback": "On peut en avoir beaucoup, mais qu'est-ce qui est vraiment à nous ?"
-      },
-      {
-        "text": "Ce qu'on cache sous son lit",
-        "correct": false,
-        "feedback": "Ce qu'on cache, on le laisse un jour ! Qu'est-ce qui est vraiment à nous ?"
+        "feedback": "Avoir plus que les autres, c'est justement la course dont parle la sourate !"
       }
     ]
   },
@@ -62,12 +62,12 @@
           "feedback": "Oui ! Une course qui distrait de ce qui compte."
         },
         {
-          "text": "La victoire",
+          "text": "Attendre la victoire d'Allah",
           "correct": false,
           "feedback": "La victoire, c'est an-Nasr ! Et at-Takathur ?"
         },
         {
-          "text": "Le temps",
+          "text": "Jurer par le temps qui passe",
           "correct": false,
           "feedback": "Le temps, c'est al-'Asr ! Et at-Takathur ?"
         }

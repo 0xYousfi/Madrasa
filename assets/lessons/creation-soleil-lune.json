@@ -28,9 +28,9 @@
     "prompt": "Pourquoi la lune change-t-elle de forme ?",
     "choices": [
       {
-        "text": "Parce qu'elle est cassée",
+        "text": "Parce qu'elle s'use un peu chaque nuit",
         "correct": false,
-        "feedback": "Elle n'est pas cassée : dans quelques nuits, elle sera de nouveau ronde ! Qui lui a fixé ses étapes ?"
+        "feedback": "Elle ne s'use pas : dans quelques nuits, elle sera de nouveau ronde ! Qui a réglé son chemin ?"
       },
       {
         "text": "Parce qu'Allah lui a fixé des étapes",
@@ -38,9 +38,9 @@
         "feedback": "Oui ! Nuit après nuit, la lune suit les étapes qu'Allah a réglées. Subhan Allah !"
       },
       {
-        "text": "Parce que les nuages la mangent",
+        "text": "Parce qu'elle est cassée",
         "correct": false,
-        "feedback": "Les nuages la cachent parfois, mais ne la mangent pas ! Souviens-toi de l'histoire."
+        "feedback": "Elle n'est pas cassée : bientôt, elle sera de nouveau ronde ! Qui lui a fixé ses étapes ?"
       }
     ]
   },
@@ -56,14 +56,14 @@
           "feedback": "Oui ! Toute fine et courbée."
         },
         {
-          "text": "À un carré",
+          "text": "À un grand ballon tout rond",
           "correct": false,
-          "feedback": "Non ! Toute fine et courbée, comme quoi ?"
+          "feedback": "Ça, c'est la pleine lune ! Et à la fin, toute fine et courbée ?"
         },
         {
-          "text": "À un grand ballon",
+          "text": "À une petite étoile qui brille",
           "correct": false,
-          "feedback": "Ça, c'est la pleine lune ! Et à la fin ?"
+          "feedback": "La lune n'est pas une étoile. À la fin, elle est toute fine et courbée, comme quoi ?"
         }
       ]
     },

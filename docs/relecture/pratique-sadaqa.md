@@ -16,10 +16,10 @@ Karam : donner pour Allah, même un petit peu.
 - **Valeur :** Karam, donner pour Allah, même un petit peu.
 - **Situation :** {enfant}, à la récré, tu as deux biscuits. Un copain a oublié son goûter. Il regarde ton paquet.
 - **Histoire :** Donner pour Allah, ça s'appelle la sadaqa. Le Coran donne une belle image. Celui qui donne pour Allah ressemble à une graine. La graine donne sept épis. Et chaque épi porte cent grains ! Le Prophète ﷺ a dit que la sadaqa ne diminue pas ce qu'on a. Et la sadaqa, ce n'est pas seulement donner des choses. Une bonne parole, c'est une sadaqa. Aider quelqu'un à porter ses affaires, c'est une sadaqa. Enlever une pierre du chemin, c'est une sadaqa. Et même un sourire ! Je donne pour Allah, même un sourire.
-- **Question :** « Lequel de ces gestes est une sadaqa ? »
-  - Garder tous mes biscuits pour moi (faux)
+- **Question :** « D'après le Prophète ﷺ, lequel de ces gestes est une sadaqa ? »
   - **Sourire à quelqu'un (bonne réponse)**
-  - Faire la tête toute la journée (faux)
+  - Gagner une course (faux)
+  - Avoir un nouveau jouet (faux)
 - **Mission :** Aujourd'hui, partage ton goûter, ou offre trois sourires pour Allah.
 - **Conseil aux parents :** Laissez votre enfant donner lui-même la pièce ou le sac de courses : c'est sa sadaqa. Rappelez-lui l'image de la graine aux sept épis (2:261) : ce qu'on donne pour Allah grandit. Le Prophète ﷺ a dit que la sadaqa ne diminue pas les biens (Muslim 2588).
 - **Illustration :** Une graine qui donne sept épis de blé dorés (aucun personnage).

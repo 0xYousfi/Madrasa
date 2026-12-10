@@ -30,22 +30,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a répondu le Prophète ﷺ à l'ange des montagnes ?",
+    "prompt": "Après Taïf, l'ange des montagnes a proposé de punir son peuple. Qu'a répondu le Prophète ﷺ ?",
     "choices": [
       {
-        "text": "Punis-les !",
+        "text": "Il n'a rien répondu à l'ange",
         "correct": false,
-        "feedback": "Il aurait pu dire oui. Mais il a dit non. Qu'a-t-il espéré ?"
+        "feedback": "Il a répondu à l'ange ! Il a dit non, et il a espéré le bien. Pour qui ?"
       },
       {
-        "text": "Non : j'espère que leurs enfants adoreront Allah",
+        "text": "Il a espéré le bien pour leurs enfants",
         "correct": true,
-        "feedback": "Oui ! Il a pardonné, et il a espéré le bien pour eux."
+        "feedback": "Oui ! Il a dit : j'espère que leurs enfants adoreront Allah seul."
       },
       {
-        "text": "Je ne veux plus jamais parler à personne",
+        "text": "Il a demandé à revenir plus tard",
         "correct": false,
-        "feedback": "Le Prophète ﷺ a continué à appeler les gens. Qu'a-t-il espéré ?"
+        "feedback": "Ce n'est pas ce qu'il a dit. Il a dit non, et il a espéré le bien : pour qui ?"
       }
     ]
   },
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a espéré le Prophète ﷺ pour les gens de Taïf ?",
+      "prompt": "Pourquoi le Prophète ﷺ est-il allé à Taïf ?",
       "choices": [
         {
-          "text": "Que leurs enfants adorent Allah seul",
+          "text": "Pour vendre ses marchandises",
+          "correct": false,
+          "feedback": "Il ne partait pas pour vendre. Que voulait-il dire aux habitants ?"
+        },
+        {
+          "text": "Pour appeler à croire en Allah",
           "correct": true,
-          "feedback": "Oui ! Il a pardonné, et pensé aux enfants."
+          "feedback": "Oui ! Il voulait appeler ses habitants à croire en Allah."
         },
         {
-          "text": "Qu'ils soient punis",
+          "text": "Pour acheter des fruits",
           "correct": false,
-          "feedback": "Au contraire ! Qu'a-t-il espéré ?"
-        },
-        {
-          "text": "Ne plus jamais les revoir",
-          "correct": false,
-          "feedback": "Non ! Qu'a-t-il espéré ?"
+          "feedback": "Il ne partait pas faire des courses. Que voulait-il dire aux habitants ?"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "difficulte": 3,
       "prompt": "Plus tard, les gens de Taïf sont devenus musulmans.",
       "vrai": true,
-      "feedback": "C'est vrai : son pardon a porté ses fruits."
+      "feedback": "C'est vrai. Plus tard, les gens de Taïf sont venus à Médine et sont devenus musulmans."
     }
   ],
   "mission": "Aujourd'hui, fais une invocation pour quelqu'un qui t'a fait de la peine : qu'Allah le guide.",

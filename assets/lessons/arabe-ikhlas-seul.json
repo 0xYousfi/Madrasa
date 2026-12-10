@@ -165,28 +165,6 @@
           "feedback": "On commence au début du verset, à droite. Et d'abord, on écoute."
         }
       ]
-    },
-    {
-      "type": "choix",
-      "difficulte": 3,
-      "prompt": "Pourquoi ne dit-on pas le ل de ٱلصَّمَدُ ?",
-      "choices": [
-        {
-          "text": "Parce que l'alif ٱ se tait",
-          "correct": false,
-          "feedback": "L'alif se tait, oui. Mais le ل ? Regarde la lettre juste après."
-        },
-        {
-          "text": "Parce qu'après le ل vient ص, avec une chadda",
-          "correct": true,
-          "feedback": "Oui ! ص est une lettre solaire : as-samad."
-        },
-        {
-          "text": "Parce qu'on s'arrête à la fin du verset",
-          "correct": false,
-          "feedback": "L'arrêt touche la dernière lettre, pas le ل. Regarde la lettre après ال."
-        }
-      ]
     }
   ],
   "mission": "Aujourd'hui, ouvre al-Ikhlas avec un parent. Il montre des mots au hasard : lis chacun sans aide.",

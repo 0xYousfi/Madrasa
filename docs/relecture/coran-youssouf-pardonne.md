@@ -17,9 +17,9 @@ Statut : brouillon, en attente du comité.
 - **Situation :** {enfant}, ton copain a raconté ton secret à toute la classe. Le lendemain, il vient s'excuser, tout gêné.
 - **Histoire :** Tu te souviens de Youssouf et de ses frères jaloux ? Des années plus tard, Youssouf est devenu un homme important en Égypte. Il s'occupait des réserves de nourriture. Un jour, ses frères sont venus chercher à manger. Youssouf les a reconnus. Eux ne l'ont pas reconnu ! Plus tard, il leur a dit : je suis Youssouf. Ses frères ont eu honte. Ils ont avoué : nous avons fait une faute. Youssouf aurait pu se venger. Mais il leur a dit : aujourd'hui, aucun reproche contre vous. Et il a demandé à Allah de leur pardonner. Comme Youssouf, je pardonne de bon cœur.
 - **Question :** « Quand ses frères ont avoué leur faute, qu'a fait Youssouf ? »
-  - Il les a punis (faux)
+  - Il est parti voir le roi (faux)
   - **Il leur a pardonné (bonne réponse)**
-  - Il ne leur a plus jamais parlé (faux)
+  - Il est retourné à son travail (faux)
 - **Mission :** Aujourd'hui, si quelqu'un s'excuse, dis-lui : c'est oublié. Et demande à Allah du bien pour lui.
 - **Conseil aux parents :** Dans le verset 100, Youssouf parle de la discorde semée par le Chaytane, et non de la faute de ses frères : il ne les accuse plus. Pardonner, c'est aussi ne plus ressortir la faute. À la maison, après une dispute réglée, évitez « tu te souviens quand tu… ».
 - **Illustration :** De grands greniers à blé en Égypte, sous un ciel doré (aucun personnage).

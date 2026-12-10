@@ -16,12 +16,12 @@
     "illustration_alt": "Une cabane de bâtons tombée dans un jardin"
   },
   "video": "pratique-cinq-piliers",
-  "story": "Une maison tient debout grâce à ses piliers. Le Prophète ﷺ a dit que l'islam est bâti sur cinq. Le premier : dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager. C'est la **chahada**. Le deuxième : la **prière**. Le troisième : la **zakat**, donner aux pauvres une part de ses biens. Le quatrième : le **pèlerinage** à La Mecque, pour ceux qui le peuvent. Le cinquième : le **jeûne** du mois de Ramadan. Toi, tu les apprends déjà, petit à petit ! **Chahada, prière, zakat, pèlerinage, jeûne.**",
+  "story": "Une maison tient debout grâce à ses piliers. Le Prophète ﷺ a dit que l'islam est bâti sur cinq. Le premier : dire qu'il n'y a de dieu qu'Allah, et que Muhammad est Son messager. C'est la **chahada**. Le deuxième : la **prière**. Le troisième : la **zakat**, donner aux pauvres une part de ses biens. Le quatrième : le **jeûne** du mois de Ramadan. Le cinquième : le **pèlerinage** à La Mecque, pour ceux qui le peuvent. Toi, tu les apprends déjà, petit à petit ! **Chahada, prière, zakat, jeûne, pèlerinage.**",
   "sources": [
     {
       "type": "hadith",
       "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Ibn 'Umar",
-      "note": "L'islam est bâti sur cinq : le témoignage, la prière, la zakat, le pèlerinage et le jeûne du Ramadan (ordre de la version de Bukhari). Numéros (Bukhari 8, Muslim 16) à vérifier par le comité."
+      "note": "L'islam est bâti sur cinq : le témoignage, la prière, la zakat, le jeûne du Ramadan et le pèlerinage. Ordre retenu par le comité (10 décembre 2026) : le Hajj en cinquième, comme dans la version de Muslim où Ibn 'Umar rectifie l'ordre. Numéros (Bukhari 8, Muslim 16) à vérifier par le comité."
     },
     {
       "type": "coran",
@@ -38,14 +38,14 @@
         "feedback": "Dire salam, c'est très beau ! Mais ce n'est pas l'un des cinq piliers. Cherche encore."
       },
       {
-        "text": "Le jeûne du mois de Ramadan",
-        "correct": true,
-        "feedback": "Bravo ! C'est le cinquième pilier."
+        "text": "Faire ses ablutions",
+        "correct": false,
+        "feedback": "On les fait avant de prier, mais ce n'est pas un des cinq piliers. Cherche encore."
       },
       {
-        "text": "Faire son lit le matin",
-        "correct": false,
-        "feedback": "C'est une bonne habitude ! Mais les cinq piliers, ce sont la chahada, la prière… et ?"
+        "text": "Le jeûne du mois de Ramadan",
+        "correct": true,
+        "feedback": "Bravo ! Le jeûne de Ramadan est l'un des cinq piliers."
       }
     ]
   },

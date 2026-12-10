@@ -55,22 +55,22 @@
     }
   ],
   "question": {
-    "prompt": "Qui a déjà vu les merveilles du Paradis ?",
+    "prompt": "Allah a préparé des merveilles au Paradis pour Ses serviteurs. Comment sont-elles ?",
     "choices": [
       {
-        "text": "Personne : aucun œil ne les a vues",
+        "text": "Plus belles que tout ce qu'on imagine",
         "correct": true,
-        "feedback": "Oui ! Ce qu'Allah a préparé est plus beau que tout ce qu'on peut imaginer."
+        "feedback": "Oui ! Aucun œil ne les a vues, et personne ne peut les imaginer."
       },
       {
-        "text": "Les gens très riches",
+        "text": "Comme les plus beaux parcs d'ici",
         "correct": false,
-        "feedback": "Même les plus riches ne les ont jamais vues ! Qu'a dit le Prophète ﷺ ?"
+        "feedback": "Encore bien plus belles ! Qu'a dit le Prophète ﷺ : peut-on les imaginer ?"
       },
       {
-        "text": "Ceux qui ont un télescope",
+        "text": "Comme les plus beaux jouets",
         "correct": false,
-        "feedback": "Aucun télescope ne peut les voir ! Qu'a dit le Prophète ﷺ ?"
+        "feedback": "Encore bien plus belles ! Qu'a dit le Prophète ﷺ : peut-on les imaginer ?"
       }
     ]
   },
@@ -83,17 +83,17 @@
         {
           "text": "Le jardin",
           "correct": true,
-          "feedback": "Oui ! Le Paradis, c'est le jardin."
+          "feedback": "Oui ! Le Paradis, c'est le jardin, avec ses rivières."
         },
         {
           "text": "La maison",
           "correct": false,
-          "feedback": "Non ! Que veut dire al-Janna ?"
+          "feedback": "Pas une maison. Pense aux arbres et aux rivières : que veut dire al-Janna ?"
         },
         {
           "text": "La mer",
           "correct": false,
-          "feedback": "Non ! Que veut dire al-Janna ?"
+          "feedback": "Pas la mer. Pense aux arbres et aux rivières : que veut dire al-Janna ?"
         }
       ]
     },

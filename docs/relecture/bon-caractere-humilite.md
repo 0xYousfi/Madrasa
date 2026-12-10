@@ -16,10 +16,10 @@ Tawadu' : ne jamais regarder les autres de haut.
 - **Valeur :** Tawadu', ne jamais regarder les autres de haut.
 - **Situation :** {enfant}, tu as gagné la course. Tu as envie de crier à tout le monde : c'est moi qui gagne toujours !
 - **Histoire :** Le Prophète ﷺ était le meilleur des hommes. Pourtant, il ne regardait jamais les autres de haut. À la maison, il aidait sa famille. Puis, à l'heure de la prière, il allait prier. Il a dit : celui qui est humble pour Allah, Allah l'élève. Et il a expliqué ce qu'est l'orgueil. C'est refuser la vérité, et rabaisser les gens. Être humble, ce n'est pas se cacher : c'est savoir que tout vient d'Allah. Je ne regarde personne de haut : Allah élève les humbles.
-- **Question :** « Que faisait le Prophète ﷺ à la maison ? »
-  - Il se faisait servir (faux)
-  - **Il aidait sa famille (bonne réponse)**
-  - Il dormait toute la journée (faux)
+- **Question :** « Le Prophète ﷺ a dit : celui qui est humble pour Allah… que fait Allah pour lui ? »
+  - Il lui donne beaucoup d'argent (faux)
+  - Il lui donne tout ce qu'il demande (faux)
+  - **Il l'élève (bonne réponse)**
 - **Mission :** Aujourd'hui, aide à la maison sans qu'on te le demande. Et si tu gagnes, félicite l'autre.
 - **Conseil aux parents :** L'image de l'épi plein qui baisse la tête parle aux enfants : plus on sait, plus on est humble. Félicitez votre enfant de ses réussites, puis aidez-le à dire « al-hamdou lillah » plutôt que « je suis le meilleur ».
 - **Illustration :** Un épi de blé lourd qui penche la tête (aucun personnage).

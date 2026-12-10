@@ -20,8 +20,8 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 8, hadith d'Ibn 'Umar",
-      "note": "L'islam est bâti sur cinq piliers : l'attestation, la prière, la zakat, le hajj et le jeûne de Ramadan. Numéro vérifié sur sunnah.com."
+      "reference": "Sahih al-Bukhari 8 et Sahih Muslim 16, hadith d'Ibn 'Umar",
+      "note": "L'islam est bâti sur cinq piliers : l'attestation, la prière, la zakat, le jeûne de Ramadan et le hajj. Ordre retenu par le comité (10 décembre 2026) : celui de Muslim 16, où Ibn 'Umar rectifie l'ordre. Bukhari 8 vérifié sur sunnah.com ; Muslim 16 à vérifier par le comité."
     },
     {
       "type": "coran",
@@ -43,19 +43,19 @@
     "prompt": "Qu'est-ce qui différencie la zakat de la sadaqa ?",
     "choices": [
       {
+        "text": "La zakat, on la donne quand on veut",
+        "correct": false,
+        "feedback": "Ça, c'est la sadaqa ! Et la zakat ?"
+      },
+      {
         "text": "La zakat est un devoir, chaque année",
         "correct": true,
-        "feedback": "Oui ! La sadaqa, on la donne quand on veut ; la zakat est demandée par Allah, chaque année."
+        "feedback": "Oui ! La sadaqa, on la donne quand on veut. La zakat est demandée par Allah, chaque année."
       },
       {
-        "text": "La zakat, c'est seulement un sourire",
+        "text": "La zakat se donne une fois dans la vie",
         "correct": false,
-        "feedback": "Un sourire, c'est une belle sadaqa ! Et la zakat ?"
-      },
-      {
-        "text": "Il n'y a aucune différence",
-        "correct": false,
-        "feedback": "Il y en a une ! Laquelle est un devoir ?"
+        "feedback": "Une fois dans la vie, c'est le Hajj ! Et la zakat ?"
       }
     ]
   },
@@ -73,12 +73,12 @@
         {
           "text": "Le premier",
           "correct": false,
-          "feedback": "Le premier, c'est la chahada ! Et la zakat ?"
+          "feedback": "Le premier, c'est la chahada ! Compte : la chahada, la prière, puis… ?"
         },
         {
           "text": "Le cinquième",
           "correct": false,
-          "feedback": "Le cinquième, c'est le Hajj ! Et la zakat ?"
+          "feedback": "Le cinquième, c'est le Hajj ! Compte : la chahada, la prière, puis… ?"
         }
       ]
     },

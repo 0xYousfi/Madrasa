@@ -139,26 +139,15 @@
       ]
     },
     {
-      "type": "choix",
+      "type": "ordre",
       "difficulte": 3,
-      "prompt": "Pour lire الصَّمَد, remets les étapes dans l'ordre.",
-      "choices": [
-        {
-          "text": "Je trouve ال, je vois la chadda sur ص, puis je dis as-samad",
-          "correct": true,
-          "feedback": "Oui ! On regarde d'abord, puis on lit."
-        },
-        {
-          "text": "Je dis al-samad, puis je cherche la chadda",
-          "correct": false,
-          "feedback": "Si on lit avant de regarder, on se trompe ! Que regardes-tu en premier ?"
-        },
-        {
-          "text": "Je lis ص, puis je regarde ال",
-          "correct": false,
-          "feedback": "On lit de droite à gauche : ال vient en premier. Et ensuite ?"
-        }
-      ]
+      "prompt": "Pour lire الثَّوْب, remets les étapes dans l'ordre.",
+      "etapes": [
+        "Je trouve ال",
+        "Je vois la chadda sur ث",
+        "Je dis ath-thawb"
+      ],
+      "feedback": "On regarde d'abord, puis on lit : ath-thawb, le vêtement."
     }
   ],
   "mission": "Aujourd'hui, lis à un parent الشَّمْس, النَّاس et الرَّحِيم. Pour chaque mot, montre la chadda après ال.",

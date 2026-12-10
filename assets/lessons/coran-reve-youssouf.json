@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Que fait-on après un mauvais rêve ?",
+    "prompt": "D'après le Prophète ﷺ, à qui raconte-t-on un beau rêve ?",
     "choices": [
       {
-        "text": "On le raconte à tout le monde",
-        "correct": false,
-        "feedback": "Le Prophète ﷺ a appris autre chose. Que dit-on à Allah ?"
-      },
-      {
-        "text": "On demande la protection d'Allah, et on se tourne sur l'autre côté",
+        "text": "À ceux qu'on aime",
         "correct": true,
-        "feedback": "Oui ! Puis on se rendort tranquille."
+        "feedback": "Oui ! Un beau rêve vient d'Allah : on le raconte à ceux qu'on aime."
       },
       {
-        "text": "On reste réveillé toute la nuit",
+        "text": "À des gens qu'on ne connaît pas",
         "correct": false,
-        "feedback": "Pas besoin ! Qu'a appris le Prophète ﷺ à faire ?"
+        "feedback": "Le Prophète ﷺ a dit de bien choisir à qui le raconter. À qui ?"
+      },
+      {
+        "text": "À personne : on le garde",
+        "correct": false,
+        "feedback": "On peut le raconter ! Mais pas à n'importe qui : à qui ?"
       }
     ]
   },
@@ -58,22 +58,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a vu Youssouf dans son rêve ?",
+      "prompt": "Dans son rêve, Youssouf a vu des choses se prosterner devant lui. Lesquelles ?",
       "choices": [
         {
-          "text": "Onze étoiles, le soleil et la lune se prosterner",
+          "text": "Onze étoiles, le soleil et la lune",
           "correct": true,
           "feedback": "Oui ! Un beau rêve, un signe d'Allah."
         },
         {
-          "text": "Un grand bateau",
+          "text": "Des arbres, des montagnes et la mer",
           "correct": false,
-          "feedback": "Non, ça c'est Nouh ! Qu'a vu Youssouf ?"
+          "feedback": "Pas sur la terre : regarde plutôt vers le ciel. Qu'a-t-il vu ?"
         },
         {
-          "text": "Une fourmi qui parle",
+          "text": "Des oiseaux, des moutons et des chameaux",
           "correct": false,
-          "feedback": "Non ! Qu'a vu Youssouf ?"
+          "feedback": "Pas des animaux : regarde plutôt vers le ciel. Qu'a-t-il vu ?"
         }
       ]
     },

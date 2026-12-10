@@ -2,6 +2,17 @@
  "note": "Les ateliers d'arabe, dans l'ordre du chemin (docs/arabe/programme.md). Les lettres connues d'un atelier = ses lettres nouvelles + celles des ateliers d'avant. « voyelles » : l'enfant connaît déjà fatha, kasra, damma. Types : voir lib/models/atelier.dart (creer). « ecrite » : les questions écrites à la main (questions.json) ; « ecriture » : « J'écris », de plus en plus difficile (par-dessus le modèle, recopier, dictée). « dire » : « Je dis » (un élément tiré au hasard dans la liste). « mots » : les thèmes de mots.json travaillés seuls dans cet atelier ; un thème nommé n'apparaît jamais avant le premier atelier qui le nomme (Arabe.motsPour).",
  "reussi": 5,
  "exercices": 7,
+ "sens_revises_note": "Les mots dont le sens est déjà demandé dans la révision des leçons d'arabe (« Que veut dire … ? ») : jamais tirés en « sens » dans un atelier, pour garder la révision et l'atelier séparés (test/atelier_regles_test.dart le vérifie).",
+ "sens_revises": [
+  "جَمَل",
+  "سَمَك",
+  "طَبْل",
+  "قَمَر",
+  "كِتَاب",
+  "وَرْدَة",
+  "جَلَسَ",
+  "قُلْ"
+ ],
  "ateliers": [
   {
    "id": "a01-alif-ba",
@@ -364,7 +375,9 @@
     "ecrite",
     "jumelles",
     "son-debut",
-    "devinette"
+    "devinette",
+    "forme",
+    "forme-lettre"
    ],
    "ecriture": [
     "mot:dessus",
@@ -410,7 +423,9 @@
     "sens",
     "place",
     "ecrite",
-    "son-debut"
+    "son-debut",
+    "soukoun-chadda",
+    "qui-signe"
    ],
    "ecriture": [
     "mot:copie",
@@ -432,7 +447,9 @@
     "sens",
     "place",
     "ecrite",
-    "son-debut"
+    "son-debut",
+    "longue",
+    "qui-allonge"
    ],
    "ecriture": [
     "mot:copie",
@@ -454,7 +471,10 @@
     "sens",
     "place",
     "ecrite",
-    "son-debut"
+    "son-debut",
+    "qui-signe",
+    "qui-allonge",
+    "soukoun-chadda"
    ],
    "ecriture": [
     "mot:copie",

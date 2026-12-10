@@ -38,19 +38,19 @@
     "prompt": "Que fait-on quand on entend l'adhan ?",
     "choices": [
       {
-        "text": "On continue à jouer en criant",
+        "text": "On écoute sans rien dire",
         "correct": false,
-        "feedback": "On peut finir son jeu après ! Mais d'abord, que disait le Prophète ﷺ ?"
+        "feedback": "Écouter, c'est bien ! Mais le Prophète ﷺ a demandé de faire plus. Quoi ?"
+      },
+      {
+        "text": "On applaudit à la fin de l'appel",
+        "correct": false,
+        "feedback": "On n'applaudit pas l'appel à la prière. Que fait-on en l'écoutant, d'après le Prophète ﷺ ?"
       },
       {
         "text": "On répète les mots de celui qui appelle",
         "correct": true,
-        "feedback": "Oui ! On répète l'adhan, doucement."
-      },
-      {
-        "text": "On se bouche les oreilles",
-        "correct": false,
-        "feedback": "C'est un appel très beau, on l'écoute ! Et que fait-on en l'écoutant ?"
+        "feedback": "Oui ! On répète les mots de celui qui appelle, comme l'a dit le Prophète ﷺ."
       }
     ]
   },
@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qui a été le premier à appeler à la prière, à Médine ?",
+      "prompt": "À Médine, qui le Prophète ﷺ a-t-il chargé d'appeler à la prière ?",
       "choices": [
         {
           "text": "Bilal",
@@ -68,12 +68,12 @@
         {
           "text": "'Omar",
           "correct": false,
-          "feedback": "'Omar a eu l'idée ! Mais qui a appelé ?"
+          "feedback": "'Omar a eu l'idée d'un homme qui appelle. Mais à qui le Prophète ﷺ a-t-il dit : lève-toi ?"
         },
         {
-          "text": "Une cloche",
+          "text": "Abou Bakr",
           "correct": false,
-          "feedback": "Non, une voix d'homme ! Qui ?"
+          "feedback": "Ce n'est pas Abou Bakr. À qui le Prophète ﷺ a-t-il dit : lève-toi, et appelle ?"
         }
       ]
     },

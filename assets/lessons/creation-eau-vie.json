@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Pourquoi faut-il faire attention à l'eau ?",
+    "prompt": "Le robinet coule pendant que tu te brosses les dents. Que fais-tu ?",
     "choices": [
       {
-        "text": "Parce qu'elle coûte cher",
+        "text": "Je laisse couler : il y en a plein",
         "correct": false,
-        "feedback": "C'est vrai qu'elle a un prix. Mais il y a une raison plus belle. Laquelle ?"
+        "feedback": "Dans certains pays, l'eau manque beaucoup. Et le Prophète ﷺ en utilisait très peu. Que faire ?"
       },
       {
-        "text": "Parce que c'est un cadeau d'Allah qui donne la vie",
+        "text": "Je ferme le robinet en me brossant",
         "correct": true,
-        "feedback": "Oui ! Sans eau, rien ne vit. On la respecte et on dit merci."
+        "feedback": "Bravo ! L'eau est un cadeau d'Allah : tu ne la gaspilles pas."
       },
       {
-        "text": "Ce n'est pas important, il y en a partout",
+        "text": "Je mets plus d'eau pour bien rincer",
         "correct": false,
-        "feedback": "Dans certains pays, l'eau manque beaucoup. Et le Prophète ﷺ, comment faisait-il ?"
+        "feedback": "Un peu d'eau suffit. Le Prophète ﷺ faisait ses ablutions avec très peu d'eau. Que faire ?"
       }
     ]
   },
@@ -63,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "De quoi Allah a-t-Il fait toute chose vivante, d'après le Coran ?",
+      "prompt": "D'après le Coran, de quoi Allah a-t-Il fait toute chose vivante ?",
       "choices": [
+        {
+          "text": "Du sable",
+          "correct": false,
+          "feedback": "Le sable est sec : rien n'y pousse sans… quoi ?"
+        },
+        {
+          "text": "Du vent",
+          "correct": false,
+          "feedback": "Ce n'est pas ça. Pense au jardin après la pluie !"
+        },
         {
           "text": "De l'eau",
           "correct": true,
           "feedback": "Oui ! Les plantes, les animaux, et toi aussi."
-        },
-        {
-          "text": "Du feu",
-          "correct": false,
-          "feedback": "Non ! De quoi ?"
-        },
-        {
-          "text": "Du sable",
-          "correct": false,
-          "feedback": "Non ! De quoi ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ faisait ses ablutions avec beaucoup d'eau.",
-      "vrai": false,
-      "feedback": "C'est faux : il faisait ses ablutions avec très peu d'eau."
+      "prompt": "Le Prophète ﷺ faisait ses ablutions avec très peu d'eau.",
+      "vrai": true,
+      "feedback": "C'est vrai : à peu près ce que tiennent deux mains jointes !"
     }
   ],
   "mission": "Ce soir, ferme le robinet pendant que tu te brosses les dents.",

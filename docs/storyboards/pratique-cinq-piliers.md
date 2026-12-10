@@ -8,9 +8,9 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | Plan fixe | Une cabane de bâtons qui tombe au premier coup de vent. | Vent, petit craquement | « Sami construit une cabane… il manquait des piliers ! » | 8 s |
 | 2 | Plan large | Un toit posé sur cinq piliers vides qui apparaissent un à un. | Silence | « Une maison tient debout grâce à ses piliers… l'islam est bâti sur cinq. » | 8 s |
-| 3 ★ | Cinq piliers | Chaque pilier s'allume avec son nom et un petit dessin : un doigt levé, un tapis, une main qui donne, la Kaaba, un croissant de lune. | Un petit son à chaque pilier | « Le premier : … le cinquième : le jeûne du mois de Ramadan. » | 30 s |
+| 3 ★ | Cinq piliers | Chaque pilier s'allume avec son nom et un petit dessin : un doigt levé, un tapis, une main qui donne, un croissant de lune, la Kaaba. | Un petit son à chaque pilier | « Le premier : … le cinquième : le pèlerinage à La Mecque, pour ceux qui le peuvent. » | 30 s |
 | 4 | Plan fixe | Une main d'enfant qui compte sur ses doigts. | Voix | « Toi, tu les apprends déjà, petit à petit ! » | 5 s |
-| 5 | Gros plan sur les mots | La phrase à retenir. | Voix seule | « Chahada, prière, zakat, pèlerinage, jeûne. » | 6 s |
+| 5 | Gros plan sur les mots | La phrase à retenir. | Voix seule | « Chahada, prière, zakat, jeûne, pèlerinage. » | 6 s |
 | 6 | Plan fixe | Question à l'écran. | Silence | « Lequel de ces gestes est un pilier de l'islam ? » | 10 s + choix |
 
 ## Illustrations à créer

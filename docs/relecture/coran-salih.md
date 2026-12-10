@@ -18,9 +18,8 @@ Insaf : partager avec justice et respecter le tour de chacun.
 - **Histoire :** Viens près de moi, dit Papi. Ce soir, je te raconte l'histoire de Salih. Après le peuple de 'Ad, Allah a placé sur la terre le peuple de Thamoud. Allah leur avait donné des jardins, des sources et des palmiers. Allah leur a envoyé Salih, un homme de leur peuple : leur frère. Salih leur a rappelé les bienfaits d'Allah. Il les a appelés à adorer Allah seul. Ils lui ont demandé un signe. Alors Allah leur a donné un signe : une chamelle. Salih a demandé de ne pas lui faire de mal. Et l'eau ? Comment la partager ? Devine ce que Salih a dit… « Elle a son tour de boire, et vous avez le vôtre, à un jour fixé. » Un jour pour la chamelle, un jour pour le peuple. Certains ont cru avec Salih. Allah a sauvé Salih et les croyants, par Sa miséricorde. Et toi ? Devant la fontaine aussi, chacun a son tour. Chacun son tour, chacun sa part !
 - **Question :** « Pourquoi un jour pour la chamelle, et un jour pour le peuple ? »
   - Pour que le peuple garde l'eau pour lui seul (faux)
-  - **Pour que chacun ait sa part d'eau, à son tour (bonne réponse)**
   - Parce que la chamelle avait peur du peuple (faux)
-  - Parce qu'il n'y avait plus d'eau du tout (faux)
+  - **Pour que chacun ait sa part d'eau, à son tour (bonne réponse)**
 - **Mission :** Aujourd'hui, laisse passer quelqu'un avant toi : à la fontaine, au jeu ou à table. Ce soir, raconte-le à Papa ou à Maman.
 - **Conseil aux parents :** Salih a transmis à son peuple le partage de l'eau : un jour pour la chamelle, un jour pour eux (ash-Shou'ara 26:155, al-Qamar 54:28). Ce soir, faites un tour de parole à table : chacun parle à son tour, sans couper l'autre. La suite de l'histoire est dans les sourates al-A'raf et Houd : vous pourrez la lire ensemble quand votre enfant sera plus grand.
 - **Illustration :** Un puits de pierre et un abreuvoir au pied de montagnes, sous un ciel clair, sans personne ni animal (aucun personnage).

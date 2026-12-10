@@ -33,17 +33,17 @@
     "prompt": "Comment dit-on « merci » en arabe ?",
     "choices": [
       {
-        "text": "شُكْرًا",
+        "text": "شُكْرًا (choukran)",
         "correct": true,
         "feedback": "Bravo ! choukran : merci."
       },
       {
-        "text": "اِسْمِي",
+        "text": "اِسْمِي (ismi)",
         "correct": false,
         "feedback": "ismi, c'est « mon prénom ». Et merci ?"
       },
       {
-        "text": "مَعَ السَّلَامَةِ",
+        "text": "مَعَ السَّلَامَةِ (ma'a s-salama)",
         "correct": false,
         "feedback": "ma'a s-salama, c'est « au revoir ». Et merci ?"
       }
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Comment dit-on « au revoir » en arabe ?",
+      "prompt": "Tu quittes la maison du voisin. Que lui dis-tu ?",
       "choices": [
         {
-          "text": "مَعَ السَّلَامَةِ",
+          "text": "مَعَ السَّلَامَةِ (ma'a s-salama)",
           "correct": true,
-          "feedback": "Oui ! ma'a s-salama."
+          "feedback": "Oui ! ma'a s-salama : au revoir."
         },
         {
-          "text": "شُكْرًا",
+          "text": "السَّلَامُ عَلَيْكُمْ (as-salamou 'alaykoum)",
           "correct": false,
-          "feedback": "شُكْرًا, c'est merci ! Et au revoir ?"
+          "feedback": "as-salamou 'alaykoum, on le dit en arrivant. Et en partant ?"
         },
         {
-          "text": "اِسْمِي",
+          "text": "شُكْرًا (choukran)",
           "correct": false,
-          "feedback": "اِسْمِي, c'est mon prénom ! Et au revoir ?"
+          "feedback": "choukran, c'est merci. Et pour dire au revoir ?"
         }
       ]
     },

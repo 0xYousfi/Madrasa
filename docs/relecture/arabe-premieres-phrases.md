@@ -17,9 +17,9 @@ Statut : brouillon, en attente du comité.
 - **Situation :** {enfant}, un nouveau voisin parle arabe. Tu aimerais lui dire bonjour dans sa langue !
 - **Histoire :** Tu sais déjà dire salam. Maintenant, voici de vraies phrases ! Pour dire bonjour : السَّلَامُ عَلَيْكُمْ, as-salamou 'alaykoum. On répond : وَعَلَيْكُمُ السَّلَامُ, wa 'alaykoumou s-salam. Pour dire ton prénom : اِسْمِي, ismi, puis ton prénom. Pour dire merci : شُكْرًا, choukran. Et pour dire au revoir : مَعَ السَّلَامَةِ, ma'a s-salama. Avec quelques phrases, je parle déjà arabe !
 - **Question :** « Comment dit-on « merci » en arabe ? »
-  - **شُكْرًا (bonne réponse)**
-  - اِسْمِي (faux)
-  - مَعَ السَّلَامَةِ (faux)
+  - **شُكْرًا (choukran) (bonne réponse)**
+  - اِسْمِي (ismi) (faux)
+  - مَعَ السَّلَامَةِ (ma'a s-salama) (faux)
 - **Mission :** Aujourd'hui, dis choukran à chaque fois qu'on te rend service à la maison.
 - **Conseil aux parents :** Jouez à la boutique en arabe : as-salamou 'alaykoum en entrant, ismi…, choukran, ma'a s-salama. Le Coran demande de rendre le salut au moins aussi bien (4:86).
 - **Illustration :** Des bulles de dialogue avec des phrases arabes (aucun personnage).

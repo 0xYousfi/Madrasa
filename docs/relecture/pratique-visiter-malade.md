@@ -16,11 +16,10 @@ Statut : brouillon, en attente du comité.
 - **Valeur :** 'Iyadat al-marid, rendre visite au malade et le réconforter.
 - **Situation :** {enfant}, un copain de ta classe a de la fièvre. Sa chaise est vide depuis deux jours.
 - **Histoire :** Le Prophète ﷺ rendait visite aux malades. Il entrait chez le malade. Que va-t-il lui dire ? Il lui disait : « La ba's, tahourun in cha Allah. » Cela veut dire : ce n'est pas grave, c'est une purification, si Allah le veut. Une parole courte, qui réconforte le cœur. Le Prophète ﷺ a aussi dit une chose étonnante. Celui qui rend visite à un malade est dans la cueillette du Paradis. Il y reste jusqu'à ce qu'il rentre chez lui ! Imagine : toute ta visite compte, de l'aller jusqu'au retour ! Et toi ? Ton copain est malade, et sa chaise est vide. Avec Papa, tu peux aller le voir, ou l'appeler. Tu peux aussi lui dessiner une carte. Et tu lui dis les mots du Prophète ﷺ. La ba's, tahourun in cha Allah !
-- **Question :** « Pourquoi le Prophète ﷺ disait-il « la ba's » au malade ? »
-  - **Pour le réconforter et lui donner espoir (bonne réponse)**
-  - Pour qu'il se lève tout de suite (faux)
-  - Pour qu'il arrête de se plaindre (faux)
-  - Parce que c'est une formule pour guérir tout de suite (faux)
+- **Question :** « Que veut dire « la ba's », la parole du Prophète ﷺ au malade ? »
+  - Bonjour, mon ami (faux)
+  - **Ce n'est pas grave (bonne réponse)**
+  - Repose-toi bien (faux)
 - **Mission :** Cette semaine, avec Papa ou Maman, rends visite à quelqu'un de malade, appelle-le ou dessine-lui une carte. Dis-lui : la ba's, tahourun in cha Allah.
 - **Conseil aux parents :** Quand il rendait visite à un malade, le Prophète ﷺ disait : « La ba's, tahourun in cha Allah » (al-Bukhari 3616). Écrivez la phrase sur la carte de votre enfant, en arabe et en français. Si personne n'est malade autour de vous, gardez la carte pour plus tard, ou pensez à une personne âgée seule.
 - **Illustration :** Une chaise vide dans une classe, avec une carte dessinée posée dessus (aucun personnage).

@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Tu vas manger ton goûter. Que dis-tu d'abord ?",
+    "prompt": "Tu commences un grand dessin. Que dis-tu d'abord ?",
     "choices": [
-      {
-        "text": "Bismillah",
-        "correct": true,
-        "feedback": "Bravo ! Tu commences avec le nom d'Allah, comme le Prophète ﷺ l'a appris à un petit garçon."
-      },
       {
         "text": "Al-hamdu lillah",
         "correct": false,
         "feedback": "C'est un beau mot ! On le dit pour remercier, à la fin. Et pour commencer ?"
       },
       {
-        "text": "Rien, j'ai trop faim",
+        "text": "Bismillah",
+        "correct": true,
+        "feedback": "Bravo ! Tu commences avec le nom d'Allah, comme la lettre de Souleymane."
+      },
+      {
+        "text": "Jazak Allahu khayran",
         "correct": false,
-        "feedback": "Même quand on a très faim, un petit mot suffit. Lequel ?"
+        "feedback": "C'est un merci pour les gens. Pour commencer, quel mot dit-on ?"
       }
     ]
   },
@@ -66,19 +66,19 @@
       "prompt": "Que veut dire « Bismillah » ?",
       "choices": [
         {
+          "text": "Merci à Allah",
+          "correct": false,
+          "feedback": "Merci à Allah, c'est al-hamdu lillah. Et Bismillah ?"
+        },
+        {
           "text": "Au nom d'Allah",
           "correct": true,
           "feedback": "Oui ! Bismillah : au nom d'Allah."
         },
         {
-          "text": "Bonne nuit",
+          "text": "Que la paix soit sur toi",
           "correct": false,
-          "feedback": "Non, ça, c'est pour le coucher. Que veut dire Bismillah ?"
-        },
-        {
-          "text": "Merci beaucoup",
-          "correct": false,
-          "feedback": "Merci, c'est al-hamdu lillah ou Jazak Allahu khayran !"
+          "feedback": "Ça, c'est le salam. Et Bismillah ?"
         }
       ]
     },

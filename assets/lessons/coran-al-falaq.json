@@ -31,20 +31,20 @@
     }
   ],
   "question": {
-    "prompt": "Tu as peur du noir. Que peux-tu faire ?",
+    "prompt": "Tu as peur du noir dans le couloir. Que peux-tu faire ?",
     "choices": [
       {
-        "text": "Crier très fort pour réveiller tout le monde",
-        "correct": false,
-        "feedback": "Tu peux appeler Papa ou Maman, bien sûr. Mais il y a aussi une sourate pour ça. Laquelle ?"
-      },
-      {
-        "text": "Réciter al-Falaq et demander la protection d'Allah",
+        "text": "Réciter al-Falaq, et avancer",
         "correct": true,
         "feedback": "Oui ! On demande la protection du Seigneur de l'aube, et on avance."
       },
       {
-        "text": "Ne plus jamais sortir de mon lit",
+        "text": "Crier pour réveiller toute la maison",
+        "correct": false,
+        "feedback": "Tu peux appeler un grand, bien sûr. Mais il y a aussi une sourate pour ça. Laquelle ?"
+      },
+      {
+        "text": "Rester sous la couverture jusqu'au matin",
         "correct": false,
         "feedback": "Ce serait bien long ! Souviens-toi de la sourate du Seigneur de l'aube."
       }
@@ -54,22 +54,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qui est « le Seigneur de l'aube » ?",
+      "prompt": "Dans al-Falaq, contre quoi demande-t-on la protection d'Allah ?",
       "choices": [
         {
-          "text": "Allah, qui fait venir la lumière après la nuit",
+          "text": "Contre la grosse chaleur de l'été",
+          "correct": false,
+          "feedback": "Ce n'est pas dans la sourate. Pense au moment où tu as peur du noir…"
+        },
+        {
+          "text": "Contre le mal de la nuit très noire",
           "correct": true,
-          "feedback": "Oui ! On Lui demande Sa protection."
+          "feedback": "Oui ! Et contre le mal de celui qui est jaloux."
         },
         {
-          "text": "Le soleil",
+          "text": "Contre le grand froid de l'hiver",
           "correct": false,
-          "feedback": "Le soleil est créé ! Qui le fait venir ?"
-        },
-        {
-          "text": "Un roi",
-          "correct": false,
-          "feedback": "Non ! Qui fait venir la lumière ?"
+          "feedback": "Ce n'est pas dans la sourate. Pense au moment où tu as peur du noir…"
         }
       ]
     },

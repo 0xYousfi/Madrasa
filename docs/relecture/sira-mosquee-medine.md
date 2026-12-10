@@ -17,9 +17,9 @@ Ukhuwwa : la fraternité : partager et s'entraider.
 - **Situation :** {enfant}, un nouvel élève arrive dans ta classe. Il ne connaît personne.
 - **Histoire :** En arrivant à Médine, le Prophète ﷺ a choisi un terrain pour construire une mosquée. Ses propriétaires n'ont pas voulu d'argent : ils espéraient la récompense d'Allah. Tout le monde a travaillé ensemble. Les colonnes étaient des troncs de palmiers ! Puis le Prophète ﷺ a fait des frères. Chaque musulman venu de La Mecque avait un frère à Médine. 'Abd ar-Rahman est devenu le frère de Sa'd. Sa'd lui a proposé la moitié de tout ce qu'il avait ! 'Abd ar-Rahman a répondu : merci, montre-moi seulement le marché. Il a travaillé, et il s'est débrouillé. Les musulmans sont frères : on partage et on s'entraide.
 - **Question :** « Qu'a proposé Sa'd à son frère 'Abd ar-Rahman ? »
+  - De lui construire une maison (faux)
   - **La moitié de ce qu'il avait (bonne réponse)**
   - De repartir à La Mecque (faux)
-  - Rien du tout (faux)
 - **Mission :** Aujourd'hui, va vers quelqu'un qui est seul, et propose-lui de jouer avec toi.
 - **Conseil aux parents :** La fraternité de Médine montre deux belles choses : la générosité de Sa'd, et la dignité de 'Abd ar-Rahman qui préfère travailler. Parlez des nouveaux élèves ou des nouveaux voisins : comment les accueillir comme les gens de Médine ?
 - **Illustration :** Une mosquée simple aux colonnes de troncs de palmiers (aucun personnage).

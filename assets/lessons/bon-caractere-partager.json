@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que faisaient les Ash'arites quand ils manquaient de nourriture ?",
+      "prompt": "Les Ash'arites étaient une tribu du temps du Prophète ﷺ. Que faisaient-ils quand ils manquaient de nourriture ?",
       "choices": [
         {
           "text": "Ils mettaient tout sur un tissu et partageaient",
           "correct": true,
-          "feedback": "Oui ! À parts égales."
+          "feedback": "Oui ! Tout ensemble, puis à parts égales."
         },
         {
-          "text": "Chacun gardait tout pour soi",
+          "text": "Chaque famille gardait sa part pour elle",
           "correct": false,
-          "feedback": "Au contraire ! Que faisaient-ils ?"
+          "feedback": "Ils faisaient l'inverse ! Où mettaient-ils ce qu'ils avaient ?"
         },
         {
-          "text": "Ils jetaient la nourriture",
+          "text": "Ils attendaient qu'un riche les nourrisse",
           "correct": false,
-          "feedback": "Non ! Ils faisaient quelque chose de beau. Quoi ?"
+          "feedback": "Ils n'attendaient pas : ils faisaient quelque chose ensemble. Quoi ?"
         }
       ]
     },
@@ -77,7 +77,7 @@
       "difficulte": 3,
       "prompt": "Le Prophète ﷺ a dit des Ash'arites : ils sont de moi, et je suis d'eux.",
       "vrai": true,
-      "feedback": "C'est vrai ! Il aimait leur partage."
+      "feedback": "C'est vrai ! Il l'a dit en parlant de leur partage."
     }
   ],
   "mission": "Aujourd'hui, partage quelque chose que tu aimes avec quelqu'un, à parts égales.",

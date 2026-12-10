@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a fait Ayyoub quand il était malade ?",
+    "prompt": "Tu es malade, et tu dois rester à la maison. Que fais-tu, comme Ayyoub ?",
     "choices": [
       {
-        "text": "Il s'est fâché contre tout le monde",
+        "text": "Je râle toute la journée",
         "correct": false,
-        "feedback": "Ayyoub est resté doux. Vers qui s'est-il tourné ?"
+        "feedback": "Râler ne fait pas guérir plus vite. Qu'a fait Ayyoub quand il était malade ?"
       },
       {
-        "text": "Il a patienté et il a invoqué Allah",
+        "text": "Je refuse mon médicament",
+        "correct": false,
+        "feedback": "Le médicament aide à guérir ! Et Ayyoub, qu'a-t-il fait quand il était malade ?"
+      },
+      {
+        "text": "Je patiente, et je parle à Allah",
         "correct": true,
-        "feedback": "Oui ! Il a patienté, il a parlé à Allah, et Allah lui a répondu."
-      },
-      {
-        "text": "Il a arrêté de prier",
-        "correct": false,
-        "feedback": "Au contraire ! Ayyoub n'a jamais oublié Allah. Qu'a-t-il fait ?"
+        "feedback": "Oui ! Comme Ayyoub : il a patienté, il a parlé à Allah, et Allah lui a répondu."
       }
     ]
   },
@@ -58,7 +58,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'a jailli quand Ayyoub a frappé le sol avec son pied ?",
+      "prompt": "Qu'est-ce qui a jailli quand Ayyoub a frappé le sol avec son pied ?",
       "choices": [
         {
           "text": "Une source d'eau fraîche",
@@ -66,14 +66,14 @@
           "feedback": "Oui ! Il s'y est lavé, il en a bu, et il a guéri."
         },
         {
-          "text": "Un trésor",
+          "text": "Un arbre plein de fruits",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il jailli ?"
+          "feedback": "Pas un arbre. Ayyoub s'y est lavé, et il en a bu : qu'est-ce que c'était ?"
         },
         {
-          "text": "Un arbre",
+          "text": "Un coffre plein d'or",
           "correct": false,
-          "feedback": "Non ! Qu'a-t-il jailli ?"
+          "feedback": "Pas de l'or. Ayyoub s'y est lavé, et il en a bu : qu'est-ce que c'était ?"
         }
       ]
     },

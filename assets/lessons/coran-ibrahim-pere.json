@@ -25,22 +25,22 @@
     }
   ],
   "question": {
-    "prompt": "Comment Ibrahim parle-t-il à son père, même quand celui-ci se fâche ?",
+    "prompt": "Le père d'Ibrahim se fâche très fort. Que lui répond Ibrahim ?",
     "choices": [
       {
-        "text": "Il crie plus fort que lui",
+        "text": "« Bismillah »",
         "correct": false,
-        "feedback": "Crier, c'est ce qu'on a envie de faire… mais Ibrahim a fait autrement. Comment ?"
+        "feedback": "Bismillah, on le dit pour commencer. Qu'a dit Ibrahim à son père fâché ?"
       },
       {
-        "text": "Il parle avec douceur et lui souhaite la paix",
+        "text": "« Al-hamdu lillah »",
+        "correct": false,
+        "feedback": "Al-hamdu lillah, c'est pour remercier Allah. Qu'a dit Ibrahim à son père ?"
+      },
+      {
+        "text": "« La paix sur toi »",
         "correct": true,
-        "feedback": "Oui ! Il a dit : la paix sur toi. Il est resté doux."
-      },
-      {
-        "text": "Il ne lui parle plus jamais",
-        "correct": false,
-        "feedback": "Il a dû partir, c'est vrai. Mais qu'a-t-il dit avant de partir ?"
+        "feedback": "Oui ! Il n'a pas crié. Il est resté doux."
       }
     ]
   },
@@ -48,31 +48,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Comment Ibrahim appelait-il son père ?",
+      "prompt": "Comment Ibrahim appelait-il son père, avec douceur ?",
       "choices": [
+        {
+          "text": "« Ô mon ami »",
+          "correct": false,
+          "feedback": "Ce n'est pas ça. Il lui parlait avec tendresse : comment ?"
+        },
+        {
+          "text": "« Ô mon peuple »",
+          "correct": false,
+          "feedback": "Ce n'est pas ça. Il lui parlait avec tendresse : comment ?"
+        },
         {
           "text": "« Ô mon père »",
           "correct": true,
           "feedback": "Oui ! Avec douceur, plusieurs fois."
-        },
-        {
-          "text": "Il criait son nom",
-          "correct": false,
-          "feedback": "Il ne criait pas ! Comment l'appelait-il ?"
-        },
-        {
-          "text": "Il ne l'appelait pas",
-          "correct": false,
-          "feedback": "Il lui parlait avec douceur ! Comment ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand son père s'est fâché, Ibrahim a crié à son tour.",
-      "vrai": false,
-      "feedback": "C'est faux : il a dit « la paix sur toi », et il est resté doux."
+      "prompt": "Le père d'Ibrahim adorait des statues qui n'entendent pas et ne voient pas.",
+      "vrai": true,
+      "feedback": "C'est vrai : Ibrahim voulait l'aider à connaître Allah."
     }
   ],
   "mission": "Aujourd'hui, si tu n'es pas d'accord avec quelqu'un, dis-le doucement, sans crier.",
