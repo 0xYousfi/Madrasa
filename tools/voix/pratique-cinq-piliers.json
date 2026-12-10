@@ -104,13 +104,13 @@
     },
     {
       "id": "08",
-      "ecrit": "Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent.",
-      "dit": "Le quatrième : le pèlerinage à La Mecque, pour ceux qui le peuvent."
+      "ecrit": "Le quatrième : le jeûne du mois de Ramadan.",
+      "dit": "Le quatrième : le jeûne du mois de Ramadan."
     },
     {
       "id": "09",
-      "ecrit": "Le cinquième : le jeûne du mois de Ramadan.",
-      "dit": "Le cinquième : le jeûne du mois de Ramadan."
+      "ecrit": "Le cinquième : le pèlerinage à La Mecque, pour ceux qui le peuvent.",
+      "dit": "Le cinquième : le pèlerinage à La Mecque, pour ceux qui le peuvent."
     },
     {
       "id": "10",
@@ -119,7 +119,7 @@
     },
     {
       "id": "11",
-      "ecrit": "Chahada, prière, zakat, pèlerinage, jeûne.",
+      "ecrit": "Chahada, prière, zakat, jeûne, pèlerinage.",
       "dit": [
         [
           "fr",
@@ -132,7 +132,7 @@
         ],
         [
           "fr",
-          ", pèlerinage, jeûne."
+          ", jeûne, pèlerinage."
         ]
       ]
     },

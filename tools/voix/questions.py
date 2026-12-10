@@ -147,6 +147,12 @@ def main():
             if rq['type'] == 'vrai_faux':
                 a_faire[f'{base}-q'] = ('Vrai ou faux ? ' + rq['prompt'], dict(question=True))
                 a_faire[f'{base}-r'] = (rq['feedback'], {})
+            elif rq['type'] == 'ordre':
+                # Des cartes à toucher dans l'ordre : la consigne, chaque étape, l'explication.
+                a_faire[f'{base}-q'] = (rq['prompt'], dict(question=True))
+                a_faire[f'{base}-r'] = (rq['feedback'], {})
+                for i, e in enumerate(rq['etapes'], 1):
+                    a_faire[f'{base}-e{i}'] = (e, dict(arabe=False))
             else:
                 a_faire[f'{base}-q'] = (rq['prompt'], dict(question=True))
                 for i, c in enumerate(rq['choices'], 1):
@@ -221,6 +227,20 @@ def main():
         'questions/atelier-je-dis-toi': 'Écoute ta voix…',
         'questions/atelier-je-dis-modele': 'Et maintenant, le modèle :',
         'questions/atelier-dictee': 'Dictée ! Écoute bien le mot, puis écris-le dans le cadre, sans modèle.',
+        # Les notions des niveaux 4 et 5 (lib/models/atelier/notions.dart).
+        'questions/atelier-forme-place': 'Cette forme de la lettre, où la trouve-t-on dans un mot ?',
+        'questions/atelier-forme-debut': "Au début d'un mot, comment s'écrit la lettre…",
+        'questions/atelier-forme-milieu': "Au milieu d'un mot, comment s'écrit la lettre…",
+        'questions/atelier-forme-fin': "À la fin d'un mot, comment s'écrit la lettre…",
+        'questions/atelier-forme-lettre': 'Quelle lettre se cache dans cette forme ?',
+        'questions/atelier-soukoun-chadda': 'Dans ce mot, vois-tu un soukoun ou une chadda ?',
+        'questions/atelier-un-soukoun': 'Un soukoun.',
+        'questions/atelier-une-chadda': 'Une chadda.',
+        'questions/atelier-qui-soukoun': 'Dans ce mot, quelle lettre porte le soukoun ?',
+        'questions/atelier-qui-chadda': 'Dans ce mot, quelle lettre porte la chadda ?',
+        'questions/atelier-qui-allonge': 'Dans ce mot, quelle lettre allonge le son ?',
+        'questions/atelier-longue': 'Touche la syllabe avec une voyelle longue.',
+        'questions/atelier-courte': 'Touche la syllabe avec une voyelle courte.',
     })
     # Les trésors (assets/tresors.json) : l'annonce, et comment le trouver.
     for t in json.loads((ROOT / 'assets' / 'tresors.json').read_text(encoding='utf-8'))['tresors']:

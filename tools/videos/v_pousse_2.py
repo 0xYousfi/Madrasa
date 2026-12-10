@@ -570,7 +570,7 @@ def cabin(c, t, d, m):
         c.drawLine(f * W, 200 + k * 30, f * W + 60, 200 + k * 30, paint(0xFFFFFF, int(140 * fall), stroke=3))
 
 
-PILLARS = ['chahada', 'prière', 'zakat', 'pèlerinage', 'jeûne']
+PILLARS = ['chahada', 'prière', 'zakat', 'jeûne', 'pèlerinage']
 
 
 def pillar_icon(c, k, x, y):
@@ -583,11 +583,11 @@ def pillar_icon(c, k, x, y):
     elif k == 2:   # une main qui donne une pièce
         c.drawOval(skia.Rect(x - 30, y, x + 20, y + 26), paint(0xE2B08A))
         c.drawCircle(x + 6, y - 14, 14, paint(0xF2C14E))
-    elif k == 3:   # la Kaaba
+    elif k == 3:   # le croissant du Ramadan
+        moon(c, x, y, 26, 0xFFFFFF)
+    else:   # la Kaaba
         c.drawRect(skia.Rect(x - 26, y - 26, x + 26, y + 26), paint(0x232323))
         c.drawRect(skia.Rect(x - 26, y - 14, x + 26, y - 8), paint(0xC9A24A))
-    else:   # le croissant du Ramadan
-        moon(c, x, y, 26, 0xFFFFFF)
 
 
 def pillars(c, t, d, m, lit=None):
@@ -634,7 +634,7 @@ def plan_piliers(film):
         ('02_maison', lambda c, t, d, m: pillars(c, t, d, m), ['02', '03'], 0.6, 0.6, dict(top=True)),
         ('03_piliers', lambda c, t, d, m: pillars(c, t, d, m, lit=True), ['04', '05', '06', '07', '08', '09'], 1.4, 1.2, dict(top=True)),
         ('04_main', hand_count, ['10'], 0.4, 1.6, dict(top=True)),
-        ('05_retenir', lambda c, t, d, m: refrain(c, t, 'Chahada, prière, zakat, pèlerinage, jeûne.', color=PRAT, bg=PRAT_BG),
+        ('05_retenir', lambda c, t, d, m: refrain(c, t, 'Chahada, prière, zakat, jeûne, pèlerinage.', color=PRAT, bg=PRAT_BG),
          ['11'], 0.6, 1.8, dict(no_caption=True)),
         ('06_question', lambda c, t, d, m: question_card(c, t, ['Lequel de ces gestes', 'est un pilier de l\'islam ?'], fig(SAMI)),
          ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
