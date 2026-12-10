@@ -87,22 +87,22 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Que nous demande Allah dans le Coran, à propos des engagements ?",
+      "prompt": "Tu as fait une promesse. Que fais-tu, et pourquoi ?",
       "choices": [
         {
-          "text": "De les tenir, car on nous demandera si nous les avons tenus",
+          "text": "Je la tiens : on me demandera si je l'ai tenue",
           "correct": true,
-          "feedback": "Oui ! Une promesse, on la tient jusqu'au bout."
+          "feedback": "Oui ! Allah le dit dans le Coran : on nous demandera si nous avons tenu nos engagements."
         },
         {
-          "text": "De ne jamais rien promettre",
+          "text": "Je l'oublie : une petite promesse ne compte pas",
           "correct": false,
-          "feedback": "On peut promettre ! Mais ensuite, que faut-il faire ?"
+          "feedback": "Souviens-toi des dattes : une promesse compte, même petite ! Que fais-tu ?"
         },
         {
-          "text": "De les tenir seulement avec les grands",
+          "text": "Je la tiens seulement avec les grands",
           "correct": false,
-          "feedback": "Souviens-toi des dattes : même avec un enfant !"
+          "feedback": "Souviens-toi des dattes : même avec un enfant ! Que fais-tu ?"
         }
       ]
     },

@@ -1,5 +1,7 @@
 # Les agents de l'équipe
 
+> **Avant tout travail :** lire `docs/decisions.md` (décisions du porteur du projet, qui priment sur les instructions des agents).
+
 Quatre agents préparent chaque leçon. Aucun ne publie : le **comité religieux** humain relit et valide toujours en dernier.
 
 ```

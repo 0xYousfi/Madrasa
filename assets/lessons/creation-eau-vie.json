@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "D'après le Coran, de quoi Allah a-t-Il fait toute chose vivante ?",
+      "prompt": "De quoi toute chose vivante a-t-elle été faite ?",
       "choices": [
         {
           "text": "Du sable",
@@ -78,7 +78,7 @@
         {
           "text": "De l'eau",
           "correct": true,
-          "feedback": "Oui ! Les plantes, les animaux, et toi aussi."
+          "feedback": "Oui ! Le Coran le dit : Allah a fait de l'eau toute chose vivante."
         }
       ]
     },

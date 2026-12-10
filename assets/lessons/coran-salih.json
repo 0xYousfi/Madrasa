@@ -73,12 +73,12 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quel signe Allah a-t-Il donné au peuple de Thamoud ?",
+      "prompt": "Le peuple de Thamoud a demandé un signe. Quel signe est venu ?",
       "choices": [
         {
           "text": "Une chamelle",
           "correct": true,
-          "feedback": "Oui ! Une chamelle, à qui il ne fallait pas faire de mal."
+          "feedback": "Oui ! Allah leur a donné une chamelle, à qui il ne fallait pas faire de mal."
         },
         {
           "text": "Un grand bateau",

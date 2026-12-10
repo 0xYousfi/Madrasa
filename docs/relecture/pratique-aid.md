@@ -16,10 +16,10 @@ Farah : la joie des fêtes qu'Allah nous a données.
 - **Valeur :** Farah, la joie des fêtes qu'Allah nous a données.
 - **Situation :** {enfant}, ce matin, tu mets tes plus beaux habits. Avant de sortir, Papa te donne trois dattes. Pourquoi trois ?
 - **Histoire :** Quand le Prophète ﷺ est arrivé à Médine, les gens avaient deux jours de jeux. Il a dit qu'Allah les avait remplacés par deux jours meilleurs. Ce sont nos deux fêtes : l'Aïd al-Fitr et l'Aïd al-Adha. L'Aïd al-Fitr arrive juste après le Ramadan. Le matin de cet Aïd, le Prophète ﷺ mangeait des dattes avant de sortir. Il en mangeait un nombre impair : une, trois, cinq… Puis on va tous ensemble à la prière de l'Aïd. Le Prophète ﷺ revenait par un autre chemin qu'à l'aller. Ce jour-là, on joue et on se réjouit en famille. Le Prophète ﷺ a dit : chaque peuple a sa fête, et voici notre fête. L'Aïd, c'est notre fête, un cadeau d'Allah !
-- **Question :** « Par quoi Allah a-t-Il remplacé les deux jours de jeux des gens de Médine ? »
-  - Par deux jours de jeûne (faux)
-  - Par deux jours de repos (faux)
-  - **Par l'Aïd al-Fitr et l'Aïd al-Adha (bonne réponse)**
+- **Question :** « À Médine, les gens avaient deux jours de jeux. Quels jours meilleurs ont-ils reçus ? »
+  - Deux jours de jeûne (faux)
+  - Deux jours de repos (faux)
+  - **L'Aïd al-Fitr et l'Aïd al-Adha (bonne réponse)**
 - **Mission :** Pour le prochain Aïd, prépare une carte « Aïd moubarak » pour quelqu'un de ta famille.
 - **Conseil aux parents :** Faites de l'Aïd un vrai jour de fête : habits neufs, sortie, cadeaux. Les dattes en nombre impair et le retour par un autre chemin sont des gestes faciles à vivre avec votre enfant. Pour l'Aïd al-Adha, racontez le sacrifice d'Ibrahim (niveau 2).
 - **Illustration :** Un matin de fête : des habits neufs posés sur un lit, trois dattes dans une coupelle (aucun personnage).

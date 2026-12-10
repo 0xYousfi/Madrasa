@@ -36,22 +36,22 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a envoyé Allah pour protéger la Kaaba ?",
+    "prompt": "Qu'est-ce qui est venu contre l'armée aux éléphants ?",
     "choices": [
       {
         "text": "Une grande armée",
         "correct": false,
-        "feedback": "Les gens de La Mecque n'avaient pas d'armée assez forte. Allah a envoyé autre chose : quoi ?"
+        "feedback": "Les gens de La Mecque n'avaient pas d'armée assez forte. Pense aux groupes qui arrivaient, les uns après les autres !"
       },
       {
         "text": "Des oiseaux, par groupes",
         "correct": true,
-        "feedback": "Oui ! Des oiseaux, avec des pierres d'argile durcie. Allah est plus fort que tout."
+        "feedback": "Oui ! Allah a envoyé des oiseaux, avec des pierres d'argile durcie. Allah est plus fort que tout."
       },
       {
         "text": "D'autres éléphants",
         "correct": false,
-        "feedback": "Les éléphants étaient du côté de l'armée ! Qu'a envoyé Allah ?"
+        "feedback": "Les éléphants étaient du côté de l'armée ! Qu'est-ce qui arrivait, par groupes ?"
       }
     ]
   },

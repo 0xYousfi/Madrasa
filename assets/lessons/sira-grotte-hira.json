@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Quel est le premier mot du Coran qu'a reçu le Prophète ﷺ ?",
+    "prompt": "Dans la grotte, quel est le premier mot que Jibril a dit au Prophète ﷺ ?",
     "choices": [
       {
         "text": "« Prie ! »",
         "correct": false,
-        "feedback": "La prière est venue plus tard. Que lui a dit Jibril dans la grotte ?"
+        "feedback": "La prière est venue plus tard. Souviens-toi de sa réponse : je ne sais pas… quoi ?"
       },
       {
         "text": "« Lis ! »",
         "correct": true,
-        "feedback": "Oui ! Lis, au nom de ton Seigneur qui a créé."
+        "feedback": "Oui ! Puis Jibril a récité : Lis, au nom de ton Seigneur qui a créé."
       },
       {
         "text": "« Écoute ! »",
         "correct": false,
-        "feedback": "Ce n'est pas ce mot-là. Souviens-toi de la grotte de Hira !"
+        "feedback": "Ce n'est pas ce mot-là. Il a répondu : je ne sais pas lire. Quel mot avait-il entendu ?"
       }
     ]
   },

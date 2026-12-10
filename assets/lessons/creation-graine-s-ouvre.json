@@ -30,20 +30,20 @@
     }
   ],
   "question": {
-    "prompt": "Pourquoi la graine s'ouvre-t-elle, d'après le Coran ?",
+    "prompt": "Tu arroses ta graine, et le soleil la chauffe. Mais qui ouvre la graine ?",
     "choices": [
       {
-        "text": "Parce que c'est moi qui l'arrose",
+        "text": "Moi, quand je l'arrose",
         "correct": false,
         "feedback": "Tu l'aides avec l'eau, c'est bien ! Mais qui l'ouvre vraiment ?"
       },
       {
-        "text": "Parce qu'Allah la fend et la fait pousser",
+        "text": "Allah : Il la fend et la fait pousser",
         "correct": true,
-        "feedback": "Oui ! L'eau et la terre aident, mais c'est Allah qui ouvre la graine."
+        "feedback": "Oui ! Le Coran le dit : l'eau et la terre aident, mais c'est Allah qui ouvre la graine."
       },
       {
-        "text": "Parce que le soleil la chauffe",
+        "text": "Le soleil, quand il la chauffe",
         "correct": false,
         "feedback": "Le soleil aide la plante. Mais qui a créé le soleil, et qui ouvre la graine ?"
       }
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "D'après le verset, qu'est-ce qu'Allah fend ?",
+      "prompt": "D'où sortent les plantes et les grands arbres ?",
       "choices": [
         {
-          "text": "La graine et le noyau",
+          "text": "De la graine et du noyau",
           "correct": true,
-          "feedback": "Oui ! La petite graine, et le noyau, comme celui de la datte."
+          "feedback": "Oui ! Allah fend la graine et le noyau, et la plante sort."
         },
         {
-          "text": "La terre et la pierre",
+          "text": "De la pierre et du sable",
           "correct": false,
-          "feedback": "La graine est dans la terre, mais Allah fend ce qui est caché dedans. Quoi ?"
+          "feedback": "Rien ne pousse d'une pierre ! Pense à ce que tu poses sur le coton mouillé."
         },
         {
-          "text": "La tige et la feuille",
+          "text": "De la pluie et du vent",
           "correct": false,
-          "feedback": "La tige et la feuille viennent après ! Qu'est-ce qu'Allah ouvre d'abord ?"
+          "feedback": "La pluie aide la plante à pousser ! Mais d'où sort-elle d'abord ?"
         }
       ]
     },

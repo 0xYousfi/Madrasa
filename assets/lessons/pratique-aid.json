@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "Par quoi Allah a-t-Il remplacé les deux jours de jeux des gens de Médine ?",
+    "prompt": "À Médine, les gens avaient deux jours de jeux. Quels jours meilleurs ont-ils reçus ?",
     "choices": [
       {
-        "text": "Par deux jours de jeûne",
+        "text": "Deux jours de jeûne",
         "correct": false,
         "feedback": "Le jeûne, c'est le Ramadan. Le Prophète ﷺ a parlé de deux jours meilleurs, pour se réjouir : lesquels ?"
       },
       {
-        "text": "Par deux jours de repos",
+        "text": "Deux jours de repos",
         "correct": false,
         "feedback": "Le Prophète ﷺ a parlé de deux jours meilleurs, pour se réjouir : lesquels ?"
       },
       {
-        "text": "Par l'Aïd al-Fitr et l'Aïd al-Adha",
+        "text": "L'Aïd al-Fitr et l'Aïd al-Adha",
         "correct": true,
-        "feedback": "Oui ! Nos deux fêtes, un cadeau d'Allah."
+        "feedback": "Oui ! Le Prophète ﷺ a dit qu'Allah les avait remplacés par nos deux fêtes."
       }
     ]
   },

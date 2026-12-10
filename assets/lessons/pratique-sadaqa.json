@@ -63,12 +63,12 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Selon le Coran, à quoi ressemble celui qui donne pour Allah ?",
+      "prompt": "À quoi ressemble celui qui donne pour Allah ?",
       "choices": [
         {
           "text": "À une graine qui donne sept épis",
           "correct": true,
-          "feedback": "Oui ! Et chaque épi porte cent grains : ce qu'on donne grandit."
+          "feedback": "Oui ! C'est l'image du Coran. Et chaque épi porte cent grains : ce qu'on donne grandit."
         },
         {
           "text": "À un arbre qui perd ses feuilles",

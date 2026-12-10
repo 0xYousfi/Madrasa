@@ -40,22 +40,22 @@
     }
   ],
   "question": {
-    "prompt": "À quoi servent les étoiles, d'après le Coran ?",
+    "prompt": "À quoi servent les étoiles ?",
     "choices": [
       {
-        "text": "À compter les jours et les mois",
+        "text": "À chauffer la terre",
         "correct": false,
-        "feedback": "Pas d'après ces versets ! Pense aux lampes et aux voyageurs."
+        "feedback": "Pas d'après les versets de l'histoire ! Pense aux lampes et aux voyageurs."
       },
       {
         "text": "À décorer le ciel et à guider",
         "correct": true,
-        "feedback": "Oui ! Des lampes dans la nuit, et des repères pour les voyageurs."
+        "feedback": "Oui ! Le Coran le dit : des lampes dans la nuit, et des repères pour les voyageurs."
       },
       {
         "text": "À annoncer la pluie et le vent",
         "correct": false,
-        "feedback": "Pas d'après ces versets ! Pense à la nuit, et à ceux qui cherchent leur chemin."
+        "feedback": "Pense plutôt à la nuit, et à ceux qui cherchent leur chemin !"
       }
     ]
   },

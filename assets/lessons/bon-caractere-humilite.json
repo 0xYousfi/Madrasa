@@ -35,20 +35,20 @@
     }
   ],
   "question": {
-    "prompt": "Le Prophète ﷺ a dit : celui qui est humble pour Allah… que fait Allah pour lui ?",
+    "prompt": "Le Prophète ﷺ a dit : celui qui est humble pour Allah… que lui arrive-t-il ?",
     "choices": [
       {
-        "text": "Il lui donne beaucoup d'argent",
+        "text": "Il devient très riche",
         "correct": false,
-        "feedback": "L'argent ne rend pas grand ! Que fait Allah pour celui qui est humble ?"
+        "feedback": "L'argent ne rend pas grand ! Le Prophète ﷺ a parlé de ce que fait Allah. Quoi ?"
       },
       {
-        "text": "Il lui donne tout ce qu'il demande",
+        "text": "Tout le monde l'oublie",
         "correct": false,
-        "feedback": "Le Prophète ﷺ a parlé d'autre chose. Allah fait monter l'humble… comment ?"
+        "feedback": "Au contraire ! Le Prophète ﷺ a dit qu'Allah fait quelque chose pour lui. Quoi ?"
       },
       {
-        "text": "Il l'élève",
+        "text": "Allah l'élève",
         "correct": true,
         "feedback": "Oui ! Celui qui est humble pour Allah, Allah l'élève."
       }

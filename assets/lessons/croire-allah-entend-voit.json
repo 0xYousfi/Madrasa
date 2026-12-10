@@ -58,12 +58,12 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Quels prophètes Allah a-t-Il envoyés parler à Pharaon ?",
+      "prompt": "Quels prophètes sont allés parler à Pharaon ?",
       "choices": [
         {
           "text": "Moussa et Haroun",
           "correct": true,
-          "feedback": "Oui ! Deux frères prophètes."
+          "feedback": "Oui ! Deux frères prophètes, envoyés par Allah."
         },
         {
           "text": "Nouh et Ibrahim",

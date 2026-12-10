@@ -1,0 +1,16 @@
+# Décisions du porteur du projet
+
+*Registre des décisions qui fixent une règle. Les agents le lisent avant d'écrire, de dessiner ou de coder. Une décision plus récente l'emporte.*
+
+## 10 décembre 2026 — après la recette complète
+
+1. **Dessin.** Les prophètes, les anges, les compagnons et les personnes pieuses ne sont **jamais** montrés, même par une ombre, une silhouette, une main ou un visage. Pour l'enfant lui-même, des mains ou des pictogrammes neutres sont permis quand ils servent à montrer un geste (ablutions, se laver les mains, lire). La famille reste montrée par ses objets.
+2. **Le compteur des bonnes actions** compte les missions **validées** par le parent : il monte, ce n'est jamais une dette. Quand des missions s'accumulent sans validation, c'est le **parent** qu'on relance (repère visible dans l'espace parents), jamais l'enfant.
+3. **Valider les missions** : bouton « Tout valider » et sélection multiple. La règle des 75 % pour ouvrir un niveau reste.
+4. **Mauvaises réponses qui disent une chose fausse sur Allah** : à éviter au maximum. Tolérées seulement quand elles servent à apprendre quelque chose sur Allah ; elles sont alors signalées au comité.
+5. **Traduction du Coran** : une seule traduction officielle et vérifiée, partout (texte, voix, vidéos) : Muhammad Hamidullah, publiée par le Complexe du Roi Fahd (Médine), récupérée telle quelle par `tools/sources_coran.py`. Une paraphrase pour l'enfant n'est jamais mise entre guillemets ni présentée comme le verset.
+6. **Récits d'Ibn Ishaq à la chaîne discutée** (Halima, 'Addas à Taïf, les termites…) : sujet traité à part, juste après les corrections de la recette.
+7. **Le défi de fin de niveau** s'appuiera sur la banque de questions ; on ne le change pas avant.
+8. **Les notes de travail visibles des parents** (« à vérifier par le comité », « agent Sources »…) restent pour l'instant. À reprendre plus tard : les cacher dans l'appli et les garder dans les fichiers.
+
+Déjà décidé avant : le Hajj est le 5e pilier (10 décembre 2026) ; le Coran ne se modifie pas et s'écoute en récitation humaine ; la leçon garde une question fixe, la variété vit dans les ateliers et la révision.

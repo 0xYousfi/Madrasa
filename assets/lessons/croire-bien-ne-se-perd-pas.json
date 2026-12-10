@@ -87,22 +87,22 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Tu voulais aider un ami, mais il est parti avant. Que se passe-t-il ?",
+      "prompt": "Tu voulais aider un ami, mais il est parti avant. Ton bien est-il perdu ?",
       "choices": [
         {
-          "text": "Allah écrit déjà ce bien, comme un bien complet",
+          "text": "Non : Allah l'écrit déjà, comme un bien complet",
           "correct": true,
-          "feedback": "Oui ! Ton cœur l'a voulu : il est écrit."
+          "feedback": "Bravo ! Ton cœur l'a voulu : Allah l'écrit déjà."
         },
         {
-          "text": "Rien, puisque tu n'as pas aidé",
+          "text": "Oui, puisque tu n'as pas aidé",
           "correct": false,
           "feedback": "Et pourtant, ton cœur l'a voulu ! Qu'écrit Allah ?"
         },
         {
-          "text": "Allah l'écrit comme dix bonnes actions",
+          "text": "Oui, comme un dessin oublié dans le tiroir",
           "correct": false,
-          "feedback": "Dix, c'est pour le bien qu'on fait vraiment. Et pour le bien voulu ?"
+          "feedback": "Souviens-toi du dessin pour Mamie : il n'est pas perdu ! Pourquoi ?"
         }
       ]
     },

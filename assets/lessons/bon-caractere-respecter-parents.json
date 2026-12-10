@@ -30,7 +30,7 @@
     }
   ],
   "question": {
-    "prompt": "Tu as envie de dire « Pfff ! » à Maman. Que dit le Coran ?",
+    "prompt": "Tu as envie de dire « Pfff ! » à Maman. Que faut-il faire ?",
     "choices": [
       {
         "text": "On peut soupirer quand on est fatigué",
@@ -40,7 +40,7 @@
       {
         "text": "Ne pas dire « ouf » à ses parents",
         "correct": true,
-        "feedback": "Bravo ! Même un petit soupir, on le garde pour soi, et on répond avec douceur."
+        "feedback": "Bravo ! C'est ce que dit le Coran. Même un petit soupir, on le garde pour soi."
       },
       {
         "text": "Il faut seulement obéir à Papa",

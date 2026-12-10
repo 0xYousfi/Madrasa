@@ -16,10 +16,10 @@ Chukr : remercier Allah quand on réussit.
 - **Valeur :** Chukr, remercier Allah quand on réussit.
 - **Situation :** {enfant}, tu as gagné la course de la fête de l'école. Tout le monde t'applaudit. Tu as envie de dire : c'est grâce à moi !
 - **Histoire :** An-Nasr est une petite sourate de trois versets. Son nom veut dire : la victoire. Allah y annonce que Son aide et la victoire vont venir. Les gens vont entrer dans l'islam en foule ! Et que doit faire le Prophète ﷺ à ce moment-là ? Se vanter ? Non. Allah lui dit de Le glorifier, de Le louer et de Lui demander pardon. Le Prophète ﷺ disait alors souvent : Subhan Allahi wa bihamdihi, astaghfirou Allaha wa atoubou ilayh. Quand je réussis, je dis : al-hamdu lillah !
-- **Question :** « Dans la sourate an-Nasr, que demande Allah au Prophète ﷺ quand la victoire arrive ? »
-  - De faire une grande fête (faux)
-  - De se reposer après l'effort (faux)
-  - **De Le glorifier et Lui demander pardon (bonne réponse)**
+- **Question :** « Quand la victoire arrive, que fait le Prophète ﷺ ? »
+  - Il fait une grande fête (faux)
+  - Il se repose après l'effort (faux)
+  - **Il glorifie Allah et Lui demande pardon (bonne réponse)**
 - **Mission :** Aujourd'hui, à chaque réussite, même petite, dis : al-hamdu lillah ! Et récite an-Nasr avec Papa ou Maman.
 - **Conseil aux parents :** Trois versets : on l'apprend vite. Traduction de l'invocation (Muslim 484) : « Gloire et louange à Allah ; je demande pardon à Allah et je me repens à Lui. » Après une réussite de votre enfant, félicitez-le, puis dites ensemble : al-hamdu lillah.
 - **Illustration :** Les portes de La Mecque grandes ouvertes, et des chemins qui arrivent de partout (aucun personnage).

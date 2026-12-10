@@ -87,20 +87,20 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Que demande Allah dans le Coran, à propos de nos paroles ?",
+      "prompt": "Allah parle de nos paroles dans le Coran. Lesquelles choisis-tu de dire ?",
       "choices": [
         {
-          "text": "De dire les plus belles paroles",
+          "text": "Les plus belles paroles",
           "correct": true,
-          "feedback": "Oui ! Les plus belles, pas seulement les moins méchantes."
+          "feedback": "Oui ! C'est ce qu'Allah demande : les plus belles, pas seulement les moins méchantes."
         },
         {
-          "text": "De parler le moins possible, même pour dire merci",
+          "text": "Le moins de mots possible, même pas merci",
           "correct": false,
-          "feedback": "Un merci, c'est une belle parole ! Que demande Allah ?"
+          "feedback": "Un merci, c'est une belle parole ! Quelles paroles Allah demande-t-Il ?"
         },
         {
-          "text": "De dire tout ce qu'on pense",
+          "text": "Tout ce que je pense",
           "correct": false,
           "feedback": "Pas tout ! Certains mots blessent. Lesquels faut-il choisir ?"
         }

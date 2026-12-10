@@ -16,7 +16,7 @@ Iqra' : le Coran a commencé par « Lis ! ».
 - **Valeur :** Iqra', le Coran a commencé par « Lis ! ».
 - **Situation :** {enfant}, tu ouvres ton premier livre de lecture. Tu as un peu peur : sauras-tu lire tous ces mots ?
 - **Histoire :** Près de La Mecque, en haut d'une montagne, il y a une petite grotte : Hira. Muhammad ﷺ aimait y aller seul, pour adorer Allah pendant plusieurs nuits. Il avait quarante ans. Un jour, l'ange Jibril est venu. Il lui a dit : lis ! Il a répondu : je ne sais pas lire. Qu'a fait Jibril ? Il lui a récité les premiers versets du Coran. Lis, au nom de ton Seigneur qui a créé ! Muhammad ﷺ est rentré chez Khadija, le cœur battant très fort. Khadija l'a rassuré. Tu es bon avec ta famille, tu aides les faibles, tu accueilles les invités. Allah ne t'humiliera jamais. Le Coran a commencé par un mot : lis !
-- **Question :** « Quel est le premier mot du Coran qu'a reçu le Prophète ﷺ ? »
+- **Question :** « Dans la grotte, quel est le premier mot que Jibril a dit au Prophète ﷺ ? »
   - « Prie ! » (faux)
   - **« Lis ! » (bonne réponse)**
   - « Écoute ! » (faux)

@@ -50,7 +50,7 @@
     }
   ],
   "question": {
-    "prompt": "Quel livre Allah a-t-Il donné au Prophète Muhammad ﷺ ?",
+    "prompt": "Quel livre le Prophète Muhammad ﷺ a-t-il reçu ?",
     "choices": [
       {
         "text": "La Tawrat",
@@ -73,7 +73,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "À quel prophète Allah a-t-Il donné le Zabour ?",
+      "prompt": "Quel prophète a reçu le Zabour ?",
       "choices": [
         {
           "text": "Moussa",

@@ -31,22 +31,22 @@
     }
   ],
   "question": {
-    "prompt": "Dans la sourate an-Nasr, que demande Allah au Prophète ﷺ quand la victoire arrive ?",
+    "prompt": "Quand la victoire arrive, que fait le Prophète ﷺ ?",
     "choices": [
       {
-        "text": "De faire une grande fête",
+        "text": "Il fait une grande fête",
         "correct": false,
         "feedback": "La fête, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
       },
       {
-        "text": "De se reposer après l'effort",
+        "text": "Il se repose après l'effort",
         "correct": false,
         "feedback": "Se reposer, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
       },
       {
-        "text": "De Le glorifier et Lui demander pardon",
+        "text": "Il glorifie Allah et Lui demande pardon",
         "correct": true,
-        "feedback": "Oui ! On glorifie Allah, on Le loue et on Lui demande pardon."
+        "feedback": "Oui ! Allah le lui demande dans la sourate : Le glorifier, Le louer, Lui demander pardon."
       }
     ]
   },
@@ -76,9 +76,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dans an-Nasr, les gens entrent dans l'islam un par un, très lentement.",
+      "prompt": "Quand la victoire arrive, les gens entrent dans l'islam un par un, très lentement.",
       "vrai": false,
-      "feedback": "C'est faux : ils entrent dans l'islam en foule !"
+      "feedback": "C'est faux : la sourate annonce qu'ils entrent dans l'islam en foule !"
     }
   ],
   "mission": "Aujourd'hui, à chaque réussite, même petite, dis : al-hamdu lillah ! Et récite an-Nasr avec Papa ou Maman.",

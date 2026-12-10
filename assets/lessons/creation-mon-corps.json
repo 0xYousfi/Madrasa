@@ -63,12 +63,12 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Complète : Allah a créé l'être humain dans la plus belle…",
+      "prompt": "Complète : l'être humain a été créé dans la plus belle…",
       "choices": [
         {
           "text": "forme",
           "correct": true,
-          "feedback": "Oui ! Dans la plus belle forme : ton corps est un cadeau."
+          "feedback": "Oui ! Allah l'a créé dans la plus belle forme : ton corps est un cadeau."
         },
         {
           "text": "maison",

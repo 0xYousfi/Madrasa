@@ -55,12 +55,12 @@
     }
   ],
   "question": {
-    "prompt": "Allah a préparé des merveilles au Paradis pour Ses serviteurs. Comment sont-elles ?",
+    "prompt": "Comment sont les merveilles du Paradis ?",
     "choices": [
       {
         "text": "Plus belles que tout ce qu'on imagine",
         "correct": true,
-        "feedback": "Oui ! Aucun œil ne les a vues, et personne ne peut les imaginer."
+        "feedback": "Oui ! Allah les a préparées. Aucun œil ne les a vues, et personne ne peut les imaginer."
       },
       {
         "text": "Comme les plus beaux parcs d'ici",

@@ -16,7 +16,7 @@ Raja' : espérer la récompense d'Allah pour chaque bonne action.
 - **Valeur :** Raja', espérer la récompense d'Allah pour chaque bonne action.
 - **Situation :** {enfant}, Mamie t'a promis une surprise pour ta prochaine visite. Tu essaies de deviner : un livre ? un vélo ?
 - **Histoire :** Allah aussi a promis une récompense. À ceux qui croient et font le bien, Il a promis le Paradis. En arabe, on dit al-Janna : le jardin. Le Coran parle de ses rivières d'eau, de lait et de miel. Là-bas, personne n'est fatigué. On n'entend que des paroles de paix : salam, salam ! Le Paradis a même une porte pour ceux qui jeûnent. Le Prophète ﷺ a dit qu'Allah y a préparé des merveilles. Aucun œil ne les a vues. Aucune oreille n'en a entendu parler. Personne ne peut les imaginer ! Allah récompense chaque bonne action, même la plus petite.
-- **Question :** « Allah a préparé des merveilles au Paradis pour Ses serviteurs. Comment sont-elles ? »
+- **Question :** « Comment sont les merveilles du Paradis ? »
   - **Plus belles que tout ce qu'on imagine (bonne réponse)**
   - Comme les plus beaux parcs d'ici (faux)
   - Comme les plus beaux jouets (faux)

@@ -16,10 +16,10 @@ Tafakkur : regarder la création et penser à Allah.
 - **Valeur :** Tafakkur, regarder la création et penser à Allah.
 - **Situation :** {enfant}, Maman pose dans ta main une graine de haricot. Elle est dure et sèche, comme un petit caillou.
 - **Histoire :** Regarde bien cette graine. Elle ne bouge pas. Elle ne mange pas. On dirait qu'elle dort. Pose-la sur du coton mouillé, ou dans la terre, et donne-lui un peu d'eau. Que va-t-il se passer ? Quelques jours plus tard, la graine s'ouvre ! Une petite racine blanche descend. Puis une tige verte monte vers la lumière. Mais qui a ouvert la graine ? Ce n'est pas toi, ni Maman. Dans le Coran, Allah dit que c'est Lui qui fend la graine et le noyau. Le noyau, c'est le gros pépin dur, comme celui de la datte. D'une graine toute sèche, Allah fait sortir une plante vivante. Et la plante, à son tour, donne de nouvelles graines. Les grands arbres ont commencé comme ça : par une petite graine. Toi aussi, sur ton chemin, tu as commencé par la graine. Et toi ? Tu arroses, tu attends, tu regardes. C'est Allah qui ouvre la graine.
-- **Question :** « Pourquoi la graine s'ouvre-t-elle, d'après le Coran ? »
-  - Parce que c'est moi qui l'arrose (faux)
-  - **Parce qu'Allah la fend et la fait pousser (bonne réponse)**
-  - Parce que le soleil la chauffe (faux)
+- **Question :** « Tu arroses ta graine, et le soleil la chauffe. Mais qui ouvre la graine ? »
+  - Moi, quand je l'arrose (faux)
+  - **Allah : Il la fend et la fait pousser (bonne réponse)**
+  - Le soleil, quand il la chauffe (faux)
 - **Mission :** Aujourd'hui, avec Maman ou Papa, pose une graine sur du coton mouillé. Chaque jour de la semaine, dessine-la et montre ton dessin.
 - **Conseil aux parents :** Allah dit qu'Il fend la graine et le noyau (al-An'am 6:95). Une lentille ou un haricot sur du coton mouillé s'ouvre en deux ou trois jours. Chaque soir, regardez le dessin du jour et demandez : « Qui a ouvert ta graine ? »
 - **Illustration :** Une graine de haricot ouverte sur du coton mouillé, avec une petite racine blanche et une tige verte (aucun personnage).

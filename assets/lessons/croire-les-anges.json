@@ -63,7 +63,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "De quoi Allah a-t-Il créé les anges ?",
+      "prompt": "De quoi les anges ont-ils été créés ?",
       "choices": [
         {
           "text": "De nuages",
@@ -73,7 +73,7 @@
         {
           "text": "De lumière",
           "correct": true,
-          "feedback": "Oui ! Le Prophète ﷺ l'a dit."
+          "feedback": "Oui ! Le Prophète ﷺ a dit qu'Allah les a créés de lumière."
         },
         {
           "text": "De terre",

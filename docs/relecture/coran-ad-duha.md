@@ -19,7 +19,7 @@ Husn adh-dhann : avoir confiance : Allah ne m'oublie pas.
 - **Question :** « Pourquoi Allah a-t-Il révélé la sourate ad-Duha ? »
   - **Pour dire au Prophète ﷺ qu'Il ne l'avait pas abandonné (bonne réponse)**
   - Pour expliquer comment le soleil se lève (faux)
-  - Pour lui demander de prier plus la nuit (faux)
+  - Pour raconter l'histoire d'un autre prophète (faux)
 - **Mission :** Ce soir, raconte à Papa un bienfait d'Allah dans ta journée, comme le dit le dernier verset.
 - **Conseil aux parents :** Ad-Duha est la plus longue sourate apprise jusqu'ici : un ou deux versets par jour suffisent. Le dernier verset donne un rituel du soir : chacun dit un bienfait de sa journée. Faites le lien avec l'orphelin de La Mecque (niveau 2).
 - **Illustration :** La lumière du matin entre par une fenêtre et éclaire un téléphone posé sur la table (aucun personnage).

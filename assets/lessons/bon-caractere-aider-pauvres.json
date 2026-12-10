@@ -58,22 +58,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Le Prophète ﷺ a dit : Allah aide celui qui … son frère. Quel mot manque ?",
+      "prompt": "Le Prophète ﷺ a dit : tant que tu aides ton frère… que se passe-t-il ?",
       "choices": [
         {
-          "text": "regarde",
+          "text": "Ton frère te fait un cadeau",
           "correct": false,
-          "feedback": "Regarder ne suffit pas ! Que faut-il faire pour son frère ?"
+          "feedback": "Ce serait gentil ! Mais le Prophète ﷺ a parlé de l'aide de Quelqu'un. De qui ?"
         },
         {
-          "text": "aide",
+          "text": "Allah t'aide",
           "correct": true,
           "feedback": "Oui ! Allah aide celui qui aide son frère."
         },
         {
-          "text": "appelle",
+          "text": "Tout le monde te dit merci",
           "correct": false,
-          "feedback": "Appeler, c'est bien, mais le Prophète ﷺ a dit plus. Que faire pour son frère ?"
+          "feedback": "Souviens-toi : on aide sans attendre de merci ! Qui t'aide, alors ?"
         }
       ]
     },

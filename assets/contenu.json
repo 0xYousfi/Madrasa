@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-10",
  "schema": 1,
- "taille_totale": 10379982,
+ "taille_totale": 10380516,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -1031,18 +1031,18 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-aider-pauvres.json",
-   "taille": 4042,
-   "empreinte": "122db78f717947b4"
+   "taille": 4094,
+   "empreinte": "ed56557f378f76b8"
   },
   {
    "chemin": "assets/lessons/bon-caractere-animaux-nature.json",
-   "taille": 4120,
-   "empreinte": "b246ca51343e3226"
+   "taille": 4143,
+   "empreinte": "5befa234c279902c"
   },
   {
    "chemin": "assets/lessons/bon-caractere-bien-ou-silence.json",
-   "taille": 6850,
-   "empreinte": "b30be6a466176b05"
+   "taille": 6886,
+   "empreinte": "1c2f634d99b2d0e0"
   },
   {
    "chemin": "assets/lessons/bon-caractere-colere.json",
@@ -1061,8 +1061,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-humilite.json",
-   "taille": 3856,
-   "empreinte": "a4e15c7fa3d84450"
+   "taille": 3849,
+   "empreinte": "d85df1168d6743e9"
   },
   {
    "chemin": "assets/lessons/bon-caractere-merci.json",
@@ -1091,18 +1091,18 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-promesse.json",
-   "taille": 6044,
-   "empreinte": "edb74e16775c7d3e"
+   "taille": 6114,
+   "empreinte": "4f540e881487a4fa"
   },
   {
    "chemin": "assets/lessons/bon-caractere-respecter-parents.json",
    "taille": 3568,
-   "empreinte": "ac259868c662b36e"
+   "empreinte": "1756d0f586a7a508"
   },
   {
    "chemin": "assets/lessons/bon-caractere-salam.json",
-   "taille": 3899,
-   "empreinte": "cd9341a80a1b54da"
+   "taille": 3916,
+   "empreinte": "fad5474629ba0e01"
   },
   {
    "chemin": "assets/lessons/bon-caractere-voisins.json",
@@ -1116,18 +1116,18 @@
   },
   {
    "chemin": "assets/lessons/coran-ad-duha.json",
-   "taille": 6528,
-   "empreinte": "c27d75b3636e3b3b"
+   "taille": 6585,
+   "empreinte": "e819e6115f4ae4a5"
   },
   {
    "chemin": "assets/lessons/coran-adam.json",
-   "taille": 3683,
-   "empreinte": "d150a88c84f98180"
+   "taille": 3706,
+   "empreinte": "c4a5bbac2d97abc2"
   },
   {
    "chemin": "assets/lessons/coran-al-asr.json",
-   "taille": 3473,
-   "empreinte": "7498d688929b7c4f"
+   "taille": 3432,
+   "empreinte": "4e08936eec69ba1f"
   },
   {
    "chemin": "assets/lessons/coran-al-falaq.json",
@@ -1141,8 +1141,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
-   "taille": 4276,
-   "empreinte": "0733fef6e623b9a1"
+   "taille": 4346,
+   "empreinte": "6c68d95bdb3d603c"
   },
   {
    "chemin": "assets/lessons/coran-al-humaza.json",
@@ -1181,8 +1181,8 @@
   },
   {
    "chemin": "assets/lessons/coran-an-nasr.json",
-   "taille": 3783,
-   "empreinte": "e2be4ebc701c64d8"
+   "taille": 3811,
+   "empreinte": "4bdc0789705eaa8f"
   },
   {
    "chemin": "assets/lessons/coran-at-takathur.json",
@@ -1241,8 +1241,8 @@
   },
   {
    "chemin": "assets/lessons/coran-salih.json",
-   "taille": 8185,
-   "empreinte": "3c468f9aa0b3bd82"
+   "taille": 8215,
+   "empreinte": "19777414b5e10bb0"
   },
   {
    "chemin": "assets/lessons/coran-souleymane-fourmi.json",
@@ -1261,13 +1261,13 @@
   },
   {
    "chemin": "assets/lessons/creation-ciel-etoiles.json",
-   "taille": 4227,
-   "empreinte": "9b6115d0def6c850"
+   "taille": 4210,
+   "empreinte": "4a4fc13af9d51c95"
   },
   {
    "chemin": "assets/lessons/creation-eau-vie.json",
-   "taille": 3789,
-   "empreinte": "22ae4213ddd40a88"
+   "taille": 3794,
+   "empreinte": "5d0d0d1bd65a0e64"
   },
   {
    "chemin": "assets/lessons/creation-fourmi-abeille.json",
@@ -1276,13 +1276,13 @@
   },
   {
    "chemin": "assets/lessons/creation-graine-s-ouvre.json",
-   "taille": 5388,
-   "empreinte": "1841b9cf34ecfe3e"
+   "taille": 5411,
+   "empreinte": "5000bfd4e2ef4500"
   },
   {
    "chemin": "assets/lessons/creation-mon-corps.json",
-   "taille": 4218,
-   "empreinte": "bf710f622bda525b"
+   "taille": 4235,
+   "empreinte": "9bdd65c0c8e5c717"
   },
   {
    "chemin": "assets/lessons/creation-soleil-lune.json",
@@ -1296,8 +1296,8 @@
   },
   {
    "chemin": "assets/lessons/croire-allah-entend-voit.json",
-   "taille": 4049,
-   "empreinte": "55c9fcebe93fc1fd"
+   "taille": 4059,
+   "empreinte": "5ffa86db0c8bcfb9"
   },
   {
    "chemin": "assets/lessons/croire-allah-unique.json",
@@ -1311,8 +1311,8 @@
   },
   {
    "chemin": "assets/lessons/croire-bien-ne-se-perd-pas.json",
-   "taille": 6113,
-   "empreinte": "9cd70b66b7025a93"
+   "taille": 6129,
+   "empreinte": "a9bbed714892a263"
   },
   {
    "chemin": "assets/lessons/croire-destin.json",
@@ -1321,18 +1321,18 @@
   },
   {
    "chemin": "assets/lessons/croire-les-anges.json",
-   "taille": 4366,
-   "empreinte": "c59a71f7202ac24b"
+   "taille": 4401,
+   "empreinte": "81b819a382a270ed"
   },
   {
    "chemin": "assets/lessons/croire-les-livres.json",
-   "taille": 4178,
-   "empreinte": "ac51331881ccfa14"
+   "taille": 4156,
+   "empreinte": "ca8a78b445c2a11d"
   },
   {
    "chemin": "assets/lessons/croire-paradis.json",
-   "taille": 4874,
-   "empreinte": "43209c8b3956873f"
+   "taille": 4854,
+   "empreinte": "650c41497e5f6e1d"
   },
   {
    "chemin": "assets/lessons/croire-prophetes-messagers.json",
@@ -1366,8 +1366,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-aid.json",
-   "taille": 4459,
-   "empreinte": "d38a41ace896741e"
+   "taille": 4496,
+   "empreinte": "cc939a1ff1dc21f6"
   },
   {
    "chemin": "assets/lessons/pratique-bismillah.json",
@@ -1421,8 +1421,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-sadaqa.json",
-   "taille": 4246,
-   "empreinte": "fea96b42f82fbc21"
+   "taille": 4254,
+   "empreinte": "2f8d11e03bac79ac"
   },
   {
    "chemin": "assets/lessons/pratique-vendredi.json",
@@ -1471,8 +1471,8 @@
   },
   {
    "chemin": "assets/lessons/sira-grotte-hira.json",
-   "taille": 4032,
-   "empreinte": "6c3475b436a95467"
+   "taille": 4116,
+   "empreinte": "81eb41d7e884b73d"
   },
   {
    "chemin": "assets/lessons/sira-hijra.json",

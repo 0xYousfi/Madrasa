@@ -16,7 +16,7 @@ Tawakkul : se fier à Allah, qui protège.
 - **Valeur :** Tawakkul, se fier à Allah, qui protège.
 - **Situation :** {enfant}, au parc, des grands ont pris tout le toboggan. Ils sont nombreux et costauds. Tu as l'impression d'être minuscule.
 - **Histoire :** Avant la naissance du Prophète ﷺ, un chef puissant est venu du Yémen. Il voulait détruire la Kaaba. Il avait une grande armée, et même des éléphants ! Les gens de La Mecque ne pouvaient pas l'arrêter. Mais la Kaaba est la maison d'Allah. Allah a envoyé des oiseaux, par groupes, les uns après les autres. Ils lançaient de petites pierres d'argile durcie. Et le plan de l'armée a échoué ! Toute l'histoire est dans la sourate al-Fil : l'éléphant. Elle a cinq versets. Allah protège Sa maison : Il est plus fort que tout.
-- **Question :** « Qu'a envoyé Allah pour protéger la Kaaba ? »
+- **Question :** « Qu'est-ce qui est venu contre l'armée aux éléphants ? »
   - Une grande armée (faux)
   - **Des oiseaux, par groupes (bonne réponse)**
   - D'autres éléphants (faux)

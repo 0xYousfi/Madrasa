@@ -53,20 +53,20 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Qu'est-ce qu'Allah a appris à Adam, le premier homme ?",
+      "prompt": "Qu'est-ce qu'Adam savait, et que même les anges ne savaient pas ?",
       "choices": [
         {
-          "text": "À construire une maison",
+          "text": "Construire une maison",
           "correct": false,
-          "feedback": "Ce n'est pas ça. C'est un savoir que même les anges n'avaient pas. Lequel ?"
+          "feedback": "Ce n'est pas ça. Souviens-toi : Allah lui a appris des mots. Lesquels ?"
         },
         {
           "text": "Le nom de toutes les choses",
           "correct": true,
-          "feedback": "Oui ! Même les anges ne les connaissaient pas."
+          "feedback": "Oui ! Allah le lui a appris. Même les anges ne les connaissaient pas."
         },
         {
-          "text": "À planter un jardin",
+          "text": "Planter un jardin",
           "correct": false,
           "feedback": "Le jardin, Allah le lui a donné. Mais qu'est-ce qu'Il lui a appris ?"
         }

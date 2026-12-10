@@ -58,17 +58,17 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "À qui Allah a-t-Il demandé d'aller saluer les anges ?",
+      "prompt": "Qui a salué un groupe d'anges en disant : As-salamu 'alaykum ?",
       "choices": [
         {
           "text": "Adam",
           "correct": true,
-          "feedback": "Oui ! Adam, le premier homme, a salué les anges."
+          "feedback": "Oui ! Adam, le premier homme. Allah lui avait dit d'aller les saluer."
         },
         {
-          "text": "Ibrahim",
+          "text": "Nouh",
           "correct": false,
-          "feedback": "Ibrahim est venu bien plus tard. Qui était le tout premier homme ?"
+          "feedback": "Nouh est venu bien plus tard. Qui était le premier homme ?"
         },
         {
           "text": "Moussa",

@@ -26,7 +26,7 @@
     }
   ],
   "question": {
-    "prompt": "Selon la sourate al-'Asr, qui ne perd pas son temps ?",
+    "prompt": "Qui ne perd pas son temps ?",
     "choices": [
       {
         "text": "Celui qui a beaucoup d'amis",
@@ -49,20 +49,20 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Par quoi Allah jure-t-Il au début de la sourate al-'Asr ?",
+      "prompt": "Que veut dire le mot al-'Asr ?",
       "choices": [
         {
-          "text": "Par le temps",
+          "text": "Le temps",
           "correct": true,
-          "feedback": "Oui ! Le temps est précieux : une minute passée ne revient jamais."
+          "feedback": "Oui ! Allah jure par le temps, au début de la sourate. Une minute passée ne revient jamais."
         },
         {
-          "text": "Par la mer",
+          "text": "La mer",
           "correct": false,
           "feedback": "Pas la mer. C'est quelque chose qui passe et ne revient jamais : quoi ?"
         },
         {
-          "text": "Par la montagne",
+          "text": "La montagne",
           "correct": false,
           "feedback": "Pas la montagne. C'est quelque chose qui passe et ne revient jamais : quoi ?"
         }

@@ -27,6 +27,8 @@ Aucun serveur pour le prototype. Les profils, le code parent et la progression s
 - La **taille** suit le nombre de feuilles : graine (0), pousse (1-5), arbuste (6-14), jeune arbre (15-39), grand arbre (40 et plus).
 - L'arbre ne dépend que de ce qui est fait : il ne perd jamais rien.
 
+**Les missions (décisions du 10 décembre 2026, `lib/models/missions.dart`).** Le compteur « Mes bonnes actions » de la carte compte les missions **validées** par le parent : il ne fait que monter. Le parent est relancé, jamais l'enfant : quand au moins 5 missions attendent sa validation, ou que la plus ancienne attend depuis plus de 3 jours (date de la clé `mission-faite:<leçon>`), une pastille couleur miel s'affiche sur le cadenas de la carte et sur le bouton « Parents » de « Qui joue ? » ; l'espace parents s'ouvre sur le bandeau « n missions attendent votre validation ». Le parent valide une mission, une sélection, ou tout d'un coup (`ProgressStore.validateMissions`). La règle des 75 % pour ouvrir un niveau ne change pas. Aucun changement de format enregistré.
+
 ## 4. L'organisation du code
 
 | Fichier | Rôle |
@@ -115,7 +117,7 @@ Premier chantier de maintenance (règle 3 de l'Architecte : 400 lignes au plus p
 
 | Écran | Parties |
 | --- | --- |
-| `parents_screen.dart` | `parents/cartes.dart` (temps d'écran, missions, niveaux), `parents/progression.dart` (univers, dernière étape, famille) |
+| `parents_screen.dart` | `parents/cartes.dart` (temps d'écran, niveaux, trésors), `parents/missions.dart` (missions à valider : une, une sélection ou toutes), `parents/progression.dart` (univers, dernière étape, famille) |
 | `home_screen.dart` | `home/progression.dart` (le chapitre, Papi raconte), `home/navigation.dart` (la barre du bas) |
 | `universe_map_screen.dart` (la bibliothèque) | `library/univers.dart` (la carte d'un univers) |
 | `games/catch_game_screen.dart`, `cube_game_screen.dart`, `maze_game_screen.dart` | `catch_game/dessins.dart`, `cube_game/dessins.dart`, `maze_game/dessins.dart` (les dessins de chaque jeu) |

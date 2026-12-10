@@ -16,7 +16,7 @@ Birr al-walidayn : être bon avec ses parents.
 - **Valeur :** Birr al-walidayn, être bon avec ses parents.
 - **Situation :** {enfant}, Maman te demande de ranger tes chaussures. Tu lèves les yeux au ciel : « Pfff ! »
 - **Histoire :** Un jour, un homme est venu voir le Prophète ﷺ. Il a demandé : qui mérite le plus que je sois bon avec lui ? Que va répondre le Prophète ﷺ ? Il a dit : ta mère. Et ensuite ? Ta mère. Et ensuite ? Ta mère. Et ensuite ? Ton père. Trois fois la maman, puis le papa ! Dans le Coran, Allah demande aussi de ne pas dire « ouf » à ses parents. Même un petit soupir, on le garde pour soi. Alors, que vas-tu dire à Maman ? Ta mère, ta mère, ta mère, puis ton père.
-- **Question :** « Tu as envie de dire « Pfff ! » à Maman. Que dit le Coran ? »
+- **Question :** « Tu as envie de dire « Pfff ! » à Maman. Que faut-il faire ? »
   - On peut soupirer quand on est fatigué (faux)
   - **Ne pas dire « ouf » à ses parents (bonne réponse)**
   - Il faut seulement obéir à Papa (faux)

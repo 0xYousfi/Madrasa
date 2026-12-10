@@ -54,9 +54,9 @@
         "feedback": "Son nom veut dire « la lumière du matin », c'est vrai ! Mais qu'a dit Allah au Prophète ﷺ ?"
       },
       {
-        "text": "Pour lui demander de prier plus la nuit",
+        "text": "Pour raconter l'histoire d'un autre prophète",
         "correct": false,
-        "feedback": "Souviens-toi du verset : ton Seigneur ne t'a pas… quoi ?"
+        "feedback": "Ad-Duha parle au Prophète ﷺ lui-même ! Que lui dit son Seigneur ?"
       }
     ]
   },
@@ -86,25 +86,25 @@
     {
       "type": "choix",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ était orphelin, et Allah lui a donné un abri. Que demande alors la sourate ?",
+      "prompt": "Le Prophète ﷺ était orphelin, et Allah lui a donné un abri. Et toi, que fais-tu ?",
       "choices": [
         {
-          "text": "Ne pas être dur avec l'orphelin",
+          "text": "Je ne fais pas de mal à l'orphelin",
           "correct": true,
-          "feedback": "Oui ! Allah a pris soin de lui : à nous de prendre soin des autres."
+          "feedback": "Oui ! C'est ce que demande la sourate. Allah a pris soin de lui : à nous de prendre soin des autres."
         },
         {
-          "text": "Rester loin de ceux qui demandent",
+          "text": "Je reste loin de ceux qui demandent",
           "correct": false,
           "feedback": "La sourate dit le contraire ! Que dit-elle de celui qui demande ?"
         },
         {
-          "text": "Garder ses bienfaits secrets",
+          "text": "Je garde secrets les bienfaits d'Allah",
           "correct": false,
           "feedback": "Le dernier verset dit autre chose ! Que faire des bienfaits d'Allah ?"
         },
         {
-          "text": "Attendre que quelqu'un d'autre aide",
+          "text": "J'attends que quelqu'un d'autre aide",
           "correct": false,
           "feedback": "La sourate parle à chacun ! Que dit-elle de l'orphelin ?"
         }

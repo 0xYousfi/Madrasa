@@ -35,22 +35,22 @@
     }
   ],
   "question": {
-    "prompt": "Pourquoi Allah a-t-Il pardonné à l'homme du puits ?",
+    "prompt": "Allah a remercié l'homme du puits, et Il lui a pardonné. Qu'avait-il fait ?",
     "choices": [
       {
-        "text": "Parce qu'il était descendu boire au puits",
+        "text": "Il avait bu, puis il était reparti",
         "correct": false,
-        "feedback": "Il a bu, c'est vrai ! Mais qu'a-t-il fait ensuite, pour un autre ?"
+        "feedback": "Il a bu, c'est vrai ! Mais en remontant, qui a-t-il vu ?"
       },
       {
-        "text": "Parce qu'il a fait boire un chien assoiffé",
+        "text": "Il avait fait boire un chien assoiffé",
         "correct": true,
         "feedback": "Oui ! Il a fait boire le chien ; Allah l'a remercié et lui a pardonné."
       },
       {
-        "text": "Parce qu'il marchait depuis longtemps",
+        "text": "Il avait planté un arbre pour les oiseaux",
         "correct": false,
-        "feedback": "Il marchait, c'est vrai. Mais qui a-t-il vu en remontant du puits ?"
+        "feedback": "Planter, c'est aussi une sadaqa ! Mais l'homme du puits a aidé un animal. Lequel ?"
       }
     ]
   },
