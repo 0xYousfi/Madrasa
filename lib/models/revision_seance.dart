@@ -11,9 +11,10 @@ import 'revision.dart';
 /// Une séance « Je me souviens » : 3 questions de leçons, puis une question « bonus »
 /// (« Écoute et retrouve » une sourate, ou « Remets dans l'ordre » des moments de la frise).
 ///
-/// La difficulté suit la leçon : une leçon à revoir (boîte 0) reprend sa question ; une leçon
-/// déjà revue passe à une question de révision plus difficile (difficulté 2, puis 3), écrite
-/// dans le fichier de la leçon. Les réponses sont toujours mélangées.
+/// Les questions viennent de la réserve « révision » de la leçon (son tableau `revision`),
+/// jamais de la question de la leçon, qui reste liée à sa vidéo. La difficulté suit ce que
+/// l'enfant en sait : boîte 0 → difficulté 1, boîte 1 → 2, ensuite 3 (ou la plus proche).
+/// Les réponses et les étapes sont toujours mélangées.
 
 /// Un choix de réponse, avec ses voix (questions/… : en ligne ; assets/… : dans l'appli).
 class ChoixRevision {
@@ -43,6 +44,7 @@ class QuestionRevision {
     this.affiche,
     this.lettre,
     this.cle,
+    this.ordre,
   });
 
   /// « De la leçon … », « Écoute et retrouve »…
@@ -68,16 +70,37 @@ class QuestionRevision {
 
   /// Ce qui rend la question unique (« points:ba »), pour ne pas la reposer trop vite.
   final String? cle;
+
+  /// Une question de révision « ordre » : des cartes à toucher dans l'ordre (pas de [choix]).
+  final OrdreRevision? ordre;
 }
 
-/// « Remets dans l'ordre » : des moments de la frise, à toucher du premier au dernier.
+/// « Remets dans l'ordre » : des moments de la frise, ou les étapes d'une question de
+/// révision « ordre », à toucher du premier au dernier.
 class OrdreRevision {
-  const OrdreRevision({required this.recit, required this.moments});
+  const OrdreRevision({
+    required this.recit,
+    required this.moments,
+    this.titre,
+    this.consigne = 'Touche d\'abord le moment arrivé en premier, puis le suivant…',
+    this.voixConsigne = voixPrompt,
+    this.retour,
+    this.voixRetour,
+  });
 
   final String recit;
 
   /// Dans le bon ordre : (titre, voix).
   final List<(String, String)> moments;
+
+  /// L'en-tête (« De la leçon … ») ; sinon « Remets dans l'ordre · [recit] ».
+  final String? titre;
+  final String consigne;
+  final String voixConsigne;
+
+  /// Ce qu'on explique quand tout est en ordre (question de révision), et sa voix.
+  final String? retour;
+  final String? voixRetour;
 
   static const voixPrompt = 'questions/ordre-q.mp3';
   static const voixPasEncore = 'questions/ordre-pas-encore.mp3';
@@ -129,17 +152,24 @@ class SeanceRevision {
     return SeanceRevision(questions, bonus, pratique);
   }
 
+  /// La difficulté voulue pour une leçon dans la boîte [boite].
+  static int difficultePour(int boite) => boite <= 0 ? 1 : (boite == 1 ? 2 : 3);
+
+  /// Les questions de révision de [l] à la difficulté voulue, ou à la plus proche.
+  static List<RevisionQuestion> candidates(Lesson l, int boite) {
+    if (l.revision.isEmpty) return const [];
+    final voulue = difficultePour(boite);
+    final ecart = l.revision.map((q) => (q.difficulte - voulue).abs()).reduce(min);
+    return [for (final q in l.revision) if ((q.difficulte - voulue).abs() == ecart) q];
+  }
+
   /// La question d'une leçon, selon ce que l'enfant en sait déjà.
   static QuestionRevision _question(Lesson l, int boite, Random r) {
-    final voulue = boite <= 0 ? 0 : (boite == 1 ? 2 : 3);
-    final candidates = voulue == 0 ? const <RevisionQuestion>[] : l.revision.where((q) => q.difficulte == voulue).toList();
-    final secours = voulue == 0 ? const <RevisionQuestion>[] : l.revision;
-    final q = candidates.isNotEmpty
-        ? candidates[r.nextInt(candidates.length)]
-        : (secours.isNotEmpty && boite > 0 ? secours[r.nextInt(secours.length)] : null);
+    final liste = candidates(l, boite);
+    final q = liste.isEmpty ? null : liste[r.nextInt(liste.length)];
     final titre = 'De la leçon « ${l.title} »';
     if (q == null) {
-      // La question de la leçon.
+      // Une leçon sans réserve de révision (ne devrait plus arriver) : sa question.
       return QuestionRevision(
         titre: titre,
         lecon: l.id,
@@ -151,13 +181,32 @@ class SeanceRevision {
               texte: l.choices[i].text,
               juste: l.choices[i].correct,
               retour: l.choices[i].feedback,
-              voix: _latin.hasMatch(l.choices[i].text) ? 'questions/${l.id}-c${i + 1}.mp3' : null,
-              voixRetour: 'questions/${l.id}-r${i + 1}.mp3',
+              voix: _latin.hasMatch(l.choices[i].text) ? 'questions/${l.id}-c${l.choices[i].rang + 1}.mp3' : null,
+              voixRetour: 'questions/${l.id}-r${l.choices[i].rang + 1}.mp3',
             ),
         ]..shuffle(r),
       );
     }
     final base = 'questions/${l.id}-v${q.rang}';
+    if (q.ordre) {
+      final etapes = q.etapes;
+      return QuestionRevision(
+        titre: titre,
+        lecon: l.id,
+        prompt: q.prompt,
+        voixPrompt: '$base-q.mp3',
+        choix: const [],
+        ordre: OrdreRevision(
+          recit: l.title,
+          titre: titre,
+          consigne: q.prompt,
+          voixConsigne: '$base-q.mp3',
+          moments: [for (var k = 0; k < etapes.length; k++) (etapes[k], '$base-e${k + 1}.mp3')],
+          retour: q.feedback,
+          voixRetour: '$base-r.mp3',
+        ),
+      );
+    }
     if (q.vraiFaux) {
       return QuestionRevision(
         titre: titre,
@@ -181,7 +230,7 @@ class SeanceRevision {
             texte: q.choices[i].text,
             juste: q.choices[i].correct,
             retour: q.choices[i].feedback,
-            voix: _latin.hasMatch(q.choices[i].text) ? '$base-c${i + 1}.mp3' : null,
+            voix: _latin.hasMatch(q.choices[i].text) ? '$base-c${q.choices[i].rang + 1}.mp3' : null,
             voixRetour: '$base-r${i + 1}.mp3',
           ),
       ]..shuffle(r),

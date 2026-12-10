@@ -18,7 +18,7 @@ extension _ExercicesMots on Exercices {
   }
 
   QuestionRevision? _debut(String titre) {
-    final mots = arabe.motsDebutConnu(connues);
+    final mots = [for (final m in arabe.motsDebutConnu(connues)) if (_libre(m)) m];
     final c = _cible((x) => mots.any((m) => arabe.lettresDu(m.mot).first == x.lettre));
     final bons = [for (final m in mots) if (arabe.lettresDu(m.mot).first == c.lettre) m];
     final bon = bons[r.nextInt(bons.length)];
@@ -39,7 +39,7 @@ extension _ExercicesMots on Exercices {
   }
 
   QuestionRevision? _sonDebut(String titre) {
-    final mots = arabe.motsDebutConnu(connues);
+    final mots = [for (final m in arabe.motsDebutConnu(connues)) if (_libre(m)) m];
     final c = _cible((x) => mots.any((m) => arabe.lettresDu(m.mot).first == x.lettre));
     final bons = [for (final m in mots) if (arabe.lettresDu(m.mot).first == c.lettre) m];
     final m = bons[r.nextInt(bons.length)];
@@ -57,10 +57,20 @@ extension _ExercicesMots on Exercices {
   }
 
   /// Le sens d'un mot (on l'entend et on le voit), ou sa lecture (il faut savoir toutes ses lettres).
+  /// Jamais sur un mot qui a sa question écrite dans l'atelier ; jamais en « sens » sur un mot
+  /// dont la révision des leçons demande déjà le sens (Arabe.sensRevises).
   QuestionRevision? _sens(String titre, {required bool lire}) {
     final parmi = lire ? arabe.motsLisibles(connues) : arabe.motsDebutConnu(connues);
-    if (parmi.length < 3) return null;
-    final m = parmi[r.nextInt(parmi.length)];
+    final cibles = [
+      for (final m in parmi)
+        if (_libre(m) && (lire || !arabe.sensRevises.contains(m.mot))) m,
+    ];
+    if (parmi.length < 3 || cibles.isEmpty) return null;
+    final m = cibles[r.nextInt(cibles.length)];
+    if (lire) {
+      final pieges = _pieges(m);
+      if (pieges.isNotEmpty) return _lireAvecPieges(titre, m, pieges, parmi);
+    }
     final opts = _sensDifferents(m, lire ? parmi : arabe.mots, 2)..shuffle(r);
     if (opts.length < 3) return null;
     return QuestionRevision(
@@ -79,7 +89,51 @@ extension _ExercicesMots on Exercices {
     );
   }
 
+  /// Les pièges de règle d'un mot (a16 à a18) : lu sans ال (« qamar »), le ل dit à tort
+  /// devant une lettre solaire (« al-chams »), le tanwin sans son « n » (« kitabou ») ou avec
+  /// une autre voyelle (« kitabin »). Vide pour les autres mots.
+  List<String> _pieges(Mot m) {
+    final d = m.dit;
+    final out = switch (m.theme) {
+      'al' => [if (d.startsWith('al-')) d.substring(3)],
+      'chams' => [
+          if (d.contains('-')) 'al-${d.substring(d.indexOf('-') + 1)}',
+          if (d.contains('-')) d.substring(d.indexOf('-') + 1),
+        ],
+      'tanwin' => [
+          if (d.endsWith('n')) d.substring(0, d.length - 1),
+          if (d.endsWith('oun')) '${d.substring(0, d.length - 3)}in',
+          if (d.endsWith('in') || d.endsWith('an')) '${d.substring(0, d.length - 2)}oun',
+        ],
+      _ => const <String>[],
+    };
+    return [for (final p in out.toSet()) if (p.isNotEmpty && p != d) p];
+  }
+
+  /// « Comment se lit ce mot ? » avec ses pièges de règle. Les pièges n'ont pas de voix : aucun
+  /// choix n'est lu, pour que la voix ne donne pas la réponse (on lit les transcriptions).
+  QuestionRevision _lireAvecPieges(String titre, Mot m, List<String> pieges, List<Mot> parmi) {
+    final textes = [m.dit, ...pieges.take(2)];
+    for (final x in _sensDifferents(m, parmi, 2).skip(1)) {
+      if (textes.length >= 3) break;
+      if (!textes.contains(x.dit)) textes.add(x.dit);
+    }
+    textes.shuffle(r);
+    return QuestionRevision(
+      titre: titre,
+      prompt: 'Comment se lit ce mot ?',
+      voixPrompt: 'questions/atelier-lire-mot.mp3',
+      affiche: m.mot,
+      lettre: arabe.deCaractere(arabe.lettresDu(m.mot).first)?.id,
+      cle: 'lire-mot:${m.mot}',
+      choix: [
+        for (final t in textes) _choix(t, t == m.dit, retour: '${m.mot} se dit « ${m.dit} » : ${m.sens}.', sons: [m.voix]),
+      ],
+    );
+  }
+
   QuestionRevision? _place(String titre) {
+    // Pas de filtre _libre ici : « place » demande où est une lettre, pas le mot lui-même.
     final mots = arabe.motsLisibles(connues)..shuffle(r);
     for (final m in mots) {
       final ls = arabe.lettresDu(m.mot);
@@ -111,6 +165,9 @@ extension _ExercicesMots on Exercices {
     final def = atelier;
     if (def == null) return null;
     final avant = arabe.jusqua(def).map((a) => a.id).toSet()..remove(def.id);
+    // Au niveau 3 et après, le rappel ne reprend plus les questions écrites du niveau 1.
+    final ici = arabe.niveaux[def.id];
+    if (ici != null && ici >= 3) avant.removeWhere((a) => arabe.niveaux[a] == 1);
     final banque = [
       for (final q in arabe.questions)
         if (rappel ? avant.contains(q.atelier) : q.atelier == def.id) q,

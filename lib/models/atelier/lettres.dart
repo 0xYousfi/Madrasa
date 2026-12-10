@@ -113,7 +113,7 @@ extension _ExercicesLettres on Exercices {
   }
 
   QuestionRevision? _dessus(String titre) {
-    final c = _cible((x) => x.ou != null);
+    final c = _cible((x) => x.ou != null && !Exercices.pointDedans.contains(x.id));
     final dessus = c.ou == 'dessus';
     return QuestionRevision(
       titre: titre,
@@ -147,7 +147,8 @@ extension _ExercicesLettres on Exercices {
   }
 
   QuestionRevision? _devinette(String titre) {
-    final c = _cible();
+    // ج : sa devinette dirait « point dessous », sa leçon dit « dans son ventre ».
+    final c = _cible((x) => !Exercices.pointDedans.contains(x.id));
     final opts = [c, ..._autres(c, 2)]..shuffle(r);
     if (opts.length < 2) return null;
     final pts = c.points == 0 ? 'sans point' : 'avec ${_nombres[c.points].toLowerCase()} point${c.points > 1 ? 's' : ''} ${c.ou}';
@@ -164,7 +165,7 @@ extension _ExercicesLettres on Exercices {
 
   QuestionRevision? _vraiFaux(String titre) {
     final c = _cible();
-    final surOu = c.ou != null && r.nextBool();
+    final surOu = c.ou != null && !Exercices.pointDedans.contains(c.id) && r.nextBool();
     late final String texte;
     late final String voix;
     late final bool vrai;

@@ -18,6 +18,11 @@ void main() {
       final rev = [
         for (final (k, r) in revision.indexed)
           if ((r as Map<String, dynamic>)['type'] == 'vrai_faux') ...['$id-v${k + 1}-q', '$id-v${k + 1}-r']
+          else if (r['type'] == 'ordre') ...[
+            '$id-v${k + 1}-q',
+            '$id-v${k + 1}-r',
+            for (var e = 1; e <= (r['etapes'] as List).length; e++) '$id-v${k + 1}-e$e',
+          ]
           else ...[
             '$id-v${k + 1}-q',
             for (var i = 1; i <= (r['choices'] as List).length; i++) '$id-v${k + 1}-r$i',

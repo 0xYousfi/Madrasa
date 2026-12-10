@@ -1,5 +1,5 @@
 import 'dart:convert';
-
+import 'dart:math' as math;
 
 import 'profiles.dart';
 import '../content/contenu.dart';
@@ -48,8 +48,11 @@ class LessonValue {
 
 /// Un choix de réponse à la question de la leçon.
 class LessonChoice {
-  const LessonChoice({required this.rawText, required this.correct, required this.rawFeedback});
+  const LessonChoice({required this.rawText, required this.correct, required this.rawFeedback, this.rang = 0});
 
+  /// Place du choix dans le fichier (0, 1…) : les voix s'appellent <leçon>-c<rang + 1>,
+  /// même quand l'appli mélange l'ordre d'affichage.
+  final int rang;
   final String rawText;
   final bool correct;
   final String rawFeedback;
@@ -57,15 +60,17 @@ class LessonChoice {
   String get text => forChild(rawText);
   String get feedback => forChild(rawFeedback);
 
-  factory LessonChoice.fromJson(Map<String, dynamic> j) => LessonChoice(
+  factory LessonChoice.fromJson(Map<String, dynamic> j, [int rang = 0]) => LessonChoice(
+        rang: rang,
         rawText: j['text'] as String,
         correct: j['correct'] as bool,
         rawFeedback: j['feedback'] as String,
       );
 }
 
-/// Une question de révision d'une leçon : « choix » (comme la question de la leçon) ou
-/// « vrai_faux » (une phrase : vraie ou fausse ?). [rang] : 1, 2… (voix : <leçon>-v<rang>-…).
+/// Une question de révision d'une leçon : « choix » (comme la question de la leçon),
+/// « vrai_faux » (une phrase : vraie ou fausse ?) ou « ordre » (des cartes à toucher
+/// dans l'ordre). [rang] : 1, 2… (voix : <leçon>-v<rang>-…).
 class RevisionQuestion {
   const RevisionQuestion({
     required this.rang,
@@ -75,12 +80,13 @@ class RevisionQuestion {
     this.choices = const [],
     this.vrai,
     this.rawFeedback,
+    this.rawEtapes = const [],
   });
 
   final int rang;
   final String type;
 
-  /// 2 : un peu plus difficile que la leçon ; 3 : difficile (revient quand la leçon est bien sue).
+  /// 1 : facile ; 2 : un peu plus difficile que la leçon ; 3 : difficile (revient quand la leçon est bien sue).
   final int difficulte;
   final String rawPrompt;
   String get prompt => forChild(rawPrompt);
@@ -93,16 +99,23 @@ class RevisionQuestion {
 
   bool get vraiFaux => type == 'vrai_faux';
 
+  /// Pour « ordre » : les étapes, écrites dans le bon ordre (l'appli les mélange).
+  final List<String> rawEtapes;
+  List<String> get etapes => [for (final e in rawEtapes) forChild(e)];
+  bool get ordre => type == 'ordre';
+
   factory RevisionQuestion.fromJson(Map<String, dynamic> j, int rang) => RevisionQuestion(
         rang: rang,
         type: j['type'] as String,
         difficulte: (j['difficulte'] as int?) ?? 2,
         rawPrompt: j['prompt'] as String,
         choices: [
-          for (final c in (j['choices'] as List?) ?? const []) LessonChoice.fromJson(c as Map<String, dynamic>),
+          for (final (i, c) in ((j['choices'] as List?) ?? const []).indexed)
+            LessonChoice.fromJson(c as Map<String, dynamic>, i),
         ],
         vrai: j['vrai'] as bool?,
         rawFeedback: j['feedback'] as String?,
+        rawEtapes: [for (final e in (j['etapes'] as List?) ?? const []) e as String],
       );
 }
 
@@ -166,6 +179,8 @@ class Lesson {
 
   bool get isValidated => status == 'validee';
 
+  static final _hasard = math.Random();
+
   factory Lesson.fromJson(Map<String, dynamic> j) {
     final situation = j['situation'] as Map<String, dynamic>;
     final question = j['question'] as Map<String, dynamic>;
@@ -186,9 +201,11 @@ class Lesson {
           .map((s) => LessonSource.fromJson(s as Map<String, dynamic>))
           .toList(),
       rawQuestion: question['prompt'] as String,
-      choices: (question['choices'] as List)
-          .map((c) => LessonChoice.fromJson(c as Map<String, dynamic>))
-          .toList(),
+      // Mélangés : la bonne réponse n'est pas toujours à la même place.
+      choices: [
+        for (final (i, c) in (question['choices'] as List).indexed)
+          LessonChoice.fromJson(c as Map<String, dynamic>, i),
+      ]..shuffle(_hasard),
       rawMission: j['mission'] as String,
       rawParentTip: j['parent_tip'] as String,
       surah: j['surah'] as int?,

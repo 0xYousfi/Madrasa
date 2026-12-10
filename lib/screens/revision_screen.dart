@@ -77,7 +77,17 @@ class _RevisionScreenState extends State<RevisionScreen> {
                   total: s.taille.clamp(1, 3).toInt());
             }
             final Widget corps;
-            if (_index < s.questions.length) {
+            if (_index < s.questions.length && s.questions[_index].ordre != null) {
+              final q = s.questions[_index];
+              corps = _Ordre(
+                key: ValueKey('q$_index'),
+                o: q.ordre!,
+                onFini: (juste) {
+                  if (q.lecon != null) revisions.repondre(q.lecon!, juste: juste);
+                  _suivant(s, juste: juste);
+                },
+              );
+            } else if (_index < s.questions.length) {
               corps = QuestionChoix(
                 key: ValueKey('q$_index'),
                 q: s.questions[_index],

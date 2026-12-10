@@ -87,6 +87,7 @@ void main() {
       'lib/models/atelier.dart',
       'lib/models/atelier/lettres.dart',
       'lib/models/atelier/mots.dart',
+      'lib/models/atelier/notions.dart',
       'lib/models/atelier/ecriture.dart',
       'lib/models/atelier/dire.dart',
       'lib/widgets/je_dis.dart',
@@ -138,7 +139,10 @@ void main() {
         final ex = Exercices(arabe, connues, focus: focus, voyelles: def.voyelles, atelier: def, hasard: Random(100 + graine));
         toutes.addAll(ex.serie(def, 7).map((q) => q.cle!));
       }
-      expect(toutes.length, greaterThanOrEqualTo(35), reason: '${def.id} : seulement ${toutes.length} questions différentes');
+      // Un atelier à thème (a16 à a18 : peu de mots, la plupart déjà pris par ses questions
+      // écrites) tourne surtout sur ses questions écrites : il varie un peu moins.
+      final minimum = def.mots.isEmpty ? 35 : 28;
+      expect(toutes.length, greaterThanOrEqualTo(minimum), reason: '${def.id} : seulement ${toutes.length} questions différentes');
       final premiere = Exercices(arabe, connues, focus: focus, voyelles: def.voyelles, atelier: def, hasard: Random(7))
           .serie(def, 7)
           .map((q) => q.cle!)
@@ -201,7 +205,15 @@ void main() {
 
   test('les questions écrites à la main : un atelier connu, une bonne réponse, des choix différents', () {
     final ids = {for (final a in arabe.ateliers) a.id};
-    expect(arabe.questions.length, greaterThanOrEqualTo(130));
+    // Chaque atelier qui a des questions écrites en garde au moins 3 (les doublons du moteur
+    // ont été retirés : le moteur les fabrique déjà).
+    final parAtelier = <String, int>{};
+    for (final q in arabe.questions) {
+      parAtelier[q.atelier] = (parAtelier[q.atelier] ?? 0) + 1;
+    }
+    for (final e in parAtelier.entries) {
+      expect(e.value, greaterThanOrEqualTo(3), reason: '${e.key} : seulement ${e.value} questions écrites');
+    }
     expect(arabe.questions.map((q) => q.id).toSet().length, arabe.questions.length);
     for (final q in arabe.questions) {
       expect(ids, contains(q.atelier), reason: q.id);

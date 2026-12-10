@@ -129,7 +129,7 @@ class _LessonViewState extends State<_LessonView> {
         Voix.question(lesson.id),
         // Une réponse écrite seulement en arabe n'a pas de voix (ce serait souffler la lecture).
         for (var i = 0; i < lesson.choices.length; i++)
-          if (RegExp(r'[A-Za-zÀ-ÿ]').hasMatch(lesson.choices[i].text)) Voix.reponse(lesson.id, i),
+          if (RegExp(r'[A-Za-zÀ-ÿ]').hasMatch(lesson.choices[i].text)) Voix.reponse(lesson.id, lesson.choices[i].rang),
       ];
 
   void _montrerLue(int i) {
@@ -155,7 +155,7 @@ class _LessonViewState extends State<_LessonView> {
       _lue = null;
     });
     // Le retour est dit à voix haute ; bonne réponse : un encouragement ensuite.
-    Voix.jouer([Voix.retour(lesson.id, i), if (juste) Voix.bravo()]);
+    Voix.jouer([Voix.retour(lesson.id, lesson.choices[i].rang), if (juste) Voix.bravo()]);
   }
 
   Future<void> _terminer() async {

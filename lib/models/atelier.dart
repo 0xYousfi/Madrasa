@@ -13,6 +13,7 @@ part 'atelier/dire.dart';
 part 'atelier/ecriture.dart';
 part 'atelier/lettres.dart';
 part 'atelier/mots.dart';
+part 'atelier/notions.dart';
 
 /// Les ateliers d'arabe : 7 exercices variés sur les lettres déjà vues (docs/arabe/programme.md).
 ///
@@ -21,7 +22,13 @@ part 'atelier/mots.dart';
 /// - Jamais deux fois la même question dans un atelier, et l'appli se souvient des dernières
 ///   questions vues (RevisionStore.vuesAtelier) pour ne pas les reposer trop vite.
 /// - Le rappel : 2 exercices sur 7 portent sur les lettres d'avant, celles qui reviennent
-///   aujourd'hui d'abord (révision lettre par lettre).
+///   aujourd'hui d'abord (révision lettre par lettre). Au niveau 3 et après, le rappel ne
+///   reprend plus les questions écrites du niveau 1.
+/// - Un mot qui a déjà sa question écrite dans l'atelier n'est jamais la cible d'un exercice
+///   fabriqué sur le mot (lire, sens, début, notions ; « place », qui demande où est une lettre,
+///   reste permis) ; un mot dont la révision des leçons demande le sens n'est jamais tiré en « sens ».
+/// - Les notions des niveaux 4 et 5 ont leurs exercices (atelier/notions.dart) : la forme de la
+///   lettre selon sa place, le soukoun et la chadda, la voyelle longue.
 
 /// Fabrique les exercices d'un atelier (ou de « Je me souviens »).
 class Exercices {
@@ -45,6 +52,30 @@ class Exercices {
   bool rappel = false;
 
   static const _v = ['a', 'i', 'u'];
+
+  /// Les lettres dont le point est dans le ventre (ج, comme le dit sa leçon) : ni « dessus »
+  /// ni « dessous », donc jamais dans les questions sur la place des points.
+  static const pointDedans = {'jim'};
+
+  static final _motArabe = RegExp('[\u0621-\u0652\u0670]+');
+
+  /// Les mots que visent les questions écrites de cet atelier (ce qu'elles affichent, les mots
+  /// arabes de leur question, leur bonne réponse) : on ne fabrique pas d'exercice sur eux.
+  late final Set<String> _motsEcrits = _ciblesEcrites();
+
+  Set<String> _ciblesEcrites() {
+    final def = atelier;
+    if (def == null) return const <String>{};
+    return {
+      for (final q in arabe.questions)
+        if (q.atelier == def.id)
+          for (final t in [q.affiche ?? '', q.prompt, if (q.bon >= 0 && q.bon < q.choix.length) q.choix[q.bon]])
+            for (final m in _motArabe.allMatches(t)) m.group(0)!,
+    };
+  }
+
+  /// Un mot qu'un exercice fabriqué peut viser (pas déjà le sujet d'une question écrite).
+  bool _libre(Mot m) => !_motsEcrits.contains(m.mot);
 
   List<Lettre> get _anciennes => [for (final x in connues) if (!focus.contains(x)) x];
 
@@ -112,6 +143,12 @@ class Exercices {
         'lire-mot' => this._sens(titre, lire: true),
         'place' => this._place(titre),
         'ecrite' => this._ecrite(titre),
+        'forme' => this._forme(titre),
+        'forme-lettre' => this._formeLettre(titre),
+        'soukoun-chadda' => this._soukounChadda(titre),
+        'qui-signe' => this._quiSigne(titre),
+        'longue' => voyelles ? this._longue(titre) : null,
+        'qui-allonge' => this._quiAllonge(titre),
         _ => null,
       };
 
@@ -246,30 +283,42 @@ Future<DisExercice?> direDue(Random r) async {
   }
 }
 
+/// Les sortes de questions de « Je me souviens » sur les lettres qui reviennent. Jamais les
+/// modèles de l'atelier (jumelles, points, devinette) : la révision et l'atelier restent séparés.
+const typesLettresDues = ['nom', 'ecoute-lettre'];
+
 /// Les lettres qui reviennent aujourd'hui, pour « Je me souviens » : une ou deux questions.
 Future<List<QuestionRevision>> questionsLettresDues(Random r, {int max = 2}) async {
   try {
     final a = await Arabe.load();
-    final connues = a.connuesDe(progressStore.done);
-    final dues = {for (final id in revisions.lettresDues()) id};
-    final cibles = [for (final l in connues) if (dues.contains(l.id)) l];
-    if (connues.length < 3 || cibles.isEmpty) return const [];
-    final out = <QuestionRevision>[];
-    const types = ['jumelles', 'points', 'nom', 'devinette', 'ecoute-lettre'];
-    for (final l in cibles.take(max)) {
-      final ex = Exercices(a, connues, focus: [l], hasard: r);
-      for (var essai = 0; essai < 8; essai++) {
-        final q = ex.creer(types[r.nextInt(types.length)], 'La lettre ${l.lettre} revient');
-        if (q != null && q.lettre == l.id) {
-          out.add(q);
-          break;
-        }
-      }
-    }
-    return out;
+    return questionsDesLettres(a, a.connuesDe(progressStore.done), revisions.lettresDues(), r, max: max);
   } catch (_) {
     return const [];
   }
+}
+
+/// Une question par lettre qui revient ([dues]), parmi les lettres [connues].
+List<QuestionRevision> questionsDesLettres(Arabe a, List<Lettre> connues, List<String> dues, Random r, {int max = 2}) {
+  final ids = dues.toSet();
+  final cibles = [for (final l in connues) if (ids.contains(l.id)) l];
+  if (connues.length < 3 || cibles.isEmpty) return const [];
+  final out = <QuestionRevision>[];
+  for (final l in cibles.take(max)) {
+    final ex = Exercices(a, connues, focus: [l], hasard: r);
+    for (var essai = 0; essai < 8; essai++) {
+      QuestionRevision? q;
+      try {
+        q = ex.creer(typesLettresDues[r.nextInt(typesLettresDues.length)], 'La lettre ${l.lettre} revient');
+      } catch (_) {
+        q = null;
+      }
+      if (q != null && q.lettre == l.id) {
+        out.add(q);
+        break;
+      }
+    }
+  }
+  return out;
 }
 
 /// Le bonus « Écoute et touche la lettre » de « Je me souviens » (4 lettres apprises au moins).

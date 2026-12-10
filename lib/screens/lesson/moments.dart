@@ -123,7 +123,7 @@ extension _Moments on _LessonViewState {
       retour: c.feedback,
       dernier: false,
       reessayer: !c.correct,
-      reecouter: [Voix.retour(lesson.id, picked)],
+      reecouter: [Voix.retour(lesson.id, c.rang)],
       onSuite: () => _aller(_Moment.mission),
     );
   }

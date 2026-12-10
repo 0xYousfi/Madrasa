@@ -85,10 +85,19 @@ void main() {
 
       test('les questions de révision sont bien formées (« Je me souviens »)', () {
         for (final q in lesson.revision) {
-          expect(['choix', 'vrai_faux'], contains(q.type));
-          expect([2, 3], contains(q.difficulte));
+          expect(['choix', 'vrai_faux', 'ordre'], contains(q.type));
+          expect([1, 2, 3], contains(q.difficulte));
           expect(q.prompt.trim(), isNotEmpty);
-          if (q.vraiFaux) {
+          if (q.ordre) {
+            // Des cartes à toucher : 3 ou 4 étapes courtes, toutes différentes.
+            expect(q.etapes.length, inInclusiveRange(3, 4));
+            expect(q.etapes.toSet().length, q.etapes.length);
+            for (final e in q.etapes) {
+              expect(e.trim(), isNotEmpty);
+              expect(e.split(RegExp(r'\s+')).length, lessThanOrEqualTo(6), reason: e);
+            }
+            expect(q.feedback.trim(), isNotEmpty);
+          } else if (q.vraiFaux) {
             expect(q.vrai, isNotNull);
             expect(q.feedback.trim(), isNotEmpty);
           } else {
@@ -99,6 +108,13 @@ void main() {
               expect(c.feedback.trim(), isNotEmpty);
             }
           }
+        }
+      });
+
+      test('la révision est une réserve à part : aucune question n\'y reprend celle de la leçon', () {
+        expect(lesson.revision, isNotEmpty);
+        for (final q in lesson.revision) {
+          expect(q.prompt.trim(), isNot(lesson.question.trim()));
         }
       });
 

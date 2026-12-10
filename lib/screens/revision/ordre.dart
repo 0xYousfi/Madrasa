@@ -32,7 +32,7 @@ class _OrdreState extends State<_Ordre> {
   }
 
   void _lire() => Voix.jouer([
-        OrdreRevision.voixPrompt,
+        widget.o.voixConsigne,
         for (final i in _melange) widget.o.moments[i].$2,
       ]);
 
@@ -44,7 +44,11 @@ class _OrdreState extends State<_Ordre> {
         _places++;
         _faux = null;
       });
-      Voix.jouer([widget.o.moments[i].$2, if (_fini) Voix.bravo()]);
+      Voix.jouer([
+        widget.o.moments[i].$2,
+        if (_fini && widget.o.voixRetour != null) widget.o.voixRetour!,
+        if (_fini) Voix.bravo(),
+      ]);
     } else {
       HapticFeedback.heavyImpact();
       setState(() {
@@ -61,17 +65,17 @@ class _OrdreState extends State<_Ordre> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('Remets dans l\'ordre · ${o.recit}', style: bodyStyle(14, weight: FontWeight.w700, color: _bleu)),
+        Text(o.titre ?? 'Remets dans l\'ordre · ${o.recit}', style: bodyStyle(14, weight: FontWeight.w700, color: _bleu)),
         const SizedBox(height: 14),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Expanded(child: Text('Touche d\'abord le moment arrivé en premier, puis le suivant…', style: titleStyle(20))),
+            Expanded(child: Text(o.consigne, style: titleStyle(20))),
             const SizedBox(width: 10),
             VoiceButton(
               label: 'Écouter la consigne et les moments',
               color: _bleu,
-              chemins: [OrdreRevision.voixPrompt, for (final i in _melange) o.moments[i].$2],
+              chemins: [o.voixConsigne, for (final i in _melange) o.moments[i].$2],
             ),
           ],
         ),
@@ -117,6 +121,10 @@ class _OrdreState extends State<_Ordre> {
           const SizedBox(height: 4),
           Text(_erreurs == 0 ? 'Parfait, tout est dans l\'ordre !' : 'Bravo, c\'est le bon ordre maintenant !',
               style: bodyStyle(16, weight: FontWeight.w700)),
+          if (o.retour != null && o.retour!.isNotEmpty) ...[
+            const SizedBox(height: 6),
+            Text(o.retour!, style: bodyStyle(16)),
+          ],
           const SizedBox(height: 16),
           PillButton(label: 'Terminer', background: _bleu, onPressed: () => widget.onFini(_erreurs <= 1)),
         ],

@@ -23,6 +23,7 @@ class Lettre {
     required this.points,
     required this.ou,
     required this.forme,
+    this.lie = true,
   });
 
   final String id;
@@ -42,6 +43,9 @@ class Lettre {
 
   /// Une image pour les devinettes (« une barque »).
   final String forme;
+
+  /// La lettre donne la main à la suivante (ب : بـ) ; ا د ذ ر ز و, jamais (champ « lie »).
+  final bool lie;
 
   String son(String v) => 'arabe/syl-$id-$v.mp3';
   String get voixNom => 'arabe/lettre-$id.mp3';
@@ -106,7 +110,8 @@ class AtelierDef {
 }
 
 class Arabe {
-  Arabe(this.lettres, this.mots, this.questions, this.ateliers, this.voixArabe, this.reussi, this.exercices);
+  Arabe(this.lettres, this.mots, this.questions, this.ateliers, this.voixArabe, this.reussi, this.exercices,
+      {this.niveaux = const {}, this.sensRevises = const {}});
 
   final List<Lettre> lettres;
   final List<Mot> mots;
@@ -116,15 +121,24 @@ class Arabe {
   final int reussi;
   final int exercices;
 
+  /// Le niveau du chemin (1, 2…) de chaque atelier, lu dans assets/path.json (la seule source).
+  final Map<String, int> niveaux;
+
+  /// Les mots dont la révision des leçons demande déjà le sens (champ « sens_revises ») :
+  /// l'atelier ne les tire jamais en « sens ».
+  final Set<String> sensRevises;
+
   static Future<Arabe>? _cache;
   static Future<Arabe> load() => _cache ??= Future.wait([
         Contenu.texte('assets/arabe/lettres.json'),
         Contenu.texte('assets/arabe/mots.json'),
         Contenu.texte('assets/arabe/questions.json'),
         Contenu.texte('assets/arabe/ateliers.json'),
-      ]).then((t) => parse(t[0], t[1], t[2], t[3]));
+        Contenu.texte('assets/path.json'),
+      ]).then((t) => parse(t[0], t[1], t[2], t[3], t[4]));
 
-  static Arabe parse(String lettresJson, String motsJson, String questionsJson, String ateliersJson) {
+  static Arabe parse(String lettresJson, String motsJson, String questionsJson, String ateliersJson,
+      [String? pathJson]) {
     final l = jsonDecode(lettresJson) as Map<String, dynamic>;
     final a = jsonDecode(ateliersJson) as Map<String, dynamic>;
     Map<String, String> m(Object? x) => {for (final e in (x as Map).entries) e.key as String: e.value as String};
@@ -144,6 +158,7 @@ class Arabe {
             points: x['points'] as int,
             ou: x['ou'] as String?,
             forme: x['forme'],
+            lie: x['lie'] as bool? ?? true,
           ),
       ],
       [
@@ -163,7 +178,19 @@ class Arabe {
       l['voix_arabe'] as bool? ?? false,
       a['reussi'] as int,
       a['exercices'] as int,
+      niveaux: pathJson == null ? const {} : niveauxDuChemin(pathJson),
+      sensRevises: {...liste(a['sens_revises'] ?? const [])},
     );
+  }
+
+  /// Le niveau (1, 2…) de chaque atelier du chemin (assets/path.json).
+  static Map<String, int> niveauxDuChemin(String pathJson) {
+    final levels = (jsonDecode(pathJson) as Map<String, dynamic>)['levels'] as List;
+    return {
+      for (final (i, l) in levels.indexed)
+        for (final s in (l as Map)['steps'] as List)
+          if ((s as Map)['atelier'] is String) s['atelier'] as String: i + 1,
+    };
   }
 
   Lettre? lettre(String id) => lettres.where((x) => x.id == id).firstOrNull;
@@ -223,7 +250,8 @@ class Arabe {
         ? [for (final m in mots) if (seuls.contains(m.theme)) m]
         : [for (final m in mots) if ((arrive[m.theme] ?? -1) <= ici) m];
     if (garde.length == mots.length) return this;
-    return Arabe(lettres, garde, questions, ateliers, voixArabe, reussi, exercices);
+    return Arabe(lettres, garde, questions, ateliers, voixArabe, reussi, exercices,
+        niveaux: niveaux, sensRevises: sensRevises);
   }
 
   /// Deux lettres qu'on peut mettre ensemble dans un exercice d'écoute.
