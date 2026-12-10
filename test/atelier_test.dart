@@ -139,9 +139,10 @@ void main() {
         final ex = Exercices(arabe, connues, focus: focus, voyelles: def.voyelles, atelier: def, hasard: Random(100 + graine));
         toutes.addAll(ex.serie(def, 7).map((q) => q.cle!));
       }
-      // Un atelier à thème (a16 à a18 : peu de mots, la plupart déjà pris par ses questions
-      // écrites) tourne surtout sur ses questions écrites : il varie un peu moins.
-      final minimum = def.mots.isEmpty ? 35 : 28;
+      // Les copies écrites des exercices fabriqués ont été retirées (constat du 10 décembre
+      // 2026) : a01, avec deux lettres, varie un peu moins (33). Un atelier à thème (a16 à a18 :
+      // peu de mots, la plupart déjà pris par ses questions écrites) aussi.
+      final minimum = def.mots.isEmpty ? 30 : 28;
       expect(toutes.length, greaterThanOrEqualTo(minimum), reason: '${def.id} : seulement ${toutes.length} questions différentes');
       final premiere = Exercices(arabe, connues, focus: focus, voyelles: def.voyelles, atelier: def, hasard: Random(7))
           .serie(def, 7)
