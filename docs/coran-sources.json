@@ -30,6 +30,7 @@
       "031017.mp3": "1b17861a5825cf65a9293a3b999270c72636dc6429ee2fcccb7938c69e801c8f",
       "031018.mp3": "be77477d2ed76189034f49e4f1bb9857d0a2e7ac7ef773bd7869cc6a1dde11ce",
       "031019.mp3": "cc6f3e826bae82e28b803321d827255c11539f819fc918572d4da34d0e421a68",
+      "043013.mp3": "a0b766e8cd3e08a2f765bd9f6be8b3a2043bb48afb4c0f2525fb2d4814895204",
       "055001.mp3": "dfacb23ae2fa5bb20e0e3efe75919858a3e8a0612db7d8ef1e545723b326b1d3",
       "055002.mp3": "1e781744c11f402dfdc93f93da3f3374f84a936a43756f1b1467f78906f83434",
       "055003.mp3": "d2e1bb366c663b341a179532853c4c69568e311cdfffb3bc545f7ba26ab035de",
@@ -144,5 +145,16 @@
     "empreinte": "ae4052e874099ed0",
     "source": "https://quranenc.com/fr/browse/french_hameedullah"
   },
-  "mis_a_jour": "2026-12-10"
+  "mis_a_jour": "2026-12-10",
+  "traduction_cites": {
+    "cle": "french_hameedullah",
+    "titre": "La traduction en français - Muhammad Hamidullah",
+    "version": "non publiée par QuranEnc",
+    "releve": "2026-12-10",
+    "empreinte": "37874c9bb9bd7425",
+    "fichier": "assets/quran/cites/traduction_fr.json",
+    "references": 153,
+    "versets": 408,
+    "source": "https://quranenc.com/fr/browse/french_hameedullah"
+  }
 }
