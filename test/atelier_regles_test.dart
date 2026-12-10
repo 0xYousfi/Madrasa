@@ -148,6 +148,7 @@ void main() {
       File('assets/arabe/mots.json').readAsStringSync(),
       File('assets/arabe/questions.json').readAsStringSync(),
       File('assets/arabe/ateliers.json').readAsStringSync(),
+      File('assets/path.json').readAsStringSync(),
     );
     expect(avecVoix.voixArabe, isTrue);
     var revenues = 0;
@@ -159,10 +160,12 @@ void main() {
         dictes.add(t.texte);
         final mal = arabe.lettresDu(t.texte).where(EcritureAtelier.malEntendues.contains);
         expect(mal, isEmpty, reason: '${def.id} : ${t.texte}');
-        final v = Exercices(avecVoix, avecVoix.connuesA(def),
-                focus: [for (final n in def.nouvelles) avecVoix.lettre(n)!],
-                voyelles: def.voyelles,
-                atelier: def,
+        // L'atelier tel que le voit cette seconde instance (connuesA cherche sa place dans la liste).
+        final dv = avecVoix.ateliers.firstWhere((a) => a.id == def.id);
+        final v = Exercices(avecVoix, avecVoix.connuesA(dv),
+                focus: [for (final n in dv.nouvelles) avecVoix.lettre(n)!],
+                voyelles: dv.voyelles,
+                atelier: dv,
                 hasard: Random(g))
             .ecrire('mot:dictee')!;
         if (avecVoix.lettresDu(v.texte).any(EcritureAtelier.malEntendues.contains)) revenues++;
