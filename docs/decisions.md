@@ -32,3 +32,12 @@ Une **répétition** = un énoncé proche **et** la même bonne réponse, toutes
 Première revue (6 paires) :
 - **réécrites** : al-Masad révision 2 (même fait que « La vérité »), « Les anges » révision 2 (même fait que « Les livres »), atelier a16-18 (même réponse que « Les lettres qui se lient », puis que « al lunaire ») ;
 - **gardées** (autres lettres, autre fait ou autre mot affiché) : a06-20 / « د et ذ » révision 2, a01-08 / « ه و ي » révision 2, a17-17 / a17-19.
+
+## 14 décembre 2026 — banque, étape 5 : le pilote « Dire la vérité »
+
+- **Quantité :** une leçon de conduite ou de Sira donne honnêtement 20 à 30 questions de révision ; on ne force pas au-delà (pas de détail inventé, pas de répétition). On vise beaucoup plus pour l'arabe et le vocabulaire.
+- **Une situation = un fait de conduite** (source_type `lecon`), appuyé par le texte de la valeur : c'est ainsi qu'on varie les « Que fais-tu ? » malgré la règle « un fait + une forme ».
+- **Plus de 25 % d'un même type** accepté pour les leçons de conduite (vrai-faux et situations).
+- **Jamais de mauvaise réponse qui prête au Prophète ﷺ un enseignement qu'il n'a pas donné** (« Selon le Prophète ﷺ, … mène vers la force ») : b10 retirée.
+- **Au comité :** le Paradis tiré du texte complet d'un hadith mais absent de l'histoire ; le mot « siddiq » au niveau 2 ; « raconter une dispute » (rapporter ?) ; les traductions de sens écrites par l'agent.
+- Les 26 autres questions de la leçon sont validées.
