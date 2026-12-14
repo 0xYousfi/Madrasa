@@ -1,0 +1,1311 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b01",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "À quoi ressemble la lettre ر ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-01",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-01"
+      ],
+      "reponses": [
+        {
+          "texte": "À une petite vague qui descend",
+          "correcte": true,
+          "retour": "Bravo ! ر glisse vers le bas."
+        },
+        {
+          "texte": "À trois petites dents",
+          "correcte": false,
+          "retour": "Les trois dents, c'est س. Et ر ?"
+        },
+        {
+          "texte": "À un petit coin",
+          "correcte": false,
+          "retour": "Le petit coin, c'est د. ر est plus arrondie."
+        },
+        {
+          "texte": "À une barque",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et ر ?"
+        },
+        {
+          "texte": "À un crochet",
+          "correcte": false,
+          "retour": "Le crochet, c'est ج ح خ. Et ر ?"
+        },
+        {
+          "texte": "À un bâton tout droit",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. Et ر ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b02",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "Je suis une petite vague, sans aucun point. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-01",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-01"
+      ],
+      "reponses": [
+        {
+          "texte": "ر",
+          "correcte": true,
+          "retour": "Bravo ! ر, comme رُمَّان, la grenade."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز a un point au-dessus. Cherche sans point !"
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د est un petit coin. Cherche une vague !"
+        },
+        {
+          "texte": "س",
+          "correcte": false,
+          "retour": "س a trois petites dents. Cherche une vague !"
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح est un crochet. Cherche une vague !"
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ est un petit coin avec un point. Cherche une vague !"
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif est un bâton. Cherche une vague !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b03",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis une petite vague avec un point au-dessus. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-02",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-02"
+      ],
+      "reponses": [
+        {
+          "texte": "ز",
+          "correcte": true,
+          "retour": "Bravo ! ز, comme زَيْتُون, l'olive."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر n'a pas de point. Cherche le point !"
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ a un point, mais c'est un petit coin. Cherche une vague !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a un point, mais c'est un crochet. Cherche une vague !"
+        },
+        {
+          "texte": "ش",
+          "correcte": false,
+          "retour": "ش a trois points et des dents. Cherche une vague !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque, son point est dessous. Cherche une vague !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b04",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Mets un point sur la vague ر : tu obtiens ز.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Même vague, et un point dessus.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-02",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b05",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire رُمَّان (roummane) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-03",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-03"
+      ],
+      "reponses": [
+        {
+          "texte": "La grenade",
+          "correcte": true,
+          "retour": "Bravo ! رُمَّان, la grenade, commence par ر."
+        },
+        {
+          "texte": "L'olive",
+          "correcte": false,
+          "retour": "L'olive, c'est زَيْتُون. Et رُمَّان ?"
+        },
+        {
+          "texte": "Le poisson",
+          "correcte": false,
+          "retour": "Le poisson, c'est سَمَك. Et رُمَّان ?"
+        },
+        {
+          "texte": "La figue",
+          "correcte": false,
+          "retour": "La figue, c'est تِين. Et رُمَّان ?"
+        },
+        {
+          "texte": "Les dattes",
+          "correcte": false,
+          "retour": "Les dattes, c'est تَمْر. Et رُمَّان ?"
+        },
+        {
+          "texte": "La pomme",
+          "correcte": false,
+          "retour": "Pas la pomme. Un fruit rouge, plein de petits grains…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b06",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Au marché, Papa achète des grenades. Quel mot lis-tu sur l'étiquette ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-03",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-03"
+      ],
+      "reponses": [
+        {
+          "texte": "رُمَّان (roummane)",
+          "correcte": true,
+          "retour": "Bravo ! رُمَّان, la grenade."
+        },
+        {
+          "texte": "زَيْتُون (zaytoune)",
+          "correcte": false,
+          "retour": "زَيْتُون, ce sont les olives. Et les grenades ?"
+        },
+        {
+          "texte": "سَمَك (samak)",
+          "correcte": false,
+          "retour": "سَمَك, c'est le poisson. Et les grenades ?"
+        },
+        {
+          "texte": "شَمْس (chams)",
+          "correcte": false,
+          "retour": "شَمْس, c'est le soleil. Et les grenades ?"
+        },
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": false,
+          "retour": "تَمْر, ce sont les dattes. Et les grenades ?"
+        },
+        {
+          "texte": "خُبْز (khoubz)",
+          "correcte": false,
+          "retour": "خُبْز, c'est le pain. Et les grenades ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b07",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire la grenade.",
+      "affiche": "رُمَّان",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-04",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-04"
+      ],
+      "reponses": [
+        {
+          "texte": "ر",
+          "correcte": true,
+          "retour": "Bravo ! رُمَّان commence par ر, la vague sans point."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز a un point dessus. Ce mot n'en a pas à droite."
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د est un petit coin. Regarde la vague tout à droite."
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ est un petit coin avec un point. Regarde tout à droite."
+        },
+        {
+          "texte": "س",
+          "correcte": false,
+          "retour": "س a trois dents. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque. Regarde la lettre tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b08",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "رُمَّان, la grenade, commence par une petite vague.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! رُمَّان commence par ر.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-04",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-04",
+        "fait-arabe-lettres-ra-zay-sin-shin-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b09",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire زَيْتُون (zaytoune) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-05",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-05"
+      ],
+      "reponses": [
+        {
+          "texte": "L'olive",
+          "correcte": true,
+          "retour": "Bravo ! زَيْتُون, l'olive, commence par ز."
+        },
+        {
+          "texte": "La grenade",
+          "correcte": false,
+          "retour": "La grenade, c'est رُمَّان. Et زَيْتُون ?"
+        },
+        {
+          "texte": "Le soleil",
+          "correcte": false,
+          "retour": "Le soleil, c'est شَمْس. Et زَيْتُون ?"
+        },
+        {
+          "texte": "La figue",
+          "correcte": false,
+          "retour": "La figue, c'est تِين. Et زَيْتُون ?"
+        },
+        {
+          "texte": "Le pain",
+          "correcte": false,
+          "retour": "Le pain, c'est خُبْز. Et زَيْتُون ?"
+        },
+        {
+          "texte": "Le lait",
+          "correcte": false,
+          "retour": "Le lait, c'est حَلِيب. Et زَيْتُون ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b10",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Au marché, Papa te montre les olives. Quel mot lis-tu sur leur étiquette ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-05",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-05"
+      ],
+      "reponses": [
+        {
+          "texte": "زَيْتُون (zaytoune)",
+          "correcte": true,
+          "retour": "Bravo ! زَيْتُون, l'olive, avec la vague et son point."
+        },
+        {
+          "texte": "رُمَّان (roummane)",
+          "correcte": false,
+          "retour": "رُمَّان, c'est la grenade. Et les olives ?"
+        },
+        {
+          "texte": "سَمَك (samak)",
+          "correcte": false,
+          "retour": "سَمَك, c'est le poisson. Et les olives ?"
+        },
+        {
+          "texte": "شَمْس (chams)",
+          "correcte": false,
+          "retour": "شَمْس, c'est le soleil. Et les olives ?"
+        },
+        {
+          "texte": "تِين (tine)",
+          "correcte": false,
+          "retour": "تِين, c'est la figue. Et les olives ?"
+        },
+        {
+          "texte": "حَلِيب (halib)",
+          "correcte": false,
+          "retour": "حَلِيب, c'est le lait. Et les olives ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b11",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'olive.",
+      "affiche": "زَيْتُون",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-06",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-06"
+      ],
+      "reponses": [
+        {
+          "texte": "ز",
+          "correcte": true,
+          "retour": "Bravo ! زَيْتُون commence par ز, la vague avec un point."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر n'a pas de point. Regarde bien tout à droite."
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ est un petit coin. Regarde la vague tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ est un crochet. Regarde la vague tout à droite."
+        },
+        {
+          "texte": "ش",
+          "correcte": false,
+          "retour": "ش a trois points. Compte les points tout à droite."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب a son point dessous. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b12",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "زَيْتُون, l'olive, commence par la lettre ر.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : زَيْتُون commence par ز, la vague avec un point.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-06",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b13",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "ر et ز ne se lient jamais à la lettre suivante. Quelles lettres font pareil ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-07",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-07"
+      ],
+      "reponses": [
+        {
+          "texte": "د et ذ",
+          "correcte": true,
+          "retour": "Bravo ! د et ذ ne se lient pas non plus."
+        },
+        {
+          "texte": "ب et ت",
+          "correcte": false,
+          "retour": "ب et ت se lient à la lettre suivante. Pense aux petits coins !"
+        },
+        {
+          "texte": "ج et ح",
+          "correcte": false,
+          "retour": "ج et ح se lient à la lettre suivante. Pense aux petits coins !"
+        },
+        {
+          "texte": "س et ش",
+          "correcte": false,
+          "retour": "س et ش se lient à la lettre suivante. Pense aux petits coins !"
+        },
+        {
+          "texte": "ت et ث",
+          "correcte": false,
+          "retour": "ت et ث se lient à la lettre suivante. Pense aux petits coins !"
+        },
+        {
+          "texte": "خ et ح",
+          "correcte": false,
+          "retour": "خ et ح se lient à la lettre suivante. Pense aux petits coins !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b14",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "À quoi ressemble la lettre س ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-08",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-08"
+      ],
+      "reponses": [
+        {
+          "texte": "À trois petites dents",
+          "correcte": true,
+          "retour": "Bravo ! س a trois petites dents."
+        },
+        {
+          "texte": "À une petite vague",
+          "correcte": false,
+          "retour": "La vague, c'est ر. Et س ?"
+        },
+        {
+          "texte": "À un petit coin",
+          "correcte": false,
+          "retour": "Le petit coin, c'est د. Et س ?"
+        },
+        {
+          "texte": "À une barque",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et س ?"
+        },
+        {
+          "texte": "À un crochet",
+          "correcte": false,
+          "retour": "Le crochet, c'est ج ح خ. Et س ?"
+        },
+        {
+          "texte": "À un bâton tout droit",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. Et س ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b15",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "J'ai trois petites dents, et aucun point. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-08",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-08"
+      ],
+      "reponses": [
+        {
+          "texte": "س",
+          "correcte": true,
+          "retour": "Bravo ! س, comme سَمَك, le poisson."
+        },
+        {
+          "texte": "ش",
+          "correcte": false,
+          "retour": "ش a trois points au-dessus. Cherche sans point !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث a trois points, et c'est une barque. Cherche des dents !"
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر est une vague. Cherche trois dents !"
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د est un petit coin. Cherche trois dents !"
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح est un crochet. Cherche trois dents !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque. Cherche trois dents !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b16",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "J'ai trois petites dents, et trois points au-dessus. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-09",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-09"
+      ],
+      "reponses": [
+        {
+          "texte": "ش",
+          "correcte": true,
+          "retour": "Bravo ! ش, comme شَمْس, le soleil."
+        },
+        {
+          "texte": "س",
+          "correcte": false,
+          "retour": "س n'a pas de point. Cherche les trois points !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث a trois points, mais c'est une barque. Cherche des dents !"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points, et c'est une barque. Cherche des dents !"
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز est une vague avec un point. Cherche des dents !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ est un crochet avec un point. Cherche des dents !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b17",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "س et ش ont les mêmes dents. Pourquoi ش n'est-elle pas س ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-09",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Elle a trois points au-dessus",
+          "correcte": true,
+          "retour": "Bravo ! Trois points dessus : c'est ش."
+        },
+        {
+          "texte": "Elle a quatre dents",
+          "correcte": false,
+          "retour": "Les deux ont trois dents. Regarde au-dessus !"
+        },
+        {
+          "texte": "Elle a un point dessous",
+          "correcte": false,
+          "retour": "Pas de point dessous. Regarde au-dessus !"
+        },
+        {
+          "texte": "Elle a deux points au-dessus",
+          "correcte": false,
+          "retour": "Compte bien : combien de points sur ش ?"
+        },
+        {
+          "texte": "Elle est une petite vague",
+          "correcte": false,
+          "retour": "La vague, c'est ر. ش a des dents, et… ?"
+        },
+        {
+          "texte": "Elle se lit de gauche à droite",
+          "correcte": false,
+          "retour": "Toutes se lisent de droite à gauche. Regarde au-dessus !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b18",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "ش a les mêmes dents que س, et trois points en plus.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Mêmes dents, et trois points dessus.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-09",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b19",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Au bord de la mer, tu vois nager un poisson. Comment dit-on « le poisson » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-10",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-10"
+      ],
+      "reponses": [
+        {
+          "texte": "سَمَك (samak)",
+          "correcte": true,
+          "retour": "Bravo ! سَمَك, le poisson, avec les trois dents de س."
+        },
+        {
+          "texte": "شَمْس (chams)",
+          "correcte": false,
+          "retour": "شَمْس, c'est le soleil. Et le poisson ?"
+        },
+        {
+          "texte": "زَيْتُون (zaytoune)",
+          "correcte": false,
+          "retour": "زَيْتُون, c'est l'olive. Et le poisson ?"
+        },
+        {
+          "texte": "رُمَّان (roummane)",
+          "correcte": false,
+          "retour": "رُمَّان, c'est la grenade. Et le poisson ?"
+        },
+        {
+          "texte": "دُبّ (doubb)",
+          "correcte": false,
+          "retour": "دُبّ, c'est l'ours. Et le poisson ?"
+        },
+        {
+          "texte": "جَمَل (djamal)",
+          "correcte": false,
+          "retour": "جَمَل, c'est le chameau. Et le poisson ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b20",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "سَمَك (samak) veut dire « le soleil ».",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : سَمَك, c'est le poisson. Le soleil, c'est شَمْس.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-10",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b21",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "À toi de lire. Comment se lit ce mot, qui veut dire le poisson ?",
+      "affiche": "سَمَك",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-10",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-10",
+        "fait-arabe-lettres-ra-zay-sin-shin-11"
+      ],
+      "reponses": [
+        {
+          "texte": "samak",
+          "correcte": true,
+          "retour": "Bravo ! س avec la fatha : sa… samak."
+        },
+        {
+          "texte": "chams",
+          "correcte": false,
+          "retour": "chams, c'est شَمْس : sa première lettre a trois points."
+        },
+        {
+          "texte": "bab",
+          "correcte": false,
+          "retour": "bab, c'est بَاب : il commence par ب. Regarde à droite."
+        },
+        {
+          "texte": "doubb",
+          "correcte": false,
+          "retour": "doubb, c'est دُبّ : il commence par د. Regarde à droite."
+        },
+        {
+          "texte": "tamr",
+          "correcte": false,
+          "retour": "tamr, c'est تَمْر : il commence par ت. Regarde à droite."
+        },
+        {
+          "texte": "bayt",
+          "correcte": false,
+          "retour": "bayt, c'est بَيْت : il commence par ب. Regarde à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b22",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire le poisson.",
+      "affiche": "سَمَك",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-11",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-11"
+      ],
+      "reponses": [
+        {
+          "texte": "س",
+          "correcte": true,
+          "retour": "Bravo ! سَمَك commence par س, trois dents sans point."
+        },
+        {
+          "texte": "ش",
+          "correcte": false,
+          "retour": "ش a trois points. Ce mot en a-t-il, à droite ?"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque. Regarde les dents tout à droite."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر est une vague. Regarde tout à droite."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز est une vague avec un point. Regarde tout à droite."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b23",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "شَمْس (chams) veut dire « le soleil ».",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! شَمْس, le soleil, avec les trois points de ش.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-12",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b24",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "À toi de lire. Comment se lit ce mot, qui veut dire le soleil ?",
+      "affiche": "شَمْس",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-12",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-12",
+        "fait-arabe-lettres-ra-zay-sin-shin-13"
+      ],
+      "reponses": [
+        {
+          "texte": "chams",
+          "correcte": true,
+          "retour": "Bravo ! ش avec la fatha : cha… chams."
+        },
+        {
+          "texte": "samak",
+          "correcte": false,
+          "retour": "samak, c'est سَمَك : sa première lettre n'a pas de point."
+        },
+        {
+          "texte": "bab",
+          "correcte": false,
+          "retour": "bab, c'est بَاب : il commence par ب. Regarde à droite."
+        },
+        {
+          "texte": "doubb",
+          "correcte": false,
+          "retour": "doubb, c'est دُبّ : il commence par د. Regarde à droite."
+        },
+        {
+          "texte": "tamr",
+          "correcte": false,
+          "retour": "tamr, c'est تَمْر : il commence par ت. Regarde à droite."
+        },
+        {
+          "texte": "assad",
+          "correcte": false,
+          "retour": "assad, c'est أَسَد : il commence par l'alif. Regarde à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b25",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire le soleil.",
+      "affiche": "شَمْس",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-13",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-13"
+      ],
+      "reponses": [
+        {
+          "texte": "ش",
+          "correcte": true,
+          "retour": "Bravo ! شَمْس commence par ش, avec trois points."
+        },
+        {
+          "texte": "س",
+          "correcte": false,
+          "retour": "س n'a pas de point. Regarde bien tout à droite."
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque. Regarde les dents tout à droite."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز est une vague. Regarde tout à droite."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points. Compte les points tout à droite."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر est une vague. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b26",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "شَمْس commence par ش et finit par س.",
+      "affiche": "شَمْس",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Trois points au début, pas de point à la fin.",
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-18",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-18",
+        "fait-arabe-lettres-ra-zay-sin-shin-08",
+        "fait-arabe-lettres-ra-zay-sin-shin-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b27",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète : « ر ز : une vague ; س ش : trois… »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-14",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-14"
+      ],
+      "reponses": [
+        {
+          "texte": "Dents",
+          "correcte": true,
+          "retour": "Bravo ! س et ش ont trois petites dents."
+        },
+        {
+          "texte": "Vagues",
+          "correcte": false,
+          "retour": "La vague, c'est ر et ز. Et س ش ?"
+        },
+        {
+          "texte": "Barques",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et س ش ?"
+        },
+        {
+          "texte": "Crochets",
+          "correcte": false,
+          "retour": "Le crochet, c'est ج ح خ. Et س ش ?"
+        },
+        {
+          "texte": "Coins",
+          "correcte": false,
+          "retour": "Le petit coin, c'est د ذ. Et س ش ?"
+        },
+        {
+          "texte": "Bâtons",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. Et س ش ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b28",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans quelle famille range-t-on ز ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-14",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-14",
+        "fait-arabe-lettres-ra-zay-sin-shin-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Avec ر : la vague",
+          "correcte": true,
+          "retour": "Bravo ! ر et ز sont deux vagues."
+        },
+        {
+          "texte": "Avec س : les dents",
+          "correcte": false,
+          "retour": "س a trois dents. ز n'en a pas. Regarde sa forme !"
+        },
+        {
+          "texte": "Avec د : le petit coin",
+          "correcte": false,
+          "retour": "د est un coin. ز glisse vers le bas, comme… ?"
+        },
+        {
+          "texte": "Avec ج : le crochet",
+          "correcte": false,
+          "retour": "ج est un crochet. Regarde la forme de ز !"
+        },
+        {
+          "texte": "Avec ب : la barque",
+          "correcte": false,
+          "retour": "ب est une barque. Regarde la forme de ز !"
+        },
+        {
+          "texte": "Avec l'alif : le bâton",
+          "correcte": false,
+          "retour": "L'alif est tout droit. ز glisse vers le bas."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b29",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "سَ سِ سُ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-15",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-15"
+      ],
+      "reponses": [
+        {
+          "texte": "sa, si, sou",
+          "correcte": true,
+          "retour": "Bravo ! Fatha « a », kasra « i », damma « ou »."
+        },
+        {
+          "texte": "sou, si, sa",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "si, sa, sou",
+          "correcte": false,
+          "retour": "Regarde la première : le trait est dessus, « a »."
+        },
+        {
+          "texte": "sa, sou, si",
+          "correcte": false,
+          "retour": "Regarde la deuxième : le trait est dessous, « i »."
+        },
+        {
+          "texte": "cha, chi, chou",
+          "correcte": false,
+          "retour": "ش a trois points. Ici, les dents n'ont pas de point."
+        },
+        {
+          "texte": "ra, ri, rou",
+          "correcte": false,
+          "retour": "ر est une vague. Ici, ce sont trois dents."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b30",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "شُ شِ شَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-16",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-16"
+      ],
+      "reponses": [
+        {
+          "texte": "chou, chi, cha",
+          "correcte": true,
+          "retour": "Bravo ! Damma « ou », kasra « i », fatha « a »."
+        },
+        {
+          "texte": "cha, chi, chou",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "chi, chou, cha",
+          "correcte": false,
+          "retour": "Regarde la première : la petite boucle fait « ou »."
+        },
+        {
+          "texte": "chou, cha, chi",
+          "correcte": false,
+          "retour": "Regarde la deuxième : le trait est dessous, « i »."
+        },
+        {
+          "texte": "sou, si, sa",
+          "correcte": false,
+          "retour": "س n'a pas de point. Ici, il y a trois points !"
+        },
+        {
+          "texte": "rou, ri, ra",
+          "correcte": false,
+          "retour": "ر est une vague. Ici, ce sont des dents."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-ra-zay-sin-shin#b31",
+      "lecon": "arabe-lettres-ra-zay-sin-shin",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "رِ رَ رُ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-ra-zay-sin-shin-17",
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-17"
+      ],
+      "reponses": [
+        {
+          "texte": "ri, ra, rou",
+          "correcte": true,
+          "retour": "Bravo ! Kasra « i », fatha « a », damma « ou »."
+        },
+        {
+          "texte": "rou, ra, ri",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "ra, ri, rou",
+          "correcte": false,
+          "retour": "Regarde la première : le trait est dessous, « i »."
+        },
+        {
+          "texte": "ri, rou, ra",
+          "correcte": false,
+          "retour": "Regarde la deuxième : le trait est dessus, « a »."
+        },
+        {
+          "texte": "di, da, dou",
+          "correcte": false,
+          "retour": "د est un petit coin. Ici, c'est une vague."
+        },
+        {
+          "texte": "si, sa, sou",
+          "correcte": false,
+          "retour": "س a trois dents. Ici, c'est une vague."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-lettres-ra-zay-sin-shin#q": {
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-12"
+      ],
+      "type": "sens"
+    },
+    "arabe-lettres-ra-zay-sin-shin#r1": {
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-10"
+      ],
+      "type": "sens"
+    },
+    "arabe-lettres-ra-zay-sin-shin#r2": {
+      "faits": [
+        "fait-arabe-lettres-ra-zay-sin-shin-14"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

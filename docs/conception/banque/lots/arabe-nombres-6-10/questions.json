@@ -1,0 +1,951 @@
+{
+  "questions": [
+    {
+      "id": "arabe-nombres-6-10#b01",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Comment dit-on « six » en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-01",
+      "faits": [
+        "fait-arabe-nombres-6-10-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Sitta",
+          "correcte": true,
+          "retour": "Bravo ! Sitta : six."
+        },
+        {
+          "texte": "Sab'a",
+          "correcte": false,
+          "retour": "Sab'a, c'est sept. Un de moins !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. Compte moins loin !"
+        },
+        {
+          "texte": "Tis'a",
+          "correcte": false,
+          "retour": "Tis'a, c'est neuf. Compte moins loin !"
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, c'est cinq. Et juste après ?"
+        },
+        {
+          "texte": "Arba'a",
+          "correcte": false,
+          "retour": "Arba'a, c'est quatre. Continue à compter !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b02",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 2,
+      "enonce": "Papi met « sitta » oranges dans le panier. Combien d'oranges y a-t-il ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-01",
+      "faits": [
+        "fait-arabe-nombres-6-10-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Six",
+          "correcte": true,
+          "retour": "Bravo ! Sitta : six oranges."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, c'est khamsa. Et sitta ?"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "Sept, c'est sab'a. Et sitta ?"
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "Huit, c'est thamaniya. Et sitta ?"
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Neuf, c'est tis'a. Et sitta ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est 'ashara. Et sitta ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b03",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Comment dit-on « sept » en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-02",
+      "faits": [
+        "fait-arabe-nombres-6-10-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Sab'a",
+          "correcte": true,
+          "retour": "Bravo ! Sab'a : sept."
+        },
+        {
+          "texte": "Sitta",
+          "correcte": false,
+          "retour": "Sitta, c'est six. Encore un !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. Un de moins !"
+        },
+        {
+          "texte": "Tis'a",
+          "correcte": false,
+          "retour": "Tis'a, c'est neuf. Compte moins loin !"
+        },
+        {
+          "texte": "'Ashara",
+          "correcte": false,
+          "retour": "'Ashara, c'est dix. Compte moins loin !"
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, c'est cinq. Continue à compter !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b04",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 2,
+      "enonce": "Mamie pose « sab'a » dattes sur la table. Combien de dattes vois-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-02",
+      "faits": [
+        "fait-arabe-nombres-6-10-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Sept",
+          "correcte": true,
+          "retour": "Bravo ! Sab'a : sept dattes."
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est sitta. Et sab'a ?"
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "Huit, c'est thamaniya. Et sab'a ?"
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Neuf, c'est tis'a. Et sab'a ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est 'ashara. Et sab'a ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, c'est arba'a. Et sab'a ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b05",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire « thamaniya » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-03",
+      "faits": [
+        "fait-arabe-nombres-6-10-03"
+      ],
+      "reponses": [
+        {
+          "texte": "Huit",
+          "correcte": true,
+          "retour": "Bravo ! Thamaniya : huit."
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est sitta. Et thamaniya ?"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "Sept, c'est sab'a. Et thamaniya ?"
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Neuf, c'est tis'a. Et thamaniya ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est 'ashara. Et thamaniya ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et thamaniya ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b06",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 3,
+      "enonce": "Papi compte les oranges jusqu'à thamaniya. Combien d'oranges y a-t-il ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-03",
+      "faits": [
+        "fait-arabe-nombres-6-10-03",
+        "fait-arabe-nombres-6-10-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Huit",
+          "correcte": true,
+          "retour": "Bravo ! Thamaniya : huit oranges."
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est sitta. Papi compte plus loin !"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "Sept, c'est sab'a. Papi compte encore un !"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et thamaniya ?"
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Neuf, c'est tis'a. Papi s'arrête avant !"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est 'ashara. Papi s'arrête avant !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b07",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire huit.",
+      "affiche": "ثَمَانِيَة",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-11",
+      "faits": [
+        "fait-arabe-nombres-6-10-11"
+      ],
+      "reponses": [
+        {
+          "texte": "ث",
+          "correcte": true,
+          "retour": "Bravo ! Trois points dessus : ث."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points. Compte bien les points !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب a un point dessous. Compte bien les points !"
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج est un crochet. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ est un crochet. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح est un crochet sans point. Regarde tout à droite."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif est un bâton. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b08",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « tis'a » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-04",
+      "faits": [
+        "fait-arabe-nombres-6-10-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Neuf",
+          "correcte": true,
+          "retour": "Bravo ! Tis'a : neuf."
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "Huit, c'est thamaniya. Et tis'a ?"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "Sept, c'est sab'a. Et tis'a ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est sitta. Et tis'a ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est 'ashara. Et tis'a ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, c'est ithnan. Et tis'a ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b09",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Comment dit-on « neuf » en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-04",
+      "faits": [
+        "fait-arabe-nombres-6-10-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Tis'a",
+          "correcte": true,
+          "retour": "Bravo ! Tis'a : neuf."
+        },
+        {
+          "texte": "Sitta",
+          "correcte": false,
+          "retour": "Sitta, c'est six. Compte plus loin !"
+        },
+        {
+          "texte": "Sab'a",
+          "correcte": false,
+          "retour": "Sab'a, c'est sept. Compte plus loin !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. Encore un !"
+        },
+        {
+          "texte": "'Ashara",
+          "correcte": false,
+          "retour": "'Ashara, c'est dix. Un de moins !"
+        },
+        {
+          "texte": "Thalatha",
+          "correcte": false,
+          "retour": "Thalatha, c'est trois. Compte plus loin !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b10",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire neuf.",
+      "affiche": "تِسْعَة",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-12",
+      "faits": [
+        "fait-arabe-nombres-6-10-12"
+      ],
+      "reponses": [
+        {
+          "texte": "ت",
+          "correcte": true,
+          "retour": "Bravo ! Deux points dessus : ت."
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث a trois points. Compte bien les points !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب a un point dessous. Compte bien les points !"
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج est un crochet. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ est un crochet. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح est un crochet sans point. Regarde tout à droite."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif est un bâton. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b11",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « 'ashara » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-05",
+      "faits": [
+        "fait-arabe-nombres-6-10-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Dix",
+          "correcte": true,
+          "retour": "Bravo ! 'Ashara : dix."
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Neuf, c'est tis'a. Et 'ashara ?"
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "Huit, c'est thamaniya. Et 'ashara ?"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "Sept, c'est sab'a. Et 'ashara ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, c'est khamsa. Et 'ashara ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, c'est ithnan. Et 'ashara ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b12",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "Au marché, combien d'oranges Papi veut-il ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-09",
+      "faits": [
+        "fait-arabe-nombres-6-10-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Dix",
+          "correcte": true,
+          "retour": "Bravo ! Dix oranges : 'ashara."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Plus que cinq ! Compte sur tes deux mains."
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Plus que six ! Compte sur tes deux mains."
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "Plus que huit ! Compte sur tes deux mains."
+        },
+        {
+          "texte": "Neuf",
+          "correcte": false,
+          "retour": "Presque ! Compte sur tes deux mains."
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Plus que trois ! Compte sur tes deux mains."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b13",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Tu comptes : arba'a, khamsa… Quel nombre vient ensuite ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-06",
+      "faits": [
+        "fait-arabe-nombres-6-10-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Sitta",
+          "correcte": true,
+          "retour": "Bravo ! Après khamsa, cinq, vient sitta, six."
+        },
+        {
+          "texte": "Sab'a",
+          "correcte": false,
+          "retour": "Sab'a, c'est sept. Tu as sauté un nombre !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. Tu as sauté des nombres !"
+        },
+        {
+          "texte": "'Ashara",
+          "correcte": false,
+          "retour": "'Ashara, c'est dix. Tu as sauté des nombres !"
+        },
+        {
+          "texte": "Thalatha",
+          "correcte": false,
+          "retour": "Thalatha, c'est trois : il vient avant arba'a."
+        },
+        {
+          "texte": "Wahid",
+          "correcte": false,
+          "retour": "Wahid, c'est un : il vient tout au début."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b14",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Après khamsa, cinq, on continue avec sitta, six.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Khamsa, puis sitta.",
+      "fait_principal": "fait-arabe-nombres-6-10-06",
+      "faits": [
+        "fait-arabe-nombres-6-10-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-6-10#b15",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 2,
+      "enonce": "Complète : sitta, sab'a, …, tis'a, 'ashara.",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-07",
+      "faits": [
+        "fait-arabe-nombres-6-10-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Thamaniya",
+          "correcte": true,
+          "retour": "Bravo ! Thamaniya, huit, entre sept et neuf."
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, c'est cinq : il vient avant sitta."
+        },
+        {
+          "texte": "Arba'a",
+          "correcte": false,
+          "retour": "Arba'a, c'est quatre : il vient bien avant."
+        },
+        {
+          "texte": "Thalatha",
+          "correcte": false,
+          "retour": "Thalatha, c'est trois : il vient bien avant."
+        },
+        {
+          "texte": "Ithnan",
+          "correcte": false,
+          "retour": "Ithnan, c'est deux : il vient bien avant."
+        },
+        {
+          "texte": "Wahid",
+          "correcte": false,
+          "retour": "Wahid, c'est un : il vient tout au début."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b16",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Quel nombre vient juste avant thamaniya ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-07",
+      "faits": [
+        "fait-arabe-nombres-6-10-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Sab'a",
+          "correcte": true,
+          "retour": "Bravo ! Sab'a, sept, puis thamaniya, huit."
+        },
+        {
+          "texte": "Sitta",
+          "correcte": false,
+          "retour": "Sitta, six, vient deux nombres avant. Plus près !"
+        },
+        {
+          "texte": "Tis'a",
+          "correcte": false,
+          "retour": "Tis'a, neuf, vient juste après thamaniya !"
+        },
+        {
+          "texte": "'Ashara",
+          "correcte": false,
+          "retour": "'Ashara, dix, vient après. Et juste avant ?"
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, cinq, vient bien avant. Plus près !"
+        },
+        {
+          "texte": "Arba'a",
+          "correcte": false,
+          "retour": "Arba'a, quatre, vient bien avant. Plus près !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b17",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Neuf, puis dix : tis'a vient juste avant 'ashara.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Tis'a, neuf, puis 'ashara, dix.",
+      "fait_principal": "fait-arabe-nombres-6-10-07",
+      "faits": [
+        "fait-arabe-nombres-6-10-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-6-10#b18",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "'Ashara, dix : comme tous les doigts de tes deux mains.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Cinq et cinq : dix doigts, 'ashara.",
+      "fait_principal": "fait-arabe-nombres-6-10-08",
+      "faits": [
+        "fait-arabe-nombres-6-10-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-6-10#b19",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "'Ashara, dix, comme… ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-08",
+      "faits": [
+        "fait-arabe-nombres-6-10-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Les doigts de tes deux mains",
+          "correcte": true,
+          "retour": "Bravo ! Dix doigts : 'ashara."
+        },
+        {
+          "texte": "Les doigts d'une main",
+          "correcte": false,
+          "retour": "Une main, c'est cinq doigts : khamsa. Et dix ?"
+        },
+        {
+          "texte": "Les points de ث",
+          "correcte": false,
+          "retour": "ث a trois points. Pense à tes mains !"
+        },
+        {
+          "texte": "Les roues d'un vélo",
+          "correcte": false,
+          "retour": "Un vélo a deux roues. Pense à tes mains !"
+        },
+        {
+          "texte": "Les pattes d'un chat",
+          "correcte": false,
+          "retour": "Un chat a quatre pattes. Pense à tes mains !"
+        },
+        {
+          "texte": "Les jours de la semaine",
+          "correcte": false,
+          "retour": "Une semaine a sept jours. Pense à tes mains !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b20",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tu lèves tous les doigts de tes deux mains. Que dis-tu en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-08",
+      "faits": [
+        "fait-arabe-nombres-6-10-08"
+      ],
+      "reponses": [
+        {
+          "texte": "'Ashara",
+          "correcte": true,
+          "retour": "Bravo ! Dix doigts : 'ashara."
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, c'est une seule main. Et les deux ?"
+        },
+        {
+          "texte": "Tis'a",
+          "correcte": false,
+          "retour": "Tis'a, c'est neuf. Compte bien tous tes doigts !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. Compte bien tous tes doigts !"
+        },
+        {
+          "texte": "Sitta",
+          "correcte": false,
+          "retour": "Sitta, c'est six. Compte bien tous tes doigts !"
+        },
+        {
+          "texte": "Ithnan",
+          "correcte": false,
+          "retour": "Ithnan, c'est deux : tes deux mains, pas tes doigts !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-6-10#b21",
+      "lecon": "arabe-nombres-6-10",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 3,
+      "enonce": "Complète : « De wahid à …, je compte jusqu'à dix en arabe ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-6-10-10",
+      "faits": [
+        "fait-arabe-nombres-6-10-10"
+      ],
+      "reponses": [
+        {
+          "texte": "'Ashara",
+          "correcte": true,
+          "retour": "Bravo ! De wahid à 'ashara : de un à dix."
+        },
+        {
+          "texte": "Khamsa",
+          "correcte": false,
+          "retour": "Khamsa, c'est cinq. On compte jusqu'à dix !"
+        },
+        {
+          "texte": "Tis'a",
+          "correcte": false,
+          "retour": "Tis'a, c'est neuf. On compte jusqu'à dix !"
+        },
+        {
+          "texte": "Sitta",
+          "correcte": false,
+          "retour": "Sitta, c'est six. On compte jusqu'à dix !"
+        },
+        {
+          "texte": "Thamaniya",
+          "correcte": false,
+          "retour": "Thamaniya, c'est huit. On compte jusqu'à dix !"
+        },
+        {
+          "texte": "Sab'a",
+          "correcte": false,
+          "retour": "Sab'a, c'est sept. On compte jusqu'à dix !"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-nombres-6-10#q": {
+      "faits": [
+        "fait-arabe-nombres-6-10-05"
+      ],
+      "type": "quoi"
+    },
+    "arabe-nombres-6-10#r1": {
+      "faits": [
+        "fait-arabe-nombres-6-10-02"
+      ],
+      "type": "sens"
+    },
+    "arabe-nombres-6-10#r2": {
+      "faits": [
+        "fait-arabe-nombres-6-10-04",
+        "fait-arabe-nombres-6-10-03"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

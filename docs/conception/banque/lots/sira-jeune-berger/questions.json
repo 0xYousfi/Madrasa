@@ -1,0 +1,433 @@
+{
+ "questions": [
+  {
+   "id": "sira-jeune-berger#b01",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "À La Mecque, le Prophète ﷺ gardait les moutons des gens.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il gardait les moutons des gens de La Mecque.",
+   "fait_principal": "fait-sira-jeune-berger-01",
+   "faits": [
+    "fait-sira-jeune-berger-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-jeune-berger#b02",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a parlé des prophètes et des moutons. Qui lui a demandé : et toi ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-04",
+   "faits": [
+    "fait-sira-jeune-berger-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Ses compagnons",
+     "correcte": true,
+     "retour": "Oui ! Ses compagnons lui ont demandé : et toi ?"
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Ceux qui l'écoutaient ont demandé. Qui étaient-ils ?"
+    },
+    {
+     "texte": "Halima, sa nourrice",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Ceux qui l'écoutaient ont demandé. Qui étaient-ils ?"
+    },
+    {
+     "texte": "Son oncle Abou Talib",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Ceux qui l'écoutaient ont demandé. Qui étaient-ils ?"
+    },
+    {
+     "texte": "Des marchands du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas eux. Ceux qui l'écoutaient ont demandé. Qui étaient-ils ?"
+    },
+    {
+     "texte": "Des voyageurs du désert",
+     "correcte": false,
+     "retour": "Ce n'est pas eux. Ceux qui l'écoutaient ont demandé. Qui étaient-ils ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b03",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Ses compagnons ont demandé au Prophète ﷺ s'il avait gardé des moutons. Il a répondu oui.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a répondu : oui, moi aussi.",
+   "fait_principal": "fait-sira-jeune-berger-05",
+   "faits": [
+    "fait-sira-jeune-berger-05",
+    "fait-sira-jeune-berger-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-jeune-berger#b04",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot amana ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-06",
+   "faits": [
+    "fait-sira-jeune-berger-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Prendre soin de ce qu'on nous confie",
+     "correcte": true,
+     "retour": "Oui ! Amana, c'est prendre soin de ce qu'on nous confie."
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Dire la vérité, c'est sidq. Amana, c'est autre chose : quoi ?"
+    },
+    {
+     "texte": "Remercier les autres",
+     "correcte": false,
+     "retour": "Remercier, c'est shukr. Pense au berger et à ses moutons."
+    },
+    {
+     "texte": "Demander pardon",
+     "correcte": false,
+     "retour": "Demander pardon, c'est tawba. Pense au berger et à ses moutons."
+    },
+    {
+     "texte": "Répandre la paix",
+     "correcte": false,
+     "retour": "Répandre la paix, c'est salam. Pense au berger et à ses moutons."
+    },
+    {
+     "texte": "Demander la protection d'Allah",
+     "correcte": false,
+     "retour": "Ça, c'est isti'adha. Pense au berger et à ses moutons."
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b05",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "La maîtresse te confie le poisson rouge pour le week-end. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-08",
+   "faits": [
+    "fait-sira-jeune-berger-08",
+    "fait-sira-jeune-berger-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le nourris chaque jour, comme prévu.",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends soin de ce qu'on te confie."
+    },
+    {
+     "texte": "Je le nourris seulement si j'y pense.",
+     "correcte": false,
+     "retour": "Et si tu oublies ? Un parent peut t'aider à y penser."
+    },
+    {
+     "texte": "Je lui donne tout le paquet d'un coup.",
+     "correcte": false,
+     "retour": "C'est trop pour lui ! Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je laisse le bocal dans un coin, sans le regarder.",
+     "correcte": false,
+     "retour": "Il compte sur toi. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je joue toute la journée, et j'oublie le poisson.",
+     "correcte": false,
+     "retour": "Il compte sur toi. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je le rends vite à l'école, sans le nourrir.",
+     "correcte": false,
+     "retour": "On te l'a confié pour le week-end. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b06",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Mamie part trois jours. Elle te confie sa plante. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-09",
+   "faits": [
+    "fait-sira-jeune-berger-09",
+    "fait-sira-jeune-berger-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'arrose comme Mamie me l'a montré.",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends soin de ce qu'on te confie."
+    },
+    {
+     "texte": "Je l'arrose une fois, le premier jour.",
+     "correcte": false,
+     "retour": "Une fois, est-ce assez pour trois jours ? Réfléchis encore."
+    },
+    {
+     "texte": "Je la mets sous mon lit, dans le noir.",
+     "correcte": false,
+     "retour": "Une plante a besoin de lumière. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je verse toute la bouteille d'un coup.",
+     "correcte": false,
+     "retour": "C'est trop d'eau ! Comment Mamie t'a-t-elle montré ?"
+    },
+    {
+     "texte": "Je la laisse : Mamie l'arrosera en rentrant.",
+     "correcte": false,
+     "retour": "Mamie te l'a confiée. Qui doit en prendre soin ?"
+    },
+    {
+     "texte": "Je joue au ballon juste à côté.",
+     "correcte": false,
+     "retour": "Le ballon pourrait la casser. Comment en prendre soin ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b07",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Papi te prête son beau livre d'images. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-11",
+   "faits": [
+    "fait-sira-jeune-berger-11",
+    "fait-sira-jeune-berger-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je tourne les pages doucement, les mains propres.",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends soin de ce qu'on te confie."
+    },
+    {
+     "texte": "Je le lis en mangeant du chocolat.",
+     "correcte": false,
+     "retour": "Gare aux taches ! Comment prendre soin du livre ?"
+    },
+    {
+     "texte": "Je le laisse traîner dans le jardin.",
+     "correcte": false,
+     "retour": "La pluie pourrait l'abîmer. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je colorie un peu les images.",
+     "correcte": false,
+     "retour": "Ce livre est à Papi. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je le prête à un copain sans demander.",
+     "correcte": false,
+     "retour": "Papi te l'a confié à toi. Réfléchis encore."
+    },
+    {
+     "texte": "Je découpe l'image qui me plaît.",
+     "correcte": false,
+     "retour": "Ce livre est à Papi. Comment en prendre soin ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b08",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au marché, Papa te confie le sac des œufs. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-10",
+   "faits": [
+    "fait-sira-jeune-berger-10",
+    "fait-sira-jeune-berger-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le porte doucement, sans le balancer.",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends soin de ce qu'on te confie."
+    },
+    {
+     "texte": "Je le fais tourner comme un manège.",
+     "correcte": false,
+     "retour": "Les œufs pourraient casser. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je le pose par terre pour courir.",
+     "correcte": false,
+     "retour": "On pourrait marcher dessus. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je saute dans les flaques avec.",
+     "correcte": false,
+     "retour": "Les œufs n'aiment pas les sauts ! Réfléchis encore."
+    },
+    {
+     "texte": "Je le cogne contre les poteaux en marchant.",
+     "correcte": false,
+     "retour": "Les œufs pourraient casser. Comment en prendre soin ?"
+    },
+    {
+     "texte": "Je le laisse sur un banc pour jouer.",
+     "correcte": false,
+     "retour": "On pourrait l'oublier. Comment en prendre soin ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-jeune-berger#b09",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Quand on te confie quelque chose, tu en prends soin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Je prends soin de ce qu'on me confie.",
+   "fait_principal": "fait-sira-jeune-berger-07",
+   "faits": [
+    "fait-sira-jeune-berger-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-jeune-berger#b10",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Un animal confié, tu peux oublier de le nourrir un jour ou deux.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Un animal confié, on le nourrit chaque jour. Un parent peut t'aider à y penser.",
+   "fait_principal": "fait-sira-jeune-berger-08",
+   "faits": [
+    "fait-sira-jeune-berger-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-jeune-berger#b11",
+   "lecon": "sira-jeune-berger",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 3,
+   "enonce": "Dans quelle ville le Prophète ﷺ gardait-il les moutons des gens ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-jeune-berger-01",
+   "faits": [
+    "fait-sira-jeune-berger-01"
+   ],
+   "reponses": [
+    {
+     "texte": "À La Mecque",
+     "correcte": true,
+     "retour": "Oui ! Il gardait les moutons des gens de La Mecque."
+    },
+    {
+     "texte": "À Médine",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense à la ville où il est né."
+    },
+    {
+     "texte": "À Jérusalem",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense à la ville où il est né."
+    },
+    {
+     "texte": "Au Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense à la ville où il est né."
+    },
+    {
+     "texte": "En Égypte",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense à la ville où il est né."
+    },
+    {
+     "texte": "À Damas",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense à la ville où il est né."
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-jeune-berger#q": {
+   "faits": [
+    "fait-sira-jeune-berger-01"
+   ],
+   "type": "quoi"
+  },
+  "sira-jeune-berger#r1": {
+   "faits": [
+    "fait-sira-jeune-berger-02"
+   ],
+   "type": "quoi"
+  },
+  "sira-jeune-berger#r2": {
+   "faits": [
+    "fait-sira-jeune-berger-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

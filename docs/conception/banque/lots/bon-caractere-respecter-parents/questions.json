@@ -1,0 +1,567 @@
+{
+  "questions": [
+    {
+      "id": "bon-caractere-respecter-parents#b01",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "À qui un homme a-t-il demandé qui méritait le plus sa bonté ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-01",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-01",
+        "fait-bon-caractere-respecter-parents-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Au Prophète ﷺ",
+          "correcte": true,
+          "retour": "Oui ! Et le Prophète ﷺ a répondu : ta mère."
+        },
+        {
+          "texte": "À sa maman",
+          "correcte": false,
+          "retour": "Ce n'est pas elle. À qui l'homme a-t-il posé la question ?"
+        },
+        {
+          "texte": "À un ami",
+          "correcte": false,
+          "retour": "Ce n'est pas un ami. À qui l'homme a-t-il posé la question ?"
+        },
+        {
+          "texte": "À un marchand",
+          "correcte": false,
+          "retour": "Ce n'est pas un marchand. À qui l'homme a-t-il posé la question ?"
+        },
+        {
+          "texte": "À son voisin",
+          "correcte": false,
+          "retour": "Ce n'est pas son voisin. À qui l'homme a-t-il posé la question ?"
+        },
+        {
+          "texte": "À un roi",
+          "correcte": false,
+          "retour": "Ce n'est pas un roi. À qui l'homme a-t-il posé la question ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b02",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Maman te demande de ranger tes chaussures. Que réponds-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-10",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-10",
+        "fait-bon-caractere-respecter-parents-05"
+      ],
+      "reponses": [
+        {
+          "texte": "« Oui, Maman ! » Et je les range.",
+          "correcte": true,
+          "retour": "Bravo ! Un oui sans soupir, c'est être bon avec Maman."
+        },
+        {
+          "texte": "« Pfff ! » Et je les range.",
+          "correcte": false,
+          "retour": "Tu les ranges, c'est bien ! Et le « pfff », on le garde pour soi."
+        },
+        {
+          "texte": "« Plus tard ! »",
+          "correcte": false,
+          "retour": "Maman te le demande maintenant. Que peux-tu répondre ?"
+        },
+        {
+          "texte": "« Pourquoi toujours moi ? »",
+          "correcte": false,
+          "retour": "Cette phrase fait de la peine. Que peux-tu répondre ?"
+        },
+        {
+          "texte": "Je fais semblant de ne pas entendre.",
+          "correcte": false,
+          "retour": "Maman attend ta réponse. Que peux-tu dire ?"
+        },
+        {
+          "texte": "« Range-les toi-même ! »",
+          "correcte": false,
+          "retour": "Ces mots sont durs pour Maman. Que peux-tu répondre ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b03",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Papa t'explique comment ranger ta chambre. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-11",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-11",
+        "fait-bon-caractere-respecter-parents-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Je l'écoute et je le regarde.",
+          "correcte": true,
+          "retour": "Bravo ! Écouter Papa, c'est être bon avec lui."
+        },
+        {
+          "texte": "Je lève les yeux au ciel.",
+          "correcte": false,
+          "retour": "Lever les yeux au ciel, c'est comme un « ouf » sans bruit. Et toi ?"
+        },
+        {
+          "texte": "Je soupire très fort.",
+          "correcte": false,
+          "retour": "Un gros soupir, c'est un « ouf ». Que dit le Coran ?"
+        },
+        {
+          "texte": "Je continue à jouer sur la tablette.",
+          "correcte": false,
+          "retour": "Papa te parle. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je fais des grimaces.",
+          "correcte": false,
+          "retour": "Les grimaces peuvent faire de la peine. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je tourne le dos à Papa.",
+          "correcte": false,
+          "retour": "Papa te parle. Que peux-tu faire ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b04",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa dit : pas de tablette ce soir. La colère monte. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-12",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-12",
+        "fait-bon-caractere-respecter-parents-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Je dis : d'accord, Papa, même si c'est dur.",
+          "correcte": true,
+          "retour": "Bravo ! C'est dur, et tu restes doux avec Papa."
+        },
+        {
+          "texte": "Je claque la porte de ma chambre.",
+          "correcte": false,
+          "retour": "Claquer la porte, c'est brusquer Papa. Que dit le Coran ?"
+        },
+        {
+          "texte": "Je crie : tu es méchant !",
+          "correcte": false,
+          "retour": "Ces mots blessent Papa. Que peux-tu dire à la place ?"
+        },
+        {
+          "texte": "Je boude et je ne lui parle plus.",
+          "correcte": false,
+          "retour": "Bouder fait de la peine. Que peux-tu dire à Papa ?"
+        },
+        {
+          "texte": "Je tape du pied très fort.",
+          "correcte": false,
+          "retour": "Taper du pied, c'est brusquer Papa. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je prends la tablette en cachette.",
+          "correcte": false,
+          "retour": "En cachette, ce n'est pas être bon avec Papa. Que faire ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b05",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Maman veut que tu mettes ton manteau. Tu n'as pas envie. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-13",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-13",
+        "fait-bon-caractere-respecter-parents-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Je lui parle doucement, sans crier.",
+          "correcte": true,
+          "retour": "Bravo ! On parle avec douceur, même quand on n'est pas d'accord."
+        },
+        {
+          "texte": "Je crie : non !",
+          "correcte": false,
+          "retour": "Crier fait de la peine à Maman. Comment lui parler ?"
+        },
+        {
+          "texte": "Je jette le manteau par terre.",
+          "correcte": false,
+          "retour": "Jeter le manteau, c'est brusquer Maman. Comment lui parler ?"
+        },
+        {
+          "texte": "Je dis « pfff » et je pars.",
+          "correcte": false,
+          "retour": "Le « pfff », on le garde pour soi. Comment lui parler ?"
+        },
+        {
+          "texte": "Je lui tourne le dos.",
+          "correcte": false,
+          "retour": "Maman attend ta réponse. Comment lui parler ?"
+        },
+        {
+          "texte": "Je dis : tu ne comprends rien !",
+          "correcte": false,
+          "retour": "Ces mots sont durs pour Maman. Comment lui parler ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b06",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Maman est fatiguée ce soir. Que peux-tu lui dire ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-14",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-14",
+        "fait-bon-caractere-respecter-parents-08"
+      ],
+      "reponses": [
+        {
+          "texte": "« Je t'aime, Maman. »",
+          "correcte": true,
+          "retour": "Bravo ! Des mots doux, comme le demande le Coran."
+        },
+        {
+          "texte": "« Tu es toujours fatiguée ! »",
+          "correcte": false,
+          "retour": "Ces mots peuvent faire de la peine. Quels mots doux dire ?"
+        },
+        {
+          "texte": "« J'ai faim, dépêche-toi ! »",
+          "correcte": false,
+          "retour": "Maman est fatiguée. Quels mots doux peux-tu lui dire ?"
+        },
+        {
+          "texte": "« Encore ? »",
+          "correcte": false,
+          "retour": "Ce mot peut faire de la peine. Quels mots doux dire ?"
+        },
+        {
+          "texte": "« Pfff… »",
+          "correcte": false,
+          "retour": "Le « pfff », on le garde pour soi. Quels mots doux dire ?"
+        },
+        {
+          "texte": "« Laisse-moi tranquille. »",
+          "correcte": false,
+          "retour": "Ces mots sont durs. Quels mots doux peux-tu dire ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b07",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Un « pfff » t'a échappé quand Maman t'a parlé. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-15",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-15",
+        "fait-bon-caractere-respecter-parents-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Je dis pardon à Maman.",
+          "correcte": true,
+          "retour": "Bravo ! Ça arrive. Dire pardon, ça répare."
+        },
+        {
+          "texte": "Je fais comme si de rien n'était.",
+          "correcte": false,
+          "retour": "Un petit pardon ferait du bien à Maman. Que peux-tu dire ?"
+        },
+        {
+          "texte": "Je recommence plus fort.",
+          "correcte": false,
+          "retour": "Un deuxième « pfff » ferait encore de la peine. Que dire ?"
+        },
+        {
+          "texte": "Je dis que c'est sa faute.",
+          "correcte": false,
+          "retour": "Le « pfff » est venu de toi. Que peux-tu dire ?"
+        },
+        {
+          "texte": "Je pars bouder dans ma chambre.",
+          "correcte": false,
+          "retour": "Bouder ne répare rien. Que peux-tu dire à Maman ?"
+        },
+        {
+          "texte": "Je dis que je n'ai rien dit.",
+          "correcte": false,
+          "retour": "Ce serait un mensonge. Que peux-tu dire à Maman ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b08",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Papa raconte sa journée. Toi, tu veux parler de ton jeu. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-16",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-16",
+        "fait-bon-caractere-respecter-parents-07"
+      ],
+      "reponses": [
+        {
+          "texte": "J'attends qu'il ait fini, puis je parle.",
+          "correcte": true,
+          "retour": "Bravo ! Tu écoutes Papa, puis c'est ton tour."
+        },
+        {
+          "texte": "Je lui coupe la parole.",
+          "correcte": false,
+          "retour": "Papa n'a pas fini. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je parle plus fort que lui.",
+          "correcte": false,
+          "retour": "Papa n'a pas fini. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je pars sans rien dire.",
+          "correcte": false,
+          "retour": "Papa te parle. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je soupire pour qu'il s'arrête.",
+          "correcte": false,
+          "retour": "Un soupir, c'est comme un « ouf ». Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je lève les yeux au ciel.",
+          "correcte": false,
+          "retour": "C'est comme un « ouf » sans bruit. Que peux-tu faire ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b09",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans le Coran, Allah demande d'être bon avec ses père et mère.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah demande la bonté envers le père et la mère.",
+      "fait_principal": "fait-bon-caractere-respecter-parents-04",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b10",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Ne pas brusquer ses parents : c'est aussi demandé dans le Coran.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Dans le même verset que le « ouf », Allah demande de ne pas les brusquer.",
+      "fait_principal": "fait-bon-caractere-respecter-parents-07",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b11",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 3,
+      "enonce": "Le Coran parle de « paroles affectueuses ». Qu'est-ce que c'est ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-08",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Des mots doux et gentils",
+          "correcte": true,
+          "retour": "Oui ! Des mots doux, comme « je t'aime » ou « merci »."
+        },
+        {
+          "texte": "Des mots dits très vite",
+          "correcte": false,
+          "retour": "Pas forcément vite. Pense à ce qui fait plaisir."
+        },
+        {
+          "texte": "Des mots dits en criant",
+          "correcte": false,
+          "retour": "Crier n'est pas doux. Pense à ce qui fait plaisir."
+        },
+        {
+          "texte": "Des mots écrits sur un papier",
+          "correcte": false,
+          "retour": "Pas forcément écrits. Pense à ce qui fait plaisir."
+        },
+        {
+          "texte": "Des mots très difficiles",
+          "correcte": false,
+          "retour": "Pas forcément difficiles. Pense à ce qui fait plaisir."
+        },
+        {
+          "texte": "Des mots dits tout bas, en cachette",
+          "correcte": false,
+          "retour": "Pas en cachette. Pense à ce qui fait plaisir."
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b12",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « birr al-walidayn » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-respecter-parents-09",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Être bon avec ses parents",
+          "correcte": true,
+          "retour": "Oui ! Birr al-walidayn : être bon avec ses parents."
+        },
+        {
+          "texte": "Dire la vérité",
+          "correcte": false,
+          "retour": "Ça, c'est sidq. Et birr al-walidayn ?"
+        },
+        {
+          "texte": "Dire merci",
+          "correcte": false,
+          "retour": "Dire merci, c'est une autre leçon. Et birr al-walidayn ?"
+        },
+        {
+          "texte": "Partager ses jouets",
+          "correcte": false,
+          "retour": "Partager, c'est une autre leçon. Et birr al-walidayn ?"
+        },
+        {
+          "texte": "Dire salam",
+          "correcte": false,
+          "retour": "Dire salam, c'est saluer. Et birr al-walidayn ?"
+        },
+        {
+          "texte": "Dire Bismillah",
+          "correcte": false,
+          "retour": "Bismillah, c'est pour commencer. Et birr al-walidayn ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-respecter-parents#b13",
+      "lecon": "bon-caractere-respecter-parents",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "« Ouf », c'est un tout petit mot qui peut faire de la peine.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. C'est le plus petit, et même lui, on le garde pour soi.",
+      "fait_principal": "fait-bon-caractere-respecter-parents-06",
+      "faits": [
+        "fait-bon-caractere-respecter-parents-06",
+        "fait-bon-caractere-respecter-parents-05"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "bon-caractere-respecter-parents#q": {
+      "faits": [
+        "fait-bon-caractere-respecter-parents-05",
+        "fait-bon-caractere-respecter-parents-06"
+      ],
+      "type": "quoi"
+    },
+    "bon-caractere-respecter-parents#r1": {
+      "faits": [
+        "fait-bon-caractere-respecter-parents-02",
+        "fait-bon-caractere-respecter-parents-01"
+      ],
+      "type": "combien"
+    },
+    "bon-caractere-respecter-parents#r2": {
+      "faits": [
+        "fait-bon-caractere-respecter-parents-03",
+        "fait-bon-caractere-respecter-parents-02"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

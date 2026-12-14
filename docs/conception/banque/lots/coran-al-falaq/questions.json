@@ -1,0 +1,403 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-falaq#b01",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate al-Falaq ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-01",
+   "faits": [
+    "fait-coran-al-falaq-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Cinq",
+     "correcte": true,
+     "retour": "Oui ! Al-Falaq a cinq versets."
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "C'est plus. Compte les versets en écoutant la récitation."
+    },
+    {
+     "texte": "Quatre",
+     "correcte": false,
+     "retour": "Quatre, c'est al-Ikhlas. Al-Falaq en a un de plus."
+    },
+    {
+     "texte": "Six",
+     "correcte": false,
+     "retour": "Six, c'est an-Nas. Al-Falaq en a un de moins."
+    },
+    {
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Sept, c'est al-Fatiha. Al-Falaq en a moins."
+    },
+    {
+     "texte": "Dix",
+     "correcte": false,
+     "retour": "C'est moins. Compte les versets en écoutant la récitation."
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b02",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Al-Falaq demande la protection du Seigneur de l'aube.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Dans al-Falaq, on demande la protection du Seigneur de l'aube.",
+   "fait_principal": "fait-coran-al-falaq-02",
+   "faits": [
+    "fait-coran-al-falaq-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-falaq#b03",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Seigneur de l'aube, c'est Allah. Il fait venir la lumière du matin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah fait venir la lumière, même après la nuit la plus noire.",
+   "fait_principal": "fait-coran-al-falaq-03",
+   "faits": [
+    "fait-coran-al-falaq-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-falaq#b04",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot al-falaq ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-04",
+   "faits": [
+    "fait-coran-al-falaq-04"
+   ],
+   "reponses": [
+    {
+     "texte": "L'aube",
+     "correcte": true,
+     "retour": "Oui ! Al-falaq, c'est l'aube : la lumière qui arrive après la nuit."
+    },
+    {
+     "texte": "La nuit",
+     "correcte": false,
+     "retour": "C'est presque le contraire ! Que vient-il après la nuit ?"
+    },
+    {
+     "texte": "La lune",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense au Seigneur de… quoi ?"
+    },
+    {
+     "texte": "Les étoiles",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense au Seigneur de… quoi ?"
+    },
+    {
+     "texte": "La pluie",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à la lumière après la nuit."
+    },
+    {
+     "texte": "Le vent",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à la lumière après la nuit."
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b05",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Une nuit, de nouveaux versets sont descendus. À quel compagnon le Prophète ﷺ en a-t-il parlé ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-06",
+   "faits": [
+    "fait-coran-al-falaq-06"
+   ],
+   "reponses": [
+    {
+     "texte": "'Uqba",
+     "correcte": true,
+     "retour": "Oui ! Le Prophète ﷺ en a parlé à 'Uqba."
+    },
+    {
+     "texte": "Abou Bakr",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Son nom commence par 'U. Qui ?"
+    },
+    {
+     "texte": "Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Son nom commence par 'U. Qui ?"
+    },
+    {
+     "texte": "Ali",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Son nom commence par 'U. Qui ?"
+    },
+    {
+     "texte": "Zayd",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Son nom commence par 'U. Qui ?"
+    },
+    {
+     "texte": "Anas",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Son nom commence par 'U. Qui ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b06",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a parlé d'al-Falaq et an-Nas. On n'avait jamais vu de versets pareils.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il l'a dit à 'Uqba, la nuit où ces versets sont descendus.",
+   "fait_principal": "fait-coran-al-falaq-07",
+   "faits": [
+    "fait-coran-al-falaq-07",
+    "fait-coran-al-falaq-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-falaq#b07",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot tawakkul ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-09",
+   "faits": [
+    "fait-coran-al-falaq-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Compter sur Allah",
+     "correcte": true,
+     "retour": "Oui ! Quand tu as peur, tu comptes sur Allah."
+    },
+    {
+     "texte": "Avoir peur du noir",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Quand on a peur, sur qui compte-t-on ?"
+    },
+    {
+     "texte": "Remercier Allah",
+     "correcte": false,
+     "retour": "Remercier, c'est shukr. Tawakkul, c'est autre chose : quoi ?"
+    },
+    {
+     "texte": "Demander pardon à Allah",
+     "correcte": false,
+     "retour": "Demander pardon, c'est tawba. Tawakkul, c'est autre chose : quoi ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Dire la vérité, c'est sidq. Tawakkul, c'est autre chose : quoi ?"
+    },
+    {
+     "texte": "Répandre la paix",
+     "correcte": false,
+     "retour": "Répandre la paix, c'est salam. Tawakkul, c'est autre chose : quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b08",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton doudou est resté dans la chambre noire. Tu veux aller le chercher. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-11",
+   "faits": [
+    "fait-coran-al-falaq-11",
+    "fait-coran-al-falaq-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Je récite al-Falaq, et j'y vais.",
+     "correcte": true,
+     "retour": "Bravo ! Tu demandes la protection du Seigneur de l'aube, et tu y vas."
+    },
+    {
+     "texte": "Je reste sans bouger jusqu'au matin.",
+     "correcte": false,
+     "retour": "Ce serait bien long ! Quelle sourate peut t'aider ?"
+    },
+    {
+     "texte": "Je cours sans regarder où je vais.",
+     "correcte": false,
+     "retour": "Tu pourrais tomber ! Récite d'abord une sourate. Laquelle ?"
+    },
+    {
+     "texte": "Je me raconte une histoire qui fait peur.",
+     "correcte": false,
+     "retour": "Ça ferait encore plus peur ! Quelle sourate peut t'aider ?"
+    },
+    {
+     "texte": "Je lance mes jouets dans le noir.",
+     "correcte": false,
+     "retour": "Ils pourraient se casser ! Quelle sourate peut t'aider ?"
+    },
+    {
+     "texte": "Je joue sur la tablette pour oublier.",
+     "correcte": false,
+     "retour": "La tablette ne t'aide pas. Quelle sourate peux-tu réciter ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b09",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu te réveilles en pleine nuit. Tout est noir et calme. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-falaq-12",
+   "faits": [
+    "fait-coran-al-falaq-12",
+    "fait-coran-al-falaq-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Réciter al-Falaq, puis me rendormir.",
+     "correcte": true,
+     "retour": "Bravo ! Tu demandes la protection du Seigneur de l'aube."
+    },
+    {
+     "texte": "Rester les yeux ouverts jusqu'au matin.",
+     "correcte": false,
+     "retour": "Ce serait bien long ! Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Me cacher sous le lit.",
+     "correcte": false,
+     "retour": "Ton lit est plus doux ! Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Jouer sur la tablette dans le noir.",
+     "correcte": false,
+     "retour": "La tablette ne t'aide pas à dormir. Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Aller seul manger un gâteau à la cuisine.",
+     "correcte": false,
+     "retour": "Ce n'est pas l'heure du gâteau ! Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Taper sur le mur pour faire du bruit.",
+     "correcte": false,
+     "retour": "Tout le monde dort. Quelle sourate peux-tu réciter ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-falaq#b10",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Quand tu as peur, tu peux réciter al-Falaq. Et tu peux aussi appeler un grand.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Avoir peur, ce n'est pas mal. On récite, et on peut appeler un grand.",
+   "fait_principal": "fait-coran-al-falaq-13",
+   "faits": [
+    "fait-coran-al-falaq-13",
+    "fait-coran-al-falaq-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-falaq#b11",
+   "lecon": "coran-al-falaq",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Ce soir, avant de dormir, tu peux réciter al-Falaq avec un parent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Al-Falaq est une des trois sourates du soir.",
+   "fait_principal": "fait-coran-al-falaq-14",
+   "faits": [
+    "fait-coran-al-falaq-14"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-falaq#q": {
+   "faits": [
+    "fait-coran-al-falaq-10",
+    "fait-coran-al-falaq-02"
+   ],
+   "type": "situation"
+  },
+  "coran-al-falaq#r1": {
+   "faits": [
+    "fait-coran-al-falaq-05"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-falaq#r2": {
+   "faits": [
+    "fait-coran-al-falaq-08",
+    "fait-coran-al-falaq-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

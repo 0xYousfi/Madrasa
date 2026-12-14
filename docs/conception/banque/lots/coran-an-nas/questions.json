@@ -1,0 +1,467 @@
+{
+ "questions": [
+  {
+   "id": "coran-an-nas#b01",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate an-Nas ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-01",
+   "faits": [
+    "fait-coran-an-nas-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Six",
+     "correcte": true,
+     "retour": "Oui ! An-Nas a six versets."
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "C'est plus. Compte les versets en écoutant la récitation."
+    },
+    {
+     "texte": "Quatre",
+     "correcte": false,
+     "retour": "Quatre, c'est al-Ikhlas. An-Nas en a un peu plus."
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Presque ! Il y en a un de plus."
+    },
+    {
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Sept, c'est al-Fatiha. An-Nas en a un de moins."
+    },
+    {
+     "texte": "Dix",
+     "correcte": false,
+     "retour": "C'est moins. Compte les versets en écoutant la récitation."
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b02",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 2,
+   "enonce": "Où se trouve la sourate an-Nas dans le Coran ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-02",
+   "faits": [
+    "fait-coran-an-nas-02"
+   ],
+   "reponses": [
+    {
+     "texte": "À la fin : c'est la dernière",
+     "correcte": true,
+     "retour": "Oui ! An-Nas est la dernière sourate du Coran."
+    },
+    {
+     "texte": "Au début : c'est la première",
+     "correcte": false,
+     "retour": "La première, c'est al-Fatiha. Et an-Nas, où est-elle ?"
+    },
+    {
+     "texte": "Juste au milieu",
+     "correcte": false,
+     "retour": "Ce n'est pas au milieu. Pense aux trois sourates du soir."
+    },
+    {
+     "texte": "Juste après al-Fatiha",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense aux trois sourates du soir."
+    },
+    {
+     "texte": "Juste avant al-Ikhlas",
+     "correcte": false,
+     "retour": "Al-Ikhlas vient avant an-Nas. Alors, où est an-Nas ?"
+    },
+    {
+     "texte": "Juste avant al-Fil",
+     "correcte": false,
+     "retour": "Ce n'est pas là. Pense aux trois sourates du soir."
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b03",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Avec an-Nas, tu demandes la protection d'Allah, le Seigneur des hommes.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. An-Nas demande la protection d'Allah, le Seigneur des hommes.",
+   "fait_principal": "fait-coran-an-nas-03",
+   "faits": [
+    "fait-coran-an-nas-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nas#b04",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "La sourate an-Nas dit qu'Allah est le Souverain des hommes.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. An-Nas appelle Allah le Seigneur, le Souverain et le Dieu des hommes.",
+   "fait_principal": "fait-coran-an-nas-04",
+   "faits": [
+    "fait-coran-an-nas-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nas#b05",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Quand on se souvient d'Allah, le chuchoteur recule.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Quand on se souvient d'Allah, le chuchoteur recule.",
+   "fait_principal": "fait-coran-an-nas-07",
+   "faits": [
+    "fait-coran-an-nas-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nas#b06",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Le soir, au lit, le Prophète ﷺ soufflait doucement. Où soufflait-il ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-08",
+   "faits": [
+    "fait-coran-an-nas-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Dans ses mains jointes",
+     "correcte": true,
+     "retour": "Oui ! Il joignait ses mains et soufflait dedans."
+    },
+    {
+     "texte": "Sur son oreiller",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense au geste du soir : où mettait-il son souffle ?"
+    },
+    {
+     "texte": "Sur sa couverture",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense au geste du soir : où mettait-il son souffle ?"
+    },
+    {
+     "texte": "Vers la fenêtre",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Il joignait quelque chose avant de souffler. Quoi ?"
+    },
+    {
+     "texte": "Sur une lampe",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Il joignait quelque chose avant de souffler. Quoi ?"
+    },
+    {
+     "texte": "Sur un livre",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense au geste du soir : où mettait-il son souffle ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b07",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 2,
+   "enonce": "Le soir, le Prophète ﷺ soufflait dans ses mains et récitait. Combien de fois le faisait-il ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-11",
+   "faits": [
+    "fait-coran-an-nas-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Trois fois",
+     "correcte": true,
+     "retour": "Oui ! Il faisait ce geste trois fois."
+    },
+    {
+     "texte": "Une fois",
+     "correcte": false,
+     "retour": "Il le refaisait. Combien de fois ?"
+    },
+    {
+     "texte": "Deux fois",
+     "correcte": false,
+     "retour": "Presque ! Il le faisait une fois de plus."
+    },
+    {
+     "texte": "Quatre fois",
+     "correcte": false,
+     "retour": "Un peu moins. Combien de fois ?"
+    },
+    {
+     "texte": "Cinq fois",
+     "correcte": false,
+     "retour": "C'est moins. Combien de fois ?"
+    },
+    {
+     "texte": "Dix fois",
+     "correcte": false,
+     "retour": "C'est beaucoup moins. Combien de fois ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b08",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Après avoir récité, le Prophète ﷺ passait ses mains sur son corps.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Puis il passait ses mains sur son corps, trois fois.",
+   "fait_principal": "fait-coran-an-nas-10",
+   "faits": [
+    "fait-coran-an-nas-10",
+    "fait-coran-an-nas-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nas#b09",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot isti'adha ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-12",
+   "faits": [
+    "fait-coran-an-nas-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Demander la protection d'Allah",
+     "correcte": true,
+     "retour": "Oui ! Avec an-Nas, on demande la protection d'Allah."
+    },
+    {
+     "texte": "Remercier Allah",
+     "correcte": false,
+     "retour": "Remercier, c'est shukr. Isti'adha, c'est autre chose : quoi ?"
+    },
+    {
+     "texte": "Demander pardon à Allah",
+     "correcte": false,
+     "retour": "Demander pardon, c'est tawba. Que demande-t-on dans an-Nas ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Dire la vérité, c'est sidq. Que demande-t-on dans an-Nas ?"
+    },
+    {
+     "texte": "Répandre la paix",
+     "correcte": false,
+     "retour": "Répandre la paix, c'est salam. Que demande-t-on dans an-Nas ?"
+    },
+    {
+     "texte": "Partager avec les autres",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Que demande-t-on dans an-Nas ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b10",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le soir, au lit, le Prophète ﷺ récitait al-Ikhlas, al-Falaq et an-Nas.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il récitait ces trois sourates, puis passait ses mains sur son corps.",
+   "fait_principal": "fait-coran-an-nas-09",
+   "faits": [
+    "fait-coran-an-nas-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nas#b11",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu vois le beau feutre d'un copain. Une petite voix dit : prends-le. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-14",
+   "faits": [
+    "fait-coran-an-nas-14",
+    "fait-coran-an-nas-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je demande la protection d'Allah, et je laisse le feutre.",
+     "correcte": true,
+     "retour": "Bravo ! Tu ne suis pas la petite voix, et tu demandes la protection d'Allah."
+    },
+    {
+     "texte": "Je le prends vite, personne ne voit.",
+     "correcte": false,
+     "retour": "C'est ce que dit la petite voix. Que demande-t-on à Allah, avec an-Nas ?"
+    },
+    {
+     "texte": "Je le cache dans ma trousse.",
+     "correcte": false,
+     "retour": "Le feutre n'est pas à toi. Qui peut te protéger de la petite voix ?"
+    },
+    {
+     "texte": "Je le prends juste pour aujourd'hui.",
+     "correcte": false,
+     "retour": "Sans demander, ce n'est pas permis. Réfléchis encore."
+    },
+    {
+     "texte": "J'attends qu'il parte pour le prendre.",
+     "correcte": false,
+     "retour": "Attendre ne change rien : il n'est pas à toi. Réfléchis encore."
+    },
+    {
+     "texte": "Je l'échange contre un vieux crayon, sans rien dire.",
+     "correcte": false,
+     "retour": "Sans rien dire, ce n'est pas juste. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b12",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au parc, un enfant te bouscule. Une petite voix te pousse à le taper. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nas-15",
+   "faits": [
+    "fait-coran-an-nas-15",
+    "fait-coran-an-nas-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je me souviens d'Allah, et je ne tape pas.",
+     "correcte": true,
+     "retour": "Bravo ! Tu te souviens d'Allah, et la petite voix recule."
+    },
+    {
+     "texte": "Je le pousse encore plus fort.",
+     "correcte": false,
+     "retour": "C'est ce que veut la petite voix. De qui peux-tu te souvenir ?"
+    },
+    {
+     "texte": "Je le tape juste un petit peu.",
+     "correcte": false,
+     "retour": "Même un petit peu, ça fait mal. De qui peux-tu te souvenir ?"
+    },
+    {
+     "texte": "Je lui lance du sable.",
+     "correcte": false,
+     "retour": "Le sable fait mal aux yeux. De qui peux-tu te souvenir ?"
+    },
+    {
+     "texte": "Je lui dis un gros mot.",
+     "correcte": false,
+     "retour": "Un gros mot, c'est suivre la petite voix. Réfléchis encore."
+    },
+    {
+     "texte": "Je lui prends son ballon pour me venger.",
+     "correcte": false,
+     "retour": "Se venger, c'est suivre la petite voix. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nas#b13",
+   "lecon": "coran-an-nas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Une petite voix te pousse à mal faire. Le mieux est de faire vite, avant qu'on te voie.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On ne suit pas la petite voix : on demande la protection d'Allah.",
+   "fait_principal": "fait-coran-an-nas-13",
+   "faits": [
+    "fait-coran-an-nas-13"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-an-nas#q": {
+   "faits": [
+    "fait-coran-an-nas-13",
+    "fait-coran-an-nas-07"
+   ],
+   "type": "situation"
+  },
+  "coran-an-nas#r1": {
+   "faits": [
+    "fait-coran-an-nas-09",
+    "fait-coran-an-nas-02"
+   ],
+   "type": "quoi"
+  },
+  "coran-an-nas#r2": {
+   "faits": [
+    "fait-coran-an-nas-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

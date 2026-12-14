@@ -1,0 +1,911 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettres-dal-dhal#b01",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "À quoi ressemblent les lettres د et ذ ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-01",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-01"
+      ],
+      "reponses": [
+        {
+          "texte": "À un petit coin",
+          "correcte": true,
+          "retour": "Bravo ! Deux petits coins."
+        },
+        {
+          "texte": "À une barque",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et د ?"
+        },
+        {
+          "texte": "À un crochet",
+          "correcte": false,
+          "retour": "Le crochet, c'est ج ح خ. Et د ?"
+        },
+        {
+          "texte": "À un bâton tout droit",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. Et د ?"
+        },
+        {
+          "texte": "À un rond",
+          "correcte": false,
+          "retour": "Regarde bien د : elle fait un angle."
+        },
+        {
+          "texte": "À une boucle",
+          "correcte": false,
+          "retour": "Regarde bien د : elle fait un angle."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b02",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "د et ذ ont la même forme : un petit coin.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Seul le point change.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-01",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b03",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un petit coin, sans aucun point. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-02",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-02"
+      ],
+      "reponses": [
+        {
+          "texte": "د",
+          "correcte": true,
+          "retour": "Bravo ! د, le petit coin sans point, comme دُبّ."
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ a un point au-dessus. Cherche sans point !"
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح n'a pas de point, mais c'est un crochet. Cherche un coin !"
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif n'a pas de point, mais c'est un bâton. Cherche un coin !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ est un crochet avec un point. Cherche un coin !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque avec un point. Cherche un coin !"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت est une barque avec deux points. Cherche un coin !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b04",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Le petit coin sans point, c'est د.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! د n'a pas de point, comme dans دُبّ, l'ours.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-02",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b05",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un petit coin avec un point au-dessus. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-03",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-03"
+      ],
+      "reponses": [
+        {
+          "texte": "ذ",
+          "correcte": true,
+          "retour": "Bravo ! ذ, comme ذَهَب, l'or."
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د n'a pas de point. Cherche le point !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a un point dessus, mais c'est un crochet. Cherche un coin !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque avec trois points. Cherche un coin !"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت est une barque avec deux points. Cherche un coin !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque, son point est dessous. Cherche un coin !"
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج est un crochet, son point est dans le ventre. Cherche un coin !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b06",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "ou-quand",
+      "difficulte": 1,
+      "enonce": "Où est le point de ذ ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-03",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-03"
+      ],
+      "reponses": [
+        {
+          "texte": "Au-dessus de la lettre",
+          "correcte": true,
+          "retour": "Bravo ! Un point au-dessus."
+        },
+        {
+          "texte": "Sous la lettre",
+          "correcte": false,
+          "retour": "Sous la lettre, c'est le point de ب. Et ذ ?"
+        },
+        {
+          "texte": "Dans son ventre",
+          "correcte": false,
+          "retour": "Dans le ventre, c'est ج. Et ذ ?"
+        },
+        {
+          "texte": "Nulle part : ذ n'a pas de point",
+          "correcte": false,
+          "retour": "Sans point, c'est د. ذ en a un !"
+        },
+        {
+          "texte": "Deux points, au-dessus",
+          "correcte": false,
+          "retour": "Deux points dessus, c'est ت. ذ en a un seul."
+        },
+        {
+          "texte": "Trois points, au-dessus",
+          "correcte": false,
+          "retour": "Trois points dessus, c'est ث. ذ en a un seul."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b07",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire دُبّ (doubb) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-04",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-04"
+      ],
+      "reponses": [
+        {
+          "texte": "L'ours",
+          "correcte": true,
+          "retour": "Bravo ! دُبّ, l'ours, commence par د."
+        },
+        {
+          "texte": "L'or",
+          "correcte": false,
+          "retour": "L'or, c'est ذَهَب. Et دُبّ ?"
+        },
+        {
+          "texte": "Le lion",
+          "correcte": false,
+          "retour": "Le lion, c'est أَسَد. Et دُبّ ?"
+        },
+        {
+          "texte": "Le chameau",
+          "correcte": false,
+          "retour": "Le chameau, c'est جَمَل. Et دُبّ ?"
+        },
+        {
+          "texte": "La porte",
+          "correcte": false,
+          "retour": "La porte, c'est بَاب. Et دُبّ ?"
+        },
+        {
+          "texte": "Le loup",
+          "correcte": false,
+          "retour": "Pas le loup. Un gros animal brun qui aime le miel…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b08",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Au zoo, Papi te montre un gros ours brun. Comment dit-on « l'ours » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-04",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-04"
+      ],
+      "reponses": [
+        {
+          "texte": "دُبّ (doubb)",
+          "correcte": true,
+          "retour": "Bravo ! دُبّ, l'ours, avec د sans point."
+        },
+        {
+          "texte": "ذَهَب (dhahab)",
+          "correcte": false,
+          "retour": "ذَهَب, c'est l'or. Et l'ours ?"
+        },
+        {
+          "texte": "جَمَل (djamal)",
+          "correcte": false,
+          "retour": "جَمَل, c'est le chameau. Et l'ours ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et l'ours ?"
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et l'ours ?"
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et l'ours ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b09",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "À toi de lire. Comment se lit ce mot, qui veut dire l'ours ?",
+      "affiche": "دُبّ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-04",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-04",
+        "fait-arabe-lettres-dal-dhal-05"
+      ],
+      "reponses": [
+        {
+          "texte": "doubb",
+          "correcte": true,
+          "retour": "Bravo ! د avec la damma : dou… doubb."
+        },
+        {
+          "texte": "bab",
+          "correcte": false,
+          "retour": "bab, c'est بَاب, avec ب au début. Regarde à droite."
+        },
+        {
+          "texte": "tamr",
+          "correcte": false,
+          "retour": "tamr, c'est تَمْر, avec ت au début. Regarde à droite."
+        },
+        {
+          "texte": "bayt",
+          "correcte": false,
+          "retour": "bayt, c'est بَيْت, avec ب au début. Regarde à droite."
+        },
+        {
+          "texte": "tine",
+          "correcte": false,
+          "retour": "tine, c'est تِين, avec ت au début. Regarde à droite."
+        },
+        {
+          "texte": "assad",
+          "correcte": false,
+          "retour": "assad, c'est أَسَد, avec l'alif au début. Regarde à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b10",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'ours.",
+      "affiche": "دُبّ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-05",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-05"
+      ],
+      "reponses": [
+        {
+          "texte": "د",
+          "correcte": true,
+          "retour": "Bravo ! دُبّ commence par د, sans point."
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ a un point dessus. Ce mot a-t-il un point à droite ?"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب a un point dessous. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح est un crochet. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif est un bâton. Regarde la lettre tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b11",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le mot de l'ours, دُبّ, a un point sur sa première lettre.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : دُبّ commence par د, sans point.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-05",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b12",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ذَهَب (dhahab) veut dire « l'ours ».",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ذَهَب, c'est l'or. L'ours, c'est دُبّ.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-06",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b13",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Sur la boîte de Mamie, un mot brille en lettres d'or. Que veut dire ذَهَب ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-06",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-06"
+      ],
+      "reponses": [
+        {
+          "texte": "L'or",
+          "correcte": true,
+          "retour": "Bravo ! ذَهَب, l'or, comme les lettres de la boîte."
+        },
+        {
+          "texte": "L'ours",
+          "correcte": false,
+          "retour": "L'ours, c'est دُبّ. Et ذَهَب ?"
+        },
+        {
+          "texte": "Le chocolat",
+          "correcte": false,
+          "retour": "Pas le chocolat. Les lettres brillent…"
+        },
+        {
+          "texte": "La boîte",
+          "correcte": false,
+          "retour": "Pas la boîte. Les lettres brillent…"
+        },
+        {
+          "texte": "Le lait",
+          "correcte": false,
+          "retour": "Le lait, c'est حَلِيب. Et ذَهَب ?"
+        },
+        {
+          "texte": "Le pain",
+          "correcte": false,
+          "retour": "Le pain, c'est خُبْز. Et ذَهَب ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b14",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'or.",
+      "affiche": "ذَهَب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-07",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-07"
+      ],
+      "reponses": [
+        {
+          "texte": "ذ",
+          "correcte": true,
+          "retour": "Bravo ! ذَهَب commence par ذ, avec son point."
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د n'a pas de point. Regarde bien tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a un point dessus, mais c'est un crochet. Cherche un coin !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث a trois points. Compte les points tout à droite."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points. Compte les points tout à droite."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب a son point dessous. Regarde tout à droite."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b15",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Pourquoi ذَهَب ne commence-t-il pas par د ?",
+      "affiche": "ذَهَب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-07",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-07",
+        "fait-arabe-lettres-dal-dhal-03",
+        "fait-arabe-lettres-dal-dhal-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Sa première lettre a un point dessus",
+          "correcte": true,
+          "retour": "Bravo ! Avec un point, c'est ذ."
+        },
+        {
+          "texte": "Sa première lettre est un crochet",
+          "correcte": false,
+          "retour": "Regarde bien : c'est un petit coin, avec un point."
+        },
+        {
+          "texte": "Sa première lettre a deux points",
+          "correcte": false,
+          "retour": "Compte bien : un seul point dessus."
+        },
+        {
+          "texte": "Sa première lettre est à gauche",
+          "correcte": false,
+          "retour": "En arabe, la première lettre est à droite. Regarde-la !"
+        },
+        {
+          "texte": "Sa première lettre a un point dessous",
+          "correcte": false,
+          "retour": "Le point est au-dessus. Regarde bien !"
+        },
+        {
+          "texte": "Sa première lettre est un bâton",
+          "correcte": false,
+          "retour": "Regarde bien : c'est un petit coin, avec un point."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b16",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Pour ذ, la langue va entre les dents. Quelle autre lettre se dit ainsi ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-08",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-08"
+      ],
+      "reponses": [
+        {
+          "texte": "ث",
+          "correcte": true,
+          "retour": "Bravo ! ث aussi : la langue entre les dents."
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د ne se dit pas entre les dents. Pense aux trois points !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب se dit avec les lèvres. Pense aux trois points !"
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح vient de la gorge. Pense aux trois points !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ frotte dans la gorge. Pense aux trois points !"
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج ne se dit pas entre les dents. Pense aux trois points !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b17",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "ذ se dit sans la voix, juste en soufflant.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ذ se dit avec la voix. Sans la voix, c'est ث.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-09",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-09",
+        "fait-arabe-lettres-dal-dhal-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b18",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "ث et ذ : la langue va entre les dents. Qu'est-ce qui change ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-09",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-09",
+        "fait-arabe-lettres-dal-dhal-08"
+      ],
+      "reponses": [
+        {
+          "texte": "ذ se dit avec la voix",
+          "correcte": true,
+          "retour": "Bravo ! ث sans la voix, ذ avec la voix."
+        },
+        {
+          "texte": "ذ se dit les lèvres fermées",
+          "correcte": false,
+          "retour": "Non, la langue est entre les dents pour les deux."
+        },
+        {
+          "texte": "ذ se dit au fond de la gorge",
+          "correcte": false,
+          "retour": "Non, la langue est entre les dents pour les deux."
+        },
+        {
+          "texte": "ث se dit avec la voix",
+          "correcte": false,
+          "retour": "C'est le contraire ! Laquelle se dit avec la voix ?"
+        },
+        {
+          "texte": "Rien ne change",
+          "correcte": false,
+          "retour": "Une petite chose change : la voix."
+        },
+        {
+          "texte": "ذ se dit en soufflant très fort",
+          "correcte": false,
+          "retour": "Le souffle, c'est plutôt ث. Pense à la voix !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b19",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Quel secret ont les lettres د et ذ ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-10",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Elles ne se lient jamais à la lettre suivante",
+          "correcte": true,
+          "retour": "Bravo ! Après د ou ذ, la lettre suivante reste détachée."
+        },
+        {
+          "texte": "Elles se lient à toutes les lettres",
+          "correcte": false,
+          "retour": "C'est le contraire ! Elles ne donnent pas la main."
+        },
+        {
+          "texte": "Elles ont toujours trois points",
+          "correcte": false,
+          "retour": "د n'a pas de point, ذ en a un. Cherche autre chose !"
+        },
+        {
+          "texte": "Elles se lisent de gauche à droite",
+          "correcte": false,
+          "retour": "Toutes les lettres se lisent de droite à gauche."
+        },
+        {
+          "texte": "Elles n'ont jamais de voyelle",
+          "correcte": false,
+          "retour": "Elles ont des voyelles : دَ, دِ, دُ. Cherche autre chose !"
+        },
+        {
+          "texte": "Elles se disent sans la voix",
+          "correcte": false,
+          "retour": "ذ se dit avec la voix. Cherche autre chose !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b20",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète : « د sans point, ذ avec… ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-11",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-11"
+      ],
+      "reponses": [
+        {
+          "texte": "Un point",
+          "correcte": true,
+          "retour": "Bravo ! ذ a un point au-dessus."
+        },
+        {
+          "texte": "Deux points",
+          "correcte": false,
+          "retour": "Deux points, c'est ت. Et ذ ?"
+        },
+        {
+          "texte": "Trois points",
+          "correcte": false,
+          "retour": "Trois points, c'est ث. Et ذ ?"
+        },
+        {
+          "texte": "Un crochet",
+          "correcte": false,
+          "retour": "Le crochet, c'est ج ح خ. Et ذ ?"
+        },
+        {
+          "texte": "Une barque",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et ذ ?"
+        },
+        {
+          "texte": "Une boucle",
+          "correcte": false,
+          "retour": "La boucle, c'est la damma. Et ذ ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b21",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "د et ذ se ressemblent : seul le point de ذ les sépare.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! د sans point, ذ avec un point.",
+      "fait_principal": "fait-arabe-lettres-dal-dhal-11",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-11",
+        "fait-arabe-lettres-dal-dhal-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-dal-dhal#b22",
+      "lecon": "arabe-lettres-dal-dhal",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "دَ دِ دُ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-dal-dhal-12",
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-12"
+      ],
+      "reponses": [
+        {
+          "texte": "da, di, dou",
+          "correcte": true,
+          "retour": "Bravo ! Fatha « a », kasra « i », damma « ou »."
+        },
+        {
+          "texte": "dou, di, da",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "di, da, dou",
+          "correcte": false,
+          "retour": "Regarde le petit trait : dessus, c'est « a »."
+        },
+        {
+          "texte": "da, dou, di",
+          "correcte": false,
+          "retour": "Regarde la deuxième : le trait est dessous."
+        },
+        {
+          "texte": "ba, bi, bou",
+          "correcte": false,
+          "retour": "ب a un point dessous. Ici, la lettre n'a pas de point."
+        },
+        {
+          "texte": "ta, ti, tou",
+          "correcte": false,
+          "retour": "ت a deux points. Ici, la lettre n'a pas de point."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-lettres-dal-dhal#q": {
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-06"
+      ],
+      "type": "sens"
+    },
+    "arabe-lettres-dal-dhal#r1": {
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-09",
+        "fait-arabe-lettres-dal-dhal-08"
+      ],
+      "type": "situation"
+    },
+    "arabe-lettres-dal-dhal#r2": {
+      "faits": [
+        "fait-arabe-lettres-dal-dhal-10"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

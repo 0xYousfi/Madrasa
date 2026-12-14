@@ -1,0 +1,1105 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettres-jim-ha-kha#b01",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ج, ح et خ sont comme trois sœurs : elles ont la même forme.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Trois crochets : seul le petit point change.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-01",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b02",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Pourquoi dit-on que ج, ح et خ forment une famille ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-05",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-05",
+        "fait-arabe-lettres-jim-ha-kha-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Elles ont la même forme, seul le point change",
+          "correcte": true,
+          "retour": "Bravo ! Trois crochets, et le point change de place."
+        },
+        {
+          "texte": "Elles ont toutes un point au-dessus",
+          "correcte": false,
+          "retour": "Regarde ح : a-t-elle un point ? Et ج ?"
+        },
+        {
+          "texte": "Elles ont toutes trois points",
+          "correcte": false,
+          "retour": "Trois points, c'est ث. Regarde la forme des trois sœurs."
+        },
+        {
+          "texte": "Elles n'ont aucun point",
+          "correcte": false,
+          "retour": "ج et خ ont un point. Qu'ont-elles de pareil ?"
+        },
+        {
+          "texte": "Elles se disent toutes pareil",
+          "correcte": false,
+          "retour": "Chacune a son son. Regarde plutôt leur forme."
+        },
+        {
+          "texte": "Elles ressemblent toutes à une barque",
+          "correcte": false,
+          "retour": "La barque, c'est ب ت ث. Et ج ح خ ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b03",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans la famille du crochet, c'est la forme qui change, pas le point.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : la forme reste la même. Seul le point change de place.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-05",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b04",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Sur une affiche, trois lettres se ressemblent : ج ح خ. Qu'est-ce qui change ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-05",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-05"
+      ],
+      "reponses": [
+        {
+          "texte": "La place du petit point",
+          "correcte": true,
+          "retour": "Bravo ! Dans le ventre, rien, ou dessus."
+        },
+        {
+          "texte": "La forme de la lettre",
+          "correcte": false,
+          "retour": "Les trois ont la même forme de crochet. Cherche le point !"
+        },
+        {
+          "texte": "La couleur de la lettre",
+          "correcte": false,
+          "retour": "La couleur ne change pas une lettre. Regarde les points."
+        },
+        {
+          "texte": "La taille de la lettre",
+          "correcte": false,
+          "retour": "Grande ou petite, c'est la même lettre. Regarde les points."
+        },
+        {
+          "texte": "Le sens de lecture",
+          "correcte": false,
+          "retour": "On lit toujours de droite à gauche. Regarde les points."
+        },
+        {
+          "texte": "Le nombre de crochets",
+          "correcte": false,
+          "retour": "Chaque lettre a un seul crochet. Regarde les points."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b05",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "ou-quand",
+      "difficulte": 1,
+      "enonce": "Où est le point de ج ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-02",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Dans son ventre",
+          "correcte": true,
+          "retour": "Bravo ! ج garde son point dans son ventre."
+        },
+        {
+          "texte": "Au-dessus de la lettre",
+          "correcte": false,
+          "retour": "Au-dessus, c'est خ. Et ج ?"
+        },
+        {
+          "texte": "Nulle part : ج n'a pas de point",
+          "correcte": false,
+          "retour": "Sans point, c'est ح. ج en a un !"
+        },
+        {
+          "texte": "Deux points, au-dessus",
+          "correcte": false,
+          "retour": "Deux points dessus, c'est ت. ج en a un seul."
+        },
+        {
+          "texte": "Trois points, au-dessus",
+          "correcte": false,
+          "retour": "Trois points dessus, c'est ث. ج en a un seul."
+        },
+        {
+          "texte": "Deux points, dans son ventre",
+          "correcte": false,
+          "retour": "ج a un seul point. Où est-il ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b06",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ج a son point au-dessus, comme خ.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : le point de ج est dans son ventre. خ a le sien au-dessus.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-02",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b07",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un crochet, et je n'ai aucun point. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-03",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-03"
+      ],
+      "reponses": [
+        {
+          "texte": "ح",
+          "correcte": true,
+          "retour": "Bravo ! ح, le crochet sans point."
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج a un point dans son ventre. Cherche sans point !"
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a un point au-dessus. Cherche sans point !"
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "L'alif n'a pas de point, mais c'est un bâton. Cherche un crochet !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque avec un point. Cherche un crochet !"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت est une barque avec deux points. Cherche un crochet !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque avec trois points. Cherche un crochet !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b08",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La lettre ح n'a pas de point du tout.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! ح est le crochet sans point.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-03",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b09",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un crochet avec un point sur la tête. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-04",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-04"
+      ],
+      "reponses": [
+        {
+          "texte": "خ",
+          "correcte": true,
+          "retour": "Bravo ! خ, le point au-dessus, comme خُبْز."
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج a son point dans son ventre. Cherche en haut !"
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح n'a pas de point. Cherche en haut !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque avec trois points. Cherche un crochet !"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت est une barque avec deux points. Cherche un crochet !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque, son point est dessous. Cherche un crochet !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b10",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Pour خ, le point se trouve en haut.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! خ a son point dessus, comme dans خُبْز, le pain.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-04",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b11",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tu dessines un chameau pour Mamie. Quel mot arabe écris-tu dessous ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-06",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-06"
+      ],
+      "reponses": [
+        {
+          "texte": "جَمَل (djamal)",
+          "correcte": true,
+          "retour": "Bravo ! جَمَل, le chameau, avec ج au début."
+        },
+        {
+          "texte": "حَلِيب (halib)",
+          "correcte": false,
+          "retour": "حَلِيب, c'est le lait. Et le chameau ?"
+        },
+        {
+          "texte": "خُبْز (khoubz)",
+          "correcte": false,
+          "retour": "خُبْز, c'est le pain. Et le chameau ?"
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et le chameau ?"
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et le chameau ?"
+        },
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": false,
+          "retour": "تَمْر, ce sont les dattes. Et le chameau ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et le chameau ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b12",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "جَمَل (djamal) veut dire « le lait ».",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : جَمَل, c'est le chameau. Le lait, c'est حَلِيب.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-06",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b13",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire le chameau.",
+      "affiche": "جَمَل",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-07",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-07"
+      ],
+      "reponses": [
+        {
+          "texte": "ج",
+          "correcte": true,
+          "retour": "Bravo ! جَمَل commence par ج, le point dans le ventre."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح n'a pas de point. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a son point dessus. Regarde la lettre tout à droite."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou un bâton ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b14",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "جَمَل, le chameau, commence par la lettre au point dans le ventre.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! جَمَل commence par ج.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-07",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-07",
+        "fait-arabe-lettres-jim-ha-kha-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b15",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire حَلِيب (halib) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-08",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Le lait",
+          "correcte": true,
+          "retour": "Bravo ! حَلِيب, le lait, commence par ح."
+        },
+        {
+          "texte": "Le pain",
+          "correcte": false,
+          "retour": "Le pain, c'est خُبْز. Et حَلِيب ?"
+        },
+        {
+          "texte": "Le chameau",
+          "correcte": false,
+          "retour": "Le chameau, c'est جَمَل. Et حَلِيب ?"
+        },
+        {
+          "texte": "L'eau",
+          "correcte": false,
+          "retour": "Pas l'eau. On le boit, il est blanc…"
+        },
+        {
+          "texte": "Le miel",
+          "correcte": false,
+          "retour": "Pas le miel. On le boit, il est blanc…"
+        },
+        {
+          "texte": "Les dattes",
+          "correcte": false,
+          "retour": "Les dattes, c'est تَمْر. Et حَلِيب ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b16",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Au repas, tu demandes du lait en arabe. Quel mot dis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-08",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-08"
+      ],
+      "reponses": [
+        {
+          "texte": "حَلِيب (halib)",
+          "correcte": true,
+          "retour": "Bravo ! حَلِيب, le lait."
+        },
+        {
+          "texte": "خُبْز (khoubz)",
+          "correcte": false,
+          "retour": "خُبْز, c'est le pain. Et le lait ?"
+        },
+        {
+          "texte": "جَمَل (djamal)",
+          "correcte": false,
+          "retour": "جَمَل, c'est le chameau ! Et le lait ?"
+        },
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": false,
+          "retour": "تَمْر, ce sont les dattes. Et le lait ?"
+        },
+        {
+          "texte": "تِين (tine)",
+          "correcte": false,
+          "retour": "تِين, c'est la figue. Et le lait ?"
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et le lait ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b17",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire le lait.",
+      "affiche": "حَلِيب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-09",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-09"
+      ],
+      "reponses": [
+        {
+          "texte": "ح",
+          "correcte": true,
+          "retour": "Bravo ! حَلِيب commence par ح, le crochet sans point."
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج a un point dans le ventre. Regarde bien tout à droite."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ a un point dessus. Regarde bien tout à droite."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou un bâton ?"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b18",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "حَلِيب, le lait, commence par une lettre sans point.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! حَلِيب commence par ح, le crochet sans point.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-09",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-09",
+        "fait-arabe-lettres-jim-ha-kha-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b19",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire خُبْز (khoubz) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-10",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Le pain",
+          "correcte": true,
+          "retour": "Bravo ! خُبْز, le pain, commence par خ."
+        },
+        {
+          "texte": "Le lait",
+          "correcte": false,
+          "retour": "Le lait, c'est حَلِيب. Et خُبْز ?"
+        },
+        {
+          "texte": "Le chameau",
+          "correcte": false,
+          "retour": "Le chameau, c'est جَمَل. Et خُبْز ?"
+        },
+        {
+          "texte": "Le fromage",
+          "correcte": false,
+          "retour": "Pas le fromage. Mamie le sort du four…"
+        },
+        {
+          "texte": "La figue",
+          "correcte": false,
+          "retour": "La figue, c'est تِين. Et خُبْز ?"
+        },
+        {
+          "texte": "Les dattes",
+          "correcte": false,
+          "retour": "Les dattes, c'est تَمْر. Et خُبْز ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b20",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Mamie sort le pain du four. Comment dit-on « le pain » en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-10",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-10"
+      ],
+      "reponses": [
+        {
+          "texte": "خُبْز (khoubz)",
+          "correcte": true,
+          "retour": "Bravo ! خُبْز, le pain, avec le point dessus."
+        },
+        {
+          "texte": "حَلِيب (halib)",
+          "correcte": false,
+          "retour": "حَلِيب, c'est le lait. Et le pain ?"
+        },
+        {
+          "texte": "جَمَل (djamal)",
+          "correcte": false,
+          "retour": "جَمَل, c'est le chameau ! Et le pain ?"
+        },
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": false,
+          "retour": "تَمْر, ce sont les dattes. Et le pain ?"
+        },
+        {
+          "texte": "تِين (tine)",
+          "correcte": false,
+          "retour": "تِين, c'est la figue. Et le pain ?"
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et le pain ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b21",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Par quelle lettre commence ce mot ? Il veut dire le pain.",
+      "affiche": "خُبْز",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-11",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-11"
+      ],
+      "reponses": [
+        {
+          "texte": "خ",
+          "correcte": true,
+          "retour": "Bravo ! خُبْز commence par خ, le point dessus."
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج a son point dans le ventre. Regarde où est le point."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح n'a pas de point. Celle-ci en a un !"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou une barque ?"
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "Regarde tout à droite : un crochet ou un bâton ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b22",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans خُبْز, le pain, la première lettre n'a pas de point.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : خُبْز commence par خ, avec son point dessus.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-11",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b23",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le son de ح est un souffle fort, qui vient de la gorge.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Un souffle fort, du milieu de la gorge serrée.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-12",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b24",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "D'où vient le souffle fort de ح ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-12",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-12"
+      ],
+      "reponses": [
+        {
+          "texte": "Du milieu de la gorge serrée",
+          "correcte": true,
+          "retour": "Bravo ! La gorge un peu serrée, et on souffle fort."
+        },
+        {
+          "texte": "Des lèvres bien fermées",
+          "correcte": false,
+          "retour": "Les lèvres ne bougent pas pour ح. Pense à ta gorge."
+        },
+        {
+          "texte": "Du bout de la langue, entre les dents",
+          "correcte": false,
+          "retour": "La langue entre les dents, c'est ث. Pense à ta gorge."
+        },
+        {
+          "texte": "Du nez",
+          "correcte": false,
+          "retour": "Pas du nez. Pense à ta gorge."
+        },
+        {
+          "texte": "Des dents du haut",
+          "correcte": false,
+          "retour": "Pas des dents. Pense à ta gorge."
+        },
+        {
+          "texte": "Du ventre",
+          "correcte": false,
+          "retour": "Pas du ventre. Pense à ta gorge."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b25",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa te demande de dire ح. Que fais-tu avec ton souffle ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-13",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-13"
+      ],
+      "reponses": [
+        {
+          "texte": "Je souffle fort, comme pour faire de la buée",
+          "correcte": true,
+          "retour": "Bravo ! Comme sur une vitre froide."
+        },
+        {
+          "texte": "Je ferme les lèvres",
+          "correcte": false,
+          "retour": "Lèvres fermées, l'air ne passe pas. Pense à la buée !"
+        },
+        {
+          "texte": "Je mets la langue entre les dents",
+          "correcte": false,
+          "retour": "La langue entre les dents, c'est ث. Pense à la buée !"
+        },
+        {
+          "texte": "Je ne souffle pas du tout",
+          "correcte": false,
+          "retour": "Pour ح, il faut souffler. Pense à la buée !"
+        },
+        {
+          "texte": "Je siffle comme un serpent",
+          "correcte": false,
+          "retour": "Pas de sifflement. Pense à la buée !"
+        },
+        {
+          "texte": "Je gonfle mes joues",
+          "correcte": false,
+          "retour": "Pas besoin de gonfler. Pense à la buée !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b26",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 3,
+      "enonce": "Pour dire ح, souffle comme pour faire de la… ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-13",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-13"
+      ],
+      "reponses": [
+        {
+          "texte": "Buée",
+          "correcte": true,
+          "retour": "Bravo ! Comme sur une vitre froide."
+        },
+        {
+          "texte": "Musique",
+          "correcte": false,
+          "retour": "Pas de musique. On souffle sur une vitre froide…"
+        },
+        {
+          "texte": "Bulles",
+          "correcte": false,
+          "retour": "Pas de bulles. On souffle sur une vitre froide…"
+        },
+        {
+          "texte": "Neige",
+          "correcte": false,
+          "retour": "Pas de neige. On souffle sur une vitre froide…"
+        },
+        {
+          "texte": "Fumée",
+          "correcte": false,
+          "retour": "Pas de fumée. On souffle sur une vitre froide…"
+        },
+        {
+          "texte": "Pluie",
+          "correcte": false,
+          "retour": "Pas de pluie. On souffle sur une vitre froide…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b27",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Quelle lettre a un son qui frotte un peu dans la gorge ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-14",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-14"
+      ],
+      "reponses": [
+        {
+          "texte": "خ",
+          "correcte": true,
+          "retour": "Bravo ! خ frotte dans la gorge, comme dans خُبْز."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "ح, c'est un souffle fort, comme la buée. Laquelle frotte ?"
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج ne frotte pas dans la gorge. Pense au pain, خُبْز."
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "Pour ث, la langue va entre les dents. Pense au pain, خُبْز."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب se dit avec les lèvres. Pense au pain, خُبْز."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت se dit avec la langue. Pense au pain, خُبْز."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b28",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète : « ج dans le ventre, ح rien, خ… ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-15",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-15",
+        "fait-arabe-lettres-jim-ha-kha-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Dessus",
+          "correcte": true,
+          "retour": "Bravo ! خ a son point dessus."
+        },
+        {
+          "texte": "Dessous",
+          "correcte": false,
+          "retour": "Dessous ? Regarde bien خ : où est son point ?"
+        },
+        {
+          "texte": "Rien",
+          "correcte": false,
+          "retour": "Rien, c'est ح. Et خ ?"
+        },
+        {
+          "texte": "Dans le ventre",
+          "correcte": false,
+          "retour": "Dans le ventre, c'est ج. Et خ ?"
+        },
+        {
+          "texte": "Deux points",
+          "correcte": false,
+          "retour": "خ a un seul point. Où est-il ?"
+        },
+        {
+          "texte": "Trois points",
+          "correcte": false,
+          "retour": "خ a un seul point. Où est-il ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-jim-ha-kha#b29",
+      "lecon": "arabe-lettres-jim-ha-kha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "« ج dans le ventre, ح rien, خ dessus » : c'est la place des points.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Trois sœurs, et le point change de place.",
+      "fait_principal": "fait-arabe-lettres-jim-ha-kha-15",
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-15"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "arabe-lettres-jim-ha-kha#q": {
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-04"
+      ],
+      "type": "quoi"
+    },
+    "arabe-lettres-jim-ha-kha#r1": {
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-06"
+      ],
+      "type": "sens"
+    },
+    "arabe-lettres-jim-ha-kha#r2": {
+      "faits": [
+        "fait-arabe-lettres-jim-ha-kha-14",
+        "fait-arabe-lettres-jim-ha-kha-10"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+ "questions": [
+  {
+   "id": "sira-04-al-amin#b01",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Dans le Coran, Allah demande de rendre ce qu'on nous a confié.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah demande de rendre ce qu'on nous a confié à son propriétaire.",
+   "fait_principal": "fait-sira-04-al-amin-05",
+   "faits": [
+    "fait-sira-04-al-amin-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-04-al-amin#b02",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Quel mot arabe veut dire : garder ce qu'on nous confie, et le rendre ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-06",
+   "faits": [
+    "fait-sira-04-al-amin-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Amana",
+     "correcte": true,
+     "retour": "Oui ! Amana : garder ce qu'on nous confie, et le rendre."
+    },
+    {
+     "texte": "Sidq",
+     "correcte": false,
+     "retour": "Sidq, c'est dire la vérité. Et garder ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Shukr",
+     "correcte": false,
+     "retour": "Shukr, c'est remercier. Et garder ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Tawba",
+     "correcte": false,
+     "retour": "Tawba, c'est demander pardon. Et garder ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Rahma",
+     "correcte": false,
+     "retour": "Rahma, c'est prendre soin de celui qui est seul. Et garder ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Salam",
+     "correcte": false,
+     "retour": "Salam, c'est la paix. Et garder ce qu'on nous confie ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-04-al-amin#b03",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Un copain te prête son feutre doré pour ton dessin. Tu as fini. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-10",
+   "faits": [
+    "fait-sira-04-al-amin-10",
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui rends son feutre.",
+     "correcte": true,
+     "retour": "Bravo ! Ce qu'on te confie, tu le rends."
+    },
+    {
+     "texte": "Je le garde, il en a d'autres.",
+     "correcte": false,
+     "retour": "Ce feutre est à lui. Que fait-on de ce qu'on nous prête ?"
+    },
+    {
+     "texte": "Je le mets dans ma trousse, sans rien dire.",
+     "correcte": false,
+     "retour": "Ce feutre est à lui. Que fait-on de ce qu'on nous prête ?"
+    },
+    {
+     "texte": "Je le prête à un autre copain.",
+     "correcte": false,
+     "retour": "Il t'a fait confiance à toi. Que fais-tu de son feutre ?"
+    },
+    {
+     "texte": "Je le garde jusqu'à ce qu'il le réclame.",
+     "correcte": false,
+     "retour": "Pourquoi attendre ? Que fait-on de ce qu'on nous prête ?"
+    },
+    {
+     "texte": "Je l'échange contre un de mes feutres.",
+     "correcte": false,
+     "retour": "Il t'a prêté le sien. Que fais-tu de son feutre ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-04-al-amin#b04",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Maman te donne de l'argent pour le pain. Il reste de la monnaie. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-11",
+   "faits": [
+    "fait-sira-04-al-amin-11",
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je rends toute la monnaie à Maman.",
+     "correcte": true,
+     "retour": "Bravo ! Ce qu'on te confie, tu le rends."
+    },
+    {
+     "texte": "J'achète des bonbons avec, sans demander.",
+     "correcte": false,
+     "retour": "Cet argent est à Maman. Que fais-tu de la monnaie ?"
+    },
+    {
+     "texte": "Je garde la monnaie dans ma poche.",
+     "correcte": false,
+     "retour": "Cet argent est à Maman. Que fais-tu de la monnaie ?"
+    },
+    {
+     "texte": "Je rends une partie et je garde le reste.",
+     "correcte": false,
+     "retour": "Tout l'argent est à Maman. Réfléchis encore."
+    },
+    {
+     "texte": "Je dis qu'il n'en restait pas.",
+     "correcte": false,
+     "retour": "Ce ne serait pas la vérité. Que fais-tu de la monnaie ?"
+    },
+    {
+     "texte": "Je la mets dans ma tirelire.",
+     "correcte": false,
+     "retour": "Cet argent est à Maman. Que fais-tu de la monnaie ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-04-al-amin#b05",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "La maîtresse te confie le ballon de la classe. La cloche sonne. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-12",
+   "faits": [
+    "fait-sira-04-al-amin-12",
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je rapporte le ballon en classe.",
+     "correcte": true,
+     "retour": "Bravo ! Ce qu'on te confie, tu le rends."
+    },
+    {
+     "texte": "Je le laisse dans la cour.",
+     "correcte": false,
+     "retour": "Quelqu'un pourrait le prendre. Que fais-tu du ballon ?"
+    },
+    {
+     "texte": "Je le cache pour jouer demain.",
+     "correcte": false,
+     "retour": "Il est à la classe. Que fais-tu du ballon ?"
+    },
+    {
+     "texte": "Je le donne à un grand d'une autre classe.",
+     "correcte": false,
+     "retour": "La maîtresse te l'a confié à toi. Réfléchis encore."
+    },
+    {
+     "texte": "Je le ramène chez moi.",
+     "correcte": false,
+     "retour": "Il est à la classe. Que fais-tu du ballon ?"
+    },
+    {
+     "texte": "Je joue encore un peu, tant pis.",
+     "correcte": false,
+     "retour": "La cloche a sonné. Que fais-tu du ballon ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-04-al-amin#b06",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain te confie son goûter pendant qu'il joue. Tu as faim. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-13",
+   "faits": [
+    "fait-sira-04-al-amin-13",
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde son goûter sans y toucher.",
+     "correcte": true,
+     "retour": "Bravo ! Ce qu'on te confie, tu le gardes."
+    },
+    {
+     "texte": "J'en mange juste un petit bout.",
+     "correcte": false,
+     "retour": "Ce goûter est à lui. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "Je le partage avec les autres.",
+     "correcte": false,
+     "retour": "Partager, c'est bien, mais avec ce qui est à toi. Réfléchis encore."
+    },
+    {
+     "texte": "Je le mange, il ne verra rien.",
+     "correcte": false,
+     "retour": "Ce goûter est à lui. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "Je le pose n'importe où pour aller jouer.",
+     "correcte": false,
+     "retour": "On pourrait le perdre. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "Je goûte pour voir si c'est bon.",
+     "correcte": false,
+     "retour": "Ce goûter est à lui. Que fais-tu de ce qu'on te confie ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-04-al-amin#b07",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Ce qu'on te confie, tu le gardes bien, puis tu le rends.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ce qu'on me confie, je le garde et je le rends.",
+   "fait_principal": "fait-sira-04-al-amin-07",
+   "faits": [
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-04-al-amin#b08",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Avec la clé du voisin, tu peux entrer jouer avec ses affaires.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. La clé sert à arroser les plantes. On ne se sert pas pour soi.",
+   "fait_principal": "fait-sira-04-al-amin-09",
+   "faits": [
+    "fait-sira-04-al-amin-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-04-al-amin#b09",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Un jouet prêté, tu peux le garder s'il te plaît beaucoup.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Un objet prêté, on le rend, même s'il nous plaît.",
+   "fait_principal": "fait-sira-04-al-amin-10",
+   "faits": [
+    "fait-sira-04-al-amin-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-04-al-amin#b10",
+   "lecon": "sira-04-al-amin",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Ce qu'on te confie, que fais-tu à la fin ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-04-al-amin-07",
+   "faits": [
+    "fait-sira-04-al-amin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le rends à son propriétaire",
+     "correcte": true,
+     "retour": "Oui ! Ce qu'on me confie, je le garde et je le rends."
+    },
+    {
+     "texte": "Je le garde pour moi",
+     "correcte": false,
+     "retour": "Ce n'est pas à toi. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je le donne à un copain",
+     "correcte": false,
+     "retour": "Ce n'est pas à toi. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je le cache dans ma chambre",
+     "correcte": false,
+     "retour": "Ce n'est pas à toi. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je l'échange contre un bonbon",
+     "correcte": false,
+     "retour": "Ce n'est pas à toi. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je le laisse à l'école",
+     "correcte": false,
+     "retour": "On pourrait le perdre. Que dit la phrase à retenir ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-04-al-amin#q": {
+   "faits": [
+    "fait-sira-04-al-amin-08",
+    "fait-sira-04-al-amin-05"
+   ],
+   "type": "situation"
+  },
+  "sira-04-al-amin#r1": {
+   "faits": [
+    "fait-sira-04-al-amin-04"
+   ],
+   "type": "qui"
+  },
+  "sira-04-al-amin#r2": {
+   "faits": [
+    "fait-sira-04-al-amin-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

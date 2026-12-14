@@ -1,0 +1,225 @@
+{
+ "questions": [
+  {
+   "id": "croire-les-anges#b01",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ a dit que les anges ont été créés de lumière.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ a dit que les anges ont été créés de lumière.",
+   "fait_principal": "fait-croire-les-anges-01",
+   "faits": [
+    "fait-croire-les-anges-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b02",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Croire aux anges fait partie de notre foi.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le croyant croit en Allah, en Ses anges, en Ses livres et en Ses messagers.",
+   "fait_principal": "fait-croire-les-anges-02",
+   "faits": [
+    "fait-croire-les-anges-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b03",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui apportait le Coran au Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-les-anges-04",
+   "faits": [
+    "fait-croire-les-anges-04"
+   ],
+   "reponses": [
+    {
+     "texte": "L'ange Jibril",
+     "correcte": true,
+     "retour": "Oui ! Jibril apportait le Coran au Prophète ﷺ, avec la permission d'Allah."
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Le Coran venait par un ange : lequel ?"
+    },
+    {
+     "texte": "Son oncle",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Le Coran venait par un ange : lequel ?"
+    },
+    {
+     "texte": "Halima, la nourrice",
+     "correcte": false,
+     "retour": "Ce n'est pas Halima. Le Coran venait par un ange : lequel ?"
+    },
+    {
+     "texte": "Le prophète Ibrahim",
+     "correcte": false,
+     "retour": "Ibrahim est un prophète, mais ce n'est pas lui. Pense à un ange."
+    },
+    {
+     "texte": "Le prophète Moussa",
+     "correcte": false,
+     "retour": "Moussa est un prophète, mais ce n'est pas lui. Pense à un ange."
+    }
+   ]
+  },
+  {
+   "id": "croire-les-anges#b04",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Jibril a apporté le Coran avec la permission d'Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Jibril a apporté le Coran au Prophète ﷺ, avec la permission d'Allah.",
+   "fait_principal": "fait-croire-les-anges-05",
+   "faits": [
+    "fait-croire-les-anges-05",
+    "fait-croire-les-anges-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b05",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Les anges de la nuit et du jour se retrouvent à la prière du 'asr.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils se retrouvent à la prière de l'aube, et à celle du 'asr.",
+   "fait_principal": "fait-croire-les-anges-07",
+   "faits": [
+    "fait-croire-les-anges-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b06",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Les anges qui ont passé la nuit parmi nous remontent ensuite vers Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils remontent, et Allah leur demande comment ils ont laissé Ses serviteurs.",
+   "fait_principal": "fait-croire-les-anges-08",
+   "faits": [
+    "fait-croire-les-anges-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b07",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Allah demande aux anges comment ils ont laissé Ses serviteurs.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah le sait mieux qu'eux, et Il leur pose la question.",
+   "fait_principal": "fait-croire-les-anges-09",
+   "faits": [
+    "fait-croire-les-anges-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-les-anges#b08",
+   "lecon": "croire-les-anges",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "C'est l'heure du 'asr. Papa se prépare pour prier. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-les-anges-11",
+   "faits": [
+    "fait-croire-les-anges-11",
+    "fait-croire-les-anges-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je viens prier à côté de Papa.",
+     "correcte": true,
+     "retour": "Bravo ! Que les anges te trouvent en prière !"
+    },
+    {
+     "texte": "Je continue mon dessin animé.",
+     "correcte": false,
+     "retour": "Le dessin animé peut attendre. Comment veux-tu que les anges te trouvent ?"
+    },
+    {
+     "texte": "Je demande à Papa de prier plus tard.",
+     "correcte": false,
+     "retour": "C'est l'heure du 'asr ! Les anges se retrouvent à cette prière. Que fais-tu ?"
+    },
+    {
+     "texte": "Je vais jouer dans ma chambre.",
+     "correcte": false,
+     "retour": "Le jeu peut attendre un peu. Que disent les anges des croyants au 'asr ?"
+    },
+    {
+     "texte": "Je fais du bruit à côté de Papa.",
+     "correcte": false,
+     "retour": "Papa prie. Et toi, comment veux-tu que les anges te trouvent ?"
+    },
+    {
+     "texte": "Je demande d'abord un goûter.",
+     "correcte": false,
+     "retour": "Le goûter viendra après. Comment veux-tu que les anges te trouvent ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "croire-les-anges#q": {
+   "faits": [
+    "fait-croire-les-anges-10",
+    "fait-croire-les-anges-07"
+   ],
+   "type": "quoi"
+  },
+  "croire-les-anges#r1": {
+   "faits": [
+    "fait-croire-les-anges-01"
+   ],
+   "type": "quoi"
+  },
+  "croire-les-anges#r2": {
+   "faits": [
+    "fait-croire-les-anges-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

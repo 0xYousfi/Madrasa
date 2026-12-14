@@ -1,0 +1,402 @@
+{
+ "questions": [
+  {
+   "id": "sira-01-orphelin#b01",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le grand-père du Prophète ﷺ s'appelait Abd al-Muttalib.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Son grand-père, Abd al-Muttalib, l'a pris avec lui.",
+   "fait_principal": "fait-sira-01-orphelin-03",
+   "faits": [
+    "fait-sira-01-orphelin-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-01-orphelin#b02",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Après son grand-père, qui a protégé le Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-04",
+   "faits": [
+    "fait-sira-01-orphelin-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Son oncle, Abou Talib",
+     "correcte": true,
+     "retour": "Oui ! Plus tard, son oncle Abou Talib l'a protégé."
+    },
+    {
+     "texte": "Son grand-père, Abd al-Muttalib",
+     "correcte": false,
+     "retour": "Le grand-père, c'était avant. Et après lui, qui ?"
+    },
+    {
+     "texte": "Halima, sa nourrice",
+     "correcte": false,
+     "retour": "Halima, c'était quand il était bébé. Et après le grand-père, qui ?"
+    },
+    {
+     "texte": "Le mari de Halima",
+     "correcte": false,
+     "retour": "C'était quand il était bébé. Après le grand-père, qui ?"
+    },
+    {
+     "texte": "Un marchand de La Mecque",
+     "correcte": false,
+     "retour": "C'était quelqu'un de sa famille : son oncle. Comment s'appelait-il ?"
+    },
+    {
+     "texte": "Un berger du désert",
+     "correcte": false,
+     "retour": "C'était quelqu'un de sa famille : son oncle. Comment s'appelait-il ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-01-orphelin#b03",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Abou Talib était l'oncle du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Son oncle Abou Talib l'a protégé.",
+   "fait_principal": "fait-sira-01-orphelin-04",
+   "faits": [
+    "fait-sira-01-orphelin-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-01-orphelin#b04",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a parlé de celui qui s'occupe d'un orphelin. Il sera près de lui au Paradis.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Qui s'occupe d'un orphelin sera près du Prophète ﷺ au Paradis.",
+   "fait_principal": "fait-sira-01-orphelin-06",
+   "faits": [
+    "fait-sira-01-orphelin-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-01-orphelin#b05",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À la cantine, un enfant mange tout seul. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-10",
+   "faits": [
+    "fait-sira-01-orphelin-10",
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'invite à manger à notre table.",
+     "correcte": true,
+     "retour": "Bravo ! Celui qui est seul, tu vas vers lui."
+    },
+    {
+     "texte": "Je fais semblant de ne pas le voir.",
+     "correcte": false,
+     "retour": "Il est seul. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "J'attends qu'il vienne me demander.",
+     "correcte": false,
+     "retour": "Il n'ose peut-être pas. Qui peut faire le premier pas ?"
+    },
+    {
+     "texte": "Je garde la place libre pour mon copain.",
+     "correcte": false,
+     "retour": "Ton copain n'est pas seul. Et cet enfant ?"
+    },
+    {
+     "texte": "Je rigole de lui avec les copains.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je mange vite pour aller jouer.",
+     "correcte": false,
+     "retour": "Et l'enfant seul ? Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-01-orphelin#b06",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au parc, un enfant joue seul. Tes copains t'appellent. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-11",
+   "faits": [
+    "fait-sira-01-orphelin-11",
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je propose à l'enfant seul de venir jouer avec nous.",
+     "correcte": true,
+     "retour": "Bravo ! Tu vas vers celui qui est seul."
+    },
+    {
+     "texte": "Je pars avec mes copains, sans un mot.",
+     "correcte": false,
+     "retour": "Et l'enfant seul ? Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je le regarde de loin.",
+     "correcte": false,
+     "retour": "Regarder ne suffit pas. Qui peut faire le premier pas ?"
+    },
+    {
+     "texte": "Je dis à mes copains : on ne le prend pas.",
+     "correcte": false,
+     "retour": "Il resterait seul. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je lui prends sa pelle et je pars.",
+     "correcte": false,
+     "retour": "Sa pelle est à lui. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "J'attends qu'il pleure pour y aller.",
+     "correcte": false,
+     "retour": "Pourquoi attendre ? Qui peut faire le premier pas ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-01-orphelin#b07",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Vous jouez au ballon. Un enfant regarde de loin, tout seul. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-12",
+   "faits": [
+    "fait-sira-01-orphelin-12",
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui fais une place dans l'équipe.",
+     "correcte": true,
+     "retour": "Bravo ! Tu vas vers celui qui est seul."
+    },
+    {
+     "texte": "On continue : l'équipe est déjà complète.",
+     "correcte": false,
+     "retour": "Il reste seul. N'y a-t-il pas une petite place ?"
+    },
+    {
+     "texte": "Je lui dis qu'il est trop petit.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je fais comme si je ne le voyais pas.",
+     "correcte": false,
+     "retour": "Il est seul. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je lui dis d'attendre la fin du match.",
+     "correcte": false,
+     "retour": "Il resterait seul longtemps. Qui peut faire le premier pas ?"
+    },
+    {
+     "texte": "Je lance le ballon loin de lui.",
+     "correcte": false,
+     "retour": "Ce n'est pas gentil. Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-01-orphelin#b08",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Dans la cour, un enfant est assis seul. Il a l'air triste. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-13",
+   "faits": [
+    "fait-sira-01-orphelin-13",
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je vais vers lui et je lui parle doucement.",
+     "correcte": true,
+     "retour": "Bravo ! Celui qui est seul, tu vas vers lui."
+    },
+    {
+     "texte": "Je passe à côté sans m'arrêter.",
+     "correcte": false,
+     "retour": "Il est seul et triste. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je rigole avec les copains en le regardant.",
+     "correcte": false,
+     "retour": "Ça lui ferait encore plus de peine. Réfléchis encore."
+    },
+    {
+     "texte": "J'attends qu'un autre enfant y aille.",
+     "correcte": false,
+     "retour": "Et si personne n'y va ? Qui peut faire le premier pas ?"
+    },
+    {
+     "texte": "Je lui dis d'arrêter de faire la tête.",
+     "correcte": false,
+     "retour": "Il est triste. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je cours jouer, il ira mieux tout seul.",
+     "correcte": false,
+     "retour": "Il est seul. Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-01-orphelin#b09",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Quand un enfant est seul, tu peux aller vers lui.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Celui qui est seul, on va vers lui.",
+   "fait_principal": "fait-sira-01-orphelin-07",
+   "faits": [
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-01-orphelin#b10",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Un enfant est seul. Il vaut mieux attendre qu'il vienne te parler.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Il n'ose peut-être pas : c'est toi qui fais le premier pas.",
+   "fait_principal": "fait-sira-01-orphelin-09",
+   "faits": [
+    "fait-sira-01-orphelin-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-01-orphelin#b11",
+   "lecon": "sira-01-orphelin",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Selon la phrase à retenir, que fais-tu pour celui qui est seul ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-01-orphelin-07",
+   "faits": [
+    "fait-sira-01-orphelin-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je vais vers lui",
+     "correcte": true,
+     "retour": "Oui ! Celui qui est seul, je vais vers lui."
+    },
+    {
+     "texte": "Je passe mon chemin",
+     "correcte": false,
+     "retour": "Il resterait seul. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je le regarde de loin",
+     "correcte": false,
+     "retour": "Regarder ne suffit pas. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "J'attends qu'il vienne",
+     "correcte": false,
+     "retour": "Il n'ose peut-être pas. Qui fait le premier pas ?"
+    },
+    {
+     "texte": "Je me moque de lui",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas le voir",
+     "correcte": false,
+     "retour": "Il resterait seul. Que dit la phrase à retenir ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-01-orphelin#q": {
+   "faits": [
+    "fait-sira-01-orphelin-08",
+    "fait-sira-01-orphelin-07"
+   ],
+   "type": "situation"
+  },
+  "sira-01-orphelin#r1": {
+   "faits": [
+    "fait-sira-01-orphelin-03"
+   ],
+   "type": "qui"
+  },
+  "sira-01-orphelin#r2": {
+   "faits": [
+    "fait-sira-01-orphelin-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

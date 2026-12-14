@@ -1,0 +1,347 @@
+{
+  "questions": [
+    {
+      "id": "pratique-01-pourquoi-ablutions#b01",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Les ablutions se font avec de l'eau.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Pour les ablutions, on se lave avec de l'eau.",
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-03",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b02",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans les ablutions, quelle partie du corps lave-t-on ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-05",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Le visage",
+          "correcte": true,
+          "retour": "Oui ! Dans les ablutions, on lave le visage."
+        },
+        {
+          "texte": "Le dos",
+          "correcte": false,
+          "retour": "Le dos n'est pas lavé dans les ablutions. Pense à Papa devant le robinet."
+        },
+        {
+          "texte": "Le ventre",
+          "correcte": false,
+          "retour": "Le ventre n'est pas lavé dans les ablutions. Que lave Papa avant de prier ?"
+        },
+        {
+          "texte": "Les genoux",
+          "correcte": false,
+          "retour": "Les genoux ne sont pas lavés dans les ablutions. Cherche encore."
+        },
+        {
+          "texte": "Les épaules",
+          "correcte": false,
+          "retour": "Les épaules ne sont pas lavées dans les ablutions. Cherche encore."
+        },
+        {
+          "texte": "Les cuisses",
+          "correcte": false,
+          "retour": "Les cuisses ne sont pas lavées dans les ablutions. Que lave Papa avant de prier ?"
+        }
+      ]
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b03",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Dans les ablutions, jusqu'où lave-t-on les bras ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-06",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Jusqu'aux coudes",
+          "correcte": true,
+          "retour": "Oui ! On lave les mains et les bras jusqu'aux coudes."
+        },
+        {
+          "texte": "Jusqu'aux poignets",
+          "correcte": false,
+          "retour": "Plus haut que les poignets ! Jusqu'où va l'eau sur le bras ?"
+        },
+        {
+          "texte": "Seulement les doigts",
+          "correcte": false,
+          "retour": "Pas seulement les doigts. Jusqu'où va l'eau sur le bras ?"
+        },
+        {
+          "texte": "Seulement les paumes",
+          "correcte": false,
+          "retour": "Pas seulement les paumes. Jusqu'où va l'eau sur le bras ?"
+        },
+        {
+          "texte": "Seulement les ongles",
+          "correcte": false,
+          "retour": "Pas seulement les ongles. Jusqu'où va l'eau sur le bras ?"
+        },
+        {
+          "texte": "Seulement le dos de la main",
+          "correcte": false,
+          "retour": "Pas seulement la main. Jusqu'où va l'eau sur le bras ?"
+        }
+      ]
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b04",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans les ablutions, on lave les pieds jusqu'aux chevilles.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah l'a dit dans la sourate al-Ma'ida : les pieds, jusqu'aux chevilles.",
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-08",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-08",
+        "fait-pratique-01-pourquoi-ablutions-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b05",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Dans les ablutions, que fait-on sur la tête ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-07",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-07"
+      ],
+      "reponses": [
+        {
+          "texte": "On passe les mains mouillées",
+          "correcte": true,
+          "retour": "Oui ! On passe les mains mouillées sur la tête."
+        },
+        {
+          "texte": "On la sèche avec une serviette",
+          "correcte": false,
+          "retour": "Pas de serviette ici. Que fait-on avec les mains mouillées ?"
+        },
+        {
+          "texte": "On met du parfum",
+          "correcte": false,
+          "retour": "Le parfum ne fait pas partie des ablutions. Pense aux mains mouillées."
+        },
+        {
+          "texte": "On met un bonnet",
+          "correcte": false,
+          "retour": "Le bonnet ne fait pas partie des ablutions. Pense aux mains mouillées."
+        },
+        {
+          "texte": "On la frotte avec du savon",
+          "correcte": false,
+          "retour": "Pas de savon ici. Que fait-on avec les mains mouillées ?"
+        },
+        {
+          "texte": "On se coiffe avec un peigne",
+          "correcte": false,
+          "retour": "Le peigne ne fait pas partie des ablutions. Pense aux mains mouillées."
+        }
+      ]
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b06",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "C'est l'heure de prier avec Papa. Tu n'as pas fait tes ablutions. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-13",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-13",
+        "fait-pratique-01-pourquoi-ablutions-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Je fais d'abord mes ablutions.",
+          "correcte": true,
+          "retour": "Bravo ! Avant de prier, on fait ses ablutions."
+        },
+        {
+          "texte": "Je prie tout de suite, sans ablutions.",
+          "correcte": false,
+          "retour": "Attends un peu. Que fait-on avant de prier ?"
+        },
+        {
+          "texte": "Je me lave seulement les mains.",
+          "correcte": false,
+          "retour": "Les mains, c'est un début. Que fait-on en entier avant de prier ?"
+        },
+        {
+          "texte": "Je mets du parfum, puis je prie.",
+          "correcte": false,
+          "retour": "Le parfum sent bon, mais que fait-on avant de prier ?"
+        },
+        {
+          "texte": "Je change juste de pull.",
+          "correcte": false,
+          "retour": "Un pull propre, c'est bien. Mais que fait-on avant de prier ?"
+        },
+        {
+          "texte": "Je bois un verre d'eau.",
+          "correcte": false,
+          "retour": "Boire, ce n'est pas se laver. Que fait-on avant de prier ?"
+        }
+      ]
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b07",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a enseigné que les fautes partent avec l'eau des ablutions.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète ﷺ a enseigné que les fautes partent avec l'eau des ablutions.",
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-10",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b08",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans quelle sourate Allah a-t-Il enseigné les ablutions ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-04",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Al-Ma'ida",
+          "correcte": true,
+          "retour": "Oui ! C'est dans la sourate al-Ma'ida."
+        },
+        {
+          "texte": "Al-Fatiha",
+          "correcte": false,
+          "retour": "Al-Fatiha ouvre le Coran, mais les ablutions sont dans une autre sourate."
+        },
+        {
+          "texte": "Al-Ikhlas",
+          "correcte": false,
+          "retour": "Al-Ikhlas parle d'Allah l'Unique. Les ablutions sont dans une autre sourate."
+        },
+        {
+          "texte": "An-Nas",
+          "correcte": false,
+          "retour": "Ce n'est pas an-Nas. Souviens-toi du nom dit dans la leçon."
+        },
+        {
+          "texte": "Al-Falaq",
+          "correcte": false,
+          "retour": "Ce n'est pas al-Falaq. Souviens-toi du nom dit dans la leçon."
+        },
+        {
+          "texte": "Al-Kawthar",
+          "correcte": false,
+          "retour": "Ce n'est pas al-Kawthar. Souviens-toi du nom dit dans la leçon."
+        }
+      ]
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b09",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans le verset des ablutions, Allah dit qu'Il veut nous purifier.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Dans la sourate al-Ma'ida, Allah dit qu'Il veut nous purifier.",
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-12",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-12",
+        "fait-pratique-01-pourquoi-ablutions-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "pratique-01-pourquoi-ablutions#b10",
+      "lecon": "pratique-01-pourquoi-ablutions",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "En arabe, les ablutions s'appellent le wudu'.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Les ablutions, en arabe, c'est le wudu'.",
+      "fait_principal": "fait-pratique-01-pourquoi-ablutions-01",
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-01"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "pratique-01-pourquoi-ablutions#q": {
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-11",
+        "fait-pratique-01-pourquoi-ablutions-10"
+      ],
+      "type": "pourquoi"
+    },
+    "pratique-01-pourquoi-ablutions#r1": {
+      "faits": [
+        "fait-pratique-01-pourquoi-ablutions-01"
+      ],
+      "type": "sens"
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+ "questions": [
+  {
+   "id": "coran-nouh-arche#b01",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a envoyé le prophète Nouh à son peuple.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah a envoyé Nouh à son peuple, il y a très longtemps.",
+   "fait_principal": "fait-coran-nouh-arche-01",
+   "faits": [
+    "fait-coran-nouh-arche-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b02",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Nouh a appelé son peuple à adorer Allah seul.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Nouh leur a demandé de n'adorer qu'Allah.",
+   "fait_principal": "fait-coran-nouh-arche-02",
+   "faits": [
+    "fait-coran-nouh-arche-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b03",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Nouh est resté très, très longtemps parmi son peuple.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Pendant très, très longtemps, il les a appelés à adorer Allah.",
+   "fait_principal": "fait-coran-nouh-arche-03",
+   "faits": [
+    "fait-coran-nouh-arche-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b04",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "C'est Allah qui a demandé à Nouh de construire l'arche.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah lui a demandé de construire un grand bateau : l'arche.",
+   "fait_principal": "fait-coran-nouh-arche-05",
+   "faits": [
+    "fait-coran-nouh-arche-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b05",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Dans l'histoire de Nouh, qu'est-ce que l'arche ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-06",
+   "faits": [
+    "fait-coran-nouh-arche-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Un grand bateau",
+     "correcte": true,
+     "retour": "Oui ! L'arche est le grand bateau que Nouh a construit."
+    },
+    {
+     "texte": "Une grande maison",
+     "correcte": false,
+     "retour": "Ce n'est pas une maison. Où Nouh est-il monté quand l'eau est venue ?"
+    },
+    {
+     "texte": "Un arc-en-ciel",
+     "correcte": false,
+     "retour": "Les mots se ressemblent, mais non ! Où Nouh est-il monté quand l'eau est venue ?"
+    },
+    {
+     "texte": "Une haute tour",
+     "correcte": false,
+     "retour": "Ce n'est pas une tour. Où Nouh est-il monté quand l'eau est venue ?"
+    },
+    {
+     "texte": "Un grand pont",
+     "correcte": false,
+     "retour": "Ce n'est pas un pont. Où Nouh est-il monté quand l'eau est venue ?"
+    },
+    {
+     "texte": "Une grotte",
+     "correcte": false,
+     "retour": "Ce n'est pas une grotte. Où Nouh est-il monté quand l'eau est venue ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b06",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Que faisaient les notables qui passaient près de Nouh et de l'arche ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-07",
+   "faits": [
+    "fait-coran-nouh-arche-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Ils se moquaient de lui.",
+     "correcte": true,
+     "retour": "Oui. Ils se moquaient, et Nouh a continué à construire."
+    },
+    {
+     "texte": "Ils l'aidaient à construire.",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Ils n'aidaient pas Nouh : que faisaient-ils ?"
+    },
+    {
+     "texte": "Ils lui apportaient du bois.",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Ils n'aidaient pas Nouh : que faisaient-ils ?"
+    },
+    {
+     "texte": "Ils lui donnaient à manger.",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Que faisaient les gens qui passaient ?"
+    },
+    {
+     "texte": "Ils le remerciaient.",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Que faisaient les gens qui passaient ?"
+    },
+    {
+     "texte": "Ils montaient dans l'arche.",
+     "correcte": false,
+     "retour": "Pas eux. Que faisaient les gens qui passaient près de l'arche ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b07",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Même quand on se moquait de lui, Nouh a continué à construire l'arche.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a continué, et Allah l'a sauvé avec les croyants.",
+   "fait_principal": "fait-coran-nouh-arche-08",
+   "faits": [
+    "fait-coran-nouh-arche-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b08",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 2,
+   "enonce": "Au temps de Nouh, d'où est venue l'eau ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-09",
+   "faits": [
+    "fait-coran-nouh-arche-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Du ciel et de la terre",
+     "correcte": true,
+     "retour": "Oui ! L'eau est tombée du ciel, et des sources ont jailli de la terre."
+    },
+    {
+     "texte": "Seulement de la mer",
+     "correcte": false,
+     "retour": "Pas seulement. Le Coran parle de deux endroits : lesquels ?"
+    },
+    {
+     "texte": "D'une seule rivière",
+     "correcte": false,
+     "retour": "Pas d'une rivière. Le Coran parle de deux endroits : lesquels ?"
+    },
+    {
+     "texte": "D'un grand lac",
+     "correcte": false,
+     "retour": "Pas d'un lac. Le Coran parle de deux endroits : lesquels ?"
+    },
+    {
+     "texte": "D'un puits du village",
+     "correcte": false,
+     "retour": "Pas d'un puits. Le Coran parle de deux endroits : lesquels ?"
+    },
+    {
+     "texte": "De la neige des montagnes",
+     "correcte": false,
+     "retour": "Pas de la neige. Le Coran parle de deux endroits : lesquels ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b09",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Allah a dit à Nouh de faire monter un couple de chaque espèce.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un couple de chaque espèce d'animaux est monté dans l'arche.",
+   "fait_principal": "fait-coran-nouh-arche-10",
+   "faits": [
+    "fait-coran-nouh-arche-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b10",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a sauvé Nouh et les gens de l'arche.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah a sauvé Nouh et les croyants qui étaient avec lui.",
+   "fait_principal": "fait-coran-nouh-arche-12",
+   "faits": [
+    "fait-coran-nouh-arche-12",
+    "fait-coran-nouh-arche-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-nouh-arche#b11",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu apprends le vélo. Tu tombes, et tes cousins rigolent. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-13",
+   "faits": [
+    "fait-coran-nouh-arche-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Je remonte sur le vélo et je continue.",
+     "correcte": true,
+     "retour": "Bravo ! Même si on se moque, tu continues, comme Nouh."
+    },
+    {
+     "texte": "Je range le vélo pour toujours.",
+     "correcte": false,
+     "retour": "Tomber, c'est normal quand on apprend. Qu'a fait Nouh malgré les moqueries ?"
+    },
+    {
+     "texte": "Je rentre bouder à la maison.",
+     "correcte": false,
+     "retour": "Bouder n'apprend pas le vélo. Qu'a fait Nouh malgré les moqueries ?"
+    },
+    {
+     "texte": "Je dis que le vélo est cassé.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Qu'a fait Nouh malgré les moqueries ?"
+    },
+    {
+     "texte": "J'attends l'été prochain pour réessayer.",
+     "correcte": false,
+     "retour": "Tu peux réessayer maintenant ! Qu'a fait Nouh malgré les moqueries ?"
+    },
+    {
+     "texte": "Je ne veux plus jamais en faire.",
+     "correcte": false,
+     "retour": "Tomber, c'est normal quand on apprend. Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b12",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ton puzzle est difficile. Tu as envie d'abandonner. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-14",
+   "faits": [
+    "fait-coran-nouh-arche-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Je continue jusqu'à la fin.",
+     "correcte": true,
+     "retour": "Bravo ! Tu continues, même quand c'est difficile."
+    },
+    {
+     "texte": "Je jette les pièces dans la boîte.",
+     "correcte": false,
+     "retour": "Le puzzle n'est pas fini ! Que fais-tu quand c'est difficile ?"
+    },
+    {
+     "texte": "Je demande à Papa de le finir pour moi.",
+     "correcte": false,
+     "retour": "Papa peut t'aider un peu, mais qui le termine ?"
+    },
+    {
+     "texte": "Je dis que ce puzzle est nul.",
+     "correcte": false,
+     "retour": "Il est juste difficile. Que fais-tu quand c'est difficile ?"
+    },
+    {
+     "texte": "J'allume un dessin animé à la place.",
+     "correcte": false,
+     "retour": "Le puzzle attend encore. Que fais-tu quand c'est difficile ?"
+    },
+    {
+     "texte": "Je cache le puzzle sous le lit.",
+     "correcte": false,
+     "retour": "Le cacher ne le finit pas. Que fais-tu quand c'est difficile ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b13",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu récites une sourate et tu te trompes. Un copain rigole. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-15",
+   "faits": [
+    "fait-coran-nouh-arche-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Je recommence et je continue d'apprendre.",
+     "correcte": true,
+     "retour": "Bravo ! Même si on rit, tu continues."
+    },
+    {
+     "texte": "J'arrête d'apprendre cette sourate.",
+     "correcte": false,
+     "retour": "Se tromper, c'est normal. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je ne récite plus devant personne.",
+     "correcte": false,
+     "retour": "Tu peux continuer, même si on rit. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je dis que la sourate est trop dure.",
+     "correcte": false,
+     "retour": "Elle s'apprend petit à petit. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je pars jouer ailleurs.",
+     "correcte": false,
+     "retour": "La sourate t'attend. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "J'apprends seulement quand personne n'écoute.",
+     "correcte": false,
+     "retour": "Tu peux continuer, même si on rit. Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-nouh-arche#b14",
+   "lecon": "coran-nouh-arche",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire le mot sabr ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-nouh-arche-16",
+   "faits": [
+    "fait-coran-nouh-arche-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Continuer avec patience",
+     "correcte": true,
+     "retour": "Oui ! Le sabr, c'est continuer avec patience, comme Nouh."
+    },
+    {
+     "texte": "Remercier",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'a fait Nouh pendant qu'on se moquait de lui ?"
+    },
+    {
+     "texte": "Partager",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'a fait Nouh pendant qu'on se moquait de lui ?"
+    },
+    {
+     "texte": "Pardonner",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'a fait Nouh pendant qu'on se moquait de lui ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'a fait Nouh pendant qu'on se moquait de lui ?"
+    },
+    {
+     "texte": "Parler doucement",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'a fait Nouh pendant qu'on se moquait de lui ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-nouh-arche#q": {
+   "faits": [
+    "fait-coran-nouh-arche-08",
+    "fait-coran-nouh-arche-07"
+   ],
+   "type": "quoi"
+  },
+  "coran-nouh-arche#r1": {
+   "faits": [
+    "fait-coran-nouh-arche-11",
+    "fait-coran-nouh-arche-10"
+   ],
+   "type": "qui"
+  },
+  "coran-nouh-arche#r2": {
+   "faits": [
+    "fait-coran-nouh-arche-04"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

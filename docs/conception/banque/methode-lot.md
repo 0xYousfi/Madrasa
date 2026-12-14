@@ -18,8 +18,10 @@
 - Réserve **révision** seulement. La question « leçon » ne change pas.
 - La bonne réponse se lit dans le fait principal ; rien d'ajouté, ni dans l'énoncé ni dans les retours.
 - Clé unique **(fait principal, type)** dans toute la banque, y compris avec les questions existantes de la leçon (`<lecon>#q`, `#r1`… : leur type est dans `supabase/donnees/0001_existant.sql`, à corriger dans `rattacher` s'il est mal deviné).
-- Pas de répétition : énoncé proche **et** même bonne réponse qu'une autre question (de cette leçon ou d'une autre).
+- Pas de répétition : énoncé proche **et** même bonne réponse qu'une autre question (de cette leçon ou d'une autre). Compare avec les lots déjà écrits (`docs/conception/banque/lots/*/questions.json`), les révisions de toutes les leçons et `assets/arabe/questions.json` (même calcul que la base : trigrammes, énoncé ≥ 0,45 et réponse ≥ 0,5).
 - Choix : 1 bonne réponse et 5 ou 6 mauvaises, chacune avec son retour (une piste) ; plausibles, même nature, jamais à moitié vraies, jamais absurdes.
+- **Une mauvaise réponse ne commence jamais par « D'après le Coran / Allah / le Prophète ﷺ » suivi d'une chose fausse** (décision du 14 décembre). Sur Allah, les prophètes et le Coran, préférer le vrai/faux VRAI ou une situation où l'enfant agit ; plus de 25 % de vrai-faux y est accepté.
+- **Questions existantes de la leçon** (`#q`, `#r1`…) : si l'une enfreint ces règles, ne la modifie pas ; propose sa réécriture dans `notes.md` (texte complet, au format de la leçon).
 - **Jamais de mauvaise réponse qui prête au Prophète ﷺ, à un prophète ou à Allah une parole ou un enseignement faux**, ni rien d'indigne. Vrai/faux « faux » : seulement sur des conduites ou des détails neutres, jamais une phrase fausse sur Allah.
 - Énoncé autonome ; 15 mots par phrase au plus (niveaux 1-5) ; tutoiement ; aucun accord de genre pour l'enfant ; famille = Papa, Maman, Papi, Mamie ; ﷺ après le nom du Prophète ; rien qui fait peur.
 - Difficultés 1, 2, 3 à peu près par tiers. Types du niveau (tableau de `pedagogue.md`). Plus de 25 % d'un type accepté pour les leçons de conduite.

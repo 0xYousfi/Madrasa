@@ -1,0 +1,370 @@
+{
+ "questions": [
+  {
+   "id": "creation-eau-vie#b01",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a fait de l'eau toute chose vivante.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran le dit : Allah a fait de l'eau toute chose vivante.",
+   "fait_principal": "fait-creation-eau-vie-01",
+   "faits": [
+    "fait-creation-eau-vie-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b02",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "C'est Allah qui fait descendre du ciel l'eau que nous buvons.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah fait descendre la pluie : avec elle, on boit.",
+   "fait_principal": "fait-creation-eau-vie-02",
+   "faits": [
+    "fait-creation-eau-vie-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b03",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Grâce à l'eau du ciel, les plantes poussent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Avec l'eau de pluie, Allah fait pousser les plantes.",
+   "fait_principal": "fait-creation-eau-vie-03",
+   "faits": [
+    "fait-creation-eau-vie-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b04",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Coran cite les oliviers et les palmiers parmi ce que l'eau fait pousser.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah fait pousser les oliviers, les palmiers, les vignes et des fruits.",
+   "fait_principal": "fait-creation-eau-vie-04",
+   "faits": [
+    "fait-creation-eau-vie-04",
+    "fait-creation-eau-vie-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b05",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Allah redonne la vie à la terre sèche.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran nous invite à regarder comment Allah redonne vie à la terre.",
+   "fait_principal": "fait-creation-eau-vie-05",
+   "faits": [
+    "fait-creation-eau-vie-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b06",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "La terre qui reprend vie montre la miséricorde d'Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran dit : regarde les effets de la miséricorde d'Allah.",
+   "fait_principal": "fait-creation-eau-vie-06",
+   "faits": [
+    "fait-creation-eau-vie-06",
+    "fait-creation-eau-vie-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "creation-eau-vie#b07",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu te savonnes les mains, et le robinet coule. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-creation-eau-vie-10",
+   "faits": [
+    "fait-creation-eau-vie-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ferme le robinet pendant que je savonne.",
+     "correcte": true,
+     "retour": "Bravo ! L'eau est un cadeau : tu ne la gaspilles pas."
+    },
+    {
+     "texte": "Je laisse couler : c'est plus rapide.",
+     "correcte": false,
+     "retour": "L'eau coule pour rien pendant ce temps. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "J'ouvre encore plus le robinet.",
+     "correcte": false,
+     "retour": "Encore plus d'eau perdue ! L'eau est un cadeau. Que faire ?"
+    },
+    {
+     "texte": "Je joue avec l'eau qui coule.",
+     "correcte": false,
+     "retour": "Jouer avec l'eau qui coule, c'est la gaspiller. Que faire ?"
+    },
+    {
+     "texte": "Je laisse couler pour la personne suivante.",
+     "correcte": false,
+     "retour": "Elle ouvrira le robinet elle-même. Que faire de l'eau qui coule pour rien ?"
+    },
+    {
+     "texte": "Je chante une chanson, robinet ouvert.",
+     "correcte": false,
+     "retour": "Chanter, oui ! Mais l'eau coule pour rien. Que faire ?"
+    }
+   ]
+  },
+  {
+   "id": "creation-eau-vie#b08",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu as un peu soif. Que mets-tu dans ton verre ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-creation-eau-vie-11",
+   "faits": [
+    "fait-creation-eau-vie-11"
+   ],
+   "reponses": [
+    {
+     "texte": "L'eau que je vais boire, pas plus.",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends ce que tu vas boire : rien n'est gaspillé."
+    },
+    {
+     "texte": "Un verre plein, même si je ne le finis pas.",
+     "correcte": false,
+     "retour": "Et le reste ? Il partira dans l'évier. Combien d'eau prendre ?"
+    },
+    {
+     "texte": "Beaucoup d'eau, et je jette le reste.",
+     "correcte": false,
+     "retour": "Jeter l'eau, c'est la gaspiller. Combien d'eau prendre ?"
+    },
+    {
+     "texte": "Trois verres d'un coup, pour être sûr.",
+     "correcte": false,
+     "retour": "C'est beaucoup pour un peu de soif ! Combien d'eau prendre ?"
+    },
+    {
+     "texte": "De l'eau jusqu'à ce que le verre déborde.",
+     "correcte": false,
+     "retour": "L'eau qui déborde est perdue. Combien d'eau prendre ?"
+    },
+    {
+     "texte": "Je laisse couler longtemps avant de remplir.",
+     "correcte": false,
+     "retour": "L'eau coule pour rien pendant ce temps. Combien d'eau prendre ?"
+    }
+   ]
+  },
+  {
+   "id": "creation-eau-vie#b09",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu fais tes ablutions avec Papa. Comment utilises-tu l'eau ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-creation-eau-vie-12",
+   "faits": [
+    "fait-creation-eau-vie-12",
+    "fait-creation-eau-vie-07"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en prends peu, comme le Prophète ﷺ.",
+     "correcte": true,
+     "retour": "Bravo ! Le Prophète ﷺ faisait ses ablutions avec très peu d'eau."
+    },
+    {
+     "texte": "J'ouvre le robinet à fond.",
+     "correcte": false,
+     "retour": "C'est beaucoup d'eau ! Comment faisait le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Je laisse couler entre chaque geste.",
+     "correcte": false,
+     "retour": "L'eau coule pour rien entre les gestes. Comment faisait le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Je m'éclabousse pour jouer.",
+     "correcte": false,
+     "retour": "Les ablutions, ce n'est pas un jeu d'eau. Comment faisait le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Je remplis le lavabo jusqu'en haut.",
+     "correcte": false,
+     "retour": "C'est beaucoup trop d'eau ! Comment faisait le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Je laisse couler pendant que je parle.",
+     "correcte": false,
+     "retour": "L'eau coule pour rien pendant ce temps. Comment faisait le Prophète ﷺ ?"
+    }
+   ]
+  },
+  {
+   "id": "creation-eau-vie#b10",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Il fait chaud. Tu bois un grand verre d'eau fraîche. Que fais-tu ensuite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-creation-eau-vie-13",
+   "faits": [
+    "fait-creation-eau-vie-13",
+    "fait-creation-eau-vie-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Je remercie Allah pour cette eau.",
+     "correcte": true,
+     "retour": "Bravo ! L'eau est un cadeau d'Allah : tu L'en remercies."
+    },
+    {
+     "texte": "Je repars jouer sans rien dire.",
+     "correcte": false,
+     "retour": "Cette eau fraîche est un cadeau. Qui peux-tu remercier ?"
+    },
+    {
+     "texte": "Je dis qu'elle n'est pas assez froide.",
+     "correcte": false,
+     "retour": "Elle t'a fait du bien ! Qui peux-tu remercier pour cette eau ?"
+    },
+    {
+     "texte": "Je demande un jus à la place.",
+     "correcte": false,
+     "retour": "L'eau t'a déjà fait du bien. Qui peux-tu remercier ?"
+    },
+    {
+     "texte": "Je verse le reste dans l'évier.",
+     "correcte": false,
+     "retour": "Ce serait gaspiller. Et qui peux-tu remercier pour cette eau ?"
+    },
+    {
+     "texte": "Je renverse le verre pour rire.",
+     "correcte": false,
+     "retour": "Ce serait gaspiller. Et qui peux-tu remercier pour cette eau ?"
+    }
+   ]
+  },
+  {
+   "id": "creation-eau-vie#b11",
+   "lecon": "creation-eau-vie",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "À l'école, un robinet coule, et personne ne le ferme. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-creation-eau-vie-14",
+   "faits": [
+    "fait-creation-eau-vie-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le ferme.",
+     "correcte": true,
+     "retour": "Bravo ! L'eau est un cadeau : tu ne la laisses pas couler pour rien."
+    },
+    {
+     "texte": "Je le laisse : ce n'est pas le mien.",
+     "correcte": false,
+     "retour": "L'eau coule pour rien, même à l'école. Que peux-tu faire ?"
+    },
+    {
+     "texte": "J'attends qu'un autre le ferme.",
+     "correcte": false,
+     "retour": "Et si personne ne le fait ? Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je joue avec l'eau qui coule.",
+     "correcte": false,
+     "retour": "Jouer avec l'eau qui coule, c'est la gaspiller. Que faire ?"
+    },
+    {
+     "texte": "Je l'ouvre encore plus.",
+     "correcte": false,
+     "retour": "Encore plus d'eau perdue ! Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je pars sans regarder.",
+     "correcte": false,
+     "retour": "L'eau continue de couler pour rien. Que peux-tu faire ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "creation-eau-vie#q": {
+   "faits": [
+    "fait-creation-eau-vie-09"
+   ],
+   "type": "situation"
+  },
+  "creation-eau-vie#r1": {
+   "faits": [
+    "fait-creation-eau-vie-01"
+   ],
+   "type": "quoi"
+  },
+  "creation-eau-vie#r2": {
+   "faits": [
+    "fait-creation-eau-vie-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

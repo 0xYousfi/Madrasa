@@ -1,0 +1,584 @@
+{
+  "questions": [
+    {
+      "id": "bon-caractere-aider-maison#b01",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "À qui a-t-on demandé ce que faisait le Prophète ﷺ chez lui ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-03",
+      "faits": [
+        "fait-bon-caractere-aider-maison-03",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "À 'Aïcha",
+          "correcte": true,
+          "retour": "Oui ! 'Aïcha a raconté qu'il aidait sa famille."
+        },
+        {
+          "texte": "À Halima",
+          "correcte": false,
+          "retour": "Ce n'est pas Halima. Qui a raconté la vie du Prophète ﷺ à la maison ?"
+        },
+        {
+          "texte": "À Amina, sa maman",
+          "correcte": false,
+          "retour": "Ce n'est pas Amina. Qui a raconté la vie du Prophète ﷺ à la maison ?"
+        },
+        {
+          "texte": "À son grand-père",
+          "correcte": false,
+          "retour": "Ce n'est pas son grand-père. Souviens-toi du prénom dans l'histoire."
+        },
+        {
+          "texte": "À son oncle Abou Talib",
+          "correcte": false,
+          "retour": "Ce n'est pas Abou Talib. Souviens-toi du prénom dans l'histoire."
+        },
+        {
+          "texte": "À un marchand de La Mecque",
+          "correcte": false,
+          "retour": "Ce n'est pas un marchand. Souviens-toi du prénom dans l'histoire."
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b02",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Le Prophète ﷺ aidait sa famille à la maison.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. 'Aïcha a raconté qu'il aidait sa famille.",
+      "fait_principal": "fait-bon-caractere-aider-maison-01",
+      "faits": [
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "bon-caractere-aider-maison#b03",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le Prophète ﷺ recousait lui-même ses vêtements.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il recousait ses vêtements et réparait ses sandales.",
+      "fait_principal": "fait-bon-caractere-aider-maison-05",
+      "faits": [
+        "fait-bon-caractere-aider-maison-05",
+        "fait-bon-caractere-aider-maison-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "bon-caractere-aider-maison#b04",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "D'après 'Aïcha, il faisait chez lui les mêmes travaux que chacun dans sa maison.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Messager d'Allah ﷺ travaillait chez lui, comme chacun dans sa maison.",
+      "fait_principal": "fait-bon-caractere-aider-maison-06",
+      "faits": [
+        "fait-bon-caractere-aider-maison-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "bon-caractere-aider-maison#b05",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire le mot « khidma » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-07",
+      "faits": [
+        "fait-bon-caractere-aider-maison-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Aider les siens",
+          "correcte": true,
+          "retour": "Oui ! Khidma, c'est aider les siens, comme le Prophète ﷺ à la maison."
+        },
+        {
+          "texte": "Dire merci",
+          "correcte": false,
+          "retour": "Dire merci, c'est une autre leçon. Khidma, c'est quoi à la maison ?"
+        },
+        {
+          "texte": "Dire la vérité",
+          "correcte": false,
+          "retour": "Ça, c'est sidq. Khidma, c'est quoi à la maison ?"
+        },
+        {
+          "texte": "Partager ses jouets",
+          "correcte": false,
+          "retour": "Partager, c'est une autre leçon. Khidma, c'est quoi à la maison ?"
+        },
+        {
+          "texte": "Dire salam",
+          "correcte": false,
+          "retour": "Dire salam, c'est saluer. Khidma, c'est quoi à la maison ?"
+        },
+        {
+          "texte": "Dire Bismillah",
+          "correcte": false,
+          "retour": "Bismillah, c'est pour commencer. Khidma, c'est quoi à la maison ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b06",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Maman met la table pour le dîner. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-10",
+      "faits": [
+        "fait-bon-caractere-aider-maison-10",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "J'apporte les verres et les cuillères.",
+          "correcte": true,
+          "retour": "Bravo ! Tu aides ta famille, comme le Prophète ﷺ."
+        },
+        {
+          "texte": "Je regarde un dessin animé.",
+          "correcte": false,
+          "retour": "Le dessin animé peut attendre. Comment aider Maman ?"
+        },
+        {
+          "texte": "Je demande quand on mange.",
+          "correcte": false,
+          "retour": "Tu as faim, c'est normal ! Et si tu aidais Maman ?"
+        },
+        {
+          "texte": "Je dis : ce n'est pas mon travail.",
+          "correcte": false,
+          "retour": "Le Prophète ﷺ aidait sa famille. Et toi ?"
+        },
+        {
+          "texte": "Je joue sous la table.",
+          "correcte": false,
+          "retour": "La table attend ses assiettes ! Comment aider Maman ?"
+        },
+        {
+          "texte": "J'attends à ma place, les bras croisés.",
+          "correcte": false,
+          "retour": "Tu pourrais déjà aider. Que peux-tu apporter ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b07",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu as fini de jouer. Tes jouets sont partout dans le salon. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-11",
+      "faits": [
+        "fait-bon-caractere-aider-maison-11",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je range mes jouets.",
+          "correcte": true,
+          "retour": "Bravo ! Ranger ses jouets, c'est aider à la maison."
+        },
+        {
+          "texte": "Je les laisse pour Maman.",
+          "correcte": false,
+          "retour": "Maman a déjà beaucoup à faire. Qui peut ranger ?"
+        },
+        {
+          "texte": "Je vais jouer dans ma chambre.",
+          "correcte": false,
+          "retour": "Et les jouets du salon ? Qui peut les ranger ?"
+        },
+        {
+          "texte": "Je les pousse sous le canapé.",
+          "correcte": false,
+          "retour": "Cachés, ils ne sont pas rangés. Que peux-tu faire ?"
+        },
+        {
+          "texte": "J'attends que Papa les range.",
+          "correcte": false,
+          "retour": "Papa sera content si tu le fais. Qui peut ranger ?"
+        },
+        {
+          "texte": "Je sors d'autres jouets.",
+          "correcte": false,
+          "retour": "Encore plus de jouets partout ! Que faire d'abord ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b08",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa rentre avec des sacs de courses. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-12",
+      "faits": [
+        "fait-bon-caractere-aider-maison-12",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je porte un petit sac pour l'aider.",
+          "correcte": true,
+          "retour": "Bravo ! Tu aides Papa, comme le Prophète ﷺ aidait sa famille."
+        },
+        {
+          "texte": "Je regarde ce qu'il y a dans les sacs.",
+          "correcte": false,
+          "retour": "La curiosité, c'est normal. Mais comment aider Papa ?"
+        },
+        {
+          "texte": "Je cherche les bonbons dans les sacs.",
+          "correcte": false,
+          "retour": "Les bonbons peuvent attendre. Comment aider Papa ?"
+        },
+        {
+          "texte": "Je continue à jouer.",
+          "correcte": false,
+          "retour": "Le jeu peut attendre un peu. Comment aider Papa ?"
+        },
+        {
+          "texte": "Je l'attends dans le salon.",
+          "correcte": false,
+          "retour": "Papa porte tout seul. Comment l'aider ?"
+        },
+        {
+          "texte": "Je lui demande ce qu'il m'a acheté.",
+          "correcte": false,
+          "retour": "Tu le sauras bientôt ! D'abord, comment aider Papa ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b09",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Mamie cherche ses lunettes partout. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-13",
+      "faits": [
+        "fait-bon-caractere-aider-maison-13",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je l'aide à les chercher.",
+          "correcte": true,
+          "retour": "Bravo ! Tu aides Mamie, comme le Prophète ﷺ aidait sa famille."
+        },
+        {
+          "texte": "Je continue mon dessin.",
+          "correcte": false,
+          "retour": "Ton dessin peut attendre. Comment aider Mamie ?"
+        },
+        {
+          "texte": "Je ris de la voir chercher.",
+          "correcte": false,
+          "retour": "Mamie a besoin d'aide. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je lui dis de demander à Papa.",
+          "correcte": false,
+          "retour": "Tu peux aider toi aussi. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je monte le son de la télé.",
+          "correcte": false,
+          "retour": "Mamie cherche toujours. Comment l'aider ?"
+        },
+        {
+          "texte": "Je vais jouer dehors.",
+          "correcte": false,
+          "retour": "Mamie reste seule à chercher. Comment l'aider ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b10",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Tu enlèves tes vêtements pour le bain. Que fais-tu de ton linge sale ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-14",
+      "faits": [
+        "fait-bon-caractere-aider-maison-14",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je le mets dans le panier à linge.",
+          "correcte": true,
+          "retour": "Bravo ! C'est une belle aide pour la famille."
+        },
+        {
+          "texte": "Je le laisse par terre.",
+          "correcte": false,
+          "retour": "Quelqu'un devra le ramasser. Où peux-tu le mettre ?"
+        },
+        {
+          "texte": "Je le cache sous le lit.",
+          "correcte": false,
+          "retour": "Caché, il reste sale. Où peux-tu le mettre ?"
+        },
+        {
+          "texte": "Je le remets dans l'armoire.",
+          "correcte": false,
+          "retour": "L'armoire, c'est pour le linge propre. Où va le linge sale ?"
+        },
+        {
+          "texte": "Je le jette sur le canapé.",
+          "correcte": false,
+          "retour": "Quelqu'un devra le ramasser. Où peux-tu le mettre ?"
+        },
+        {
+          "texte": "Je le pose sur mon lit.",
+          "correcte": false,
+          "retour": "Le lit, c'est pour dormir. Où va le linge sale ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b11",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Maman plie le linge. Personne ne t'a rien demandé. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-09",
+      "faits": [
+        "fait-bon-caractere-aider-maison-09",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je viens l'aider sans attendre.",
+          "correcte": true,
+          "retour": "Bravo ! Tu aides sans qu'on te le demande."
+        },
+        {
+          "texte": "J'attends qu'elle m'appelle.",
+          "correcte": false,
+          "retour": "Aider quand on t'appelle, c'est bien. Et sans attendre ?"
+        },
+        {
+          "texte": "Je reste devant l'écran.",
+          "correcte": false,
+          "retour": "L'écran peut attendre. Comment aider Maman ?"
+        },
+        {
+          "texte": "Je demande d'abord une récompense.",
+          "correcte": false,
+          "retour": "Aider, c'est déjà beau en soi. Comment aider Maman ?"
+        },
+        {
+          "texte": "Je dis : ce n'est pas mon linge.",
+          "correcte": false,
+          "retour": "Le linge de la famille, c'est l'affaire de tous. Et toi ?"
+        },
+        {
+          "texte": "Je fais semblant de ne pas voir.",
+          "correcte": false,
+          "retour": "Tu as bien vu Maman. Comment l'aider ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b12",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "La page de ton livre préféré est un peu déchirée. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-15",
+      "faits": [
+        "fait-bon-caractere-aider-maison-15",
+        "fait-bon-caractere-aider-maison-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Je la recolle avec Papa.",
+          "correcte": true,
+          "retour": "Bravo ! Le Prophète ﷺ réparait lui-même ses sandales."
+        },
+        {
+          "texte": "Je jette le livre.",
+          "correcte": false,
+          "retour": "Il peut encore servir. Que faisait le Prophète ﷺ avec ses sandales ?"
+        },
+        {
+          "texte": "Je déchire la page en entier.",
+          "correcte": false,
+          "retour": "Elle serait encore plus abîmée. Comment la sauver ?"
+        },
+        {
+          "texte": "Je cache le livre sous le lit.",
+          "correcte": false,
+          "retour": "Caché, il reste déchiré. Comment le réparer ?"
+        },
+        {
+          "texte": "Je demande un nouveau livre.",
+          "correcte": false,
+          "retour": "Celui-ci peut encore servir. Comment le réparer ?"
+        },
+        {
+          "texte": "Je laisse la page comme ça.",
+          "correcte": false,
+          "retour": "Elle risque de se déchirer plus. Comment la réparer ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b13",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "En goûtant, tu as fait tomber des miettes par terre. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-bon-caractere-aider-maison-16",
+      "faits": [
+        "fait-bon-caractere-aider-maison-16",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Je les ramasse avec le petit balai.",
+          "correcte": true,
+          "retour": "Bravo ! Tu aides à garder la maison propre."
+        },
+        {
+          "texte": "Je les laisse pour Maman.",
+          "correcte": false,
+          "retour": "Maman a déjà beaucoup à faire. Qui peut ramasser ?"
+        },
+        {
+          "texte": "Je les pousse sous le tapis.",
+          "correcte": false,
+          "retour": "Cachées, elles sont toujours là. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je pars vite jouer.",
+          "correcte": false,
+          "retour": "Les miettes restent par terre. Que peux-tu faire ?"
+        },
+        {
+          "texte": "J'appelle Papa pour qu'il nettoie.",
+          "correcte": false,
+          "retour": "Tu peux le faire toi-même. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je marche dessus.",
+          "correcte": false,
+          "retour": "Elles vont s'écraser partout. Que peux-tu faire ?"
+        }
+      ]
+    },
+    {
+      "id": "bon-caractere-aider-maison#b14",
+      "lecon": "bon-caractere-aider-maison",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Débarrasser la table, c'est seulement le travail de Maman.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux. Toute la famille peut aider, comme le Prophète ﷺ aidait sa famille.",
+      "fait_principal": "fait-bon-caractere-aider-maison-17",
+      "faits": [
+        "fait-bon-caractere-aider-maison-17",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "bon-caractere-aider-maison#q": {
+      "faits": [
+        "fait-bon-caractere-aider-maison-08",
+        "fait-bon-caractere-aider-maison-01"
+      ],
+      "type": "situation"
+    },
+    "bon-caractere-aider-maison#r1": {
+      "faits": [
+        "fait-bon-caractere-aider-maison-04"
+      ],
+      "type": "quoi"
+    },
+    "bon-caractere-aider-maison#r2": {
+      "faits": [
+        "fait-bon-caractere-aider-maison-02"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

@@ -1,0 +1,358 @@
+{
+ "questions": [
+  {
+   "id": "croire-allah-entend-voit#b01",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah connaît les secrets, même les plus cachés.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran le dit : Allah connaît les secrets, même les plus cachés.",
+   "fait_principal": "fait-croire-allah-entend-voit-01",
+   "faits": [
+    "fait-croire-allah-entend-voit-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b02",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah entend même ce que tu dis tout bas.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah entend tout, même un murmure.",
+   "fait_principal": "fait-croire-allah-entend-voit-02",
+   "faits": [
+    "fait-croire-allah-entend-voit-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b03",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Haroun, le frère de Moussa, était lui aussi un prophète.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Haroun et Moussa étaient deux frères prophètes.",
+   "fait_principal": "fait-croire-allah-entend-voit-04",
+   "faits": [
+    "fait-croire-allah-entend-voit-04",
+    "fait-croire-allah-entend-voit-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b04",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Moussa et Haroun ont dit à Allah qu'ils avaient peur de Pharaon.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils ont dit leur peur à Allah, et Allah leur a répondu.",
+   "fait_principal": "fait-croire-allah-entend-voit-05",
+   "faits": [
+    "fait-croire-allah-entend-voit-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b05",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a dit à Moussa et Haroun : « Ne craignez rien. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah leur a dit de ne pas avoir peur.",
+   "fait_principal": "fait-croire-allah-entend-voit-06",
+   "faits": [
+    "fait-croire-allah-entend-voit-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b06",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Allah était avec Moussa et Haroun : Il les entendait et les voyait.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah leur a dit qu'Il était avec eux : Il entend et Il voit.",
+   "fait_principal": "fait-croire-allah-entend-voit-07",
+   "faits": [
+    "fait-croire-allah-entend-voit-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b07",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Après les paroles d'Allah, Moussa et Haroun sont allés parler à Pharaon.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils sont allés parler à Pharaon, comme Allah l'avait demandé.",
+   "fait_principal": "fait-croire-allah-entend-voit-08",
+   "faits": [
+    "fait-croire-allah-entend-voit-08",
+    "fait-croire-allah-entend-voit-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-entend-voit#b08",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Le soir, au lit, tu veux remercier Allah. Maman dort déjà. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-entend-voit-09",
+   "faits": [
+    "fait-croire-allah-entend-voit-09",
+    "fait-croire-allah-entend-voit-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Je remercie Allah tout bas.",
+     "correcte": true,
+     "retour": "Bravo ! Allah t'entend, même quand tu parles tout bas."
+    },
+    {
+     "texte": "Je réveille Maman pour lui dire.",
+     "correcte": false,
+     "retour": "Laisse Maman dormir. Qui t'entend, même tout bas ?"
+    },
+    {
+     "texte": "J'attends demain matin pour remercier.",
+     "correcte": false,
+     "retour": "Pourquoi attendre ? Allah entend aussi un merci dit tout bas."
+    },
+    {
+     "texte": "Je n'y pense plus et je dors.",
+     "correcte": false,
+     "retour": "Ton merci peut se dire maintenant, tout bas. Qui l'entendra ?"
+    },
+    {
+     "texte": "Je chante très fort dans mon lit.",
+     "correcte": false,
+     "retour": "Tu réveillerais tout le monde ! Un merci tout bas suffit."
+    },
+    {
+     "texte": "Je dirai merci seulement si quelqu'un m'écoute.",
+     "correcte": false,
+     "retour": "Même si la maison dort, qui t'entend ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-entend-voit#b09",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu ranges les chaussures de toute la famille. Personne ne te regarde. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-entend-voit-10",
+   "faits": [
+    "fait-croire-allah-entend-voit-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je continue : Allah voit le bien que je fais.",
+     "correcte": true,
+     "retour": "Bravo ! Allah voit le bien que tu fais en cachette."
+    },
+    {
+     "texte": "J'arrête, puisque personne ne regarde.",
+     "correcte": false,
+     "retour": "Personne ? Qui voit le bien que tu fais en cachette ?"
+    },
+    {
+     "texte": "Je vais chercher Papa pour qu'il regarde.",
+     "correcte": false,
+     "retour": "Pas besoin de spectateur. Qui voit déjà ce que tu fais ?"
+    },
+    {
+     "texte": "Je demande un bonbon en échange.",
+     "correcte": false,
+     "retour": "Le bien fait en cachette n'attend pas de bonbon. Qui le voit ?"
+    },
+    {
+     "texte": "Je laisse les chaussures en tas.",
+     "correcte": false,
+     "retour": "Les chaussures attendent encore ! Et qui voit le bien que tu fais ?"
+    },
+    {
+     "texte": "Je finis seulement si Maman me félicite.",
+     "correcte": false,
+     "retour": "Même sans compliment, qui voit le bien que tu fais ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-entend-voit#b10",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Demain, c'est ton spectacle à l'école. Tu as un peu peur. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-entend-voit-11",
+   "faits": [
+    "fait-croire-allah-entend-voit-11",
+    "fait-croire-allah-entend-voit-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis ma peur à Allah, même tout bas.",
+     "correcte": true,
+     "retour": "Bravo ! Comme Moussa et Haroun, tu dis ta peur à Allah. Il t'entend."
+    },
+    {
+     "texte": "Je fais semblant d'être malade.",
+     "correcte": false,
+     "retour": "Faire semblant, ce n'est pas la vérité. À qui peux-tu dire ta peur ?"
+    },
+    {
+     "texte": "Je garde ma peur pour moi.",
+     "correcte": false,
+     "retour": "Tu peux la dire ! Moussa et Haroun ont dit leur peur à qui ?"
+    },
+    {
+     "texte": "Je me cache sous la couette toute la soirée.",
+     "correcte": false,
+     "retour": "Se cacher ne chasse pas la peur. À qui peux-tu la dire, même tout bas ?"
+    },
+    {
+     "texte": "Je dis que je ne veux plus aller à l'école.",
+     "correcte": false,
+     "retour": "C'est juste un peu de peur. À qui Moussa et Haroun l'ont-ils dite ?"
+    },
+    {
+     "texte": "Je boude toute la soirée.",
+     "correcte": false,
+     "retour": "Bouder ne chasse pas la peur. À qui peux-tu la dire, même tout bas ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-entend-voit#b11",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire as-Sami' ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-entend-voit-12",
+   "faits": [
+    "fait-croire-allah-entend-voit-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Celui qui entend tout",
+     "correcte": true,
+     "retour": "Oui ! As-Sami' : Allah entend tout, même un murmure."
+    },
+    {
+     "texte": "Celui qui voit tout",
+     "correcte": false,
+     "retour": "Ça, c'est al-Basir. As-Sami' parle de ce qu'on entend."
+    },
+    {
+     "texte": "Celui qui a tout créé",
+     "correcte": false,
+     "retour": "Allah a tout créé, c'est vrai. Mais as-Sami' parle de ce qu'on entend."
+    },
+    {
+     "texte": "Celui qui pardonne",
+     "correcte": false,
+     "retour": "Allah pardonne, c'est vrai. Mais as-Sami' parle de ce qu'on entend."
+    },
+    {
+     "texte": "Le Tout Miséricordieux",
+     "correcte": false,
+     "retour": "Allah est le Tout Miséricordieux, c'est vrai. Mais as-Sami', c'est un autre nom."
+    },
+    {
+     "texte": "Celui qui est Unique",
+     "correcte": false,
+     "retour": "Allah est Unique, c'est vrai. Mais as-Sami' parle de ce qu'on entend."
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-entend-voit#b12",
+   "lecon": "croire-allah-entend-voit",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Al-Basir veut dire : Celui qui voit tout.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Al-Basir : Allah voit tout, même le bien fait en cachette.",
+   "fait_principal": "fait-croire-allah-entend-voit-13",
+   "faits": [
+    "fait-croire-allah-entend-voit-13"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "croire-allah-entend-voit#q": {
+   "faits": [
+    "fait-croire-allah-entend-voit-02",
+    "fait-croire-allah-entend-voit-09"
+   ],
+   "type": "qui"
+  },
+  "croire-allah-entend-voit#r1": {
+   "faits": [
+    "fait-croire-allah-entend-voit-03",
+    "fait-croire-allah-entend-voit-04"
+   ],
+   "type": "qui"
+  },
+  "croire-allah-entend-voit#r2": {
+   "faits": [
+    "fait-croire-allah-entend-voit-10"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

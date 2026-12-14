@@ -1,0 +1,622 @@
+{
+  "questions": [
+    {
+      "id": "arabe-premieres-phrases#b01",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu arrives chez le nouveau voisin. Que lui dis-tu pour dire bonjour ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-01",
+      "faits": [
+        "fait-arabe-premieres-phrases-01"
+      ],
+      "reponses": [
+        {
+          "texte": "السَّلَامُ عَلَيْكُمْ (as-salamou 'alaykoum)",
+          "correcte": true,
+          "retour": "Bravo ! as-salamou 'alaykoum : bonjour."
+        },
+        {
+          "texte": "مَعَ السَّلَامَةِ (ma'a s-salama)",
+          "correcte": false,
+          "retour": "ma'a s-salama, c'est au revoir. Tu arrives !"
+        },
+        {
+          "texte": "شُكْرًا (choukran)",
+          "correcte": false,
+          "retour": "choukran, c'est merci. Et pour dire bonjour ?"
+        },
+        {
+          "texte": "اِسْمِي (ismi)",
+          "correcte": false,
+          "retour": "ismi, c'est pour dire ton prénom. Et bonjour ?"
+        },
+        {
+          "texte": "وَعَلَيْكُمُ السَّلَامُ (wa 'alaykoumou s-salam)",
+          "correcte": false,
+          "retour": "Ça, c'est la réponse au salam. Qui salue en premier ?"
+        },
+        {
+          "texte": "أَنَا بِخَيْرٍ (ana bikhayr)",
+          "correcte": false,
+          "retour": "ana bikhayr veut dire « je vais bien ». Et bonjour ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b02",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "À quoi sert as-salamou 'alaykoum ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-01",
+      "faits": [
+        "fait-arabe-premieres-phrases-01"
+      ],
+      "reponses": [
+        {
+          "texte": "À dire bonjour",
+          "correcte": true,
+          "retour": "Bravo ! as-salamou 'alaykoum : bonjour."
+        },
+        {
+          "texte": "À dire merci",
+          "correcte": false,
+          "retour": "Merci, c'est choukran. Et as-salamou 'alaykoum ?"
+        },
+        {
+          "texte": "À dire au revoir",
+          "correcte": false,
+          "retour": "Au revoir, c'est ma'a s-salama. Et as-salamou 'alaykoum ?"
+        },
+        {
+          "texte": "À dire son prénom",
+          "correcte": false,
+          "retour": "Pour le prénom, on dit ismi. Et as-salamou 'alaykoum ?"
+        },
+        {
+          "texte": "À dire pardon",
+          "correcte": false,
+          "retour": "Pas pardon. On le dit en arrivant…"
+        },
+        {
+          "texte": "À dire bon appétit",
+          "correcte": false,
+          "retour": "Pas bon appétit. On le dit en arrivant…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b03",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Le voisin te dit : as-salamou 'alaykoum. Que lui réponds-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-02",
+      "faits": [
+        "fait-arabe-premieres-phrases-02"
+      ],
+      "reponses": [
+        {
+          "texte": "وَعَلَيْكُمُ السَّلَامُ (wa 'alaykoumou s-salam)",
+          "correcte": true,
+          "retour": "Bravo ! wa 'alaykoumou s-salam : on rend le salam."
+        },
+        {
+          "texte": "شُكْرًا (choukran)",
+          "correcte": false,
+          "retour": "choukran, c'est merci. Il vient de dire le salam…"
+        },
+        {
+          "texte": "مَعَ السَّلَامَةِ (ma'a s-salama)",
+          "correcte": false,
+          "retour": "ma'a s-salama, c'est au revoir. Il vient d'arriver !"
+        },
+        {
+          "texte": "اِسْمِي (ismi)",
+          "correcte": false,
+          "retour": "ismi, c'est pour ton prénom. D'abord, rends le salam !"
+        },
+        {
+          "texte": "أَنَا بِخَيْرٍ (ana bikhayr)",
+          "correcte": false,
+          "retour": "ana bikhayr veut dire « je vais bien ». D'abord, rends le salam !"
+        },
+        {
+          "texte": "صَبَاحُ الْخَيْرِ (sabahou l-khayr)",
+          "correcte": false,
+          "retour": "sabahou l-khayr ne rend pas le salam. Quelle réponse as-tu apprise ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b04",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu veux dire ton prénom au voisin. Par quel mot commences-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-03",
+      "faits": [
+        "fait-arabe-premieres-phrases-03"
+      ],
+      "reponses": [
+        {
+          "texte": "اِسْمِي (ismi)",
+          "correcte": true,
+          "retour": "Bravo ! ismi, puis ton prénom."
+        },
+        {
+          "texte": "شُكْرًا (choukran)",
+          "correcte": false,
+          "retour": "choukran, c'est merci. Et pour ton prénom ?"
+        },
+        {
+          "texte": "مَعَ السَّلَامَةِ (ma'a s-salama)",
+          "correcte": false,
+          "retour": "ma'a s-salama, c'est au revoir. Et pour ton prénom ?"
+        },
+        {
+          "texte": "السَّلَامُ عَلَيْكُمْ (as-salamou 'alaykoum)",
+          "correcte": false,
+          "retour": "as-salamou 'alaykoum, c'est bonjour. Et pour ton prénom ?"
+        },
+        {
+          "texte": "وَعَلَيْكُمُ السَّلَامُ (wa 'alaykoumou s-salam)",
+          "correcte": false,
+          "retour": "Ça, c'est la réponse au salam. Et pour ton prénom ?"
+        },
+        {
+          "texte": "أَنَا بِخَيْرٍ (ana bikhayr)",
+          "correcte": false,
+          "retour": "ana bikhayr veut dire « je vais bien ». Et pour ton prénom ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b05",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "À quoi sert le mot ismi ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-03",
+      "faits": [
+        "fait-arabe-premieres-phrases-03"
+      ],
+      "reponses": [
+        {
+          "texte": "À dire son prénom",
+          "correcte": true,
+          "retour": "Bravo ! ismi, puis ton prénom."
+        },
+        {
+          "texte": "À dire merci",
+          "correcte": false,
+          "retour": "Merci, c'est choukran. Et ismi ?"
+        },
+        {
+          "texte": "À dire au revoir",
+          "correcte": false,
+          "retour": "Au revoir, c'est ma'a s-salama. Et ismi ?"
+        },
+        {
+          "texte": "À dire bonjour",
+          "correcte": false,
+          "retour": "Bonjour, c'est as-salamou 'alaykoum. Et ismi ?"
+        },
+        {
+          "texte": "À répondre au salam",
+          "correcte": false,
+          "retour": "Pour répondre, on dit wa 'alaykoumou s-salam. Et ismi ?"
+        },
+        {
+          "texte": "À dire son âge",
+          "correcte": false,
+          "retour": "Pas l'âge. On le dit avant son prénom…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b06",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Pour dire ton prénom, tu dis ismi, puis ton prénom.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! ismi, puis ton prénom.",
+      "fait_principal": "fait-arabe-premieres-phrases-03",
+      "faits": [
+        "fait-arabe-premieres-phrases-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-premieres-phrases#b07",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire شُكْرًا (choukran) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-04",
+      "faits": [
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Merci",
+          "correcte": true,
+          "retour": "Bravo ! choukran : merci."
+        },
+        {
+          "texte": "Bonjour",
+          "correcte": false,
+          "retour": "Bonjour, c'est as-salamou 'alaykoum. Et choukran ?"
+        },
+        {
+          "texte": "Au revoir",
+          "correcte": false,
+          "retour": "Au revoir, c'est ma'a s-salama. Et choukran ?"
+        },
+        {
+          "texte": "Pardon",
+          "correcte": false,
+          "retour": "Pas pardon. On le dit quand on reçoit un cadeau…"
+        },
+        {
+          "texte": "S'il te plaît",
+          "correcte": false,
+          "retour": "Pas s'il te plaît. On le dit quand on reçoit un cadeau…"
+        },
+        {
+          "texte": "Bravo",
+          "correcte": false,
+          "retour": "Pas bravo. On le dit quand on reçoit un cadeau…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b08",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papi te tend un verre d'eau. Que lui dis-tu en arabe ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-04",
+      "faits": [
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "reponses": [
+        {
+          "texte": "شُكْرًا (choukran)",
+          "correcte": true,
+          "retour": "Bravo ! choukran : merci, Papi."
+        },
+        {
+          "texte": "مَعَ السَّلَامَةِ (ma'a s-salama)",
+          "correcte": false,
+          "retour": "ma'a s-salama, c'est au revoir. Papi te rend service…"
+        },
+        {
+          "texte": "اِسْمِي (ismi)",
+          "correcte": false,
+          "retour": "ismi, c'est pour ton prénom. Papi te rend service…"
+        },
+        {
+          "texte": "السَّلَامُ عَلَيْكُمْ (as-salamou 'alaykoum)",
+          "correcte": false,
+          "retour": "as-salamou 'alaykoum, c'est bonjour. Papi te rend service…"
+        },
+        {
+          "texte": "وَعَلَيْكُمُ السَّلَامُ (wa 'alaykoumou s-salam)",
+          "correcte": false,
+          "retour": "Ça, c'est la réponse au salam. Papi te rend service…"
+        },
+        {
+          "texte": "أَنَا بِخَيْرٍ (ana bikhayr)",
+          "correcte": false,
+          "retour": "ana bikhayr veut dire « je vais bien ». Papi te rend service…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b09",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Choukran, on le dit pour dire au revoir.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : choukran veut dire merci. Au revoir, c'est ma'a s-salama.",
+      "fait_principal": "fait-arabe-premieres-phrases-04",
+      "faits": [
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-premieres-phrases#b10",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Maman t'aide à fermer ton manteau. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-06",
+      "faits": [
+        "fait-arabe-premieres-phrases-06",
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Je lui dis choukran",
+          "correcte": true,
+          "retour": "Bravo ! Maman t'a rendu service : choukran !"
+        },
+        {
+          "texte": "Je ne dis rien",
+          "correcte": false,
+          "retour": "Maman t'a rendu service. Quel mot arabe lui dire ?"
+        },
+        {
+          "texte": "Je lui dis ma'a s-salama",
+          "correcte": false,
+          "retour": "ma'a s-salama, c'est au revoir. Maman t'a rendu service…"
+        },
+        {
+          "texte": "Je pars en courant",
+          "correcte": false,
+          "retour": "Avant de partir, un petit mot pour Maman ?"
+        },
+        {
+          "texte": "Je lui dis ismi",
+          "correcte": false,
+          "retour": "ismi, c'est pour dire ton prénom. Maman t'a rendu service…"
+        },
+        {
+          "texte": "Je fais la grimace",
+          "correcte": false,
+          "retour": "Maman t'a rendu service. Quel mot arabe lui dire ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b11",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Quand on te rend service à la maison, tu peux dire choukran.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! C'est la mission : choukran à chaque service.",
+      "fait_principal": "fait-arabe-premieres-phrases-06",
+      "faits": [
+        "fait-arabe-premieres-phrases-06",
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-premieres-phrases#b12",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Regarde le mot choukran. Quelle est sa première lettre ?",
+      "affiche": "شُكْرًا",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-07",
+      "faits": [
+        "fait-arabe-premieres-phrases-07"
+      ],
+      "reponses": [
+        {
+          "texte": "ش",
+          "correcte": true,
+          "retour": "Bravo ! ش, trois dents et trois points."
+        },
+        {
+          "texte": "س",
+          "correcte": false,
+          "retour": "س n'a pas de point. Compte les points tout à droite !"
+        },
+        {
+          "texte": "ث",
+          "correcte": false,
+          "retour": "ث est une barque. Regarde les dents tout à droite."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز est une vague. Regarde tout à droite."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر est une vague. Regarde tout à droite."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت a deux points. Compte les points tout à droite !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b13",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire مَعَ السَّلَامَةِ (ma'a s-salama) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-05",
+      "faits": [
+        "fait-arabe-premieres-phrases-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Au revoir",
+          "correcte": true,
+          "retour": "Bravo ! ma'a s-salama : au revoir."
+        },
+        {
+          "texte": "Bonjour",
+          "correcte": false,
+          "retour": "Bonjour, c'est as-salamou 'alaykoum. Et ma'a s-salama ?"
+        },
+        {
+          "texte": "Merci",
+          "correcte": false,
+          "retour": "Merci, c'est choukran. Et ma'a s-salama ?"
+        },
+        {
+          "texte": "Bonne nuit",
+          "correcte": false,
+          "retour": "Pas bonne nuit. On le dit en partant…"
+        },
+        {
+          "texte": "Bon appétit",
+          "correcte": false,
+          "retour": "Pas bon appétit. On le dit en partant…"
+        },
+        {
+          "texte": "Mon prénom est…",
+          "correcte": false,
+          "retour": "Pour le prénom, on dit ismi. Et ma'a s-salama ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-premieres-phrases#b14",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Mamie te donne un gâteau. Pour la remercier, tu dis ma'a s-salama.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ma'a s-salama, c'est au revoir. Pour remercier, on dit choukran.",
+      "fait_principal": "fait-arabe-premieres-phrases-05",
+      "faits": [
+        "fait-arabe-premieres-phrases-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-premieres-phrases#b15",
+      "lecon": "arabe-premieres-phrases",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 3,
+      "enonce": "Complète : « Avec quelques phrases, je parle déjà… ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-premieres-phrases-08",
+      "faits": [
+        "fait-arabe-premieres-phrases-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Arabe",
+          "correcte": true,
+          "retour": "Bravo ! Quelques phrases, et je parle déjà arabe."
+        },
+        {
+          "texte": "Très fort",
+          "correcte": false,
+          "retour": "Pas très fort. Quelle langue parles-tu un peu ?"
+        },
+        {
+          "texte": "Très vite",
+          "correcte": false,
+          "retour": "Pas très vite. Quelle langue parles-tu un peu ?"
+        },
+        {
+          "texte": "En chantant",
+          "correcte": false,
+          "retour": "Pas en chantant. Quelle langue parles-tu un peu ?"
+        },
+        {
+          "texte": "Avec les mains",
+          "correcte": false,
+          "retour": "Pas avec les mains. Quelle langue parles-tu un peu ?"
+        },
+        {
+          "texte": "Comme Papi",
+          "correcte": false,
+          "retour": "Pas comme Papi. Quelle langue parles-tu un peu ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-premieres-phrases#q": {
+      "faits": [
+        "fait-arabe-premieres-phrases-04"
+      ],
+      "type": "quoi"
+    },
+    "arabe-premieres-phrases#r1": {
+      "faits": [
+        "fait-arabe-premieres-phrases-05"
+      ],
+      "type": "situation"
+    },
+    "arabe-premieres-phrases#r2": {
+      "faits": [
+        "fait-arabe-premieres-phrases-02"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}
