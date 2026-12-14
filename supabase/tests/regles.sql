@@ -41,14 +41,36 @@ do $t$ begin perform pg_temp.attendre_erreur($q$
   insert into public.questions (id, lecon, reserve, type, difficulte, enonce, fait_principal)
   values ('q-test-5', 'test-hijra', 'lecon', 'qui', 1, 'Qui voyageait ?', 'fait-test-1')$q$, 'Règle 2 : une seule question « leçon » par leçon'); end $t$;
 
-insert into public.questions (id, lecon, reserve, type, difficulte, enonce, vrai, fait_principal)
-  values ('q-test-6', 'test-hijra', 'revision', 'vrai-faux', 2, 'Dans quelle grotte se sont-ils donc cachés ?', true, 'fait-test-1');
+insert into public.questions (id, lecon, reserve, atelier, type, difficulte, enonce, fait_principal)
+  values ('q-test-6', 'test-hijra', 'atelier', 'a99-test', 'qui', 2, 'Dans quelle grotte se sont-ils donc cachés ?', 'fait-test-1');
+insert into public.reponses values ('q-test-6', 1, 'Thawr', true, 'Oui.'), ('q-test-6', 2, 'Hira', false, 'Non, Hira est la grotte de la révélation.');
 do $$ declare p text; begin
-  select proche_de into p from public.questions where id = 'q-test-6';
-  if p = 'q-test-1' then raise notice '✓ Règle 4 : formulation trop proche repérée (q-test-6 ≈ q-test-1)';
-  else raise exception '✗ Règle 4 : quasi-doublon non repéré'; end if;
+  select id into p from public.plus_proche((select q from public.questions q where id = 'q-test-6'));
+  if p = 'q-test-1' then raise notice '✓ Règle 4 : même question et même réponse repérées (q-test-6 ≈ q-test-1), même dans une autre réserve';
+  else raise exception '✗ Règle 4 : répétition non repérée (%)', p; end if;
 end $$;
-do $t$ begin perform pg_temp.attendre_erreur($q$ update public.questions set statut = 'a_valider' where id = 'q-test-6' $q$, 'Règle 4 : un quasi-doublon ne passe pas sans décision de l''administrateur'); end $t$;
+do $$ begin
+  begin
+    update public.questions set statut = 'a_valider' where id = 'q-test-6';
+  exception when others then
+    if sqlerrm like 'Règle 4%' then
+      raise notice '✓ Règle 4 : une répétition ne passe pas sans décision de l''administrateur  →  %', sqlerrm;
+      return;
+    end if;
+    raise exception '✗ Règle 4 : refusée pour une autre raison : %', sqlerrm;
+  end;
+  raise exception '✗ Règle 4 : la répétition est passée';
+end $$;
+update public.questions set doublon_accepte = true where id = 'q-test-6';
+do $$ begin
+  update public.questions set statut = 'a_valider' where id = 'q-test-6';
+  raise notice '✓ Règle 4 : passée une fois que l''administrateur a tranché';
+end $$;
+do $$ declare p text; begin
+  select id into p from public.plus_proche((select q from public.questions q where id = 'q-test-4'));
+  if p is null then raise notice '✓ Règle 4 : une question sur le même modèle mais une autre réponse n''est pas un doublon';
+  else raise exception '✗ Règle 4 : faux doublon %', p; end if;
+end $$;
 
 update public.faits set reference = 'Ar-Rahiq al-Makhtoum (corrigé)' where id = 'fait-test-1';
 do $$ declare s text; begin

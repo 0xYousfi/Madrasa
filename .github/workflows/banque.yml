@@ -133,3 +133,5 @@ jobs:
             select c.relname as tiroir, c.reltuples::bigint as lignes_environ, obj_description(c.oid) as role
               from pg_class c join pg_namespace n on n.oid = c.relnamespace
              where n.nspname = 'public' and c.relkind = 'r' order by 1;"
+          echo "Répétitions possibles à trancher (question et réponse proches) :"
+          psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -c "select id, proche_de, round(sim_enonce::numeric, 2) as enonce, round(sim_reponse::numeric, 2) as reponse from public.doublons_possibles where id < proche_de order by 1;"

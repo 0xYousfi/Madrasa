@@ -20,7 +20,7 @@
 1. Pas de question « à valider » ou « validée » sans fait sourcé.
 2. Une question a une seule réserve ; une leçon a une seule question « leçon ».
 3. La clé (fait principal + type) est unique dans toute la banque : jamais deux fois la même chose.
-4. Une formulation trop proche d'une autre (similarité ≥ 0,6 après normalisation) est repérée (`proche_de`) et bloquée tant que l'administrateur n'a pas tranché (`doublon_accepte`).
+4. Une **répétition** = un énoncé proche (≥ 0,45) **et** une bonne réponse proche (≥ 0,5), toutes réserves confondues (`plus_proche()`, migration 0003, étape 4 du 14 décembre 2026). Elle est repérée (`proche_de`) au passage « à valider » et bloquée tant que l'administrateur n'a pas tranché (`doublon_accepte`) ; la vue `doublons_possibles` les liste. Comparer l'énoncé seul repérait surtout des questions sur le même modèle (« Comment dit-on « un » / « dix » ? »), qui ne se répètent pas. Le niveau bloquant reste la clé fait + forme (règle 3), dès que les vrais faits existent (étape 5).
 5. Un fait corrigé, à vérifier ou refusé renvoie ses questions « à revoir » ; un texte de question modifié repasse « à valider ».
 
 Une question validée doit avoir exactement une bonne réponse et au moins une mauvaise (sauf vrai/faux et ordre) ; les nouvelles questions visent 5 ou 6 mauvaises réponses validées.
