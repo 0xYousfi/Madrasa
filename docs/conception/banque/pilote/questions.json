@@ -1,0 +1,917 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-03-verite#b01",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ était surnommé al-Amin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ était surnommé al-Amin : le digne de confiance.",
+   "fait_principal": "fait-bon-caractere-verite-01",
+   "faits": [
+    "fait-bon-caractere-verite-01",
+    "fait-bon-caractere-verite-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b02",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui avait le surnom al-Amin ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-01",
+   "faits": [
+    "fait-bon-caractere-verite-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Le Prophète ﷺ",
+     "correcte": true,
+     "retour": "Oui ! Le Prophète ﷺ était surnommé al-Amin."
+    },
+    {
+     "texte": "La maman du Prophète ﷺ",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Al-Amin, c'était le surnom de qui ?"
+    },
+    {
+     "texte": "Le grand-père du Prophète ﷺ",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Pense à celui dont parle la leçon sur la vérité."
+    },
+    {
+     "texte": "L'oncle du Prophète ﷺ",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Pense à celui dont parle la leçon sur la vérité."
+    },
+    {
+     "texte": "Halima, la nourrice",
+     "correcte": false,
+     "retour": "Ce n'est pas Halima. Al-Amin, c'était le surnom de qui ?"
+    },
+    {
+     "texte": "Le mari de Halima",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Pense à celui dont parle la leçon sur la vérité."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b03",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ a enseigné que dire la vérité mène vers le bien.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ a enseigné que dire la vérité mène vers le bien.",
+   "fait_principal": "fait-bon-caractere-verite-04",
+   "faits": [
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b04",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as fait une bêtise. Tu as peur de le dire à Papa. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-08",
+   "faits": [
+    "fait-bon-caractere-verite-08",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis la vérité à Papa, même si j'ai peur.",
+     "correcte": true,
+     "retour": "Bravo ! On dit la vérité, même quand on a peur."
+    },
+    {
+     "texte": "Je me cache dans ma chambre.",
+     "correcte": false,
+     "retour": "Se cacher ne change rien à la bêtise. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je dis à Papa que c'est le chat.",
+     "correcte": false,
+     "retour": "Le chat n'y est pour rien. Accuser le chat, c'est un mensonge."
+    },
+    {
+     "texte": "Je ne dis rien du tout à Papa.",
+     "correcte": false,
+     "retour": "Tu as peur, c'est normal. Mais que fait-on, même quand on a peur ?"
+    },
+    {
+     "texte": "J'invente une autre histoire pour Papa.",
+     "correcte": false,
+     "retour": "Une histoire inventée, ce n'est pas la vérité. Réfléchis encore."
+    },
+    {
+     "texte": "Je fais semblant de dormir.",
+     "correcte": false,
+     "retour": "Faire semblant, c'est cacher la vérité. Que fait-on, même quand on a peur ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b05",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as mangé les biscuits de Mamie en cachette. Mamie les cherche. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-12",
+   "faits": [
+    "fait-bon-caractere-verite-12",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis à Mamie que je les ai mangés.",
+     "correcte": true,
+     "retour": "Bravo ! Tu dis la vérité à Mamie."
+    },
+    {
+     "texte": "Je dis à Mamie que c'est le chat.",
+     "correcte": false,
+     "retour": "Le chat n'y est pour rien. Qui a mangé les biscuits ?"
+    },
+    {
+     "texte": "Je cache vite le paquet vide.",
+     "correcte": false,
+     "retour": "Cacher le paquet, c'est cacher la vérité. Que peux-tu dire à Mamie ?"
+    },
+    {
+     "texte": "Je dis à Mamie que je ne sais pas.",
+     "correcte": false,
+     "retour": "Tu sais bien qui les a mangés. Que peux-tu dire à Mamie ?"
+    },
+    {
+     "texte": "J'aide Mamie à chercher partout.",
+     "correcte": false,
+     "retour": "Tu sais où sont les biscuits. Que peux-tu dire à Mamie ?"
+    },
+    {
+     "texte": "Je pars vite jouer dehors.",
+     "correcte": false,
+     "retour": "Partir ne dit pas la vérité à Mamie. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b06",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Quand on a cassé quelque chose, que fait-on ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-09",
+   "faits": [
+    "fait-bon-caractere-verite-09",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "On le dit.",
+     "correcte": true,
+     "retour": "Oui ! Quand on a cassé quelque chose, on le dit."
+    },
+    {
+     "texte": "On le cache.",
+     "correcte": false,
+     "retour": "Cacher, c'est garder la vérité pour soi. Que fait-on plutôt ?"
+    },
+    {
+     "texte": "On le jette vite.",
+     "correcte": false,
+     "retour": "Le jeter, c'est le cacher. Que fait-on plutôt ?"
+    },
+    {
+     "texte": "On attend qu'on le trouve.",
+     "correcte": false,
+     "retour": "Attendre, c'est cacher la vérité plus longtemps. Réfléchis encore."
+    },
+    {
+     "texte": "On accuse le chat.",
+     "correcte": false,
+     "retour": "Accuser le chat, c'est un mensonge. Que fait-on plutôt ?"
+    },
+    {
+     "texte": "On le recolle en cachette.",
+     "correcte": false,
+     "retour": "En cachette, personne ne sait la vérité. Que fait-on plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b07",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Papa donne un message pour Maman. Que fait-on de ce message ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-18",
+   "faits": [
+    "fait-bon-caractere-verite-18",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "On le répète sans le changer.",
+     "correcte": true,
+     "retour": "Oui ! On répète le message de Papa sans le changer."
+    },
+    {
+     "texte": "On y ajoute une idée à soi.",
+     "correcte": false,
+     "retour": "Si on ajoute une idée, ce n'est plus le message de Papa."
+    },
+    {
+     "texte": "On en dit seulement la moitié.",
+     "correcte": false,
+     "retour": "La moitié, ce n'est pas tout le message. Réfléchis encore."
+    },
+    {
+     "texte": "On le change un peu pour rire.",
+     "correcte": false,
+     "retour": "Même pour rire, le message n'est plus celui de Papa. Réfléchis encore."
+    },
+    {
+     "texte": "On invente un autre message.",
+     "correcte": false,
+     "retour": "Un message inventé, ce n'est pas la vérité. Que fait-on plutôt ?"
+    },
+    {
+     "texte": "On le garde pour soi.",
+     "correcte": false,
+     "retour": "Maman doit recevoir le message. Comment le lui dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b08",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Si on a renversé la peinture, on répond à la maîtresse : c'est moi.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Quand la maîtresse demande qui a renversé la peinture, on répond : c'est moi.",
+   "fait_principal": "fait-bon-caractere-verite-17",
+   "faits": [
+    "fait-bon-caractere-verite-17",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b09",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot arabe sidq ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-07",
+   "faits": [
+    "fait-bon-caractere-verite-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Dire la vérité",
+     "correcte": true,
+     "retour": "Oui ! Sidq veut dire : dire la vérité."
+    },
+    {
+     "texte": "Dire merci",
+     "correcte": false,
+     "retour": "Dire merci, c'est un autre mot. Pense au vase cassé."
+    },
+    {
+     "texte": "Dire bonjour",
+     "correcte": false,
+     "retour": "Dire bonjour, c'est un autre mot. Pense au vase cassé."
+    },
+    {
+     "texte": "Partager",
+     "correcte": false,
+     "retour": "Partager, c'est un autre mot. Pense au vase cassé."
+    },
+    {
+     "texte": "Être propre",
+     "correcte": false,
+     "retour": "Être propre, c'est un autre mot. Pense au vase cassé."
+    },
+    {
+     "texte": "Être patient",
+     "correcte": false,
+     "retour": "Être patient, c'est un autre mot. Pense au vase cassé."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b10",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "parole",
+   "difficulte": 3,
+   "enonce": "Selon le Prophète ﷺ, dire la vérité mène vers quoi ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-04",
+   "faits": [
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Vers le bien",
+     "correcte": true,
+     "retour": "Oui ! Le Prophète ﷺ a enseigné que dire la vérité mène vers le bien."
+    },
+    {
+     "texte": "Vers la force",
+     "correcte": false,
+     "retour": "Ce n'est pas la force. Dire la vérité mène vers quelque chose de bon."
+    },
+    {
+     "texte": "Vers les cadeaux",
+     "correcte": false,
+     "retour": "Ce ne sont pas les cadeaux. Dire la vérité mène vers quelque chose de bon."
+    },
+    {
+     "texte": "Vers la victoire",
+     "correcte": false,
+     "retour": "Ce n'est pas la victoire. Dire la vérité mène vers quelque chose de bon."
+    },
+    {
+     "texte": "Vers la première place",
+     "correcte": false,
+     "retour": "Ce n'est pas la première place. Dire la vérité mène vers quelque chose de bon."
+    },
+    {
+     "texte": "Vers les bonnes notes",
+     "correcte": false,
+     "retour": "Ce ne sont pas les notes. Dire la vérité mène vers quelque chose de bon."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b11",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Dans un jeu, quel score dit-on, même quand on a perdu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-14",
+   "faits": [
+    "fait-bon-caractere-verite-14",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Le vrai score",
+     "correcte": true,
+     "retour": "Oui ! On dit le vrai score, même quand on a perdu."
+    },
+    {
+     "texte": "Un score un peu meilleur",
+     "correcte": false,
+     "retour": "Un peu meilleur, ce n'est plus vrai. Réfléchis encore."
+    },
+    {
+     "texte": "Un score à égalité",
+     "correcte": false,
+     "retour": "Si on a perdu, ce n'est pas l'égalité. Quel score dit-on ?"
+    },
+    {
+     "texte": "Un score qui fait gagner",
+     "correcte": false,
+     "retour": "Si on a perdu, ce score n'est pas vrai. Réfléchis encore."
+    },
+    {
+     "texte": "Le score de la partie d'avant",
+     "correcte": false,
+     "retour": "Ce n'est pas le score de cette partie. Réfléchis encore."
+    },
+    {
+     "texte": "Un score inventé",
+     "correcte": false,
+     "retour": "Un score inventé, ce n'est pas la vérité. Quel score dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b12",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu as déchiré une page du livre de Papi. Papi pense que c'est le chat. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-10",
+   "faits": [
+    "fait-bon-caractere-verite-10",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis à Papi que c'est moi, pas le chat.",
+     "correcte": true,
+     "retour": "Bravo ! Tu ne rejettes pas ta faute sur le chat."
+    },
+    {
+     "texte": "Je laisse Papi croire que c'est le chat.",
+     "correcte": false,
+     "retour": "Le chat n'y est pour rien. Qui a déchiré la page ?"
+    },
+    {
+     "texte": "Je dis à Papi : oui, c'est le chat.",
+     "correcte": false,
+     "retour": "Le chat n'y est pour rien. Qui a déchiré la page ?"
+    },
+    {
+     "texte": "Je dis que la page était déjà déchirée.",
+     "correcte": false,
+     "retour": "Ce n'est pas vrai. Que peux-tu dire à Papi ?"
+    },
+    {
+     "texte": "Je dis que c'est un copain venu jouer.",
+     "correcte": false,
+     "retour": "Le copain n'y est pour rien. On ne rejette pas sa faute sur un autre."
+    },
+    {
+     "texte": "Je cache vite le livre sous le lit.",
+     "correcte": false,
+     "retour": "Cacher le livre, c'est cacher la vérité. Que peux-tu dire à Papi ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b13",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "À l'école, tu as renversé la peinture. La maîtresse demande qui l'a fait. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-17",
+   "faits": [
+    "fait-bon-caractere-verite-17",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je réponds à la maîtresse : c'est moi.",
+     "correcte": true,
+     "retour": "Bravo ! Tu dis la vérité à la maîtresse."
+    },
+    {
+     "texte": "Je baisse la tête sans rien dire.",
+     "correcte": false,
+     "retour": "La maîtresse attend une réponse. Qui a renversé la peinture ?"
+    },
+    {
+     "texte": "Je montre un copain du doigt.",
+     "correcte": false,
+     "retour": "Le copain n'y est pour rien. On ne rejette pas sa faute sur un autre."
+    },
+    {
+     "texte": "Je dis que la table a bougé.",
+     "correcte": false,
+     "retour": "La table n'y est pour rien. Qui a renversé la peinture ?"
+    },
+    {
+     "texte": "Je dis que le pot est tombé tout seul.",
+     "correcte": false,
+     "retour": "Le pot n'est pas tombé tout seul. Que réponds-tu à la maîtresse ?"
+    },
+    {
+     "texte": "J'attends qu'un autre enfant réponde.",
+     "correcte": false,
+     "retour": "Un autre enfant ne l'a pas fait. Que réponds-tu à la maîtresse ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b14",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu trouves un jouet dans la cour. Il n'est pas à toi. Un enfant demande s'il est à toi. Que réponds-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-19",
+   "faits": [
+    "fait-bon-caractere-verite-19",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis qu'il n'est pas à moi.",
+     "correcte": true,
+     "retour": "Bravo ! Tu dis la vérité : ce jouet n'est pas à toi."
+    },
+    {
+     "texte": "Je dis que oui, il est à moi.",
+     "correcte": false,
+     "retour": "Ce jouet n'est pas à toi. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je dis qu'on me l'a offert.",
+     "correcte": false,
+     "retour": "Personne ne te l'a offert : tu l'as trouvé. Réfléchis encore."
+    },
+    {
+     "texte": "Je dis que je l'ai depuis longtemps.",
+     "correcte": false,
+     "retour": "Tu viens de le trouver. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je dis que Papi me l'a acheté.",
+     "correcte": false,
+     "retour": "Papi ne te l'a pas acheté : tu l'as trouvé. Réfléchis encore."
+    },
+    {
+     "texte": "Je dis que je l'ai gagné à un jeu.",
+     "correcte": false,
+     "retour": "Tu ne l'as pas gagné : tu l'as trouvé. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b15",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Après une bêtise, on peut dire que c'est un copain.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On ne rejette pas sa faute sur un autre.",
+   "fait_principal": "fait-bon-caractere-verite-10",
+   "faits": [
+    "fait-bon-caractere-verite-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b16",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Pour rester à la maison, on peut faire semblant d'être malade.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On ne fait pas semblant d'être malade pour rester à la maison.",
+   "fait_principal": "fait-bon-caractere-verite-16",
+   "faits": [
+    "fait-bon-caractere-verite-16"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b17",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Quel mot arabe veut dire : dire la vérité ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-07",
+   "faits": [
+    "fait-bon-caractere-verite-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Sidq",
+     "correcte": true,
+     "retour": "Oui ! Sidq veut dire : dire la vérité."
+    },
+    {
+     "texte": "Shukr",
+     "correcte": false,
+     "retour": "Shukr, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    },
+    {
+     "texte": "Salam",
+     "correcte": false,
+     "retour": "Salam, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    },
+    {
+     "texte": "Tahara",
+     "correcte": false,
+     "retour": "Tahara, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    },
+    {
+     "texte": "Dhikr",
+     "correcte": false,
+     "retour": "Dhikr, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    },
+    {
+     "texte": "Ithar",
+     "correcte": false,
+     "retour": "Ithar, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    },
+    {
+     "texte": "Du'a",
+     "correcte": false,
+     "retour": "Du'a, c'est un autre mot. Souviens-toi du mot de la leçon du vase cassé."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b18",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu as fait une tache sur le canapé. Personne ne l'a encore vue. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-11",
+   "faits": [
+    "fait-bon-caractere-verite-11",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je vais le dire à Maman, sans attendre.",
+     "correcte": true,
+     "retour": "Bravo ! Tu dis ce que tu as fait, sans attendre."
+    },
+    {
+     "texte": "J'attends que Maman la trouve.",
+     "correcte": false,
+     "retour": "Attendre, c'est cacher la vérité plus longtemps. Réfléchis encore."
+    },
+    {
+     "texte": "Je le dirai si Maman me le demande.",
+     "correcte": false,
+     "retour": "Faut-il attendre la question de Maman ? On va le dire sans attendre."
+    },
+    {
+     "texte": "Je pose un coussin sur la tache.",
+     "correcte": false,
+     "retour": "Le coussin cache la tache, et aussi la vérité. Réfléchis encore."
+    },
+    {
+     "texte": "Je frotte la tache sans rien dire.",
+     "correcte": false,
+     "retour": "Frotter, c'est bien. Mais Maman doit-elle le savoir ? Réfléchis encore."
+    },
+    {
+     "texte": "Je vais jouer dans ma chambre.",
+     "correcte": false,
+     "retour": "Partir jouer, c'est attendre qu'on la découvre. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b19",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Maman demande si ta chambre est rangée. Tu n'as pas fini. Que réponds-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-13",
+   "faits": [
+    "fait-bon-caractere-verite-13",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis que ce n'est pas encore fini.",
+     "correcte": true,
+     "retour": "Bravo ! Tu dis la vérité à Maman."
+    },
+    {
+     "texte": "Je dis oui, et je range juste après.",
+     "correcte": false,
+     "retour": "Ce oui n'est pas encore vrai. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je dis que oui, c'est rangé.",
+     "correcte": false,
+     "retour": "Ta chambre n'est pas rangée. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je dis que je l'ai rangée hier.",
+     "correcte": false,
+     "retour": "Ce n'est pas vrai. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je dis que je n'ai pas entendu.",
+     "correcte": false,
+     "retour": "Tu as bien entendu Maman. Que réponds-tu, pour dire vrai ?"
+    },
+    {
+     "texte": "Je fais semblant de dormir.",
+     "correcte": false,
+     "retour": "Faire semblant, c'est cacher la vérité. Que réponds-tu à Maman ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b20",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu veux rester à la maison. Papa demande si tu es malade. Tu ne l'es pas. Que réponds-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-verite-16",
+   "faits": [
+    "fait-bon-caractere-verite-16",
+    "fait-bon-caractere-verite-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis que je ne suis pas malade.",
+     "correcte": true,
+     "retour": "Bravo ! Tu ne fais pas semblant d'être malade."
+    },
+    {
+     "texte": "Je dis que j'ai mal au ventre.",
+     "correcte": false,
+     "retour": "Ton ventre va bien. On ne fait pas semblant d'être malade."
+    },
+    {
+     "texte": "Je dis que je suis un peu malade.",
+     "correcte": false,
+     "retour": "Un peu malade, ce n'est pas vrai. Que réponds-tu à Papa ?"
+    },
+    {
+     "texte": "Je tousse pour que Papa me croie.",
+     "correcte": false,
+     "retour": "Tousser exprès, c'est faire semblant. Réfléchis encore."
+    },
+    {
+     "texte": "Je dis que j'ai mal à la tête.",
+     "correcte": false,
+     "retour": "Ta tête va bien. On ne fait pas semblant d'être malade."
+    },
+    {
+     "texte": "Je dis que j'ai mal à la gorge.",
+     "correcte": false,
+     "retour": "Ta gorge va bien. On ne fait pas semblant d'être malade."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-03-verite#b21",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Quand on a peur de se faire gronder, on peut mentir.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On dit la vérité, même quand on a peur.",
+   "fait_principal": "fait-bon-caractere-verite-08",
+   "faits": [
+    "fait-bon-caractere-verite-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b22",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Ta bêtise est encore cachée. Tu peux attendre que Maman la découvre.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On va dire ce qu'on a fait, sans attendre qu'on le découvre.",
+   "fait_principal": "fait-bon-caractere-verite-11",
+   "faits": [
+    "fait-bon-caractere-verite-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b23",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "On peut dire « j'ai rangé ma chambre » avant de l'avoir rangée.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Si ce n'est pas fait, on ne dit pas « j'ai rangé ma chambre ».",
+   "fait_principal": "fait-bon-caractere-verite-13",
+   "faits": [
+    "fait-bon-caractere-verite-13"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-03-verite#b24",
+   "lecon": "bon-caractere-03-verite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Tu trouves le jouet d'un autre enfant. Tu peux dire qu'il est à toi.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Ce jouet est à un autre enfant : il n'est pas à toi.",
+   "fait_principal": "fait-bon-caractere-verite-19",
+   "faits": [
+    "fait-bon-caractere-verite-19"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-03-verite#q": {
+   "faits": [
+    "fait-bon-caractere-verite-09",
+    "fait-bon-caractere-verite-04"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-03-verite#r1": {
+   "faits": [
+    "fait-bon-caractere-verite-02",
+    "fait-bon-caractere-verite-01"
+   ],
+   "type": "sens"
+  },
+  "bon-caractere-03-verite#r2": {
+   "faits": [
+    "fait-bon-caractere-verite-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}
