@@ -102,5 +102,18 @@
     "sensible": false,
     "statut": "verifie",
     "note": "Phrase relue sur https://sunnah.com/bukhari:7375 et https://sunnah.com/muslim:813."
+  },
+  {
+    "id": "fait-coran-al-ikhlas-09",
+    "lecon": "coran-al-ikhlas",
+    "enonce": "La sourate al-Ikhlas dit qu'Allah est le Seul à être imploré.",
+    "source_type": "coran",
+    "reference": "Coran 112:2 (traduction Hamidullah) ; sens : tafsir d'as-Sa'di",
+    "passage": "« ٱللَّهُ ٱلصَّمَدُ » — « Allah, Le Seul à être imploré pour ce que nous désirons. » (Hamidullah, mot pour mot)",
+    "ne_dit_pas": "N'interdit pas de demander de l'aide aux gens ou d'aller chez le médecin ; aucune mauvaise réponse ne nomme un autre que l'on prierait.",
+    "niveau_min": 1,
+    "sensible": false,
+    "statut": "verifie",
+    "note": "Traduction relue dans assets/quran/cites/traduction_fr.json. Au comité : le sens d'as-Samad chez as-Sa'di, et « prier » pour rendre « imploré » dans la question."
   }
 ]

@@ -58,23 +58,23 @@
   "revision": [
     {
       "type": "choix",
-      "difficulte": 2,
-      "prompt": "Al-Ikhlas vaut le tiers du Coran. Que veut dire « le tiers » ?",
+      "difficulte": 1,
+      "prompt": "Tu as perdu ton jouet préféré. Tu l'as cherché partout. Que fais-tu ?",
       "choices": [
         {
-          "text": "Une part sur trois",
+          "text": "Je demande à Allah de m'aider, puis je cherche encore.",
           "correct": true,
-          "feedback": "Oui ! Coupe un gâteau en trois parts égales : une part, c'est le tiers."
+          "feedback": "Oui ! Al-Ikhlas dit qu'Allah est le Seul qu'on prie pour ce qu'on désire."
         },
         {
-          "text": "Une part sur deux",
+          "text": "Je pleure, et j'attends qu'il revienne tout seul.",
           "correct": false,
-          "feedback": "Une part sur deux, c'est la moitié. Le tiers est plus petit."
+          "feedback": "Un jouet ne revient pas tout seul. Pense à al-Ikhlas : qui prie-t-on ?"
         },
         {
-          "text": "Toutes les parts",
+          "text": "Je me fâche et je tape du pied.",
           "correct": false,
-          "feedback": "Toutes les parts, c'est le tout. Le tiers, c'est une seule part : sur combien ?"
+          "feedback": "Se fâcher ne le fait pas revenir. Pense à al-Ikhlas : qui prie-t-on ?"
         }
       ]
     },

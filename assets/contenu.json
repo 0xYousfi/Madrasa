@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-14",
  "schema": 1,
- "taille_totale": 10646889,
+ "taille_totale": 10647194,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -1156,8 +1156,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-ikhlas.json",
-   "taille": 4049,
-   "empreinte": "c12ca3f5df5c8baa"
+   "taille": 4146,
+   "empreinte": "c25ae35c2dd51ef2"
   },
   {
    "chemin": "assets/lessons/coran-al-kafirun.json",
@@ -1636,8 +1636,8 @@
   },
   {
    "chemin": "assets/quran/cites/traduction_fr.json",
-   "taille": 65726,
-   "empreinte": "6fece564e7ded923"
+   "taille": 65934,
+   "empreinte": "6f4b374093a44eb3"
   },
   {
    "chemin": "assets/quran/cites/versets.json",
