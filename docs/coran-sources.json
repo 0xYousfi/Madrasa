@@ -145,16 +145,16 @@
     "empreinte": "ae4052e874099ed0",
     "source": "https://quranenc.com/fr/browse/french_hameedullah"
   },
-  "mis_a_jour": "2026-12-10",
+  "mis_a_jour": "2026-12-14",
   "traduction_cites": {
     "cle": "french_hameedullah",
     "titre": "La traduction en français - Muhammad Hamidullah",
     "version": "non publiée par QuranEnc",
-    "releve": "2026-12-10",
-    "empreinte": "37874c9bb9bd7425",
+    "releve": "2026-12-14",
+    "empreinte": "2214fa269d0c7f01",
     "fichier": "assets/quran/cites/traduction_fr.json",
-    "references": 153,
-    "versets": 408,
+    "references": 154,
+    "versets": 409,
     "source": "https://quranenc.com/fr/browse/french_hameedullah"
   }
 }

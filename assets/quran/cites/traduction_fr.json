@@ -1,8 +1,8 @@
 {
-  "source": "Traduction des sens du Noble Coran en français par Muhammad Hamidullah, publiée par le Complexe du Roi Fahd (Médine) ; texte de QuranEnc.com (clé french_hameedullah, relevé du 2026-12-10, empreinte 37874c9bb9bd7425). Ne pas modifier à la main.",
+  "source": "Traduction des sens du Noble Coran en français par Muhammad Hamidullah, publiée par le Complexe du Roi Fahd (Médine) ; texte de QuranEnc.com (clé french_hameedullah, relevé du 2026-12-14, empreinte 2214fa269d0c7f01). Ne pas modifier à la main.",
   "cle": "french_hameedullah",
-  "version": "relevé du 2026-12-10",
-  "empreinte": "37874c9bb9bd7425",
+  "version": "relevé du 2026-12-14",
+  "empreinte": "2214fa269d0c7f01",
   "references": {
     "Sourate Al 'Imran (3), verset 190": [
       "En vérité, dans la création des cieux et de la terre, et dans l’alternance de la nuit et du jour, il y a certes des signes pour les doués d’intelligence,"
@@ -244,6 +244,9 @@
     ],
     "Sourate al-An'am (6), verset 38": [
       "Nulle bête ne marche sur terre, nul oiseau volant de ses ailes, qui ne soit comme vous en communauté. Nous n’avons rien omis d’écrire dans le Livre. Puis, c’est vers leur Seigneur qu’ils seront rassemblés."
+    ],
+    "Sourate al-An'am (6), verset 83": [
+      "Tel est l’argument que Nous donnâmes à Abraham contre son peuple. Nous élevons en haut rang qui Nous voulons. Ton Seigneur est Sage et Omniscient."
     ],
     "Sourate al-An'am (6), verset 95": [
       "C’est Allah qui fend la graine et le noyau  : du mort il fait sortir le vivant, et du vivant, Il fait sortir le mort. Tel est Allah ! Comment donc vous laissez-vous détourner ?"
