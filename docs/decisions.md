@@ -24,3 +24,11 @@ Règle commune (liste détaillée : recette, `recits-ibn-ishaq.md`) :
 Retirés : 'Addas à Taïf, les termites du boycott, « Allez, vous êtes libres ! ». Gardés avec « On raconte que… » : Halima et la sécheresse, Khadija et Maysara, le tapis d'Abd al-Muttalib, la cause de révélation d'al-Kafirun, Ali et al-Arqam. Reformulés sur l'authentique : Taïf, la Pierre noire, le berger chez Halima.
 
 Déjà décidé avant : le Hajj est le 5e pilier (10 décembre 2026) ; le Coran ne se modifie pas et s'écoute en récitation humaine ; la leçon garde une question fixe, la variété vit dans les ateliers et la révision.
+
+## 14 décembre 2026 — banque, étape 4 : les répétitions
+
+Une **répétition** = un énoncé proche **et** la même bonne réponse, toutes réserves confondues. La base la bloque tant que l'administrateur n'a pas tranché.
+
+Première revue (6 paires) :
+- **réécrites** : al-Masad révision 2 (même fait que « La vérité »), « Les anges » révision 2 (même fait que « Les livres »), atelier a16-18 (même réponse que « Les lettres qui se lient », puis que « al lunaire ») ;
+- **gardées** (autres lettres, autre fait ou autre mot affiché) : a06-20 / « د et ذ » révision 2, a01-08 / « ه و ي » révision 2, a17-17 / a17-19.

@@ -633,15 +633,16 @@
   {
    "id": "a16-18",
    "atelier": "a16-qamar",
-   "prompt": "Dans ال, quelle lettre ne donne pas la main à l'autre ?",
-   "affiche": null,
+   "prompt": "Comment se lit ce mot ?",
+   "affiche": "الْمَسْجِد",
    "choix": [
-    "l'alif ا",
-    "le lam ل"
+    "al-masdjid",
+    "masdjid",
+    "a-masdjid"
    ],
    "bon": 0,
-   "explication": "l'alif ne donne jamais la main à la lettre suivante.",
-   "lettre": "alif"
+   "explication": "après ال vient م, une lettre lunaire : on entend le ل. Al-masdjid, la mosquée.",
+   "lettre": "mim"
   },
   {
    "id": "a16-19",

@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-14",
  "schema": 1,
- "taille_totale": 10644959,
+ "taille_totale": 10645031,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -21,8 +21,8 @@
   },
   {
    "chemin": "assets/arabe/questions.json",
-   "taille": 27288,
-   "empreinte": "3cddf5550d5ce412"
+   "taille": 27317,
+   "empreinte": "99b53d2b2ad69da3"
   },
   {
    "chemin": "assets/audio/bilan/coeur-content.mp3",
@@ -1171,8 +1171,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-masad.json",
-   "taille": 4204,
-   "empreinte": "5c01d4fdb5c28301"
+   "taille": 4229,
+   "empreinte": "ba60d09a1d6b985e"
   },
   {
    "chemin": "assets/lessons/coran-al-maun.json",
@@ -1326,8 +1326,8 @@
   },
   {
    "chemin": "assets/lessons/croire-les-anges.json",
-   "taille": 4401,
-   "empreinte": "81b819a382a270ed"
+   "taille": 4419,
+   "empreinte": "1c8c73425b666798"
   },
   {
    "chemin": "assets/lessons/croire-les-livres.json",

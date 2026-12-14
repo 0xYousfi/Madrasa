@@ -81,9 +81,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les gens de La Mecque ont dit au Prophète ﷺ : tu n'as jamais menti.",
+      "prompt": "Allah a révélé la sourate al-Masad après la parole méchante d'Abou Lahab.",
       "vrai": true,
-      "feedback": "C'est vrai : ils le savaient tous."
+      "feedback": "C'est vrai : la sourate est descendue juste après."
     }
   ],
   "mission": "Aujourd'hui, fais une bonne action sans dire à personne qui tu es ni ce que tu as.",

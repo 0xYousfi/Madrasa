@@ -85,9 +85,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Jibril apportait le Coran au Prophète ﷺ.",
+      "prompt": "Des anges viennent près de nous, à tour de rôle, la nuit et le jour.",
       "vrai": true,
-      "feedback": "C'est vrai : Jibril a fait descendre le Coran sur le cœur du Prophète ﷺ."
+      "feedback": "C'est vrai : ils se retrouvent à la prière de l'aube et du 'asr."
     }
   ],
   "mission": "Aujourd'hui, à l'heure du 'asr, prie à côté d'un parent.",
