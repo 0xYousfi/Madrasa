@@ -56,11 +56,11 @@
     },
     {
       "id": "04",
-      "ecrit": "Puis son cousin Ali, qui vivait chez lui.",
+      "ecrit": "On raconte que son cousin Ali, qui vivait chez lui, a cru ensuite.",
       "dit": [
         [
           "fr",
-          "Puis son cousin"
+          "On raconte que son cousin"
         ],
         [
           "enreg",
@@ -69,13 +69,13 @@
         ],
         [
           "fr",
-          ", qui vivait chez lui."
+          ", qui vivait chez lui, a cru ensuite."
         ]
       ]
     },
     {
       "id": "05",
-      "ecrit": "Ali n'était qu'un enfant : il avait à peu près dix ans !",
+      "ecrit": "Ali n'était qu'un enfant !",
       "dit": [
         [
           "enreg",
@@ -84,7 +84,7 @@
         ],
         [
           "fr",
-          "n'était qu'un enfant : il avait à peu près dix ans !"
+          "n'était qu'un enfant !"
         ]
       ]
     },
@@ -143,11 +143,11 @@
     },
     {
       "id": "09",
-      "ecrit": "Ils se retrouvaient en cachette, dans la maison d'al-Arqam, pour apprendre le Coran.",
+      "ecrit": "On raconte qu'ils se retrouvaient en cachette, chez al-Arqam, pour apprendre le Coran.",
       "dit": [
         [
           "fr",
-          "Ils se retrouvaient en cachette, dans la maison d'"
+          "On raconte qu'ils se retrouvaient en cachette, chez"
         ],
         [
           "enreg",
@@ -177,11 +177,11 @@
     },
     {
       "id": "13",
-      "ecrit": "Qui a été la première à croire au Prophète ﷺ ?",
+      "ecrit": "Qui a cru en premier au Prophète ﷺ ?",
       "dit": [
         [
           "fr",
-          "Qui a été la première à croire au Prophète"
+          "Qui a cru en premier au Prophète"
         ],
         [
           "enreg",

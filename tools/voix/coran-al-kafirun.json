@@ -9,11 +9,11 @@
     },
     {
       "id": "02",
-      "ecrit": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ.",
+      "ecrit": "On raconte qu'à La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ.",
       "dit": [
         [
           "fr",
-          "À La Mecque, des chefs de"
+          "On raconte qu'à La Mecque, des chefs de"
         ],
         [
           "enreg",
@@ -163,31 +163,8 @@
     },
     {
       "id": "12",
-      "ecrit": "Que répond la sourate al-Kafirun au marché des chefs de Quraych ?",
-      "dit": [
-        [
-          "fr",
-          "Que répond la sourate"
-        ],
-        [
-          "enreg",
-          "al_kafirun",
-          "al-Kafiroune"
-        ],
-        [
-          "fr",
-          "au marché des chefs de"
-        ],
-        [
-          "enreg",
-          "quraych",
-          "Kouraïch"
-        ],
-        [
-          "fr",
-          "?"
-        ]
-      ]
+      "ecrit": "Ton voisin n'a pas la même religion que toi. Il t'invite à jouer au ballon. Que fais-tu ?",
+      "dit": "Ton voisin n'a pas la même religion que toi. Il t'invite à jouer au ballon. Que fais-tu ?"
     }
   ]
 }

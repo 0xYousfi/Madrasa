@@ -14,11 +14,11 @@
     },
     {
       "id": "03",
-      "ecrit": "Une année de sécheresse, des femmes de la tribu des Banu Sa'd arrivent.",
+      "ecrit": "On raconte qu'une année de sécheresse, des femmes de la tribu des Banu Sa'd arrivent.",
       "dit": [
         [
           "fr",
-          "Une année de sécheresse, des femmes de la tribu des"
+          "On raconte qu'une année de sécheresse, des femmes de la tribu des"
         ],
         [
           "enreg",
@@ -136,8 +136,18 @@
     },
     {
       "id": "15",
-      "ecrit": "Personne ne prend le petit orphelin. Que fait Halima ?",
-      "dit": "Personne ne prend le petit orphelin. Que fait Halima ?"
+      "ecrit": "Halima voit le petit orphelin. Que fait-elle ?",
+      "dit": [
+        [
+          "enreg",
+          "halima",
+          "Halima"
+        ],
+        [
+          "fr",
+          "voit le petit orphelin. Que fait-elle ?"
+        ]
+      ]
     }
   ]
 }

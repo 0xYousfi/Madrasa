@@ -67,8 +67,8 @@
     },
     {
       "id": "07",
-      "ecrit": "Elle lui a confié ses marchandises, pour un long voyage vers le Cham.",
-      "dit": "Elle lui a confié ses marchandises, pour un long voyage vers le Cham."
+      "ecrit": "On raconte qu'elle lui a confié ses marchandises, pour un long voyage vers le Cham.",
+      "dit": "On raconte qu'elle lui a confié ses marchandises, pour un long voyage vers le Cham."
     },
     {
       "id": "08",
@@ -158,20 +158,11 @@
     },
     {
       "id": "15",
-      "ecrit": "Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ?",
+      "ecrit": "Pourquoi pouvait-on faire confiance au jeune Muhammad ﷺ ?",
       "dit": [
         [
           "fr",
-          "Pourquoi"
-        ],
-        [
-          "enreg",
-          "khadija",
-          "Khadija"
-        ],
-        [
-          "fr",
-          "a-t-elle confié ses marchandises à"
+          "Pourquoi pouvait-on faire confiance au jeune"
         ],
         [
           "enreg",
