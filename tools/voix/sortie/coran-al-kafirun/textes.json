@@ -1,6 +1,6 @@
 {
  "01": "[[[\"fr\", \"Ton voisin n'a pas la même religion que toi. Vous jouez souvent ensemble au ballon.\"]], []]",
- "02": "[[[\"fr\", \"À La Mecque, des chefs de\"], [\"enreg\", \"quraych\", \"Kouraïch\"], [\"fr\", \"sont venus voir le Prophète\"], [\"enreg\", \"saw\", \"salla Llahou alayhi wa sallam\"], [\"fr\", \".\"]], []]",
+ "02": "[[[\"fr\", \"On raconte qu'à La Mecque, des chefs de\"], [\"enreg\", \"quraych\", \"Kouraïch\"], [\"fr\", \"sont venus voir le Prophète\"], [\"enreg\", \"saw\", \"salla Llahou alayhi wa sallam\"], [\"fr\", \".\"]], []]",
  "03": "[[[\"fr\", \"Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu.\"]], []]",
  "04": "[[[\"fr\", \"Qu'allait-il répondre ?\"]], []]",
  "05": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"a fait descendre la sourate\"], [\"enreg\", \"al_kafirun\", \"al-Kafiroune\"], [\"fr\", \".\"], [\"coran\", \"109001\"], [\"coran\", \"109002\"], [\"coran\", \"109003\"], [\"coran\", \"109004\"], [\"coran\", \"109005\"], [\"coran\", \"109006\"]], []]",
@@ -10,5 +10,5 @@
  "09": "[[[\"fr\", \"Et avec tout le monde, on reste juste et bon.\"]], []]",
  "10": "[[[\"enreg\", \"allah\", \"Allah\"], [\"fr\", \"le dit aussi dans le Coran.\"]], []]",
  "11": "[[[\"fr\", \"Je n'adore qu'\"], [\"enreg\", \"allah\", \"Allah\"], [\"fr\", \", et je fais le bien avec tous.\"]], []]",
- "12": "[[[\"fr\", \"Que répond la sourate\"], [\"enreg\", \"al_kafirun\", \"al-Kafiroune\"], [\"fr\", \"au marché des chefs de\"], [\"enreg\", \"quraych\", \"Kouraïch\"], [\"fr\", \"?\"]], []]"
+ "12": "[[[\"fr\", \"Ton voisin n'a pas la même religion que toi. Il t'invite à jouer au ballon. Que fais-tu ?\"]], []]"
 }

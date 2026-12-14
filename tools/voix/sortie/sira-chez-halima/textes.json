@@ -1,7 +1,7 @@
 {
  "01": "[[[\"fr\", \"À un anniversaire, tous veulent jouer avec un garçon et sa console. Un autre enfant, lui, reste tout seul. Tu hésites.\"]], []]",
  "02": "[[[\"fr\", \"Autrefois, à La Mecque, on confiait les bébés à des nourrices du désert.\"]], []]",
- "03": "[[[\"fr\", \"Une année de sécheresse, des femmes de la tribu des\"], [\"enreg\", \"banu_sad\", \"Banou Saad\"], [\"fr\", \"arrivent.\"]], []]",
+ "03": "[[[\"fr\", \"On raconte qu'une année de sécheresse, des femmes de la tribu des\"], [\"enreg\", \"banu_sad\", \"Banou Saad\"], [\"fr\", \"arrivent.\"]], []]",
  "04": "[[[\"fr\", \"Parmi elles,\"], [\"enreg\", \"halima\", \"Halima\"], [\"fr\", \".\"]], []]",
  "05": "[[[\"fr\", \"Les nourrices espèrent des cadeaux du père de chaque bébé.\"]], []]",
  "06": "[[[\"fr\", \"Mais le petit\"], [\"enreg\", \"muhammad_saw\", \"Mouhammad, salla Llahou alayhi wa sallam\"], [\"fr\", \"est orphelin : son père est mort.\"]], []]",
@@ -13,5 +13,5 @@
  "12": "[[[\"fr\", \"Sa vieille chamelle, qui n'avait plus de lait, se remplit de lait.\"]], []]",
  "13": "[[[\"fr\", \"Son ânesse, si lente à l'aller, dépasse toutes les autres au retour.\"]], []]",
  "14": "[[[\"enreg\", \"halima\", \"Halima\"], [\"fr\", \"a choisi l'orphelin : la baraka est venue.\"]], []]",
- "15": "[[[\"fr\", \"Personne ne prend le petit orphelin. Que fait Halima ?\"]], []]"
+ "15": "[[[\"enreg\", \"halima\", \"Halima\"], [\"fr\", \"voit le petit orphelin. Que fait-elle ?\"]], []]"
 }
