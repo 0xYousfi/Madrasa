@@ -20,12 +20,12 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Anas ibn Malik",
+      "reference": "Sahih al-Bukhari 13 ; Sahih Muslim 45a, hadith d'Anas ibn Malik",
       "note": "Aucun de vous n'est (pleinement) croyant tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même. Rapporté au discours indirect."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Musa al-Ash'ari",
+      "reference": "Sahih al-Bukhari 2486 ; Sahih Muslim 2500, hadith d'Abu Musa al-Ash'ari",
       "note": "Quand les Ash'arites manquaient de nourriture, ils rassemblaient ce qu'ils avaient dans un seul vêtement et le partageaient à parts égales ; « ils sont de moi et je suis d'eux ». Traduction à valider par le comité."
     }
   ],

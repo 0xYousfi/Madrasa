@@ -87,18 +87,24 @@ def main():
         t = type_de(enonce, forme)
         types[t] = types.get(t, 0) + 1
         fait = 'fait-versement-' + id_
-        lignes.append(
-            'insert into public.faits (id, lecon, enonce, source_type, reference, statut, cree_par) values '
-            f"({q(fait)}, {q(lec)}, {q('Fait de la question ' + id_ + ' (à extraire de la leçon).')}, 'lecon', {q(refs or 'Histoire de la leçon')}, 'verifie', 'versement') "
-            'on conflict (id) do nothing;')
+        valeurs = (f"{q(fait)}, {q(lec)}, {q('Fait de la question ' + id_ + ' (à extraire de la leçon).')}, 'lecon', "
+                   f"{q(refs or 'Histoire de la leçon')}, 'verifie', 'versement'")
+        if MAJ:
+            # mise à jour : le fait provisoire n'est créé que pour une question nouvelle (l'étape 5 l'a remplacé ailleurs)
+            lignes.append('insert into public.faits (id, lecon, enonce, source_type, reference, statut, cree_par) '
+                          f'select {valeurs} where not exists (select 1 from public.questions where id = {q(id_)}) '
+                          'on conflict (id) do nothing;')
+        else:
+            lignes.append('insert into public.faits (id, lecon, enonce, source_type, reference, statut, cree_par) '
+                          f'values ({valeurs}) on conflict (id) do nothing;')
         lignes.append(
             'insert into public.questions (id, lecon, reserve, atelier, type, difficulte, enonce, affiche, vrai, etapes, retour, fait_principal, origine) values '
             f'({q(id_)}, {q(lec)}, {q(reserve)}, {q(atelier)}, {q(t)}, {difficulte}, {q(enonce)}, {q(affiche)}, {q(vrai)}, '
             f"{tableau(etapes) if etapes else 'null'}, {q(retour)}, {q(fait)}, 'appli') on conflict (id) do "
-            + ("update set type = excluded.type, difficulte = excluded.difficulte, enonce = excluded.enonce, affiche = excluded.affiche, "
+            + ("update set difficulte = excluded.difficulte, enonce = excluded.enonce, affiche = excluded.affiche, "
                "vrai = excluded.vrai, etapes = excluded.etapes, retour = excluded.retour "
-               "where (questions.type, questions.difficulte, questions.enonce, questions.affiche, questions.vrai, questions.etapes, questions.retour) "
-               "is distinct from (excluded.type, excluded.difficulte, excluded.enonce, excluded.affiche, excluded.vrai, excluded.etapes, excluded.retour);"
+               "where (questions.difficulte, questions.enonce, questions.affiche, questions.vrai, questions.etapes, questions.retour) "
+               "is distinct from (excluded.difficulte, excluded.enonce, excluded.affiche, excluded.vrai, excluded.etapes, excluded.retour);"
                if MAJ else 'nothing;'))
         vus.append(id_)
         if MAJ:
@@ -108,7 +114,10 @@ def main():
                           + ('update set texte = excluded.texte, correcte = excluded.correcte, retour = excluded.retour '
                              'where (reponses.texte, reponses.correcte, reponses.retour) is distinct from (excluded.texte, excluded.correcte, excluded.retour);'
                              if MAJ else 'nothing;'))
-        lignes.append(f"update public.questions set statut = 'validee' where id = {q(id_)} and statut in ('proposee', 'a_valider');")
+        # versement : tout l'existant est validé. Mise à jour : seulement les questions pas encore reprises à l'étape 5
+        # (fait provisoire) ; une question rattachée à ses vrais faits attend la décision de l'administrateur.
+        lignes.append(f"update public.questions set statut = 'validee' where id = {q(id_)} and statut in ('proposee', 'a_valider')"
+                      + (" and fait_principal like 'fait-versement-%';" if MAJ else ';'))
         nb[reserve] += 1
 
     for f in sorted((RACINE / 'assets/lessons').glob('*.json')):

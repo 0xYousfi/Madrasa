@@ -16,7 +16,7 @@
     "illustration_alt": "Un tapis de prière dans un salon calme, la lumière du soir par la fenêtre"
   },
   "video": "coran-al-fatiha",
-  "story": "Papa disait **al-Fatiha**, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : « Louange à Allah, Seigneur de l'Univers. » Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : « Guide-nous dans le droit chemin. » Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. **Avec al-Fatiha, je parle à Allah.**",
+  "story": "Papa disait **al-Fatiha**, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : « Louange à Allah, Seigneur de l'Univers. » Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : « Guide-nous dans le droit chemin, … » Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. **Avec al-Fatiha, je parle à Allah.**",
   "surah": 1,
   "sources": [
     {
@@ -26,13 +26,18 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith qudsi d'Abu Hurayra « J'ai partagé la prière entre Moi et Mon serviteur »",
+      "reference": "Sahih Muslim 395a, hadith qudsi d'Abu Hurayra « J'ai partagé la prière entre Moi et Mon serviteur »",
       "note": "Allah répond à chaque verset : « Mon serviteur M'a loué »… et « à Mon serviteur ce qu'il a demandé ». Seuls deux passages sont repris."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith de 'Ubada ibn as-Samit",
+      "reference": "Sahih al-Bukhari 756 ; Sahih Muslim 394a, hadith de 'Ubada ibn as-Samit",
       "note": "Pas de prière sans al-Fatiha : elle est récitée dans chaque prière."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4474, hadith d'Abu Sa'id ibn al-Mu'alla",
+      "note": "Al-Fatiha, ce sont « les sept (versets) répétés » (as-sab' al-mathani). Appuie « Elle a sept versets ». Traduction de sens."
     }
   ],
   "question": {

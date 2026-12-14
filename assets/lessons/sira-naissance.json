@@ -21,12 +21,12 @@
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham",
-      "note": "Naissance à La Mecque, l'année de l'éléphant, dans le clan des Banou Hachim ; sa mère Amina ; son grand-père Abd al-Muttalib lui donne le nom de Muhammad. Passages exacts à vérifier par le comité. Jugements : l'année de l'éléphant est aussi dans le hadith de Qays ibn Makhrama (at-Tirmidhi 3619, jugement à confirmer) ; le nom donné par Abd al-Muttalib : Ibn Ishaq, jugement non trouvé, à confirmer par le comité."
+      "note": "Naissance à La Mecque, l'année de l'éléphant, dans le clan des Banou Hachim ; sa mère Amina ; son grand-père Abd al-Muttalib lui donne le nom de Muhammad. Passages exacts à vérifier par le comité. Jugements : l'année de l'éléphant est aussi dans le hadith de Qays ibn Makhrama (at-Tirmidhi 3619 : « hasan gharib » selon at-Tirmidhi ; sahih selon l'édition Dar as-Salam) ; le nom donné par Abd al-Muttalib : Ibn Ishaq, jugement non trouvé, à confirmer par le comité."
     },
     {
       "type": "sira",
       "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
-      "note": "Même récit. Chapitre et page à vérifier par le comité."
+      "note": "Même récit. Chapitre « المولد » (la naissance) relu ; page à préciser."
     },
     {
       "type": "coran",
@@ -35,7 +35,7 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith d'Abu Qatada sur le jeûne du lundi",
+      "reference": "Sahih Muslim 1162b, hadith d'Abu Qatada sur le jeûne du lundi",
       "note": "Interrogé sur le jeûne du lundi, il répond que c'est le jour où il est né. Rapporté au discours indirect."
     }
   ],

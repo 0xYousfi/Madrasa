@@ -20,13 +20,13 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sunan Abi Dawud et Jami' at-Tirmidhi, hadith d'Abu Hurayra « Celui qui ne remercie pas les gens ne remercie pas Allah »",
-      "note": "Jugé authentique (sahih) par les savants. Rapporté sans guillemets ; numéros à vérifier par le comité."
+      "reference": "Sunan Abi Dawud 4811 (sahih, al-Albani) ; Jami' at-Tirmidhi 1954 (hasan sahih, at-Tirmidhi), hadith d'Abu Hurayra « Celui qui ne remercie pas les gens ne remercie pas Allah »",
+      "note": "Rapporté sans guillemets."
     },
     {
       "type": "hadith",
-      "reference": "Jami' at-Tirmidhi, hadith d'Usama ibn Zayd sur « Jazak Allahu khayran »",
-      "note": "Celui à qui l'on fait du bien et qui dit « Jazak Allahu khayran » a pleinement remercié. Jugé authentique par les savants ; référence et jugement à vérifier par le comité."
+      "reference": "Jami' at-Tirmidhi 2035 (hasan), hadith d'Usama ibn Zayd sur « Jazak Allahu khayran »",
+      "note": "Celui à qui l'on fait du bien et qui dit « Jazak Allahu khayran » a fait le plus bel éloge. Jugement : « hasan jayyid gharib » selon at-Tirmidhi ; hasan (Dar as-Salam)."
     },
     {
       "type": "coran",

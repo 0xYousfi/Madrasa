@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-14",
  "schema": 1,
- "taille_totale": 10645031,
+ "taille_totale": 10646889,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -906,8 +906,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
-   "taille": 3076,
-   "empreinte": "b45bd2f1a3b64f2b"
+   "taille": 3109,
+   "empreinte": "0eb47001bc196480"
   },
   {
    "chemin": "assets/lessons/arabe-02-lettre-ba.json",
@@ -986,8 +986,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-nombres-1-5.json",
-   "taille": 3030,
-   "empreinte": "720e7e3a384b0ef5"
+   "taille": 3021,
+   "empreinte": "d067715a42514c25"
   },
   {
    "chemin": "assets/lessons/arabe-nombres-6-10.json",
@@ -1026,8 +1026,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-03-verite.json",
-   "taille": 3539,
-   "empreinte": "0a5bd47abcde0eff"
+   "taille": 3673,
+   "empreinte": "cf42cccefc973022"
   },
   {
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
@@ -1071,8 +1071,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-merci.json",
-   "taille": 3985,
-   "empreinte": "0e10d39948b0a21e"
+   "taille": 3964,
+   "empreinte": "a1131b9823475183"
   },
   {
    "chemin": "assets/lessons/bon-caractere-ne-pas-se-moquer.json",
@@ -1086,8 +1086,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-partager.json",
-   "taille": 3817,
-   "empreinte": "426bf0c7fc017946"
+   "taille": 3832,
+   "empreinte": "5b2c27b8ce213f99"
   },
   {
    "chemin": "assets/lessons/bon-caractere-patience.json",
@@ -1106,8 +1106,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-salam.json",
-   "taille": 3916,
-   "empreinte": "fad5474629ba0e01"
+   "taille": 3891,
+   "empreinte": "1b207ab864cf580a"
   },
   {
    "chemin": "assets/lessons/bon-caractere-voisins.json",
@@ -1126,8 +1126,8 @@
   },
   {
    "chemin": "assets/lessons/coran-adam.json",
-   "taille": 3774,
-   "empreinte": "93086ef918b9a1ef"
+   "taille": 3302,
+   "empreinte": "5adff0a921b7edb6"
   },
   {
    "chemin": "assets/lessons/coran-al-asr.json",
@@ -1141,8 +1141,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fatiha.json",
-   "taille": 3769,
-   "empreinte": "27b90fb337bb252b"
+   "taille": 4049,
+   "empreinte": "061eb0001b3d9f8b"
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
@@ -1156,8 +1156,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-ikhlas.json",
-   "taille": 3917,
-   "empreinte": "22340885460c21a3"
+   "taille": 4049,
+   "empreinte": "c12ca3f5df5c8baa"
   },
   {
    "chemin": "assets/lessons/coran-al-kafirun.json",
@@ -1291,13 +1291,13 @@
   },
   {
    "chemin": "assets/lessons/creation-soleil-lune.json",
-   "taille": 3534,
-   "empreinte": "a1e3afef289bd00e"
+   "taille": 3767,
+   "empreinte": "4af52620fc08590a"
   },
   {
    "chemin": "assets/lessons/croire-allah-createur.json",
-   "taille": 4045,
-   "empreinte": "70e11e7da9a826a3"
+   "taille": 4353,
+   "empreinte": "552abd59107ccf97"
   },
   {
    "chemin": "assets/lessons/croire-allah-entend-voit.json",
@@ -1306,8 +1306,8 @@
   },
   {
    "chemin": "assets/lessons/croire-allah-unique.json",
-   "taille": 3899,
-   "empreinte": "61ce4e51c5619ac5"
+   "taille": 4383,
+   "empreinte": "cde48e01537d0d44"
   },
   {
    "chemin": "assets/lessons/croire-ayat-al-kursi.json",
@@ -1376,8 +1376,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-bismillah.json",
-   "taille": 4072,
-   "empreinte": "e1e83f3fb53d0d0e"
+   "taille": 4084,
+   "empreinte": "ae6726ac68ca0cef"
   },
   {
    "chemin": "assets/lessons/pratique-cinq-piliers.json",
@@ -1406,8 +1406,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-invocation-repas.json",
-   "taille": 3805,
-   "empreinte": "93014cea0384fa3a"
+   "taille": 3821,
+   "empreinte": "f10562950b74f232"
   },
   {
    "chemin": "assets/lessons/pratique-invocations-coucher-reveil.json",
@@ -1416,8 +1416,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-proprete.json",
-   "taille": 4146,
-   "empreinte": "a536c324d8309703"
+   "taille": 4433,
+   "empreinte": "c068404e507ac4c6"
   },
   {
    "chemin": "assets/lessons/pratique-ramadan.json",
@@ -1466,8 +1466,8 @@
   },
   {
    "chemin": "assets/lessons/sira-chez-halima.json",
-   "taille": 5291,
-   "empreinte": "2b9b2a6964a2f015"
+   "taille": 5242,
+   "empreinte": "ad190246072c27c8"
   },
   {
    "chemin": "assets/lessons/sira-grand-pardon.json",
@@ -1516,8 +1516,8 @@
   },
   {
    "chemin": "assets/lessons/sira-naissance.json",
-   "taille": 4233,
-   "empreinte": "e0fd39a8dda01e88"
+   "taille": 4316,
+   "empreinte": "a7e0cf585b2e9b01"
   },
   {
    "chemin": "assets/lessons/sira-premiers-musulmans.json",
@@ -1641,8 +1641,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 104868,
-   "empreinte": "bf6c0b273ff772cc"
+   "taille": 105285,
+   "empreinte": "af4fcf7c596b15bf"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

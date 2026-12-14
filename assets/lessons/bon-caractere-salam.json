@@ -20,8 +20,8 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur la création d'Adam",
-      "note": "Allah dit à Adam d'aller saluer un groupe d'anges ; ils répondent en ajoutant « wa rahmatullah » ; c'est son salut et celui de ses descendants. Les autres détails du hadith ne sont pas repris. Numéros à vérifier par le comité."
+      "reference": "Sahih al-Bukhari 6227 ; Sahih Muslim 2841, hadith d'Abu Hurayra sur la création d'Adam",
+      "note": "Allah dit à Adam d'aller saluer un groupe d'anges ; ils répondent en ajoutant « wa rahmatullah » ; c'est son salut et celui de ses descendants. Les autres détails du hadith ne sont pas repris."
     },
     {
       "type": "coran",
@@ -30,7 +30,7 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith d'Abu Hurayra « Répandez le salam entre vous »",
+      "reference": "Sahih Muslim 54a, hadith d'Abu Hurayra « Répandez le salam entre vous »",
       "note": "Le salam fait naître l'amour entre les croyants. Rapporté au discours indirect."
     }
   ],

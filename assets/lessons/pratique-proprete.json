@@ -25,17 +25,22 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim, hadith d'Abu Malik al-Ash'ari « La purification est la moitié de la foi »",
+      "reference": "Sahih Muslim 223, hadith d'Abu Malik al-Ash'ari « La purification est la moitié de la foi »",
       "note": "Rapporté au discours indirect. « Purification » (tuhur) et non « propreté » : à valider par le comité."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur le siwak",
+      "reference": "Sahih al-Bukhari 887 ; Sahih Muslim 252, hadith d'Abu Hurayra sur le siwak",
       "note": "S'il n'avait pas craint de rendre la chose pénible pour sa communauté, il aurait ordonné le siwak à chaque prière."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith d'Abu Hurayra sur le réveil",
+      "reference": "Sahih al-Bukhari 245 (Hudhayfa) ; Sahih Muslim 253a ('Aïcha)",
+      "note": "Il se nettoyait la bouche avec le siwak en se levant la nuit, et en entrant chez lui : appuie « Il utilisait souvent le siwak »."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 162 ; Sahih Muslim 278a, hadith d'Abu Hurayra sur le réveil",
       "note": "Au réveil, se laver les mains avant de les plonger dans un récipient."
     }
   ],

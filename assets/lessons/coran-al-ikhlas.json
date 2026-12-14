@@ -26,12 +26,12 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari, hadith d'Abu Sa'id al-Khudri",
+      "reference": "Sahih al-Bukhari 5013, hadith d'Abu Sa'id al-Khudri",
       "note": "Al-Ikhlas équivaut au tiers du Coran. Rapporté au discours indirect."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari et Sahih Muslim, hadith de 'Aïcha",
+      "reference": "Sahih al-Bukhari 7375 ; Sahih Muslim 813, hadith de 'Aïcha",
       "note": "Le compagnon qui terminait sa récitation par al-Ikhlas : « c'est la description du Tout Miséricordieux, et j'aime la réciter » ; « annoncez-lui qu'Allah l'aime ». Paroles du hadith, sans guillemets ; traduction à valider par le comité."
     }
   ],
@@ -59,22 +59,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien vaut la sourate al-Ikhlas, d'après le Prophète ﷺ ?",
+      "prompt": "Al-Ikhlas vaut le tiers du Coran. Que veut dire « le tiers » ?",
       "choices": [
         {
-          "text": "Le tiers du Coran",
+          "text": "Une part sur trois",
           "correct": true,
-          "feedback": "Oui ! Al-Ikhlas vaut le tiers du Coran."
+          "feedback": "Oui ! Coupe un gâteau en trois parts égales : une part, c'est le tiers."
         },
         {
-          "text": "La moitié du Coran",
+          "text": "Une part sur deux",
           "correct": false,
-          "feedback": "Un peu moins ! Combien ?"
+          "feedback": "Une part sur deux, c'est la moitié. Le tiers est plus petit."
         },
         {
-          "text": "Tout le Coran",
+          "text": "Toutes les parts",
           "correct": false,
-          "feedback": "Beaucoup, mais pas tout ! Combien ?"
+          "feedback": "Toutes les parts, c'est le tout. Le tiers, c'est une seule part : sur combien ?"
         }
       ]
     },

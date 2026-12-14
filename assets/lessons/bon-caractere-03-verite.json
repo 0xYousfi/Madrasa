@@ -20,17 +20,17 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 6094 ; Sahih Muslim 2607",
-      "note": "Hadith sur la véracité : la véracité mène à la bonté. Appuie la phrase « dire la vérité mène vers le bien ». Référence à vérifier par le comité."
+      "reference": "Sahih al-Bukhari 6094 ; Sahih Muslim 2607a",
+      "note": "Hadith sur la véracité : la véracité mène à la bonté. Appuie la phrase « dire la vérité mène vers le bien »."
     },
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham",
-      "note": "Le surnom al-Amin donné au Prophète ﷺ avant la révélation."
+      "note": "Le surnom al-Amin donné au Prophète ﷺ avant la révélation (chapitre de la reconstruction de la Kaaba). Appui authentique : 'Abd Allah ibn as-Sa'ib, al-Hakim 1683 (al-Wadi'i, as-Sahih al-Musnad p. 578)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 4770 ; Sahih Muslim 208 (Ibn 'Abbas)",
+      "reference": "Sahih al-Bukhari 4770 ; Sahih Muslim 208a (208 chez Fu'ad 'Abd al-Baqi) (Ibn 'Abbas)",
       "note": "Sur le mont Safa, son peuple lui dit : nous ne t'avons jamais vu mentir. Appuie la phrase « les gens de sa tribu ont dit qu'il n'avait jamais menti »."
     }
   ],

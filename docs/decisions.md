@@ -41,3 +41,15 @@ Première revue (6 paires) :
 - **Jamais de mauvaise réponse qui prête au Prophète ﷺ un enseignement qu'il n'a pas donné** (« Selon le Prophète ﷺ, … mène vers la force ») : b10 retirée.
 - **Au comité :** le Paradis tiré du texte complet d'un hadith mais absent de l'histoire ; le mot « siddiq » au niveau 2 ; « raconter une dispute » (rapporter ?) ; les traductions de sens écrites par l'agent.
 - Les 26 autres questions de la leçon sont validées.
+
+## 14 décembre 2026 — banque, étape 5 : relecture du niveau 1
+
+L'administrateur a accepté les six propositions de la page de relecture :
+1. Les révisions #r1 de croire-allah-createur, coran-adam et coran-al-ikhlas sont réécrites : leurs mauvaises réponses prêtaient à Allah ou au Prophète ﷺ un enseignement faux. **Règle générale : une mauvaise réponse ne commence jamais par « D'après le Coran / Allah / le Prophète ﷺ » suivi d'une chose fausse.**
+2. Répétitions : sira-naissance b07 retirée ; trois ressemblances gardées (pratique-bismillah b05, pratique-proprete b01, sira-naissance b01).
+3. **Plus de 25 % de vrai-faux accepté pour les leçons sur Allah, les prophètes et le Coran** : c'est la seule forme sûre au niveau 1.
+4. Arabe : les types « lis » et « pourquoi » sont acceptés dans les leçons où lire est le sujet.
+5. Les références des leçons sont corrigées selon les notes des agents (`docs/conception/banque/lots/corrections-niveau1.md`).
+6. Au comité : les faits « à vérifier » et les points listés dans les notes de chaque leçon.
+
+Tout le reste du niveau 1 est validé.

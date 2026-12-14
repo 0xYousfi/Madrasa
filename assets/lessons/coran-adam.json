@@ -51,26 +51,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Qu'est-ce qu'Adam savait, et que même les anges ne savaient pas ?",
-      "choices": [
-        {
-          "text": "Construire une maison",
-          "correct": false,
-          "feedback": "Ce n'est pas ça. Souviens-toi : Allah lui a appris des mots. Lesquels ?"
-        },
-        {
-          "text": "Le nom de toutes les choses",
-          "correct": true,
-          "feedback": "Oui ! Allah le lui a appris. Même les anges ne les connaissaient pas."
-        },
-        {
-          "text": "Planter un jardin",
-          "correct": false,
-          "feedback": "Le jardin, Allah le lui a donné. Mais qu'est-ce qu'Il lui a appris ?"
-        }
-      ]
+      "prompt": "C'est Allah qui a appris à Adam le nom de toutes les choses.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Allah le lui a appris. Même les anges ne les connaissaient pas."
     },
     {
       "type": "vrai_faux",

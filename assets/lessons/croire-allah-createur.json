@@ -21,7 +21,7 @@
     {
       "type": "coran",
       "reference": "Sourate al-Insan (76), verset 1",
-      "note": "L'homme a connu un temps où il n'était même pas une chose dont on parle (sens selon le tafsir d'as-Sa'di). Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "Traduction Hamidullah (Complexe du Roi Fahd) : « S'est-il écoulé pour l'homme un laps de temps durant lequel il n'était même pas une chose mentionnable ? » Sens selon le tafsir d'as-Sa'di : l'homme a connu un temps où il n'était même pas une chose dont on parle."
     },
     {
       "type": "coran",
@@ -32,6 +32,11 @@
       "type": "coran",
       "reference": "Sourate an-Nahl (16), verset 78",
       "note": "Allah vous a fait sortir du ventre de vos mères sans rien savoir, et vous a donné l'ouïe, la vue et les cœurs, afin que vous soyez reconnaissants (sens selon as-Sa'di)."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Fatiha (1), verset 2",
+      "note": "« Louange à Allah, Seigneur de l'Univers. » (traduction Hamidullah, Complexe du Roi Fahd). Appuie « On dit : Al-hamdu lillah ! »."
     },
     {
       "type": "coran",
@@ -63,22 +68,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "D'après le Coran, pourquoi Allah nous a-t-Il donné des oreilles, des yeux et un cœur ?",
+      "prompt": "Allah t'a donné des oreilles, des yeux et un cœur. Que fais-tu pour ces cadeaux ?",
       "choices": [
         {
-          "text": "Pour que nous soyons les plus forts",
+          "text": "Je me vante devant les copains",
           "correct": false,
-          "feedback": "Ce n'est pas ce que dit le Coran. Que dit-on à Allah pour ces cadeaux ?"
+          "feedback": "Ces cadeaux ne viennent pas de toi. Qui te les a donnés ?"
         },
         {
-          "text": "Pour que nous Le remercions",
+          "text": "Je remercie Allah",
           "correct": true,
-          "feedback": "Oui ! Le Coran le dit : pour que tu Le remercies. Al-hamdu lillah !"
+          "feedback": "Oui ! Le Coran le dit : ces cadeaux sont là pour que tu Le remercies."
         },
         {
-          "text": "Pour que nous soyons tous pareils",
+          "text": "Je n'y fais pas attention",
           "correct": false,
-          "feedback": "Ce n'est pas ce que dit le Coran. Que dit-on à Allah pour ces cadeaux ?"
+          "feedback": "Pense à Celui qui te les a donnés. Que peux-tu faire pour Lui ?"
         }
       ]
     },
