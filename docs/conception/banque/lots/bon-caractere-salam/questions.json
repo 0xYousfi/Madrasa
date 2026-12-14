@@ -1,0 +1,535 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-salam#b01",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Adam a salué les anges en disant : as-salamu 'alaykum.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah lui avait dit d'aller saluer un groupe d'anges.",
+   "fait_principal": "fait-bon-caractere-salam-02",
+   "faits": [
+    "fait-bon-caractere-salam-02",
+    "fait-bon-caractere-salam-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-salam#b02",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire « as-salamu 'alaykum » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-06",
+   "faits": [
+    "fait-bon-caractere-salam-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Que la paix soit sur vous",
+     "correcte": true,
+     "retour": "Oui ! C'est le salut d'Adam et de ses enfants."
+    },
+    {
+     "texte": "Au nom d'Allah",
+     "correcte": false,
+     "retour": "Ça, c'est Bismillah. Et as-salamu 'alaykum ?"
+    },
+    {
+     "texte": "Qu'Allah te récompense par le bien",
+     "correcte": false,
+     "retour": "Ça, c'est Jazak Allahu khayran. Et le salam ?"
+    },
+    {
+     "texte": "Louange à Allah",
+     "correcte": false,
+     "retour": "Ça, c'est al-hamdu lillah. Et le salam ?"
+    },
+    {
+     "texte": "Si Allah le veut",
+     "correcte": false,
+     "retour": "Ça, c'est In sha Allah. Et le salam ?"
+    },
+    {
+     "texte": "Allah est le plus grand",
+     "correcte": false,
+     "retour": "Ça, c'est Allahu akbar. Et le salam ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b03",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Le matin, tu entres dans la cuisine. Maman prépare le petit-déjeuner. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-11",
+   "faits": [
+    "fait-bon-caractere-salam-11",
+    "fait-bon-caractere-salam-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis : as-salamu 'alaykum, Maman !",
+     "correcte": true,
+     "retour": "Bravo ! Le salam fait grandir l'amour entre vous."
+    },
+    {
+     "texte": "Je m'assois sans rien dire",
+     "correcte": false,
+     "retour": "Maman serait contente d'entendre un mot. Lequel ?"
+    },
+    {
+     "texte": "Je demande tout de suite à manger",
+     "correcte": false,
+     "retour": "Tu as faim, c'est normal ! Mais que dire d'abord ?"
+    },
+    {
+     "texte": "Je fais juste un signe de la main",
+     "correcte": false,
+     "retour": "Un signe, c'est gentil. Mais quel mot peux-tu dire ?"
+    },
+    {
+     "texte": "Je retourne me coucher",
+     "correcte": false,
+     "retour": "Encore sommeil ? Un petit salam réveille le cœur. Que dis-tu ?"
+    },
+    {
+     "texte": "J'allume la radio",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Que dit-on en retrouvant quelqu'un ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b04",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Le téléphone sonne : c'est Papi ! Que dis-tu d'abord ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-17",
+   "faits": [
+    "fait-bon-caractere-salam-17"
+   ],
+   "reponses": [
+    {
+     "texte": "As-salamu 'alaykum, Papi !",
+     "correcte": true,
+     "retour": "Bravo ! Papi est content d'entendre ton salam."
+    },
+    {
+     "texte": "Qu'est-ce que tu m'as acheté ?",
+     "correcte": false,
+     "retour": "Ce n'est pas le premier mot. Par quoi commencer ?"
+    },
+    {
+     "texte": "Je passe le téléphone sans parler",
+     "correcte": false,
+     "retour": "Papi aimerait t'entendre. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Allô, c'est qui ?",
+     "correcte": false,
+     "retour": "Tu sais que c'est Papi ! Quel beau mot peux-tu dire ?"
+    },
+    {
+     "texte": "Coucou Papi !",
+     "correcte": false,
+     "retour": "C'est gentil. Mais quel est le salut d'Adam et de ses enfants ?"
+    },
+    {
+     "texte": "Je raccroche vite",
+     "correcte": false,
+     "retour": "Papi voulait te parler ! Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b05",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Un copain arrive pour jouer. Vous vous regardez. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-18",
+   "faits": [
+    "fait-bon-caractere-salam-18",
+    "fait-bon-caractere-salam-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis salam le premier",
+     "correcte": true,
+     "retour": "Bravo ! Le salam fait grandir l'amour entre vous."
+    },
+    {
+     "texte": "J'attends qu'il le dise d'abord",
+     "correcte": false,
+     "retour": "Tu peux commencer ! Qui peut dire salam le premier ?"
+    },
+    {
+     "texte": "Je prends le ballon sans rien dire",
+     "correcte": false,
+     "retour": "Le jeu peut attendre un mot. Lequel ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas le voir",
+     "correcte": false,
+     "retour": "Il est là pour toi ! Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je lui montre tout de suite mon jeu",
+     "correcte": false,
+     "retour": "Le jeu, juste après ! Que dire d'abord ?"
+    },
+    {
+     "texte": "Je cours me cacher",
+     "correcte": false,
+     "retour": "Ce n'est pas le moment de cache-cache ! Que dire d'abord ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b06",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le salam est le salut d'Adam et de ses enfants.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah a dit à Adam : c'est ton salut, et celui de tes enfants.",
+   "fait_principal": "fait-bon-caractere-salam-05",
+   "faits": [
+    "fait-bon-caractere-salam-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-salam#b07",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Le mot « salam » veut dire…",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-09",
+   "faits": [
+    "fait-bon-caractere-salam-09"
+   ],
+   "reponses": [
+    {
+     "texte": "La paix",
+     "correcte": true,
+     "retour": "Oui ! Dire salam, c'est répandre la paix autour de soi."
+    },
+    {
+     "texte": "La lumière",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. As-salamu 'alaykum : que soit sur vous quoi ?"
+    },
+    {
+     "texte": "La vérité",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. As-salamu 'alaykum : que soit sur vous quoi ?"
+    },
+    {
+     "texte": "Le merci",
+     "correcte": false,
+     "retour": "Merci, c'est shukr. Et salam ?"
+    },
+    {
+     "texte": "Le partage",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. As-salamu 'alaykum : que soit sur vous quoi ?"
+    },
+    {
+     "texte": "La propreté",
+     "correcte": false,
+     "retour": "La propreté, c'est tahara. Et salam ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b08",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Pour répondre au salam encore mieux, que peut-on ajouter ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-14",
+   "faits": [
+    "fait-bon-caractere-salam-14",
+    "fait-bon-caractere-salam-04",
+    "fait-bon-caractere-salam-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Wa rahmatullah",
+     "correcte": true,
+     "retour": "Oui ! Comme les anges ont répondu à Adam."
+    },
+    {
+     "texte": "Bismillah",
+     "correcte": false,
+     "retour": "Bismillah, c'est pour commencer. Qu'ont ajouté les anges ?"
+    },
+    {
+     "texte": "Al-hamdu lillah",
+     "correcte": false,
+     "retour": "Al-hamdu lillah, c'est pour remercier Allah. Et pour le salam ?"
+    },
+    {
+     "texte": "In sha Allah",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'ont ajouté les anges pour Adam ?"
+    },
+    {
+     "texte": "Jazak Allahu khayran",
+     "correcte": false,
+     "retour": "Ça, c'est un merci. Qu'ont ajouté les anges ?"
+    },
+    {
+     "texte": "Amin",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'ont ajouté les anges pour Adam ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b09",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu arrives chez Mamie. Elle t'ouvre la porte. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-12",
+   "faits": [
+    "fait-bon-caractere-salam-12",
+    "fait-bon-caractere-salam-08"
+   ],
+   "reponses": [
+    {
+     "texte": "As-salamu 'alaykum, Mamie !",
+     "correcte": true,
+     "retour": "Bravo ! Et Mamie te répond encore mieux."
+    },
+    {
+     "texte": "Qu'est-ce qu'on mange ?",
+     "correcte": false,
+     "retour": "Tu as faim ? Mais quel mot dire d'abord ?"
+    },
+    {
+     "texte": "Je cours au salon sans rien dire",
+     "correcte": false,
+     "retour": "Mamie t'attendait ! Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je montre mon nouveau jouet",
+     "correcte": false,
+     "retour": "Le jouet, juste après ! Que dire d'abord ?"
+    },
+    {
+     "texte": "Coucou Mamie !",
+     "correcte": false,
+     "retour": "C'est gentil. Mais quel est le salut d'Adam et de ses enfants ?"
+    },
+    {
+     "texte": "J'attends qu'elle parle la première",
+     "correcte": false,
+     "retour": "Tu arrives : tu peux commencer ! Que dis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b10",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu joues à ton jeu préféré. Maman te dit : as-salamu 'alaykum. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-13",
+   "faits": [
+    "fait-bon-caractere-salam-13",
+    "fait-bon-caractere-salam-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lève les yeux et je lui réponds",
+     "correcte": true,
+     "retour": "Bravo ! Le jeu peut attendre un salam."
+    },
+    {
+     "texte": "Je continue à jouer sans répondre",
+     "correcte": false,
+     "retour": "Maman t'a salué. Que demande Allah quand on nous salue ?"
+    },
+    {
+     "texte": "Je réponds plus tard",
+     "correcte": false,
+     "retour": "Le salam attend une réponse. Quand répondre ?"
+    },
+    {
+     "texte": "Je dis : chut, je joue !",
+     "correcte": false,
+     "retour": "Maman t'a dit un beau salut. Que lui rendre ?"
+    },
+    {
+     "texte": "Je fais juste oui de la tête",
+     "correcte": false,
+     "retour": "Un signe, ce n'est pas un salam. Que peux-tu dire ?"
+    },
+    {
+     "texte": "Je monte le son",
+     "correcte": false,
+     "retour": "Maman t'a salué. Que peux-tu lui rendre ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b11",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit que le salam fait naître l'amour entre nous.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Alors on répand le salam autour de soi.",
+   "fait_principal": "fait-bon-caractere-salam-08",
+   "faits": [
+    "fait-bon-caractere-salam-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-salam#b12",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "À la mosquée, un monsieur te dit : as-salamu 'alaykum. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-salam-15",
+   "faits": [
+    "fait-bon-caractere-salam-15",
+    "fait-bon-caractere-salam-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui réponds avec un salam",
+     "correcte": true,
+     "retour": "Bravo ! On rend le salut aussi bien, ou mieux."
+    },
+    {
+     "texte": "Je ne réponds pas, je ne le connais pas",
+     "correcte": false,
+     "retour": "Allah demande de rendre le salut. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je me cache derrière Papa",
+     "correcte": false,
+     "retour": "Tu peux être timide. Mais que demande Allah quand on nous salue ?"
+    },
+    {
+     "texte": "Je lui souris sans rien dire",
+     "correcte": false,
+     "retour": "Le sourire, c'est beau ! Que peux-tu dire en plus ?"
+    },
+    {
+     "texte": "Je dis juste « bonjour »",
+     "correcte": false,
+     "retour": "Il t'a dit salam. Que rendre aussi bien, ou mieux ?"
+    },
+    {
+     "texte": "Je regarde ailleurs",
+     "correcte": false,
+     "retour": "Il t'a salué. Que demande Allah quand on nous salue ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-salam#b13",
+   "lecon": "bon-caractere-salam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans le Coran, Allah demande de répondre à un salut aussi bien, ou mieux.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Comme les anges, qui ont répondu encore mieux à Adam.",
+   "fait_principal": "fait-bon-caractere-salam-07",
+   "faits": [
+    "fait-bon-caractere-salam-07"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-salam#q": {
+   "faits": [
+    "fait-bon-caractere-salam-10",
+    "fait-bon-caractere-salam-07",
+    "fait-bon-caractere-salam-14"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-salam#r1": {
+   "faits": [
+    "fait-bon-caractere-salam-01"
+   ],
+   "type": "qui"
+  },
+  "bon-caractere-salam#r2": {
+   "faits": [
+    "fait-bon-caractere-salam-04",
+    "fait-bon-caractere-salam-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

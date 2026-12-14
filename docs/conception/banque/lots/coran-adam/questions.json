@@ -1,0 +1,380 @@
+{
+ "questions": [
+  {
+   "id": "coran-adam#b01",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Les anges ne connaissaient pas le nom de toutes les choses.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah avait appris ces noms à Adam.",
+   "fait_principal": "fait-coran-adam-03",
+   "faits": [
+    "fait-coran-adam-03",
+    "fait-coran-adam-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b02",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Adam a dit aux anges les noms des choses.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah a appris les noms à Adam, et Adam les a dits aux anges.",
+   "fait_principal": "fait-coran-adam-04",
+   "faits": [
+    "fait-coran-adam-04",
+    "fait-coran-adam-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b03",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a installé Adam et son épouse dans un jardin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils pouvaient y manger de tout, sauf d'un seul arbre.",
+   "fait_principal": "fait-coran-adam-05",
+   "faits": [
+    "fait-coran-adam-05",
+    "fait-coran-adam-06",
+    "fait-coran-adam-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b04",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Shaytan a soufflé une mauvaise idée à Adam et son épouse.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Shaytan leur a chuchoté une mauvaise idée. Il les a trompés.",
+   "fait_principal": "fait-coran-adam-08",
+   "faits": [
+    "fait-coran-adam-08",
+    "fait-coran-adam-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b05",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Adam et son épouse ont demandé pardon. Ils ont dit : « Ô notre Seigneur ! Nous avons fait du tort à nous-mêmes. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils ont reconnu leur erreur, et ont demandé pardon à Allah.",
+   "fait_principal": "fait-coran-adam-12",
+   "faits": [
+    "fait-coran-adam-12",
+    "fait-coran-adam-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b06",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a accepté le repentir d'Adam.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Adam a demandé pardon, et Allah a accepté son repentir.",
+   "fait_principal": "fait-coran-adam-13",
+   "faits": [
+    "fait-coran-adam-13"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b07",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Allah accueille celui qui se repent : Il est l'Accueillant au repentir.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah accueille celui qui revient vers Lui. Il a accepté le repentir d'Adam.",
+   "fait_principal": "fait-coran-adam-14",
+   "faits": [
+    "fait-coran-adam-14"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b08",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot « tawba » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-adam-15",
+   "faits": [
+    "fait-coran-adam-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Reconnaître son erreur et demander pardon",
+     "correcte": true,
+     "retour": "Oui ! Comme Adam : il a reconnu son erreur et demandé pardon."
+    },
+    {
+     "texte": "Remercier Allah pour ce qu'Il nous a donné",
+     "correcte": false,
+     "retour": "Ça, c'est le shukr. Qu'a fait Adam après son erreur ?"
+    },
+    {
+     "texte": "Croire qu'Allah est Un, et que rien ne Lui ressemble",
+     "correcte": false,
+     "retour": "Ça, c'est le tawhid. Qu'a fait Adam après son erreur ?"
+    },
+    {
+     "texte": "Se souvenir d'Allah au début de chaque chose",
+     "correcte": false,
+     "retour": "Ça, c'est le dhikr de Bismillah. Qu'a fait Adam après son erreur ?"
+    },
+    {
+     "texte": "Répandre la paix autour de soi",
+     "correcte": false,
+     "retour": "Ça, c'est le salam. Qu'a fait Adam après son erreur ?"
+    },
+    {
+     "texte": "Être propre",
+     "correcte": false,
+     "retour": "Ça, c'est la tahara. Qu'a fait Adam après son erreur ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-adam#b09",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Quand on se trompe, que dit-on ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-adam-16",
+   "faits": [
+    "fait-coran-adam-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Pardon.",
+     "correcte": true,
+     "retour": "Oui ! Je me trompe, je dis pardon."
+    },
+    {
+     "texte": "Ce n'est pas moi.",
+     "correcte": false,
+     "retour": "Si c'est toi, ce n'est pas vrai. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Tant pis !",
+     "correcte": false,
+     "retour": "Tant pis, ça ne répare rien. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "C'est la faute du chat.",
+     "correcte": false,
+     "retour": "Le chat n'y est pour rien. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Personne n'a rien vu.",
+     "correcte": false,
+     "retour": "Cacher ne répare rien. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Ce n'est pas grave.",
+     "correcte": false,
+     "retour": "C'est à l'autre de le dire. Toi, que dis-tu quand tu te trompes ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-adam#b10",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Tu as fait une tache sur le tapis. Tu peux aller te cacher dans ta chambre.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On ne se cache pas : on dit pardon et on aide à nettoyer.",
+   "fait_principal": "fait-coran-adam-17",
+   "faits": [
+    "fait-coran-adam-17"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-adam#b11",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Au parc, tu as poussé un autre enfant sans le vouloir. Il pleure. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-adam-19",
+   "faits": [
+    "fait-coran-adam-19",
+    "fait-coran-adam-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis pardon.",
+     "correcte": true,
+     "retour": "Bravo ! Tu reconnais ton erreur et tu dis pardon."
+    },
+    {
+     "texte": "Je pars vite plus loin.",
+     "correcte": false,
+     "retour": "Partir ne répare rien. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Je dis qu'il est tombé tout seul.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Je fais comme si je n'avais rien vu.",
+     "correcte": false,
+     "retour": "Il pleure, et c'est toi qui l'as poussé. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "J'attends que Papa le remarque.",
+     "correcte": false,
+     "retour": "Pas besoin d'attendre. Que dit-on quand on se trompe ?"
+    },
+    {
+     "texte": "Je dis que ce n'est pas ma faute.",
+     "correcte": false,
+     "retour": "Tu l'as poussé, même sans le vouloir. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-adam#b12",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu as parlé méchamment à Maman. Maintenant, tu y repenses. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-adam-20",
+   "faits": [
+    "fait-coran-adam-20",
+    "fait-coran-adam-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Je vais dire pardon à Maman.",
+     "correcte": true,
+     "retour": "Bravo ! Tu reconnais ton erreur et tu dis pardon à Maman."
+    },
+    {
+     "texte": "J'attends que Maman oublie.",
+     "correcte": false,
+     "retour": "Attendre ne répare rien. Que peux-tu dire à Maman ?"
+    },
+    {
+     "texte": "Je reste dans ma chambre.",
+     "correcte": false,
+     "retour": "Se cacher ne répare rien. Que peux-tu dire à Maman ?"
+    },
+    {
+     "texte": "Je dis que Maman a commencé.",
+     "correcte": false,
+     "retour": "Ce n'est pas reconnaître son erreur. Que peux-tu dire à Maman ?"
+    },
+    {
+     "texte": "Je boude toute la soirée.",
+     "correcte": false,
+     "retour": "Bouder ne répare rien. Que peux-tu dire à Maman ?"
+    },
+    {
+     "texte": "Je fais comme si de rien n'était.",
+     "correcte": false,
+     "retour": "Maman s'en souvient peut-être. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-adam#b13",
+   "lecon": "coran-adam",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Quand on fait une erreur, on peut dire « Astaghfirullah ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. On dit pardon, et on dit « Astaghfirullah ».",
+   "fait_principal": "fait-coran-adam-18",
+   "faits": [
+    "fait-coran-adam-18"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-adam#q": {
+   "faits": [
+    "fait-coran-adam-17",
+    "fait-coran-adam-16"
+   ],
+   "type": "situation"
+  },
+  "coran-adam#r1": {
+   "faits": [
+    "fait-coran-adam-02",
+    "fait-coran-adam-03"
+   ],
+   "type": "quoi"
+  },
+  "coran-adam#r2": {
+   "faits": [
+    "fait-coran-adam-11",
+    "fait-coran-adam-13"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

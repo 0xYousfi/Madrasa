@@ -1,0 +1,232 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-ikhlas#b01",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La sourate al-Ikhlas a quatre versets.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Al-Ikhlas a quatre versets.",
+   "fait_principal": "fait-coran-al-ikhlas-01",
+   "faits": [
+    "fait-coran-al-ikhlas-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-ikhlas#b02",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Laquelle de ces sourates a quatre versets ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-ikhlas-01",
+   "faits": [
+    "fait-coran-al-ikhlas-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-Ikhlas",
+     "correcte": true,
+     "retour": "Oui ! Al-Ikhlas a quatre versets."
+    },
+    {
+     "texte": "Al-Fatiha",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    },
+    {
+     "texte": "Al-Fil",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    },
+    {
+     "texte": "Al-Falaq",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    },
+    {
+     "texte": "An-Nas",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    },
+    {
+     "texte": "Al-Kawthar",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    },
+    {
+     "texte": "Al-'Asr",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Pense à la petite sourate que Papa récitait dans la voiture."
+    }
+   ]
+  },
+  {
+   "id": "coran-al-ikhlas#b03",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "De qui parle la sourate al-Ikhlas ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-ikhlas-02",
+   "faits": [
+    "fait-coran-al-ikhlas-02"
+   ],
+   "reponses": [
+    {
+     "texte": "D'Allah",
+     "correcte": true,
+     "retour": "Oui ! Al-Ikhlas dit qu'Allah est Unique."
+    },
+    {
+     "texte": "D'un prophète",
+     "correcte": false,
+     "retour": "Al-Ikhlas ne raconte pas d'histoire. Elle dit qui est… qui ?"
+    },
+    {
+     "texte": "Des anges",
+     "correcte": false,
+     "retour": "Al-Ikhlas ne raconte pas d'histoire. Elle dit qui est… qui ?"
+    },
+    {
+     "texte": "De Maryam",
+     "correcte": false,
+     "retour": "Al-Ikhlas ne raconte pas d'histoire. Elle dit qui est… qui ?"
+    },
+    {
+     "texte": "D'Ibrahim",
+     "correcte": false,
+     "retour": "Al-Ikhlas ne raconte pas d'histoire. Elle dit qui est… qui ?"
+    },
+    {
+     "texte": "Des gens de l'éléphant",
+     "correcte": false,
+     "retour": "Al-Ikhlas ne raconte pas d'histoire. Elle dit qui est… qui ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-ikhlas#b04",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "La sourate al-Ikhlas dit que nul n'est égal à Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Al-Ikhlas dit que nul n'est égal à Allah.",
+   "fait_principal": "fait-coran-al-ikhlas-03",
+   "faits": [
+    "fait-coran-al-ikhlas-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-ikhlas#b05",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a dit qu'al-Ikhlas vaut le tiers du Coran.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ a dit qu'al-Ikhlas vaut le tiers du Coran.",
+   "fait_principal": "fait-coran-al-ikhlas-04",
+   "faits": [
+    "fait-coran-al-ikhlas-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-ikhlas#b06",
+   "lecon": "coran-al-ikhlas",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Un compagnon dirigeait la prière. Par quelle sourate terminait-il sa récitation ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-ikhlas-05",
+   "faits": [
+    "fait-coran-al-ikhlas-05",
+    "fait-coran-al-ikhlas-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-Ikhlas",
+     "correcte": true,
+     "retour": "Oui ! Il terminait par al-Ikhlas, parce qu'elle décrit le Tout Miséricordieux."
+    },
+    {
+     "texte": "Al-Fatiha",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    },
+    {
+     "texte": "Al-Falaq",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    },
+    {
+     "texte": "An-Nas",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    },
+    {
+     "texte": "Al-Fil",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    },
+    {
+     "texte": "Al-Kawthar",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    },
+    {
+     "texte": "Al-'Asr",
+     "correcte": false,
+     "retour": "Ce n'est pas celle-là. Il aimait une sourate qui décrit Allah : laquelle ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-al-ikhlas#q": {
+   "faits": [
+    "fait-coran-al-ikhlas-07",
+    "fait-coran-al-ikhlas-08"
+   ],
+   "type": "pourquoi"
+  },
+  "coran-al-ikhlas#r1": {
+   "faits": [
+    "fait-coran-al-ikhlas-04"
+   ],
+   "type": "combien"
+  },
+  "coran-al-ikhlas#r2": {
+   "faits": [
+    "fait-coran-al-ikhlas-08",
+    "fait-coran-al-ikhlas-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

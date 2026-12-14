@@ -1,0 +1,485 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-merci#b01",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "« Jazak Allahu khayran » veut dire : qu'Allah te récompense par le bien.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. C'est un merci qui demande du bien pour la personne.",
+   "fait_principal": "fait-bon-caractere-merci-02",
+   "faits": [
+    "fait-bon-caractere-merci-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-merci#b02",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Papa t'aide à réparer ton vélo. Que lui dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-09",
+   "faits": [
+    "fait-bon-caractere-merci-09",
+    "fait-bon-caractere-merci-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Jazak Allahu khayran, Papa !",
+     "correcte": true,
+     "retour": "Bravo ! Tu demandes à Allah de récompenser Papa."
+    },
+    {
+     "texte": "Je repars jouer sans rien dire",
+     "correcte": false,
+     "retour": "Papa t'a aidé. Que pourrais-tu lui dire d'abord ?"
+    },
+    {
+     "texte": "Tu as été long !",
+     "correcte": false,
+     "retour": "Papa a pris du temps pour toi. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Maintenant, répare mon ballon",
+     "correcte": false,
+     "retour": "Un merci d'abord ? Quel beau merci connais-tu ?"
+    },
+    {
+     "texte": "Je pouvais le faire sans aide",
+     "correcte": false,
+     "retour": "Papa t'a aidé quand même. Que lui dire ?"
+    },
+    {
+     "texte": "Je fais la tête",
+     "correcte": false,
+     "retour": "Papa t'a aidé. Quel beau merci peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b03",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu reçois un cadeau. Tu as très envie de l'ouvrir. Que fais-tu d'abord ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-12",
+   "faits": [
+    "fait-bon-caractere-merci-12",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis merci à la personne",
+     "correcte": true,
+     "retour": "Bravo ! Le cadeau peut attendre un merci."
+    },
+    {
+     "texte": "Je déchire vite le papier",
+     "correcte": false,
+     "retour": "Tu as hâte, c'est normal. Mais que dire d'abord ?"
+    },
+    {
+     "texte": "Je cours dans ma chambre avec",
+     "correcte": false,
+     "retour": "La personne te regarde partir… Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je demande s'il y en a un autre",
+     "correcte": false,
+     "retour": "Pense d'abord à celui qui te l'offre. Que lui dire ?"
+    },
+    {
+     "texte": "Je le secoue pour deviner",
+     "correcte": false,
+     "retour": "Deviner, c'est amusant ! Mais que dire d'abord ?"
+    },
+    {
+     "texte": "Je compare avec les autres cadeaux",
+     "correcte": false,
+     "retour": "Ce n'est pas le moment. Que dire à la personne ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b04",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À table, Maman te passe le pain. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-11",
+   "faits": [
+    "fait-bon-caractere-merci-11",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis merci à Maman",
+     "correcte": true,
+     "retour": "Bravo ! Un merci aussi pour un petit service."
+    },
+    {
+     "texte": "Je le prends sans rien dire",
+     "correcte": false,
+     "retour": "Maman t'a rendu un service. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je dis : enfin !",
+     "correcte": false,
+     "retour": "Maman t'a aidé. Quel mot serait plus doux ?"
+    },
+    {
+     "texte": "Je demande tout de suite le fromage",
+     "correcte": false,
+     "retour": "Un mot d'abord pour le pain ? Lequel ?"
+    },
+    {
+     "texte": "Je regarde ailleurs",
+     "correcte": false,
+     "retour": "Maman t'a passé le pain. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je prends le plus gros morceau",
+     "correcte": false,
+     "retour": "Pense d'abord à Maman. Que lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b05",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « shukr » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-06",
+   "faits": [
+    "fait-bon-caractere-merci-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Remercier",
+     "correcte": true,
+     "retour": "Oui ! On remercie les gens, et on remercie Allah."
+    },
+    {
+     "texte": "Partager",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à Mamie et à son gâteau."
+    },
+    {
+     "texte": "Répandre la paix",
+     "correcte": false,
+     "retour": "Ça, c'est le salam. Et shukr ?"
+    },
+    {
+     "texte": "Être propre",
+     "correcte": false,
+     "retour": "Ça, c'est la tahara. Et shukr ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à Mamie et à son gâteau."
+    },
+    {
+     "texte": "Être patient",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à Jazak Allahu khayran."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b06",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Papi t'offre un livre. Tu en voulais un autre. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-08",
+   "faits": [
+    "fait-bon-caractere-merci-08",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Jazak Allahu khayran, Papi !",
+     "correcte": true,
+     "retour": "Bravo ! Papi a pensé à toi, et tu le remercies."
+    },
+    {
+     "texte": "Je voulais un autre livre !",
+     "correcte": false,
+     "retour": "Papi a choisi pour toi. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je le pose sans rien dire",
+     "correcte": false,
+     "retour": "Papi te regarde. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Il n'est pas beau, ce livre",
+     "correcte": false,
+     "retour": "Papi l'a choisi avec amour. Que lui dire ?"
+    },
+    {
+     "texte": "Je fais la tête",
+     "correcte": false,
+     "retour": "Papi a pensé à toi. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Tu peux le rendre au magasin ?",
+     "correcte": false,
+     "retour": "Un merci d'abord ? Papi a pensé à toi."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b07",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un copain te prête son feutre rouge. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-13",
+   "faits": [
+    "fait-bon-caractere-merci-13",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis merci",
+     "correcte": true,
+     "retour": "Bravo ! Il t'a rendu service, tu le remercies."
+    },
+    {
+     "texte": "Je le prends sans rien dire",
+     "correcte": false,
+     "retour": "Il t'a rendu un service. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je le garde pour moi",
+     "correcte": false,
+     "retour": "Il te l'a prêté. Que lui dire, et que faire après ?"
+    },
+    {
+     "texte": "Je lui dis : il est presque vide",
+     "correcte": false,
+     "retour": "Il t'a aidé quand même. Que lui dire ?"
+    },
+    {
+     "texte": "Je lui demande aussi le bleu",
+     "correcte": false,
+     "retour": "Un merci d'abord ? Que lui dire ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas l'entendre",
+     "correcte": false,
+     "retour": "Il t'a aidé. Que pourrais-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b08",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans le Coran, Allah promet de donner plus à ceux qui Le remercient.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Quand on remercie Allah, Il promet de nous donner encore plus.",
+   "fait_principal": "fait-bon-caractere-merci-05",
+   "faits": [
+    "fait-bon-caractere-merci-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-merci#b09",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Un merci, c'est seulement pour les grands cadeaux.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On dit merci aussi pour un petit service, comme passer le pain.",
+   "fait_principal": "fait-bon-caractere-merci-11",
+   "faits": [
+    "fait-bon-caractere-merci-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-merci#b10",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "La maîtresse t'aide à retrouver ton bonnet. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-10",
+   "faits": [
+    "fait-bon-caractere-merci-10",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis merci",
+     "correcte": true,
+     "retour": "Bravo ! Elle t'a aidé, tu la remercies."
+    },
+    {
+     "texte": "Je le mets et je pars en courant",
+     "correcte": false,
+     "retour": "La maîtresse t'a aidé. Que pourrais-tu lui dire ?"
+    },
+    {
+     "texte": "Je dis que c'est sa faute s'il était perdu",
+     "correcte": false,
+     "retour": "Elle t'a aidé à le retrouver. Que lui dire ?"
+    },
+    {
+     "texte": "Je ne dis rien, c'est son travail",
+     "correcte": false,
+     "retour": "Même si c'est son travail, elle t'a aidé. Que lui dire ?"
+    },
+    {
+     "texte": "Je lui demande de chercher mes gants",
+     "correcte": false,
+     "retour": "Un merci d'abord ? Que lui dire ?"
+    },
+    {
+     "texte": "Je regarde ailleurs",
+     "correcte": false,
+     "retour": "Elle t'a aidé. Que pourrais-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-merci#b11",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a appris un merci très spécial : Jazak Allahu khayran.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Avec ce merci, on demande à Allah de récompenser la personne.",
+   "fait_principal": "fait-bon-caractere-merci-03",
+   "faits": [
+    "fait-bon-caractere-merci-03",
+    "fait-bon-caractere-merci-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-merci#b12",
+   "lecon": "bon-caractere-merci",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Selon la leçon, qui faut-il remercier ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-merci-14",
+   "faits": [
+    "fait-bon-caractere-merci-14",
+    "fait-bon-caractere-merci-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Les gens, et Allah",
+     "correcte": true,
+     "retour": "Oui ! Merci aux gens, merci à Allah."
+    },
+    {
+     "texte": "Seulement Allah",
+     "correcte": false,
+     "retour": "Allah, oui. Et qui d'autre ? Pense à Mamie."
+    },
+    {
+     "texte": "Seulement les gens",
+     "correcte": false,
+     "retour": "Les gens, oui. Et qui d'autre ?"
+    },
+    {
+     "texte": "Seulement les grands",
+     "correcte": false,
+     "retour": "Pas seulement les grands. Qui remercie-t-on ?"
+    },
+    {
+     "texte": "Seulement ceux qu'on aime",
+     "correcte": false,
+     "retour": "Pas seulement eux. Qui remercie-t-on ?"
+    },
+    {
+     "texte": "Seulement ceux qui donnent des cadeaux",
+     "correcte": false,
+     "retour": "Pas seulement eux. Qui remercie-t-on ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-merci#q": {
+   "faits": [
+    "fait-bon-caractere-merci-07",
+    "fait-bon-caractere-merci-02"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-merci#r1": {
+   "faits": [
+    "fait-bon-caractere-merci-02"
+   ],
+   "type": "sens"
+  },
+  "bon-caractere-merci#r2": {
+   "faits": [
+    "fait-bon-caractere-merci-01"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

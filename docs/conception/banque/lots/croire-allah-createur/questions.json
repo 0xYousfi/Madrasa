@@ -1,0 +1,307 @@
+{
+ "questions": [
+  {
+   "id": "croire-allah-createur#b01",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah est le Créateur de toute chose.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah est le Créateur de toute chose : le soleil, les arbres, et toi aussi.",
+   "fait_principal": "fait-croire-allah-createur-01",
+   "faits": [
+    "fait-croire-allah-createur-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-createur#b02",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "C'est Allah qui t'a donné la vie.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Avant, tu n'existais pas. Puis Allah t'a donné la vie.",
+   "fait_principal": "fait-croire-allah-createur-02",
+   "faits": [
+    "fait-croire-allah-createur-02",
+    "fait-croire-allah-createur-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-createur#b03",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Que savais-tu, le jour de ta naissance ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-createur-04",
+   "faits": [
+    "fait-croire-allah-createur-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne savais rien.",
+     "correcte": true,
+     "retour": "Oui ! À ta naissance, tu ne savais rien. Tu as tout appris ensuite."
+    },
+    {
+     "texte": "Je savais lire.",
+     "correcte": false,
+     "retour": "Lire, tu l'as appris plus tard. Que savais-tu, tout petit bébé ?"
+    },
+    {
+     "texte": "Je savais parler.",
+     "correcte": false,
+     "retour": "Parler, tu l'as appris plus tard. Que savais-tu à ta naissance ?"
+    },
+    {
+     "texte": "Je savais compter.",
+     "correcte": false,
+     "retour": "Compter, tu l'as appris plus tard. Réfléchis encore."
+    },
+    {
+     "texte": "Je savais marcher.",
+     "correcte": false,
+     "retour": "Marcher, tu l'as appris plus tard. Que savais-tu à ta naissance ?"
+    },
+    {
+     "texte": "Je connaissais déjà mon prénom.",
+     "correcte": false,
+     "retour": "Ton prénom, on te l'a appris. Que savais-tu, tout petit bébé ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-createur#b04",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "À ta naissance, tu savais déjà beaucoup de choses.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. À ta naissance, tu ne savais rien. Tu as tout appris ensuite.",
+   "fait_principal": "fait-croire-allah-createur-04",
+   "faits": [
+    "fait-croire-allah-createur-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-createur#b05",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Dans la leçon, Allah cite trois cadeaux qu'Il t'a donnés. Lesquels ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-createur-05",
+   "faits": [
+    "fait-croire-allah-createur-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Les oreilles, les yeux et le cœur",
+     "correcte": true,
+     "retour": "Oui ! Des oreilles pour entendre, des yeux pour voir, et un cœur."
+    },
+    {
+     "texte": "Les mains, les pieds et le nez",
+     "correcte": false,
+     "retour": "Allah te les a donnés aussi ! Mais la leçon en cite trois autres. Lesquels ?"
+    },
+    {
+     "texte": "Les dents, les cheveux et les ongles",
+     "correcte": false,
+     "retour": "Allah te les a donnés aussi ! Mais la leçon en cite trois autres. Lesquels ?"
+    },
+    {
+     "texte": "Les bras, les jambes et le ventre",
+     "correcte": false,
+     "retour": "Allah te les a donnés aussi ! Mais pense à entendre, voir et comprendre."
+    },
+    {
+     "texte": "La bouche, les joues et le menton",
+     "correcte": false,
+     "retour": "Allah te les a donnés aussi ! Mais pense à entendre, voir et comprendre."
+    },
+    {
+     "texte": "Les genoux, les coudes et le dos",
+     "correcte": false,
+     "retour": "Allah te les a donnés aussi ! Mais la leçon en cite trois autres. Lesquels ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-createur#b06",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Allah t'a donné des yeux et des oreilles pour que tu Le remercies.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran le dit : « afin que vous soyez reconnaissants ».",
+   "fait_principal": "fait-croire-allah-createur-06",
+   "faits": [
+    "fait-croire-allah-createur-06",
+    "fait-croire-allah-createur-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-createur#b07",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Maman t'appelle pour le goûter. Tu l'entends bien. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-createur-10",
+   "faits": [
+    "fait-croire-allah-createur-10",
+    "fait-croire-allah-createur-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Je remercie Allah pour mes oreilles.",
+     "correcte": true,
+     "retour": "Bravo ! Tes oreilles sont un cadeau d'Allah. Al-hamdu lillah !"
+    },
+    {
+     "texte": "Je fais semblant de ne pas entendre.",
+     "correcte": false,
+     "retour": "Tes oreilles t'ont fait entendre Maman. Qui te les a données ?"
+    },
+    {
+     "texte": "Je me bouche les oreilles.",
+     "correcte": false,
+     "retour": "Tes oreilles sont un cadeau. Qui peux-tu remercier pour elles ?"
+    },
+    {
+     "texte": "Je continue à jouer sans répondre.",
+     "correcte": false,
+     "retour": "Tu as bien entendu Maman. Qui t'a donné tes oreilles ?"
+    },
+    {
+     "texte": "Je dis que c'est trop bruyant.",
+     "correcte": false,
+     "retour": "Tu entends bien, c'est un cadeau. Qui peux-tu remercier ?"
+    },
+    {
+     "texte": "Je crie que je n'ai pas faim.",
+     "correcte": false,
+     "retour": "Tu as bien entendu Maman. Qui t'a donné tes oreilles ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-createur#b08",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Ce soir, tu veux remercier Allah pour Ses cadeaux. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-createur-11",
+   "faits": [
+    "fait-croire-allah-createur-11",
+    "fait-croire-allah-createur-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Citer des cadeaux d'Allah et dire Al-hamdu lillah.",
+     "correcte": true,
+     "retour": "Bravo ! Pour chaque cadeau : Al-hamdu lillah !"
+    },
+    {
+     "texte": "Faire la liste des jouets que je veux.",
+     "correcte": false,
+     "retour": "Ça, ce sont des envies. Comment remercie-t-on Allah pour ce qu'on a ?"
+    },
+    {
+     "texte": "Demander un nouveau cadeau à Papa.",
+     "correcte": false,
+     "retour": "Ce soir, on remercie pour ce qu'on a déjà. Que dit-on à Allah ?"
+    },
+    {
+     "texte": "Ranger mes cadeaux dans une boîte.",
+     "correcte": false,
+     "retour": "Ranger, c'est bien ! Mais comment remercie-t-on Allah ?"
+    },
+    {
+     "texte": "Compter les étoiles par la fenêtre.",
+     "correcte": false,
+     "retour": "Les étoiles sont belles ! Mais comment remercie-t-on Allah pour Ses cadeaux ?"
+    },
+    {
+     "texte": "Dire Bismillah avant de dormir.",
+     "correcte": false,
+     "retour": "Bismillah, on le dit pour commencer. Pour remercier Allah, que dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-createur#b09",
+   "lecon": "croire-allah-createur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Pour remercier Allah, on dit : Bismillah.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Pour remercier Allah, on dit : Al-hamdu lillah.",
+   "fait_principal": "fait-croire-allah-createur-07",
+   "faits": [
+    "fait-croire-allah-createur-07"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "croire-allah-createur#q": {
+   "faits": [
+    "fait-croire-allah-createur-09",
+    "fait-croire-allah-createur-07"
+   ],
+   "type": "situation"
+  },
+  "croire-allah-createur#r1": {
+   "faits": [
+    "fait-croire-allah-createur-06",
+    "fait-croire-allah-createur-05"
+   ],
+   "type": "pourquoi"
+  },
+  "croire-allah-createur#r2": {
+   "faits": [
+    "fait-croire-allah-createur-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

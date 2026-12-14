@@ -1,0 +1,356 @@
+{
+ "questions": [
+  {
+   "id": "croire-allah-unique#b01",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah est Unique.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah est Unique : Il est Un.",
+   "fait_principal": "fait-croire-allah-unique-11",
+   "faits": [
+    "fait-croire-allah-unique-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b02",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Rien ne ressemble à Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran le dit : « Il n'y a rien qui Lui ressemble ».",
+   "fait_principal": "fait-croire-allah-unique-12",
+   "faits": [
+    "fait-croire-allah-unique-12"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b03",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah ne disparaît jamais.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah est le Vivant : Il ne disparaît jamais.",
+   "fait_principal": "fait-croire-allah-unique-09",
+   "faits": [
+    "fait-croire-allah-unique-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b04",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Allah n'a jamais sommeil.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran le dit : « Ni somnolence ni sommeil ne Le saisissent ».",
+   "fait_principal": "fait-croire-allah-unique-10",
+   "faits": [
+    "fait-croire-allah-unique-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b05",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Ibrahim a vu une étoile disparaître. Qu'a-t-il vu se lever ensuite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-unique-05",
+   "faits": [
+    "fait-croire-allah-unique-05"
+   ],
+   "reponses": [
+    {
+     "texte": "La lune",
+     "correcte": true,
+     "retour": "Oui ! Après l'étoile, la lune s'est levée. Puis elle a disparu."
+    },
+    {
+     "texte": "Le soleil",
+     "correcte": false,
+     "retour": "Le soleil est venu après. Et juste après l'étoile ?"
+    },
+    {
+     "texte": "Un nuage",
+     "correcte": false,
+     "retour": "Pas un nuage. Qu'est-ce qui brille dans le ciel du soir, après les étoiles ?"
+    },
+    {
+     "texte": "Un oiseau",
+     "correcte": false,
+     "retour": "Pas un oiseau. Ibrahim regardait le ciel du soir. Qu'a-t-il vu ?"
+    },
+    {
+     "texte": "Un arc-en-ciel",
+     "correcte": false,
+     "retour": "Pas un arc-en-ciel. Ibrahim regardait le ciel du soir. Qu'a-t-il vu ?"
+    },
+    {
+     "texte": "La pluie",
+     "correcte": false,
+     "retour": "Pas la pluie. Qu'est-ce qui s'est levé dans le ciel du soir ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-unique#b06",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Dans l'histoire d'Ibrahim, qu'est-ce qui s'est levé en dernier ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-unique-06",
+   "faits": [
+    "fait-croire-allah-unique-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Le soleil",
+     "correcte": true,
+     "retour": "Oui ! L'étoile, puis la lune, puis le soleil. Et le soleil aussi a disparu."
+    },
+    {
+     "texte": "La lune",
+     "correcte": false,
+     "retour": "La lune est venue avant. Et après la lune ?"
+    },
+    {
+     "texte": "Une étoile",
+     "correcte": false,
+     "retour": "L'étoile, c'était au début. Et à la fin ?"
+    },
+    {
+     "texte": "Un nuage",
+     "correcte": false,
+     "retour": "Pas un nuage. Pense au plus grand, dans le ciel."
+    },
+    {
+     "texte": "Un oiseau",
+     "correcte": false,
+     "retour": "Pas un oiseau. Pense au plus grand, dans le ciel."
+    },
+    {
+     "texte": "Un arc-en-ciel",
+     "correcte": false,
+     "retour": "Pas un arc-en-ciel. Pense au plus grand, dans le ciel."
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-unique#b07",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "L'étoile qu'Ibrahim regardait est restée toute la nuit.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. L'étoile a disparu.",
+   "fait_principal": "fait-croire-allah-unique-03",
+   "faits": [
+    "fait-croire-allah-unique-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b08",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Qui a dit : « Je n'aime pas les choses qui disparaissent » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-unique-04",
+   "faits": [
+    "fait-croire-allah-unique-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Ibrahim",
+     "correcte": true,
+     "retour": "Oui ! Ibrahim l'a dit quand l'étoile a disparu."
+    },
+    {
+     "texte": "Papa, sur le balcon",
+     "correcte": false,
+     "retour": "Papa a regardé l'étoile avec toi. Mais qui a dit cette phrase, dans l'histoire ?"
+    },
+    {
+     "texte": "Maman, à la fenêtre",
+     "correcte": false,
+     "retour": "Ce n'est pas Maman. Qui a vu l'étoile disparaître, dans l'histoire ?"
+    },
+    {
+     "texte": "Papi, le conteur",
+     "correcte": false,
+     "retour": "Ce n'est pas Papi. Qui a vu l'étoile disparaître, dans l'histoire ?"
+    },
+    {
+     "texte": "Le peuple d'Ibrahim",
+     "correcte": false,
+     "retour": "Ce n'est pas le peuple. Qui a regardé l'étoile, la lune et le soleil ?"
+    },
+    {
+     "texte": "Un enfant de ta classe",
+     "correcte": false,
+     "retour": "Ce n'est pas un enfant de ta classe. Qui a vu l'étoile disparaître ?"
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-unique#b09",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le mot « tawhid » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-croire-allah-unique-14",
+   "faits": [
+    "fait-croire-allah-unique-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Croire qu'Allah est Un, et que rien ne Lui ressemble",
+     "correcte": true,
+     "retour": "Oui ! Le tawhid : Allah est Un, et rien ne Lui ressemble."
+    },
+    {
+     "texte": "Remercier Allah pour ce qu'Il nous a donné",
+     "correcte": false,
+     "retour": "Ça, c'est le shukr. Le tawhid parle de qui est Allah."
+    },
+    {
+     "texte": "Se souvenir d'Allah au début de chaque chose",
+     "correcte": false,
+     "retour": "Ça, c'est le dhikr de Bismillah. Le tawhid parle de qui est Allah."
+    },
+    {
+     "texte": "Répandre la paix autour de soi",
+     "correcte": false,
+     "retour": "Ça, c'est le salam. Le tawhid parle de qui est Allah."
+    },
+    {
+     "texte": "Être propre",
+     "correcte": false,
+     "retour": "Ça, c'est la tahara. Le tawhid parle de qui est Allah."
+    },
+    {
+     "texte": "Aimer pour les autres ce qu'on aime pour soi",
+     "correcte": false,
+     "retour": "C'est beau, mais ce n'est pas le tawhid. Il parle de qui est Allah."
+    }
+   ]
+  },
+  {
+   "id": "croire-allah-unique#b10",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le peuple d'Ibrahim adorait plusieurs dieux.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le peuple d'Ibrahim adorait des idoles.",
+   "fait_principal": "fait-croire-allah-unique-01",
+   "faits": [
+    "fait-croire-allah-unique-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b11",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Ibrahim a observé l'étoile en plein jour.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. C'est quand la nuit est venue qu'Ibrahim a observé l'étoile.",
+   "fait_principal": "fait-croire-allah-unique-02",
+   "faits": [
+    "fait-croire-allah-unique-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "croire-allah-unique#b12",
+   "lecon": "croire-allah-unique",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans l'histoire d'Ibrahim, le soleil n'a pas disparu.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Le soleil aussi a disparu, comme l'étoile et la lune.",
+   "fait_principal": "fait-croire-allah-unique-06",
+   "faits": [
+    "fait-croire-allah-unique-06",
+    "fait-croire-allah-unique-07"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "croire-allah-unique#q": {
+   "faits": [
+    "fait-croire-allah-unique-07",
+    "fait-croire-allah-unique-03",
+    "fait-croire-allah-unique-05",
+    "fait-croire-allah-unique-06"
+   ],
+   "type": "quoi"
+  },
+  "croire-allah-unique#r1": {
+   "faits": [
+    "fait-croire-allah-unique-02"
+   ],
+   "type": "quoi"
+  },
+  "croire-allah-unique#r2": {
+   "faits": [
+    "fait-croire-allah-unique-08"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

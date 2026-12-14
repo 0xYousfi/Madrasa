@@ -1,0 +1,311 @@
+{
+ "questions": [
+  {
+   "id": "sira-naissance#b01",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ est né à La Mecque.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ est né à La Mecque.",
+   "fait_principal": "fait-sira-naissance-01",
+   "faits": [
+    "fait-sira-naissance-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-naissance#b02",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ est né un vendredi.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Le Prophète ﷺ est né un lundi.",
+   "fait_principal": "fait-sira-naissance-02",
+   "faits": [
+    "fait-sira-naissance-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-naissance#b03",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "On a interrogé le Prophète ﷺ sur le jeûne du lundi. Il a parlé de sa naissance.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a expliqué que le lundi est le jour où il est né.",
+   "fait_principal": "fait-sira-naissance-03",
+   "faits": [
+    "fait-sira-naissance-03",
+    "fait-sira-naissance-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-naissance#b04",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Comment appelle-t-on l'année où le Prophète ﷺ est né ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-naissance-04",
+   "faits": [
+    "fait-sira-naissance-04",
+    "fait-sira-naissance-05"
+   ],
+   "reponses": [
+    {
+     "texte": "L'année de l'éléphant",
+     "correcte": true,
+     "retour": "Oui ! Il est né l'année de l'éléphant."
+    },
+    {
+     "texte": "L'année du chameau",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    },
+    {
+     "texte": "L'année du lion",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    },
+    {
+     "texte": "L'année du cheval",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    },
+    {
+     "texte": "L'année de la pluie",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    },
+    {
+     "texte": "L'année du palmier",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    },
+    {
+     "texte": "L'année de la caravane",
+     "correcte": false,
+     "retour": "Ce n'est pas ce nom-là. Quel grand animal venait avec l'armée, cette année-là ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-naissance#b05",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Allah a protégé la Kaaba d'une armée venue avec des éléphants.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah a protégé la Kaaba, l'année où le Prophète ﷺ est né.",
+   "fait_principal": "fait-sira-naissance-05",
+   "faits": [
+    "fait-sira-naissance-05",
+    "fait-sira-naissance-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-naissance#b06",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La maman du Prophète ﷺ s'appelait Amina.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Sa maman s'appelait Amina.",
+   "fait_principal": "fait-sira-naissance-06",
+   "faits": [
+    "fait-sira-naissance-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-naissance#b07",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire le nom Muhammad ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-naissance-08",
+   "faits": [
+    "fait-sira-naissance-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Celui qu'on loue beaucoup",
+     "correcte": true,
+     "retour": "Oui ! Muhammad veut dire : celui qu'on loue beaucoup."
+    },
+    {
+     "texte": "L'enfant du lundi",
+     "correcte": false,
+     "retour": "Il est né un lundi, mais son nom veut dire autre chose. Quoi ?"
+    },
+    {
+     "texte": "Le fils du désert",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens du nom Muhammad. Réfléchis encore."
+    },
+    {
+     "texte": "Celui qui voyage loin",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens du nom Muhammad. Réfléchis encore."
+    },
+    {
+     "texte": "Celui qui ouvre",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens du nom Muhammad. Réfléchis encore."
+    },
+    {
+     "texte": "Celui qui arrive le premier",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens du nom Muhammad. Réfléchis encore."
+    }
+   ]
+  },
+  {
+   "id": "sira-naissance#b08",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "La Kaaba, à La Mecque, est la maison de qui ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-naissance-09",
+   "faits": [
+    "fait-sira-naissance-09"
+   ],
+   "reponses": [
+    {
+     "texte": "D'Allah",
+     "correcte": true,
+     "retour": "Oui ! La Kaaba est la maison d'Allah."
+    },
+    {
+     "texte": "Du roi de La Mecque",
+     "correcte": false,
+     "retour": "Ce n'est pas leur maison. La Kaaba est la maison de qui ?"
+    },
+    {
+     "texte": "Des marchands de la ville",
+     "correcte": false,
+     "retour": "Ce n'est pas leur maison. La Kaaba est la maison de qui ?"
+    },
+    {
+     "texte": "Des voyageurs",
+     "correcte": false,
+     "retour": "Ce n'est pas leur maison. La Kaaba est la maison de qui ?"
+    },
+    {
+     "texte": "Des chefs de la ville",
+     "correcte": false,
+     "retour": "Ce n'est pas leur maison. La Kaaba est la maison de qui ?"
+    },
+    {
+     "texte": "Des gens du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas leur maison. La Kaaba est la maison de qui ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-naissance#b09",
+   "lecon": "sira-naissance",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire le mot mahabba ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-naissance-10",
+   "faits": [
+    "fait-sira-naissance-10"
+   ],
+   "reponses": [
+    {
+     "texte": "L'amour",
+     "correcte": true,
+     "retour": "Oui ! Mahabba veut dire : l'amour."
+    },
+    {
+     "texte": "La vérité",
+     "correcte": false,
+     "retour": "Ce n'est pas ce mot-là. Souviens-toi de la valeur de la leçon sur la naissance."
+    },
+    {
+     "texte": "La confiance",
+     "correcte": false,
+     "retour": "Ce n'est pas ce mot-là. Souviens-toi de la valeur de la leçon sur la naissance."
+    },
+    {
+     "texte": "La patience",
+     "correcte": false,
+     "retour": "Ce n'est pas ce mot-là. Souviens-toi de la valeur de la leçon sur la naissance."
+    },
+    {
+     "texte": "Le pardon",
+     "correcte": false,
+     "retour": "Ce n'est pas ce mot-là. Souviens-toi de la valeur de la leçon sur la naissance."
+    },
+    {
+     "texte": "La prière",
+     "correcte": false,
+     "retour": "Ce n'est pas ce mot-là. Souviens-toi de la valeur de la leçon sur la naissance."
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-naissance#q": {
+   "faits": [
+    "fait-sira-naissance-02",
+    "fait-sira-naissance-03"
+   ],
+   "type": "ou-quand"
+  },
+  "sira-naissance#r1": {
+   "faits": [
+    "fait-sira-naissance-06"
+   ],
+   "type": "qui"
+  },
+  "sira-naissance#r2": {
+   "faits": [
+    "fait-sira-naissance-04",
+    "fait-sira-naissance-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

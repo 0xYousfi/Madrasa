@@ -1,0 +1,160 @@
+{
+ "questions": [
+  {
+   "id": "sira-chez-halima#b01",
+   "lecon": "sira-chez-halima",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Autrefois, à La Mecque, à qui confiait-on souvent les bébés ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-chez-halima-01",
+   "faits": [
+    "fait-sira-chez-halima-01"
+   ],
+   "reponses": [
+    {
+     "texte": "À des nourrices du désert",
+     "correcte": true,
+     "retour": "Oui ! On confiait souvent les bébés à des nourrices du désert."
+    },
+    {
+     "texte": "À des marchands de passage",
+     "correcte": false,
+     "retour": "Ce n'est pas à eux qu'on confiait les bébés. À qui ?"
+    },
+    {
+     "texte": "À des voyageurs du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas à eux qu'on confiait les bébés. À qui ?"
+    },
+    {
+     "texte": "À des pêcheurs de la côte",
+     "correcte": false,
+     "retour": "Ce n'est pas à eux qu'on confiait les bébés. À qui ?"
+    },
+    {
+     "texte": "Aux gardiens de la Kaaba",
+     "correcte": false,
+     "retour": "Ce n'est pas à eux qu'on confiait les bébés. À qui ?"
+    },
+    {
+     "texte": "À des soldats de la ville",
+     "correcte": false,
+     "retour": "Ce n'est pas à eux qu'on confiait les bébés. À qui ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-chez-halima#b02",
+   "lecon": "sira-chez-halima",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Autrefois, à La Mecque, on confiait souvent les bébés à des nourrices du désert.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. On confiait souvent les bébés à des nourrices du désert.",
+   "fait_principal": "fait-sira-chez-halima-01",
+   "faits": [
+    "fait-sira-chez-halima-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-chez-halima#b03",
+   "lecon": "sira-chez-halima",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Bébé, le Prophète ﷺ a grandi chez sa nourrice, Halima.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Bébé, il a grandi chez Halima, sa nourrice.",
+   "fait_principal": "fait-sira-chez-halima-02",
+   "faits": [
+    "fait-sira-chez-halima-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-chez-halima#b04",
+   "lecon": "sira-chez-halima",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire le mot baraka ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-chez-halima-07",
+   "faits": [
+    "fait-sira-chez-halima-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Le bien qu'Allah met dans une chose",
+     "correcte": true,
+     "retour": "Oui ! La baraka, c'est le bien qu'Allah met dans une chose."
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    },
+    {
+     "texte": "Être patient",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    },
+    {
+     "texte": "Remercier quelqu'un",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    },
+    {
+     "texte": "La confiance",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    },
+    {
+     "texte": "L'amour",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    },
+    {
+     "texte": "La prière",
+     "correcte": false,
+     "retour": "Ce n'est pas le sens de baraka. Qu'est-ce qu'Allah met dans une chose ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-chez-halima#q": {
+   "faits": [
+    "fait-sira-chez-halima-04"
+   ],
+   "type": "quoi"
+  },
+  "sira-chez-halima#r1": {
+   "faits": [
+    "fait-sira-chez-halima-02"
+   ],
+   "type": "qui"
+  },
+  "sira-chez-halima#r2": {
+   "faits": [
+    "fait-sira-chez-halima-05",
+    "fait-sira-chez-halima-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

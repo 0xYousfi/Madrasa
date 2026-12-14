@@ -1,0 +1,601 @@
+{
+  "questions": [
+    {
+      "id": "arabe-voyelles#b01",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "À quoi servent les petits signes autour des lettres arabes ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-01",
+      "faits": [
+        "fait-arabe-voyelles-01"
+      ],
+      "reponses": [
+        {
+          "texte": "À faire chanter les lettres",
+          "correcte": true,
+          "retour": "Oui ! Ce sont les voyelles : elles font chanter les lettres."
+        },
+        {
+          "texte": "À décorer la page",
+          "correcte": false,
+          "retour": "Ce n'est pas pour faire joli. Que font-ils aux lettres ?"
+        },
+        {
+          "texte": "À compter les lettres",
+          "correcte": false,
+          "retour": "On ne compte pas avec. Que font-ils aux lettres ?"
+        },
+        {
+          "texte": "À séparer les mots",
+          "correcte": false,
+          "retour": "Ils ne séparent pas les mots. Que font-ils aux lettres ?"
+        },
+        {
+          "texte": "À dire la couleur de la lettre",
+          "correcte": false,
+          "retour": "Les lettres n'ont pas de couleur. Que font ces signes ?"
+        },
+        {
+          "texte": "À montrer les lettres faciles",
+          "correcte": false,
+          "retour": "Toutes les lettres en ont. Que font ces signes ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b02",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Les voyelles sont de petits signes qui aident à lire les lettres.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Sans voyelle, on ne sait pas comment dire la lettre.",
+      "fait_principal": "fait-arabe-voyelles-01",
+      "faits": [
+        "fait-arabe-voyelles-01",
+        "fait-arabe-voyelles-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles#b03",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 2,
+      "enonce": "Pourquoi les lettres arabes ont-elles besoin des voyelles ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-09",
+      "faits": [
+        "fait-arabe-voyelles-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Sans voyelle, on ne sait pas comment les dire",
+          "correcte": true,
+          "retour": "Bravo ! Avec les voyelles, tu peux lire."
+        },
+        {
+          "texte": "Sans voyelle, elles sont trop petites",
+          "correcte": false,
+          "retour": "La taille ne change pas. Que manque-t-il pour les lire ?"
+        },
+        {
+          "texte": "Sans voyelle, elles n'ont pas de points",
+          "correcte": false,
+          "retour": "Les points restent là. Que manque-t-il pour les lire ?"
+        },
+        {
+          "texte": "Sans voyelle, on lit de gauche à droite",
+          "correcte": false,
+          "retour": "On lit toujours de droite à gauche. Que manque-t-il ?"
+        },
+        {
+          "texte": "Sans voyelle, elles changent de nom",
+          "correcte": false,
+          "retour": "Le nom ne change pas. Que manque-t-il pour les lire ?"
+        },
+        {
+          "texte": "Sans voyelle, on ne peut pas les tracer",
+          "correcte": false,
+          "retour": "On peut les tracer. Mais sait-on comment les dire ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b04",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La fatha est un petit trait au-dessus de la lettre.",
+      "affiche": "بَ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! La fatha est au-dessus, et elle fait « a ».",
+      "fait_principal": "fait-arabe-voyelles-02",
+      "faits": [
+        "fait-arabe-voyelles-02",
+        "fait-arabe-voyelles-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles#b05",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tu lis « ba, ta » à Papi. Quel petit signe y a-t-il sur ces deux lettres ?",
+      "affiche": "بَ تَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-03",
+      "faits": [
+        "fait-arabe-voyelles-03",
+        "fait-arabe-voyelles-02"
+      ],
+      "reponses": [
+        {
+          "texte": "La fatha",
+          "correcte": true,
+          "retour": "Bravo ! La fatha fait « a » : ba, ta."
+        },
+        {
+          "texte": "La kasra",
+          "correcte": false,
+          "retour": "La kasra fait « i ». Tu as lu « ba, ta »."
+        },
+        {
+          "texte": "La damma",
+          "correcte": false,
+          "retour": "La damma fait « ou ». Tu as lu « ba, ta »."
+        },
+        {
+          "texte": "La hamza",
+          "correcte": false,
+          "retour": "La hamza va avec l'alif. Tu as lu « ba, ta »."
+        },
+        {
+          "texte": "Un point",
+          "correcte": false,
+          "retour": "Les points font partie des lettres. Et le petit signe ?"
+        },
+        {
+          "texte": "Aucun signe",
+          "correcte": false,
+          "retour": "Sans signe, on ne sait pas comment dire la lettre !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b06",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "La kasra se met au-dessus de la lettre.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : la kasra est un petit trait en dessous de la lettre.",
+      "fait_principal": "fait-arabe-voyelles-04",
+      "faits": [
+        "fait-arabe-voyelles-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles#b07",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un petit trait sous la lettre. Avec moi, ب se lit « bi ». Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-05",
+      "faits": [
+        "fait-arabe-voyelles-05",
+        "fait-arabe-voyelles-04"
+      ],
+      "reponses": [
+        {
+          "texte": "La kasra",
+          "correcte": true,
+          "retour": "Bravo ! La kasra, sous la lettre, fait « i »."
+        },
+        {
+          "texte": "La fatha",
+          "correcte": false,
+          "retour": "La fatha est au-dessus, elle fait « a ». Et en dessous ?"
+        },
+        {
+          "texte": "La damma",
+          "correcte": false,
+          "retour": "La damma est une boucle, elle fait « ou ». Et le trait dessous ?"
+        },
+        {
+          "texte": "La hamza",
+          "correcte": false,
+          "retour": "La hamza va avec l'alif. Et le trait sous ب ?"
+        },
+        {
+          "texte": "Le point de ب",
+          "correcte": false,
+          "retour": "Le point de ب est toujours là. Et le petit trait ?"
+        },
+        {
+          "texte": "L'alif",
+          "correcte": false,
+          "retour": "L'alif est une lettre, pas un petit signe. Réfléchis encore."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b08",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Avec la kasra, où passe la hamza de l'alif ?",
+      "affiche": "إِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-06",
+      "faits": [
+        "fait-arabe-voyelles-06",
+        "fait-arabe-voyelles-04"
+      ],
+      "reponses": [
+        {
+          "texte": "En dessous",
+          "correcte": true,
+          "retour": "Oui ! إِ : la hamza passe dessous, et on lit « i »."
+        },
+        {
+          "texte": "Au-dessus",
+          "correcte": false,
+          "retour": "Au-dessus, c'est avec la fatha ou la damma. Et avec la kasra ?"
+        },
+        {
+          "texte": "À côté de l'alif",
+          "correcte": false,
+          "retour": "Pas à côté. Où est la kasra ?"
+        },
+        {
+          "texte": "Au milieu de l'alif",
+          "correcte": false,
+          "retour": "Pas au milieu. Où est la kasra ?"
+        },
+        {
+          "texte": "Elle disparaît",
+          "correcte": false,
+          "retour": "Elle reste là ! Où est la kasra ?"
+        },
+        {
+          "texte": "Sur la lettre suivante",
+          "correcte": false,
+          "retour": "Elle reste avec l'alif. Où est la kasra ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b09",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans إِ, la hamza est sous l'alif, et on lit « i ».",
+      "affiche": "إِ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Avec la kasra, la hamza passe dessous : إِ, i.",
+      "fait_principal": "fait-arabe-voyelles-06",
+      "faits": [
+        "fait-arabe-voyelles-06",
+        "fait-arabe-voyelles-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles#b10",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "La damma est un petit trait sous la lettre.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : la damma est une petite boucle au-dessus. Le trait dessous, c'est la kasra.",
+      "fait_principal": "fait-arabe-voyelles-07",
+      "faits": [
+        "fait-arabe-voyelles-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles#b11",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 3,
+      "enonce": "Je suis une petite boucle au-dessus. Avec moi, ت se lit « tou ». Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-08",
+      "faits": [
+        "fait-arabe-voyelles-08",
+        "fait-arabe-voyelles-07"
+      ],
+      "reponses": [
+        {
+          "texte": "La damma",
+          "correcte": true,
+          "retour": "Bravo ! La damma, la petite boucle, fait « ou »."
+        },
+        {
+          "texte": "La fatha",
+          "correcte": false,
+          "retour": "La fatha est un trait, elle fait « a ». Et la boucle ?"
+        },
+        {
+          "texte": "La kasra",
+          "correcte": false,
+          "retour": "La kasra est un trait dessous, elle fait « i ». Et la boucle ?"
+        },
+        {
+          "texte": "La hamza",
+          "correcte": false,
+          "retour": "La hamza va avec l'alif. Et la boucle sur ت ?"
+        },
+        {
+          "texte": "Les points de ت",
+          "correcte": false,
+          "retour": "Les points de ت sont toujours là. Et la boucle ?"
+        },
+        {
+          "texte": "L'alif",
+          "correcte": false,
+          "retour": "L'alif est une lettre, pas un petit signe. Réfléchis encore."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b12",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "« Fatha « a », kasra « i », damma… » Quel son fait la damma ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-10",
+      "faits": [
+        "fait-arabe-voyelles-10",
+        "fait-arabe-voyelles-08"
+      ],
+      "reponses": [
+        {
+          "texte": "« ou »",
+          "correcte": true,
+          "retour": "Bravo ! Damma « ou » : بُ, bou."
+        },
+        {
+          "texte": "« a »",
+          "correcte": false,
+          "retour": "« a », c'est la fatha. Et la damma ?"
+        },
+        {
+          "texte": "« i »",
+          "correcte": false,
+          "retour": "« i », c'est la kasra. Et la damma ?"
+        },
+        {
+          "texte": "« o »",
+          "correcte": false,
+          "retour": "Pas « o ». Redis bou, tou."
+        },
+        {
+          "texte": "« u »",
+          "correcte": false,
+          "retour": "Pas « u », comme dans « lune ». Redis bou, tou."
+        },
+        {
+          "texte": "« è »",
+          "correcte": false,
+          "retour": "Pas « è ». Redis bou, tou."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b13",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "تَ تِ تُ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-11",
+      "faits": [
+        "fait-arabe-voyelles-11",
+        "fait-arabe-voyelles-10"
+      ],
+      "reponses": [
+        {
+          "texte": "ta, ti, tou",
+          "correcte": true,
+          "retour": "Bravo ! De droite à gauche : ta, ti, tou."
+        },
+        {
+          "texte": "tou, ti, ta",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "ti, ta, tou",
+          "correcte": false,
+          "retour": "Regarde où est le trait de la première, à droite."
+        },
+        {
+          "texte": "ta, tou, ti",
+          "correcte": false,
+          "retour": "Regarde bien la syllabe du milieu : trait dessous."
+        },
+        {
+          "texte": "ba, bi, bou",
+          "correcte": false,
+          "retour": "Compte les points : c'est ت, deux points dessus."
+        },
+        {
+          "texte": "a, i, ou",
+          "correcte": false,
+          "retour": "Il y a une lettre sous les signes. Laquelle ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b14",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+      "affiche": "بُ بِ بَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-12",
+      "faits": [
+        "fait-arabe-voyelles-12",
+        "fait-arabe-voyelles-10"
+      ],
+      "reponses": [
+        {
+          "texte": "bou, bi, ba",
+          "correcte": true,
+          "retour": "Bravo ! De droite à gauche : bou, bi, ba."
+        },
+        {
+          "texte": "ba, bi, bou",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence à droite !"
+        },
+        {
+          "texte": "bi, bou, ba",
+          "correcte": false,
+          "retour": "Regarde le signe de la première syllabe, à droite."
+        },
+        {
+          "texte": "bou, ba, bi",
+          "correcte": false,
+          "retour": "Regarde bien la syllabe du milieu : trait dessous."
+        },
+        {
+          "texte": "tou, ti, ta",
+          "correcte": false,
+          "retour": "Compte les points : un point dessous, c'est ب."
+        },
+        {
+          "texte": "ou, i, a",
+          "correcte": false,
+          "retour": "Il y a une lettre sous les signes. Laquelle ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles#b15",
+      "lecon": "arabe-voyelles",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Quelle syllabe a la même voyelle que بُ ?",
+      "affiche": "بُ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-08",
+      "faits": [
+        "fait-arabe-voyelles-08",
+        "fait-arabe-voyelles-07"
+      ],
+      "reponses": [
+        {
+          "texte": "تُ",
+          "correcte": true,
+          "retour": "Bravo ! تُ et بُ ont la damma : tou, bou."
+        },
+        {
+          "texte": "تَ",
+          "correcte": false,
+          "retour": "تَ a la fatha : ta. Cherche la petite boucle."
+        },
+        {
+          "texte": "تِ",
+          "correcte": false,
+          "retour": "تِ a la kasra : ti. Cherche la petite boucle."
+        },
+        {
+          "texte": "بَ",
+          "correcte": false,
+          "retour": "بَ a la fatha : ba. Cherche la petite boucle."
+        },
+        {
+          "texte": "بِ",
+          "correcte": false,
+          "retour": "بِ a la kasra : bi. Cherche la petite boucle."
+        },
+        {
+          "texte": "إِ",
+          "correcte": false,
+          "retour": "إِ a la kasra : i. Cherche la petite boucle."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-voyelles#q": {
+      "faits": [
+        "fait-arabe-voyelles-05"
+      ],
+      "type": "lis"
+    },
+    "arabe-voyelles#r1": {
+      "faits": [
+        "fait-arabe-voyelles-02",
+        "fait-arabe-voyelles-03"
+      ],
+      "type": "quoi"
+    },
+    "arabe-voyelles#r2": {
+      "faits": [
+        "fait-arabe-voyelles-08"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

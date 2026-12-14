@@ -1,0 +1,552 @@
+{
+  "questions": [
+    {
+      "id": "arabe-nombres-1-5#b01",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire « wahid » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-01",
+      "faits": [
+        "fait-arabe-nombres-1-5-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Un",
+          "correcte": true,
+          "retour": "Oui ! Wahid : un."
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, c'est ithnan. Et wahid ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et wahid ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, c'est arba'a. Et wahid ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, c'est khamsa. Et wahid ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "On n'a pas encore appris six. Et wahid ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b02",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire « ithnan » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-02",
+      "faits": [
+        "fait-arabe-nombres-1-5-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Deux",
+          "correcte": true,
+          "retour": "Oui ! Ithnan : deux."
+        },
+        {
+          "texte": "Un",
+          "correcte": false,
+          "retour": "Un, c'est wahid. Et ithnan ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et ithnan ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, c'est arba'a. Et ithnan ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, c'est khamsa. Et ithnan ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "On n'a pas encore appris dix. Et ithnan ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b03",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « arba'a » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-04",
+      "faits": [
+        "fait-arabe-nombres-1-5-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Quatre",
+          "correcte": true,
+          "retour": "Oui ! Arba'a : quatre."
+        },
+        {
+          "texte": "Un",
+          "correcte": false,
+          "retour": "Un, c'est wahid. Et arba'a ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, c'est ithnan. Et arba'a ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et arba'a ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, c'est khamsa. Et arba'a ?"
+        },
+        {
+          "texte": "Huit",
+          "correcte": false,
+          "retour": "On n'a pas encore appris huit. Et arba'a ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b04",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « khamsa » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-05",
+      "faits": [
+        "fait-arabe-nombres-1-5-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Cinq",
+          "correcte": true,
+          "retour": "Oui ! Khamsa : cinq, comme les doigts d'une main."
+        },
+        {
+          "texte": "Un",
+          "correcte": false,
+          "retour": "Un, c'est wahid. Et khamsa ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, c'est ithnan. Et khamsa ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, c'est thalatha. Et khamsa ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, c'est arba'a. Et khamsa ?"
+        },
+        {
+          "texte": "Sept",
+          "correcte": false,
+          "retour": "On n'a pas encore appris sept. Et khamsa ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b05",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Mamie dit « wahid » et te donne des dattes. Combien en as-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-01",
+      "faits": [
+        "fait-arabe-nombres-1-5-01",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Une",
+          "correcte": true,
+          "retour": "Oui ! Wahid : une seule datte."
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, ce serait ithnan. Et wahid ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, ce serait thalatha. Et wahid ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, ce serait arba'a. Et wahid ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, ce serait khamsa. Et wahid ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est plus que la leçon. Et wahid ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b06",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa lève « thalatha » doigts. Combien de doigts vois-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-03",
+      "faits": [
+        "fait-arabe-nombres-1-5-03",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois",
+          "correcte": true,
+          "retour": "Oui ! Thalatha : trois doigts."
+        },
+        {
+          "texte": "Un",
+          "correcte": false,
+          "retour": "Un, ce serait wahid. Et thalatha ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, ce serait ithnan. Et thalatha ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, ce serait arba'a. Et thalatha ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, ce serait khamsa. Et thalatha ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est plus que la leçon. Et thalatha ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b07",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Mamie pose « arba'a » dattes sur l'assiette. Combien de dattes vois-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-04",
+      "faits": [
+        "fait-arabe-nombres-1-5-04",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Quatre",
+          "correcte": true,
+          "retour": "Oui ! Arba'a : quatre dattes."
+        },
+        {
+          "texte": "Un",
+          "correcte": false,
+          "retour": "Un, ce serait wahid. Et arba'a ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Deux, ce serait ithnan. Et arba'a ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, ce serait thalatha. Et arba'a ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, ce serait khamsa. Et arba'a ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Six, c'est plus que la leçon. Et arba'a ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b08",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Tu as « ithnan » mains. Combien de mains as-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-02",
+      "faits": [
+        "fait-arabe-nombres-1-5-02",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Deux",
+          "correcte": true,
+          "retour": "Oui ! Ithnan : deux mains."
+        },
+        {
+          "texte": "Une",
+          "correcte": false,
+          "retour": "Une, ce serait wahid. Et ithnan ?"
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Trois, ce serait thalatha. Et ithnan ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Quatre, ce serait arba'a. Et ithnan ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Cinq, ce serait khamsa. Et ithnan ?"
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Dix, c'est le nombre de tes doigts. Et ithnan ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b09",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Quand on compte en arabe, arba'a vient juste après khamsa.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : on dit arba'a, quatre, puis khamsa, cinq.",
+      "fait_principal": "fait-arabe-nombres-1-5-06",
+      "faits": [
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-1-5#b10",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Khamsa, cinq : comme les doigts d'une main, et comme… ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-nombres-1-5-08",
+      "faits": [
+        "fait-arabe-nombres-1-5-08",
+        "fait-arabe-nombres-1-5-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Les prières du jour et de la nuit",
+          "correcte": true,
+          "retour": "Oui ! Il y a cinq prières dans le jour et la nuit."
+        },
+        {
+          "texte": "Les jours de la semaine",
+          "correcte": false,
+          "retour": "La semaine a sept jours. Pense à ce qu'on fait chaque jour."
+        },
+        {
+          "texte": "Les saisons de l'année",
+          "correcte": false,
+          "retour": "Il y a quatre saisons. Pense à ce qu'on fait chaque jour."
+        },
+        {
+          "texte": "Les mois de l'année",
+          "correcte": false,
+          "retour": "Il y a douze mois. Pense à ce qu'on fait chaque jour."
+        },
+        {
+          "texte": "Les roues d'un vélo",
+          "correcte": false,
+          "retour": "Un vélo a deux roues. Pense à ce qu'on fait chaque jour."
+        },
+        {
+          "texte": "Les pattes d'un chat",
+          "correcte": false,
+          "retour": "Un chat a quatre pattes. Pense à ce qu'on fait chaque jour."
+        }
+      ]
+    },
+    {
+      "id": "arabe-nombres-1-5#b11",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Il y a cinq prières dans le jour et la nuit.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Cinq prières : khamsa, comme les doigts d'une main.",
+      "fait_principal": "fait-arabe-nombres-1-5-08",
+      "faits": [
+        "fait-arabe-nombres-1-5-08",
+        "fait-arabe-nombres-1-5-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-1-5#b12",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Sur une main, on compte khamsa doigts : cinq.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Wahid, ithnan, thalatha, arba'a, khamsa : cinq doigts.",
+      "fait_principal": "fait-arabe-nombres-1-5-07",
+      "faits": [
+        "fait-arabe-nombres-1-5-07",
+        "fait-arabe-nombres-1-5-05",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-1-5#b13",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Khamsa veut dire quatre.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : khamsa veut dire cinq. Quatre, c'est arba'a.",
+      "fait_principal": "fait-arabe-nombres-1-5-05",
+      "faits": [
+        "fait-arabe-nombres-1-5-05",
+        "fait-arabe-nombres-1-5-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-nombres-1-5#b14",
+      "lecon": "arabe-nombres-1-5",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Wahid vient en premier quand on compte en arabe.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Wahid, un : c'est le début. Puis ithnan, deux.",
+      "fait_principal": "fait-arabe-nombres-1-5-01",
+      "faits": [
+        "fait-arabe-nombres-1-5-01",
+        "fait-arabe-nombres-1-5-06"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "arabe-nombres-1-5#q": {
+      "faits": [
+        "fait-arabe-nombres-1-5-07",
+        "fait-arabe-nombres-1-5-05"
+      ],
+      "type": "combien"
+    },
+    "arabe-nombres-1-5#r1": {
+      "faits": [
+        "fait-arabe-nombres-1-5-03"
+      ],
+      "type": "sens"
+    },
+    "arabe-nombres-1-5#r2": {
+      "faits": [
+        "fait-arabe-nombres-1-5-02"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

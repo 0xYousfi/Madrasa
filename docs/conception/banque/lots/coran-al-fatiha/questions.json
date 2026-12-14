@@ -1,0 +1,402 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-fatiha#b01",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Al-Fatiha est la première sourate du Coran.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Al-Fatiha est la première sourate du Coran : celle qui ouvre.",
+   "fait_principal": "fait-coran-al-fatiha-02",
+   "faits": [
+    "fait-coran-al-fatiha-02",
+    "fait-coran-al-fatiha-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fatiha#b02",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Quelle est la première sourate du Coran ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-02",
+   "faits": [
+    "fait-coran-al-fatiha-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-Fatiha",
+     "correcte": true,
+     "retour": "Oui ! Al-Fatiha est la première sourate du Coran."
+    },
+    {
+     "texte": "Al-Ikhlas",
+     "correcte": false,
+     "retour": "C'est une autre sourate. Laquelle ouvre le Coran ?"
+    },
+    {
+     "texte": "An-Nas",
+     "correcte": false,
+     "retour": "C'est une autre sourate. Laquelle ouvre le Coran ?"
+    },
+    {
+     "texte": "Al-Falaq",
+     "correcte": false,
+     "retour": "C'est une autre sourate. Laquelle ouvre le Coran ?"
+    },
+    {
+     "texte": "Al-Fil",
+     "correcte": false,
+     "retour": "C'est une autre sourate. Laquelle ouvre le Coran ?"
+    },
+    {
+     "texte": "Al-Kawthar",
+     "correcte": false,
+     "retour": "C'est une autre sourate. Laquelle ouvre le Coran ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b03",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire le nom al-Fatiha ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-01",
+   "faits": [
+    "fait-coran-al-fatiha-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Celle qui ouvre",
+     "correcte": true,
+     "retour": "Oui ! Al-Fatiha veut dire : celle qui ouvre."
+    },
+    {
+     "texte": "L'aube",
+     "correcte": false,
+     "retour": "C'est le nom d'une autre sourate. Al-Fatiha est au début du Coran : que fait-elle ?"
+    },
+    {
+     "texte": "Les hommes",
+     "correcte": false,
+     "retour": "C'est le nom d'une autre sourate. Al-Fatiha est au début du Coran : que fait-elle ?"
+    },
+    {
+     "texte": "L'éléphant",
+     "correcte": false,
+     "retour": "C'est le nom d'une autre sourate. Al-Fatiha est au début du Coran : que fait-elle ?"
+    },
+    {
+     "texte": "L'abondance",
+     "correcte": false,
+     "retour": "C'est le nom d'une autre sourate. Al-Fatiha est au début du Coran : que fait-elle ?"
+    },
+    {
+     "texte": "Le temps",
+     "correcte": false,
+     "retour": "C'est le nom d'une autre sourate. Al-Fatiha est au début du Coran : que fait-elle ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b04",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "La sourate al-Fatiha a quatre versets.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Al-Fatiha a sept versets.",
+   "fait_principal": "fait-coran-al-fatiha-03",
+   "faits": [
+    "fait-coran-al-fatiha-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fatiha#b05",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "On récite al-Fatiha dans chaque prière.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. On récite al-Fatiha dans chaque prière.",
+   "fait_principal": "fait-coran-al-fatiha-04",
+   "faits": [
+    "fait-coran-al-fatiha-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fatiha#b06",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Dans quelles prières récite-t-on al-Fatiha ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-04",
+   "faits": [
+    "fait-coran-al-fatiha-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Dans chaque prière",
+     "correcte": true,
+     "retour": "Oui ! On récite al-Fatiha dans chaque prière."
+    },
+    {
+     "texte": "Seulement dans la prière du matin",
+     "correcte": false,
+     "retour": "Pas seulement le matin. Dans quelles prières la récite-t-on ?"
+    },
+    {
+     "texte": "Seulement dans la prière du soir",
+     "correcte": false,
+     "retour": "Pas seulement le soir. Dans quelles prières la récite-t-on ?"
+    },
+    {
+     "texte": "Seulement dans la prière du vendredi",
+     "correcte": false,
+     "retour": "Pas seulement le vendredi. Réfléchis encore."
+    },
+    {
+     "texte": "Seulement dans la prière de l'Aïd",
+     "correcte": false,
+     "retour": "Pas seulement à l'Aïd. Réfléchis encore."
+    },
+    {
+     "texte": "Seulement pendant le Ramadan",
+     "correcte": false,
+     "retour": "Pas seulement pendant le Ramadan. Dans quelles prières la récite-t-on ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b07",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Dans la prière, tu récites al-Fatiha. Qui te répond ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-05",
+   "faits": [
+    "fait-coran-al-fatiha-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Allah",
+     "correcte": true,
+     "retour": "Oui ! Dans la prière, quand tu récites al-Fatiha, Allah te répond."
+    },
+    {
+     "texte": "L'imam de la mosquée",
+     "correcte": false,
+     "retour": "L'imam récite avec toi, mais ce n'est pas lui qui te répond. Qui ?"
+    },
+    {
+     "texte": "Le muezzin",
+     "correcte": false,
+     "retour": "Ce n'est pas cette personne qui te répond. Souviens-toi du secret de la leçon !"
+    },
+    {
+     "texte": "La personne qui prie à côté",
+     "correcte": false,
+     "retour": "Ce n'est pas cette personne qui te répond. Souviens-toi du secret de la leçon !"
+    },
+    {
+     "texte": "Papa, qui prie avec toi",
+     "correcte": false,
+     "retour": "Ce n'est pas cette personne qui te répond. Souviens-toi du secret de la leçon !"
+    },
+    {
+     "texte": "Maman, qui prie avec toi",
+     "correcte": false,
+     "retour": "Ce n'est pas cette personne qui te répond. Souviens-toi du secret de la leçon !"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b08",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Al-hamdu lillahi rabbi l-'alamin : que veut dire ce verset ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-06",
+   "faits": [
+    "fait-coran-al-fatiha-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Louange à Allah, Seigneur de l’Univers.",
+     "correcte": true,
+     "retour": "Oui ! C'est le 2e verset d'al-Fatiha."
+    },
+    {
+     "texte": "Gloire à Allah.",
+     "correcte": false,
+     "retour": "Gloire à Allah, c'est Subhana Allah. Écoute encore : al-hamdu…"
+    },
+    {
+     "texte": "Allah est le plus grand.",
+     "correcte": false,
+     "retour": "Allah est le plus grand, c'est Allahu akbar. Écoute encore : al-hamdu…"
+    },
+    {
+     "texte": "Au nom d'Allah.",
+     "correcte": false,
+     "retour": "Au nom d'Allah, c'est Bismillah. Écoute encore : al-hamdu…"
+    },
+    {
+     "texte": "Je cherche refuge auprès d'Allah.",
+     "correcte": false,
+     "retour": "Cette phrase veut dire autre chose. Écoute encore : al-hamdu…"
+    },
+    {
+     "texte": "Il n'y a de divinité qu'Allah.",
+     "correcte": false,
+     "retour": "Cette phrase veut dire autre chose. Écoute encore : al-hamdu…"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b09",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans la prière, tu loues Allah avec al-Fatiha. Allah répond : Mon serviteur M'a loué.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Dans la prière, Allah répond : Mon serviteur M'a loué.",
+   "fait_principal": "fait-coran-al-fatiha-07",
+   "faits": [
+    "fait-coran-al-fatiha-07",
+    "fait-coran-al-fatiha-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fatiha#b10",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "À la fin d'al-Fatiha, que demandes-tu à Allah ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fatiha-08",
+   "faits": [
+    "fait-coran-al-fatiha-08"
+   ],
+   "reponses": [
+    {
+     "texte": "De nous guider dans le droit chemin",
+     "correcte": true,
+     "retour": "Oui ! À la fin d'al-Fatiha, on demande le droit chemin."
+    },
+    {
+     "texte": "De nous donner la pluie",
+     "correcte": false,
+     "retour": "C'est une belle demande, mais pas celle d'al-Fatiha. Que demandes-tu à la fin ?"
+    },
+    {
+     "texte": "De protéger notre maison",
+     "correcte": false,
+     "retour": "C'est une belle demande, mais pas celle d'al-Fatiha. Que demandes-tu à la fin ?"
+    },
+    {
+     "texte": "De guérir les malades",
+     "correcte": false,
+     "retour": "C'est une belle demande, mais pas celle d'al-Fatiha. Que demandes-tu à la fin ?"
+    },
+    {
+     "texte": "De nous donner une bonne journée",
+     "correcte": false,
+     "retour": "C'est une belle demande, mais pas celle d'al-Fatiha. Que demandes-tu à la fin ?"
+    },
+    {
+     "texte": "De nous apprendre à lire",
+     "correcte": false,
+     "retour": "C'est une belle demande, mais pas celle d'al-Fatiha. Que demandes-tu à la fin ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fatiha#b11",
+   "lecon": "coran-al-fatiha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Tu demandes le droit chemin dans la prière. Allah répond : il aura ce qu'il a demandé.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah répond : il aura ce qu'il a demandé.",
+   "fait_principal": "fait-coran-al-fatiha-09",
+   "faits": [
+    "fait-coran-al-fatiha-09",
+    "fait-coran-al-fatiha-08"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-fatiha#q": {
+   "faits": [
+    "fait-coran-al-fatiha-10",
+    "fait-coran-al-fatiha-05"
+   ],
+   "type": "complete"
+  },
+  "coran-al-fatiha#r1": {
+   "faits": [
+    "fait-coran-al-fatiha-03"
+   ],
+   "type": "combien"
+  },
+  "coran-al-fatiha#r2": {
+   "faits": [
+    "fait-coran-al-fatiha-08",
+    "fait-coran-al-fatiha-09"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

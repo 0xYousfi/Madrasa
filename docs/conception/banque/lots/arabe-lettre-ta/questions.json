@@ -1,0 +1,407 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettre-ta#b01",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ت a la même forme que ب : une petite barque.",
+      "affiche": "ب ت",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Même barque : seuls les points changent.",
+      "fait_principal": "fait-arabe-lettre-ta-02",
+      "faits": [
+        "fait-arabe-lettre-ta-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-ta#b02",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "ب et ت ont le même nombre de points.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ب a un point dessous, ت a deux points dessus.",
+      "fait_principal": "fait-arabe-lettre-ta-03",
+      "faits": [
+        "fait-arabe-lettre-ta-03",
+        "fait-arabe-lettre-ta-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-ta#b03",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Regarde ب et ت. Qu'est-ce qui change entre elles ?",
+      "affiche": "ب ت",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-04",
+      "faits": [
+        "fait-arabe-lettre-ta-04",
+        "fait-arabe-lettre-ta-02",
+        "fait-arabe-lettre-ta-03"
+      ],
+      "reponses": [
+        {
+          "texte": "Les points",
+          "correcte": true,
+          "retour": "Bravo ! Un point dessous pour ب, deux points dessus pour ت."
+        },
+        {
+          "texte": "La forme",
+          "correcte": false,
+          "retour": "Non, c'est la même petite barque. Regarde les points !"
+        },
+        {
+          "texte": "La taille",
+          "correcte": false,
+          "retour": "Elles ont la même taille. Regarde les points !"
+        },
+        {
+          "texte": "La couleur",
+          "correcte": false,
+          "retour": "La couleur ne compte pas. Regarde les points !"
+        },
+        {
+          "texte": "Le sens de lecture",
+          "correcte": false,
+          "retour": "On lit toujours de droite à gauche. Regarde les points !"
+        },
+        {
+          "texte": "Rien du tout",
+          "correcte": false,
+          "retour": "Si, quelque chose change ! Compte les points."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b04",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire تَمْر (tamr) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-05",
+      "faits": [
+        "fait-arabe-lettre-ta-05"
+      ],
+      "reponses": [
+        {
+          "texte": "La datte",
+          "correcte": true,
+          "retour": "Oui ! تَمْر, tamr : la datte."
+        },
+        {
+          "texte": "La figue",
+          "correcte": false,
+          "retour": "La figue, c'est تِين, tin. Et تَمْر ?"
+        },
+        {
+          "texte": "La pomme",
+          "correcte": false,
+          "retour": "Pas la pomme. Pense au goûter de Maman."
+        },
+        {
+          "texte": "Le raisin",
+          "correcte": false,
+          "retour": "Pas le raisin. Pense au goûter de Maman."
+        },
+        {
+          "texte": "La banane",
+          "correcte": false,
+          "retour": "Pas la banane. Pense au goûter de Maman."
+        },
+        {
+          "texte": "La fraise",
+          "correcte": false,
+          "retour": "Pas la fraise. Pense au goûter de Maman."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b05",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire تِين (tin) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-07",
+      "faits": [
+        "fait-arabe-lettre-ta-07"
+      ],
+      "reponses": [
+        {
+          "texte": "La figue",
+          "correcte": true,
+          "retour": "Oui ! تِين, tin : la figue."
+        },
+        {
+          "texte": "La datte",
+          "correcte": false,
+          "retour": "La datte, c'est تَمْر, tamr. Et تِين ?"
+        },
+        {
+          "texte": "La pomme",
+          "correcte": false,
+          "retour": "Pas la pomme. Pense au nom d'une sourate."
+        },
+        {
+          "texte": "L'orange",
+          "correcte": false,
+          "retour": "Pas l'orange. Pense au nom d'une sourate."
+        },
+        {
+          "texte": "La poire",
+          "correcte": false,
+          "retour": "Pas la poire. Pense au nom d'une sourate."
+        },
+        {
+          "texte": "La cerise",
+          "correcte": false,
+          "retour": "Pas la cerise. Pense au nom d'une sourate."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b06",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "تَمْر, la datte, commence par la même lettre que تِين, la figue.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Les deux commencent par ت, deux points dessus.",
+      "fait_principal": "fait-arabe-lettre-ta-08",
+      "faits": [
+        "fait-arabe-lettre-ta-08",
+        "fait-arabe-lettre-ta-05",
+        "fait-arabe-lettre-ta-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-ta#b07",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Une sourate du Coran porte le nom d'un fruit qui commence par ت. Lequel ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-09",
+      "faits": [
+        "fait-arabe-lettre-ta-09",
+        "fait-arabe-lettre-ta-07"
+      ],
+      "reponses": [
+        {
+          "texte": "La figue",
+          "correcte": true,
+          "retour": "Oui ! La sourate at-Tin : تِين, la figue."
+        },
+        {
+          "texte": "La datte",
+          "correcte": false,
+          "retour": "تَمْر commence aussi par ت, mais ce n'est pas un nom de sourate."
+        },
+        {
+          "texte": "La pomme",
+          "correcte": false,
+          "retour": "Pas la pomme. Pense à « at-Tin »."
+        },
+        {
+          "texte": "La banane",
+          "correcte": false,
+          "retour": "Pas la banane. Pense à « at-Tin »."
+        },
+        {
+          "texte": "La poire",
+          "correcte": false,
+          "retour": "Pas la poire. Pense à « at-Tin »."
+        },
+        {
+          "texte": "La fraise",
+          "correcte": false,
+          "retour": "Pas la fraise. Pense à « at-Tin »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b08",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Une sourate du Coran s'appelle at-Tin, la figue.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! تِين, tin, c'est la figue, et c'est aussi le nom d'une sourate.",
+      "fait_principal": "fait-arabe-lettre-ta-09",
+      "faits": [
+        "fait-arabe-lettre-ta-09",
+        "fait-arabe-lettre-ta-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-ta#b09",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Au goûter, Maman pose des dattes sur la table. Quel mot arabe veut dire « la datte » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-05",
+      "faits": [
+        "fait-arabe-lettre-ta-05"
+      ],
+      "reponses": [
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": true,
+          "retour": "Bravo ! تَمْر, tamr : la datte."
+        },
+        {
+          "texte": "تِين (tin)",
+          "correcte": false,
+          "retour": "تِين, c'est la figue. Et la datte ?"
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et la datte ?"
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et la datte ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et la datte ?"
+        },
+        {
+          "texte": "أُمّ (oumm)",
+          "correcte": false,
+          "retour": "أُمّ, c'est maman. Et la datte ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b10",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Papi te donne une figue. Quel mot arabe veut dire « la figue » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-ta-07",
+      "faits": [
+        "fait-arabe-lettre-ta-07"
+      ],
+      "reponses": [
+        {
+          "texte": "تِين (tin)",
+          "correcte": true,
+          "retour": "Bravo ! تِين, tin : la figue."
+        },
+        {
+          "texte": "تَمْر (tamr)",
+          "correcte": false,
+          "retour": "تَمْر, c'est la datte. Et la figue ?"
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et la figue ?"
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et la figue ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et la figue ?"
+        },
+        {
+          "texte": "أُمّ (oumm)",
+          "correcte": false,
+          "retour": "أُمّ, c'est maman. Et la figue ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-ta#b11",
+      "lecon": "arabe-lettre-ta",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans la phrase de la leçon, « deux points dessus », c'est ب.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : deux points dessus, c'est ت. ب a un seul point, dessous.",
+      "fait_principal": "fait-arabe-lettre-ta-10",
+      "faits": [
+        "fait-arabe-lettre-ta-10",
+        "fait-arabe-lettre-ta-03"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "arabe-lettre-ta#q": {
+      "faits": [
+        "fait-arabe-lettre-ta-06"
+      ],
+      "type": "quoi"
+    },
+    "arabe-lettre-ta#r1": {
+      "faits": [
+        "fait-arabe-lettre-ta-10",
+        "fait-arabe-lettre-ta-03"
+      ],
+      "type": "complete"
+    },
+    "arabe-lettre-ta#r2": {
+      "faits": [
+        "fait-arabe-lettre-ta-07",
+        "fait-arabe-lettre-ta-05"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

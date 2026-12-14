@@ -1,0 +1,488 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-partager#b01",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Les Ash'arites mettaient leur nourriture sur un seul tissu, quand elle manquait.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Puis ils partageaient tout, à parts égales.",
+   "fait_principal": "fait-bon-caractere-partager-03",
+   "faits": [
+    "fait-bon-caractere-partager-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-partager#b02",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as des fraises, ton fruit préféré. Un copain en voudrait bien. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-08",
+   "faits": [
+    "fait-bon-caractere-partager-08",
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je partage mes fraises avec lui",
+     "correcte": true,
+     "retour": "Bravo ! Ce que tu aimes, tu le partages."
+    },
+    {
+     "texte": "Je les mange vite avant lui",
+     "correcte": false,
+     "retour": "Tu les aimes, et lui aussi ! Que ferais-tu pour ton frère ?"
+    },
+    {
+     "texte": "Je lui donne celles qui sont abîmées",
+     "correcte": false,
+     "retour": "Aimerais-tu les fraises abîmées ? Que lui donner ?"
+    },
+    {
+     "texte": "Je les cache derrière mon dos",
+     "correcte": false,
+     "retour": "Il les voit déjà ! Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je lui donne juste les queues",
+     "correcte": false,
+     "retour": "Aimerais-tu recevoir les queues ? Que lui donner ?"
+    },
+    {
+     "texte": "Je lui dis qu'il n'y en a plus",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que pourrais-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b03",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Mamie t'a donné des bonbons. Tes copains sont là. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-14",
+   "faits": [
+    "fait-bon-caractere-partager-14",
+    "fait-bon-caractere-partager-08"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en offre à mes copains",
+     "correcte": true,
+     "retour": "Bravo ! Ce que tu aimes, tu le partages."
+    },
+    {
+     "texte": "Je mange tout, c'est à moi",
+     "correcte": false,
+     "retour": "Ils sont à toi, c'est vrai. Que feraient les Ash'arites ?"
+    },
+    {
+     "texte": "Je les cache dans ma chambre",
+     "correcte": false,
+     "retour": "Tes copains aimeraient aussi un bonbon. Que faire ?"
+    },
+    {
+     "texte": "Je les montre sans en donner",
+     "correcte": false,
+     "retour": "Ça donne envie, sans partager ! Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je leur donne les papiers vides",
+     "correcte": false,
+     "retour": "Aimerais-tu un papier vide ? Que leur donner ?"
+    },
+    {
+     "texte": "Je dis que je n'en ai pas",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que pourrais-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b04",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Partager, c'est donner seulement ce qu'on n'aime pas.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On partage aussi ce qu'on aime, comme on aime pour soi.",
+   "fait_principal": "fait-bon-caractere-partager-08",
+   "faits": [
+    "fait-bon-caractere-partager-08",
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-partager#b05",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Comment les Ash'arites partageaient-ils la nourriture ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-04",
+   "faits": [
+    "fait-bon-caractere-partager-04"
+   ],
+   "reponses": [
+    {
+     "texte": "À parts égales",
+     "correcte": true,
+     "retour": "Oui ! Chacun avait la même part."
+    },
+    {
+     "texte": "Le plus gros pour le plus fort",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Chacun avait combien ?"
+    },
+    {
+     "texte": "Les grands d'abord, les petits après",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Chacun avait combien ?"
+    },
+    {
+     "texte": "Chacun gardait ce qu'il avait apporté",
+     "correcte": false,
+     "retour": "Ils mettaient tout ensemble. Puis comment partageaient-ils ?"
+    },
+    {
+     "texte": "Le premier arrivé prenait le plus",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Chacun avait combien ?"
+    },
+    {
+     "texte": "Le chef choisissait sa part d'abord",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Chacun avait combien ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b06",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu coupes le gâteau pour toute la table. Quelle part gardes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-09",
+   "faits": [
+    "fait-bon-caractere-partager-09",
+    "fait-bon-caractere-partager-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Une part pareille à celle des autres",
+     "correcte": true,
+     "retour": "Bravo ! À parts égales, comme les Ash'arites."
+    },
+    {
+     "texte": "La plus grosse, c'est moi qui coupe",
+     "correcte": false,
+     "retour": "Comment partageaient les Ash'arites ? À parts…"
+    },
+    {
+     "texte": "Deux parts pour moi",
+     "correcte": false,
+     "retour": "Comment partageaient les Ash'arites ? À parts…"
+    },
+    {
+     "texte": "Celle avec le plus de chocolat",
+     "correcte": false,
+     "retour": "Tu l'aimes, et les autres aussi ! Quelle part garder ?"
+    },
+    {
+     "texte": "Toute la crème du dessus",
+     "correcte": false,
+     "retour": "Les autres aiment aussi la crème. Quelle part garder ?"
+    },
+    {
+     "texte": "Je goûte un peu toutes les parts",
+     "correcte": false,
+     "retour": "Chacun aimerait sa part entière. Quelle part garder ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b07",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au parc, un enfant regarde ton ballon. Il n'a pas de jeu. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-10",
+   "faits": [
+    "fait-bon-caractere-partager-10",
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui propose de jouer avec moi",
+     "correcte": true,
+     "retour": "Bravo ! Tu aimes jouer, et lui aussi."
+    },
+    {
+     "texte": "Je serre mon ballon contre moi",
+     "correcte": false,
+     "retour": "Tu aimes jouer, et lui aussi. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je pars jouer plus loin",
+     "correcte": false,
+     "retour": "Il resterait seul. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je lui dis : c'est à moi !",
+     "correcte": false,
+     "retour": "C'est vrai, il est à toi. Mais que ferais-tu pour ton frère ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas le voir",
+     "correcte": false,
+     "retour": "Il est là, et il aimerait jouer. Que faire ?"
+    },
+    {
+     "texte": "Je lui donne un caillou à la place",
+     "correcte": false,
+     "retour": "Aimerais-tu jouer avec un caillou ? Que pourrais-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b08",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a dit d'aimer pour son frère ce qu'on aime pour soi.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Alors, ce que j'aime, je le partage.",
+   "fait_principal": "fait-bon-caractere-partager-01",
+   "faits": [
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-partager#b09",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À l'école, ton voisin a oublié ses crayons. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-12",
+   "faits": [
+    "fait-bon-caractere-partager-12",
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui prête mes crayons",
+     "correcte": true,
+     "retour": "Bravo ! Tu aimerais qu'on fasse pareil pour toi."
+    },
+    {
+     "texte": "Je range vite mes crayons",
+     "correcte": false,
+     "retour": "Il ne pourra pas dessiner. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je lui dis : tant pis pour toi",
+     "correcte": false,
+     "retour": "Aimerais-tu entendre ça ? Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je lui prête celui qui ne marche plus",
+     "correcte": false,
+     "retour": "Aimerais-tu un crayon qui ne marche pas ? Que faire ?"
+    },
+    {
+     "texte": "Je rigole de son oubli",
+     "correcte": false,
+     "retour": "Oublier, ça arrive. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je colorie sans le regarder",
+     "correcte": false,
+     "retour": "Il attend. Que pourrais-tu faire pour lui ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b10",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Pique-nique : chacun a apporté un peu à manger. Que faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-11",
+   "faits": [
+    "fait-bon-caractere-partager-11",
+    "fait-bon-caractere-partager-03",
+    "fait-bon-caractere-partager-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Tout mettre ensemble et partager à parts égales",
+     "correcte": true,
+     "retour": "Bravo ! Comme les Ash'arites sur leur tissu."
+    },
+    {
+     "texte": "Chacun mange seulement le sien",
+     "correcte": false,
+     "retour": "Que faisaient les Ash'arites avec ce qu'ils avaient ?"
+    },
+    {
+     "texte": "Celui qui a apporté le plus mange le plus",
+     "correcte": false,
+     "retour": "Que faisaient les Ash'arites ? À parts…"
+    },
+    {
+     "texte": "On donne tout au plus grand",
+     "correcte": false,
+     "retour": "Que faisaient les Ash'arites ? À parts…"
+    },
+    {
+     "texte": "On cache ce qu'on a apporté",
+     "correcte": false,
+     "retour": "Que faisaient les Ash'arites avec ce qu'ils avaient ?"
+    },
+    {
+     "texte": "Les premiers servis prennent tout",
+     "correcte": false,
+     "retour": "Que faisaient les Ash'arites ? À parts…"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b11",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Au goûter, il reste un seul biscuit. Papa n'en a pas eu. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-partager-13",
+   "faits": [
+    "fait-bon-caractere-partager-13",
+    "fait-bon-caractere-partager-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le partage en deux avec Papa",
+     "correcte": true,
+     "retour": "Bravo ! Ce que tu aimes, tu le partages."
+    },
+    {
+     "texte": "Je le mange vite",
+     "correcte": false,
+     "retour": "Papa n'en a pas eu. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je le garde pour demain",
+     "correcte": false,
+     "retour": "Papa n'en a pas eu aujourd'hui. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je le cache dans ma poche",
+     "correcte": false,
+     "retour": "Papa n'en a pas eu. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je dis que je n'ai pas vu de biscuit",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que pourrais-tu faire ?"
+    },
+    {
+     "texte": "Je le prends, Papa est grand",
+     "correcte": false,
+     "retour": "Papa aussi aime les biscuits. Que pourrais-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-partager#b12",
+   "lecon": "bon-caractere-partager",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Les Ash'arites étaient une tribu du temps du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils partageaient tout, à parts égales.",
+   "fait_principal": "fait-bon-caractere-partager-02",
+   "faits": [
+    "fait-bon-caractere-partager-02"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-partager#q": {
+   "faits": [
+    "fait-bon-caractere-partager-07",
+    "fait-bon-caractere-partager-04",
+    "fait-bon-caractere-partager-01"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-partager#r1": {
+   "faits": [
+    "fait-bon-caractere-partager-03",
+    "fait-bon-caractere-partager-02"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-partager#r2": {
+   "faits": [
+    "fait-bon-caractere-partager-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

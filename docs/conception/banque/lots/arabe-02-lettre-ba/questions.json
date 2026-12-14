@@ -1,0 +1,336 @@
+{
+  "questions": [
+    {
+      "id": "arabe-02-lettre-ba#b01",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "À quoi ressemble la lettre ب ?",
+      "affiche": "ب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-02-lettre-ba-02",
+      "faits": [
+        "fait-arabe-02-lettre-ba-02"
+      ],
+      "reponses": [
+        {
+          "texte": "À une petite barque",
+          "correcte": true,
+          "retour": "Oui ! ب est une petite barque, avec un point dessous."
+        },
+        {
+          "texte": "À un bâton tout droit",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. Et ب ?"
+        },
+        {
+          "texte": "À un rond",
+          "correcte": false,
+          "retour": "Pas de rond pour ب. À quoi ressemble-t-elle ?"
+        },
+        {
+          "texte": "À une vague",
+          "correcte": false,
+          "retour": "Pas de vague. Pense à quelque chose qui flotte sur l'eau."
+        },
+        {
+          "texte": "À un crochet",
+          "correcte": false,
+          "retour": "Pas de crochet. Pense à quelque chose qui flotte sur l'eau."
+        },
+        {
+          "texte": "À une boucle",
+          "correcte": false,
+          "retour": "Pas de boucle. Pense à quelque chose qui flotte sur l'eau."
+        }
+      ]
+    },
+    {
+      "id": "arabe-02-lettre-ba#b02",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La petite barque ب a son point au-dessus.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ب a un point en dessous.",
+      "fait_principal": "fait-arabe-02-lettre-ba-03",
+      "faits": [
+        "fait-arabe-02-lettre-ba-03",
+        "fait-arabe-02-lettre-ba-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-02-lettre-ba#b03",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La toute première lettre de بِسْمِ اللَّهِ est la petite barque ب.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! La toute première lettre de Bismillah, c'est ب.",
+      "fait_principal": "fait-arabe-02-lettre-ba-04",
+      "faits": [
+        "fait-arabe-02-lettre-ba-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-02-lettre-ba#b04",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "« Bismillah », c'est « au nom d'Allah » en arabe.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! بِسْمِ اللَّهِ : au nom d'Allah.",
+      "fait_principal": "fait-arabe-02-lettre-ba-05",
+      "faits": [
+        "fait-arabe-02-lettre-ba-05",
+        "fait-arabe-02-lettre-ba-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-02-lettre-ba#b05",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire بَاب (bab) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-02-lettre-ba-06",
+      "faits": [
+        "fait-arabe-02-lettre-ba-06"
+      ],
+      "reponses": [
+        {
+          "texte": "La porte",
+          "correcte": true,
+          "retour": "Oui ! بَاب, bab : la porte."
+        },
+        {
+          "texte": "La maison",
+          "correcte": false,
+          "retour": "La maison, c'est بَيْت, bayt. Et بَاب ?"
+        },
+        {
+          "texte": "La fenêtre",
+          "correcte": false,
+          "retour": "Pas la fenêtre. On l'ouvre pour entrer."
+        },
+        {
+          "texte": "La table",
+          "correcte": false,
+          "retour": "Pas la table. On l'ouvre pour entrer."
+        },
+        {
+          "texte": "Le lit",
+          "correcte": false,
+          "retour": "Pas le lit. On l'ouvre pour entrer."
+        },
+        {
+          "texte": "Le mur",
+          "correcte": false,
+          "retour": "Pas le mur. On l'ouvre pour entrer."
+        }
+      ]
+    },
+    {
+      "id": "arabe-02-lettre-ba#b06",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire بَيْت (bayt) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-02-lettre-ba-07",
+      "faits": [
+        "fait-arabe-02-lettre-ba-07"
+      ],
+      "reponses": [
+        {
+          "texte": "La maison",
+          "correcte": true,
+          "retour": "Oui ! بَيْت, bayt : la maison."
+        },
+        {
+          "texte": "La porte",
+          "correcte": false,
+          "retour": "La porte, c'est بَاب, bab. Et بَيْت ?"
+        },
+        {
+          "texte": "Le jardin",
+          "correcte": false,
+          "retour": "Pas le jardin. On y vit avec sa famille."
+        },
+        {
+          "texte": "La rue",
+          "correcte": false,
+          "retour": "Pas la rue. On y vit avec sa famille."
+        },
+        {
+          "texte": "Le toit",
+          "correcte": false,
+          "retour": "Pas le toit. On y vit avec sa famille."
+        },
+        {
+          "texte": "La fenêtre",
+          "correcte": false,
+          "retour": "Pas la fenêtre. On y vit avec sa famille."
+        }
+      ]
+    },
+    {
+      "id": "arabe-02-lettre-ba#b07",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans بَاب, la porte, la lettre ب est au début et à la fin.",
+      "affiche": "بَاب",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! بَاب commence par ب et finit par ب.",
+      "fait_principal": "fait-arabe-02-lettre-ba-09",
+      "faits": [
+        "fait-arabe-02-lettre-ba-09",
+        "fait-arabe-02-lettre-ba-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-02-lettre-ba#b08",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tu frappes à la porte de Mamie. Quel mot arabe veut dire « la porte » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-02-lettre-ba-06",
+      "faits": [
+        "fait-arabe-02-lettre-ba-06"
+      ],
+      "reponses": [
+        {
+          "texte": "بَاب (bab)",
+          "correcte": true,
+          "retour": "Bravo ! بَاب, bab : la porte."
+        },
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": false,
+          "retour": "بَيْت, c'est la maison. Et la porte ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et la porte ?"
+        },
+        {
+          "texte": "أُمّ (oumm)",
+          "correcte": false,
+          "retour": "أُمّ, c'est maman. Et la porte ?"
+        },
+        {
+          "texte": "مَاء (ma')",
+          "correcte": false,
+          "retour": "مَاء, c'est l'eau. Et la porte ?"
+        },
+        {
+          "texte": "نُور (nour)",
+          "correcte": false,
+          "retour": "نُور, c'est la lumière. Et la porte ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-02-lettre-ba#b09",
+      "lecon": "arabe-02-lettre-ba",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Tu rentres chez toi avec Papa. Quel mot arabe veut dire « la maison » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-02-lettre-ba-07",
+      "faits": [
+        "fait-arabe-02-lettre-ba-07"
+      ],
+      "reponses": [
+        {
+          "texte": "بَيْت (bayt)",
+          "correcte": true,
+          "retour": "Bravo ! بَيْت, bayt : la maison."
+        },
+        {
+          "texte": "بَاب (bab)",
+          "correcte": false,
+          "retour": "بَاب, c'est la porte. Et la maison ?"
+        },
+        {
+          "texte": "أَسَد (assad)",
+          "correcte": false,
+          "retour": "أَسَد, c'est le lion. Et la maison ?"
+        },
+        {
+          "texte": "أُمّ (oumm)",
+          "correcte": false,
+          "retour": "أُمّ, c'est maman. Et la maison ?"
+        },
+        {
+          "texte": "مَاء (ma')",
+          "correcte": false,
+          "retour": "مَاء, c'est l'eau. Et la maison ?"
+        },
+        {
+          "texte": "نُور (nour)",
+          "correcte": false,
+          "retour": "نُور, c'est la lumière. Et la maison ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-02-lettre-ba#q": {
+      "faits": [
+        "fait-arabe-02-lettre-ba-08"
+      ],
+      "type": "quoi"
+    },
+    "arabe-02-lettre-ba#r1": {
+      "faits": [
+        "fait-arabe-02-lettre-ba-04",
+        "fait-arabe-02-lettre-ba-05"
+      ],
+      "type": "sens"
+    },
+    "arabe-02-lettre-ba#r2": {
+      "faits": [
+        "fait-arabe-02-lettre-ba-07"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

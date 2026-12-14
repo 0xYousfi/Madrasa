@@ -55,7 +55,8 @@ def main():
             out.append(f"insert into public.reponses values ({q(x['id'])}, {i}, {q(r['texte'])}, {q(bool(r['correcte']))}, {q(r['retour'])}) on conflict do nothing;")
         for fid in x.get('faits', []):
             out.append(f"insert into public.question_faits values ({q(x['id'])}, {q(fid)}) on conflict do nothing;")
-        out.append(f"update public.questions set statut = 'a_valider' where id = {q(x['id'])} and statut = 'proposee';")
+        out.append(f"update public.questions q set statut = 'a_valider' where id = {q(x['id'])} and statut = 'proposee' "
+                   f"and (doublon_accepte or (select p.id from public.plus_proche(q) p limit 1) is null);")
     out.append('')
 
     for qid, r in lot.get('rattacher', {}).items():

@@ -1,0 +1,309 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettre-tha#b01",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ث, c'est la petite barque avec trois points au-dessus.",
+      "affiche": "ث",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Trois points dessus : c'est ث, comme le mot trois.",
+      "fait_principal": "fait-arabe-lettre-tha-03",
+      "faits": [
+        "fait-arabe-lettre-tha-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-tha#b02",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Pour dire ث, le bout de la langue va entre les dents.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Le bout de la langue entre les dents, et on souffle.",
+      "fait_principal": "fait-arabe-lettre-tha-02",
+      "faits": [
+        "fait-arabe-lettre-tha-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-tha#b03",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Papa te demande de dire ث. Où mets-tu le bout de ta langue ?",
+      "affiche": "ث",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-tha-02",
+      "faits": [
+        "fait-arabe-lettre-tha-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Entre les dents",
+          "correcte": true,
+          "retour": "Bravo ! Le bout de la langue entre les dents, et tu souffles."
+        },
+        {
+          "texte": "Derrière les dents du haut",
+          "correcte": false,
+          "retour": "Pas derrière les dents. Pour ث, où va le bout de la langue ?"
+        },
+        {
+          "texte": "Au fond de la bouche",
+          "correcte": false,
+          "retour": "Pas au fond. Pense à tes dents !"
+        },
+        {
+          "texte": "Tout au fond de la gorge",
+          "correcte": false,
+          "retour": "Pas dans la gorge. Pense à tes dents !"
+        },
+        {
+          "texte": "Contre la joue",
+          "correcte": false,
+          "retour": "Pas contre la joue. Pense à tes dents !"
+        },
+        {
+          "texte": "Bien cachée en bas de la bouche",
+          "correcte": false,
+          "retour": "Pas cachée. Pense à tes dents !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-tha#b04",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Pourquoi est-il facile de se souvenir que ثَلَاثَة commence par ث ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-tha-05",
+      "faits": [
+        "fait-arabe-lettre-tha-05",
+        "fait-arabe-lettre-tha-03",
+        "fait-arabe-lettre-tha-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois points, pour le mot trois",
+          "correcte": true,
+          "retour": "Bravo ! ثَلَاثَة veut dire trois, et ث a trois points."
+        },
+        {
+          "texte": "Parce que ث a un point dessous",
+          "correcte": false,
+          "retour": "Un point dessous, c'est ب. Combien de points a ث ?"
+        },
+        {
+          "texte": "Parce que ث a deux points dessus",
+          "correcte": false,
+          "retour": "Deux points dessus, c'est ت. Combien de points a ث ?"
+        },
+        {
+          "texte": "Parce que ث ressemble à un bâton",
+          "correcte": false,
+          "retour": "Le bâton, c'est l'alif. ث est une barque."
+        },
+        {
+          "texte": "Parce que ث est la première lettre",
+          "correcte": false,
+          "retour": "La première lettre, c'est l'alif. Compte les points de ث."
+        },
+        {
+          "texte": "Parce que ث n'a pas de point",
+          "correcte": false,
+          "retour": "ث a des points ! Combien ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-tha#b05",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "ثَلَاثَة (thalatha) veut dire cinq.",
+      "affiche": null,
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : ثَلَاثَة, thalatha, veut dire trois, comme les trois points de ث.",
+      "fait_principal": "fait-arabe-lettre-tha-04",
+      "faits": [
+        "fait-arabe-lettre-tha-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-tha#b06",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Quelles lettres forment la famille de la barque ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-tha-06",
+      "faits": [
+        "fait-arabe-lettre-tha-06",
+        "fait-arabe-lettre-tha-03"
+      ],
+      "reponses": [
+        {
+          "texte": "ب, ت et ث",
+          "correcte": true,
+          "retour": "Bravo ! Trois barques : ب, ت et ث."
+        },
+        {
+          "texte": "ا, ب et ت",
+          "correcte": false,
+          "retour": "ا est un bâton, pas une barque. Cherche les trois barques."
+        },
+        {
+          "texte": "ا, ت et ث",
+          "correcte": false,
+          "retour": "ا est un bâton, pas une barque. Cherche les trois barques."
+        },
+        {
+          "texte": "ا, ب et ث",
+          "correcte": false,
+          "retour": "ا est un bâton, pas une barque. Cherche les trois barques."
+        },
+        {
+          "texte": "ب et ت seulement",
+          "correcte": false,
+          "retour": "Il en manque une ! Celle aux trois points."
+        },
+        {
+          "texte": "ت et ث seulement",
+          "correcte": false,
+          "retour": "Il en manque une ! Celle au point dessous."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-tha#b07",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "« ب un point, ت deux, ث trois ! » Que comptes-tu dans cette phrase ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettre-tha-07",
+      "faits": [
+        "fait-arabe-lettre-tha-07",
+        "fait-arabe-lettre-tha-03"
+      ],
+      "reponses": [
+        {
+          "texte": "Les points des lettres",
+          "correcte": true,
+          "retour": "Bravo ! Un, deux, trois points : ب, ت, ث."
+        },
+        {
+          "texte": "Les lettres de l'alphabet",
+          "correcte": false,
+          "retour": "Pas les lettres. Regarde au-dessus et en dessous des barques."
+        },
+        {
+          "texte": "Les doigts de la main",
+          "correcte": false,
+          "retour": "Pas les doigts. Regarde au-dessus et en dessous des barques."
+        },
+        {
+          "texte": "Les dattes de Mamie",
+          "correcte": false,
+          "retour": "Pas les dattes. Regarde au-dessus et en dessous des barques."
+        },
+        {
+          "texte": "Les mots de la phrase",
+          "correcte": false,
+          "retour": "Pas les mots. Regarde au-dessus et en dessous des barques."
+        },
+        {
+          "texte": "Les traits des lettres",
+          "correcte": false,
+          "retour": "Pas les traits. Regarde au-dessus et en dessous des barques."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettre-tha#b08",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans la famille de la barque, seuls les points changent.",
+      "affiche": "ب ت ث",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! ب, ت et ث : la même barque, avec un, deux ou trois points.",
+      "fait_principal": "fait-arabe-lettre-tha-08",
+      "faits": [
+        "fait-arabe-lettre-tha-08",
+        "fait-arabe-lettre-tha-06",
+        "fait-arabe-lettre-tha-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettre-tha#b09",
+      "lecon": "arabe-lettre-tha",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "ثَلَاثَة, trois, commence par la barque aux trois points.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! ثَلَاثَة commence par ث : trois points, pour le mot trois.",
+      "fait_principal": "fait-arabe-lettre-tha-05",
+      "faits": [
+        "fait-arabe-lettre-tha-05",
+        "fait-arabe-lettre-tha-04"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "arabe-lettre-tha#q": {
+      "faits": [
+        "fait-arabe-lettre-tha-04",
+        "fait-arabe-lettre-tha-05"
+      ],
+      "type": "sens"
+    },
+    "arabe-lettre-tha#r1": {
+      "faits": [
+        "fait-arabe-lettre-tha-02"
+      ],
+      "type": "quoi"
+    },
+    "arabe-lettre-tha#r2": {
+      "faits": [
+        "fait-arabe-lettre-tha-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}
