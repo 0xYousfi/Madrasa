@@ -16,31 +16,41 @@
     "illustration_alt": "Une caravane de chameaux chargés de marchandises dans le désert, vue de loin, sans personne"
   },
   "video": "sira-khadija",
-  "story": "À La Mecque vivait une femme respectée et riche : **Khadija**. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était **Muhammad** ﷺ. Elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. **La confiance se gagne en étant honnête.**",
+  "story": "À La Mecque vivait une femme respectée et riche : **Khadija**. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était **Muhammad** ﷺ. On raconte qu'elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. **La confiance se gagne en étant honnête.**",
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham, récit d'Ibn Ishaq sur Khadija",
-      "note": "Khadija, femme d'honneur et de biens, faisait commercer ses marchandises ; ayant appris sa véracité, sa grande loyauté et son noble caractère, elle lui propose de partir au Cham avec ses biens et son serviteur Maysara ; le commerce rapporte ; Maysara lui raconte ; elle lui propose le mariage ; il a vingt-cinq ans. Passage exact à vérifier par le comité."
+      "note": "Khadija, femme d'honneur et de biens, faisait commercer ses marchandises ; ayant appris sa véracité, sa grande loyauté et son noble caractère, elle lui propose de partir au Cham avec ses biens et son serviteur Maysara ; le commerce rapporte ; Maysara lui raconte ; elle lui propose le mariage ; il a vingt-cinq ans. Passage exact à vérifier par le comité. Jugement : le voyage au Cham et Maysara sont rapportés sans chaîne complète (mursal selon al-A'zami, al-Jami' al-Kamil 8 ; la version d'Ibn Sa'd « لا يصح ») : d'où « On raconte que… » (décision du 14 décembre 2026). Le mariage lui-même est certain (al-Bukhari 3818). L'âge de vingt-cinq ans est celui d'Ibn Ishaq (à vérifier par le comité)."
     },
     {
       "type": "sira",
       "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
       "note": "Même récit : le voyage au Cham avec Maysara, puis le mariage, à vingt-cinq ans. Chapitre et page à vérifier par le comité."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3818, hadith de 'Aïcha",
+      "note": "Khadija, l'épouse du Prophète ﷺ, dont il parlait très souvent. Appuie la révision « Avec qui s'est-il marié ? ». Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4770, hadith d'Ibn 'Abbas",
+      "note": "Les Quraych lui disent : nous n'avons jamais trouvé chez toi que la vérité. Appuie « Il disait la vérité » et la question. Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Pourquoi Khadija a-t-elle confié ses marchandises à Muhammad ﷺ ?",
+    "prompt": "Pourquoi pouvait-on faire confiance au jeune Muhammad ﷺ ?",
     "choices": [
       {
         "text": "Parce qu'il était le plus fort",
         "correct": false,
-        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'avait-elle entendu dire de lui ?"
+        "feedback": "Ce n'est pas ce que dit l'histoire. Que disait-on de lui ?"
       },
       {
         "text": "Parce qu'il était très riche",
         "correct": false,
-        "feedback": "Ce n'est pas la richesse. Qu'avait-elle entendu dire de lui ?"
+        "feedback": "Ce n'est pas la richesse. Que disait-on de lui ?"
       },
       {
         "text": "Parce qu'il était honnête",
@@ -53,31 +63,31 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Vers quelle région Muhammad ﷺ a-t-il emporté les marchandises de Khadija ?",
+      "prompt": "Avec qui le jeune Muhammad ﷺ s'est-il marié ?",
       "choices": [
         {
-          "text": "Le Yémen",
+          "text": "Halima",
           "correct": false,
-          "feedback": "Pas le Yémen. Avec Maysara, il est parti vers un pays au nom très court : lequel ?"
+          "feedback": "Halima, c'était sa nourrice, quand il était bébé. Et sa femme ?"
         },
         {
-          "text": "Le Cham",
+          "text": "Khadija",
           "correct": true,
-          "feedback": "Oui ! Avec Maysara, le serviteur de Khadija. Et le commerce a très bien marché."
+          "feedback": "Oui ! Khadija est devenue sa femme."
         },
         {
-          "text": "L'Égypte",
+          "text": "Amina",
           "correct": false,
-          "feedback": "Pas l'Égypte. Un nom très court, qui commence par « ch » : lequel ?"
+          "feedback": "Amina, c'était sa maman. Et sa femme ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Muhammad ﷺ avait quarante ans quand il s'est marié avec Khadija.",
-      "vrai": false,
-      "feedback": "C'est faux : il avait vingt-cinq ans."
+      "prompt": "Avant d'être prophète, Muhammad ﷺ était déjà connu pour dire la vérité.",
+      "vrai": true,
+      "feedback": "C'est vrai : à La Mecque, tous savaient qu'il disait la vérité."
     }
   ],
   "mission": "Aujourd'hui, si on te confie de l'argent ou un objet, rapporte-le en entier.",

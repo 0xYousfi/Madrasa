@@ -15,7 +15,7 @@ Amana : prendre soin de ce qu'on nous confie.
 ## Texte de la leçon
 - **Valeur :** Amana, prendre soin de ce qu'on nous confie.
 - **Situation :** {enfant}, la maîtresse te confie le poisson rouge de la classe, pour le week-end. Tu as peur d'oublier de le nourrir.
-- **Histoire :** Sais-tu quel a été le premier travail du Prophète ﷺ ? Tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. Je prends soin de ce qu'on me confie.
+- **Histoire :** Sais-tu quel a été le premier travail du Prophète ﷺ ? On raconte que, tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. Je prends soin de ce qu'on me confie.
 - **Question :** « Quel travail faisait le Prophète ﷺ quand il était jeune ? »
   - Il construisait des maisons (faux)
   - Il fabriquait des tentes (faux)

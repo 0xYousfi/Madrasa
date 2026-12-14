@@ -25,3 +25,9 @@ Aucune phrase sans source dès la première passe. Après la nouvelle question d
 ## Références à vérifier par le comité
 - [ ] Sira d'Ibn Hicham
 - [ ] Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- Notes de source seulement : année de l'éléphant (aussi at-Tirmidhi 3619, jugement à confirmer) ; nom donné par Abd al-Muttalib (Ibn Ishaq, à confirmer).

@@ -9,8 +9,18 @@
 3. **Valider les missions** : bouton « Tout valider » et sélection multiple. La règle des 75 % pour ouvrir un niveau reste.
 4. **Mauvaises réponses qui disent une chose fausse sur Allah** : à éviter au maximum. Tolérées seulement quand elles servent à apprendre quelque chose sur Allah ; elles sont alors signalées au comité.
 5. **Traduction du Coran** : une seule traduction officielle et vérifiée, partout (texte, voix, vidéos) : Muhammad Hamidullah, publiée par le Complexe du Roi Fahd (Médine), récupérée telle quelle par `tools/sources_coran.py`. Une paraphrase pour l'enfant n'est jamais mise entre guillemets ni présentée comme le verset.
-6. **Récits d'Ibn Ishaq à la chaîne discutée** (Halima, 'Addas à Taïf, les termites…) : sujet traité à part, juste après les corrections de la recette.
+6. **Récits d'Ibn Ishaq à la chaîne discutée** : tranché le 14 décembre 2026 (voir plus bas).
 7. **Le défi de fin de niveau** s'appuiera sur la banque de questions ; on ne le change pas avant.
 8. **Les notes de travail visibles des parents** (« à vérifier par le comité », « agent Sources »…) restent pour l'instant. À reprendre plus tard : les cacher dans l'appli et les garder dans les fichiers.
+
+## 14 décembre 2026 — récits de la Sira à la chaîne discutée
+
+Règle commune (liste détaillée : recette, `recits-ibn-ishaq.md`) :
+- une **parole du Prophète ﷺ** rapportée par une chaîne faible se **retire** ;
+- un **fait de Sira** faible mais connu de tous se garde, introduit par **« On raconte que… »** ;
+- ce qui est authentique reste tel quel ;
+- on ne pose jamais à l'enfant une question sur un détail faible.
+
+Retirés : 'Addas à Taïf, les termites du boycott, « Allez, vous êtes libres ! ». Gardés avec « On raconte que… » : Halima et la sécheresse, Khadija et Maysara, le tapis d'Abd al-Muttalib, la cause de révélation d'al-Kafirun, Ali et al-Arqam. Reformulés sur l'authentique : Taïf, la Pierre noire, le berger chez Halima.
 
 Déjà décidé avant : le Hajj est le 5e pilier (10 décembre 2026) ; le Coran ne se modifie pas et s'écoute en récitation humaine ; la leçon garde une question fixe, la variété vit dans les ateliers et la révision.

@@ -29,3 +29,9 @@
 
 ## Phrases de cadre ajoutées (9 décembre 2026)
 La phrase à retenir en gras et le nouveau choix faux de la question ne contiennent aucun fait : cadre, accepté.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- Notes de source seulement : le surnom al-Amin est authentique (al-Hakim 1683 ; al-Bukhari 4770) ; les dépôts rendus par Ali, jugement à confirmer par le comité.

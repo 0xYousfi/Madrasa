@@ -47,3 +47,10 @@ L'ancienne version contenait trois phrases sans source :
 - [ ] *Le Nectar cacheté* : chapitre et page.
 - [ ] Ad-Duha (93), 6 : le mot « abri ».
 - [ ] Sahih al-Bukhari : numéro du hadith de Sahl ibn Sa'd.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « On raconte qu'à la Kaaba, le grand-père avait une place spéciale. » : chaîne coupée (al-'Awshan). « À l'ombre » retiré pour tenir dans les 130 mots.
+- Révision 1 remplacée (93:6). Note : Amina à six ans, à confirmer par le comité.

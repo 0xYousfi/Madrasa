@@ -459,37 +459,52 @@ def hira_then_town(c, t, d, m):
 NAMES = (('03', 'Khadija'), ('04', 'Ali'), ('06', 'Zayd'), ('07', 'Abou Bakr'))
 
 
+def plaque(c, x, y, name, a):
+    """Un nom écrit sur une petite tablette : seulement le nom, aucune lampe ni lumière à sa place
+    (une lumière qui « jouerait » la personne est un symbole réservé au comité)."""
+    if a <= 0:
+        return
+    c.save(); c.translate(x, y + 30 * (1 - a))
+    rrect(c, -120, -55, 120, 55, 14, 0xF3E6C8, a=int(255 * a))
+    rrect(c, -120, -55, 120, 55, 14, 0x9C7A4E, a=int(255 * a), stroke=4)
+    c.restore()
+    label(c, name, x, y + 30 * (1 - a) + 15, 42, 0x6B4A1E, a=a)
+
+
 def four_lamps(c, t, d, m):
+    """Les premiers croyants : leurs noms, l'un après l'autre, sur des tablettes."""
     vgrad(c, 0x16244A, 0x3A4F86)
     stars(c, t, n=50, seed=2)
     for k, (rid, name) in enumerate(NAMES):
-        x = 220 + k * 280
-        a = appear(t, m, rid)
-        lantern(c, x, 330, 1.5, a)
-        label(c, name, x, 480, 44, 0xFFF2C6, a=a)
-    kid10 = appear(t, m, '05') * (1 - appear(t, m, '06'))
-    if kid10 > 0:
-        label(c, '~ 10 ans', 500, 550, 40, 0xF6D98A, a=kid10)
+        plaque(c, 220 + k * 280, 380, name, appear(t, m, rid))
 
 
 def friends(c, t, d, m):
     four_lamps(c, t, d, {k: v for k, v in m.items()} | {'03': (-9, 0), '04': (-9, 0), '06': (-9, 0), '07': (-9, 0)})
-    for k in range(6):
-        a = appear(t, m, '08', 1.0 + 0.4 * k)
-        lantern(c, 960 + (k - 2.5) * 70, 590, 0.6, a)
+    # « plusieurs sont devenus musulmans » : un trait d'encre relie peu à peu les noms
+    p = appear(t, m, '08', 1.0)
+    if p > 0:
+        x0, x1 = 220, 220 + 3 * 280
+        c.drawLine(x0, 470, lerp(x0, x1, ease(p)), 470, paint(0xF6D98A, int(220 * p), stroke=5))
+
+
+def sandals(c, x, y, a):
+    """Une paire de sandales posée devant la porte : un objet, jamais une personne."""
+    for dx in (-9, 9):
+        c.drawOval(skia.Rect(x + dx - 7, y - 16, x + dx + 7, y + 16), paint(0x8A5A32, int(255 * a)))
+        c.drawLine(x + dx - 6, y - 4, x + dx + 6, y - 4, paint(0x5A3A1E, int(255 * a), stroke=3))
 
 
 def arqam(c, t, d, m):
     medina(c, t, night=1.0, door=0.0)
-    glow(c, 640, 360, 260, color=0xFFD27A, a=150)
-    lantern(c, 640, 330, 1.2, 1.0)
+    glow(c, 640, 330, 260, color=0xFFD27A, a=150)
+    lantern(c, 640, 300, 1.2, 1.0)   # au-dessus de la porte, sans la toucher
     few = appear(t, m, '10')
-    for k in range(5):
-        x = 520 + k * 60
-        c.drawCircle(x, 620, 10, paint(0xFFE3A8, int(255 * few)))
+    for k in range(5):   # « ils n'étaient pas nombreux » : quelques paires de sandales devant la porte
+        sandals(c, 520 + k * 60, 640, few)
     kept = appear(t, m, '11')
     if kept > 0:
-        glow(c, 640, 330, 200 + 80 * kept, color=0xFFF2C6, a=200 * kept)
+        glow(c, 640, 300, 200 + 80 * kept, color=0xFFF2C6, a=200 * kept)
 
 
 def plan_premiers(film):
@@ -500,7 +515,7 @@ def plan_premiers(film):
         ('04_amis', friends, ['08'], 0.4, 1.2, dict(top=True)),
         ('05_arqam', arqam, ['09', '10', '11'], 0.5, 1.0, dict(top=True)),
         ('06_retenir', R('Même peu nombreux, on garde sa foi.', SIRA, SIRA_BG), ['12'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', Q(['Qui a été la première', 'à croire au Prophète ﷺ ?']), ['13'], 0.5, 2.2,
+        ('07_question', Q(['Qui a cru en premier', 'au Prophète ﷺ ?']), ['13'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

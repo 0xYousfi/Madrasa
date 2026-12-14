@@ -27,3 +27,10 @@ Retiré avant écriture : « une année toi, une année nous » (détail d'une a
 - [ ] Passage d'Ibn Hicham à vérifier.
 
 - Recette étape 1 (10 décembre 2026, lot textes) : le retour de « Je refuse de jouer avec lui » ne s'appuie plus sur 109:6 → « Allah aime ceux qui sont justes. Avec ce voisin, on reste juste et bon. Que fais-tu ? » (60:8). Le message du Coran du soir (109) devient « Ma religion, c'est l'islam. »
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « On raconte qu'à La Mecque, des chefs de Quraych… » : voies faibles qui se renforcent (Islamqa n° 132099 ; al-Albani, *Sahih as-Sira* p. 201, à relire).
+- Révision 1 remplacée (« j'adore ce que vous adorez » : faux, 109:2). Voix 12 alignée sur la question de la leçon (le voisin).

@@ -505,8 +505,8 @@ def plan_khadija(film):
         ('06_maison', house_warm, ['12', '13'], 0.6, 1.2, dict(top=True)),
         ('07_retenir', lambda c, t, d, m: refrain(c, t, 'La confiance se gagne en étant honnête.', color=SIRA, bg=SIRA_BG),
          ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('08_question', lambda c, t, d, m: question_card(c, t, ['Pourquoi Khadija a-t-elle confié', 'ses marchandises',
-                                                                 'à Muhammad ﷺ ?'], fig(SOFIA)),
+        ('08_question', lambda c, t, d, m: question_card(c, t, ['Pourquoi pouvait-on faire confiance',
+                                                                 'au jeune Muhammad ﷺ ?'], fig(SOFIA)),
          ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

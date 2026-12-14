@@ -89,3 +89,18 @@
 **Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-huppe papi-younous-peuple papi-issa-oiseaux papi-souraqa papi-tronc papi-portes papi-abou-bakr`.
 
 - Recette étape 1 (10 décembre 2026, lot textes) : toutes les phrases ramenées à 15 mots au plus (27 histoires) ; papi-younous-peuple : « Alors, n'attends pas pour demander pardon à Allah » ; papi-al-amin aligné sur la leçon corrigée ; papi-portes et papi-abou-bakr : intentions prêtées retirées. Voix medias/audio/soir/<id>.mp3 à refaire.
+
+## Décision du 14 décembre 2026 : récits de la Sira à la chaîne discutée
+
+*Agent Sources, avec le Pédagogue. Même méthode : première et dernière phrase de cadre, le reste en fond sourcé. Les deux nouvelles histoires restent à la place des retirées dans `assets/histoires_soir.json` et dans la frise (même épisode, même déblocage) ; phrases de 15 mots au plus, histoire de 130 mots au plus (niveau 4).*
+
+| Histoire (épisode) | Fond sourcé | Retiré ou adouci | Point pour le comité |
+| --- | --- | --- | --- |
+| **Retirée** : Les raisins de 'Addas (`taif`, ancien id `papi-taif`) | — | Récit mursal (al-'Umari ; Islamqa n° 440114) qui met une parole dans la bouche du Prophète ﷺ | Audio `medias/audio/soir/papi-taif.mp3` (et R2) à retirer |
+| **Nouvelle** : Le nuage et l'ange des montagnes (`taif`, `papi-nuage-taif`, 128 mots) | **Bukhari 3231** ('Aïcha demande s'il a connu un jour plus dur ; le chef qui n'accepte pas ; il repart affligé ; le nuage, Jibril, « Allah a entendu » ; l'ange des montagnes le salue et propose de punir ; « j'espère que de leur descendance… ») — vérifié sur sunnah.com | Uhud (nommé dans la question de 'Aïcha) ; les deux montagnes refermées (« punir » suffit) ; le nom d'Ibn 'Abd Yalil et de Qarn ath-Tha'alib ; « leur descendance » rendu par « leurs enfants », comme dans la leçon | Doublon assumé avec la leçon sira-taif (option validée : la leçon sous une autre forme, par la voix de 'Aïcha) |
+| **Retirée** : Le parchemin et les termites (`moqueries`, ancien id `papi-termites`) | — | Annonce de l'invisible prêtée au Prophète ﷺ par une voie très faible (Ibn Ishaq sans chaîne ; Musa ibn 'Uqba mu'dal) | Audio `medias/audio/soir/papi-termites.mp3` (et R2) à retirer |
+| **Nouvelle** : La promesse du voyageur (`moqueries`, `papi-voyageur`, 119 mots) | **Bukhari 3612** (Khabbab : la plainte au Prophète ﷺ couché sur son manteau à l'ombre de la Kaaba ; « ne pries-tu pas Allah pour nous ? » ; le voyageur de Sanaa à Hadramaout qui ne craint qu'Allah, et le loup pour ses moutons ; « mais vous êtes pressés ») ; **Bukhari 3660** (peu nombreux au début) — vérifiés sur sunnah.com | Ce que les croyants d'avant ont subi (milieu du hadith) ; « Par Allah » (serment rendu par « il leur a promis ») | « Au Yémen » (cadre, géographie) |
+
+**Changements dans les histoires gardées :** papi-halima §3, papi-berger §2, papi-khadija §5, papi-orphelin §6 commencent par « On raconte que… » ; papi-pierre-noire §4-5 sans « plusieurs nuits » ni « le plus âgé » (al-Hakim 1683 ajouté). Notes de source seulement : papi-naissance, papi-al-amin, papi-bilal (Ibn Majah 150, hasan), papi-orphelin (Amina, huit ans).
+
+**Voix :** `python3 tools/voix/histoires_soir.py voix.onnx papi-nuage-taif papi-voyageur papi-halima papi-berger papi-khadija papi-orphelin papi-pierre-noire`.

@@ -29,3 +29,11 @@ Retirés avant écriture : les récits merveilleux du voyage (le moine, les ange
 - [ ] « Elle lui a proposé de se marier » : chez Ibn Hicham, elle lui envoie quelqu'un pour le lui proposer ; simplifié.
 - [ ] « Le commerce a très bien marché » pour le gain doublé rapporté par Ibn Ishaq ; les récits de Maysara (le moine, l'ombre) ne sont pas racontés.
 - [ ] Passages exacts d'Ibn Hicham et du Nectar cacheté à vérifier.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « On raconte qu'elle lui a confié ses marchandises… » : voyage et Maysara mursal (al-A'zami).
+- Question reformulée : « Pourquoi pouvait-on faire confiance au jeune Muhammad ﷺ ? » (al-Bukhari 4770, vérifié).
+- Révisions remplacées : le mariage avec Khadija (al-Bukhari 3818) ; connu pour dire la vérité (al-Bukhari 4770). L'âge de vingt-cinq ans reste dans l'histoire, sans question (à confirmer par le comité).

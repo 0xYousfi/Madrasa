@@ -119,8 +119,8 @@ def cloth_lift(c, t, d, m):
 def plan_pierre(film):
     def door_light(c, t, d, m):
         door_evening(c, 2, 4, m)
-        glow(c, 640, 480, 160 + 40 * math.sin(t * 2), color=0xFFF0C0, a=200 * appear(t, m, '09'))
-        label(c, 'al-Amin', 640, 220, 60, SIRA, appear(t, m, '11'))
+        # pas de lumière qui grandit à la porte sur « Qui est entré ? » : elle « jouerait » le Prophète ﷺ
+        label(c, 'al-Amin', 640, 250, 60, SIRA, appear(t, m, '11'))
     return [
         ('01_recre', schoolyard, ['01'], 0.8, 0.8, dict(top=True)),
         ('02_kaaba', lambda c, t, d, m: kaaba_site(c, t, d, m), ['02', '03'], 0.6, 0.6, dict(top=True)),
@@ -538,7 +538,7 @@ def plan_kafirun(film):
         ('05_bons', ball_garden, ['09', '10'], 0.6, 0.8, dict(top=True)),
         ('06_retenir', R('Je n\'adore qu\'Allah, et je fais le bien avec tous.', VIOLET, (LAV, 0xF8F4FF)), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(['Que répond la sourate', 'al-Kafirun au marché ?'], HAMZA), ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+        ('07_question', Q(["Ton voisin n'a pas la même religion que toi.", "Il t'invite à jouer au ballon.", 'Que fais-tu ?'], HAMZA), ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 
 

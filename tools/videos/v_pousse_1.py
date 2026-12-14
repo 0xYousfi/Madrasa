@@ -663,7 +663,7 @@ def plan_halima(film):
         ('07_course', race, ['13'], 0.4, 1.6, dict(top=True)),
         ('08_retenir', lambda c, t, d, m: refrain(c, t, 'Halima a choisi l\'orphelin : la baraka est venue.', color=SIRA,
                                                   bg=SIRA_BG), ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('09_question', lambda c, t, d, m: question_card(c, t, ['Personne ne prend le petit orphelin.', 'Que fait Halima ?'],
+        ('09_question', lambda c, t, d, m: question_card(c, t, ['Halima voit le petit orphelin.', 'Que fait-elle ?'],
                                                          fig_ines), ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

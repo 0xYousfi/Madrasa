@@ -254,7 +254,10 @@ def idols(c, t, d, m):
 
 
 def town_night(c, t, d, m):
-    free = ap(t, m, '11')
+    """Réplique 10 : les portes de la ville sont fermées, les lanternes s'allument (Muslim 1780 :
+    qui ferme sa porte est à l'abri). Réplique 12 : le jour se lève, « Il leur a pardonné »."""
+    safe = ap(t, m, '10')
+    free = ap(t, m, '12')
     vgrad(c, mix(0x2A3F6E, 0xF6C98A, free), mix(0x6A5A8A, 0xFBE6C2, free))
     if free < 1:
         stars(c, t, n=40, a=1 - free, seed=3)
@@ -262,14 +265,19 @@ def town_night(c, t, d, m):
         x = 110 + k * 175
         h = 160 + (k * 53) % 90
         rrect(c, x - 70, 640 - h, x + 70, 640, 6, mix(0x4A3F5A, 0xD9B98A, free))
-        door = 30 * free
-        rrect(c, x - 22 - door / 2, 640 - 70, x + 22 + door / 2, 640, 4, mix(0x2C2534, 0x7A5A3A, free))
-        lantern(c, x, 640 - h + 70, 0.55, 0.25 + 0.75 * free)
+        rrect(c, x - 22, 640 - 70, x + 22, 640, 4, mix(0x2C2534, 0x7A5A3A, free))
+        if safe > 0:   # la porte fermée, éclairée : deux battants et un loquet
+            glow(c, x, 640 - 40, 60, color=0xFFD27A, a=110 * safe * (1 - free))
+            c.drawLine(x, 640 - 68, x, 640, paint(0x1E1826, int(255 * safe), stroke=3))
+            c.drawCircle(x + 8, 640 - 34, 3.5, paint(0xFFD27A, int(255 * safe)))
+        lantern(c, x, 640 - h + 55, 0.55, 0.25 + 0.75 * max(safe, free))
     c.drawRect(skia.Rect(0, 640, W, H), paint(mix(0x3A3248, 0xE8CB98, free)))
-    if ap(t, m, '10') > 0 and free <= 0:
-        label(c, '?', 640, 330, 140 * min(1.2, pop(t, m['10'][0] + 0.3)), 0xFFE08A)
+    a10 = safe * (1 - ap(t, m, '11'))   # le carton part avant « Il leur a pardonné » : jamais deux cartons ensemble
+    if a10 > 0:
+        rrect(c, 330, 250, 950, 350, 20, 0xFFFFFF, a=int(220 * a10))
+        label(c, 'Qui ferme sa porte est à l\'abri', 640, 318, 44, SIRA, a=a10)
     if free > 0:
-        label(c, 'Allez, vous êtes libres !', 640, 300, 52, SIRA, a=free)
+        label(c, 'Il leur a pardonné', 640, 318, 52, SIRA, a=free)
 
 
 def plan_pardon(film):

@@ -16,17 +16,17 @@
     "illustration_alt": "Des moutons sur une colline près de La Mecque, sans personne"
   },
   "video": "sira-jeune-berger",
-  "story": "Sais-tu quel a été le premier travail du Prophète ﷺ ? Tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. **Je prends soin de ce qu'on me confie.**",
+  "story": "Sais-tu quel a été le premier travail du Prophète ﷺ ? On raconte que, tout petit, chez Halima, il sortait avec son frère de lait. Ils gardaient les agneaux, derrière les tentes. Plus grand, à La Mecque, il gardait les moutons des gens. On lui donnait quelques pièces en échange. Un jour, il a dit : tous les prophètes envoyés par Allah ont gardé des moutons. Ses compagnons ont demandé : et toi ? Que va-t-il répondre ? Il a dit : oui, moi aussi. Un berger veille sur chaque mouton, même le plus lent. **Je prends soin de ce qu'on me confie.**",
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham, récit de Halima as-Sa'diyya (rapporté par Ibn Ishaq)",
-      "note": "Il était avec son frère de lait parmi les agneaux, derrière les tentes des Banu Sa'd."
+      "note": "Il était avec son frère de lait parmi les agneaux, derrière les tentes des Banu Sa'd. Même chaîne que le récit de Halima (faible selon al-'Umari, voir sira-chez-halima) : d'où « On raconte que… ». Il existe aussi une parole du Prophète ﷺ (hadith de 'Utba ibn 'Abd as-Sulami : « je suis sorti avec son fils parmi nos agneaux », Musnad Ahmad 17648), mais sa chaîne est jugée faible (« إسناده ضعيف », relevé sur tohed.com ; Ibn Hajar, al-Isaba 3/161 : « الحديث معروف لعتبة ») : elle ne suffit pas à rendre le détail authentique. Décision du 14 décembre 2026."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari, hadith d'Abu Hurayra",
-      "note": "« Allah n'a envoyé aucun prophète sans qu'il ait fait paître des moutons. — Et toi ? — Oui, je les faisais paître pour les gens de La Mecque contre quelques qirats. » Rapporté au discours indirect. Numéro (2262) à vérifier par le comité."
+      "reference": "Sahih al-Bukhari 2262, hadith d'Abu Hurayra",
+      "note": "« Allah n'a envoyé aucun prophète sans qu'il ait fait paître des moutons. — Et toi ? — Oui, je les faisais paître pour les gens de La Mecque contre quelques qirats. » Rapporté au discours indirect. Numéro 2262 vérifié sur sunnah.com."
     }
   ],
   "question": {
@@ -35,12 +35,12 @@
       {
         "text": "Il construisait des maisons",
         "correct": false,
-        "feedback": "Ce n'est pas dans l'histoire. Souviens-toi des agneaux derrière les tentes !"
+        "feedback": "Ce n'est pas dans l'histoire. Souviens-toi des moutons des gens de La Mecque !"
       },
       {
         "text": "Il fabriquait des tentes",
         "correct": false,
-        "feedback": "Les tentes étaient chez Halima. Mais que gardait-il derrière ?"
+        "feedback": "Ce n'est pas ça. À La Mecque, que gardait-il pour les gens ?"
       },
       {
         "text": "Il gardait des moutons",
@@ -75,9 +75,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Chez Halima, le petit Muhammad ﷺ gardait les agneaux avec son frère de lait.",
-      "vrai": true,
-      "feedback": "C'est vrai : derrière les tentes."
+      "prompt": "Selon le Prophète ﷺ, aucun autre prophète n'a gardé de moutons.",
+      "vrai": false,
+      "feedback": "C'est faux : selon lui, tous les prophètes envoyés par Allah ont gardé des moutons."
     }
   ],
   "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou les courses avec Papa.",

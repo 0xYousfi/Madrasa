@@ -16,13 +16,13 @@
     "illustration_alt": "Deux chemins qui partent d'un même jardin fleuri, sous un ciel clair"
   },
   "video": "coran-al-kafirun",
-  "story": "À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate **al-Kafirun**. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. **Je n'adore qu'Allah, et je fais le bien avec tous.**",
+  "story": "On raconte qu'à La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate **al-Kafirun**. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. **Je n'adore qu'Allah, et je fais le bien avec tous.**",
   "surah": 109,
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham, récit d'Ibn Ishaq",
-      "note": "Des chefs de Quraych proposent : « Nous adorerons ce que tu adores, et tu adoreras ce que nous adorons » ; Allah révèle al-Kafirun. Passage exact à vérifier par le comité."
+      "note": "Des chefs de Quraych proposent : « Nous adorerons ce que tu adores, et tu adoreras ce que nous adorons » ; Allah révèle al-Kafirun. Passage exact à vérifier par le comité. Jugement : chaque voie est faible (Sa'id ibn Mina : mursal ; al-Khazzaz : faible), mais elles se renforcent ensemble ; al-Albani en accepte le contenu (Sahih as-Sira an-Nabawiyya, p. 201, d'après Islamqa n° 132099 ; passage à relire par le comité). D'où « On raconte que… » (décision du 14 décembre 2026). Aucune question ne porte sur ce marché."
     },
     {
       "type": "coran",
@@ -86,9 +86,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les chefs de Quraych voulaient que le Prophète ﷺ adore leurs idoles.",
-      "vrai": true,
-      "feedback": "C'est vrai : c'était leur marché, et Allah a répondu par cette sourate."
+      "prompt": "La sourate al-Kafirun dit : j'adore ce que vous adorez.",
+      "vrai": false,
+      "feedback": "C'est faux : elle dit je n'adore pas ce que vous adorez. On n'adore qu'Allah."
     }
   ],
   "mission": "Ce soir, récite al-Kafirun avec un parent avant de dormir.",

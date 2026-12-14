@@ -26,3 +26,10 @@ Retirés avant écriture : « ils étaient fiers de croire » (émotion prêtée
 - [ ] Passages d'Ibn Hicham à vérifier (ordre des premiers musulmans, âge d'Ali).
 - [ ] La maison d'al-Arqam : le Nectar cacheté.
 - [ ] L'ordre Khadija, Ali, Zayd, Abou Bakr suit Ibn Ishaq ; d'autres récits citent Abou Bakr plus tôt : le comité tranche.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « On raconte que son cousin Ali, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! » (l'âge de dix ans retiré) ; « On raconte qu'ils se retrouvaient en cachette, chez al-Arqam… ».
+- Révisions remplacées : Abou Bakr, l'ami fidèle ; « peu nombreux » (al-Bukhari 3660, vérifié). Conseil aux parents sans l'âge.

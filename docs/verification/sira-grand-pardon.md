@@ -29,3 +29,11 @@ Retirés avant écriture : les exceptions au pardon général et les combats de 
 - [ ] Bukhari 4287 : le bâton n'est pas mentionné (« les a fait tomber »).
 
 - Recette étape 1 (10 décembre 2026, lot textes) : « les a fait tomber » → « les frappait avec un bâton » (Bukhari 4287), dans l'histoire et la révision 1. Voix réplique 05 corrigée ; vidéo à refaire (l'animation montre encore les idoles qui tombent).
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- Retiré : « Que pensez-vous que je vais faire ? » et « Allez, vous êtes libres ! » (Ibn Ishaq ; faible avec ces mots : al-Albani, *ad-Da'ifa* 1163 ; Islamqa n° 290672).
+- Remplacé par : « Il a fait annoncer : celui qui ferme sa porte est à l'abri. » (**F**, Muslim 1780) et « Il ne se vengeait jamais pour lui-même. » (**F**, al-Bukhari 3560, vérifié sur sunnah.com). « Il leur a pardonné » : résumé du narrateur (pardon général, Ar-Rahiq).
+- Conseil aux parents réécrit. Voix 10-11 et carton de la vidéo à refaire.

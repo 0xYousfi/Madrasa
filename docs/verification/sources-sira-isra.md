@@ -32,3 +32,9 @@
 ## Références à vérifier par le comité
 - [ ] Ibn Hicham : passage exact du « mois à l'aller, mois au retour » (rapport d'al-Hasan, chez Ibn Ishaq).
 - [ ] Traduction officielle de 17:1 à choisir.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- Notes de source seulement : Ibn Hicham (rapport d'al-Hasan al-Basri) retiré des sources ; « des semaines de route » est du cadre.

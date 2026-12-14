@@ -16,12 +16,12 @@
     "illustration_alt": "La Mecque la nuit : des collines, des maisons, un palmier et la lune"
   },
   "video": "sira-01-orphelin",
-  "story": "À La Mecque, il y a très longtemps, est né Muhammad ﷺ. Son papa était mort avant sa naissance. À six ans, il a perdu sa maman. Mais Allah ne l'a pas laissé seul. Son grand-père, **Abd al-Muttalib**, l'a pris avec lui. À l'ombre de la Kaaba, le grand-père avait une place spéciale. Ses grands fils s'asseyaient autour, jamais dessus. Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui. Plus tard, son oncle **Abou Talib** l'a aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un abri. Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis. Le nouveau n'est pas orphelin. Mais aujourd'hui, il est seul. **Celui qui est seul, je vais vers lui.**",
+  "story": "À La Mecque, il y a très longtemps, est né Muhammad ﷺ. Son papa était mort avant sa naissance. À six ans, il a perdu sa maman. Mais Allah ne l'a pas laissé seul. Son grand-père, **Abd al-Muttalib**, l'a pris avec lui. On raconte qu'à la Kaaba, le grand-père avait une place spéciale. Ses grands fils s'asseyaient autour, jamais dessus. Mais lui laissait le petit Muhammad ﷺ s'y asseoir, près de lui. Plus tard, son oncle **Abou Talib** l'a aimé et protégé. Dans le Coran, Allah rappelle qu'Il l'a trouvé **orphelin** et lui a donné un abri. Devenu grand, il a dit : qui s'occupe d'un orphelin sera près de lui au Paradis. Le nouveau n'est pas orphelin. Mais aujourd'hui, il est seul. **Celui qui est seul, je vais vers lui.**",
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham",
-      "note": "Naissance à La Mecque ; mort d'Abdallah avant la naissance ; mort d'Amina quand il avait six ans ; Abd al-Muttalib le prend avec lui ; la place (firash) à l'ombre de la Kaaba où ses fils ne s'asseyaient pas, et où il laissait le petit Muhammad ﷺ s'asseoir ; puis la protection d'Abou Talib. Passages exacts à vérifier par le comité."
+      "note": "Naissance à La Mecque ; mort d'Abdallah avant la naissance ; mort d'Amina quand il avait six ans ; Abd al-Muttalib le prend avec lui ; la place (firash) à l'ombre de la Kaaba où ses fils ne s'asseyaient pas, et où il laissait le petit Muhammad ﷺ s'asseoir ; puis la protection d'Abou Talib. Passages exacts à vérifier par le comité. Jugements : la place à l'ombre de la Kaaba a une chaîne coupée (al-'Awshan, Ma sha'a wa lam yathbut : « السند فيه انقطاع ») : d'où « On raconte que… » (décision du 14 décembre 2026), et aucune question n'y porte. La mort d'Amina à six ans est le récit courant d'Ibn Ishaq, sans compagnon dans la chaîne : âge à confirmer par le comité ; la visite du Prophète ﷺ à la tombe de sa mère est authentique (Muslim 976)."
     },
     {
       "type": "sira",
@@ -85,9 +85,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le grand-père du Prophète ﷺ le laissait s'asseoir sur sa place spéciale.",
+      "prompt": "Dans le Coran, Allah dit qu'Il a trouvé le Prophète ﷺ orphelin.",
       "vrai": true,
-      "feedback": "C'est vrai ! Ses grands fils s'asseyaient autour, jamais dessus. Mais le petit Muhammad ﷺ, lui, s'y asseyait."
+      "feedback": "C'est vrai : Allah l'a trouvé orphelin, et Il lui a donné un abri."
     }
   ],
   "mission": "Demain à la récré, cherche un enfant seul et propose-lui de jouer avec toi.",

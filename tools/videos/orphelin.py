@@ -5,6 +5,7 @@ l'enfant qui regarde (« tu ») reste hors champ : la caméra s'approche du banc
 (docs/histoire/famille.md).
 
 Usage : python3 orphelin.py frames|render <dossier des voix>   (voix : <id>.wav, facultatif)
+render écrit /tmp/vid/sira-01-orphelin.mp4 (plans, voix et mixage par film.py).
 """
 import json
 import math
@@ -358,9 +359,10 @@ if __name__ == '__main__':
             for frac in (0.12, 0.5, 0.88):
                 save_png(s, s.duration * frac, os.path.join(HERE, 'frames', f'{s.name}_{int(frac * 100):02d}.png'))
     elif cmd == 'render':
-        os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
-        for s in scenes:
-            encode(s, os.path.join(HERE, 'out', f'{s.name}.mp4'))
-            print('ok', s.name, flush=True)
-        json.dump([[i, round(t, 3)] for i, t in voix], open(os.path.join(HERE, 'out', 'voix.json'), 'w'))
+        # Même montage que les autres vidéos (film.py) : plans, puis la voix posée à son temps, sans vent.
+        from film import Film
+        film = Film('sira-01-orphelin')
+        film.scenes = scenes
+        film.events = [(os.path.join(VOIX, f'{i}.wav'), t) for i, t in voix]
+        film.render('/tmp/vid/out_sira-01-orphelin', '/tmp/vid/sira-01-orphelin.mp4')
     print('durée totale', round(sum(s.duration for s in scenes), 1), 's')

@@ -27,3 +27,10 @@ Retirés avant écriture : les pierres et les pieds blessés (trop durs), et l'�
 - [ ] Bukhari 3231 ne nomme pas Taïf : le lien (Ibn 'Abd Yalil, Qarn ath-Tha'alib) vient d'Ibn Hicham.
 - [ ] Les pierres lancées ne sont pas racontées.
 - [ ] Les anges ne sont pas représentés.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « Les gens l'ont chassé » retiré (mursal) : « Mais leur chef n'a pas accepté son appel. » (al-Bukhari 3231). La conversion de Thaqif : Abu Dawud 3025 (sahih selon al-Albani, vérifié sur sunnah.com).
+- L'épisode de 'Addas (histoire du soir papi-taif) est retiré et remplacé par papi-nuage-taif.

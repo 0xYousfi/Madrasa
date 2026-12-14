@@ -152,8 +152,8 @@ histoire:papi-youssouf-pardon
 histoire:papi-ayyoub
 histoire:papi-moussa
 histoire:papi-bilal
-histoire:papi-termites
-histoire:papi-taif
+histoire:papi-voyageur
+histoire:papi-nuage-taif
 lecon:croire-six-piliers
 lecon:pratique-zakat
 lecon:coran-al-maun
@@ -232,3 +232,5 @@ lecon:croire-ayat-al-kursi
 lecon:arabe-tanwin
 atelier:a18-tanwin
 lecon:arabe-ikhlas-seul
+# Retirés le 14 décembre 2026 (décision du responsable : récits à la chaîne faible, docs/decisions.md).
+# Ne jamais les réutiliser : histoire:papi-termites, histoire:papi-taif

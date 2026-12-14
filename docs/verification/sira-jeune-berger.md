@@ -26,3 +26,11 @@ Retirés avant écriture : « il aimait ses moutons » et « il les connaissait 
 - [ ] « Tous les prophètes envoyés par Allah ont gardé des moutons » reformule « Allah n'a envoyé aucun prophète sans qu'il ait fait paître des moutons » : fidèle ?
 - [ ] « Quelques pièces » pour « quelques qirats » (Bukhari 2262).
 - [ ] Récit de Halima (Ibn Ishaq) : même réserve que pour « Chez Halima ». L'ouverture de la poitrine, qui a lieu au même endroit, n'est pas racontée.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « On raconte que, tout petit, chez Halima… » : même chaîne que le récit de Halima. Le hadith de 'Utba ibn 'Abd (Ahmad 17648) n'est **pas** retenu : chaîne jugée faible (« إسناده ضعيف », relevé sur tohed.com).
+- Al-Bukhari 2262 : numéro vérifié sur sunnah.com.
+- Révision 1 remplacée (tous les prophètes ont gardé des moutons, al-Bukhari 2262) ; deux retours de la question sans « derrière les tentes ».

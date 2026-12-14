@@ -16,17 +16,22 @@
     "illustration": "maison_arqam",
     "illustration_alt": "Une petite maison de pierre à La Mecque, la nuit, une lampe allumée à la fenêtre"
   },
-  "story": "Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, **Khadija**. Puis son cousin **Ali**, qui vivait chez lui. Ali n'était qu'un enfant : il avait à peu près dix ans ! Puis **Zayd**, qui vivait aussi dans sa maison. Et son ami fidèle, **Abou Bakr**. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. Ils se retrouvaient en cachette, dans la maison d'**al-Arqam**, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. **Même peu nombreux, on garde sa foi.**",
+  "story": "Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, **Khadija**. On raconte que son cousin **Ali**, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! Puis **Zayd**, qui vivait aussi dans sa maison. Et son ami fidèle, **Abou Bakr**. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. On raconte qu'ils se retrouvaient en cachette, chez **al-Arqam**, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. **Même peu nombreux, on garde sa foi.**",
   "sources": [
     {
       "type": "sira",
       "reference": "Sira d'Ibn Hicham (récit d'Ibn Ishaq)",
-      "note": "Le premier appel en secret, aux proches ; Khadija, la première à croire ; Ali, qui vivait chez le Prophète ﷺ, âgé d'environ dix ans ; Zayd ibn Haritha ; Abou Bakr, qui appelle ses amis ('Uthman, az-Zubayr, 'Abd ar-Rahman ibn 'Awf, Sa'd, Talha), qui deviennent musulmans. Passages exacts à vérifier par le comité."
+      "note": "Le premier appel en secret, aux proches ; Khadija, la première à croire ; Ali, qui vivait chez le Prophète ﷺ, âgé d'environ dix ans ; Zayd ibn Haritha ; Abou Bakr, qui appelle ses amis ('Uthman, az-Zubayr, 'Abd ar-Rahman ibn 'Awf, Sa'd, Talha), qui deviennent musulmans. Passages exacts à vérifier par le comité. Jugement : l'ordre des premiers croyants après Khadija, Ali élevé chez le Prophète ﷺ et son âge sont discutés (al-'Awshan range « إعالته ﷺ لعلي » parmi ce qui s'est répandu sans être établi) : d'où « On raconte que… » et l'âge retiré (décision du 14 décembre 2026)."
     },
     {
       "type": "sira",
       "reference": "Ar-Rahiq al-Makhtoum (Le Nectar cacheté), al-Mubarakfuri",
-      "note": "Les trois années d'appel en secret ; les premiers musulmans ; la maison d'al-Arqam ibn Abi al-Arqam, où ils se réunissaient en cachette. Chapitre à vérifier par le comité."
+      "note": "Les trois années d'appel en secret ; les premiers musulmans ; la maison d'al-Arqam ibn Abi al-Arqam, où ils se réunissaient en cachette. Chapitre à vérifier par le comité. La maison d'al-Arqam : Ibn Sa'd et al-Hakim, jugement non trouvé : « On raconte que… », et aucune question n'y porte."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3660, hadith de 'Ammar ibn Yasir",
+      "note": "J'ai vu le Messager d'Allah ﷺ, et il n'avait avec lui que cinq esclaves, deux femmes et Abou Bakr. Appuie « Ils n'étaient pas nombreux » et les deux révisions. Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
@@ -53,33 +58,33 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Où les premiers musulmans se retrouvaient-ils en cachette ?",
+      "prompt": "Qui était l'ami fidèle du Prophète ﷺ, parmi les premiers croyants ?",
       "choices": [
         {
-          "text": "Dans la maison d'al-Arqam",
+          "text": "Abou Bakr",
           "correct": true,
-          "feedback": "Oui ! Pour apprendre le Coran."
+          "feedback": "Oui ! Son ami fidèle, qui a parlé de l'islam à ses amis."
         },
         {
-          "text": "Sur la place du marché",
+          "text": "Halima",
           "correct": false,
-          "feedback": "Le marché, tout le monde les aurait vus ! Ils se cachaient dans une maison : laquelle ?"
+          "feedback": "Halima, c'était sa nourrice, quand il était bébé. Et son ami fidèle ?"
         },
         {
-          "text": "Dans la grotte de Hira",
+          "text": "Abou Talib",
           "correct": false,
-          "feedback": "Hira, c'est là que Jibril est venu ! Et pour se retrouver ?"
+          "feedback": "Abou Talib, c'était son oncle, qui le protégeait. Et son ami fidèle ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Ali avait à peu près dix ans quand il a cru.",
-      "vrai": true,
-      "feedback": "C'est vrai : il n'était qu'un enfant !"
+      "prompt": "Au début, les premiers musulmans étaient très nombreux.",
+      "vrai": false,
+      "feedback": "C'est faux : ils n'étaient pas nombreux. Mais ils ont gardé leur foi."
     }
   ],
   "mission": "Aujourd'hui, si quelqu'un te pose une question sur ta religion, réponds avec un sourire et des mots simples.",
-  "parent_tip": "Ali avait environ dix ans : presque l'âge de votre enfant. Entraînez-vous ensemble à répondre calmement aux questions des copains (« Je ne mange pas de porc parce que je suis musulman ») : la confiance se prépare à la maison."
+  "parent_tip": "On raconte qu'Ali n'était qu'un enfant quand il a cru : presque l'âge du vôtre. Entraînez-vous ensemble à répondre calmement aux questions des copains (« Je ne mange pas de porc parce que je suis musulman ») : la confiance se prépare à la maison."
 }

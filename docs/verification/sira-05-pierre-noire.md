@@ -30,3 +30,9 @@ Retirés avant écriture : le passé simple, « Tout le monde était content » 
 - [ ] Valeur changée : sulh (faire la paix) au lieu de 'adl, pour ne pas répéter « Être juste » juste avant.
 - [ ] La durée de la dispute et le serment des tribus (le bol de sang) ne sont pas racontés.
 - [ ] Passage d'Ibn Hicham à vérifier.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- « Le plus âgé a proposé » devient « Alors ils ont décidé » : le fond suit al-Hakim 1683 (as-Sahih al-Musnad d'al-Wadi'i, p. 578). « Le plus âgé » et « plusieurs nuits » : Ibn Ishaq seulement.

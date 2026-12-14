@@ -26,3 +26,9 @@ Retirés avant écriture : le dialogue d'Abd al-Muttalib et d'Abraha sur les cha
 - [ ] Le sort de l'armée (105:5) n'est pas décrit : seulement « le plan a échoué » (105:2).
 - [ ] Passage d'Ibn Hicham à vérifier (les Quraych ne peuvent pas combattre).
 - [ ] Traduction de la sourate à choisir par le comité.
+
+## Décision du 14 décembre 2026 (récits de la Sira à la chaîne discutée)
+
+*Agent Sources. Voir `docs/decisions.md` et `docs/conception/recits-sira.md`.*
+
+- Notes de source seulement : « ne pouvaient pas l'arrêter » (Ibn Ishaq), à confirmer comme cadre proche du sens d'as-Sa'di.

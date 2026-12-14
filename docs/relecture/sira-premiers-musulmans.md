@@ -15,13 +15,13 @@ Thabat : garder sa foi, même quand on est peu nombreux.
 ## Texte de la leçon
 - **Valeur :** Thabat, garder sa foi, même quand on est peu nombreux.
 - **Situation :** {enfant}, à la cantine, ton plateau n'est pas comme celui des autres. Un copain te demande pourquoi. Tu n'oses pas trop répondre.
-- **Histoire :** Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, Khadija. Puis son cousin Ali, qui vivait chez lui. Ali n'était qu'un enfant : il avait à peu près dix ans ! Puis Zayd, qui vivait aussi dans sa maison. Et son ami fidèle, Abou Bakr. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. Ils se retrouvaient en cachette, dans la maison d'al-Arqam, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. Même peu nombreux, on garde sa foi.
+- **Histoire :** Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, Khadija. On raconte que son cousin Ali, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! Puis Zayd, qui vivait aussi dans sa maison. Et son ami fidèle, Abou Bakr. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. On raconte qu'ils se retrouvaient en cachette, chez al-Arqam, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. Même peu nombreux, on garde sa foi.
 - **Question :** « Qui a cru en premier au Prophète ﷺ ? »
   - Abou Bakr (faux)
   - Ali (faux)
   - **Khadija (bonne réponse)**
 - **Mission :** Aujourd'hui, si quelqu'un te pose une question sur ta religion, réponds avec un sourire et des mots simples.
-- **Conseil aux parents :** Ali avait environ dix ans : presque l'âge de votre enfant. Entraînez-vous ensemble à répondre calmement aux questions des copains (« Je ne mange pas de porc parce que je suis musulman ») : la confiance se prépare à la maison.
+- **Conseil aux parents :** On raconte qu'Ali n'était qu'un enfant quand il a cru : presque l'âge du vôtre. Entraînez-vous ensemble à répondre calmement aux questions des copains (« Je ne mange pas de porc parce que je suis musulman ») : la confiance se prépare à la maison.
 - **Illustration :** Une petite maison de pierre à La Mecque, la nuit, une lampe allumée à la fenêtre (aucun personnage).
 
 ## Sources

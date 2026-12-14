@@ -1,8 +1,8 @@
 {
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
- "version": "2026-12-10",
+ "version": "2026-12-14",
  "schema": 1,
- "taille_totale": 10636004,
+ "taille_totale": 10644959,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -896,13 +896,13 @@
   },
   {
    "chemin": "assets/frise.json",
-   "taille": 3940,
-   "empreinte": "ec9b17e31bed2d5e"
+   "taille": 3946,
+   "empreinte": "0e03a6c85ba959a4"
   },
   {
    "chemin": "assets/histoires_soir.json",
-   "taille": 65069,
-   "empreinte": "954e0cc1df07096d"
+   "taille": 67615,
+   "empreinte": "b4053b51a4fed7f4"
   },
   {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
@@ -1146,8 +1146,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
-   "taille": 4345,
-   "empreinte": "585c71a6b1182397"
+   "taille": 4501,
+   "empreinte": "32fff0dda4ff6d50"
   },
   {
    "chemin": "assets/lessons/coran-al-humaza.json",
@@ -1161,8 +1161,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-kafirun.json",
-   "taille": 4332,
-   "empreinte": "729cdbce7170a0e7"
+   "taille": 4692,
+   "empreinte": "20cda9ab7e6bfac4"
   },
   {
    "chemin": "assets/lessons/coran-al-kawthar.json",
@@ -1451,28 +1451,28 @@
   },
   {
    "chemin": "assets/lessons/sira-01-orphelin.json",
-   "taille": 4856,
-   "empreinte": "1e6dc44b4e51f3b6"
+   "taille": 5256,
+   "empreinte": "422e60da0c2be282"
   },
   {
    "chemin": "assets/lessons/sira-04-al-amin.json",
-   "taille": 3857,
-   "empreinte": "d5a8b9b374ba0456"
+   "taille": 4112,
+   "empreinte": "30ba7693f91dad08"
   },
   {
    "chemin": "assets/lessons/sira-05-pierre-noire.json",
-   "taille": 4174,
-   "empreinte": "d050fe834831ec80"
+   "taille": 4805,
+   "empreinte": "c631c9fe01ff2755"
   },
   {
    "chemin": "assets/lessons/sira-chez-halima.json",
-   "taille": 4064,
-   "empreinte": "6db1fdb3bebf9c3d"
+   "taille": 5291,
+   "empreinte": "2b9b2a6964a2f015"
   },
   {
    "chemin": "assets/lessons/sira-grand-pardon.json",
-   "taille": 4608,
-   "empreinte": "a8a4b2aaea8dbe9f"
+   "taille": 5321,
+   "empreinte": "73129beedcb93b8f"
   },
   {
    "chemin": "assets/lessons/sira-grotte-hira.json",
@@ -1486,18 +1486,18 @@
   },
   {
    "chemin": "assets/lessons/sira-isra.json",
-   "taille": 7546,
-   "empreinte": "2d1f7da64f1d8ab4"
+   "taille": 7286,
+   "empreinte": "ccec109fb8769bef"
   },
   {
    "chemin": "assets/lessons/sira-jeune-berger.json",
-   "taille": 3650,
-   "empreinte": "9fcc21e4f968674f"
+   "taille": 4227,
+   "empreinte": "91355908208de78f"
   },
   {
    "chemin": "assets/lessons/sira-khadija.json",
-   "taille": 3993,
-   "empreinte": "2af19663249b53b9"
+   "taille": 4798,
+   "empreinte": "844bf03a77eec609"
   },
   {
    "chemin": "assets/lessons/sira-miraj.json",
@@ -1516,13 +1516,13 @@
   },
   {
    "chemin": "assets/lessons/sira-naissance.json",
-   "taille": 4008,
-   "empreinte": "dd683c5ff824fb05"
+   "taille": 4233,
+   "empreinte": "e0fd39a8dda01e88"
   },
   {
    "chemin": "assets/lessons/sira-premiers-musulmans.json",
-   "taille": 3930,
-   "empreinte": "fe5060c9470befa1"
+   "taille": 4735,
+   "empreinte": "874b9be9bd7f1ff9"
   },
   {
    "chemin": "assets/lessons/sira-quatre-compagnons.json",
@@ -1531,8 +1531,8 @@
   },
   {
    "chemin": "assets/lessons/sira-taif.json",
-   "taille": 4114,
-   "empreinte": "824a7e0de38b3699"
+   "taille": 4623,
+   "empreinte": "3782607da58a8bc8"
   },
   {
    "chemin": "assets/niveaux.json",

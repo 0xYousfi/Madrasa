@@ -15,7 +15,7 @@ Tawhid : n'adorer qu'Allah, et être bon avec tous.
 ## Texte de la leçon
 - **Valeur :** Tawhid, n'adorer qu'Allah, et être bon avec tous.
 - **Situation :** {enfant}, ton voisin n'a pas la même religion que toi. Vous jouez souvent ensemble au ballon.
-- **Histoire :** À La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate al-Kafirun. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. Je n'adore qu'Allah, et je fais le bien avec tous.
+- **Histoire :** On raconte qu'à La Mecque, des chefs de Quraych sont venus voir le Prophète ﷺ. Ils lui ont proposé un marché : adore nos idoles, et nous adorerons ton Dieu. Qu'allait-il répondre ? Allah a fait descendre la sourate al-Kafirun. Elle dit : je n'adore pas ce que vous adorez. Et elle finit par : à vous votre religion, et à moi ma religion. On n'adore qu'Allah, sans mélange. Et avec tout le monde, on reste juste et bon. Allah le dit aussi dans le Coran. Je n'adore qu'Allah, et je fais le bien avec tous.
 - **Question :** « Ton voisin n'a pas la même religion que toi. Il t'invite à jouer au ballon. Que fais-tu ? »
   - **Je joue avec lui, gentiment (bonne réponse)**
   - Je refuse de jouer avec lui (faux)
