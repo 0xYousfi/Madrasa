@@ -773,7 +773,7 @@ def hook_family(c, t, d, m):
         c.save(); c.translate(x, 360); c.scale(sc, sc); c.translate(-x, -360)
         hook_letter(c, key, x, 360, 240, dot_a=[0.55 + 0.45 * g])
         c.restore()
-        label(c, ('jim', 'ha', 'kha')[k], x, 640, 50)
+        label(c, ('djim', 'ha', 'kha')[k], x, 640, 50)
 
 
 def fig_lina(c, t):
@@ -986,9 +986,9 @@ def plan(video):
         P = [
             ('01_situation', sit_affiche, ['01'], 0.8, 0.8, dict(top=True)),
             ('02_crochet', hook_intro, ['02'], 0.6, 0.8, dict(iris=True, top=True)),
-            ('03_jim', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'jim'), ['03'], 0.6, 0.6, dict(top=True)),
+            ('03_jim', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'djim'), ['03'], 0.6, 0.6, dict(top=True)),
             ('04_jim_repeter', repeat('jim', '04'), ['04'], 0.4, 3.0, dict(top=True)),
-            ('05_jim_mot', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'jim'), ['05'], 0.4, 1.2, dict(top=True)),
+            ('05_jim_mot', hook_word('jim', '03', '05', 'جَمَل', camel_icon, 'djim'), ['05'], 0.4, 1.2, dict(top=True)),
             ('06_ha', hook_word('ha', '06', '08', 'حَلِيب', milk_glass, 'ha'), ['06'], 0.6, 0.6, dict(top=True)),
             ('07_ha_repeter', repeat('ha', '07'), ['07'], 0.4, 3.0, dict(top=True)),
             ('08_ha_mot', hook_word('ha', '06', '08', 'حَلِيب', milk_glass, 'ha'), ['08'], 0.4, 1.2, dict(top=True)),

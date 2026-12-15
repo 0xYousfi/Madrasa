@@ -15,14 +15,14 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
 - **Situation :** {enfant}, au marché avec Papa, tu vois des olives et des grenades. Sur les étiquettes, il y a des mots en arabe.
-- **Histoire :** Voici quatre lettres, en deux familles. ر (ra) est une petite vague qui glisse vers le bas. Comme dans رُمَّان (roummane) : la grenade ! ز (zay) est pareille, avec un point au-dessus. Comme dans زَيْتُون (zaytoune) : l'olive ! Comme د et ذ, elles ne se lient jamais à la lettre suivante. Puis س (sine) : trois petites dents. Comme dans سَمَك (samak) : le poisson ! Et ش (chine) : les mêmes dents, avec trois points au-dessus. Comme dans شَمْس (chams) : le soleil ! ر ز : une vague ; س ش : trois dents.
+- **Histoire :** Voici quatre lettres, en deux familles. ر (ra) est une petite vague qui glisse vers le bas. Comme dans رُمَّان (roummane) : la grenade ! ز (zay) est pareille, avec un point au-dessus. Comme dans زَيْتُون (zaytoune) : l'olive ! Comme د et ذ, elles ne se lient jamais à la lettre suivante. Puis س (sin) : trois petites dents. Comme dans سَمَك (samak) : le poisson ! Et ش (chin) : les mêmes dents, avec trois points au-dessus. Comme dans شَمْس (chams) : le soleil ! ر ز : une vague ; س ش : trois dents.
 - **Question :** « Quel mot veut dire « le soleil » en arabe ? »
   - سَمَك (faux)
   - **شَمْس (bonne réponse)**
   - زَيْتُون (faux)
 - **Mission :** Aujourd'hui, trace س puis ش, et compte à voix haute les trois points de ش.
 - **Conseil aux parents :** Cherchez ensemble ces lettres sur une étiquette ou un livre en arabe. Jeu des devinettes : « une vague avec un point ? » (ز), « des dents avec trois points ? » (ش).
-- **Illustration :** Les lettres arabes ra, zay, sin et shin écrites en grand (aucun personnage).
+- **Illustration :** Les lettres arabes ra, zay, sin et chin écrites en grand (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

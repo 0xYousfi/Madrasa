@@ -25,47 +25,32 @@
     }
   ],
   "question": {
-    "prompt": "Le père d'Ibrahim se fâche très fort. Que lui répond Ibrahim ?",
+    "prompt": "Quelqu'un se fâche très fort contre toi. Que peux-tu répondre, comme Ibrahim à son père ?",
     "choices": [
       {
-        "text": "« Bismillah »",
+        "text": "« Tu es méchant ! »",
         "correct": false,
-        "feedback": "Bismillah, on le dit pour commencer. Qu'a dit Ibrahim à son père fâché ?"
-      },
-      {
-        "text": "« Al-hamdu lillah »",
-        "correct": false,
-        "feedback": "Al-hamdu lillah, c'est pour remercier Allah. Qu'a dit Ibrahim à son père ?"
+        "feedback": "Ce mot blesse. Qu'a répondu Ibrahim à son père fâché ?"
       },
       {
         "text": "« Paix sur toi »",
         "correct": true,
-        "feedback": "Oui ! Il n'a pas crié. Il est resté doux."
+        "feedback": "Oui ! Comme Ibrahim : il n'a pas crié, il est resté doux."
+      },
+      {
+        "text": "« Laisse-moi tranquille ! »",
+        "correct": false,
+        "feedback": "Ça fâche encore plus. Qu'a répondu Ibrahim à son père ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Comment Ibrahim appelait-il son père, avec douceur ?",
-      "choices": [
-        {
-          "text": "« Ô mon ami »",
-          "correct": false,
-          "feedback": "Ce n'est pas ça. Il lui parlait avec tendresse : comment ?"
-        },
-        {
-          "text": "« Ô mon peuple »",
-          "correct": false,
-          "feedback": "Ce n'est pas ça. Il lui parlait avec tendresse : comment ?"
-        },
-        {
-          "text": "« Ô mon cher père »",
-          "correct": true,
-          "feedback": "Oui ! Avec douceur, plusieurs fois."
-        }
-      ]
+      "prompt": "Ibrahim appelait son père : « Ô mon cher père ! »",
+      "vrai": true,
+      "feedback": "C'est vrai : il le lui a dit plusieurs fois, avec douceur."
     },
     {
       "type": "vrai_faux",

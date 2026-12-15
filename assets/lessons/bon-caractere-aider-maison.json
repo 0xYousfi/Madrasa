@@ -40,7 +40,7 @@
       {
         "text": "J'attends qu'on m'appelle pour aider",
         "correct": false,
-        "feedback": "C'est bien d'aider quand on te le demande ! Le Prophète ﷺ, lui, aidait sa famille. Et toi ?"
+        "feedback": "C'est bien d'aider quand on te le demande ! Et si tu aidais sans attendre ?"
       },
       {
         "text": "Je l'aide à porter les assiettes",
@@ -51,26 +51,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "D'après 'Aïcha, qu'est-ce que le Prophète ﷺ réparait lui-même ?",
-      "choices": [
-        {
-          "text": "Sa maison en pierre",
-          "correct": false,
-          "feedback": "Ce n'est pas ce que raconte 'Aïcha. Pense à ce qu'il portait aux pieds !"
-        },
-        {
-          "text": "Les jouets des enfants",
-          "correct": false,
-          "feedback": "Ce ne sont pas des jouets. Pense à ce qu'il portait aux pieds !"
-        },
-        {
-          "text": "Ses sandales",
-          "correct": true,
-          "feedback": "Oui ! Il recousait aussi ses vêtements."
-        }
-      ]
+      "prompt": "'Aïcha a raconté que le Prophète ﷺ réparait lui-même ses sandales.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Il recousait aussi ses vêtements."
     },
     {
       "type": "vrai_faux",

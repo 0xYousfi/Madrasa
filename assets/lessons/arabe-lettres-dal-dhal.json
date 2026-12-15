@@ -53,7 +53,7 @@
         {
           "text": "La langue entre les dents, avec la voix",
           "correct": true,
-          "feedback": "Oui ! Comme ث, mais avec la voix : dha."
+          "feedback": "Oui ! Comme ث, mais avec la voix."
         },
         {
           "text": "La langue entre les dents, sans la voix",
@@ -63,7 +63,7 @@
         {
           "text": "Les lèvres fermées",
           "correct": false,
-          "feedback": "Les lèvres fermées, on ne peut pas dire dha. Où va la langue ?"
+          "feedback": "Les lèvres fermées ? Pour ذ, où va la langue ?"
         }
       ]
     },

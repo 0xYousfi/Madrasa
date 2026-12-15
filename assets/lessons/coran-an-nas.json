@@ -16,13 +16,13 @@
     "illustration_alt": "Une table de cuisine avec une assiette et un seul gâteau"
   },
   "video": "coran-an-nas",
-  "story": "Cette petite voix qui pousse à mal faire, le Coran l'appelle le chuchoteur. Allah nous a donné une sourate pour nous protéger : **an-Nas**. Elle demande la protection d'Allah, le Seigneur des hommes. Contre quoi ? Contre le chuchoteur, qui souffle de mauvaises idées dans les cœurs. Et quand on se souvient d'Allah, il recule ! Que faisait le Prophète ﷺ chaque soir, au lit ? Il joignait ses mains et soufflait dedans. Il récitait les trois dernières sourates, dont an-Nas. Puis il passait ses mains sur son corps. Il le faisait trois fois. **Avec an-Nas, je demande la protection d'Allah.**",
+  "story": "Cette petite voix pousse à mal faire. Le Coran l'appelle le « mauvais conseiller, furtif ». En arabe, son nom est al-waswas : le chuchoteur. Allah nous a donné une sourate pour nous protéger : **an-Nas**. Elle demande la protection d'Allah, le Seigneur des hommes. Contre quoi ? Contre le mal de ce conseiller, qui souffle de mauvaises idées dans les cœurs. Et quand on se souvient d'Allah, il recule ! Que faisait le Prophète ﷺ chaque soir, au lit ? Il joignait ses mains et soufflait dedans. Il récitait les trois dernières sourates, dont an-Nas. Puis il passait ses mains sur son corps. Il le faisait trois fois. **Avec an-Nas, je demande la protection d'Allah.**",
   "surah": 114,
   "sources": [
     {
       "type": "coran",
       "reference": "Sourate an-Nas (114), versets 1-6",
-      "note": "La protection du Seigneur des hommes contre le mal du chuchoteur (al-waswas al-khannas) qui souffle dans les cœurs. Sens selon le tafsir d'as-Sa'di : al-khannas recule quand on se souvient d'Allah. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "La protection du Seigneur des hommes contre le mal du « mauvais conseiller, furtif » (al-waswas al-khannas, 114:4), qui souffle dans les cœurs. Sens selon le tafsir d'as-Sa'di : al-khannas recule quand on se souvient d'Allah. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
@@ -76,9 +76,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dans le Coran, la petite voix qui pousse à mal faire s'appelle le chuchoteur.",
+      "prompt": "La sourate an-Nas parle du chuchoteur, qui souffle de mauvaises idées dans les cœurs.",
       "vrai": true,
-      "feedback": "C'est vrai ! Et avec an-Nas, on demande à Allah de nous protéger de lui."
+      "feedback": "C'est vrai ! Et quand on se souvient d'Allah, il recule."
     }
   ],
   "mission": "Ce soir, au lit, récite an-Nas avec un parent.",

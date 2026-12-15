@@ -16,10 +16,10 @@ Rifq : parler avec douceur.
 - **Valeur :** Rifq, parler avec douceur.
 - **Situation :** {enfant}, ton cousin et toi n'êtes pas d'accord sur les règles du jeu. Tu as envie de crier.
 - **Histoire :** Il y a très longtemps, le père d'Ibrahim adorait des statues. Ibrahim voulait l'aider à connaître Allah. Comment allait-il lui parler ? Avec douceur. Plusieurs fois, il lui a dit : « Ô mon cher père ! » Puis : « Pourquoi adores-tu ce qui n'entend ni ne voit… » Mais son père s'est fâché très fort. Il lui a dit de partir. Que va répondre Ibrahim ? Il lui a dit : « Paix sur toi. » Il n'a pas crié. Il est resté doux. Même en colère, je parle avec douceur.
-- **Question :** « Le père d'Ibrahim se fâche très fort. Que lui répond Ibrahim ? »
-  - « Bismillah » (faux)
-  - « Al-hamdu lillah » (faux)
+- **Question :** « Quelqu'un se fâche très fort contre toi. Que peux-tu répondre, comme Ibrahim à son père ? »
+  - « Tu es méchant ! » (faux)
   - **« Paix sur toi » (bonne réponse)**
+  - « Laisse-moi tranquille ! » (faux)
 - **Mission :** Aujourd'hui, si tu n'es pas d'accord avec quelqu'un, dis-le doucement, sans crier.
 - **Conseil aux parents :** Quand un désaccord monte, proposez une phrase toute prête : « Je ne suis pas d'accord, et je te le dis doucement. » Félicitez-le quand il l'utilise.
 - **Illustration :** Un jeu de société posé sur un tapis, des pions renversés (aucun personnage).

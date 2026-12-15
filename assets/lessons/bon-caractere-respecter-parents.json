@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Combien de fois le Prophète ﷺ a-t-il dit « ta mère » ?",
+      "prompt": "Dans la phrase à retenir de « Respecter ses parents », combien de fois dit-on « ta mère » ?",
       "choices": [
         {
           "text": "Trois fois",
           "correct": true,
-          "feedback": "Oui ! Puis ton père."
+          "feedback": "Oui ! Ta mère, ta mère, ta mère, puis ton père."
         },
         {
           "text": "Une fois",
           "correct": false,
-          "feedback": "Plus que ça ! Combien ?"
+          "feedback": "Plus que ça ! Redis doucement la phrase à retenir."
         },
         {
-          "text": "Dix fois",
+          "text": "Deux fois",
           "correct": false,
-          "feedback": "Moins que ça ! Combien ?"
+          "feedback": "Un peu plus ! Redis doucement la phrase à retenir."
         }
       ]
     },

@@ -15,7 +15,7 @@ from v_lettres import ORANGE, PECHE, draw_word, label, pair_letter, peach, repea
 # Chaque famille : la lettre sans point, et sa sœur avec ses points (pris dans la police).
 V.PAIR.update({'ra': ('ر', 'ر'), 'zay': ('ر', 'ز'), 'sin': ('س', 'س'), 'shin': ('س', 'ش'),
                'sad': ('ص', 'ص'), 'dad': ('ص', 'ض'), 'tta': ('ط', 'ط'), 'dha': ('ط', 'ظ')})
-NAMES = {'ra': 'ra', 'zay': 'zay', 'sin': 'sine', 'shin': 'chine', 'sad': 'sad', 'dad': 'dad', 'tta': 'ta', 'dha': 'dha'}
+NAMES = {'ra': 'ra', 'zay': 'zay', 'sin': 'sin', 'shin': 'chin', 'sad': 'sad', 'dad': 'dad', 'tta': 'ta', 'dha': 'dha'}
 
 
 def pomegranate(c, t):

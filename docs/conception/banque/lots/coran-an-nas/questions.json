@@ -459,7 +459,8 @@
   },
   "coran-an-nas#r2": {
    "faits": [
-    "fait-coran-an-nas-05"
+    "fait-coran-an-nas-05",
+    "fait-coran-an-nas-06"
    ],
    "type": "vrai-faux"
   }

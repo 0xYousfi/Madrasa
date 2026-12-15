@@ -13,15 +13,15 @@
   "situation": {
     "text": "{enfant}, sur une affiche, tu vois trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !",
     "illustration": "lettres_jim_ha_kha",
-    "illustration_alt": "Les lettres arabes jim, ha et kha écrites en grand, côte à côte"
+    "illustration_alt": "Les lettres arabes djim, ha et kha écrites en grand, côte à côte"
   },
   "video": "arabe-lettres-jim-ha-kha",
-  "story": "Voici une famille de trois lettres, en forme de crochet. **ج** (jim) a un point dans son ventre. Comme dans **جَمَل** (jamal) : le chameau ! **ح** (ha) n'a pas de point. Son son est un souffle fort, du milieu de la gorge serrée. Souffle comme pour faire de la buée ! Comme dans **حَلِيب** (halib) : le lait. **خ** (kha) a un point au-dessus. Son son frotte un peu dans la gorge. Comme dans **خُبْز** (khubz) : le pain. Une seule forme, et le point change de place. **ج dans le ventre, ح rien, خ dessus !**",
+  "story": "Voici une famille de trois lettres, en forme de crochet. **ج** (djim) a un point dans son ventre. Comme dans **جَمَل** (djamal) : le chameau ! **ح** (ha) n'a pas de point. Son son est un souffle fort, du milieu de la gorge serrée. Souffle comme pour faire de la buée ! Comme dans **حَلِيب** (halib) : le lait. **خ** (kha) a un point au-dessus. Son son frotte un peu dans la gorge. Comme dans **خُبْز** (khoubz) : le pain. Une seule forme, et le point change de place. **ج dans le ventre, ح rien, خ dessus !**",
   "sources": [
     {
       "type": "autre",
       "reference": "Alphabet arabe",
-      "note": "Leçon de langue : le nom, la forme et le son des lettres jim, ha et kha, et trois mots courants (jamal, halib, khubz). Prononciation à faire vérifier par l'enseignant."
+      "note": "Leçon de langue : le nom, la forme et le son des lettres djim, ha et kha, et trois mots courants (djamal, halib, khoubz). Prononciation à faire vérifier par l'enseignant."
     }
   ],
   "question": {
@@ -30,7 +30,7 @@
       {
         "text": "ج",
         "correct": false,
-        "feedback": "ج (jim) a bien un point, mais dans son ventre. Cherche celle où le point est en haut !"
+        "feedback": "ج (djim) a bien un point, mais dans son ventre. Cherche celle où le point est en haut !"
       },
       {
         "text": "ح",
@@ -48,7 +48,7 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que veut dire جَمَل (jamal) ?",
+      "prompt": "Que veut dire جَمَل (djamal) ?",
       "choices": [
         {
           "text": "Le chameau",
@@ -72,7 +72,7 @@
       "difficulte": 3,
       "prompt": "Le son de خ frotte un peu dans la gorge, comme dans خُبْز, le pain.",
       "vrai": true,
-      "feedback": "C'est vrai : khubz, le pain. خ frotte dans la gorge."
+      "feedback": "C'est vrai : khoubz, le pain. خ frotte dans la gorge."
     }
   ],
   "mission": "Aujourd'hui, trace ج, ح et خ, et montre à un parent où est le point de chacune.",

@@ -53,3 +53,14 @@ L'administrateur a accepté les six propositions de la page de relecture :
 6. Au comité : les faits « à vérifier » et les points listés dans les notes de chaque leçon.
 
 Tout le reste du niveau 1 est validé.
+
+## 15 décembre 2026 — banque, étape 5 : relecture du niveau 2
+
+L'administrateur a accepté toutes les propositions de la page de relecture :
+- dix questions des leçons réécrites (Ibrahim #q et #r1, an-Nas #r2, al-Falaq #r1, le jeune berger #r2, aider à la maison #r1 et un retour de #q, respecter ses parents #r1, l'eau et la vie : retour de #r2, د et ذ #r1) ; Ibrahim b02 et b08 retirées ;
+- an-Nas : l'histoire cite la traduction Hamidullah (« mauvais conseiller, furtif », 114:4) et donne le nom arabe al-waswas ;
+- al-Amin #r1 et #r2 restent « à valider » jusqu'à l'avis du comité sur le récit des dépôts ;
+- plus de 25 % d'un même type accepté, comme au niveau 1 ;
+- écriture de l'arabe : « djim », « djamal », « khoubz » ; « sin » et « chin » comme dans `assets/arabe/lettres.json` (le nom affiché de ج devient « djim » partout) ;
+- les écoutes qui demandent une vraie voix arabe attendent les enregistrements ;
+- au comité : les points listés dans les notes de chaque leçon.

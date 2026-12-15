@@ -15,14 +15,14 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre la langue du Coran.
 - **Situation :** {enfant}, sur une affiche, tu vois trois lettres qui se ressemblent, comme trois sœurs. Seul un petit point change de place !
-- **Histoire :** Voici une famille de trois lettres, en forme de crochet. ج (jim) a un point dans son ventre. Comme dans جَمَل (jamal) : le chameau ! ح (ha) n'a pas de point. Son son est un souffle fort, du milieu de la gorge serrée. Souffle comme pour faire de la buée ! Comme dans حَلِيب (halib) : le lait. خ (kha) a un point au-dessus. Son son frotte un peu dans la gorge. Comme dans خُبْز (khubz) : le pain. Une seule forme, et le point change de place. ج dans le ventre, ح rien, خ dessus !
+- **Histoire :** Voici une famille de trois lettres, en forme de crochet. ج (djim) a un point dans son ventre. Comme dans جَمَل (djamal) : le chameau ! ح (ha) n'a pas de point. Son son est un souffle fort, du milieu de la gorge serrée. Souffle comme pour faire de la buée ! Comme dans حَلِيب (halib) : le lait. خ (kha) a un point au-dessus. Son son frotte un peu dans la gorge. Comme dans خُبْز (khoubz) : le pain. Une seule forme, et le point change de place. ج dans le ventre, ح rien, خ dessus !
 - **Question :** « Quelle lettre a un point au-dessus ? »
   - ج (faux)
   - ح (faux)
   - **خ (bonne réponse)**
 - **Mission :** Aujourd'hui, trace ج, ح et خ, et montre à un parent où est le point de chacune.
 - **Conseil aux parents :** Jouez à « Où est le point ? » : dites « chameau », « lait » ou « pain », et il montre la lettre du début. Au repas, nommez ensemble le pain et le lait en arabe.
-- **Illustration :** Les lettres arabes jim, ha et kha écrites en grand, côte à côte (aucun personnage).
+- **Illustration :** Les lettres arabes djim, ha et kha écrites en grand, côte à côte (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

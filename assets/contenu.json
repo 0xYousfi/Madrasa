@@ -1,8 +1,8 @@
 {
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
- "version": "2026-12-14",
+ "version": "2026-12-15",
  "schema": 1,
- "taille_totale": 10647194,
+ "taille_totale": 10646085,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -946,8 +946,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-lettres-dal-dhal.json",
-   "taille": 3094,
-   "empreinte": "576896817715fc39"
+   "taille": 3073,
+   "empreinte": "213439365d7370a5"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-ha-waw-ya.json",
@@ -956,8 +956,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-lettres-jim-ha-kha.json",
-   "taille": 3155,
-   "empreinte": "2ae7eead20b3466a"
+   "taille": 3165,
+   "empreinte": "6f88c8c6b5c90fff"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-kaf-lam-mim-nun.json",
@@ -966,8 +966,8 @@
   },
   {
    "chemin": "assets/lessons/arabe-lettres-ra-zay-sin-shin.json",
-   "taille": 3276,
-   "empreinte": "739cd2f1bfc9ee78"
+   "taille": 3274,
+   "empreinte": "f04dee103b4a7e9c"
   },
   {
    "chemin": "assets/lessons/arabe-lettres-sad-dad-ta-dha.json",
@@ -1031,8 +1031,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-aider-maison.json",
-   "taille": 3680,
-   "empreinte": "efa251b854849c2a"
+   "taille": 3212,
+   "empreinte": "35cb28387025b2dc"
   },
   {
    "chemin": "assets/lessons/bon-caractere-aider-pauvres.json",
@@ -1101,8 +1101,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-respecter-parents.json",
-   "taille": 3745,
-   "empreinte": "ea75e1758ececa94"
+   "taille": 3867,
+   "empreinte": "82181eae9e6e85fb"
   },
   {
    "chemin": "assets/lessons/bon-caractere-salam.json",
@@ -1136,8 +1136,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-falaq.json",
-   "taille": 3830,
-   "empreinte": "48786bdfca1a82c6"
+   "taille": 3370,
+   "empreinte": "c736550c8822dec7"
   },
   {
    "chemin": "assets/lessons/coran-al-fatiha.json",
@@ -1181,8 +1181,8 @@
   },
   {
    "chemin": "assets/lessons/coran-an-nas.json",
-   "taille": 4134,
-   "empreinte": "08d0ccd4a6682be1"
+   "taille": 4232,
+   "empreinte": "b6d0934a0d8b6ba4"
   },
   {
    "chemin": "assets/lessons/coran-an-nasr.json",
@@ -1211,8 +1211,8 @@
   },
   {
    "chemin": "assets/lessons/coran-ibrahim-pere.json",
-   "taille": 3317,
-   "empreinte": "d017cf28d7686ced"
+   "taille": 2923,
+   "empreinte": "44386402056f1803"
   },
   {
    "chemin": "assets/lessons/coran-issa-maryam.json",
@@ -1271,8 +1271,8 @@
   },
   {
    "chemin": "assets/lessons/creation-eau-vie.json",
-   "taille": 3804,
-   "empreinte": "c6494f44eb743a2b"
+   "taille": 3815,
+   "empreinte": "825741c7ee8a0b1d"
   },
   {
    "chemin": "assets/lessons/creation-fourmi-abeille.json",
@@ -1491,8 +1491,8 @@
   },
   {
    "chemin": "assets/lessons/sira-jeune-berger.json",
-   "taille": 4227,
-   "empreinte": "91355908208de78f"
+   "taille": 4222,
+   "empreinte": "3b7561b867ed75c2"
   },
   {
    "chemin": "assets/lessons/sira-khadija.json",

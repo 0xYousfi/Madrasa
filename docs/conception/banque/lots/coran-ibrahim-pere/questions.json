@@ -301,16 +301,16 @@
  "rattacher": {
   "coran-ibrahim-pere#q": {
    "faits": [
-    "fait-coran-ibrahim-pere-07",
-    "fait-coran-ibrahim-pere-09"
+    "fait-coran-ibrahim-pere-11",
+    "fait-coran-ibrahim-pere-07"
    ],
-   "type": "parole"
+   "type": "situation"
   },
   "coran-ibrahim-pere#r1": {
    "faits": [
     "fait-coran-ibrahim-pere-03"
    ],
-   "type": "parole"
+   "type": "vrai-faux"
   },
   "coran-ibrahim-pere#r2": {
    "faits": [

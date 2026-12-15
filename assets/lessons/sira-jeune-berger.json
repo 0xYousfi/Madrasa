@@ -75,9 +75,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Selon le Prophète ﷺ, aucun autre prophète n'a gardé de moutons.",
-      "vrai": false,
-      "feedback": "C'est faux : selon lui, tous les prophètes envoyés par Allah ont gardé des moutons."
+      "prompt": "Le Prophète ﷺ a dit que tous les prophètes envoyés par Allah ont gardé des moutons.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et lui aussi a gardé des moutons, à La Mecque."
     }
   ],
   "mission": "Aujourd'hui, prends soin d'une chose qu'on te confie : une plante à arroser, ton cartable, ou les courses avec Papa.",

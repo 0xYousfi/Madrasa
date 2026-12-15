@@ -572,7 +572,7 @@
       "faits": [
         "fait-bon-caractere-aider-maison-04"
       ],
-      "type": "quoi"
+      "type": "vrai-faux"
     },
     "bon-caractere-aider-maison#r2": {
       "faits": [

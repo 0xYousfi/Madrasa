@@ -704,7 +704,7 @@ def plan_ibrahim(film):
          ['10', '11', '12', '13'], 1.6, 1.4, dict(top=True)),
         ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Même en colère, je parle avec douceur.', color=VIOLET, bg=(LAV, 0xF8F4FF)),
          ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', lambda c, t, d, m: question_card(c, t, ["Le père d'Ibrahim se fâche très fort.", 'Que lui répond Ibrahim ?'], fig(INES)),
+        ('07_question', lambda c, t, d, m: question_card(c, t, ["Quelqu'un se fâche très fort contre toi.", 'Que peux-tu répondre,', 'comme Ibrahim à son père ?'], fig(INES)),
          ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

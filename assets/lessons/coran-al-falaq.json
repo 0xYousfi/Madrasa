@@ -52,26 +52,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Dans al-Falaq, contre quoi demande-t-on la protection d'Allah ?",
-      "choices": [
-        {
-          "text": "Contre la grosse chaleur de l'été",
-          "correct": false,
-          "feedback": "Ce n'est pas dans la sourate. Pense au moment où tu as peur du noir…"
-        },
-        {
-          "text": "Contre le mal de la nuit très noire",
-          "correct": true,
-          "feedback": "Oui ! Et contre le mal de celui qui est jaloux."
-        },
-        {
-          "text": "Contre le grand froid de l'hiver",
-          "correct": false,
-          "feedback": "Ce n'est pas dans la sourate. Pense au moment où tu as peur du noir…"
-        }
-      ]
+      "prompt": "La nuit devient très noire. Avec al-Falaq, on demande à Allah de nous protéger de son mal.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et le Seigneur de l'aube fait venir la lumière du matin."
     },
     {
       "type": "vrai_faux",
