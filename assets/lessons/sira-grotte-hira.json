@@ -35,22 +35,17 @@
     }
   ],
   "question": {
-    "prompt": "Dans la grotte, quel est le premier mot que Jibril a dit au Prophète ﷺ ?",
+    "prompt": "Dans la grotte, le premier mot de Jibril au Prophète ﷺ a été : « Lis ! » Est-ce vrai ?",
     "choices": [
       {
-        "text": "« Prie ! »",
-        "correct": false,
-        "feedback": "La prière est venue plus tard. Souviens-toi de sa réponse : je ne sais pas… quoi ?"
-      },
-      {
-        "text": "« Lis ! »",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Puis Jibril a récité : Lis, au nom de ton Seigneur qui a créé."
       },
       {
-        "text": "« Écoute ! »",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Ce n'est pas ce mot-là. Il a répondu : je ne sais pas lire. Quel mot avait-il entendu ?"
+        "feedback": "Souviens-toi de sa réponse : je ne sais pas lire. Quel mot avait-il entendu ?"
       }
     ]
   },
@@ -73,14 +68,14 @@
         {
           "text": "Vingt-cinq ans",
           "correct": false,
-          "feedback": "Ça, c'est son mariage avec Khadija ! Et Hira ?"
+          "feedback": "Il était plus grand. Quel âge avait-il, dans la grotte de Hira ?"
         }
       ]
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Khadija a rassuré le Prophète ﷺ : tu aides les faibles, Allah ne t'humiliera jamais.",
+      "prompt": "Khadija a dit au Prophète ﷺ : tu aides les faibles, Allah ne t'humiliera jamais.",
       "vrai": true,
       "feedback": "C'est vrai : elle lui a rappelé tout le bien qu'il faisait."
     }

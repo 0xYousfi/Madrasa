@@ -102,9 +102,9 @@ def main():
             f'({q(id_)}, {q(lec)}, {q(reserve)}, {q(atelier)}, {q(t)}, {difficulte}, {q(enonce)}, {q(affiche)}, {q(vrai)}, '
             f"{tableau(etapes) if etapes else 'null'}, {q(retour)}, {q(fait)}, 'appli') on conflict (id) do "
             + ("update set difficulte = excluded.difficulte, enonce = excluded.enonce, affiche = excluded.affiche, "
-               "vrai = excluded.vrai, etapes = excluded.etapes, retour = excluded.retour "
+               "vrai = coalesce(excluded.vrai, questions.vrai), etapes = excluded.etapes, retour = excluded.retour "
                "where (questions.difficulte, questions.enonce, questions.affiche, questions.vrai, questions.etapes, questions.retour) "
-               "is distinct from (excluded.difficulte, excluded.enonce, excluded.affiche, excluded.vrai, excluded.etapes, excluded.retour);"
+               "is distinct from (excluded.difficulte, excluded.enonce, excluded.affiche, coalesce(excluded.vrai, questions.vrai), excluded.etapes, excluded.retour);"
                if MAJ else 'nothing;'))
         vus.append(id_)
         if MAJ:

@@ -35,54 +35,39 @@
     }
   ],
   "question": {
-    "prompt": "D'après le Prophète ﷺ, à qui raconte-t-on un beau rêve ?",
+    "prompt": "Ce matin, tu te souviens d'un beau rêve. À qui le racontes-tu ?",
     "choices": [
       {
-        "text": "À ceux qu'on aime",
+        "text": "À quelqu'un que j'aime",
         "correct": true,
-        "feedback": "Oui ! Un beau rêve vient d'Allah : on le raconte à ceux qu'on aime."
+        "feedback": "Oui ! Le Prophète ﷺ a dit : un beau rêve se raconte à ceux qu'on aime."
       },
       {
-        "text": "À des gens qu'on ne connaît pas",
+        "text": "À un inconnu dans la rue",
         "correct": false,
-        "feedback": "Le Prophète ﷺ a dit de bien choisir à qui le raconter. À qui ?"
+        "feedback": "Le Prophète ﷺ a dit de bien choisir. À qui le raconte-t-on ?"
       },
       {
-        "text": "À personne : on le garde",
+        "text": "À n'importe qui",
         "correct": false,
-        "feedback": "On peut le raconter ! Mais pas à n'importe qui : à qui ?"
+        "feedback": "Pas à n'importe qui ! À qui raconte-t-on un beau rêve ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Dans son rêve, Youssouf a vu des choses se prosterner devant lui. Lesquelles ?",
-      "choices": [
-        {
-          "text": "Onze étoiles, le soleil et la lune",
-          "correct": true,
-          "feedback": "Oui ! Un beau rêve, un signe d'Allah."
-        },
-        {
-          "text": "Des arbres, des montagnes et la mer",
-          "correct": false,
-          "feedback": "Pas sur la terre : regarde plutôt vers le ciel. Qu'a-t-il vu ?"
-        },
-        {
-          "text": "Des oiseaux, des moutons et des chameaux",
-          "correct": false,
-          "feedback": "Pas des animaux : regarde plutôt vers le ciel. Qu'a-t-il vu ?"
-        }
-      ]
+      "prompt": "Youssouf a rêvé : onze étoiles, le soleil et la lune se prosternaient devant lui.",
+      "vrai": true,
+      "feedback": "C'est vrai. Un rêve étonnant : un signe d'Allah."
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Ya'qoub a dit à Youssouf de raconter son rêve à ses frères.",
-      "vrai": false,
-      "feedback": "C'est faux : il lui a dit de ne pas le raconter à ses frères."
+      "prompt": "Ya'qoub a dit à son fils : « ne raconte pas ta vision à tes frères ».",
+      "vrai": true,
+      "feedback": "C'est vrai. Ya'qoub lui a dit de garder son rêve."
     }
   ],
   "mission": "Demain matin, raconte un beau rêve à un parent. Et si un mauvais rêve te réveille, demande la protection d'Allah.",

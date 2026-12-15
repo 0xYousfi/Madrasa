@@ -16,10 +16,9 @@ Iman : croire aux livres envoyés par Allah.
 - **Valeur :** Iman, croire aux livres envoyés par Allah.
 - **Situation :** {enfant}, à la bibliothèque, avec Maman, tu regardes les livres. Tu te demandes : et le Coran, qui l'a écrit ?
 - **Histoire :** Allah a envoyé des messagers pour guider les gens. À certains, Il a donné un livre. À Moussa, Il a donné la Tawrat. À Dawoud, le Zabour. À 'Issa, l'Injil. Et au Prophète Muhammad ﷺ ? Le Coran, le dernier livre. L'ange Jibril l'apportait, petit à petit, verset après verset. Et Allah dit dans le Coran que c'est Lui qui le garde. Personne ne peut le changer. Croire aux livres d'Allah fait partie de notre foi. Allah a envoyé des livres : le dernier, c'est le Coran.
-- **Question :** « Quel livre le Prophète Muhammad ﷺ a-t-il reçu ? »
-  - La Tawrat (faux)
-  - **Le Coran (bonne réponse)**
-  - L'Injil (faux)
+- **Question :** « Allah a donné le Coran au Prophète Muhammad ﷺ. Est-ce vrai ? »
+  - **C'est vrai (bonne réponse)**
+  - C'est faux (faux)
 - **Mission :** Aujourd'hui, redis à un parent les quatre livres, et à qui Allah les a donnés.
 - **Conseil aux parents :** Montrez-lui le Coran de la maison et l'endroit où on le range avec soin. Jeu des paires à l'oral : vous dites « Moussa », il répond « la Tawrat ». La leçon prolonge celle des anges : Jibril apportait le Coran.
 - **Illustration :** Une étagère de livres, et un Coran posé sur un support en bois (aucun personnage).

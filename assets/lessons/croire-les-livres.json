@@ -50,47 +50,27 @@
     }
   ],
   "question": {
-    "prompt": "Quel livre le Prophète Muhammad ﷺ a-t-il reçu ?",
+    "prompt": "Allah a donné le Coran au Prophète Muhammad ﷺ. Est-ce vrai ?",
     "choices": [
       {
-        "text": "La Tawrat",
-        "correct": false,
-        "feedback": "La Tawrat a été donnée à Moussa. Et au dernier Prophète ﷺ ?"
-      },
-      {
-        "text": "Le Coran",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Le Coran, le dernier livre, qu'Allah garde."
       },
       {
-        "text": "L'Injil",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "L'Injil a été donné à 'Issa. Cherche le dernier livre !"
+        "feedback": "Écoute encore l'histoire : quel livre le Prophète ﷺ a-t-il reçu ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Quel prophète a reçu le Zabour ?",
-      "choices": [
-        {
-          "text": "Moussa",
-          "correct": false,
-          "feedback": "Moussa a reçu la Tawrat. Le Zabour, c'est pour un autre prophète : lequel ?"
-        },
-        {
-          "text": "Dawoud",
-          "correct": true,
-          "feedback": "Oui ! À Dawoud le Zabour, à Moussa la Tawrat, à 'Issa l'Injil."
-        },
-        {
-          "text": "'Issa",
-          "correct": false,
-          "feedback": "'Issa a reçu l'Injil. Et le Zabour ?"
-        }
-      ]
+      "prompt": "Allah a donné le Zabour à Dawoud.",
+      "vrai": true,
+      "feedback": "C'est vrai. À Dawoud le Zabour, à Moussa la Tawrat, à 'Issa l'Injil."
     },
     {
       "type": "vrai_faux",

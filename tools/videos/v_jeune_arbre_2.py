@@ -257,7 +257,7 @@ def plan_kaaba(film):
         ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Je fais de mon mieux, et je demande à Allah d\'accepter.',
                                                   color=VIOLET, bg=(LAV, 0xF8F4FF), arabic='رَبَّنَا تَقَبَّلْ مِنَّا'),
          ['12'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', lambda c, t, d, m: question_card(c, t, ['Que demandaient Ibrahim et Ismaïl', 'en bâtissant la Kaaba ?'],
+        ('07_question', lambda c, t, d, m: question_card(c, t, ['Tu as fini d\'aider Papa.', 'Que peux-tu demander à Allah,', 'comme Ibrahim et Ismaïl ?'],
                                                          fig(ELIAS)), ['13'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

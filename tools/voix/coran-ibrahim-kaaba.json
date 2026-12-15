@@ -187,11 +187,20 @@
     },
     {
       "id": "13",
-      "ecrit": "Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ?",
+      "ecrit": "Tu as fini d'aider Papa. Que peux-tu demander à Allah, comme Ibrahim et Ismaïl ?",
       "dit": [
         [
           "fr",
-          "Que demandaient"
+          "Tu as fini d'aider Papa. Que peux-tu demander à"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          ", comme"
         ],
         [
           "enreg",
@@ -206,15 +215,6 @@
           "enreg",
           "ismail",
           "Ismaïl"
-        ],
-        [
-          "fr",
-          "en bâtissant la"
-        ],
-        [
-          "enreg",
-          "kaaba",
-          "Kaaba"
         ],
         [
           "fr",

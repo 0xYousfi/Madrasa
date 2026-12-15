@@ -374,7 +374,7 @@ def plan_youssouf(film):
                                                         turn=ease(clamp01((t - (m['13'][0] if '13' in m else d)) / 0.8))),
          ['12', '13'], 0.6, 1.0, dict(top=True)),
         ('07_retenir', R('Un beau rêve se raconte à ceux qu\'on aime.', VIOLET, (LAV, 0xF8F4FF)), ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('08_question', Q(['D\'après le Prophète ﷺ,', 'à qui raconte-t-on un beau rêve ?'], INES), ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
+        ('08_question', Q(['Ce matin, tu te souviens d\'un beau rêve.', 'À qui le racontes-tu ?'], INES), ['15'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 
 
@@ -438,7 +438,7 @@ def plan_hira(film):
         ('04_versets', alaq_text, ['09', '10'], 0.6, 1.0, dict(top=True)),
         ('05_khadija', house, ['11', '12', '13', '14'], 0.6, 1.0, dict(top=True)),
         ('06_retenir', R('Le Coran a commencé par un mot : lis !', SIRA, SIRA_BG, 'اقْرَأْ'), ['15'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', Q(['Dans la grotte, quel est le premier mot', 'que Jibril a dit au Prophète ﷺ ?'], SAMI), ['16'], 0.5, 2.2,
+        ('07_question', Q(['Dans la grotte, le premier mot de Jibril', 'au Prophète ﷺ a été : « Lis ! »', 'Est-ce vrai ?'], SAMI), ['16'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

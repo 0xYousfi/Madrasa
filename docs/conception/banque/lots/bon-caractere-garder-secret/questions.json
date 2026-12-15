@@ -554,7 +554,7 @@
    "faits": [
     "fait-bon-caractere-garder-secret-06"
    ],
-   "type": "parole"
+   "type": "vrai-faux"
   },
   "bon-caractere-garder-secret#r2": {
    "faits": [

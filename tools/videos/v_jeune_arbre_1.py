@@ -124,7 +124,7 @@ def plan_livres(film):
         ('05_garde', book_light, ['10', '11', '12'], 0.6, 1.0, dict(top=True)),
         ('06_retenir', lambda c, t, d, m: refrain(c, t, 'Allah a envoyé des livres : le dernier, c\'est le Coran.', color=FOI,
                                                   bg=FOI_BG, arabic='القُرْآن'), ['13'], 0.6, 1.8, dict(no_caption=True)),
-        ('07_question', lambda c, t, d, m: question_card(c, t, ['Quel livre le Prophète', 'Muhammad ﷺ a-t-il reçu ?'],
+        ('07_question', lambda c, t, d, m: question_card(c, t, ['Allah a donné le Coran', 'au Prophète Muhammad ﷺ.', 'Est-ce vrai ?'],
                                                          fig(LINA)), ['14'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 

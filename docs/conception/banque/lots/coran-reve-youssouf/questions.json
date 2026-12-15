@@ -1,306 +1,307 @@
 {
-  "questions": [
+ "questions": [
+  {
+   "id": "coran-reve-youssouf#b01",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Youssouf était le fils de Ya'qoub.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Youssouf a raconté son rêve à son père, Ya'qoub.",
+   "fait_principal": "fait-coran-reve-youssouf-01",
+   "faits": [
+    "fait-coran-reve-youssouf-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b02",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Youssouf a raconté son rêve à son père.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a dit à son père ce qu'il avait vu.",
+   "fait_principal": "fait-coran-reve-youssouf-04",
+   "faits": [
+    "fait-coran-reve-youssouf-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b03",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Youssouf a rêvé : onze étoiles, le soleil et la lune se prosternaient devant lui.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un rêve étonnant : un signe d'Allah.",
+   "fait_principal": "fait-coran-reve-youssouf-02",
+   "faits": [
+    "fait-coran-reve-youssouf-02",
+    "fait-coran-reve-youssouf-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b04",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 2,
+   "enonce": "Dans le rêve de Youssouf, combien d'étoiles y avait-il ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-reve-youssouf-02",
+   "faits": [
+    "fait-coran-reve-youssouf-02"
+   ],
+   "reponses": [
     {
-      "id": "coran-reve-youssouf#b01",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 1,
-      "enonce": "Youssouf était le fils de Ya'qoub.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Youssouf a raconté son rêve à son père, Ya'qoub.",
-      "fait_principal": "fait-coran-reve-youssouf-01",
-      "faits": [
-        "fait-coran-reve-youssouf-01"
-      ],
-      "reponses": []
+     "texte": "Onze",
+     "correcte": true,
+     "retour": "Oui ! Onze étoiles, avec le soleil et la lune."
     },
     {
-      "id": "coran-reve-youssouf#b02",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 1,
-      "enonce": "Youssouf a raconté son rêve à son père.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Il a dit à son père ce qu'il avait vu.",
-      "fait_principal": "fait-coran-reve-youssouf-04",
-      "faits": [
-        "fait-coran-reve-youssouf-04"
-      ],
-      "reponses": []
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Un peu plus que sept. Combien d'étoiles a-t-il vues ?"
     },
     {
-      "id": "coran-reve-youssouf#b03",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 2,
-      "enonce": "Youssouf a rêvé : onze étoiles, le soleil et la lune se prosternaient devant lui.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Un rêve étonnant : un signe d'Allah.",
-      "fait_principal": "fait-coran-reve-youssouf-02",
-      "faits": [
-        "fait-coran-reve-youssouf-02",
-        "fait-coran-reve-youssouf-03"
-      ],
-      "reponses": []
+     "texte": "Dix",
+     "correcte": false,
+     "retour": "Presque ! Une de plus que dix."
     },
     {
-      "id": "coran-reve-youssouf#b04",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "combien",
-      "difficulte": 2,
-      "enonce": "Dans le rêve de Youssouf, combien d'étoiles y avait-il ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-reve-youssouf-02",
-      "faits": [
-        "fait-coran-reve-youssouf-02"
-      ],
-      "reponses": [
-        {
-          "texte": "Onze",
-          "correcte": true,
-          "retour": "Oui ! Onze étoiles, avec le soleil et la lune."
-        },
-        {
-          "texte": "Sept",
-          "correcte": false,
-          "retour": "Un peu plus que sept. Combien d'étoiles a-t-il vues ?"
-        },
-        {
-          "texte": "Dix",
-          "correcte": false,
-          "retour": "Presque ! Une de plus que dix."
-        },
-        {
-          "texte": "Douze",
-          "correcte": false,
-          "retour": "Presque ! Une de moins que douze."
-        },
-        {
-          "texte": "Cinq",
-          "correcte": false,
-          "retour": "Plus que cinq. Combien d'étoiles a-t-il vues ?"
-        },
-        {
-          "texte": "Trois",
-          "correcte": false,
-          "retour": "Bien plus que trois. Combien d'étoiles a-t-il vues ?"
-        }
-      ]
+     "texte": "Douze",
+     "correcte": false,
+     "retour": "Presque ! Une de moins que douze."
     },
     {
-      "id": "coran-reve-youssouf#b05",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 3,
-      "enonce": "Ya'qoub a dit à Youssouf qu'Allah allait le choisir.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Ce beau rêve était un signe d'Allah pour Youssouf.",
-      "fait_principal": "fait-coran-reve-youssouf-06",
-      "faits": [
-        "fait-coran-reve-youssouf-06"
-      ],
-      "reponses": []
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Plus que cinq. Combien d'étoiles a-t-il vues ?"
     },
     {
-      "id": "coran-reve-youssouf#b06",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 3,
-      "enonce": "Le rêve de Youssouf annonçait un haut rang pour lui.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Un beau rêve, un signe d'Allah pour Youssouf.",
-      "fait_principal": "fait-coran-reve-youssouf-07",
-      "faits": [
-        "fait-coran-reve-youssouf-07"
-      ],
-      "reponses": []
-    },
-    {
-      "id": "coran-reve-youssouf#b07",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 1,
-      "enonce": "Une sourate du Coran porte le nom de Youssouf.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Toute son histoire est dans la sourate Youssouf.",
-      "fait_principal": "fait-coran-reve-youssouf-08",
-      "faits": [
-        "fait-coran-reve-youssouf-08"
-      ],
-      "reponses": []
-    },
-    {
-      "id": "coran-reve-youssouf#b08",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 2,
-      "enonce": "Le Prophète ﷺ a dit qu'un beau rêve vient d'Allah.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Un beau rêve vient d'Allah.",
-      "fait_principal": "fait-coran-reve-youssouf-09",
-      "faits": [
-        "fait-coran-reve-youssouf-09"
-      ],
-      "reponses": []
-    },
-    {
-      "id": "coran-reve-youssouf#b09",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 2,
-      "enonce": "Le Prophète ﷺ a enseigné : un beau rêve se raconte à ceux qu'on aime.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. On le raconte à ceux qu'on aime.",
-      "fait_principal": "fait-coran-reve-youssouf-10",
-      "faits": [
-        "fait-coran-reve-youssouf-10"
-      ],
-      "reponses": []
-    },
-    {
-      "id": "coran-reve-youssouf#b10",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "situation",
-      "difficulte": 2,
-      "enonce": "Un mauvais rêve te réveille la nuit. Que fais-tu d'abord ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-reve-youssouf-11",
-      "faits": [
-        "fait-coran-reve-youssouf-11"
-      ],
-      "reponses": [
-        {
-          "texte": "Je demande à Allah de me protéger.",
-          "correcte": true,
-          "retour": "Bravo ! Après un mauvais rêve, on demande à Allah de nous protéger."
-        },
-        {
-          "texte": "Je regarde un dessin animé.",
-          "correcte": false,
-          "retour": "L'écran ne t'aide pas à te rendormir. Que demandes-tu à Allah ?"
-        },
-        {
-          "texte": "Je garde les yeux ouverts jusqu'au matin.",
-          "correcte": false,
-          "retour": "Tu as besoin de dormir. Que peux-tu demander à Allah ?"
-        },
-        {
-          "texte": "Je raconte mon mauvais rêve à tout le monde.",
-          "correcte": false,
-          "retour": "Pas besoin de le raconter. Que demandes-tu à Allah ?"
-        },
-        {
-          "texte": "J'allume toutes les lumières de la maison.",
-          "correcte": false,
-          "retour": "Toute la maison se réveillerait. Que demandes-tu d'abord à Allah ?"
-        },
-        {
-          "texte": "Je vais jouer dans le salon.",
-          "correcte": false,
-          "retour": "Ce n'est pas l'heure de jouer. Que demandes-tu à Allah ?"
-        }
-      ]
-    },
-    {
-      "id": "coran-reve-youssouf#b11",
-      "lecon": "coran-reve-youssouf",
-      "reserve": "revision",
-      "type": "situation",
-      "difficulte": 3,
-      "enonce": "Tu as demandé à Allah de te protéger d'un mauvais rêve. Et ensuite ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-reve-youssouf-12",
-      "faits": [
-        "fait-coran-reve-youssouf-12"
-      ],
-      "reponses": [
-        {
-          "texte": "Je me tourne de l'autre côté.",
-          "correcte": true,
-          "retour": "Bravo ! Tu te tournes de l'autre côté, et tu te rendors."
-        },
-        {
-          "texte": "Je me lève pour jouer.",
-          "correcte": false,
-          "retour": "C'est encore la nuit. Que fais-tu dans ton lit ?"
-        },
-        {
-          "texte": "Je vais manger un goûter.",
-          "correcte": false,
-          "retour": "Ce n'est pas l'heure du goûter. Que fais-tu dans ton lit ?"
-        },
-        {
-          "texte": "Je cours dans le couloir.",
-          "correcte": false,
-          "retour": "Tout le monde dort. Que fais-tu dans ton lit ?"
-        },
-        {
-          "texte": "J'allume la télévision.",
-          "correcte": false,
-          "retour": "L'écran ne t'aide pas à dormir. Que fais-tu dans ton lit ?"
-        },
-        {
-          "texte": "Je chante très fort.",
-          "correcte": false,
-          "retour": "Tu réveillerais tout le monde. Que fais-tu dans ton lit ?"
-        }
-      ]
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "Bien plus que trois. Combien d'étoiles a-t-il vues ?"
     }
-  ],
-  "rattacher": {
-    "coran-reve-youssouf#q": {
-      "faits": [
-        "fait-coran-reve-youssouf-10"
-      ],
-      "type": "quoi"
+   ]
+  },
+  {
+   "id": "coran-reve-youssouf#b05",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Ya'qoub a dit à Youssouf qu'Allah allait le choisir.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ce beau rêve était un signe d'Allah pour Youssouf.",
+   "fait_principal": "fait-coran-reve-youssouf-06",
+   "faits": [
+    "fait-coran-reve-youssouf-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b06",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le rêve de Youssouf annonçait un haut rang pour lui.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un beau rêve, un signe d'Allah pour Youssouf.",
+   "fait_principal": "fait-coran-reve-youssouf-07",
+   "faits": [
+    "fait-coran-reve-youssouf-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b07",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Une sourate du Coran porte le nom de Youssouf.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Toute son histoire est dans la sourate Youssouf.",
+   "fait_principal": "fait-coran-reve-youssouf-08",
+   "faits": [
+    "fait-coran-reve-youssouf-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b08",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a dit qu'un beau rêve vient d'Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un beau rêve vient d'Allah.",
+   "fait_principal": "fait-coran-reve-youssouf-09",
+   "faits": [
+    "fait-coran-reve-youssouf-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b09",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a enseigné : un beau rêve se raconte à ceux qu'on aime.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. On le raconte à ceux qu'on aime.",
+   "fait_principal": "fait-coran-reve-youssouf-10",
+   "faits": [
+    "fait-coran-reve-youssouf-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-reve-youssouf#b10",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un mauvais rêve te réveille la nuit. Que fais-tu d'abord ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-reve-youssouf-11",
+   "faits": [
+    "fait-coran-reve-youssouf-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je demande à Allah de me protéger.",
+     "correcte": true,
+     "retour": "Bravo ! Après un mauvais rêve, on demande à Allah de nous protéger."
     },
-    "coran-reve-youssouf#r1": {
-      "faits": [
-        "fait-coran-reve-youssouf-02",
-        "fait-coran-reve-youssouf-03"
-      ],
-      "type": "quoi"
+    {
+     "texte": "Je regarde un dessin animé.",
+     "correcte": false,
+     "retour": "L'écran ne t'aide pas à te rendormir. Que demandes-tu à Allah ?"
     },
-    "coran-reve-youssouf#r2": {
-      "faits": [
-        "fait-coran-reve-youssouf-05"
-      ],
-      "type": "vrai-faux"
+    {
+     "texte": "Je garde les yeux ouverts jusqu'au matin.",
+     "correcte": false,
+     "retour": "Tu as besoin de dormir. Que peux-tu demander à Allah ?"
+    },
+    {
+     "texte": "Je raconte mon mauvais rêve à tout le monde.",
+     "correcte": false,
+     "retour": "Pas besoin de le raconter. Que demandes-tu à Allah ?"
+    },
+    {
+     "texte": "J'allume toutes les lumières de la maison.",
+     "correcte": false,
+     "retour": "Toute la maison se réveillerait. Que demandes-tu d'abord à Allah ?"
+    },
+    {
+     "texte": "Je vais jouer dans le salon.",
+     "correcte": false,
+     "retour": "Ce n'est pas l'heure de jouer. Que demandes-tu à Allah ?"
     }
+   ]
+  },
+  {
+   "id": "coran-reve-youssouf#b11",
+   "lecon": "coran-reve-youssouf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu as demandé à Allah de te protéger d'un mauvais rêve. Et ensuite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-reve-youssouf-12",
+   "faits": [
+    "fait-coran-reve-youssouf-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je me tourne de l'autre côté.",
+     "correcte": true,
+     "retour": "Bravo ! Tu te tournes de l'autre côté, et tu te rendors."
+    },
+    {
+     "texte": "Je me lève pour jouer.",
+     "correcte": false,
+     "retour": "C'est encore la nuit. Que fais-tu dans ton lit ?"
+    },
+    {
+     "texte": "Je vais manger un goûter.",
+     "correcte": false,
+     "retour": "Ce n'est pas l'heure du goûter. Que fais-tu dans ton lit ?"
+    },
+    {
+     "texte": "Je cours dans le couloir.",
+     "correcte": false,
+     "retour": "Tout le monde dort. Que fais-tu dans ton lit ?"
+    },
+    {
+     "texte": "J'allume la télévision.",
+     "correcte": false,
+     "retour": "L'écran ne t'aide pas à dormir. Que fais-tu dans ton lit ?"
+    },
+    {
+     "texte": "Je chante très fort.",
+     "correcte": false,
+     "retour": "Tu réveillerais tout le monde. Que fais-tu dans ton lit ?"
+    }
+   ]
   }
+ ],
+ "rattacher": {
+  "coran-reve-youssouf#q": {
+   "faits": [
+    "fait-coran-reve-youssouf-13",
+    "fait-coran-reve-youssouf-10"
+   ],
+   "type": "situation"
+  },
+  "coran-reve-youssouf#r1": {
+   "faits": [
+    "fait-coran-reve-youssouf-02",
+    "fait-coran-reve-youssouf-03"
+   ],
+   "type": "vrai-faux"
+  },
+  "coran-reve-youssouf#r2": {
+   "faits": [
+    "fait-coran-reve-youssouf-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
 }

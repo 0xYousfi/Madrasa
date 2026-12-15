@@ -28,7 +28,7 @@ from v_pousse_2 import PRAT, PRAT_BG, medina
 # ======================= Les lettres ع غ ف ق =======================
 # La lettre sans point, puis la même avec ses points (pris dans la police).
 VL.PAIR.update({'ayn': ('ع', 'ع'), 'ghayn': ('ع', 'غ'), 'fa': ('ڡ', 'ف'), 'qaf': ('ٯ', 'ق')})
-NAMES.update({'ayn': "'ayn", 'ghayn': 'ghayn', 'fa': 'fa', 'qaf': 'qaf'})
+NAMES.update({'ayn': 'ayn', 'ghayn': 'ghayn', 'fa': 'fa', 'qaf': 'qaf'})
 
 
 def grapes(c, t):

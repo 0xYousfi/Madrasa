@@ -56,26 +56,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Auprès d'Allah, les jambes de 'Abdallah ibn Mas'oud pèsent plus lourd que quoi ?",
-      "choices": [
-        {
-          "text": "La montagne d'Ouhoud",
-          "correct": true,
-          "feedback": "Oui ! Allah regarde nos cœurs et nos actions, pas nos corps."
-        },
-        {
-          "text": "Le plus gros rocher",
-          "correct": false,
-          "feedback": "Bien plus lourd qu'un rocher ! Le Prophète ﷺ a parlé d'une montagne : laquelle ?"
-        },
-        {
-          "text": "Un grand palmier",
-          "correct": false,
-          "feedback": "Bien plus lourd qu'un arbre ! Le Prophète ﷺ a parlé d'une montagne : laquelle ?"
-        }
-      ]
+      "prompt": "Des gens ont ri de 'Abdallah ibn Mas'oud. Le Prophète ﷺ a dit : auprès d'Allah, ses jambes pèsent plus lourd qu'Ouhoud.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Allah regarde nos cœurs et nos actions, pas nos corps."
     },
     {
       "type": "vrai_faux",

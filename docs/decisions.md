@@ -64,3 +64,12 @@ L'administrateur a accepté toutes les propositions de la page de relecture :
 - écriture de l'arabe : « djim », « djamal », « khoubz » ; « sin » et « chin » comme dans `assets/arabe/lettres.json` (le nom affiché de ج devient « djim » partout) ;
 - les écoutes qui demandent une vraie voix arabe attendent les enregistrements ;
 - au comité : les points listés dans les notes de chaque leçon.
+
+## 15 décembre 2026 — banque, étape 5 : relecture du niveau 3
+
+L'administrateur a approuvé toutes les propositions :
+- vingt et une questions des leçons réécrites (livres, prophètes, Ibrahim et la Kaaba, Youssouf, fourmi et abeille, al-Kawthar, al-Kafirun, Hira, Khadija, garder un secret, être juste, ne pas se moquer, invocation de la maison, ص ض ط ظ) ; six questions des lots retirées car elles prenaient la même place ; détail dans `docs/conception/banque/lots/corrections-niveau3.md` ;
+- Khadija : « On raconte que… » dès le premier élément venu d'Ibn Ishaq sans chaîne ;
+- l'abeille : « aux couleurs variées » (16:69) ; « ayn » et « inab » comme dans les fichiers de lettres ;
+- plus de 25 % de vrai-faux accepté, comme aux niveaux 1 et 2 ;
+- au comité : les points listés dans la page de relecture et les notes des lots.

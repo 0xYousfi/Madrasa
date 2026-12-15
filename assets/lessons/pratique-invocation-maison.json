@@ -56,26 +56,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "On dit le nom d'Allah en entrant chez soi. Que se passe-t-il alors ?",
-      "choices": [
-        {
-          "text": "Le Chaytane ne trouve pas de place chez nous",
-          "correct": true,
-          "feedback": "Oui ! Le Chaytane ne trouve pas de place pour la nuit."
-        },
-        {
-          "text": "On retrouve vite ses affaires perdues",
-          "correct": false,
-          "feedback": "Le Prophète ﷺ n'a pas parlé des affaires. Il a parlé de quelqu'un qui ne trouve pas de place : qui ?"
-        },
-        {
-          "text": "Les voisins viennent nous dire bonjour",
-          "correct": false,
-          "feedback": "Le Prophète ﷺ n'a pas parlé des voisins. Il a parlé de quelqu'un qui ne trouve pas de place : qui ?"
-        }
-      ]
+      "prompt": "En entrant, on dit le nom d'Allah. Alors le Chaytane ne trouve pas de place pour la nuit.",
+      "vrai": true,
+      "feedback": "C'est vrai : le Prophète ﷺ l'a dit. Alors, Bismillah en passant la porte !"
     },
     {
       "type": "vrai_faux",

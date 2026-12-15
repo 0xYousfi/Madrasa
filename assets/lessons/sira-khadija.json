@@ -16,7 +16,7 @@
     "illustration_alt": "Une caravane de chameaux chargés de marchandises dans le désert, vue de loin, sans personne"
   },
   "video": "sira-khadija",
-  "story": "À La Mecque vivait une femme respectée et riche : **Khadija**. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était **Muhammad** ﷺ. On raconte qu'elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. **La confiance se gagne en étant honnête.**",
+  "story": "À La Mecque vivait **Khadija**. On raconte que c'était une femme respectée et riche. Elle faisait du commerce, et envoyait ses marchandises très loin. Elle a entendu parler d'un jeune homme. Il disait la vérité, et on pouvait lui faire confiance. C'était **Muhammad** ﷺ. On raconte qu'elle lui a confié ses marchandises, pour un long voyage vers le Cham. Son serviteur, Maysara, partait avec lui. Le commerce a très bien marché. Au retour, Maysara a raconté à Khadija tout ce qu'il avait vu. Que va faire Khadija ? Elle lui a proposé de se marier avec elle. Il avait vingt-cinq ans. **La confiance se gagne en étant honnête.**",
   "sources": [
     {
       "type": "sira",
@@ -87,7 +87,7 @@
       "difficulte": 3,
       "prompt": "Avant d'être prophète, Muhammad ﷺ était déjà connu pour dire la vérité.",
       "vrai": true,
-      "feedback": "C'est vrai : à La Mecque, tous savaient qu'il disait la vérité."
+      "feedback": "C'est vrai : les gens de La Mecque ne trouvaient chez lui que la vérité."
     }
   ],
   "mission": "Aujourd'hui, si on te confie de l'argent ou un objet, rapporte-le en entier.",

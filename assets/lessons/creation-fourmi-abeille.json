@@ -16,7 +16,7 @@
     "illustration_alt": "Une file de fourmis sur le sol et une abeille sur une fleur, en gros plan"
   },
   "video": "creation-fourmi-abeille",
-  "story": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite **fourmi** l'a vue arriver. Elle a dit aux autres de rentrer vite chez elles, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'**abeille** ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, de toutes les couleurs. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. **Comme la fourmi et l'abeille, je pense aux autres.**",
+  "story": "Dans le Coran, une sourate s'appelle « Les fourmis », et une autre « Les abeilles » ! Un jour, l'armée du prophète Soulaymane passait. Une petite **fourmi** l'a vue arriver. Elle a dit aux autres de rentrer vite chez elles, pour ne pas être écrasées ! Soulaymane l'a entendue, et il a souri. Puis il a remercié Allah. Et l'**abeille** ? Allah lui a appris à faire sa maison dans les montagnes et les arbres. De son ventre sort le miel, aux couleurs variées. Le miel soigne les gens ! Qui pense aux autres, dans cette histoire ? La fourmi prévient, l'abeille donne. **Comme la fourmi et l'abeille, je pense aux autres.**",
   "sources": [
     {
       "type": "coran",
@@ -51,26 +51,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "D'après le Coran, où l'abeille fait-elle sa maison ?",
-      "choices": [
-        {
-          "text": "Dans les montagnes et les arbres",
-          "correct": true,
-          "feedback": "Oui ! Allah lui a appris à faire sa maison dans les montagnes et les arbres."
-        },
-        {
-          "text": "Sous la terre, comme les fourmis",
-          "correct": false,
-          "feedback": "Sous la terre, ce sont plutôt les fourmis. Et l'abeille, où Allah lui a-t-Il appris à vivre ?"
-        },
-        {
-          "text": "Au fond des rivières",
-          "correct": false,
-          "feedback": "L'abeille vole, elle ne vit pas dans l'eau. Où Allah lui a-t-Il appris à faire sa maison ?"
-        }
-      ]
+      "prompt": "Allah a appris à l'abeille où faire sa maison : montagnes et arbres.",
+      "vrai": true,
+      "feedback": "C'est vrai. Allah lui a appris où faire sa maison."
     },
     {
       "type": "vrai_faux",

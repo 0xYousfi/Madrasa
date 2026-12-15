@@ -52,26 +52,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Dans la sourate al-Kawthar, que demande Allah au Prophète ﷺ pour Le remercier ?",
-      "choices": [
-        {
-          "text": "De prier pour son Seigneur",
-          "correct": true,
-          "feedback": "Oui ! Allah lui a donné beaucoup : il Le remercie en priant."
-        },
-        {
-          "text": "De jeûner toute une journée",
-          "correct": false,
-          "feedback": "Le jeûne n'est pas dans cette sourate. Quand on reçoit beaucoup, comment remercie-t-on Allah ?"
-        },
-        {
-          "text": "De donner tous ses biens",
-          "correct": false,
-          "feedback": "Ce n'est pas dans cette sourate. Quand on reçoit beaucoup, comment remercie-t-on Allah ?"
-        }
-      ]
+      "prompt": "Dans la sourate al-Kawthar, Allah demande au Prophète ﷺ de prier pour son Seigneur.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Allah lui a donné beaucoup : il Le remercie en priant."
     },
     {
       "type": "vrai_faux",

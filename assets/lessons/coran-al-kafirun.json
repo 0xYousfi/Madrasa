@@ -77,7 +77,7 @@
           "feedback": "Oui ! On n'adore qu'Allah, sans mélange."
         },
         {
-          "text": "Au nom d'Allah, ar-Rahman, ar-Rahim",
+          "text": "Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux",
           "correct": false,
           "feedback": "Ça, c'est Bismillah, au début des sourates ! Et la fin d'al-Kafirun ?"
         }
@@ -86,9 +86,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La sourate al-Kafirun dit : j'adore ce que vous adorez.",
-      "vrai": false,
-      "feedback": "C'est faux : elle dit je n'adore pas ce que vous adorez. On n'adore qu'Allah."
+      "prompt": "La sourate al-Kafirun dit : « Je n’adore pas ce que vous adorez. »",
+      "vrai": true,
+      "feedback": "C'est vrai ! On n'adore qu'Allah, sans mélange."
     }
   ],
   "mission": "Ce soir, récite al-Kafirun avec un parent avant de dormir.",

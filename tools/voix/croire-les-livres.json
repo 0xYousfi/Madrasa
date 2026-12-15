@@ -219,11 +219,16 @@
     },
     {
       "id": "14",
-      "ecrit": "Quel livre le Prophète Muhammad ﷺ a-t-il reçu ?",
+      "ecrit": "Allah a donné le Coran au Prophète Muhammad ﷺ. Est-ce vrai ?",
       "dit": [
         [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
           "fr",
-          "Quel livre le Prophète"
+          "a donné le Coran au Prophète"
         ],
         [
           "enreg",
@@ -237,7 +242,7 @@
         ],
         [
           "fr",
-          "a-t-il reçu ?"
+          ". Est-ce vrai ?"
         ]
       ]
     }

@@ -442,7 +442,7 @@
    "faits": [
     "fait-bon-caractere-etre-juste-04"
    ],
-   "type": "parole"
+   "type": "vrai-faux"
   },
   "bon-caractere-etre-juste#r2": {
    "faits": [

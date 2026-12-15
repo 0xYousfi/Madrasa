@@ -189,11 +189,11 @@
     },
     {
       "id": "16",
-      "ecrit": "Dans la grotte, quel est le premier mot que Jibril a dit au Prophète ﷺ ?",
+      "ecrit": "Dans la grotte, le premier mot de Jibril au Prophète ﷺ a été : « Lis ! » Est-ce vrai ?",
       "dit": [
         [
           "fr",
-          "Dans la grotte, quel est le premier mot que"
+          "Dans la grotte, le premier mot de"
         ],
         [
           "enreg",
@@ -202,7 +202,7 @@
         ],
         [
           "fr",
-          "a dit au Prophète"
+          "au Prophète"
         ],
         [
           "enreg",
@@ -211,7 +211,7 @@
         ],
         [
           "fr",
-          "?"
+          "a été : Lis ! Est-ce vrai ?"
         ]
       ]
     }

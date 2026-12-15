@@ -1,356 +1,356 @@
 {
-  "questions": [
+ "questions": [
+  {
+   "id": "coran-ibrahim-kaaba#b01",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a montré à Ibrahim l'endroit où bâtir la Kaaba.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah lui a montré où bâtir Sa maison.",
+   "fait_principal": "fait-coran-ibrahim-kaaba-01",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b02",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Ibrahim et son fils Ismaïl ont bâti la Kaaba ensemble.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils ont travaillé ensemble, le père et le fils.",
+   "fait_principal": "fait-coran-ibrahim-kaaba-02",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b03",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Pendant la construction de la Kaaba, Ismaïl apportait les pierres.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ismaïl apportait les pierres, et Ibrahim bâtissait.",
+   "fait_principal": "fait-coran-ibrahim-kaaba-03",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-03",
+    "fait-coran-ibrahim-kaaba-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b04",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "En bâtissant, Ibrahim et Ismaïl disaient : « Ô notre Seigneur ! Accepte ceci de notre part ! »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils demandaient à Allah d'accepter leur travail.",
+   "fait_principal": "fait-coran-ibrahim-kaaba-06",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-06",
+    "fait-coran-ibrahim-kaaba-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b05",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans leur invocation, Ibrahim et Ismaïl ont dit qu'Allah entend tout et sait tout.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah entend tout, et Il sait tout.",
+   "fait_principal": "fait-coran-ibrahim-kaaba-07",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b06",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « Rabbana taqabbal minna » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-ibrahim-kaaba-09",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-09"
+   ],
+   "reponses": [
     {
-      "id": "coran-ibrahim-kaaba#b01",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 1,
-      "enonce": "Allah a montré à Ibrahim l'endroit où bâtir la Kaaba.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Allah lui a montré où bâtir Sa maison.",
-      "fait_principal": "fait-coran-ibrahim-kaaba-01",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-01"
-      ],
-      "reponses": []
+     "texte": "Ô notre Seigneur, accepte de notre part",
+     "correcte": true,
+     "retour": "Oui ! C'est l'invocation d'Ibrahim et d'Ismaïl."
     },
     {
-      "id": "coran-ibrahim-kaaba#b02",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 1,
-      "enonce": "Ibrahim et son fils Ismaïl ont bâti la Kaaba ensemble.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Ils ont travaillé ensemble, le père et le fils.",
-      "fait_principal": "fait-coran-ibrahim-kaaba-02",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-02"
-      ],
-      "reponses": []
+     "texte": "Au nom d'Allah",
+     "correcte": false,
+     "retour": "Au nom d'Allah, c'est « Bismillah ». Pense au mot « taqabbal » : accepte."
     },
     {
-      "id": "coran-ibrahim-kaaba#b03",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 2,
-      "enonce": "Pendant la construction de la Kaaba, Ismaïl apportait les pierres.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Ismaïl apportait les pierres, et Ibrahim bâtissait.",
-      "fait_principal": "fait-coran-ibrahim-kaaba-03",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-03",
-        "fait-coran-ibrahim-kaaba-04"
-      ],
-      "reponses": []
+     "texte": "Louange à Allah",
+     "correcte": false,
+     "retour": "Louange à Allah, c'est « al-hamdou lillah ». Pense au mot « taqabbal » : accepte."
     },
     {
-      "id": "coran-ibrahim-kaaba#b04",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 3,
-      "enonce": "En bâtissant, Ibrahim et Ismaïl disaient : « Ô notre Seigneur ! Accepte ceci de notre part ! »",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Ils demandaient à Allah d'accepter leur travail.",
-      "fait_principal": "fait-coran-ibrahim-kaaba-06",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-06",
-        "fait-coran-ibrahim-kaaba-08"
-      ],
-      "reponses": []
+     "texte": "Allah est le plus grand",
+     "correcte": false,
+     "retour": "C'est « Allahou akbar ». Pense au mot « taqabbal » : accepte."
     },
     {
-      "id": "coran-ibrahim-kaaba#b05",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "vrai-faux",
-      "difficulte": 3,
-      "enonce": "Dans leur invocation, Ibrahim et Ismaïl ont dit qu'Allah entend tout et sait tout.",
-      "affiche": null,
-      "vrai": true,
-      "etapes": null,
-      "retour": "C'est vrai. Allah entend tout, et Il sait tout.",
-      "fait_principal": "fait-coran-ibrahim-kaaba-07",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-07"
-      ],
-      "reponses": []
+     "texte": "Que la paix soit sur vous",
+     "correcte": false,
+     "retour": "C'est « as-salamou 'alaykoum ». Pense au mot « taqabbal » : accepte."
     },
     {
-      "id": "coran-ibrahim-kaaba#b06",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "sens",
-      "difficulte": 2,
-      "enonce": "Que veut dire « Rabbana taqabbal minna » ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-ibrahim-kaaba-09",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-09"
-      ],
-      "reponses": [
-        {
-          "texte": "Ô notre Seigneur, accepte de notre part",
-          "correcte": true,
-          "retour": "Oui ! C'est l'invocation d'Ibrahim et d'Ismaïl."
-        },
-        {
-          "texte": "Au nom d'Allah",
-          "correcte": false,
-          "retour": "Au nom d'Allah, c'est « Bismillah ». Pense au mot « taqabbal » : accepte."
-        },
-        {
-          "texte": "Louange à Allah",
-          "correcte": false,
-          "retour": "Louange à Allah, c'est « al-hamdou lillah ». Pense au mot « taqabbal » : accepte."
-        },
-        {
-          "texte": "Allah est le plus grand",
-          "correcte": false,
-          "retour": "C'est « Allahou akbar ». Pense au mot « taqabbal » : accepte."
-        },
-        {
-          "texte": "Que la paix soit sur vous",
-          "correcte": false,
-          "retour": "C'est « as-salamou 'alaykoum ». Pense au mot « taqabbal » : accepte."
-        },
-        {
-          "texte": "Gloire à Allah",
-          "correcte": false,
-          "retour": "C'est « soubhan Allah ». Pense au mot « taqabbal » : accepte."
-        }
-      ]
-    },
-    {
-      "id": "coran-ibrahim-kaaba#b07",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "situation",
-      "difficulte": 1,
-      "enonce": "Tu as aidé Papa à ranger le garage. Que peux-tu dire ensuite ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-ibrahim-kaaba-10",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-10",
-        "fait-coran-ibrahim-kaaba-09"
-      ],
-      "reponses": [
-        {
-          "texte": "« Rabbana taqabbal minna »",
-          "correcte": true,
-          "retour": "Bravo ! Tu demandes à Allah d'accepter ton travail."
-        },
-        {
-          "texte": "« Regarde comme je travaille bien ! »",
-          "correcte": false,
-          "retour": "Que disaient Ibrahim et Ismaïl en travaillant ?"
-        },
-        {
-          "texte": "« Maintenant, tu me dois un cadeau ! »",
-          "correcte": false,
-          "retour": "On n'aide pas pour un cadeau. Que peux-tu demander à Allah ?"
-        },
-        {
-          "texte": "« Dis à tout le monde que c'est moi ! »",
-          "correcte": false,
-          "retour": "Pas besoin que tout le monde le sache. Que peux-tu demander à Allah ?"
-        },
-        {
-          "texte": "« C'était trop long, je n'aide plus ! »",
-          "correcte": false,
-          "retour": "Tu as bien travaillé ! Que peux-tu demander à Allah, maintenant ?"
-        },
-        {
-          "texte": "« J'ai fait plus de travail que toi ! »",
-          "correcte": false,
-          "retour": "Ce n'est pas une course. Que disaient Ibrahim et Ismaïl ?"
-        }
-      ]
-    },
-    {
-      "id": "coran-ibrahim-kaaba#b08",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "situation",
-      "difficulte": 2,
-      "enonce": "Tu mets la table pour Mamie. Personne ne te regarde. Que fais-tu ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-ibrahim-kaaba-11",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-11",
-        "fait-coran-ibrahim-kaaba-12"
-      ],
-      "reponses": [
-        {
-          "texte": "Je fais de mon mieux quand même.",
-          "correcte": true,
-          "retour": "Bravo ! Tu fais de ton mieux, et tu demandes à Allah d'accepter."
-        },
-        {
-          "texte": "Je fais vite et n'importe comment.",
-          "correcte": false,
-          "retour": "Ton travail compte, même sans spectateur. Comment le fais-tu ?"
-        },
-        {
-          "texte": "J'arrête, puisque personne ne regarde.",
-          "correcte": false,
-          "retour": "Ibrahim et Ismaïl travaillaient pour Allah. Comment fais-tu ?"
-        },
-        {
-          "texte": "J'appelle tout le monde pour qu'on me regarde.",
-          "correcte": false,
-          "retour": "Pas besoin de spectateurs. Pour qui fais-tu ce travail ?"
-        },
-        {
-          "texte": "Je pose les assiettes en vrac.",
-          "correcte": false,
-          "retour": "Mamie sera contente si c'est bien fait. Comment fais-tu ?"
-        },
-        {
-          "texte": "J'attends que quelqu'un arrive pour commencer.",
-          "correcte": false,
-          "retour": "Tu peux commencer tout de suite. Comment fais-tu ?"
-        }
-      ]
-    },
-    {
-      "id": "coran-ibrahim-kaaba#b09",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "situation",
-      "difficulte": 3,
-      "enonce": "Tu as rangé ta chambre. Personne ne te dit bravo. Que fais-tu ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-ibrahim-kaaba-13",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-13",
-        "fait-coran-ibrahim-kaaba-08"
-      ],
-      "reponses": [
-        {
-          "texte": "Je demande à Allah d'accepter mon travail.",
-          "correcte": true,
-          "retour": "Bravo ! Comme Ibrahim et Ismaïl : « Rabbana taqabbal minna »."
-        },
-        {
-          "texte": "Je boude toute la soirée.",
-          "correcte": false,
-          "retour": "Pas de bravo ? Ce n'est pas grave. Qu'auraient demandé Ibrahim et Ismaïl ?"
-        },
-        {
-          "texte": "Je remets tout en désordre.",
-          "correcte": false,
-          "retour": "Ton beau travail serait perdu ! Que peux-tu demander à Allah ?"
-        },
-        {
-          "texte": "Je réclame un bravo à tout le monde.",
-          "correcte": false,
-          "retour": "Que demandaient Ibrahim et Ismaïl en travaillant ?"
-        },
-        {
-          "texte": "Je décide de ne plus jamais ranger.",
-          "correcte": false,
-          "retour": "Ton travail compte, même sans bravo. Que peux-tu demander à Allah ?"
-        },
-        {
-          "texte": "Je dis que ce n'est pas juste.",
-          "correcte": false,
-          "retour": "Ton travail compte quand même. Que peux-tu demander à Allah ?"
-        }
-      ]
-    },
-    {
-      "id": "coran-ibrahim-kaaba#b10",
-      "lecon": "coran-ibrahim-kaaba",
-      "reserve": "revision",
-      "type": "sens",
-      "difficulte": 1,
-      "enonce": "Dans l'histoire d'Ibrahim et d'Ismaïl, qu'est-ce que la Kaaba ?",
-      "affiche": null,
-      "vrai": null,
-      "etapes": null,
-      "retour": null,
-      "fait_principal": "fait-coran-ibrahim-kaaba-01",
-      "faits": [
-        "fait-coran-ibrahim-kaaba-01",
-        "fait-coran-ibrahim-kaaba-02"
-      ],
-      "reponses": [
-        {
-          "texte": "La maison d'Allah qu'ils ont bâtie",
-          "correcte": true,
-          "retour": "Oui ! Allah a montré à Ibrahim où bâtir Sa maison."
-        },
-        {
-          "texte": "Une montagne près de la vallée",
-          "correcte": false,
-          "retour": "Ce n'est pas une montagne : ils l'ont bâtie. Qu'est-ce que c'est ?"
-        },
-        {
-          "texte": "Un puits pour boire",
-          "correcte": false,
-          "retour": "Ce n'est pas un puits. Qu'ont-ils bâti, pierre après pierre ?"
-        },
-        {
-          "texte": "Une grotte dans la roche",
-          "correcte": false,
-          "retour": "Ce n'est pas une grotte : ils l'ont bâtie. Qu'est-ce que c'est ?"
-        },
-        {
-          "texte": "Un marché pour les voyageurs",
-          "correcte": false,
-          "retour": "Ce n'est pas un marché. Pour qui ont-ils bâti cette maison ?"
-        },
-        {
-          "texte": "Une tente dans le désert",
-          "correcte": false,
-          "retour": "Ce n'est pas une tente : elle est faite de pierres. Qu'est-ce que c'est ?"
-        }
-      ]
+     "texte": "Gloire à Allah",
+     "correcte": false,
+     "retour": "C'est « soubhan Allah ». Pense au mot « taqabbal » : accepte."
     }
-  ],
-  "rattacher": {
-    "coran-ibrahim-kaaba#q": {
-      "faits": [
-        "fait-coran-ibrahim-kaaba-08",
-        "fait-coran-ibrahim-kaaba-06"
-      ],
-      "type": "quoi"
+   ]
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b07",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as aidé Papa à ranger le garage. Que peux-tu dire ensuite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-ibrahim-kaaba-10",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-10",
+    "fait-coran-ibrahim-kaaba-09"
+   ],
+   "reponses": [
+    {
+     "texte": "« Rabbana taqabbal minna »",
+     "correcte": true,
+     "retour": "Bravo ! Tu demandes à Allah d'accepter ton travail."
     },
-    "coran-ibrahim-kaaba#r1": {
-      "faits": [
-        "fait-coran-ibrahim-kaaba-03"
-      ],
-      "type": "quoi"
+    {
+     "texte": "« Regarde comme je travaille bien ! »",
+     "correcte": false,
+     "retour": "Que disaient Ibrahim et Ismaïl en travaillant ?"
     },
-    "coran-ibrahim-kaaba#r2": {
-      "faits": [
-        "fait-coran-ibrahim-kaaba-05"
-      ],
-      "type": "vrai-faux"
+    {
+     "texte": "« Maintenant, tu me dois un cadeau ! »",
+     "correcte": false,
+     "retour": "On n'aide pas pour un cadeau. Que peux-tu demander à Allah ?"
+    },
+    {
+     "texte": "« Dis à tout le monde que c'est moi ! »",
+     "correcte": false,
+     "retour": "Pas besoin que tout le monde le sache. Que peux-tu demander à Allah ?"
+    },
+    {
+     "texte": "« C'était trop long, je n'aide plus ! »",
+     "correcte": false,
+     "retour": "Tu as bien travaillé ! Que peux-tu demander à Allah, maintenant ?"
+    },
+    {
+     "texte": "« J'ai fait plus de travail que toi ! »",
+     "correcte": false,
+     "retour": "Ce n'est pas une course. Que disaient Ibrahim et Ismaïl ?"
     }
+   ]
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b08",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu mets la table pour Mamie. Personne ne te regarde. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-ibrahim-kaaba-11",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-11",
+    "fait-coran-ibrahim-kaaba-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je fais de mon mieux quand même.",
+     "correcte": true,
+     "retour": "Bravo ! Tu fais de ton mieux, et tu demandes à Allah d'accepter."
+    },
+    {
+     "texte": "Je fais vite et n'importe comment.",
+     "correcte": false,
+     "retour": "Ton travail compte, même sans spectateur. Comment le fais-tu ?"
+    },
+    {
+     "texte": "J'arrête, puisque personne ne regarde.",
+     "correcte": false,
+     "retour": "Ibrahim et Ismaïl travaillaient pour Allah. Comment fais-tu ?"
+    },
+    {
+     "texte": "J'appelle tout le monde pour qu'on me regarde.",
+     "correcte": false,
+     "retour": "Pas besoin de spectateurs. Pour qui fais-tu ce travail ?"
+    },
+    {
+     "texte": "Je pose les assiettes en vrac.",
+     "correcte": false,
+     "retour": "Mamie sera contente si c'est bien fait. Comment fais-tu ?"
+    },
+    {
+     "texte": "J'attends que quelqu'un arrive pour commencer.",
+     "correcte": false,
+     "retour": "Tu peux commencer tout de suite. Comment fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b09",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu as rangé ta chambre. Personne ne te dit bravo. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-ibrahim-kaaba-13",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-13",
+    "fait-coran-ibrahim-kaaba-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je demande à Allah d'accepter mon travail.",
+     "correcte": true,
+     "retour": "Bravo ! Comme Ibrahim et Ismaïl : « Rabbana taqabbal minna »."
+    },
+    {
+     "texte": "Je boude toute la soirée.",
+     "correcte": false,
+     "retour": "Pas de bravo ? Ce n'est pas grave. Qu'auraient demandé Ibrahim et Ismaïl ?"
+    },
+    {
+     "texte": "Je remets tout en désordre.",
+     "correcte": false,
+     "retour": "Ton beau travail serait perdu ! Que peux-tu demander à Allah ?"
+    },
+    {
+     "texte": "Je réclame un bravo à tout le monde.",
+     "correcte": false,
+     "retour": "Que demandaient Ibrahim et Ismaïl en travaillant ?"
+    },
+    {
+     "texte": "Je décide de ne plus jamais ranger.",
+     "correcte": false,
+     "retour": "Ton travail compte, même sans bravo. Que peux-tu demander à Allah ?"
+    },
+    {
+     "texte": "Je dis que ce n'est pas juste.",
+     "correcte": false,
+     "retour": "Ton travail compte quand même. Que peux-tu demander à Allah ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-ibrahim-kaaba#b10",
+   "lecon": "coran-ibrahim-kaaba",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Dans l'histoire d'Ibrahim et d'Ismaïl, qu'est-ce que la Kaaba ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-ibrahim-kaaba-01",
+   "faits": [
+    "fait-coran-ibrahim-kaaba-01",
+    "fait-coran-ibrahim-kaaba-02"
+   ],
+   "reponses": [
+    {
+     "texte": "La maison d'Allah qu'ils ont bâtie",
+     "correcte": true,
+     "retour": "Oui ! Allah a montré à Ibrahim où bâtir Sa maison."
+    },
+    {
+     "texte": "Une montagne près de la vallée",
+     "correcte": false,
+     "retour": "Ce n'est pas une montagne : ils l'ont bâtie. Qu'est-ce que c'est ?"
+    },
+    {
+     "texte": "Un puits pour boire",
+     "correcte": false,
+     "retour": "Ce n'est pas un puits. Qu'ont-ils bâti, pierre après pierre ?"
+    },
+    {
+     "texte": "Une grotte dans la roche",
+     "correcte": false,
+     "retour": "Ce n'est pas une grotte : ils l'ont bâtie. Qu'est-ce que c'est ?"
+    },
+    {
+     "texte": "Un marché pour les voyageurs",
+     "correcte": false,
+     "retour": "Ce n'est pas un marché. Pour qui ont-ils bâti cette maison ?"
+    },
+    {
+     "texte": "Une tente dans le désert",
+     "correcte": false,
+     "retour": "Ce n'est pas une tente : elle est faite de pierres. Qu'est-ce que c'est ?"
+    }
+   ]
   }
+ ],
+ "rattacher": {
+  "coran-ibrahim-kaaba#q": {
+   "faits": [
+    "fait-coran-ibrahim-kaaba-12",
+    "fait-coran-ibrahim-kaaba-08"
+   ],
+   "type": "situation"
+  },
+  "coran-ibrahim-kaaba#r1": {
+   "faits": [
+    "fait-coran-ibrahim-kaaba-03"
+   ],
+   "type": "vrai-faux"
+  },
+  "coran-ibrahim-kaaba#r2": {
+   "faits": [
+    "fait-coran-ibrahim-kaaba-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
 }

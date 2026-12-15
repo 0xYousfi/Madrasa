@@ -35,47 +35,32 @@
     }
   ],
   "question": {
-    "prompt": "Que demandaient Ibrahim et Ismaïl en bâtissant la Kaaba ?",
+    "prompt": "Tu as fini d'aider Papa. Que peux-tu demander à Allah, comme Ibrahim et Ismaïl ?",
     "choices": [
       {
-        "text": "Qu'Allah leur envoie de la pluie",
-        "correct": false,
-        "feedback": "Leur invocation ne parlait pas de pluie. Elle parlait de leur travail : que demandaient-ils ?"
-      },
-      {
-        "text": "Qu'Allah rende les pierres légères",
-        "correct": false,
-        "feedback": "Leur invocation ne parlait pas des pierres. Elle parlait de leur travail : que demandaient-ils ?"
-      },
-      {
-        "text": "Qu'Allah accepte leur travail",
+        "text": "Qu'Il accepte mon travail",
         "correct": true,
-        "feedback": "Oui ! Ils disaient : « Ô notre Seigneur ! Accepte ceci de notre part ! » Ils ne voulaient pas de bravos."
+        "feedback": "Oui ! Comme eux : « Ô notre Seigneur ! Accepte ceci de notre part ! »"
+      },
+      {
+        "text": "Que tout le monde me dise bravo",
+        "correct": false,
+        "feedback": "Ibrahim et Ismaïl demandaient autre chose à Allah. Quoi ?"
+      },
+      {
+        "text": "Qu'on me donne un cadeau",
+        "correct": false,
+        "feedback": "Pense à l'invocation d'Ibrahim et d'Ismaïl. Que demandaient-ils ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Pendant que la Kaaba était bâtie, que faisait Ismaïl ?",
-      "choices": [
-        {
-          "text": "Il apportait les pierres",
-          "correct": true,
-          "feedback": "Oui ! Ismaïl apportait les pierres, et Ibrahim les posait, une par une."
-        },
-        {
-          "text": "Il posait les pierres",
-          "correct": false,
-          "feedback": "C'est Ibrahim qui posait les pierres. Et son fils, que faisait-il ?"
-        },
-        {
-          "text": "Il gardait les moutons",
-          "correct": false,
-          "feedback": "Ismaïl travaillait avec son père ! Que faisait-il ?"
-        }
-      ]
+      "prompt": "Pendant la construction de la Kaaba, Ismaïl apportait les pierres.",
+      "vrai": true,
+      "feedback": "C'est vrai. Ismaïl apportait les pierres, et Ibrahim bâtissait."
     },
     {
       "type": "vrai_faux",

@@ -14,14 +14,14 @@
   "situation": {
     "text": "{enfant}, dans ton imagier arabe, tu vois du raisin, un nuage, un éléphant, la lune.",
     "illustration": "lettres_ayn_ghayn_fa_qaf",
-    "illustration_alt": "Les lettres arabes 'ayn, ghayn, fa et qaf écrites en grand"
+    "illustration_alt": "Les lettres arabes ayn, ghayn, fa et qaf écrites en grand"
   },
-  "story": "Voici quatre nouvelles lettres. **ع** ('ayn) : un son qui vient du fond de la gorge. Comme dans **عِنَب** ('inab) : le raisin ! **غ** (ghayn) : la même, avec un point. Elle gratte un peu, comme le « r » de « rat ». Comme dans **غَيْمَة** (ghayma) : le nuage ! **ف** (fa) : une petite boucle et un point. Comme dans **فِيل** (fil) : l'éléphant ! **ق** (qaf) : une boucle plus ronde, et deux points. Comme dans **قَمَر** (qamar) : la lune ! **Un point pour fa, deux points pour qaf !**",
+  "story": "Voici quatre nouvelles lettres. **ع** (ayn) : un son qui vient du fond de la gorge. Comme dans **عِنَب** (inab) : le raisin ! **غ** (ghayn) : la même, avec un point. Elle gratte un peu, comme le « r » de « rat ». Comme dans **غَيْمَة** (ghayma) : le nuage ! **ف** (fa) : une petite boucle et un point. Comme dans **فِيل** (fil) : l'éléphant ! **ق** (qaf) : une boucle plus ronde, et deux points. Comme dans **قَمَر** (qamar) : la lune ! **Un point pour fa, deux points pour qaf !**",
   "sources": [
     {
       "type": "autre",
       "reference": "Alphabet arabe",
-      "note": "Leçon de langue : le nom, la forme et le son des lettres 'ayn, ghayn, fa et qaf. Prononciation de ع et de ق à faire vérifier par l'enseignant."
+      "note": "Leçon de langue : le nom, la forme et le son des lettres ayn, ghayn, fa et qaf. Prononciation de ع et de ق à faire vérifier par l'enseignant."
     }
   ],
   "question": {
@@ -40,7 +40,7 @@
       {
         "text": "عِنَب",
         "correct": false,
-        "feedback": "عِنَب ('inab), c'est le raisin : ع n'a pas de point. Cherche un seul point !"
+        "feedback": "عِنَب (inab), c'est le raisin : ع n'a pas de point. Cherche un seul point !"
       }
     ]
   },

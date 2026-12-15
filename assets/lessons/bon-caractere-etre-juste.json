@@ -51,26 +51,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Qu'a demandé le Prophète ﷺ au papa d'an-Nou'mane, venu avec son cadeau ?",
-      "choices": [
-        {
-          "text": "As-tu donné la même chose à tous tes enfants ?",
-          "correct": true,
-          "feedback": "Oui ! Puis il a dit : soyez justes entre vos enfants."
-        },
-        {
-          "text": "Ton fils a-t-il bien dit merci pour ce cadeau ?",
-          "correct": false,
-          "feedback": "Sa question parlait des autres enfants de la famille. Laquelle ?"
-        },
-        {
-          "text": "As-tu acheté ce cadeau au grand marché ?",
-          "correct": false,
-          "feedback": "Il ne parlait pas du marché, mais des autres enfants. Quelle question a-t-il posée ?"
-        }
-      ]
+      "prompt": "Le papa d'an-Nou'mane est venu avec son cadeau. Le Prophète ﷺ lui a demandé : as-tu donné la même chose à tous tes enfants ?",
+      "vrai": true,
+      "feedback": "C'est vrai ! Puis il a dit : soyez justes entre vos enfants."
     },
     {
       "type": "vrai_faux",

@@ -71,26 +71,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "D'après le Prophète ﷺ, que sont les prophètes les uns pour les autres ?",
-      "choices": [
-        {
-          "text": "Des frères",
-          "correct": true,
-          "feedback": "Oui ! Des frères, avec un seul message : adorer Allah."
-        },
-        {
-          "text": "Des anges",
-          "correct": false,
-          "feedback": "Pas des anges. Le Prophète ﷺ a dit qu'ils étaient comme une famille : quoi ?"
-        },
-        {
-          "text": "Des voisins",
-          "correct": false,
-          "feedback": "Plus proches que des voisins ! Ils sont comme une famille : quoi ?"
-        }
-      ]
+      "prompt": "Tous les prophètes sont des frères, a enseigné le Prophète ﷺ.",
+      "vrai": true,
+      "feedback": "C'est vrai. Des prophètes frères, avec un seul message : adorer Allah."
     },
     {
       "type": "vrai_faux",
