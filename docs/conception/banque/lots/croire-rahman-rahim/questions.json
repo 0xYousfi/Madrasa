@@ -1,0 +1,361 @@
+{
+  "questions": [
+    {
+      "id": "croire-rahman-rahim#b01",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans Bismillah, il y a deux beaux noms d'Allah : ar-Rahman et ar-Rahim.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Deux beaux noms, qui parlent de Sa miséricorde.",
+      "fait_principal": "fait-croire-rahman-rahim-01",
+      "faits": [
+        "fait-croire-rahman-rahim-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b02",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Ar-Rahman et ar-Rahim parlent tous les deux de la miséricorde d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Sa miséricorde est immense.",
+      "fait_principal": "fait-croire-rahman-rahim-05",
+      "faits": [
+        "fait-croire-rahman-rahim-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b03",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Ar-Rahman, ar-Rahim se traduisent : le Tout Miséricordieux, le Très Miséricordieux.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Au nom d’Allah, le Tout Miséricordieux, le Très Miséricordieux.",
+      "fait_principal": "fait-croire-rahman-rahim-02",
+      "faits": [
+        "fait-croire-rahman-rahim-02",
+        "fait-croire-rahman-rahim-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b04",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans la sourate al-Fatiha, ar-Rahman et ar-Rahim sont dits deux fois.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Au premier verset, et encore au troisième.",
+      "fait_principal": "fait-croire-rahman-rahim-04",
+      "faits": [
+        "fait-croire-rahman-rahim-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b05",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Le Prophète ﷺ a raconté qu'Allah a fait la miséricorde en cent parts.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Cent parts, et une seule sur la terre.",
+      "fait_principal": "fait-croire-rahman-rahim-07",
+      "faits": [
+        "fait-croire-rahman-rahim-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b06",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Sur la terre, Allah a fait descendre une seule part de miséricorde.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Une seule part, et déjà tant de douceur !",
+      "fait_principal": "fait-croire-rahman-rahim-09",
+      "faits": [
+        "fait-croire-rahman-rahim-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b07",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Grâce à une seule part de miséricorde, les créatures sont douces entre elles.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Même la jument fait attention à son petit.",
+      "fait_principal": "fait-croire-rahman-rahim-10",
+      "faits": [
+        "fait-croire-rahman-rahim-10",
+        "fait-croire-rahman-rahim-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b08",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "La douceur de Maman, quand tu es malade, vient de la miséricorde d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Cette douceur vient de la part de miséricorde envoyée sur la terre.",
+      "fait_principal": "fait-croire-rahman-rahim-16",
+      "faits": [
+        "fait-croire-rahman-rahim-16",
+        "fait-croire-rahman-rahim-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-rahman-rahim#b09",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire le mot arabe rahma ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-rahman-rahim-12",
+      "faits": [
+        "fait-croire-rahman-rahim-12"
+      ],
+      "reponses": [
+        {
+          "texte": "La miséricorde",
+          "correcte": true,
+          "retour": "Oui ! Rahma, c'est la miséricorde : ar-Rahman, ar-Rahim."
+        },
+        {
+          "texte": "La patience",
+          "correcte": false,
+          "retour": "La patience, c'est sabr. Pense à ar-Rahman, ar-Rahim."
+        },
+        {
+          "texte": "La vérité",
+          "correcte": false,
+          "retour": "La vérité, c'est sidq. Pense à ar-Rahman, ar-Rahim."
+        },
+        {
+          "texte": "Le merci",
+          "correcte": false,
+          "retour": "Le merci, c'est shukr. Pense à ar-Rahman, ar-Rahim."
+        },
+        {
+          "texte": "La confiance",
+          "correcte": false,
+          "retour": "Ce n'est pas ce mot-là. Pense à ar-Rahman, ar-Rahim."
+        },
+        {
+          "texte": "Le partage",
+          "correcte": false,
+          "retour": "Ce n'est pas ce mot-là. Pense à ar-Rahman, ar-Rahim."
+        }
+      ]
+    },
+    {
+      "id": "croire-rahman-rahim#b10",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Au parc, un plus petit que toi tombe et pleure. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-rahman-rahim-13",
+      "faits": [
+        "fait-croire-rahman-rahim-13",
+        "fait-croire-rahman-rahim-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Je l'aide doucement à se relever.",
+          "correcte": true,
+          "retour": "Bravo ! Tu es doux avec lui."
+        },
+        {
+          "texte": "Je ris de lui.",
+          "correcte": false,
+          "retour": "Il a mal, et il pleure. Comment être doux avec lui ?"
+        },
+        {
+          "texte": "Je continue à jouer.",
+          "correcte": false,
+          "retour": "Il a besoin d'aide. Que ferait un cœur doux ?"
+        },
+        {
+          "texte": "Je lui dis : arrête de pleurer !",
+          "correcte": false,
+          "retour": "Il a mal. Comment l'aider avec douceur ?"
+        },
+        {
+          "texte": "Je cours chercher mon ballon.",
+          "correcte": false,
+          "retour": "Ton ballon peut attendre. Qui a besoin de toi ?"
+        },
+        {
+          "texte": "Je le regarde sans bouger.",
+          "correcte": false,
+          "retour": "Regarder ne l'aide pas. Que peux-tu faire, doucement ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-rahman-rahim#b11",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Le chat de Mamie s'approche de toi. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-rahman-rahim-14",
+      "faits": [
+        "fait-croire-rahman-rahim-14",
+        "fait-croire-rahman-rahim-11"
+      ],
+      "reponses": [
+        {
+          "texte": "Je le caresse tout doucement.",
+          "correcte": true,
+          "retour": "Bravo ! Avec un animal, on est doux."
+        },
+        {
+          "texte": "Je lui tire la queue.",
+          "correcte": false,
+          "retour": "Ça lui fait mal. Comment être doux avec lui ?"
+        },
+        {
+          "texte": "Je le poursuis en criant.",
+          "correcte": false,
+          "retour": "Il a peur quand on crie. Comment être doux avec lui ?"
+        },
+        {
+          "texte": "Je le serre très fort.",
+          "correcte": false,
+          "retour": "Trop fort, ça lui fait mal. Comment le caresser ?"
+        },
+        {
+          "texte": "Je lui lance un coussin.",
+          "correcte": false,
+          "retour": "Ça peut lui faire mal. Comment être doux avec lui ?"
+        },
+        {
+          "texte": "Je lui souffle dans les oreilles.",
+          "correcte": false,
+          "retour": "Ça l'embête. Comment être doux avec lui ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-rahman-rahim#b12",
+      "lecon": "croire-rahman-rahim",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Un plus petit veut jouer avec toi, mais il ne connaît pas les règles. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-rahman-rahim-15",
+      "faits": [
+        "fait-croire-rahman-rahim-15",
+        "fait-croire-rahman-rahim-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Je lui explique doucement les règles.",
+          "correcte": true,
+          "retour": "Bravo ! La douceur, ça s'apprend aussi en jouant."
+        },
+        {
+          "texte": "Je lui dis qu'il est trop petit.",
+          "correcte": false,
+          "retour": "Il veut jouer avec toi. Comment l'aider, doucement ?"
+        },
+        {
+          "texte": "Je joue sans lui.",
+          "correcte": false,
+          "retour": "Il reste tout seul. Comment l'aider à jouer ?"
+        },
+        {
+          "texte": "Je ris quand il se trompe.",
+          "correcte": false,
+          "retour": "Rire de lui, ce n'est pas doux. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je change les règles pour gagner.",
+          "correcte": false,
+          "retour": "Ce n'est pas juste. Comment l'aider, doucement ?"
+        },
+        {
+          "texte": "Je crie quand il se trompe.",
+          "correcte": false,
+          "retour": "Crier, ce n'est pas doux. Comment lui apprendre ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "croire-rahman-rahim#q": {
+      "faits": [
+        "fait-croire-rahman-rahim-08",
+        "fait-croire-rahman-rahim-09"
+      ],
+      "type": "combien"
+    },
+    "croire-rahman-rahim#r1": {
+      "faits": [
+        "fait-croire-rahman-rahim-01",
+        "fait-croire-rahman-rahim-05"
+      ],
+      "type": "quoi"
+    },
+    "croire-rahman-rahim#r2": {
+      "faits": [
+        "fait-croire-rahman-rahim-11",
+        "fait-croire-rahman-rahim-10"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

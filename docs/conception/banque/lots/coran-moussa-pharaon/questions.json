@@ -1,0 +1,278 @@
+{
+  "questions": [
+    {
+      "id": "coran-moussa-pharaon#b01",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a dit à Moussa de partir de nuit avec Ses serviteurs.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Moussa est parti de nuit avec les siens.",
+      "fait_principal": "fait-coran-moussa-pharaon-04",
+      "faits": [
+        "fait-coran-moussa-pharaon-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b02",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Pharaon et son armée ont poursuivi Moussa et les siens.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Mais Allah était avec Moussa.",
+      "fait_principal": "fait-coran-moussa-pharaon-05",
+      "faits": [
+        "fait-coran-moussa-pharaon-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b03",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Les compagnons de Moussa ont dit : « Nous allons être rejoints. »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et Moussa leur a répondu avec confiance.",
+      "fait_principal": "fait-coran-moussa-pharaon-06",
+      "faits": [
+        "fait-coran-moussa-pharaon-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b04",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Moussa a répondu : « Jamais, car j’ai avec moi mon Seigneur qui va me guider. »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Moussa avait confiance en Allah.",
+      "fait_principal": "fait-coran-moussa-pharaon-07",
+      "faits": [
+        "fait-coran-moussa-pharaon-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b05",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Quand Moussa a frappé la mer, elle s'est fendue.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Un chemin sec est apparu au milieu.",
+      "fait_principal": "fait-coran-moussa-pharaon-09",
+      "faits": [
+        "fait-coran-moussa-pharaon-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b06",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a sauvé Moussa et tous ceux qui étaient avec lui.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah était avec eux.",
+      "fait_principal": "fait-coran-moussa-pharaon-11",
+      "faits": [
+        "fait-coran-moussa-pharaon-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b07",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le jour d'Achoura, Allah a sauvé les Banou Israïl de leur ennemi.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète ﷺ a jeûné ce jour-là.",
+      "fait_principal": "fait-coran-moussa-pharaon-12",
+      "faits": [
+        "fait-coran-moussa-pharaon-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b08",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a jeûné le jour d'Achoura.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Ce jour où Allah a sauvé Moussa et les siens.",
+      "fait_principal": "fait-coran-moussa-pharaon-14",
+      "faits": [
+        "fait-coran-moussa-pharaon-14",
+        "fait-coran-moussa-pharaon-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b09",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Pharaon était hautain sur la terre.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il se plaçait au-dessus de tous.",
+      "fait_principal": "fait-coran-moussa-pharaon-01",
+      "faits": [
+        "fait-coran-moussa-pharaon-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-moussa-pharaon#b10",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Demain, tu chantes au spectacle de l'école, et tu as peur. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-moussa-pharaon-17",
+      "faits": [
+        "fait-coran-moussa-pharaon-17",
+        "fait-coran-moussa-pharaon-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Je me rappelle qu'Allah est avec moi.",
+          "correcte": true,
+          "retour": "Bravo ! Avec Allah, on peut avancer, même avec un peu de peur."
+        },
+        {
+          "texte": "Je fais semblant d'être malade.",
+          "correcte": false,
+          "retour": "Ce ne serait pas vrai. Qui est avec toi, même quand tu as peur ?"
+        },
+        {
+          "texte": "Je refuse d'y aller.",
+          "correcte": false,
+          "retour": "Tu peux y arriver. Qui est avec toi ?"
+        },
+        {
+          "texte": "Je me cache sous ma couette.",
+          "correcte": false,
+          "retour": "Se cacher ne fait pas partir la peur. Qui est avec toi ?"
+        },
+        {
+          "texte": "Je pleure toute la nuit.",
+          "correcte": false,
+          "retour": "Avoir peur, c'est normal. Mais qui est avec toi ?"
+        },
+        {
+          "texte": "Je dis que c'est trop nul.",
+          "correcte": false,
+          "retour": "Ce n'est pas nul, c'est juste un peu dur. Qui est avec toi ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-moussa-pharaon#b11",
+      "lecon": "coran-moussa-pharaon",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "C'est ton premier jour dans une nouvelle école. Que te dis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-moussa-pharaon-18",
+      "faits": [
+        "fait-coran-moussa-pharaon-18",
+        "fait-coran-moussa-pharaon-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Allah est avec moi.",
+          "correcte": true,
+          "retour": "Bravo ! Comme Moussa : Allah est avec moi."
+        },
+        {
+          "texte": "Personne ne voudra jouer avec moi.",
+          "correcte": false,
+          "retour": "Tu ne le sais pas encore ! Qui est avec toi ?"
+        },
+        {
+          "texte": "Je veux rentrer à la maison.",
+          "correcte": false,
+          "retour": "C'est normal d'avoir un peu peur. Mais qui est avec toi ?"
+        },
+        {
+          "texte": "Je ne parlerai à personne.",
+          "correcte": false,
+          "retour": "Tu peux te faire des amis. Qui est avec toi ?"
+        },
+        {
+          "texte": "Ça va forcément mal se passer.",
+          "correcte": false,
+          "retour": "Tu ne le sais pas ! Qui est avec toi ?"
+        },
+        {
+          "texte": "Je vais me cacher dans un coin.",
+          "correcte": false,
+          "retour": "Te cacher n'aide pas. Qui est avec toi ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "coran-moussa-pharaon#q": {
+      "faits": [
+        "fait-coran-moussa-pharaon-07"
+      ],
+      "type": "pourquoi"
+    },
+    "coran-moussa-pharaon#r1": {
+      "faits": [
+        "fait-coran-moussa-pharaon-08",
+        "fait-coran-moussa-pharaon-09"
+      ],
+      "type": "quoi"
+    },
+    "coran-moussa-pharaon#r2": {
+      "faits": [
+        "fait-coran-moussa-pharaon-10",
+        "fait-coran-moussa-pharaon-11"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

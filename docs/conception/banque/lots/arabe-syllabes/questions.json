@@ -1,0 +1,843 @@
+{
+  "questions": [
+    {
+      "id": "arabe-syllabes#b01",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire ذَهَبَ ?",
+      "affiche": "ذَهَبَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-07",
+      "faits": [
+        "fait-arabe-syllabes-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Il est parti",
+          "correcte": true,
+          "retour": "Bravo ! ذَهَبَ : il est parti."
+        },
+        {
+          "texte": "Il a écrit",
+          "correcte": false,
+          "retour": "Il a écrit, c'est كَتَبَ. Relis ذَهَبَ !"
+        },
+        {
+          "texte": "Il s'est assis",
+          "correcte": false,
+          "retour": "Il s'est assis, c'est جَلَسَ. Relis ذَهَبَ !"
+        },
+        {
+          "texte": "Il a mangé",
+          "correcte": false,
+          "retour": "Il a mangé, c'est أَكَلَ. Relis ذَهَبَ !"
+        },
+        {
+          "texte": "Il a couru",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Papi qui sort de la maison."
+        },
+        {
+          "texte": "Il a dormi",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Papi qui sort de la maison."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b02",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papi part à la mosquée. En arabe, comment dit-on « il est parti » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-07",
+      "faits": [
+        "fait-arabe-syllabes-07"
+      ],
+      "reponses": [
+        {
+          "texte": "ذَهَبَ",
+          "correcte": true,
+          "retour": "Bravo ! ذَهَبَ : il est parti."
+        },
+        {
+          "texte": "كَتَبَ",
+          "correcte": false,
+          "retour": "كَتَبَ veut dire « il a écrit ». Cherche ذَ, هَ, بَ."
+        },
+        {
+          "texte": "جَلَسَ",
+          "correcte": false,
+          "retour": "جَلَسَ veut dire « il s'est assis ». Cherche ذَ, هَ, بَ."
+        },
+        {
+          "texte": "أَكَلَ",
+          "correcte": false,
+          "retour": "أَكَلَ veut dire « il a mangé ». Cherche ذَ, هَ, بَ."
+        },
+        {
+          "texte": "ذِرَاع",
+          "correcte": false,
+          "retour": "ذِرَاع, c'est le bras. Cherche ذَ, هَ, بَ."
+        },
+        {
+          "texte": "خَشَب",
+          "correcte": false,
+          "retour": "خَشَب, c'est le bois. Cherche ذَ, هَ, بَ."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b03",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa a écrit une carte pour Mamie. Quel mot arabe veut dire « il a écrit » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-03",
+      "faits": [
+        "fait-arabe-syllabes-03"
+      ],
+      "reponses": [
+        {
+          "texte": "كَتَبَ",
+          "correcte": true,
+          "retour": "Bravo ! كَتَبَ, kataba : il a écrit."
+        },
+        {
+          "texte": "جَلَسَ",
+          "correcte": false,
+          "retour": "جَلَسَ veut dire « il s'est assis ». Cherche ka, ta, ba."
+        },
+        {
+          "texte": "ذَهَبَ",
+          "correcte": false,
+          "retour": "ذَهَبَ veut dire « il est parti ». Cherche ka, ta, ba."
+        },
+        {
+          "texte": "أَكَلَ",
+          "correcte": false,
+          "retour": "أَكَلَ veut dire « il a mangé ». Cherche ka, ta, ba."
+        },
+        {
+          "texte": "كِتَاب",
+          "correcte": false,
+          "retour": "كِتَاب, c'est le livre. Cherche ka, ta, ba."
+        },
+        {
+          "texte": "قَلَم",
+          "correcte": false,
+          "retour": "قَلَم, c'est le crayon. Cherche ka, ta, ba."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b04",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Papi s'assoit sur le canapé pour lire. Comment dit-on « il s'est assis » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-05",
+      "faits": [
+        "fait-arabe-syllabes-05"
+      ],
+      "reponses": [
+        {
+          "texte": "جَلَسَ",
+          "correcte": true,
+          "retour": "Bravo ! جَلَسَ, djalasa : il s'est assis."
+        },
+        {
+          "texte": "كَتَبَ",
+          "correcte": false,
+          "retour": "كَتَبَ veut dire « il a écrit ». Cherche dja, la, sa."
+        },
+        {
+          "texte": "ذَهَبَ",
+          "correcte": false,
+          "retour": "ذَهَبَ veut dire « il est parti ». Cherche dja, la, sa."
+        },
+        {
+          "texte": "أَكَلَ",
+          "correcte": false,
+          "retour": "أَكَلَ veut dire « il a mangé ». Cherche dja, la, sa."
+        },
+        {
+          "texte": "جَمَل",
+          "correcte": false,
+          "retour": "جَمَل, c'est le chameau. Cherche dja, la, sa."
+        },
+        {
+          "texte": "جَبَل",
+          "correcte": false,
+          "retour": "جَبَل, c'est la montagne. Cherche dja, la, sa."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b05",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Lis syllabe par syllabe, de droite à gauche. Que dis-tu ?",
+      "affiche": "كَتَبَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-02",
+      "faits": [
+        "fait-arabe-syllabes-02"
+      ],
+      "reponses": [
+        {
+          "texte": "kataba",
+          "correcte": true,
+          "retour": "Bravo ! كَ تَ بَ : kataba, il a écrit."
+        },
+        {
+          "texte": "bataka",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par la droite : كَ."
+        },
+        {
+          "texte": "kitaba",
+          "correcte": false,
+          "retour": "Sur كَ, le petit trait est au-dessus : c'est une fatha, « a »."
+        },
+        {
+          "texte": "koutouba",
+          "correcte": false,
+          "retour": "Ce sont des fathas, pas des dammas : « a »."
+        },
+        {
+          "texte": "takaba",
+          "correcte": false,
+          "retour": "Commence par la lettre de droite : كَ, ka."
+        },
+        {
+          "texte": "kitab",
+          "correcte": false,
+          "retour": "كِتَاب, c'est le livre. Relis chaque syllabe."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b06",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Lis ce mot syllabe par syllabe, en partant de la droite. Que dis-tu ?",
+      "affiche": "جَلَسَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-04",
+      "faits": [
+        "fait-arabe-syllabes-04"
+      ],
+      "reponses": [
+        {
+          "texte": "djalasa",
+          "correcte": true,
+          "retour": "Bravo ! جَ لَ سَ : djalasa, il s'est assis."
+        },
+        {
+          "texte": "saladja",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par la droite : جَ."
+        },
+        {
+          "texte": "djilisa",
+          "correcte": false,
+          "retour": "Le petit trait est au-dessus : c'est une fatha, « a »."
+        },
+        {
+          "texte": "djoulousa",
+          "correcte": false,
+          "retour": "Ce sont des fathas, pas des dammas : « a »."
+        },
+        {
+          "texte": "djamala",
+          "correcte": false,
+          "retour": "Au milieu, c'est لَ, la. Relis chaque syllabe."
+        },
+        {
+          "texte": "kalasa",
+          "correcte": false,
+          "retour": "La première lettre a un point dessous : c'est جَ, dja."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b07",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Il manque une syllabe : كَ + تَ + … = كَتَبَ. Laquelle ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-02",
+      "faits": [
+        "fait-arabe-syllabes-02"
+      ],
+      "reponses": [
+        {
+          "texte": "بَ",
+          "correcte": true,
+          "retour": "Bravo ! كَ تَ بَ : kataba."
+        },
+        {
+          "texte": "بِ",
+          "correcte": false,
+          "retour": "بِ a une kasra : elle se lit « bi ». Il faut « ba »."
+        },
+        {
+          "texte": "بُ",
+          "correcte": false,
+          "retour": "بُ a une damma : elle se lit « bou ». Il faut « ba »."
+        },
+        {
+          "texte": "تَ",
+          "correcte": false,
+          "retour": "تَ a deux points dessus. Regarde la fin de كَتَبَ : un point dessous."
+        },
+        {
+          "texte": "نَ",
+          "correcte": false,
+          "retour": "نَ a un point dessus. Regarde la fin de كَتَبَ : un point dessous."
+        },
+        {
+          "texte": "ثَ",
+          "correcte": false,
+          "retour": "ثَ a trois points dessus. Regarde la fin de كَتَبَ : un point dessous."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b08",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 2,
+      "enonce": "Il manque une syllabe : جَ + … + سَ = جَلَسَ. Laquelle ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-04",
+      "faits": [
+        "fait-arabe-syllabes-04"
+      ],
+      "reponses": [
+        {
+          "texte": "لَ",
+          "correcte": true,
+          "retour": "Bravo ! جَ لَ سَ : djalasa."
+        },
+        {
+          "texte": "لِ",
+          "correcte": false,
+          "retour": "لِ a une kasra : elle se lit « li ». Il faut « la »."
+        },
+        {
+          "texte": "لُ",
+          "correcte": false,
+          "retour": "لُ a une damma : elle se lit « lou ». Il faut « la »."
+        },
+        {
+          "texte": "نَ",
+          "correcte": false,
+          "retour": "نَ se lit « na ». Il faut « la », le grand bâton."
+        },
+        {
+          "texte": "كَ",
+          "correcte": false,
+          "retour": "كَ se lit « ka ». Il faut « la », le grand bâton."
+        },
+        {
+          "texte": "مَ",
+          "correcte": false,
+          "retour": "مَ se lit « ma ». Il faut « la », le grand bâton."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b09",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 3,
+      "enonce": "Il manque la première syllabe : … + هَ + بَ = ذَهَبَ. Laquelle ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-06",
+      "faits": [
+        "fait-arabe-syllabes-06"
+      ],
+      "reponses": [
+        {
+          "texte": "ذَ",
+          "correcte": true,
+          "retour": "Bravo ! ذَ هَ بَ : ذَهَبَ, il est parti."
+        },
+        {
+          "texte": "ذِ",
+          "correcte": false,
+          "retour": "ذِ a une kasra. Regarde ذَهَبَ : quel petit signe ?"
+        },
+        {
+          "texte": "ذُ",
+          "correcte": false,
+          "retour": "ذُ a une damma. Regarde ذَهَبَ : quel petit signe ?"
+        },
+        {
+          "texte": "زَ",
+          "correcte": false,
+          "retour": "زَ est une vague qui descend. Cherche le petit coin avec un point."
+        },
+        {
+          "texte": "رَ",
+          "correcte": false,
+          "retour": "رَ est une vague sans point. Cherche le petit coin avec un point."
+        },
+        {
+          "texte": "نَ",
+          "correcte": false,
+          "retour": "نَ est un bol. Cherche le petit coin avec un point."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b10",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "Combien de syllabes y a-t-il dans كَتَبَ ?",
+      "affiche": "كَتَبَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-02",
+      "faits": [
+        "fait-arabe-syllabes-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois",
+          "correcte": true,
+          "retour": "Bravo ! كَ, تَ, بَ : ka-ta-ba."
+        },
+        {
+          "texte": "Une",
+          "correcte": false,
+          "retour": "Tape dans les mains : ka-ta-ba. Combien de fois ?"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Tape dans les mains : ka-ta-ba. Combien de fois ?"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Tape dans les mains : ka-ta-ba. Combien de fois ?"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Tape dans les mains : ka-ta-ba. Combien de fois ?"
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Tape dans les mains : ka-ta-ba. Combien de fois ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b11",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Quel petit signe porte chaque lettre de جَلَسَ ?",
+      "affiche": "جَلَسَ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-10",
+      "faits": [
+        "fait-arabe-syllabes-10"
+      ],
+      "reponses": [
+        {
+          "texte": "La fatha",
+          "correcte": true,
+          "retour": "Bravo ! Une fatha sur chaque lettre : dja-la-sa."
+        },
+        {
+          "texte": "La kasra",
+          "correcte": false,
+          "retour": "La kasra est un trait dessous. Où est le trait, ici ?"
+        },
+        {
+          "texte": "La damma",
+          "correcte": false,
+          "retour": "La damma ressemble à une petite boucle. Regarde bien."
+        },
+        {
+          "texte": "La hamza",
+          "correcte": false,
+          "retour": "La hamza n'est pas dans ce mot. Regarde le petit trait."
+        },
+        {
+          "texte": "Aucun signe",
+          "correcte": false,
+          "retour": "Regarde bien : chaque lettre a un petit trait."
+        },
+        {
+          "texte": "Une fatha sur la première seulement",
+          "correcte": false,
+          "retour": "Regarde aussi لَ et سَ : un petit trait dessus ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b12",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans ذَهَبَ, chaque lettre porte une damma.",
+      "affiche": "ذَهَبَ",
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : chaque lettre porte une fatha, comme dans كَتَبَ.",
+      "fait_principal": "fait-arabe-syllabes-10",
+      "faits": [
+        "fait-arabe-syllabes-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-syllabes#b13",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Papi te montre un mot arabe nouveau. Comment le lis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-09",
+      "faits": [
+        "fait-arabe-syllabes-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Syllabe par syllabe",
+          "correcte": true,
+          "retour": "Bravo ! Syllabe par syllabe, tu lis l'arabe."
+        },
+        {
+          "texte": "De gauche à droite",
+          "correcte": false,
+          "retour": "L'arabe se lit dans l'autre sens. Et comment, ensuite ?"
+        },
+        {
+          "texte": "Je devine sans regarder",
+          "correcte": false,
+          "retour": "Tu sais lire ! Comment, petit à petit ?"
+        },
+        {
+          "texte": "Seulement la première lettre",
+          "correcte": false,
+          "retour": "Il faut lire tout le mot. Comment, petit à petit ?"
+        },
+        {
+          "texte": "Sans les petits signes",
+          "correcte": false,
+          "retour": "Les petits signes disent le son ! Comment lis-tu ?"
+        },
+        {
+          "texte": "En commençant par la fin",
+          "correcte": false,
+          "retour": "On commence à droite. Et comment, petit à petit ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b14",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète la phrase de la leçon : « Syllabe par syllabe, je… l'arabe ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-09",
+      "faits": [
+        "fait-arabe-syllabes-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Lis",
+          "correcte": true,
+          "retour": "Bravo ! Syllabe par syllabe, je lis l'arabe."
+        },
+        {
+          "texte": "Chante",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Que fais-tu avec كَتَبَ ?"
+        },
+        {
+          "texte": "Dessine",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Que fais-tu avec كَتَبَ ?"
+        },
+        {
+          "texte": "Oublie",
+          "correcte": false,
+          "retour": "Oh non ! Que fais-tu avec كَتَبَ ?"
+        },
+        {
+          "texte": "Compte",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Que fais-tu avec كَتَبَ ?"
+        },
+        {
+          "texte": "Cache",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Que fais-tu avec كَتَبَ ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b15",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans la leçon, que fait-on avec les lettres et les voyelles ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-01",
+      "faits": [
+        "fait-arabe-syllabes-01"
+      ],
+      "reponses": [
+        {
+          "texte": "On les colle pour lire des mots",
+          "correcte": true,
+          "retour": "Bravo ! On les colle : كَ تَ بَ, كَتَبَ."
+        },
+        {
+          "texte": "On les compte",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à كَ, تَ, بَ ensemble."
+        },
+        {
+          "texte": "On les range par couleur",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à كَ, تَ, بَ ensemble."
+        },
+        {
+          "texte": "On les cache",
+          "correcte": false,
+          "retour": "On les voit bien ! Pense à كَ, تَ, بَ ensemble."
+        },
+        {
+          "texte": "On les sépare",
+          "correcte": false,
+          "retour": "C'est le contraire ! Pense à كَ, تَ, بَ ensemble."
+        },
+        {
+          "texte": "On les dessine à l'envers",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à كَ, تَ, بَ ensemble."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b16",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "جَلَسَ se lit dja-la-sa.",
+      "affiche": "جَلَسَ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! جَ, لَ, سَ : djalasa, il s'est assis.",
+      "fait_principal": "fait-arabe-syllabes-04",
+      "faits": [
+        "fait-arabe-syllabes-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-syllabes#b17",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans ذَهَبَ, la dernière syllabe est بَ, comme dans كَتَبَ.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! ذَهَبَ et كَتَبَ finissent tous les deux par بَ.",
+      "fait_principal": "fait-arabe-syllabes-06",
+      "faits": [
+        "fait-arabe-syllabes-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-syllabes#b18",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Papi écrit جَ, puis لَ, puis سَ. Quel mot obtiens-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-04",
+      "faits": [
+        "fait-arabe-syllabes-04"
+      ],
+      "reponses": [
+        {
+          "texte": "جَلَسَ",
+          "correcte": true,
+          "retour": "Bravo ! جَ لَ سَ : جَلَسَ, il s'est assis."
+        },
+        {
+          "texte": "جَمَل",
+          "correcte": false,
+          "retour": "جَمَل a م au milieu. Cherche لَ, le grand bâton."
+        },
+        {
+          "texte": "جَبَل",
+          "correcte": false,
+          "retour": "جَبَل a ب au milieu. Cherche لَ, le grand bâton."
+        },
+        {
+          "texte": "جَرَس",
+          "correcte": false,
+          "retour": "جَرَس a ر au milieu. Cherche لَ, le grand bâton."
+        },
+        {
+          "texte": "كَتَبَ",
+          "correcte": false,
+          "retour": "كَتَبَ commence par كَ. Cherche جَ au début."
+        },
+        {
+          "texte": "ذَهَبَ",
+          "correcte": false,
+          "retour": "ذَهَبَ commence par ذَ. Cherche جَ au début."
+        }
+      ]
+    },
+    {
+      "id": "arabe-syllabes#b19",
+      "lecon": "arabe-syllabes",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Papi écrit ذَ, puis هَ, puis بَ. Quel mot obtiens-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-syllabes-06",
+      "faits": [
+        "fait-arabe-syllabes-06"
+      ],
+      "reponses": [
+        {
+          "texte": "ذَهَبَ",
+          "correcte": true,
+          "retour": "Bravo ! ذَ هَ بَ : ذَهَبَ, il est parti."
+        },
+        {
+          "texte": "كَتَبَ",
+          "correcte": false,
+          "retour": "كَتَبَ commence par كَ. Cherche ذَ au début."
+        },
+        {
+          "texte": "جَلَسَ",
+          "correcte": false,
+          "retour": "جَلَسَ commence par جَ. Cherche ذَ au début."
+        },
+        {
+          "texte": "أَكَلَ",
+          "correcte": false,
+          "retour": "أَكَلَ commence par أَ. Cherche ذَ au début."
+        },
+        {
+          "texte": "ذِرَاع",
+          "correcte": false,
+          "retour": "ذِرَاع a ر au milieu. Cherche هَ, le petit rond."
+        },
+        {
+          "texte": "خَشَب",
+          "correcte": false,
+          "retour": "خَشَب commence par خ. Cherche ذَ au début."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-syllabes#q": {
+      "faits": [
+        "fait-arabe-syllabes-03"
+      ],
+      "type": "sens"
+    },
+    "arabe-syllabes#r1": {
+      "faits": [
+        "fait-arabe-syllabes-05"
+      ],
+      "type": "sens"
+    },
+    "arabe-syllabes#r2": {
+      "faits": [
+        "fait-arabe-syllabes-08"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

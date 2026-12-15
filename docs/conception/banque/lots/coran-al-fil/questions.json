@@ -1,0 +1,286 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-fil#b01",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire al-Fil, le nom de la sourate ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fil-01",
+   "faits": [
+    "fait-coran-al-fil-01"
+   ],
+   "reponses": [
+    {
+     "texte": "L'éléphant",
+     "correcte": true,
+     "retour": "Oui ! Al-Fil, c'est l'éléphant."
+    },
+    {
+     "texte": "L'oiseau",
+     "correcte": false,
+     "retour": "Les oiseaux sont dans l'histoire. Mais quel grand animal donne son nom ?"
+    },
+    {
+     "texte": "Le chameau",
+     "correcte": false,
+     "retour": "Pas le chameau. Quel grand animal venait avec l'armée ?"
+    },
+    {
+     "texte": "La pierre",
+     "correcte": false,
+     "retour": "Les pierres sont dans l'histoire. Mais quel animal donne son nom ?"
+    },
+    {
+     "texte": "La montagne",
+     "correcte": false,
+     "retour": "Pas la montagne. Quel grand animal venait avec l'armée ?"
+    },
+    {
+     "texte": "Le cheval",
+     "correcte": false,
+     "retour": "Pas le cheval. Quel grand animal venait avec l'armée ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fil#b02",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 2,
+   "enonce": "D'où venait l'armée aux éléphants ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fil-03",
+   "faits": [
+    "fait-coran-al-fil-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Du Yémen",
+     "correcte": true,
+     "retour": "Oui ! Un chef puissant est venu du Yémen."
+    },
+    {
+     "texte": "De Médine",
+     "correcte": false,
+     "retour": "Pas de Médine. Souviens-toi : un chef puissant est venu… d'où ?"
+    },
+    {
+     "texte": "De Taïf",
+     "correcte": false,
+     "retour": "Pas de Taïf. Souviens-toi : un chef puissant est venu… d'où ?"
+    },
+    {
+     "texte": "Du Cham",
+     "correcte": false,
+     "retour": "Pas du Cham. Souviens-toi : un chef puissant est venu… d'où ?"
+    },
+    {
+     "texte": "D'Égypte",
+     "correcte": false,
+     "retour": "Pas d'Égypte. Souviens-toi : un chef puissant est venu… d'où ?"
+    },
+    {
+     "texte": "De Jérusalem",
+     "correcte": false,
+     "retour": "Pas de Jérusalem. Souviens-toi : un chef puissant est venu… d'où ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fil#b03",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le chef de l'armée aux éléphants voulait détruire la Kaaba.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Mais Allah a protégé Sa maison.",
+   "fait_principal": "fait-coran-al-fil-04",
+   "faits": [
+    "fait-coran-al-fil-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fil#b04",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui a protégé la Kaaba contre l'armée aux éléphants ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fil-10",
+   "faits": [
+    "fait-coran-al-fil-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Allah",
+     "correcte": true,
+     "retour": "Oui ! Allah protège Sa maison : Il est plus fort que tout."
+    },
+    {
+     "texte": "Les gens de La Mecque",
+     "correcte": false,
+     "retour": "Ils ne pouvaient pas arrêter l'armée. Qui a protégé la Kaaba ?"
+    },
+    {
+     "texte": "Un roi venu les aider",
+     "correcte": false,
+     "retour": "Aucun roi n'est venu. Qui a protégé la Kaaba ?"
+    },
+    {
+     "texte": "Les éléphants",
+     "correcte": false,
+     "retour": "Les éléphants étaient avec l'armée ! Qui a protégé la Kaaba ?"
+    },
+    {
+     "texte": "Les marchands des caravanes",
+     "correcte": false,
+     "retour": "Ce ne sont pas eux. Qui a protégé la Kaaba ?"
+    },
+    {
+     "texte": "Les bergers de la montagne",
+     "correcte": false,
+     "retour": "Ce ne sont pas eux. Qui a protégé la Kaaba ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fil#b05",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Contre l'armée aux éléphants, Allah a envoyé des oiseaux, par volées.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : des oiseaux, par groupes, les uns après les autres.",
+   "fait_principal": "fait-coran-al-fil-07",
+   "faits": [
+    "fait-coran-al-fil-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fil#b06",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans al-Fil, Allah dit : « N’a-t-Il pas rendu leur ruse complètement vaine ? »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : leur ruse, c'est leur plan. Et il a échoué !",
+   "fait_principal": "fait-coran-al-fil-09",
+   "faits": [
+    "fait-coran-al-fil-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-fil#b07",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au parc, des grands très costauds prennent tout le toboggan. Que te dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-fil-12",
+   "faits": [
+    "fait-coran-al-fil-12",
+    "fait-coran-al-fil-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Allah me protège : Il est plus fort que tout.",
+     "correcte": true,
+     "retour": "Oui ! Comme dans al-Fil : Allah est plus fort que tout."
+    },
+    {
+     "texte": "Je ne vaux rien du tout.",
+     "correcte": false,
+     "retour": "Allah te protège, toi aussi. Que peux-tu te dire ?"
+    },
+    {
+     "texte": "Je vais leur jeter du sable.",
+     "correcte": false,
+     "retour": "Le sable fait mal aux yeux. Que te dis-tu plutôt ?"
+    },
+    {
+     "texte": "Je vais les pousser du toboggan.",
+     "correcte": false,
+     "retour": "Pousser, c'est dangereux. Qui te protège ?"
+    },
+    {
+     "texte": "Personne ne m'aidera jamais.",
+     "correcte": false,
+     "retour": "Allah est là. Qui te protège ?"
+    },
+    {
+     "texte": "Je dois crier plus fort qu'eux.",
+     "correcte": false,
+     "retour": "Crier ne règle rien. Qui est plus fort que tout ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-fil#b08",
+   "lecon": "coran-al-fil",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Avec al-Fil, on apprend qu'Allah est plus fort que la plus grande armée.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah protège Sa maison. Il est plus fort que tout.",
+   "fait_principal": "fait-coran-al-fil-11",
+   "faits": [
+    "fait-coran-al-fil-11",
+    "fait-coran-al-fil-09"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-fil#q": {
+   "faits": [
+    "fait-coran-al-fil-07"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-fil#r1": {
+   "faits": [
+    "fait-coran-al-fil-08"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-fil#r2": {
+   "faits": [
+    "fait-coran-al-fil-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "questions": [
+  {
+   "id": "sira-moqueries#b01",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Des Qouraych disaient du Prophète ﷺ : c'est un poète, c'est un magicien !",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : ils le disaient pour se moquer. Le Coran le rapporte, mais c'était faux !",
+   "fait_principal": "fait-sira-moqueries-03",
+   "faits": [
+    "fait-sira-moqueries-03",
+    "fait-sira-moqueries-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-moqueries#b02",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Moudhammam, le surnom méchant des Qouraych : que voulait-il dire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-moqueries-06",
+   "faits": [
+    "fait-sira-moqueries-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Celui qu'on critique",
+     "correcte": true,
+     "retour": "Oui ! Mais son vrai nom, Muhammad ﷺ, veut dire celui qu'on loue."
+    },
+    {
+     "texte": "Celui qu'on loue",
+     "correcte": false,
+     "retour": "Ça, c'est Muhammad ﷺ, son vrai nom ! Et Moudhammam ?"
+    },
+    {
+     "texte": "Le voyageur",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. C'était un surnom méchant : que voulait-il dire ?"
+    },
+    {
+     "texte": "Le berger",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. C'était un surnom méchant : que voulait-il dire ?"
+    },
+    {
+     "texte": "Le marchand",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. C'était un surnom méchant : que voulait-il dire ?"
+    },
+    {
+     "texte": "L'étranger",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. C'était un surnom méchant : que voulait-il dire ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-moqueries#b03",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Face au surnom Moudhammam, le Prophète ﷺ a dit : moi, je suis Muhammad ﷺ !",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : leurs insultes ne visaient pas son vrai nom.",
+   "fait_principal": "fait-sira-moqueries-08",
+   "faits": [
+    "fait-sira-moqueries-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-moqueries#b04",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit qu'Allah détournait de lui les insultes des Qouraych.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : il a dit à ses compagnons de voir comme Allah le protégeait.",
+   "fait_principal": "fait-sira-moqueries-07",
+   "faits": [
+    "fait-sira-moqueries-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-moqueries#b05",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans le Coran, Allah dit : « Nous t’avons effectivement défendu vis-à-vis des railleurs. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah le dit au Prophète ﷺ, contre ceux qui se moquaient de lui.",
+   "fait_principal": "fait-sira-moqueries-11",
+   "faits": [
+    "fait-sira-moqueries-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-moqueries#b06",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Dans la cour, un copain se moque de toi tous les jours. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-moqueries-14",
+   "faits": [
+    "fait-sira-moqueries-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Je m'éloigne calmement, et j'en parle à Papa ou Maman.",
+     "correcte": true,
+     "retour": "Bravo ! Tu restes calme, et tu demandes de l'aide."
+    },
+    {
+     "texte": "Je le pousse très fort.",
+     "correcte": false,
+     "retour": "Pousser, ça fait mal. Que peux-tu faire plutôt ?"
+    },
+    {
+     "texte": "Je me moque de lui encore plus fort.",
+     "correcte": false,
+     "retour": "Répondre par une moquerie ? Que peux-tu faire plutôt ?"
+    },
+    {
+     "texte": "Je garde tout pour moi, sans rien dire.",
+     "correcte": false,
+     "retour": "Tu n'as pas à garder ça pour toi. À qui en parler ?"
+    },
+    {
+     "texte": "Je lui dis des gros mots.",
+     "correcte": false,
+     "retour": "Les gros mots n'arrangent rien. Que peux-tu faire plutôt ?"
+    },
+    {
+     "texte": "Je ne veux plus aller à l'école.",
+     "correcte": false,
+     "retour": "Il y a une solution. Que peux-tu faire, et à qui en parler ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-moqueries#b07",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain rit de ton dessin. Tu as envie de rire du sien. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-moqueries-15",
+   "faits": [
+    "fait-sira-moqueries-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Je reste calme, sans me moquer de lui.",
+     "correcte": true,
+     "retour": "Bravo ! On ne répond pas à une moquerie par une moquerie."
+    },
+    {
+     "texte": "Je ris de son dessin encore plus fort.",
+     "correcte": false,
+     "retour": "Répondre par une moquerie ? Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je déchire son dessin.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je dis à tous que son dessin est nul.",
+     "correcte": false,
+     "retour": "Ce serait une moquerie aussi. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je lui donne un surnom méchant.",
+     "correcte": false,
+     "retour": "Comme Moudhammam ? Non. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je cache ses crayons.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que fais-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-moqueries#b08",
+   "lecon": "sira-moqueries",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase : « Quand on se moque de moi, je patiente et je pense à… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-moqueries-16",
+   "faits": [
+    "fait-sira-moqueries-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Allah",
+     "correcte": true,
+     "retour": "Bravo ! Je patiente et je pense à Allah."
+    },
+    {
+     "texte": "ma revanche",
+     "correcte": false,
+     "retour": "Pas la revanche. À qui pense-t-on ?"
+    },
+    {
+     "texte": "mon goûter",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. À qui pense-t-on ?"
+    },
+    {
+     "texte": "rien du tout",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. À qui pense-t-on ?"
+    },
+    {
+     "texte": "ma réponse méchante",
+     "correcte": false,
+     "retour": "Pas de réponse méchante. À qui pense-t-on ?"
+    },
+    {
+     "texte": "mes jeux",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. À qui pense-t-on ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-moqueries#q": {
+   "faits": [
+    "fait-sira-moqueries-13",
+    "fait-sira-moqueries-15"
+   ],
+   "type": "situation"
+  },
+  "sira-moqueries#r1": {
+   "faits": [
+    "fait-sira-moqueries-05"
+   ],
+   "type": "sens"
+  },
+  "sira-moqueries#r2": {
+   "faits": [
+    "fait-sira-moqueries-10",
+    "fait-sira-moqueries-09"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

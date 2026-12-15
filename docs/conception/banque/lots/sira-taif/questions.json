@@ -1,0 +1,364 @@
+{
+ "questions": [
+  {
+   "id": "sira-taif#b01",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 1,
+   "enonce": "Taïf est une ville près de quelle autre ville ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-01",
+   "faits": [
+    "fait-sira-taif-01"
+   ],
+   "reponses": [
+    {
+     "texte": "La Mecque",
+     "correcte": true,
+     "retour": "Oui ! Taïf est près de La Mecque."
+    },
+    {
+     "texte": "Médine",
+     "correcte": false,
+     "retour": "Pas Médine. Taïf est près de la ville de la Kaaba : laquelle ?"
+    },
+    {
+     "texte": "Jérusalem",
+     "correcte": false,
+     "retour": "Pas Jérusalem. Taïf est près de la ville de la Kaaba : laquelle ?"
+    },
+    {
+     "texte": "Le Caire",
+     "correcte": false,
+     "retour": "Pas Le Caire. Taïf est près de la ville de la Kaaba : laquelle ?"
+    },
+    {
+     "texte": "Damas",
+     "correcte": false,
+     "retour": "Pas Damas. Taïf est près de la ville de la Kaaba : laquelle ?"
+    },
+    {
+     "texte": "Sanaa",
+     "correcte": false,
+     "retour": "Pas Sanaa. Taïf est près de la ville de la Kaaba : laquelle ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-taif#b02",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "À Taïf, le chef n'a pas accepté l'appel du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Mais le Prophète ﷺ a espéré le bien pour eux.",
+   "fait_principal": "fait-sira-taif-03",
+   "faits": [
+    "fait-sira-taif-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-taif#b03",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "En revenant de Taïf, qu'est-ce qui a fait de l'ombre au Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-05",
+   "faits": [
+    "fait-sira-taif-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Un nuage",
+     "correcte": true,
+     "retour": "Oui ! Et dans le nuage, il y avait Jibril."
+    },
+    {
+     "texte": "Un grand arbre",
+     "correcte": false,
+     "retour": "Pas un arbre. L'ombre venait du ciel : quoi ?"
+    },
+    {
+     "texte": "Une tente",
+     "correcte": false,
+     "retour": "Pas une tente. L'ombre venait du ciel : quoi ?"
+    },
+    {
+     "texte": "Un rocher",
+     "correcte": false,
+     "retour": "Pas un rocher. L'ombre venait du ciel : quoi ?"
+    },
+    {
+     "texte": "Un palmier",
+     "correcte": false,
+     "retour": "Pas un palmier. L'ombre venait du ciel : quoi ?"
+    },
+    {
+     "texte": "Un mur",
+     "correcte": false,
+     "retour": "Pas un mur. L'ombre venait du ciel : quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-taif#b04",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Après Taïf, qui était dans le nuage, au-dessus du Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-06",
+   "faits": [
+    "fait-sira-taif-06"
+   ],
+   "reponses": [
+    {
+     "texte": "L'ange Jibril",
+     "correcte": true,
+     "retour": "Oui ! Jibril était dans le nuage."
+    },
+    {
+     "texte": "Abou Bakr",
+     "correcte": false,
+     "retour": "Abou Bakr n'était pas dans le nuage. C'était un ange : lequel ?"
+    },
+    {
+     "texte": "Khadija",
+     "correcte": false,
+     "retour": "Khadija n'était pas dans le nuage. C'était un ange : lequel ?"
+    },
+    {
+     "texte": "Ali",
+     "correcte": false,
+     "retour": "Ali n'était pas dans le nuage. C'était un ange : lequel ?"
+    },
+    {
+     "texte": "Abou Talib",
+     "correcte": false,
+     "retour": "Abou Talib n'était pas dans le nuage. C'était un ange : lequel ?"
+    },
+    {
+     "texte": "Halima",
+     "correcte": false,
+     "retour": "Halima n'était pas dans le nuage. C'était un ange : lequel ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-taif#b05",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Après Taïf, l'ange des montagnes est venu saluer le Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah l'avait envoyé. Jibril était là aussi.",
+   "fait_principal": "fait-sira-taif-08",
+   "faits": [
+    "fait-sira-taif-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-taif#b06",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Jibril a dit au Prophète ﷺ : Allah a entendu ce que ton peuple t'a dit.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah avait entendu leur refus.",
+   "fait_principal": "fait-sira-taif-07",
+   "faits": [
+    "fait-sira-taif-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-taif#b07",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au foot, une équipe te dit : tu ne joues pas avec nous ! Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-14",
+   "faits": [
+    "fait-sira-taif-14",
+    "fait-sira-taif-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je pardonne, et je demande à Allah de les guider.",
+     "correcte": true,
+     "retour": "Bravo ! Comme le Prophète ﷺ : tu pardonnes et tu espères le bien."
+    },
+    {
+     "texte": "Je dis que je ne leur parlerai plus jamais.",
+     "correcte": false,
+     "retour": "Le Prophète ﷺ a espéré le bien. Et toi ?"
+    },
+    {
+     "texte": "Je gâche leur partie exprès.",
+     "correcte": false,
+     "retour": "Ce serait leur faire du mal. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je me moque d'eux devant tout le monde.",
+     "correcte": false,
+     "retour": "Ce serait leur faire du mal. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je leur prends le ballon.",
+     "correcte": false,
+     "retour": "Ce serait leur faire du mal. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "J'invente une méchanceté sur eux.",
+     "correcte": false,
+     "retour": "Ce serait mentir et faire du mal. Que fais-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-taif#b08",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un copain t'a fait de la peine. Ce soir, que peux-tu demander à Allah pour lui ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-13",
+   "faits": [
+    "fait-sira-taif-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Qu'Allah le guide.",
+     "correcte": true,
+     "retour": "Bravo ! C'est ta mission : espérer le bien, comme le Prophète ﷺ."
+    },
+    {
+     "texte": "Qu'il perde au foot demain.",
+     "correcte": false,
+     "retour": "Ce serait lui souhaiter du mal. Que peux-tu demander de bien ?"
+    },
+    {
+     "texte": "Qu'il n'ait plus de goûter.",
+     "correcte": false,
+     "retour": "Ce serait lui souhaiter du mal. Que peux-tu demander de bien ?"
+    },
+    {
+     "texte": "Qu'il ait une mauvaise note.",
+     "correcte": false,
+     "retour": "Ce serait lui souhaiter du mal. Que peux-tu demander de bien ?"
+    },
+    {
+     "texte": "Qu'il reste tout seul à la récré.",
+     "correcte": false,
+     "retour": "Ce serait lui souhaiter du mal. Que peux-tu demander de bien ?"
+    },
+    {
+     "texte": "Rien du tout pour lui.",
+     "correcte": false,
+     "retour": "Le Prophète ﷺ a espéré le bien pour eux. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-taif#b09",
+   "lecon": "sira-taif",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Comme le Prophète ﷺ, je pardonne et j'espère… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-taif-12",
+   "faits": [
+    "fait-sira-taif-12"
+   ],
+   "reponses": [
+    {
+     "texte": "le bien",
+     "correcte": true,
+     "retour": "Bravo ! Je pardonne et j'espère le bien."
+    },
+    {
+     "texte": "une revanche",
+     "correcte": false,
+     "retour": "Pas de revanche. Qu'a espéré le Prophète ﷺ ?"
+    },
+    {
+     "texte": "un cadeau",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'a espéré le Prophète ﷺ ?"
+    },
+    {
+     "texte": "qu'ils regrettent",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'a espéré le Prophète ﷺ ?"
+    },
+    {
+     "texte": "être le plus fort",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'a espéré le Prophète ﷺ ?"
+    },
+    {
+     "texte": "qu'ils pleurent",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'a espéré le Prophète ﷺ ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-taif#q": {
+   "faits": [
+    "fait-sira-taif-10"
+   ],
+   "type": "quoi"
+  },
+  "sira-taif#r1": {
+   "faits": [
+    "fait-sira-taif-02"
+   ],
+   "type": "pourquoi"
+  },
+  "sira-taif#r2": {
+   "faits": [
+    "fait-sira-taif-11"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

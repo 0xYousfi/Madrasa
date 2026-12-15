@@ -1,0 +1,348 @@
+{
+ "questions": [
+  {
+   "id": "coran-quraych#b01",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 3,
+   "enonce": "L'été, quel voyage faisaient les caravanes des Qouraych ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-03",
+   "faits": [
+    "fait-coran-quraych-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Le voyage vers le Cham",
+     "correcte": true,
+     "retour": "Oui ! L'été vers le Cham, l'hiver vers le Yémen."
+    },
+    {
+     "texte": "Le voyage vers le Yémen",
+     "correcte": false,
+     "retour": "Le Yémen, c'était l'hiver ! Et l'été ?"
+    },
+    {
+     "texte": "Le voyage vers Médine",
+     "correcte": false,
+     "retour": "Pas Médine. L'été, vers où ?"
+    },
+    {
+     "texte": "Le voyage vers Taïf",
+     "correcte": false,
+     "retour": "Pas Taïf. L'été, vers où ?"
+    },
+    {
+     "texte": "Le voyage vers l'Égypte",
+     "correcte": false,
+     "retour": "Pas l'Égypte. L'été, vers où ?"
+    },
+    {
+     "texte": "Aucun voyage",
+     "correcte": false,
+     "retour": "Elles voyageaient l'été aussi ! Vers où ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-quraych#b02",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Dans la sourate Quraych, « cette Maison », qu'est-ce que c'est ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-08",
+   "faits": [
+    "fait-coran-quraych-08"
+   ],
+   "reponses": [
+    {
+     "texte": "La Kaaba",
+     "correcte": true,
+     "retour": "Oui ! Le Seigneur de cette Maison, c'est le Seigneur de la Kaaba."
+    },
+    {
+     "texte": "La maison des Qouraych",
+     "correcte": false,
+     "retour": "Pas une maison de gens. C'est la Maison d'Allah : laquelle ?"
+    },
+    {
+     "texte": "Une tente des caravanes",
+     "correcte": false,
+     "retour": "Pas une tente. C'est la Maison d'Allah : laquelle ?"
+    },
+    {
+     "texte": "La grotte de Hira",
+     "correcte": false,
+     "retour": "Hira, c'est une grotte. Et la Maison d'Allah ?"
+    },
+    {
+     "texte": "Une maison du Yémen",
+     "correcte": false,
+     "retour": "Pas au Yémen. La Maison d'Allah est à La Mecque : laquelle ?"
+    },
+    {
+     "texte": "Une maison du Cham",
+     "correcte": false,
+     "retour": "Pas au Cham. La Maison d'Allah est à La Mecque : laquelle ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-quraych#b03",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate Quraych ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-09",
+   "faits": [
+    "fait-coran-quraych-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Quatre",
+     "correcte": true,
+     "retour": "Oui ! Quatre versets."
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "Un de plus ! Combien ?"
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Cinq, c'est al-Fil, juste avant ! Et Quraych ?"
+    },
+    {
+     "texte": "Deux",
+     "correcte": false,
+     "retour": "Plus que ça ! Combien ?"
+    },
+    {
+     "texte": "Six",
+     "correcte": false,
+     "retour": "Un peu moins ! Combien ?"
+    },
+    {
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Moins que ça ! Combien ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-quraych#b04",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans le Coran, la sourate Quraych vient juste après la sourate al-Fil.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah protège la Kaaba, puis rappelle Ses cadeaux.",
+   "fait_principal": "fait-coran-quraych-10",
+   "faits": [
+    "fait-coran-quraych-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-quraych#b05",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Pendant leurs voyages d'hiver et d'été, que faisaient les Qouraych ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-04",
+   "faits": [
+    "fait-coran-quraych-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Du commerce",
+     "correcte": true,
+     "retour": "Oui ! Leurs caravanes partaient pour le commerce."
+    },
+    {
+     "texte": "Le pèlerinage",
+     "correcte": false,
+     "retour": "Le pèlerinage se fait à La Mecque, chez eux ! Et en voyage ?"
+    },
+    {
+     "texte": "La chasse aux lions",
+     "correcte": false,
+     "retour": "Pas la chasse. Que transportaient les caravanes ?"
+    },
+    {
+     "texte": "Des courses de chameaux",
+     "correcte": false,
+     "retour": "Pas des courses. Que transportaient les caravanes ?"
+    },
+    {
+     "texte": "La guerre",
+     "correcte": false,
+     "retour": "Pas la guerre. Que transportaient les caravanes ?"
+    },
+    {
+     "texte": "La pêche en mer",
+     "correcte": false,
+     "retour": "Pas la pêche. Que transportaient les caravanes ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-quraych#b06",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Le frigo est plein, et la maison est bien chaude. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-12",
+   "faits": [
+    "fait-coran-quraych-12",
+    "fait-coran-quraych-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-hamdu lillah : merci, Allah !",
+     "correcte": true,
+     "retour": "Bravo ! Allah nous nourrit et nous protège."
+    },
+    {
+     "texte": "C'est normal, c'est comme ça.",
+     "correcte": false,
+     "retour": "Qui nous donne tout cela ? Pense à Quraych."
+    },
+    {
+     "texte": "Je veux encore plus de bonbons.",
+     "correcte": false,
+     "retour": "Avant d'en vouloir plus, qui remercie-t-on ?"
+    },
+    {
+     "texte": "Je ne dis rien du tout.",
+     "correcte": false,
+     "retour": "Un cadeau mérite un merci. À qui ?"
+    },
+    {
+     "texte": "C'est grâce à moi seul.",
+     "correcte": false,
+     "retour": "Qui nous nourrit vraiment ? Pense à Quraych."
+    },
+    {
+     "texte": "Il manque des glaces !",
+     "correcte": false,
+     "retour": "Se plaindre avant de remercier ? Qui remercie-t-on ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-quraych#b07",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a rappelé aux Qouraych Ses cadeaux, pour qu'ils Le remercient.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Il les nourrissait et les protégeait. Ils devaient L'adorer.",
+   "fait_principal": "fait-coran-quraych-11",
+   "faits": [
+    "fait-coran-quraych-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-quraych#b08",
+   "lecon": "coran-quraych",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Qui habitait La Mecque, près de la Kaaba, et voyageait en caravanes ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-quraych-01",
+   "faits": [
+    "fait-coran-quraych-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Les Qouraych",
+     "correcte": true,
+     "retour": "Oui ! La sourate Quraych parle d'eux."
+    },
+    {
+     "texte": "Les gens de Taïf",
+     "correcte": false,
+     "retour": "Taïf est une autre ville. Qui habitait près de la Kaaba ?"
+    },
+    {
+     "texte": "Les gens de Médine",
+     "correcte": false,
+     "retour": "Médine est une autre ville. Qui habitait près de la Kaaba ?"
+    },
+    {
+     "texte": "L'armée aux éléphants",
+     "correcte": false,
+     "retour": "Elle venait du Yémen ! Qui habitait près de la Kaaba ?"
+    },
+    {
+     "texte": "Les gens du Yémen",
+     "correcte": false,
+     "retour": "Le Yémen est loin. Qui habitait près de la Kaaba ?"
+    },
+    {
+     "texte": "Les gens du Cham",
+     "correcte": false,
+     "retour": "Le Cham est loin. Qui habitait près de la Kaaba ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-quraych#q": {
+   "faits": [
+    "fait-coran-quraych-07"
+   ],
+   "type": "quoi"
+  },
+  "coran-quraych#r1": {
+   "faits": [
+    "fait-coran-quraych-02"
+   ],
+   "type": "ou-quand"
+  },
+  "coran-quraych#r2": {
+   "faits": [
+    "fait-coran-quraych-05",
+    "fait-coran-quraych-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

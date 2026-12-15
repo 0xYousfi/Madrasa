@@ -1,0 +1,209 @@
+{
+  "questions": [
+    {
+      "id": "creation-mon-corps#b01",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a donné à l'homme deux yeux, une langue et deux lèvres.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Coran le dit, dans la sourate al-Balad.",
+      "fait_principal": "fait-creation-mon-corps-02",
+      "faits": [
+        "fait-creation-mon-corps-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-mon-corps#b02",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Mon corps est un cadeau d'Allah : j'en prends soin.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Alors on dort, on mange bien, on se lave.",
+      "fait_principal": "fait-creation-mon-corps-09",
+      "faits": [
+        "fait-creation-mon-corps-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-mon-corps#b03",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Remercier Allah, c'est aussi utiliser son corps pour faire le bien.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Tes yeux, ta langue, tes mains : pour le bien.",
+      "fait_principal": "fait-creation-mon-corps-05",
+      "faits": [
+        "fait-creation-mon-corps-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-mon-corps#b04",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a dit à un compagnon : prie la nuit, et dors aussi.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le sommeil, c'est aussi prendre soin de son corps.",
+      "fait_principal": "fait-creation-mon-corps-08",
+      "faits": [
+        "fait-creation-mon-corps-08",
+        "fait-creation-mon-corps-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-mon-corps#b05",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Pour prendre soin de son corps, on dort, on mange bien et on se lave.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Ton corps est un cadeau : prends-en soin.",
+      "fait_principal": "fait-creation-mon-corps-12",
+      "faits": [
+        "fait-creation-mon-corps-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-mon-corps#b06",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Ta langue est un cadeau d'Allah. Ton copain a perdu au jeu. Que lui dis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-creation-mon-corps-13",
+      "faits": [
+        "fait-creation-mon-corps-13",
+        "fait-creation-mon-corps-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Ce n'est pas grave, bien joué !",
+          "correcte": true,
+          "retour": "Bravo ! Ta langue dit une bonne parole."
+        },
+        {
+          "texte": "Tu es nul !",
+          "correcte": false,
+          "retour": "Ça lui fait de la peine. Que peut dire ta langue de bien ?"
+        },
+        {
+          "texte": "Ha ha, tu as perdu !",
+          "correcte": false,
+          "retour": "Se moquer fait de la peine. Que peut dire ta langue de bien ?"
+        },
+        {
+          "texte": "C'est bien fait pour toi.",
+          "correcte": false,
+          "retour": "Ce n'est pas gentil. Que peut dire ta langue de bien ?"
+        },
+        {
+          "texte": "Tu ne gagneras jamais.",
+          "correcte": false,
+          "retour": "Ça le décourage. Que peut dire ta langue de bien ?"
+        },
+        {
+          "texte": "Je ne joue plus avec toi.",
+          "correcte": false,
+          "retour": "Il serait triste. Que peut dire ta langue de bien ?"
+        }
+      ]
+    },
+    {
+      "id": "creation-mon-corps#b07",
+      "lecon": "creation-mon-corps",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tes mains sont un cadeau d'Allah. Mamie porte un sac lourd. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-creation-mon-corps-14",
+      "faits": [
+        "fait-creation-mon-corps-14",
+        "fait-creation-mon-corps-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Je l'aide à porter le sac.",
+          "correcte": true,
+          "retour": "Bravo ! Tes mains servent à faire le bien."
+        },
+        {
+          "texte": "Je garde mes mains dans mes poches.",
+          "correcte": false,
+          "retour": "Tes mains peuvent aider Mamie. Comment ?"
+        },
+        {
+          "texte": "Je continue de jouer.",
+          "correcte": false,
+          "retour": "Mamie a besoin d'aide. Que peuvent faire tes mains ?"
+        },
+        {
+          "texte": "Je cours devant sans l'attendre.",
+          "correcte": false,
+          "retour": "Mamie porte un sac lourd. Que peuvent faire tes mains ?"
+        },
+        {
+          "texte": "Je regarde ailleurs.",
+          "correcte": false,
+          "retour": "Mamie a besoin d'aide. Que peuvent faire tes mains ?"
+        },
+        {
+          "texte": "Je lui demande ce qu'il y a dedans.",
+          "correcte": false,
+          "retour": "D'abord, aide-la ! Que peuvent faire tes mains ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "creation-mon-corps#q": {
+      "faits": [
+        "fait-creation-mon-corps-04",
+        "fait-creation-mon-corps-03"
+      ],
+      "type": "pourquoi"
+    },
+    "creation-mon-corps#r1": {
+      "faits": [
+        "fait-creation-mon-corps-01"
+      ],
+      "type": "complete"
+    },
+    "creation-mon-corps#r2": {
+      "faits": [
+        "fait-creation-mon-corps-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

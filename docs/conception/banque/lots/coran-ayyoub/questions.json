@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "coran-ayyoub#b01",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans le Coran, Allah appelle Ayyoub : Notre serviteur.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et Allah dit : quel bon serviteur !",
+      "fait_principal": "fait-coran-ayyoub-01",
+      "faits": [
+        "fait-coran-ayyoub-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b02",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Ayyoub est resté patient pendant son épreuve.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il a patienté, et il a parlé à Allah.",
+      "fait_principal": "fait-coran-ayyoub-05",
+      "faits": [
+        "fait-coran-ayyoub-05",
+        "fait-coran-ayyoub-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b03",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Ayyoub a invoqué Allah : « Le mal m’a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux ! »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Une belle invocation, pour les jours difficiles.",
+      "fait_principal": "fait-coran-ayyoub-06",
+      "faits": [
+        "fait-coran-ayyoub-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b04",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah a répondu à l'appel d'Ayyoub.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah a entendu son invocation, et Il a répondu.",
+      "fait_principal": "fait-coran-ayyoub-07",
+      "faits": [
+        "fait-coran-ayyoub-07",
+        "fait-coran-ayyoub-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b05",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah a dit à Ayyoub de frapper la terre de son pied.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et de l'eau fraîche est apparue.",
+      "fait_principal": "fait-coran-ayyoub-08",
+      "faits": [
+        "fait-coran-ayyoub-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b06",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah a enlevé le mal d'Ayyoub, et il a guéri.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah a répondu à son appel.",
+      "fait_principal": "fait-coran-ayyoub-10",
+      "faits": [
+        "fait-coran-ayyoub-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b07",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Allah a rendu à Ayyoub sa famille, et encore autant.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et encore plus qu'avant !",
+      "fait_principal": "fait-coran-ayyoub-11",
+      "faits": [
+        "fait-coran-ayyoub-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b08",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Avant son épreuve, Allah avait donné à Ayyoub une famille et des biens.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Puis est venue l'épreuve, et Ayyoub a patienté.",
+      "fait_principal": "fait-coran-ayyoub-03",
+      "faits": [
+        "fait-coran-ayyoub-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b09",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a dit : même une épine qui pique le musulman efface des fautes.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah efface des fautes, même pour une petite piqûre.",
+      "fait_principal": "fait-coran-ayyoub-15",
+      "faits": [
+        "fait-coran-ayyoub-15"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-ayyoub#b10",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire le mot « endurant » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-ayyoub-13",
+      "faits": [
+        "fait-coran-ayyoub-13",
+        "fait-coran-ayyoub-12"
+      ],
+      "reponses": [
+        {
+          "texte": "Très patient",
+          "correcte": true,
+          "retour": "Oui ! Allah a dit d'Ayyoub : vraiment endurant, très patient."
+        },
+        {
+          "texte": "Très rapide",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Ayyoub, pendant sa longue épreuve."
+        },
+        {
+          "texte": "Très grand",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Ayyoub, pendant sa longue épreuve."
+        },
+        {
+          "texte": "Très pressé",
+          "correcte": false,
+          "retour": "C'est presque le contraire ! Pense à Ayyoub, pendant sa longue épreuve."
+        },
+        {
+          "texte": "Très bruyant",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Ayyoub, pendant sa longue épreuve."
+        },
+        {
+          "texte": "Très connu",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Ayyoub, pendant sa longue épreuve."
+        }
+      ]
+    },
+    {
+      "id": "coran-ayyoub#b11",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu apprends à faire du vélo, et tu tombes encore. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-ayyoub-17",
+      "faits": [
+        "fait-coran-ayyoub-17",
+        "fait-coran-ayyoub-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Je patiente, et je demande à Allah de m'aider.",
+          "correcte": true,
+          "retour": "Bravo ! Comme Ayyoub : on parle d'abord à Allah."
+        },
+        {
+          "texte": "Je jette mon vélo par terre.",
+          "correcte": false,
+          "retour": "Ça ne t'aide pas. Que fait-on quand c'est difficile ?"
+        },
+        {
+          "texte": "Je crie que c'est nul.",
+          "correcte": false,
+          "retour": "Crier ne t'aide pas. À qui parler d'abord ?"
+        },
+        {
+          "texte": "Je boude toute la journée.",
+          "correcte": false,
+          "retour": "Bouder ne t'aide pas. Que fait-on quand c'est difficile ?"
+        },
+        {
+          "texte": "Je dis que c'est la faute de Papa.",
+          "correcte": false,
+          "retour": "Ce n'est la faute de personne. Que fait-on quand c'est difficile ?"
+        },
+        {
+          "texte": "Je tape des pieds en pleurant.",
+          "correcte": false,
+          "retour": "C'est dur, oui. Mais à qui parler d'abord ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-ayyoub#b12",
+      "lecon": "coran-ayyoub",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Il pleut, et la sortie au parc est annulée. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-ayyoub-18",
+      "faits": [
+        "fait-coran-ayyoub-18",
+        "fait-coran-ayyoub-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Je patiente, et je parle à Allah.",
+          "correcte": true,
+          "retour": "Bravo ! Quand c'est difficile, on patiente et on parle à Allah."
+        },
+        {
+          "texte": "Je râle toute la journée.",
+          "correcte": false,
+          "retour": "Râler ne fait pas revenir le soleil. Que fait-on, comme Ayyoub ?"
+        },
+        {
+          "texte": "Je boude dans ma chambre.",
+          "correcte": false,
+          "retour": "Bouder ne change rien. Que fait-on, comme Ayyoub ?"
+        },
+        {
+          "texte": "Je dis que je ne sortirai plus jamais.",
+          "correcte": false,
+          "retour": "La sortie reviendra. Que fait-on, en attendant ?"
+        },
+        {
+          "texte": "Je claque la porte.",
+          "correcte": false,
+          "retour": "Se fâcher ne change rien. Que fait-on, comme Ayyoub ?"
+        },
+        {
+          "texte": "J'embête tout le monde.",
+          "correcte": false,
+          "retour": "Les autres n'y sont pour rien. Que fait-on, comme Ayyoub ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "coran-ayyoub#q": {
+      "faits": [
+        "fait-coran-ayyoub-16",
+        "fait-coran-ayyoub-06"
+      ],
+      "type": "situation"
+    },
+    "coran-ayyoub#r1": {
+      "faits": [
+        "fait-coran-ayyoub-09",
+        "fait-coran-ayyoub-08"
+      ],
+      "type": "quoi"
+    },
+    "coran-ayyoub#r2": {
+      "faits": [
+        "fait-coran-ayyoub-12",
+        "fait-coran-ayyoub-05"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

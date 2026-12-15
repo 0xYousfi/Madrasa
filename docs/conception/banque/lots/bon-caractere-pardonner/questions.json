@@ -1,0 +1,570 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-pardonner#b01",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui donnait de quoi vivre à Mistah ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-02",
+   "faits": [
+    "fait-bon-caractere-pardonner-02",
+    "fait-bon-caractere-pardonner-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Abou Bakr",
+     "correcte": true,
+     "retour": "Oui ! Abou Bakr aidait Mistah, un parent pauvre."
+    },
+    {
+     "texte": "Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas Bilal. Qui aidait son parent Mistah ?"
+    },
+    {
+     "texte": "Anas",
+     "correcte": false,
+     "retour": "Ce n'est pas Anas. Qui aidait son parent Mistah ?"
+    },
+    {
+     "texte": "Zayd",
+     "correcte": false,
+     "retour": "Ce n'est pas Zayd. Qui aidait son parent Mistah ?"
+    },
+    {
+     "texte": "'Abdallah ibn Mas'oud",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui aidait son parent Mistah ?"
+    },
+    {
+     "texte": "An-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas an-Nou'mane. Qui aidait son parent Mistah ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b02",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Mistah était un parent pauvre d'Abou Bakr.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et Abou Bakr lui donnait de quoi vivre.",
+   "fait_principal": "fait-bon-caractere-pardonner-01",
+   "faits": [
+    "fait-bon-caractere-pardonner-01",
+    "fait-bon-caractere-pardonner-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-pardonner#b03",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Après des paroles très blessantes, Abou Bakr a juré de ne plus aider Mistah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Mais ensuite, Allah a révélé un verset.",
+   "fait_principal": "fait-bon-caractere-pardonner-04",
+   "faits": [
+    "fait-bon-caractere-pardonner-04",
+    "fait-bon-caractere-pardonner-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-pardonner#b04",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Allah a révélé un verset sur le pardon. Il y demande : « N'aimez-vous pas qu'Allah vous pardonne ? »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ce sont les mots du Coran.",
+   "fait_principal": "fait-bon-caractere-pardonner-06",
+   "faits": [
+    "fait-bon-caractere-pardonner-06",
+    "fait-bon-caractere-pardonner-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-pardonner#b05",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Abou Bakr a répondu : si, j'aime qu'Allah me pardonne !",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et il a recommencé à aider Mistah.",
+   "fait_principal": "fait-bon-caractere-pardonner-07",
+   "faits": [
+    "fait-bon-caractere-pardonner-07",
+    "fait-bon-caractere-pardonner-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-pardonner#b06",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Après le verset, Abou Bakr a recommencé à aider Mistah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il aimait qu'Allah lui pardonne, alors il a pardonné.",
+   "fait_principal": "fait-bon-caractere-pardonner-08",
+   "faits": [
+    "fait-bon-caractere-pardonner-08",
+    "fait-bon-caractere-pardonner-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-pardonner#b07",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire 'Afw ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-10",
+   "faits": [
+    "fait-bon-caractere-pardonner-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Pardonner",
+     "correcte": true,
+     "retour": "Oui ! Pardonner, comme on aime qu'Allah nous pardonne."
+    },
+    {
+     "texte": "Patienter",
+     "correcte": false,
+     "retour": "Patienter, c'est le sabr. Et le 'afw ?"
+    },
+    {
+     "texte": "Donner pour Allah",
+     "correcte": false,
+     "retour": "Donner pour Allah, c'est le karam. Et le 'afw ?"
+    },
+    {
+     "texte": "Remercier",
+     "correcte": false,
+     "retour": "Remercier, c'est une autre leçon. Et le 'afw ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Dire la vérité, c'est le sidq. Et le 'afw ?"
+    },
+    {
+     "texte": "Garder son calme",
+     "correcte": false,
+     "retour": "Garder son calme, c'est le hilm. Et le 'afw ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b08",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Dans la file, un copain te bouscule. Il te dit pardon. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-11",
+   "faits": [
+    "fait-bon-caractere-pardonner-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui pardonne.",
+     "correcte": true,
+     "retour": "Bravo ! Je pardonne, comme j'aime qu'Allah me pardonne."
+    },
+    {
+     "texte": "Je le bouscule aussi.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je boude toute la journée.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis : jamais je ne te pardonnerai !",
+     "correcte": false,
+     "retour": "Tu aimes qu'Allah te pardonne. Que fais-tu ?"
+    },
+    {
+     "texte": "Je ne lui parle plus.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui demande un cadeau d'abord.",
+     "correcte": false,
+     "retour": "Pardonner, c'est sans rien demander. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b09",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain a fait tomber ton goûter. Il s'est excusé, mais tu boudes encore. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-12",
+   "faits": [
+    "fait-bon-caractere-pardonner-12",
+    "fait-bon-caractere-pardonner-11"
+   ],
+   "reponses": [
+    {
+     "texte": "J'arrête de bouder et je lui souris.",
+     "correcte": true,
+     "retour": "Bravo ! Pardonner, c'est arrêter de bouder."
+    },
+    {
+     "texte": "Je boude jusqu'à demain.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais tomber son goûter à lui.",
+     "correcte": false,
+     "retour": "Rendre la pareille, ce n'est pas pardonner. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le regarde méchamment.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis à tous qu'il est maladroit.",
+     "correcte": false,
+     "retour": "Ce n'est pas pardonner. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui tourne le dos.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b10",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Hier, tu as pardonné à un copain. Aujourd'hui, il veut jouer avec toi. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-13",
+   "faits": [
+    "fait-bon-caractere-pardonner-13",
+    "fait-bon-caractere-pardonner-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je joue avec lui, comme avant.",
+     "correcte": true,
+     "retour": "Bravo ! Comme Abou Bakr, qui a recommencé à aider Mistah."
+    },
+    {
+     "texte": "Je lui rappelle sa bêtise.",
+     "correcte": false,
+     "retour": "Tu lui as pardonné. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le laisse tout seul.",
+     "correcte": false,
+     "retour": "Tu lui as pardonné. Que fais-tu ?"
+    },
+    {
+     "texte": "Je raconte à tous ce qu'il a fait.",
+     "correcte": false,
+     "retour": "Tu lui as pardonné. Que fais-tu ?"
+    },
+    {
+     "texte": "Je joue, mais je le boude.",
+     "correcte": false,
+     "retour": "Pardonner, c'est arrêter de bouder. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le fais attendre longtemps.",
+     "correcte": false,
+     "retour": "Tu lui as pardonné. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b11",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu viens de pardonner à quelqu'un. Que peux-tu demander à Allah ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-14",
+   "faits": [
+    "fait-bon-caractere-pardonner-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Qu'Il me pardonne aussi",
+     "correcte": true,
+     "retour": "Bravo ! Je pardonne, comme j'aime qu'Allah me pardonne."
+    },
+    {
+     "texte": "Un nouveau jouet",
+     "correcte": false,
+     "retour": "Tu peux demander mieux. Qu'aimes-tu qu'Allah fasse pour toi ?"
+    },
+    {
+     "texte": "Que tout le monde me dise bravo",
+     "correcte": false,
+     "retour": "Tu peux demander mieux. Qu'aimes-tu qu'Allah fasse pour toi ?"
+    },
+    {
+     "texte": "Que je gagne à tous les jeux",
+     "correcte": false,
+     "retour": "Tu peux demander mieux. Qu'aimes-tu qu'Allah fasse pour toi ?"
+    },
+    {
+     "texte": "Que l'autre me donne un cadeau",
+     "correcte": false,
+     "retour": "Tu peux demander mieux. Qu'aimes-tu qu'Allah fasse pour toi ?"
+    },
+    {
+     "texte": "Que l'autre ne joue plus jamais",
+     "correcte": false,
+     "retour": "Tu lui as pardonné. Qu'aimes-tu qu'Allah fasse pour toi ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b12",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un copain te tape souvent. Chaque fois, il dit pardon, puis il recommence. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-15",
+   "faits": [
+    "fait-bon-caractere-pardonner-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le dis à Papa ou Maman.",
+     "correcte": true,
+     "retour": "Bravo ! Papa ou Maman vont t'aider."
+    },
+    {
+     "texte": "Je garde ça pour moi.",
+     "correcte": false,
+     "retour": "Quand on te fait mal, on ne le cache pas. À qui le dis-tu ?"
+    },
+    {
+     "texte": "Je pardonne et je ne dis rien.",
+     "correcte": false,
+     "retour": "Pardonner, ce n'est pas cacher. À qui le dis-tu ?"
+    },
+    {
+     "texte": "Je lui fais mal aussi.",
+     "correcte": false,
+     "retour": "Rendre le mal n'aide pas. À qui le dis-tu ?"
+    },
+    {
+     "texte": "J'attends qu'il arrête tout seul.",
+     "correcte": false,
+     "retour": "Tu n'as pas à attendre. À qui le dis-tu ?"
+    },
+    {
+     "texte": "Je me cache à chaque récré.",
+     "correcte": false,
+     "retour": "Tu n'as pas à te cacher. À qui le dis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b13",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Papa avait promis de jouer avec toi. Il a oublié, et il s'excuse. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-16",
+   "faits": [
+    "fait-bon-caractere-pardonner-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui pardonne, avec un câlin.",
+     "correcte": true,
+     "retour": "Bravo ! Je pardonne, comme j'aime qu'Allah me pardonne."
+    },
+    {
+     "texte": "Je boude toute la soirée.",
+     "correcte": false,
+     "retour": "Papa s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je refuse de lui parler.",
+     "correcte": false,
+     "retour": "Papa s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je claque la porte de ma chambre.",
+     "correcte": false,
+     "retour": "Papa s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis qu'il oublie tout.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que fais-tu ?"
+    },
+    {
+     "texte": "Je pleure plus fort pour qu'il soit triste.",
+     "correcte": false,
+     "retour": "Papa s'est excusé. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b14",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain t'a dit un mot qui blesse. Le lendemain, il s'excuse. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-pardonner-17",
+   "faits": [
+    "fait-bon-caractere-pardonner-17",
+    "fait-bon-caractere-pardonner-11"
+   ],
+   "reponses": [
+    {
+     "texte": "J'accepte ses excuses et je lui pardonne.",
+     "correcte": true,
+     "retour": "Bravo ! Comme Abou Bakr après des paroles blessantes."
+    },
+    {
+     "texte": "Je lui dis un mot encore pire.",
+     "correcte": false,
+     "retour": "Un mot pire ajoute de la peine. Que fais-tu ?"
+    },
+    {
+     "texte": "Je ne lui parle plus jamais.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je raconte partout ce qu'il a dit.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas l'entendre.",
+     "correcte": false,
+     "retour": "Il s'est excusé. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui demande un cadeau d'abord.",
+     "correcte": false,
+     "retour": "Pardonner, c'est sans rien demander. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-pardonner#b15",
+   "lecon": "bon-caractere-pardonner",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Quand quelqu'un s'excuse, on peut le bouder toute la semaine.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Pardonner, c'est arrêter de bouder.",
+   "fait_principal": "fait-bon-caractere-pardonner-12",
+   "faits": [
+    "fait-bon-caractere-pardonner-12",
+    "fait-bon-caractere-pardonner-11"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-pardonner#q": {
+   "faits": [
+    "fait-bon-caractere-pardonner-08",
+    "fait-bon-caractere-pardonner-07"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-pardonner#r1": {
+   "faits": [
+    "fait-bon-caractere-pardonner-01",
+    "fait-bon-caractere-pardonner-02"
+   ],
+   "type": "qui"
+  },
+  "bon-caractere-pardonner#r2": {
+   "faits": [
+    "fait-bon-caractere-pardonner-09"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "questions": [
+  {
+   "id": "coran-an-nasr#b01",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "An-Nasr est une petite sourate de trois versets.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : trois versets, qu'on apprend vite !",
+   "fait_principal": "fait-coran-an-nasr-01",
+   "faits": [
+    "fait-coran-an-nasr-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nasr#b02",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "An-Nasr commence ainsi : « Lorsque vient le secours d’Allah ainsi que la victoire, … »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : c'est le premier verset, en français.",
+   "fait_principal": "fait-coran-an-nasr-03",
+   "faits": [
+    "fait-coran-an-nasr-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nasr#b03",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ disait très souvent : Subhan Allahi wa bihamdihi, astaghfirou Allaha wa atoubou ilayh.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : 'Aïcha l'a raconté. Tu peux le dire aussi !",
+   "fait_principal": "fait-coran-an-nasr-07",
+   "faits": [
+    "fait-coran-an-nasr-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nasr#b04",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "« Astaghfirou Allah » : que veut dire cette phrase ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nasr-10",
+   "faits": [
+    "fait-coran-an-nasr-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je demande pardon à Allah",
+     "correcte": true,
+     "retour": "Oui ! Astaghfirou Allah : je demande pardon à Allah."
+    },
+    {
+     "texte": "Gloire à Allah",
+     "correcte": false,
+     "retour": "Ça, c'est Subhan Allah. Et astaghfirou ?"
+    },
+    {
+     "texte": "Louange à Allah",
+     "correcte": false,
+     "retour": "Ça, c'est al-hamdu lillah. Et astaghfirou ?"
+    },
+    {
+     "texte": "Au nom d'Allah",
+     "correcte": false,
+     "retour": "Ça, c'est Bismillah. Et astaghfirou ?"
+    },
+    {
+     "texte": "Que la paix soit sur vous",
+     "correcte": false,
+     "retour": "Ça, c'est as-salamou 'alaykoum. Et astaghfirou ?"
+    },
+    {
+     "texte": "Si Allah le veut",
+     "correcte": false,
+     "retour": "Ça, c'est in cha Allah. Et astaghfirou ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nasr#b05",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "« Subhan Allahi wa bihamdihi » : que veut dire cette phrase ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nasr-09",
+   "faits": [
+    "fait-coran-an-nasr-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Gloire et louange à Allah",
+     "correcte": true,
+     "retour": "Oui ! On glorifie Allah, et on Le loue."
+    },
+    {
+     "texte": "Je demande pardon à Allah",
+     "correcte": false,
+     "retour": "Ça, c'est astaghfirou Allah. Et Subhan Allah ?"
+    },
+    {
+     "texte": "Au nom d'Allah",
+     "correcte": false,
+     "retour": "Ça, c'est Bismillah. Et Subhan Allah ?"
+    },
+    {
+     "texte": "Que la paix soit sur vous",
+     "correcte": false,
+     "retour": "Ça, c'est as-salamou 'alaykoum. Et Subhan Allah ?"
+    },
+    {
+     "texte": "Si Allah le veut",
+     "correcte": false,
+     "retour": "Ça, c'est in cha Allah. Et Subhan Allah ?"
+    },
+    {
+     "texte": "Il n'y a de dieu qu'Allah",
+     "correcte": false,
+     "retour": "Ça, c'est la ilaha illa Allah. Et Subhan Allah ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nasr#b06",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as gagné la course de l'école. Tout le monde t'applaudit. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nasr-13",
+   "faits": [
+    "fait-coran-an-nasr-13",
+    "fait-coran-an-nasr-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-hamdu lillah !",
+     "correcte": true,
+     "retour": "Bravo ! Tu remercies Allah pour ta réussite."
+    },
+    {
+     "texte": "C'est grâce à moi !",
+     "correcte": false,
+     "retour": "Qui t'a donné tes jambes et ta force ? Pense à Allah."
+    },
+    {
+     "texte": "Les autres sont trop lents !",
+     "correcte": false,
+     "retour": "Ce n'est pas gentil pour eux. Qui remercies-tu ?"
+    },
+    {
+     "texte": "Personne ne court aussi vite que moi !",
+     "correcte": false,
+     "retour": "Se vanter, ce n'est pas remercier. Que dit-on ?"
+    },
+    {
+     "texte": "Je veux une médaille encore plus grosse !",
+     "correcte": false,
+     "retour": "Avant de demander plus, on remercie. Que dit-on ?"
+    },
+    {
+     "texte": "Ceux qui ont perdu sont nuls !",
+     "correcte": false,
+     "retour": "Ça leur ferait de la peine. Qui remercies-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nasr#b07",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Glorifier Allah et Lui demander pardon, c'est aussi une façon de Le remercier.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Après la victoire, on remercie Allah ainsi.",
+   "fait_principal": "fait-coran-an-nasr-11",
+   "faits": [
+    "fait-coran-an-nasr-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-an-nasr#b08",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Quand je réussis, je dis : … »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-an-nasr-12",
+   "faits": [
+    "fait-coran-an-nasr-12"
+   ],
+   "reponses": [
+    {
+     "texte": "al-hamdu lillah !",
+     "correcte": true,
+     "retour": "Bravo ! On remercie Allah."
+    },
+    {
+     "texte": "c'est grâce à moi !",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase d'an-Nasr. Qui remercie-t-on ?"
+    },
+    {
+     "texte": "regardez-moi tous !",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase d'an-Nasr. Qui remercie-t-on ?"
+    },
+    {
+     "texte": "j'ai eu de la chance !",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase d'an-Nasr. Qui remercie-t-on ?"
+    },
+    {
+     "texte": "bravo à moi !",
+     "correcte": false,
+     "retour": "Se féliciter soi-même ? Qui remercie-t-on ?"
+    },
+    {
+     "texte": "encore, encore !",
+     "correcte": false,
+     "retour": "Avant d'en vouloir encore, qui remercie-t-on ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-an-nasr#b09",
+   "lecon": "coran-an-nasr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "An-Nasr finit ainsi : « Car c’est Lui le grand Accueillant au repentir. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Allah accueille celui qui Lui demande pardon.",
+   "fait_principal": "fait-coran-an-nasr-06",
+   "faits": [
+    "fait-coran-an-nasr-06"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-an-nasr#q": {
+   "faits": [
+    "fait-coran-an-nasr-05"
+   ],
+   "type": "quoi"
+  },
+  "coran-an-nasr#r1": {
+   "faits": [
+    "fait-coran-an-nasr-02"
+   ],
+   "type": "sens"
+  },
+  "coran-an-nasr#r2": {
+   "faits": [
+    "fait-coran-an-nasr-04"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

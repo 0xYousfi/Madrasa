@@ -1,0 +1,254 @@
+{
+ "questions": [
+  {
+   "id": "sira-premiers-musulmans#b01",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Khadija a été la première à croire au message du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : Khadija, sa femme, a cru la première.",
+   "fait_principal": "fait-sira-premiers-musulmans-02",
+   "faits": [
+    "fait-sira-premiers-musulmans-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-premiers-musulmans#b02",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Tout au début, Abou Bakr était déjà avec le Prophète ﷺ, parmi les rares musulmans.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : 'Ammar l'a raconté. Ils étaient très peu.",
+   "fait_principal": "fait-sira-premiers-musulmans-06",
+   "faits": [
+    "fait-sira-premiers-musulmans-06",
+    "fait-sira-premiers-musulmans-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-premiers-musulmans#b03",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À la cantine, un copain demande pourquoi ton plateau est différent. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-premiers-musulmans-13",
+   "faits": [
+    "fait-sira-premiers-musulmans-13",
+    "fait-sira-premiers-musulmans-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui explique calmement, avec des mots simples.",
+     "correcte": true,
+     "retour": "Bravo ! Tu gardes ta foi, avec calme."
+    },
+    {
+     "texte": "Je dis que je n'ai pas faim.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je me fâche contre lui.",
+     "correcte": false,
+     "retour": "Il pose juste une question. Comment lui répondre ?"
+    },
+    {
+     "texte": "Je cache mon plateau.",
+     "correcte": false,
+     "retour": "Pas besoin de cacher ta foi. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je dis que ce n'est pas mon plateau.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je me moque de son plateau à lui.",
+     "correcte": false,
+     "retour": "Se moquer n'aide pas. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-premiers-musulmans#b04",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Une voisine te demande : c'est quoi, le Ramadan ? Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-premiers-musulmans-12",
+   "faits": [
+    "fait-sira-premiers-musulmans-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui réponds avec un sourire et des mots simples.",
+     "correcte": true,
+     "retour": "Bravo ! C'est ta mission."
+    },
+    {
+     "texte": "Je dis : ça ne te regarde pas !",
+     "correcte": false,
+     "retour": "Elle veut juste savoir. Comment lui répondre ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas entendre.",
+     "correcte": false,
+     "retour": "Elle attend ta réponse. Comment lui répondre ?"
+    },
+    {
+     "texte": "Je dis que je ne suis pas musulman.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. On garde sa foi : que réponds-tu ?"
+    },
+    {
+     "texte": "Je me moque de sa question.",
+     "correcte": false,
+     "retour": "Sa question est gentille. Comment lui répondre ?"
+    },
+    {
+     "texte": "Je pars en courant.",
+     "correcte": false,
+     "retour": "Pas besoin de fuir. Comment lui répondre ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-premiers-musulmans#b05",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Des copains disent que ta religion est bizarre. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-premiers-musulmans-14",
+   "faits": [
+    "fait-sira-premiers-musulmans-14",
+    "fait-sira-premiers-musulmans-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde ma foi, et je reste calme.",
+     "correcte": true,
+     "retour": "Bravo ! Comme les premiers musulmans."
+    },
+    {
+     "texte": "J'arrête de prier pour faire comme eux.",
+     "correcte": false,
+     "retour": "Les premiers musulmans, eux, ont gardé leur foi. Et toi ?"
+    },
+    {
+     "texte": "Je dis que je n'y crois plus.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Les premiers musulmans ont gardé leur foi. Et toi ?"
+    },
+    {
+     "texte": "Je les insulte.",
+     "correcte": false,
+     "retour": "Insulter n'aide personne. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je me moque de leur religion.",
+     "correcte": false,
+     "retour": "Se moquer n'aide personne. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je pars en claquant la porte.",
+     "correcte": false,
+     "retour": "Pas besoin de te fâcher. Que fais-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-premiers-musulmans#b06",
+   "lecon": "sira-premiers-musulmans",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Même peu nombreux, on garde sa… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-premiers-musulmans-11",
+   "faits": [
+    "fait-sira-premiers-musulmans-11"
+   ],
+   "reponses": [
+    {
+     "texte": "foi",
+     "correcte": true,
+     "retour": "Bravo ! Même peu nombreux, on garde sa foi."
+    },
+    {
+     "texte": "place",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'ont gardé les premiers musulmans ?"
+    },
+    {
+     "texte": "colère",
+     "correcte": false,
+     "retour": "La colère ? Non. Qu'ont gardé les premiers musulmans ?"
+    },
+    {
+     "texte": "chambre",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'ont gardé les premiers musulmans ?"
+    },
+    {
+     "texte": "force",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'ont gardé les premiers musulmans ?"
+    },
+    {
+     "texte": "maison",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'ont gardé les premiers musulmans ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-premiers-musulmans#q": {
+   "faits": [
+    "fait-sira-premiers-musulmans-02"
+   ],
+   "type": "qui"
+  },
+  "sira-premiers-musulmans#r1": {
+   "faits": [
+    "fait-sira-premiers-musulmans-07",
+    "fait-sira-premiers-musulmans-06"
+   ],
+   "type": "qui"
+  },
+  "sira-premiers-musulmans#r2": {
+   "faits": [
+    "fait-sira-premiers-musulmans-10"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

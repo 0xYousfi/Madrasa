@@ -1,0 +1,296 @@
+{
+  "questions": [
+    {
+      "id": "croire-paradis#b01",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "En arabe, le Paradis se dit al-Janna.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Al-Janna, c'est le jardin.",
+      "fait_principal": "fait-croire-paradis-02",
+      "faits": [
+        "fait-croire-paradis-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b02",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a promis le Paradis à ceux qui croient et font le bien.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Coran le dit : ils auront les Jardins du Paradis.",
+      "fait_principal": "fait-croire-paradis-01",
+      "faits": [
+        "fait-croire-paradis-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b03",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le Coran parle de ruisseaux d'eau, de lait et de miel au Paradis.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Coran les cite dans la sourate Muhammad.",
+      "fait_principal": "fait-croire-paradis-04",
+      "faits": [
+        "fait-croire-paradis-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b04",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Au Paradis, personne n'est fatigué.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Coran dit : nulle fatigue ne les y touchera.",
+      "fait_principal": "fait-croire-paradis-05",
+      "faits": [
+        "fait-croire-paradis-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b05",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Au Paradis, on n'entend que des paroles de paix : Salâm ! Salâm !",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Que des paroles de paix.",
+      "fait_principal": "fait-croire-paradis-06",
+      "faits": [
+        "fait-croire-paradis-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b06",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Une porte du Paradis s'appelle ar-Rayyan.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète ﷺ l'a dit.",
+      "fait_principal": "fait-croire-paradis-07",
+      "faits": [
+        "fait-croire-paradis-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b07",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Aucune oreille n'a entendu parler des merveilles préparées par Allah au Paradis.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Aucun œil ne les a vues, aucune oreille n'en a entendu parler.",
+      "fait_principal": "fait-croire-paradis-09",
+      "faits": [
+        "fait-croire-paradis-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b08",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Les merveilles du Paradis sont préparées pour les serviteurs vertueux d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète ﷺ a rapporté qu'Allah l'a dit.",
+      "fait_principal": "fait-croire-paradis-11",
+      "faits": [
+        "fait-croire-paradis-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b09",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Coran dit que celui qui fait un bien, même tout petit, le verra.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Même du poids d'un atome !",
+      "fait_principal": "fait-croire-paradis-12",
+      "faits": [
+        "fait-croire-paradis-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b10",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah récompense chaque bonne action, même la plus petite.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Aucun bien n'est trop petit pour Allah.",
+      "fait_principal": "fait-croire-paradis-13",
+      "faits": [
+        "fait-croire-paradis-13",
+        "fait-croire-paradis-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-paradis#b11",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Ce soir, Papa te demande comment s'est passée ta journée. Que lui racontes-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-paradis-14",
+      "faits": [
+        "fait-croire-paradis-14",
+        "fait-croire-paradis-13"
+      ],
+      "reponses": [
+        {
+          "texte": "Mes petites bonnes actions du jour.",
+          "correcte": true,
+          "retour": "Bravo ! Même une petite bonne action compte pour Allah."
+        },
+        {
+          "texte": "Les bêtises des autres enfants.",
+          "correcte": false,
+          "retour": "Les bêtises des autres, on les garde pour soi. Et toi, qu'as-tu fait de bien ?"
+        },
+        {
+          "texte": "La liste des jouets que je veux.",
+          "correcte": false,
+          "retour": "Ce n'est pas ce que Papa demande. Qu'as-tu fait de bien ?"
+        },
+        {
+          "texte": "Rien du tout, je veux jouer.",
+          "correcte": false,
+          "retour": "Prends un moment avec Papa. Qu'as-tu fait de bien aujourd'hui ?"
+        },
+        {
+          "texte": "Seulement le score de mon jeu.",
+          "correcte": false,
+          "retour": "Ce n'est pas le plus important. Qu'as-tu fait de bien ?"
+        },
+        {
+          "texte": "Que je n'ai rien fait de bien.",
+          "correcte": false,
+          "retour": "Cherche bien : même une toute petite chose compte. Laquelle ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-paradis#b12",
+      "lecon": "croire-paradis",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Dans la cour, tu vois un papier par terre. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-paradis-15",
+      "faits": [
+        "fait-croire-paradis-15",
+        "fait-croire-paradis-13"
+      ],
+      "reponses": [
+        {
+          "texte": "Je le ramasse et je le jette à la poubelle.",
+          "correcte": true,
+          "retour": "Bravo ! Une petite bonne action : elle compte pour Allah."
+        },
+        {
+          "texte": "Je marche dessus.",
+          "correcte": false,
+          "retour": "Le papier reste par terre. Quelle petite bonne action peux-tu faire ?"
+        },
+        {
+          "texte": "Je le pousse du pied plus loin.",
+          "correcte": false,
+          "retour": "Il traîne toujours. Quelle petite bonne action peux-tu faire ?"
+        },
+        {
+          "texte": "Je fais semblant de ne pas le voir.",
+          "correcte": false,
+          "retour": "Tu l'as vu ! Quelle petite bonne action peux-tu faire ?"
+        },
+        {
+          "texte": "Je dis à un autre de le ramasser.",
+          "correcte": false,
+          "retour": "Tu peux le faire toi-même. Quelle bonne action est-ce ?"
+        },
+        {
+          "texte": "Je le laisse : ce n'est pas le mien.",
+          "correcte": false,
+          "retour": "Même s'il n'est pas à toi, tu peux faire une bonne action. Laquelle ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "croire-paradis#q": {
+      "faits": [
+        "fait-croire-paradis-10",
+        "fait-croire-paradis-09"
+      ],
+      "type": "quoi"
+    },
+    "croire-paradis#r1": {
+      "faits": [
+        "fait-croire-paradis-03",
+        "fait-croire-paradis-02"
+      ],
+      "type": "sens"
+    },
+    "croire-paradis#r2": {
+      "faits": [
+        "fait-croire-paradis-08",
+        "fait-croire-paradis-07"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

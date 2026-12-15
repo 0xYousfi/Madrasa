@@ -1,0 +1,328 @@
+{
+  "questions": [
+    {
+      "id": "coran-youssouf-pardonne#b01",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Youssouf est devenu un homme important en Égypte.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah l'a établi dans ce pays.",
+      "fait_principal": "fait-coran-youssouf-pardonne-01",
+      "faits": [
+        "fait-coran-youssouf-pardonne-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b02",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Quand la nourriture a manqué, les frères de Youssouf sont venus en Égypte en chercher.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et c'est Youssouf qu'ils sont venus voir, sans le savoir.",
+      "fait_principal": "fait-coran-youssouf-pardonne-04",
+      "faits": [
+        "fait-coran-youssouf-pardonne-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b03",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Plus tard, les frères ont su que c'était Youssouf : il le leur a dit.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il leur a dit : je suis Youssouf.",
+      "fait_principal": "fait-coran-youssouf-pardonne-06",
+      "faits": [
+        "fait-coran-youssouf-pardonne-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b04",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Les frères de Youssouf ont reconnu qu'ils avaient fait une faute.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Ils ont avoué leur faute.",
+      "fait_principal": "fait-coran-youssouf-pardonne-07",
+      "faits": [
+        "fait-coran-youssouf-pardonne-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b05",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Youssouf n'a fait aucun reproche à ses frères.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il leur a pardonné de bon cœur.",
+      "fait_principal": "fait-coran-youssouf-pardonne-08",
+      "faits": [
+        "fait-coran-youssouf-pardonne-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b06",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Youssouf a dit à ses frères : « Qu’Allah vous pardonne. »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il a demandé à Allah de leur pardonner.",
+      "fait_principal": "fait-coran-youssouf-pardonne-09",
+      "faits": [
+        "fait-coran-youssouf-pardonne-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b07",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Youssouf a dit au roi : « Je suis bon gardien et connaisseur. »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il a demandé à s'occuper des réserves du pays.",
+      "fait_principal": "fait-coran-youssouf-pardonne-03",
+      "faits": [
+        "fait-coran-youssouf-pardonne-03",
+        "fait-coran-youssouf-pardonne-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b08",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "En pardonnant, Youssouf a rappelé qu'Allah est le plus Miséricordieux des Miséricordieux.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il a dit : « Qu’Allah vous pardonne. C’est Lui Le plus Miséricordieux des Miséricordieux. »",
+      "fait_principal": "fait-coran-youssouf-pardonne-10",
+      "faits": [
+        "fait-coran-youssouf-pardonne-10",
+        "fait-coran-youssouf-pardonne-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b09",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Youssouf a parlé du Chaytane qui avait semé la discorde, sans accuser ses frères.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Il ne ressortait plus leur faute.",
+      "fait_principal": "fait-coran-youssouf-pardonne-11",
+      "faits": [
+        "fait-coran-youssouf-pardonne-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-youssouf-pardonne#b10",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Au jeu, un copain te bouscule, puis il s'excuse. Que lui dis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-youssouf-pardonne-14",
+      "faits": [
+        "fait-coran-youssouf-pardonne-14",
+        "fait-coran-youssouf-pardonne-13"
+      ],
+      "reponses": [
+        {
+          "texte": "C'est oublié.",
+          "correcte": true,
+          "retour": "Bravo ! Tu pardonnes de bon cœur, comme Youssouf."
+        },
+        {
+          "texte": "Je ne te parlerai plus jamais.",
+          "correcte": false,
+          "retour": "Il regrette. Comment pardonner de bon cœur ?"
+        },
+        {
+          "texte": "Tu vas voir, je vais me venger.",
+          "correcte": false,
+          "retour": "Youssouf aurait pu se venger. Qu'a-t-il fait ?"
+        },
+        {
+          "texte": "Je vais le dire à tout le monde.",
+          "correcte": false,
+          "retour": "Il s'est excusé. Que peux-tu lui dire ?"
+        },
+        {
+          "texte": "Je boude, et je ne dis rien.",
+          "correcte": false,
+          "retour": "Bouder ne répare rien. Que peux-tu lui dire ?"
+        },
+        {
+          "texte": "D'accord, mais donne-moi ton goûter.",
+          "correcte": false,
+          "retour": "Un pardon de bon cœur ne demande rien en échange. Que dis-tu ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-youssouf-pardonne#b11",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Hier, ta dispute avec ton cousin s'est réglée. Aujourd'hui, il rate un but. Que dis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-youssouf-pardonne-16",
+      "faits": [
+        "fait-coran-youssouf-pardonne-16",
+        "fait-coran-youssouf-pardonne-11"
+      ],
+      "reponses": [
+        {
+          "texte": "Ce n'est pas grave, on continue !",
+          "correcte": true,
+          "retour": "Bravo ! La dispute est finie : tu ne la ressors pas."
+        },
+        {
+          "texte": "Tu rates tout, comme hier !",
+          "correcte": false,
+          "retour": "La dispute est finie. Faut-il la ressortir ?"
+        },
+        {
+          "texte": "Tu te souviens de notre dispute d'hier ?",
+          "correcte": false,
+          "retour": "Pardonner, c'est ne plus ressortir la faute. Que dis-tu ?"
+        },
+        {
+          "texte": "Je raconte encore sa bêtise d'hier.",
+          "correcte": false,
+          "retour": "La faute est pardonnée. Faut-il la raconter encore ?"
+        },
+        {
+          "texte": "Je lui dis que je n'ai pas oublié.",
+          "correcte": false,
+          "retour": "Youssouf n'a fait aucun reproche. Et toi ?"
+        },
+        {
+          "texte": "Je ris de lui.",
+          "correcte": false,
+          "retour": "Rire de lui fait mal. Que peux-tu lui dire ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-youssouf-pardonne#b12",
+      "lecon": "coran-youssouf-pardonne",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Un copain s'est excusé, et tu lui as pardonné. Ce soir, que peux-tu faire pour lui ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-youssouf-pardonne-15",
+      "faits": [
+        "fait-coran-youssouf-pardonne-15",
+        "fait-coran-youssouf-pardonne-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Demander à Allah du bien pour lui.",
+          "correcte": true,
+          "retour": "Bravo ! Youssouf a demandé à Allah de pardonner à ses frères."
+        },
+        {
+          "texte": "Raconter sa faute à toute la famille.",
+          "correcte": false,
+          "retour": "Sa faute est pardonnée. Que peux-tu demander à Allah pour lui ?"
+        },
+        {
+          "texte": "Chercher comment me venger.",
+          "correcte": false,
+          "retour": "Tu lui as pardonné ! Que peux-tu demander à Allah pour lui ?"
+        },
+        {
+          "texte": "Noter sa faute pour ne pas l'oublier.",
+          "correcte": false,
+          "retour": "Pardonner, c'est ne plus ressortir la faute. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Lui demander un cadeau en échange.",
+          "correcte": false,
+          "retour": "Un pardon ne demande rien en échange. Que peux-tu faire pour lui ?"
+        },
+        {
+          "texte": "Le bouder encore un peu.",
+          "correcte": false,
+          "retour": "Tu lui as pardonné ! Que peux-tu demander à Allah pour lui ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "coran-youssouf-pardonne#q": {
+      "faits": [
+        "fait-coran-youssouf-pardonne-09",
+        "fait-coran-youssouf-pardonne-08"
+      ],
+      "type": "quoi"
+    },
+    "coran-youssouf-pardonne#r1": {
+      "faits": [
+        "fait-coran-youssouf-pardonne-02",
+        "fait-coran-youssouf-pardonne-01"
+      ],
+      "type": "quoi"
+    },
+    "coran-youssouf-pardonne#r2": {
+      "faits": [
+        "fait-coran-youssouf-pardonne-05"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

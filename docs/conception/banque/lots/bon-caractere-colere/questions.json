@@ -1,0 +1,750 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-colere#b01",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Un homme a demandé un conseil. Le Prophète ﷺ a répondu : ne te mets pas en colère.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et il l'a redit plusieurs fois.",
+   "fait_principal": "fait-bon-caractere-colere-02",
+   "faits": [
+    "fait-bon-caractere-colere-02",
+    "fait-bon-caractere-colere-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-colere#b02",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "L'homme a redemandé plusieurs fois, et le Prophète ﷺ a donné la même réponse.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : ne te mets pas en colère.",
+   "fait_principal": "fait-bon-caractere-colere-03",
+   "faits": [
+    "fait-bon-caractere-colere-03",
+    "fait-bon-caractere-colere-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-colere#b03",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain te pousse dans la cour. Comment être un vrai fort ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-05",
+   "faits": [
+    "fait-bon-caractere-colere-05",
+    "fait-bon-caractere-colere-10",
+    "fait-bon-caractere-colere-17"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde mon calme.",
+     "correcte": true,
+     "retour": "Bravo ! Le vrai fort se maîtrise quand il est en colère."
+    },
+    {
+     "texte": "Je le pousse plus fort.",
+     "correcte": false,
+     "retour": "Pousser plus fort, c'est gagner à la bagarre. Qui est le vrai fort ?"
+    },
+    {
+     "texte": "Je crie plus fort que lui.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Qui est le vrai fort ?"
+    },
+    {
+     "texte": "Je lui dis un vilain mot.",
+     "correcte": false,
+     "retour": "Un vilain mot ajoute de la colère. Qui est le vrai fort ?"
+    },
+    {
+     "texte": "Je casse son jeu.",
+     "correcte": false,
+     "retour": "Casser ajoute de la colère à la colère. Qui est le vrai fort ?"
+    },
+    {
+     "texte": "Je lui tire la langue.",
+     "correcte": false,
+     "retour": "Ça ne calme rien. Qui est le vrai fort ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b04",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 2,
+   "enonce": "Complète la phrase à retenir : le vrai fort, c'est celui qui garde…",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-10",
+   "faits": [
+    "fait-bon-caractere-colere-10",
+    "fait-bon-caractere-colere-05"
+   ],
+   "reponses": [
+    {
+     "texte": "son calme",
+     "correcte": true,
+     "retour": "Oui ! Le vrai fort, c'est celui qui garde son calme."
+    },
+    {
+     "texte": "le dernier mot",
+     "correcte": false,
+     "retour": "Avoir le dernier mot, ce n'est pas être fort. Que garde le vrai fort ?"
+    },
+    {
+     "texte": "sa place",
+     "correcte": false,
+     "retour": "Ce n'est pas une place. Que garde le vrai fort ?"
+    },
+    {
+     "texte": "ses jouets",
+     "correcte": false,
+     "retour": "Ce ne sont pas des jouets. Que garde le vrai fort ?"
+    },
+    {
+     "texte": "son tour",
+     "correcte": false,
+     "retour": "Ce n'est pas son tour. Que garde le vrai fort ?"
+    },
+    {
+     "texte": "sa couronne",
+     "correcte": false,
+     "retour": "Pas de couronne ! Que garde le vrai fort ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b05",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Quand la colère monte, quelle phrase dit-on ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-06",
+   "faits": [
+    "fait-bon-caractere-colere-06"
+   ],
+   "reponses": [
+    {
+     "texte": "A'oudhou billahi mina ch-chaytani r-rajim",
+     "correcte": true,
+     "retour": "Oui ! Et si on est debout, on s'assoit."
+    },
+    {
+     "texte": "Bismillah",
+     "correcte": false,
+     "retour": "Bismillah, on le dit avant de commencer. Et contre la colère ?"
+    },
+    {
+     "texte": "Al-hamdu lillah",
+     "correcte": false,
+     "retour": "Al-hamdu lillah, c'est pour remercier Allah. Et contre la colère ?"
+    },
+    {
+     "texte": "Jazak Allahu khayran",
+     "correcte": false,
+     "retour": "Ça, c'est pour remercier quelqu'un. Et contre la colère ?"
+    },
+    {
+     "texte": "As-salamou 'alaykoum",
+     "correcte": false,
+     "retour": "Ça, c'est pour saluer. Et contre la colère ?"
+    },
+    {
+     "texte": "Allahou akbar",
+     "correcte": false,
+     "retour": "Allahou akbar ouvre la prière. Et contre la colère ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b06",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire a'oudhou billah ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-07",
+   "faits": [
+    "fait-bon-caractere-colere-07",
+    "fait-bon-caractere-colere-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Je demande à Allah de me protéger",
+     "correcte": true,
+     "retour": "Oui ! On demande à Allah de nous protéger du Chaytane."
+    },
+    {
+     "texte": "Je remercie Allah",
+     "correcte": false,
+     "retour": "Remercier Allah, c'est al-hamdu lillah. Et a'oudhou billah ?"
+    },
+    {
+     "texte": "Au nom d'Allah",
+     "correcte": false,
+     "retour": "Au nom d'Allah, c'est Bismillah. Et a'oudhou billah ?"
+    },
+    {
+     "texte": "Allah est le plus grand",
+     "correcte": false,
+     "retour": "Allah est le plus grand, c'est Allahou akbar. Et a'oudhou billah ?"
+    },
+    {
+     "texte": "Que la paix soit sur toi",
+     "correcte": false,
+     "retour": "La paix sur toi, c'est le salam. Et a'oudhou billah ?"
+    },
+    {
+     "texte": "Qu'Allah te récompense",
+     "correcte": false,
+     "retour": "Ça, c'est Jazak Allahu khayran. Et a'oudhou billah ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b07",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu es debout, et la colère monte très fort. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-08",
+   "faits": [
+    "fait-bon-caractere-colere-08",
+    "fait-bon-caractere-colere-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Je m'assois.",
+     "correcte": true,
+     "retour": "Bravo ! Si on est debout quand la colère monte, on s'assoit."
+    },
+    {
+     "texte": "Je tape du pied.",
+     "correcte": false,
+     "retour": "Taper du pied fait grandir la colère. Que fais-tu, debout ?"
+    },
+    {
+     "texte": "Je cours partout.",
+     "correcte": false,
+     "retour": "Courir ne calme pas. Que fais-tu, debout ?"
+    },
+    {
+     "texte": "Je claque la porte.",
+     "correcte": false,
+     "retour": "Claquer la porte fait grandir la colère. Que fais-tu, debout ?"
+    },
+    {
+     "texte": "Je saute sur le lit.",
+     "correcte": false,
+     "retour": "Sauter ne calme pas. Que fais-tu, debout ?"
+    },
+    {
+     "texte": "Je reste debout et je crie.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Que fais-tu, debout ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b08",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire Hilm ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-09",
+   "faits": [
+    "fait-bon-caractere-colere-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Rester maître de soi quand la colère monte",
+     "correcte": true,
+     "retour": "Oui ! C'est le hilm du vrai fort."
+    },
+    {
+     "texte": "Donner pour Allah, même un petit peu",
+     "correcte": false,
+     "retour": "Donner pour Allah, c'est le karam. Et le hilm ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Dire la vérité, c'est le sidq. Et le hilm ?"
+    },
+    {
+     "texte": "Garder un secret",
+     "correcte": false,
+     "retour": "Garder un secret, c'est une autre leçon. Et le hilm ?"
+    },
+    {
+     "texte": "Se préparer et écouter avec respect",
+     "correcte": false,
+     "retour": "Ça, c'est l'adab du vendredi. Et le hilm ?"
+    },
+    {
+     "texte": "Respecter chacun, sans se moquer",
+     "correcte": false,
+     "retour": "Ça, c'est le respect. Et le hilm ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b09",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Un copain a gribouillé sur ton dessin. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-19",
+   "faits": [
+    "fait-bon-caractere-colere-19",
+    "fait-bon-caractere-colere-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde mon calme et je lui parle doucement.",
+     "correcte": true,
+     "retour": "Bravo ! Tu es un vrai fort."
+    },
+    {
+     "texte": "Je gribouille son dessin aussi.",
+     "correcte": false,
+     "retour": "Abîmer le sien ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je déchire son cahier.",
+     "correcte": false,
+     "retour": "Déchirer ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je crie très fort sur lui.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je jette ses crayons par terre.",
+     "correcte": false,
+     "retour": "Ça ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis que je ne l'aime plus.",
+     "correcte": false,
+     "retour": "Ça fait de la peine, et la colère grandit. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b10",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu perds au jeu contre Papi. La colère monte. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-13",
+   "faits": [
+    "fait-bon-caractere-colere-13",
+    "fait-bon-caractere-colere-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde mon calme et je dis : bravo, Papi !",
+     "correcte": true,
+     "retour": "Bravo ! Tu es un vrai fort."
+    },
+    {
+     "texte": "Je jette les dés par terre.",
+     "correcte": false,
+     "retour": "Jeter les dés, c'est laisser gagner la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis que Papi a triché.",
+     "correcte": false,
+     "retour": "Accuser Papi, c'est laisser parler la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je renverse le plateau.",
+     "correcte": false,
+     "retour": "Renverser le jeu, c'est laisser gagner la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je boude dans ma chambre.",
+     "correcte": false,
+     "retour": "Bouder ne calme pas. Que fais-tu ?"
+    },
+    {
+     "texte": "Je refuse de rejouer avec lui.",
+     "correcte": false,
+     "retour": "Papi aime jouer avec toi. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b11",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "C'est l'heure d'arrêter de jouer. La colère monte. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-14",
+   "faits": [
+    "fait-bon-caractere-colere-14",
+    "fait-bon-caractere-colere-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je respire et je range mon jeu.",
+     "correcte": true,
+     "retour": "Bravo ! Tu gardes ton calme."
+    },
+    {
+     "texte": "Je crie que je ne veux pas.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je claque la porte.",
+     "correcte": false,
+     "retour": "Claquer la porte fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je jette mes jouets.",
+     "correcte": false,
+     "retour": "Jeter fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je tape du pied très fort.",
+     "correcte": false,
+     "retour": "Taper du pied fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais semblant de ranger, et je continue.",
+     "correcte": false,
+     "retour": "Faire semblant, ce n'est pas vrai. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b12",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Dans la file, un enfant passe devant toi. Tu sens la colère monter. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-15",
+   "faits": [
+    "fait-bon-caractere-colere-15",
+    "fait-bon-caractere-colere-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je garde mon calme et je lui parle gentiment.",
+     "correcte": true,
+     "retour": "Bravo ! Tu es un vrai fort."
+    },
+    {
+     "texte": "Je le pousse pour reprendre ma place.",
+     "correcte": false,
+     "retour": "Pousser, c'est laisser gagner la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je crie sur lui.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis un vilain mot.",
+     "correcte": false,
+     "retour": "Un vilain mot ajoute de la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je tire sur son sac.",
+     "correcte": false,
+     "retour": "Tirer son sac, c'est laisser gagner la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je passe devant lui à mon tour.",
+     "correcte": false,
+     "retour": "Ça ajoute de la colère à la colère. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b13",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Ta tour de briques tombe toute seule. Tu as envie de tout casser. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-18",
+   "faits": [
+    "fait-bon-caractere-colere-18",
+    "fait-bon-caractere-colere-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je m'assois, je respire, et je recommence.",
+     "correcte": true,
+     "retour": "Bravo ! Tu gardes ton calme."
+    },
+    {
+     "texte": "Je jette les briques partout.",
+     "correcte": false,
+     "retour": "Jeter les briques, c'est laisser gagner la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je donne un coup de pied dans la boîte.",
+     "correcte": false,
+     "retour": "Ça ne calme pas la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je crie que c'est nul.",
+     "correcte": false,
+     "retour": "Crier fait grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je casse mes autres jouets.",
+     "correcte": false,
+     "retour": "Casser ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je jette la boîte à la poubelle.",
+     "correcte": false,
+     "retour": "Tu le regretterais. Que fais-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b14",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ce matin, la colère est montée très fort. Ce soir, que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-16",
+   "faits": [
+    "fait-bon-caractere-colere-16"
+   ],
+   "reponses": [
+    {
+     "texte": "La raconter à Papa ou Maman",
+     "correcte": true,
+     "retour": "Bravo ! On peut raconter sa colère à Papa ou Maman."
+    },
+    {
+     "texte": "La cacher à tout le monde",
+     "correcte": false,
+     "retour": "Tu peux en parler. À qui peux-tu la raconter ?"
+    },
+    {
+     "texte": "Me fâcher encore une fois",
+     "correcte": false,
+     "retour": "La colère est passée. À qui peux-tu la raconter ?"
+    },
+    {
+     "texte": "Bouder toute la soirée",
+     "correcte": false,
+     "retour": "Bouder ne fait pas partir la colère. À qui peux-tu la raconter ?"
+    },
+    {
+     "texte": "Casser un jouet en cachette",
+     "correcte": false,
+     "retour": "Casser ajoute de la colère. À qui peux-tu la raconter ?"
+    },
+    {
+     "texte": "Ne plus jamais en parler",
+     "correcte": false,
+     "retour": "Tu peux en parler. À qui peux-tu la raconter ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b15",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un copain t'a fait tomber exprès. Tu as envie de le taper. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-colere-17",
+   "faits": [
+    "fait-bon-caractere-colere-17",
+    "fait-bon-caractere-colere-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne tape pas, et je le dis à Papa ou Maman.",
+     "correcte": true,
+     "retour": "Bravo ! Tu gardes ton calme, et Papa ou Maman peuvent t'aider."
+    },
+    {
+     "texte": "Je le tape plus fort.",
+     "correcte": false,
+     "retour": "Taper ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je garde ça pour moi.",
+     "correcte": false,
+     "retour": "Quand on te fait mal, on ne le cache pas. À qui le dis-tu ?"
+    },
+    {
+     "texte": "Je casse ses affaires.",
+     "correcte": false,
+     "retour": "Casser ajoute de la colère à la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui crie des gros mots.",
+     "correcte": false,
+     "retour": "Les gros mots font grandir la colère. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui fais mal à mon tour, plus tard.",
+     "correcte": false,
+     "retour": "Rendre le mal, ce n'est pas être fort. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-colere#b16",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Quand la colère monte, crier très fort aide à se calmer.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Crier ne calme pas la colère : ça la fait grandir.",
+   "fait_principal": "fait-bon-caractere-colere-12",
+   "faits": [
+    "fait-bon-caractere-colere-12"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-colere#b17",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Quand on perd à un jeu, on peut renverser le plateau.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Quand on perd, on garde son calme.",
+   "fait_principal": "fait-bon-caractere-colere-13",
+   "faits": [
+    "fait-bon-caractere-colere-13"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-colere#b18",
+   "lecon": "bon-caractere-colere",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Si quelqu'un te fait mal, tu le dis à Papa ou Maman.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Tu ne tapes pas, et tu le dis à Papa ou Maman.",
+   "fait_principal": "fait-bon-caractere-colere-17",
+   "faits": [
+    "fait-bon-caractere-colere-17"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-colere#q": {
+   "faits": [
+    "fait-bon-caractere-colere-11",
+    "fait-bon-caractere-colere-06",
+    "fait-bon-caractere-colere-08"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-colere#r1": {
+   "faits": [
+    "fait-bon-caractere-colere-05",
+    "fait-bon-caractere-colere-04"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-colere#r2": {
+   "faits": [
+    "fait-bon-caractere-colere-08",
+    "fait-bon-caractere-colere-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

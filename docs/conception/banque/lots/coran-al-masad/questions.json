@@ -1,0 +1,334 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-masad#b01",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Sur as-Safa, qui a dit une parole méchante au Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-masad-06",
+   "faits": [
+    "fait-coran-al-masad-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Abou Lahab",
+     "correcte": true,
+     "retour": "Oui ! Abou Lahab, son oncle. Puis il est parti."
+    },
+    {
+     "texte": "Un marchand du Cham",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. C'était un homme de sa famille : qui ?"
+    },
+    {
+     "texte": "Un voyageur de passage",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. C'était un homme de sa famille : qui ?"
+    },
+    {
+     "texte": "Un berger de la montagne",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. C'était un homme de sa famille : qui ?"
+    },
+    {
+     "texte": "Le chef de l'armée aux éléphants",
+     "correcte": false,
+     "retour": "Il était venu bien avant ! C'était un homme de sa famille : qui ?"
+    },
+    {
+     "texte": "Un gardien de la Kaaba",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. C'était un homme de sa famille : qui ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-masad#b02",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Qui était Abou Lahab pour le Prophète ﷺ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-masad-05",
+   "faits": [
+    "fait-coran-al-masad-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Son oncle",
+     "correcte": true,
+     "retour": "Oui ! Être son oncle ne l'a pas aidé : ce qui compte, c'est la foi."
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Pas son grand-père. Souviens-toi de la leçon : son… ?"
+    },
+    {
+     "texte": "Son frère",
+     "correcte": false,
+     "retour": "Pas son frère. Souviens-toi de la leçon : son… ?"
+    },
+    {
+     "texte": "Son cousin",
+     "correcte": false,
+     "retour": "Pas son cousin. Souviens-toi de la leçon : son… ?"
+    },
+    {
+     "texte": "Son ami fidèle",
+     "correcte": false,
+     "retour": "Son ami fidèle, c'était Abou Bakr ! Et Abou Lahab ?"
+    },
+    {
+     "texte": "Son voisin",
+     "correcte": false,
+     "retour": "Pas son voisin. Souviens-toi de la leçon : son… ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-masad#b03",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a demandé aux gens s'ils le croiraient, si une armée arrivait.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et ils ont répondu oui !",
+   "fait_principal": "fait-coran-al-masad-02",
+   "faits": [
+    "fait-coran-al-masad-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-masad#b04",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Sur la colline d'as-Safa, le Prophète ﷺ a appelé les gens à croire en Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Mais son oncle Abou Lahab a refusé.",
+   "fait_principal": "fait-coran-al-masad-04",
+   "faits": [
+    "fait-coran-al-masad-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-masad#b05",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "La sourate al-Masad dit que la fortune d'Abou Lahab ne lui sert à rien.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : ni sa fortune ni sa famille ne l'ont aidé.",
+   "fait_principal": "fait-coran-al-masad-08",
+   "faits": [
+    "fait-coran-al-masad-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-masad#b06",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "À l'école, un grand se vante : mon père est le directeur ! Qu'en penses-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-masad-12",
+   "faits": [
+    "fait-coran-al-masad-12",
+    "fait-coran-al-masad-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Ce qui compte, c'est la foi et les bonnes actions.",
+     "correcte": true,
+     "retour": "Oui ! Comme dans al-Masad : ni la famille ni l'argent."
+    },
+    {
+     "texte": "Alors il est meilleur que nous tous.",
+     "correcte": false,
+     "retour": "Sa famille ne le rend pas meilleur. Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "Je vais me vanter de ma famille aussi.",
+     "correcte": false,
+     "retour": "Se vanter à son tour ? Qu'est-ce qui compte vraiment ?"
+    },
+    {
+     "texte": "Il peut faire tout ce qu'il veut.",
+     "correcte": false,
+     "retour": "Sa famille ne lui donne pas tous les droits. Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "Je ne vaux rien à côté de lui.",
+     "correcte": false,
+     "retour": "Tu as autant de valeur ! Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "Il a forcément raison.",
+     "correcte": false,
+     "retour": "Sa famille ne le rend pas plus juste. Qu'est-ce qui compte ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-masad#b07",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Ce qui compte, c'est la foi et les bonnes… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-masad-11",
+   "faits": [
+    "fait-coran-al-masad-11"
+   ],
+   "reponses": [
+    {
+     "texte": "actions",
+     "correcte": true,
+     "retour": "Bravo ! La foi et les bonnes actions."
+    },
+    {
+     "texte": "notes",
+     "correcte": false,
+     "retour": "Les notes, c'est bien, mais ce n'est pas la phrase. Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "familles",
+     "correcte": false,
+     "retour": "Pense à Abou Lahab : sa famille ne l'a pas aidé. Et alors ?"
+    },
+    {
+     "texte": "affaires",
+     "correcte": false,
+     "retour": "Les affaires ne comptent pas devant Allah. Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "places",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'est-ce qui compte ?"
+    },
+    {
+     "texte": "chaussures",
+     "correcte": false,
+     "retour": "Ce n'est pas la phrase. Qu'est-ce qui compte ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-masad#b08",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu aides un camarade à ramasser ses crayons. Que dis-tu ensuite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-masad-13",
+   "faits": [
+    "fait-coran-al-masad-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Rien de spécial : j'aide sans me vanter.",
+     "correcte": true,
+     "retour": "Bravo ! C'est ta mission : le bien, sans te vanter."
+    },
+    {
+     "texte": "Tu sais qui est mon papa ?",
+     "correcte": false,
+     "retour": "Ta famille n'a rien à voir avec ta bonne action. Que dis-tu ?"
+    },
+    {
+     "texte": "Regarde mes baskets toutes neuves !",
+     "correcte": false,
+     "retour": "Tes affaires n'ont rien à voir avec ta bonne action. Que dis-tu ?"
+    },
+    {
+     "texte": "Tout le monde doit savoir que c'est moi !",
+     "correcte": false,
+     "retour": "Pas besoin de te vanter. Que dis-tu ?"
+    },
+    {
+     "texte": "Tu me dois un cadeau, maintenant.",
+     "correcte": false,
+     "retour": "Le bien se fait sans rien attendre. Que dis-tu ?"
+    },
+    {
+     "texte": "J'ai plus de jouets que toi !",
+     "correcte": false,
+     "retour": "Pas besoin de te vanter. Que dis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-masad#b09",
+   "lecon": "coran-al-masad",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Sa famille n'a pas aidé Abou Lahab : ce qui compte, c'est la foi.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : la famille ne remplace pas la foi.",
+   "fait_principal": "fait-coran-al-masad-10",
+   "faits": [
+    "fait-coran-al-masad-10"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-masad#q": {
+   "faits": [
+    "fait-coran-al-masad-09",
+    "fait-coran-al-masad-11"
+   ],
+   "type": "pourquoi"
+  },
+  "coran-al-masad#r1": {
+   "faits": [
+    "fait-coran-al-masad-01"
+   ],
+   "type": "ou-quand"
+  },
+  "coran-al-masad#r2": {
+   "faits": [
+    "fait-coran-al-masad-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

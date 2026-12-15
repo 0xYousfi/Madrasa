@@ -1,0 +1,1023 @@
+{
+  "questions": [
+    {
+      "id": "arabe-lettres-se-lient#b01",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans un mot arabe, que font les lettres ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-01",
+      "faits": [
+        "fait-arabe-lettres-se-lient-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Elles se donnent la main",
+          "correcte": true,
+          "retour": "Bravo ! Dans un mot, les lettres se donnent la main."
+        },
+        {
+          "texte": "Elles se cachent",
+          "correcte": false,
+          "retour": "Elles ne se cachent pas : on les voit toutes. Que font-elles ensemble ?"
+        },
+        {
+          "texte": "Elles changent de nom",
+          "correcte": false,
+          "retour": "ب reste ب ! Que font les lettres ensemble ?"
+        },
+        {
+          "texte": "Elles perdent leurs points",
+          "correcte": false,
+          "retour": "Les points ne bougent pas ! Que font les lettres ensemble ?"
+        },
+        {
+          "texte": "Elles deviennent toutes pareilles",
+          "correcte": false,
+          "retour": "Chaque lettre garde son point. Que font-elles ensemble ?"
+        },
+        {
+          "texte": "Elles se mettent en rond",
+          "correcte": false,
+          "retour": "Pense à des amis qui marchent en ligne. Que font les lettres ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b02",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 2,
+      "enonce": "Pourquoi les lettres changent-elles un peu de forme dans un mot ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-02",
+      "faits": [
+        "fait-arabe-lettres-se-lient-02"
+      ],
+      "reponses": [
+        {
+          "texte": "Pour se tenir la main",
+          "correcte": true,
+          "retour": "Bravo ! Elles changent un peu de forme pour se tenir."
+        },
+        {
+          "texte": "Pour être plus jolies",
+          "correcte": false,
+          "retour": "Elles sont déjà jolies ! Pense à ce qu'elles font ensemble."
+        },
+        {
+          "texte": "Pour changer de son",
+          "correcte": false,
+          "retour": "ب dit toujours « b ». Pourquoi change-t-elle de forme ?"
+        },
+        {
+          "texte": "Pour cacher leurs points",
+          "correcte": false,
+          "retour": "Les points ne bougent pas ! Pourquoi la forme change-t-elle ?"
+        },
+        {
+          "texte": "Pour devenir des voyelles",
+          "correcte": false,
+          "retour": "Une lettre reste une lettre. Pense à la main."
+        },
+        {
+          "texte": "Pour prendre moins de place",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à ce que font des amis en ligne."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b03",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète la phrase de la leçon : « Les lettres se donnent la main, et les points… »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-11",
+      "faits": [
+        "fait-arabe-lettres-se-lient-11"
+      ],
+      "reponses": [
+        {
+          "texte": "Ne bougent pas",
+          "correcte": true,
+          "retour": "Bravo ! Les points ne bougent pas."
+        },
+        {
+          "texte": "Changent de place",
+          "correcte": false,
+          "retour": "Regarde ب : son point reste dessous. Il bouge ?"
+        },
+        {
+          "texte": "Disparaissent",
+          "correcte": false,
+          "retour": "Le point de ب est toujours là ! Il bouge ?"
+        },
+        {
+          "texte": "Montent au-dessus",
+          "correcte": false,
+          "retour": "Le point de ب reste dessous. Il bouge ?"
+        },
+        {
+          "texte": "Deviennent des voyelles",
+          "correcte": false,
+          "retour": "Un point n'est pas une voyelle. Bouge-t-il ?"
+        },
+        {
+          "texte": "Se donnent la main aussi",
+          "correcte": false,
+          "retour": "Les points ne se tiennent pas. Pense à ب : son point bouge ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b04",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Quand ب change de forme dans un mot, où reste son point ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-06",
+      "faits": [
+        "fait-arabe-lettres-se-lient-06"
+      ],
+      "reponses": [
+        {
+          "texte": "En dessous",
+          "correcte": true,
+          "retour": "Bravo ! Au début, au milieu ou à la fin, le point de ب reste dessous."
+        },
+        {
+          "texte": "Au-dessus",
+          "correcte": false,
+          "retour": "Au-dessus, c'est le point de ن. Et celui de ب ?"
+        },
+        {
+          "texte": "Au milieu de la lettre",
+          "correcte": false,
+          "retour": "Regarde ـبـ : le point est-il dedans ?"
+        },
+        {
+          "texte": "À côté de la lettre",
+          "correcte": false,
+          "retour": "Regarde ـبـ : le point est-il à côté ?"
+        },
+        {
+          "texte": "Il disparaît",
+          "correcte": false,
+          "retour": "Le point ne disparaît jamais ! Où est-il ?"
+        },
+        {
+          "texte": "Il devient deux points",
+          "correcte": false,
+          "retour": "Deux points dessus, c'est ت. Et le point de ب ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b05",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Papa écrit ب au milieu d'un mot. Pourquoi la reconnais-tu quand même ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-07",
+      "faits": [
+        "fait-arabe-lettres-se-lient-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Grâce à son point, toujours dessous",
+          "correcte": true,
+          "retour": "Bravo ! Son point t'aide à la reconnaître."
+        },
+        {
+          "texte": "Grâce à sa voyelle",
+          "correcte": false,
+          "retour": "Toutes les lettres ont des voyelles. Regarde plutôt son point."
+        },
+        {
+          "texte": "Parce qu'elle est plus grande",
+          "correcte": false,
+          "retour": "Elle n'est pas plus grande. Qu'est-ce qui ne bouge pas ?"
+        },
+        {
+          "texte": "Parce qu'elle reste toute seule",
+          "correcte": false,
+          "retour": "Au milieu, elle tient la main des autres. Regarde son point."
+        },
+        {
+          "texte": "Grâce à ses deux points dessus",
+          "correcte": false,
+          "retour": "Deux points dessus, c'est ت. Et ب ?"
+        },
+        {
+          "texte": "Parce qu'elle garde la même forme",
+          "correcte": false,
+          "retour": "Sa forme change un peu. Qu'est-ce qui ne bouge pas ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b06",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans بَاب, l'alif tient la main du dernier ب.",
+      "affiche": "بَاب",
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : l'alif lâche la main. Alors, le dernier ب reste tout seul.",
+      "fait_principal": "fait-arabe-lettres-se-lient-09",
+      "faits": [
+        "fait-arabe-lettres-se-lient-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-se-lient#b07",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans quel mot le dernier ب reste-t-il tout seul ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-10",
+      "faits": [
+        "fait-arabe-lettres-se-lient-10"
+      ],
+      "reponses": [
+        {
+          "texte": "بَاب",
+          "correcte": true,
+          "retour": "Bravo ! Dans بَاب, l'alif lâche la main : le dernier ب reste seul."
+        },
+        {
+          "texte": "ذَهَب",
+          "correcte": false,
+          "retour": "Dans ذَهَب, ه tient la main de ب. Cherche un alif juste avant ب."
+        },
+        {
+          "texte": "عِنَب",
+          "correcte": false,
+          "retour": "Dans عِنَب, ن tient la main de ب. Cherche un alif juste avant ب."
+        },
+        {
+          "texte": "زَبِيب",
+          "correcte": false,
+          "retour": "Dans زَبِيب, ي tient la main de ب. Cherche un alif juste avant ب."
+        },
+        {
+          "texte": "حَلِيب",
+          "correcte": false,
+          "retour": "Dans حَلِيب, ي tient la main de ب. Cherche un alif juste avant ب."
+        },
+        {
+          "texte": "خَشَب",
+          "correcte": false,
+          "retour": "Dans خَشَب, ش tient la main de ب. Cherche un alif juste avant ب."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b08",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "Combien de lettres lâchent toujours la main de la suivante ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-08",
+      "faits": [
+        "fait-arabe-lettres-se-lient-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Six",
+          "correcte": true,
+          "retour": "Bravo ! Six lettres : ا د ذ ر ز و."
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Il y en a plus : ا, د, ذ… Compte-les toutes."
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "Il y en a plus : ا, د, ذ, ر… Compte-les toutes."
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Il y en a plus : ا د ذ ر ز… Compte-les toutes."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Presque ! Tu as compté و ? ا د ذ ر ز و."
+        },
+        {
+          "texte": "Dix",
+          "correcte": false,
+          "retour": "Moins que ça : ا د ذ ر ز و. Compte-les."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b09",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 2,
+      "enonce": "Complète la liste des lettres qui lâchent la main : ا د ذ ر ز …",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-08",
+      "faits": [
+        "fait-arabe-lettres-se-lient-08"
+      ],
+      "reponses": [
+        {
+          "texte": "و",
+          "correcte": true,
+          "retour": "Bravo ! ا د ذ ر ز و : les six lettres qui lâchent la main."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب donne la main à la suivante. Cherche la petite boucle avec une queue."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن donne la main à la suivante. Cherche la petite boucle avec une queue."
+        },
+        {
+          "texte": "ي",
+          "correcte": false,
+          "retour": "ي donne la main à la suivante. Cherche la petite boucle avec une queue."
+        },
+        {
+          "texte": "م",
+          "correcte": false,
+          "retour": "م donne la main à la suivante. Cherche la petite boucle avec une queue."
+        },
+        {
+          "texte": "ف",
+          "correcte": false,
+          "retour": "ف donne la main à la suivante. Cherche la petite boucle avec une queue."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b10",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Je suis un bâton tout droit, et je lâche toujours la main. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-08",
+      "faits": [
+        "fait-arabe-lettres-se-lient-08"
+      ],
+      "reponses": [
+        {
+          "texte": "ا",
+          "correcte": true,
+          "retour": "Bravo ! L'alif, le bâton tout droit, lâche toujours la main."
+        },
+        {
+          "texte": "ل",
+          "correcte": false,
+          "retour": "ل a un crochet en bas, et donne la main. Cherche un bâton tout droit."
+        },
+        {
+          "texte": "ك",
+          "correcte": false,
+          "retour": "ك donne la main à la suivante. Cherche un bâton tout droit."
+        },
+        {
+          "texte": "ط",
+          "correcte": false,
+          "retour": "ط a une boucle, et donne la main. Cherche un bâton tout droit."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب est une barque qui donne la main. Cherche un bâton tout droit."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن est un bol qui donne la main. Cherche un bâton tout droit."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b11",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "intrus",
+      "difficulte": 2,
+      "enonce": "Une seule de ces lettres donne la main à la suivante. Laquelle ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-12",
+      "faits": [
+        "fait-arabe-lettres-se-lient-12"
+      ],
+      "reponses": [
+        {
+          "texte": "ب",
+          "correcte": true,
+          "retour": "Bravo ! ب donne la main. Les autres la lâchent toujours."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "ا lâche toujours la main. Cherche celle qui la donne."
+        },
+        {
+          "texte": "د",
+          "correcte": false,
+          "retour": "د lâche toujours la main. Cherche celle qui la donne."
+        },
+        {
+          "texte": "ذ",
+          "correcte": false,
+          "retour": "ذ lâche toujours la main. Cherche celle qui la donne."
+        },
+        {
+          "texte": "ر",
+          "correcte": false,
+          "retour": "ر lâche toujours la main. Cherche celle qui la donne."
+        },
+        {
+          "texte": "ز",
+          "correcte": false,
+          "retour": "ز lâche toujours la main. Cherche celle qui la donne."
+        },
+        {
+          "texte": "و",
+          "correcte": false,
+          "retour": "و lâche toujours la main. Cherche celle qui la donne."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b12",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "Dans كِتَاب, le livre, quelle lettre lâche la main de la suivante ?",
+      "affiche": "كِتَاب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-13",
+      "faits": [
+        "fait-arabe-lettres-se-lient-13"
+      ],
+      "reponses": [
+        {
+          "texte": "ا",
+          "correcte": true,
+          "retour": "Bravo ! Dans كِتَاب, ا lâche la main de la suivante."
+        },
+        {
+          "texte": "ك",
+          "correcte": false,
+          "retour": "Dans كِتَاب, ك donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "Dans كِتَاب, ت donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ل",
+          "correcte": false,
+          "retour": "ل donne toujours la main. Cherche une des six lettres dans كِتَاب."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن donne toujours la main. Cherche une des six lettres dans كِتَاب."
+        },
+        {
+          "texte": "ي",
+          "correcte": false,
+          "retour": "ي donne toujours la main. Cherche une des six lettres dans كِتَاب."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b13",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Regarde دِيك, le coq. Quelle lettre ne tient pas la main de la suivante ?",
+      "affiche": "دِيك",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-14",
+      "faits": [
+        "fait-arabe-lettres-se-lient-14"
+      ],
+      "reponses": [
+        {
+          "texte": "د",
+          "correcte": true,
+          "retour": "Bravo ! Dans دِيك, د lâche la main de la suivante."
+        },
+        {
+          "texte": "ي",
+          "correcte": false,
+          "retour": "Dans دِيك, ي donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ك",
+          "correcte": false,
+          "retour": "Dans دِيك, ك donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب donne toujours la main. Cherche une des six lettres dans دِيك."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت donne toujours la main. Cherche une des six lettres dans دِيك."
+        },
+        {
+          "texte": "ل",
+          "correcte": false,
+          "retour": "ل donne toujours la main. Cherche une des six lettres dans دِيك."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b14",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans ذَهَب, l'or, une lettre lâche la main. Laquelle ?",
+      "affiche": "ذَهَب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-15",
+      "faits": [
+        "fait-arabe-lettres-se-lient-15"
+      ],
+      "reponses": [
+        {
+          "texte": "ذ",
+          "correcte": true,
+          "retour": "Bravo ! Dans ذَهَب, ذ lâche la main de la suivante."
+        },
+        {
+          "texte": "ه",
+          "correcte": false,
+          "retour": "Dans ذَهَب, ه donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن donne toujours la main. Cherche une des six lettres dans ذَهَب."
+        },
+        {
+          "texte": "ف",
+          "correcte": false,
+          "retour": "ف donne toujours la main. Cherche une des six lettres dans ذَهَب."
+        },
+        {
+          "texte": "خ",
+          "correcte": false,
+          "retour": "خ donne toujours la main. Cherche une des six lettres dans ذَهَب."
+        },
+        {
+          "texte": "غ",
+          "correcte": false,
+          "retour": "غ donne toujours la main. Cherche une des six lettres dans ذَهَب."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b15",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Regarde رِيح, le vent. Qui lâche la main de la lettre suivante ?",
+      "affiche": "رِيح",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-16",
+      "faits": [
+        "fait-arabe-lettres-se-lient-16"
+      ],
+      "reponses": [
+        {
+          "texte": "ر",
+          "correcte": true,
+          "retour": "Bravo ! Dans رِيح, ر lâche la main de la suivante."
+        },
+        {
+          "texte": "ي",
+          "correcte": false,
+          "retour": "Dans رِيح, ي donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن donne toujours la main. Cherche une des six lettres dans رِيح."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "ب donne toujours la main. Cherche une des six lettres dans رِيح."
+        },
+        {
+          "texte": "ج",
+          "correcte": false,
+          "retour": "ج donne toujours la main. Cherche une des six lettres dans رِيح."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت donne toujours la main. Cherche une des six lettres dans رِيح."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b16",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 3,
+      "enonce": "Dans زَبِيب, les raisins secs, quelle lettre reste sans tenir la suivante ?",
+      "affiche": "زَبِيب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-17",
+      "faits": [
+        "fait-arabe-lettres-se-lient-17"
+      ],
+      "reponses": [
+        {
+          "texte": "ز",
+          "correcte": true,
+          "retour": "Bravo ! Dans زَبِيب, ز lâche la main de la suivante."
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "Dans زَبِيب, ب donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ي",
+          "correcte": false,
+          "retour": "Dans زَبِيب, ي donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن donne toujours la main. Cherche une des six lettres dans زَبِيب."
+        },
+        {
+          "texte": "ف",
+          "correcte": false,
+          "retour": "ف donne toujours la main. Cherche une des six lettres dans زَبِيب."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت donne toujours la main. Cherche une des six lettres dans زَبِيب."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b17",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans حُوت, la baleine, quelle lettre lâche la main ?",
+      "affiche": "حُوت",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-18",
+      "faits": [
+        "fait-arabe-lettres-se-lient-18"
+      ],
+      "reponses": [
+        {
+          "texte": "و",
+          "correcte": true,
+          "retour": "Bravo ! Dans حُوت, و lâche la main de la suivante."
+        },
+        {
+          "texte": "ح",
+          "correcte": false,
+          "retour": "Dans حُوت, ح donne la main. Cherche une des six lettres."
+        },
+        {
+          "texte": "ف",
+          "correcte": false,
+          "retour": "ف donne toujours la main. Cherche une des six lettres dans حُوت."
+        },
+        {
+          "texte": "ق",
+          "correcte": false,
+          "retour": "ق donne toujours la main. Cherche une des six lettres dans حُوت."
+        },
+        {
+          "texte": "م",
+          "correcte": false,
+          "retour": "م donne toujours la main. Cherche une des six lettres dans حُوت."
+        },
+        {
+          "texte": "ه",
+          "correcte": false,
+          "retour": "ه donne toujours la main. Cherche une des six lettres dans حُوت."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b18",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Dans quel mot toutes les lettres se tiennent-elles la main ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-19",
+      "faits": [
+        "fait-arabe-lettres-se-lient-19"
+      ],
+      "reponses": [
+        {
+          "texte": "جَمَل",
+          "correcte": true,
+          "retour": "Bravo ! ج, م et ل se tiennent la main."
+        },
+        {
+          "texte": "دَار",
+          "correcte": false,
+          "retour": "Dans دَار, د et ا lâchent la main. Cherche un mot sans les six lettres."
+        },
+        {
+          "texte": "وَلَد",
+          "correcte": false,
+          "retour": "Dans وَلَد, و lâche la main. Cherche un mot sans les six lettres."
+        },
+        {
+          "texte": "رِيح",
+          "correcte": false,
+          "retour": "Dans رِيح, ر lâche la main. Cherche un mot sans les six lettres."
+        },
+        {
+          "texte": "زَبِيب",
+          "correcte": false,
+          "retour": "Dans زَبِيب, ز lâche la main. Cherche un mot sans les six lettres."
+        },
+        {
+          "texte": "تَاج",
+          "correcte": false,
+          "retour": "Dans تَاج, ا lâche la main. Cherche un mot sans les six lettres."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b19",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans quel mot les lettres restent-elles toutes séparées ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-20",
+      "faits": [
+        "fait-arabe-lettres-se-lient-20"
+      ],
+      "reponses": [
+        {
+          "texte": "دَار",
+          "correcte": true,
+          "retour": "Bravo ! د, ا et ر lâchent toutes la main."
+        },
+        {
+          "texte": "جَمَل",
+          "correcte": false,
+          "retour": "Dans جَمَل, les lettres se tiennent la main. Cherche د, ا, ر…"
+        },
+        {
+          "texte": "قَمَر",
+          "correcte": false,
+          "retour": "Dans قَمَر, ق tient la main de م. Cherche un mot fait des six lettres."
+        },
+        {
+          "texte": "وَلَد",
+          "correcte": false,
+          "retour": "Dans وَلَد, ل tient la main de د. Cherche un mot fait des six lettres."
+        },
+        {
+          "texte": "كِتَاب",
+          "correcte": false,
+          "retour": "Dans كِتَاب, ك tient la main de ت. Cherche un mot fait des six lettres."
+        },
+        {
+          "texte": "سَمَك",
+          "correcte": false,
+          "retour": "Dans سَمَك, les lettres se tiennent la main. Cherche د, ا, ر…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b20",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans دَار, la maison, les trois lettres restent séparées.",
+      "affiche": "دَار",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! د, ا et ر lâchent toujours la main.",
+      "fait_principal": "fait-arabe-lettres-se-lient-20",
+      "faits": [
+        "fait-arabe-lettres-se-lient-20"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-lettres-se-lient#b21",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 2,
+      "enonce": "Dans تُرَاب, combien de lettres lâchent la main de la suivante ?",
+      "affiche": "تُرَاب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-21",
+      "faits": [
+        "fait-arabe-lettres-se-lient-21"
+      ],
+      "reponses": [
+        {
+          "texte": "Deux",
+          "correcte": true,
+          "retour": "Bravo ! ر et ا lâchent la main."
+        },
+        {
+          "texte": "Aucune",
+          "correcte": false,
+          "retour": "Regarde ر et ا : tiennent-elles la main ?"
+        },
+        {
+          "texte": "Une",
+          "correcte": false,
+          "retour": "Il y en a une autre. Regarde ر, puis ا."
+        },
+        {
+          "texte": "Trois",
+          "correcte": false,
+          "retour": "ت et ب donnent la main. Compte seulement ر et ا."
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "ت et ب donnent la main. Compte seulement les six lettres."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "تُرَاب n'a que quatre lettres. Cherche ر et ا."
+        }
+      ]
+    },
+    {
+      "id": "arabe-lettres-se-lient#b22",
+      "lecon": "arabe-lettres-se-lient",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 3,
+      "enonce": "Dans ذِرَاع, combien de lettres lâchent la main de la suivante ?",
+      "affiche": "ذِرَاع",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-lettres-se-lient-22",
+      "faits": [
+        "fait-arabe-lettres-se-lient-22"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois",
+          "correcte": true,
+          "retour": "Bravo ! ذ, ر et ا lâchent la main."
+        },
+        {
+          "texte": "Aucune",
+          "correcte": false,
+          "retour": "Regarde ذ, ر et ا : tiennent-elles la main ?"
+        },
+        {
+          "texte": "Une",
+          "correcte": false,
+          "retour": "Il y en a d'autres. Regarde ذ, ر, puis ا."
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Il y en a une autre. Regarde ذ, ر, puis ا."
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "ع est à la fin. Compte seulement ذ, ر et ا."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "ذِرَاع n'a que quatre lettres. Cherche les six lettres."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-lettres-se-lient#q": {
+      "faits": [
+        "fait-arabe-lettres-se-lient-09"
+      ],
+      "type": "quoi"
+    },
+    "arabe-lettres-se-lient#r1": {
+      "faits": [
+        "fait-arabe-lettres-se-lient-08"
+      ],
+      "type": "quoi"
+    },
+    "arabe-lettres-se-lient#r2": {
+      "faits": [
+        "fait-arabe-lettres-se-lient-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}
