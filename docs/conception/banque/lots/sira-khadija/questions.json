@@ -1,0 +1,175 @@
+{
+ "questions": [
+  {
+   "id": "sira-khadija#b01",
+   "lecon": "sira-khadija",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Khadija est devenue la femme du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Khadija est devenue sa femme.",
+   "fait_principal": "fait-sira-khadija-01",
+   "faits": [
+    "fait-sira-khadija-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-khadija#b02",
+   "lecon": "sira-khadija",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu aimerais qu'on te confie des choses importantes. Que fais-tu chaque jour ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-khadija-11",
+   "faits": [
+    "fait-sira-khadija-11",
+    "fait-sira-khadija-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je suis honnête, même dans les petites choses.",
+     "correcte": true,
+     "retour": "Bravo ! La confiance se gagne en étant honnête."
+    },
+    {
+     "texte": "Je dis que je suis le plus fort.",
+     "correcte": false,
+     "retour": "La force ne donne pas confiance. Qu'est-ce qui la fait gagner ?"
+    },
+    {
+     "texte": "Je montre mes plus beaux jouets.",
+     "correcte": false,
+     "retour": "Les jouets ne donnent pas confiance. Qu'est-ce qui la fait gagner ?"
+    },
+    {
+     "texte": "Je promets beaucoup, sans le faire.",
+     "correcte": false,
+     "retour": "Une promesse non tenue fait perdre la confiance. Que faire ?"
+    },
+    {
+     "texte": "Je cache mes bêtises.",
+     "correcte": false,
+     "retour": "Cacher n'est pas honnête. Qu'est-ce qui fait gagner la confiance ?"
+    },
+    {
+     "texte": "Je parle très fort pour qu'on m'écoute.",
+     "correcte": false,
+     "retour": "Parler fort ne donne pas confiance. Qu'est-ce qui la fait gagner ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-khadija#b03",
+   "lecon": "sira-khadija",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La confiance se gagne en étant honnête.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! On pouvait faire confiance au jeune Muhammad ﷺ : il disait la vérité.",
+   "fait_principal": "fait-sira-khadija-04",
+   "faits": [
+    "fait-sira-khadija-04",
+    "fait-sira-khadija-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-khadija#b04",
+   "lecon": "sira-khadija",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Pour qu'on te fasse confiance, il suffit d'avoir beaucoup d'argent.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : la confiance se gagne en étant honnête, pas avec de l'argent.",
+   "fait_principal": "fait-sira-khadija-11",
+   "faits": [
+    "fait-sira-khadija-11",
+    "fait-sira-khadija-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-khadija#b05",
+   "lecon": "sira-khadija",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Ta tante te confie un paquet de six gâteaux pour la famille. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-khadija-12",
+   "faits": [
+    "fait-sira-khadija-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je donne les six gâteaux, sans en manger en route.",
+     "correcte": true,
+     "retour": "Bravo ! Ce qu'on te confie, tu le rapportes en entier."
+    },
+    {
+     "texte": "J'en mange un : personne ne comptera.",
+     "correcte": false,
+     "retour": "Ta tante te fait confiance. Combien de gâteaux faut-il donner ?"
+    },
+    {
+     "texte": "J'en garde deux pour demain.",
+     "correcte": false,
+     "retour": "Ils sont pour la famille. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "J'en donne la moitié à mon copain.",
+     "correcte": false,
+     "retour": "Ils sont pour la famille. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "Je dis qu'il n'y en avait que cinq.",
+     "correcte": false,
+     "retour": "Ce ne serait pas la vérité. Que fais-tu de ce qu'on te confie ?"
+    },
+    {
+     "texte": "J'en cache un dans ma poche.",
+     "correcte": false,
+     "retour": "Ta tante te fait confiance. Combien de gâteaux faut-il donner ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-khadija#q": {
+   "faits": [
+    "fait-sira-khadija-03",
+    "fait-sira-khadija-02"
+   ],
+   "type": "pourquoi"
+  },
+  "sira-khadija#r1": {
+   "faits": [
+    "fait-sira-khadija-01"
+   ],
+   "type": "qui"
+  },
+  "sira-khadija#r2": {
+   "faits": [
+    "fait-sira-khadija-02"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

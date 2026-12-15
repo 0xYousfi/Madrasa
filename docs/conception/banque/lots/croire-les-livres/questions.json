@@ -1,0 +1,212 @@
+{
+  "questions": [
+    {
+      "id": "croire-les-livres#b01",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a donné la Tawrat à Moussa.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. À Moussa, Allah a donné la Tawrat.",
+      "fait_principal": "fait-croire-les-livres-01",
+      "faits": [
+        "fait-croire-les-livres-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b02",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a donné l'Injil à 'Issa.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. À 'Issa, Allah a donné l'Injil.",
+      "fait_principal": "fait-croire-les-livres-03",
+      "faits": [
+        "fait-croire-les-livres-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b03",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah a donné le Zabour à Dawoud.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. À Dawoud, Allah a donné le Zabour.",
+      "fait_principal": "fait-croire-les-livres-02",
+      "faits": [
+        "fait-croire-les-livres-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b04",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a donné le Coran au Prophète Muhammad ﷺ.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète Muhammad ﷺ a reçu le Coran.",
+      "fait_principal": "fait-croire-les-livres-04",
+      "faits": [
+        "fait-croire-les-livres-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b05",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "C'est Allah qui garde le Coran.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah dit dans le Coran que c'est Lui qui le garde.",
+      "fait_principal": "fait-croire-les-livres-08",
+      "faits": [
+        "fait-croire-les-livres-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b06",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Coran est protégé de tout changement.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah le garde : personne ne peut le changer.",
+      "fait_principal": "fait-croire-les-livres-09",
+      "faits": [
+        "fait-croire-les-livres-09",
+        "fait-croire-les-livres-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b07",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Un musulman croit aux livres envoyés par Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Croire aux livres d'Allah fait partie de la foi.",
+      "fait_principal": "fait-croire-les-livres-10",
+      "faits": [
+        "fait-croire-les-livres-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b08",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Allah a donné un livre à certains de Ses messagers.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Par exemple, Moussa a reçu la Tawrat, et 'Issa l'Injil.",
+      "fait_principal": "fait-croire-les-livres-11",
+      "faits": [
+        "fait-croire-les-livres-11",
+        "fait-croire-les-livres-01",
+        "fait-croire-les-livres-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-les-livres#b09",
+      "lecon": "croire-les-livres",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu as fini de lire le Coran avec Maman. Que fais-tu du Coran ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-les-livres-12",
+      "faits": [
+        "fait-croire-les-livres-12"
+      ],
+      "reponses": [
+        {
+          "texte": "Je le range à sa place, avec soin.",
+          "correcte": true,
+          "retour": "Bravo ! Le Coran est le livre d'Allah : on en prend soin."
+        },
+        {
+          "texte": "Je le laisse par terre, près des jouets.",
+          "correcte": false,
+          "retour": "Par terre, on peut marcher dessus. Où le range-t-on ?"
+        },
+        {
+          "texte": "Je le pose sous mon oreiller.",
+          "correcte": false,
+          "retour": "Le Coran a sa place à lui. Où le range-t-on ?"
+        },
+        {
+          "texte": "Je le mets dans le panier à jouets.",
+          "correcte": false,
+          "retour": "Ce n'est pas un jouet : c'est le livre d'Allah. Où va-t-il ?"
+        },
+        {
+          "texte": "Je le laisse ouvert sur le canapé.",
+          "correcte": false,
+          "retour": "Quelqu'un pourrait s'asseoir dessus. Où le range-t-on ?"
+        },
+        {
+          "texte": "Je le glisse dans mon sac de sport.",
+          "correcte": false,
+          "retour": "Le Coran mérite mieux. Où le range-t-on, avec soin ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "croire-les-livres#q": {
+      "faits": [
+        "fait-croire-les-livres-04"
+      ],
+      "type": "quoi"
+    },
+    "croire-les-livres#r1": {
+      "faits": [
+        "fait-croire-les-livres-02"
+      ],
+      "type": "qui"
+    },
+    "croire-les-livres#r2": {
+      "faits": [
+        "fait-croire-les-livres-07",
+        "fait-croire-les-livres-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

@@ -1,0 +1,566 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-garder-secret#b01",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Anas était un enfant qui aidait le Prophète ﷺ, à Médine.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un jour, le Prophète ﷺ lui a confié une course secrète.",
+   "fait_principal": "fait-bon-caractere-garder-secret-01",
+   "faits": [
+    "fait-bon-caractere-garder-secret-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-garder-secret#b02",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui jouait avec d'autres enfants quand le Prophète ﷺ est arrivé ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-02",
+   "faits": [
+    "fait-bon-caractere-garder-secret-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Anas",
+     "correcte": true,
+     "retour": "Oui ! Puis le Prophète ﷺ l'a envoyé faire une course."
+    },
+    {
+     "texte": "Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas Bilal. Pense à l'enfant qui a gardé un secret."
+    },
+    {
+     "texte": "Abou Bakr",
+     "correcte": false,
+     "retour": "Ce n'est pas Abou Bakr. Pense à l'enfant qui a gardé un secret."
+    },
+    {
+     "texte": "'Abdallah ibn Mas'oud",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Pense à l'enfant qui a gardé un secret."
+    },
+    {
+     "texte": "An-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas an-Nou'mane. Pense à l'enfant qui a gardé un secret."
+    },
+    {
+     "texte": "'Ali",
+     "correcte": false,
+     "retour": "Ce n'est pas 'Ali. Pense à l'enfant qui a gardé un secret."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b03",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Un secret qu'on me confie, je le… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-17",
+   "faits": [
+    "fait-bon-caractere-garder-secret-17"
+   ],
+   "reponses": [
+    {
+     "texte": "garde",
+     "correcte": true,
+     "retour": "Bravo ! Comme Anas."
+    },
+    {
+     "texte": "raconte",
+     "correcte": false,
+     "retour": "Le raconter ? Ce ne serait plus un secret. Que fait-on ?"
+    },
+    {
+     "texte": "crie",
+     "correcte": false,
+     "retour": "Le crier ? Tout le monde l'entendrait ! Que fait-on ?"
+    },
+    {
+     "texte": "chante",
+     "correcte": false,
+     "retour": "Le chanter ? Tout le monde l'entendrait ! Que fait-on ?"
+    },
+    {
+     "texte": "dessine",
+     "correcte": false,
+     "retour": "Le dessiner, c'est déjà le montrer. Que fait-on ?"
+    },
+    {
+     "texte": "partage",
+     "correcte": false,
+     "retour": "Partager un secret, c'est le dire. Que fait-on ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b04",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Anas n'a jamais dit le secret du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il ne l'a dit à personne, même plus tard.",
+   "fait_principal": "fait-bon-caractere-garder-secret-08",
+   "faits": [
+    "fait-bon-caractere-garder-secret-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-garder-secret#b05",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton copain prépare un dessin pour sa Mamie. Il te l'a confié. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-12",
+   "faits": [
+    "fait-bon-caractere-garder-secret-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne dis rien à sa Mamie",
+     "correcte": true,
+     "retour": "Bravo ! C'est une surprise : tu la gardes."
+    },
+    {
+     "texte": "Je vais le dire à sa Mamie",
+     "correcte": false,
+     "retour": "Alors ce ne serait plus une surprise ! Que fait-on ?"
+    },
+    {
+     "texte": "Je le raconte à toute la classe",
+     "correcte": false,
+     "retour": "Tout le monde le saurait. Que fait-on d'une surprise ?"
+    },
+    {
+     "texte": "Je montre le dessin à tout le monde",
+     "correcte": false,
+     "retour": "La surprise serait gâchée. Que fait-on ?"
+    },
+    {
+     "texte": "Je donne un indice à sa Mamie",
+     "correcte": false,
+     "retour": "Un indice, c'est déjà le dire ! Que fait-on ?"
+    },
+    {
+     "texte": "Je dessine la même chose pour rire",
+     "correcte": false,
+     "retour": "Ce dessin est sa surprise. Que fait-on d'un secret ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b06",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Anas est rentré en retard chez sa maman. Qu'est-ce qui l'avait retenu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-04",
+   "faits": [
+    "fait-bon-caractere-garder-secret-04",
+    "fait-bon-caractere-garder-secret-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Une course pour le Prophète ﷺ",
+     "correcte": true,
+     "retour": "Oui ! Et cette course était un secret."
+    },
+    {
+     "texte": "Il s'était perdu dans Médine",
+     "correcte": false,
+     "retour": "Il ne s'était pas perdu. Qui l'avait envoyé ?"
+    },
+    {
+     "texte": "Il dormait chez un ami",
+     "correcte": false,
+     "retour": "Il ne dormait pas. Qui l'avait envoyé ?"
+    },
+    {
+     "texte": "Il cherchait sa sandale",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qui l'avait envoyé ?"
+    },
+    {
+     "texte": "Il regardait passer les chameaux",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qui l'avait envoyé ?"
+    },
+    {
+     "texte": "Il aidait un marchand",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qui l'avait envoyé ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b07",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a salué les enfants qui jouaient.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il leur a dit salam.",
+   "fait_principal": "fait-bon-caractere-garder-secret-03",
+   "faits": [
+    "fait-bon-caractere-garder-secret-03",
+    "fait-bon-caractere-garder-secret-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-garder-secret#b08",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain insiste : dis-moi juste la première lettre du secret ! Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-13",
+   "faits": [
+    "fait-bon-caractere-garder-secret-13",
+    "fait-bon-caractere-garder-secret-14"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne dis rien, même pas un bout",
+     "correcte": true,
+     "retour": "Bravo ! Même un petit bout, c'est déjà le dire."
+    },
+    {
+     "texte": "Je lui dis juste la première lettre",
+     "correcte": false,
+     "retour": "Une lettre, c'est déjà un bout du secret. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le lui fais deviner avec des gestes",
+     "correcte": false,
+     "retour": "Avec des gestes, c'est aussi le dire. Que fais-tu ?"
+    },
+    {
+     "texte": "Je l'écris sur un petit papier",
+     "correcte": false,
+     "retour": "Écrit, c'est aussi le dire. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le chuchote très vite",
+     "correcte": false,
+     "retour": "Même tout bas, c'est le dire. Que fais-tu ?"
+    },
+    {
+     "texte": "Je réponds oui ou non à ses questions",
+     "correcte": false,
+     "retour": "Il finirait par deviner ! Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b09",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un enfant te fait mal à la récré. Il dit : c'est notre secret. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-09",
+   "faits": [
+    "fait-bon-caractere-garder-secret-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le dis à Papa ou à Maman",
+     "correcte": true,
+     "retour": "Bravo ! Ce secret-là, on le dit toujours."
+    },
+    {
+     "texte": "Je garde le secret, comme Anas",
+     "correcte": false,
+     "retour": "Celui-là, on ne le garde pas : il fait mal. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je n'en parle à personne",
+     "correcte": false,
+     "retour": "Un secret qui fait mal, on ne le garde pas. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je promets de ne rien dire",
+     "correcte": false,
+     "retour": "Ce secret-là, on n'a pas à le garder. À qui le dit-on ?"
+    },
+    {
+     "texte": "J'essaie de l'oublier",
+     "correcte": false,
+     "retour": "Tu n'as pas à le garder pour toi. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je le dis seulement à mon doudou",
+     "correcte": false,
+     "retour": "Ton doudou ne peut pas t'aider. À qui le dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b10",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « amana » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-16",
+   "faits": [
+    "fait-bon-caractere-garder-secret-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Garder ce qu'on nous confie",
+     "correcte": true,
+     "retour": "Oui ! Comme Anas avec le secret."
+    },
+    {
+     "texte": "Partager ce qu'on aime",
+     "correcte": false,
+     "retour": "Ça, c'est partager. L'amana, c'est garder… quoi ?"
+    },
+    {
+     "texte": "Être juste avec chacun",
+     "correcte": false,
+     "retour": "Ça, c'est être juste. L'amana, c'est garder… quoi ?"
+    },
+    {
+     "texte": "Dire merci",
+     "correcte": false,
+     "retour": "Ça, c'est remercier. L'amana, c'est garder… quoi ?"
+    },
+    {
+     "texte": "Aider à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est aider. L'amana, c'est garder… quoi ?"
+    },
+    {
+     "texte": "Ne pas se moquer",
+     "correcte": false,
+     "retour": "Ça, c'est le respect. L'amana, c'est garder… quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b11",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Un secret qui rend triste, on peut le dire à Papa ou à Maman.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ce secret-là, tu n'as pas à le garder.",
+   "fait_principal": "fait-bon-caractere-garder-secret-11",
+   "faits": [
+    "fait-bon-caractere-garder-secret-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-garder-secret#b12",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Quelqu'un te demande de cacher quelque chose à Maman. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-10",
+   "faits": [
+    "fait-bon-caractere-garder-secret-10",
+    "fait-bon-caractere-garder-secret-09"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en parle quand même à Maman",
+     "correcte": true,
+     "retour": "Bravo ! Personne n'a le droit de te demander de cacher quelque chose à Maman."
+    },
+    {
+     "texte": "Je garde le secret pour toujours",
+     "correcte": false,
+     "retour": "Ce secret-là ne se garde pas. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je promets de ne rien dire",
+     "correcte": false,
+     "retour": "Personne n'a le droit de te demander ça. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je le dis seulement à un copain",
+     "correcte": false,
+     "retour": "Un copain ne peut pas t'aider. À qui le dit-on ?"
+    },
+    {
+     "texte": "J'attends que Maman devine",
+     "correcte": false,
+     "retour": "Maman ne peut pas deviner. À qui le dit-on ?"
+    },
+    {
+     "texte": "Je fais comme si de rien n'était",
+     "correcte": false,
+     "retour": "Ce secret-là, on ne le cache pas. À qui le dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b13",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "La maman d'Anas lui a dit : ne dis ce secret à personne.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Elle l'a aidé à garder le secret.",
+   "fait_principal": "fait-bon-caractere-garder-secret-07",
+   "faits": [
+    "fait-bon-caractere-garder-secret-07",
+    "fait-bon-caractere-garder-secret-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-garder-secret#b14",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un copain te prête son livre préféré jusqu'à demain. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-garder-secret-15",
+   "faits": [
+    "fait-bon-caractere-garder-secret-15",
+    "fait-bon-caractere-garder-secret-16"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en prends soin, et je le rends demain",
+     "correcte": true,
+     "retour": "Bravo ! On garde bien ce qu'on nous confie."
+    },
+    {
+     "texte": "Je le laisse traîner dehors",
+     "correcte": false,
+     "retour": "Il pourrait s'abîmer. Que fait-on de ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Je colorie dans les pages",
+     "correcte": false,
+     "retour": "Ce livre n'est pas à toi. Que fait-on de ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Je le prête à un autre sans demander",
+     "correcte": false,
+     "retour": "Ton copain te l'a confié à toi. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le garde pour moi",
+     "correcte": false,
+     "retour": "Il est à ton copain. Que fait-on de ce qu'on nous confie ?"
+    },
+    {
+     "texte": "Je l'utilise pour caler la table",
+     "correcte": false,
+     "retour": "Il pourrait s'abîmer. Que fait-on de ce qu'on nous confie ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-garder-secret#b15",
+   "lecon": "bon-caractere-garder-secret",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Quand on te confie une surprise joyeuse, tu peux la raconter à tout le monde.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Une surprise joyeuse, on la garde, comme Anas.",
+   "fait_principal": "fait-bon-caractere-garder-secret-14",
+   "faits": [
+    "fait-bon-caractere-garder-secret-14",
+    "fait-bon-caractere-garder-secret-12"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-garder-secret#q": {
+   "faits": [
+    "fait-bon-caractere-garder-secret-14",
+    "fait-bon-caractere-garder-secret-12"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-garder-secret#r1": {
+   "faits": [
+    "fait-bon-caractere-garder-secret-06"
+   ],
+   "type": "parole"
+  },
+  "bon-caractere-garder-secret#r2": {
+   "faits": [
+    "fait-bon-caractere-garder-secret-09"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

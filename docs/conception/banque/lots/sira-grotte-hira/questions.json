@@ -1,0 +1,357 @@
+{
+ "questions": [
+  {
+   "id": "sira-grotte-hira#b01",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 1,
+   "enonce": "Dans quelle grotte Muhammad ﷺ aimait-il adorer Allah ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grotte-hira-02",
+   "faits": [
+    "fait-sira-grotte-hira-02",
+    "fait-sira-grotte-hira-01"
+   ],
+   "reponses": [
+    {
+     "texte": "La grotte de Hira",
+     "correcte": true,
+     "retour": "Oui ! Une petite grotte, près de La Mecque."
+    },
+    {
+     "texte": "La grotte de Thawr",
+     "correcte": false,
+     "retour": "Pas Thawr. Le titre de la leçon te le dit : la grotte de… ?"
+    },
+    {
+     "texte": "Une grotte près de Médine",
+     "correcte": false,
+     "retour": "Pas près de Médine. Elle est près de La Mecque : comment s'appelle-t-elle ?"
+    },
+    {
+     "texte": "Une grotte au Yémen",
+     "correcte": false,
+     "retour": "Pas au Yémen. Elle est près de La Mecque : comment s'appelle-t-elle ?"
+    },
+    {
+     "texte": "Une grotte au bord de la mer",
+     "correcte": false,
+     "retour": "Pas au bord de la mer. Elle est près de La Mecque : comment s'appelle-t-elle ?"
+    },
+    {
+     "texte": "Une grotte près de Taïf",
+     "correcte": false,
+     "retour": "Pas près de Taïf. Elle est près de La Mecque : comment s'appelle-t-elle ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grotte-hira#b02",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Dans la grotte de Hira, Muhammad ﷺ adorait Allah pendant plusieurs nuits.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Il aimait s'y retirer pour adorer Allah.",
+   "fait_principal": "fait-sira-grotte-hira-03",
+   "faits": [
+    "fait-sira-grotte-hira-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grotte-hira#b03",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Quand l'ange a dit « Lis ! », Muhammad ﷺ a répondu : je ne sais pas lire.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Puis l'ange lui a récité les premiers versets du Coran.",
+   "fait_principal": "fait-sira-grotte-hira-08",
+   "faits": [
+    "fait-sira-grotte-hira-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grotte-hira#b04",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Qui est venu voir Muhammad ﷺ dans la grotte de Hira ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grotte-hira-06",
+   "faits": [
+    "fait-sira-grotte-hira-06",
+    "fait-sira-grotte-hira-05"
+   ],
+   "reponses": [
+    {
+     "texte": "L'ange Jibril",
+     "correcte": true,
+     "retour": "Oui ! Jibril, l'ange qui apporte le Coran."
+    },
+    {
+     "texte": "Son oncle",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui apporte le Coran, de la part d'Allah ?"
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui apporte le Coran, de la part d'Allah ?"
+    },
+    {
+     "texte": "Halima, sa nourrice",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Qui apporte le Coran, de la part d'Allah ?"
+    },
+    {
+     "texte": "Un marchand du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas un marchand. Qui apporte le Coran, de la part d'Allah ?"
+    },
+    {
+     "texte": "Un berger de La Mecque",
+     "correcte": false,
+     "retour": "Ce n'est pas un berger. Qui apporte le Coran, de la part d'Allah ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grotte-hira#b05",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Les premiers versets descendus disent : « Lis, au nom de ton Seigneur qui a créé ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! C'est le début de la sourate al-'Alaq.",
+   "fait_principal": "fait-sira-grotte-hira-09",
+   "faits": [
+    "fait-sira-grotte-hira-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grotte-hira#b06",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Après la grotte de Hira, Muhammad ﷺ est rentré chez Khadija.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Et Khadija lui a rappelé tout le bien qu'il faisait.",
+   "fait_principal": "fait-sira-grotte-hira-11",
+   "faits": [
+    "fait-sira-grotte-hira-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grotte-hira#b07",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Qui a dit à Muhammad ﷺ : Allah ne t'humiliera jamais ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grotte-hira-12",
+   "faits": [
+    "fait-sira-grotte-hira-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Khadija",
+     "correcte": true,
+     "retour": "Oui ! Elle lui a rappelé tout le bien qu'il faisait."
+    },
+    {
+     "texte": "Halima",
+     "correcte": false,
+     "retour": "Ce n'est pas Halima. Chez qui est-il rentré, après la grotte ?"
+    },
+    {
+     "texte": "Son oncle",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Chez qui est-il rentré, après la grotte ?"
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Chez qui est-il rentré, après la grotte ?"
+    },
+    {
+     "texte": "Un voisin de La Mecque",
+     "correcte": false,
+     "retour": "Ce n'est pas un voisin. Chez qui est-il rentré, après la grotte ?"
+    },
+    {
+     "texte": "Un marchand du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas un marchand. Chez qui est-il rentré, après la grotte ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grotte-hira#b08",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Khadija a rappelé à Muhammad ﷺ qu'il accueillait les invités.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Et qu'il était bon avec sa famille, et qu'il aidait les faibles.",
+   "fait_principal": "fait-sira-grotte-hira-15",
+   "faits": [
+    "fait-sira-grotte-hira-15",
+    "fait-sira-grotte-hira-13",
+    "fait-sira-grotte-hira-14"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grotte-hira#b09",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton ami est découragé : il croit qu'il ne fait rien de bien. Que fais-tu, comme Khadija ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grotte-hira-17",
+   "faits": [
+    "fait-sira-grotte-hira-17",
+    "fait-sira-grotte-hira-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui rappelle le bien qu'il fait.",
+     "correcte": true,
+     "retour": "Bravo ! Comme Khadija, tu rappelles les belles actions."
+    },
+    {
+     "texte": "Je lui dis qu'il a raison.",
+     "correcte": false,
+     "retour": "Ce n'est pas vrai, et ça ne l'aide pas. Qu'a fait Khadija ?"
+    },
+    {
+     "texte": "Je le laisse dans son coin.",
+     "correcte": false,
+     "retour": "Il a besoin d'un mot gentil. Qu'a fait Khadija ?"
+    },
+    {
+     "texte": "Je me moque un peu de lui.",
+     "correcte": false,
+     "retour": "Se moquer blesse. Qu'a fait Khadija ?"
+    },
+    {
+     "texte": "Je parle d'autre chose sans l'écouter.",
+     "correcte": false,
+     "retour": "Écoute-le d'abord. Qu'a fait Khadija ?"
+    },
+    {
+     "texte": "Je lui dis d'arrêter de se plaindre.",
+     "correcte": false,
+     "retour": "Ça ne l'aide pas. Qu'a fait Khadija ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grotte-hira#b10",
+   "lecon": "sira-grotte-hira",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire le mot arabe iqra' ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grotte-hira-16",
+   "faits": [
+    "fait-sira-grotte-hira-16",
+    "fait-sira-grotte-hira-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Lis !",
+     "correcte": true,
+     "retour": "Oui ! Le Coran a commencé par ce mot : lis !"
+    },
+    {
+     "texte": "Écoute !",
+     "correcte": false,
+     "retour": "Ce n'est pas « écoute ». Quel est le premier mot du Coran reçu à Hira ?"
+    },
+    {
+     "texte": "Prie !",
+     "correcte": false,
+     "retour": "Ce n'est pas « prie ». Quel est le premier mot du Coran reçu à Hira ?"
+    },
+    {
+     "texte": "Écris !",
+     "correcte": false,
+     "retour": "Ce n'est pas « écris ». Quel est le premier mot du Coran reçu à Hira ?"
+    },
+    {
+     "texte": "Regarde !",
+     "correcte": false,
+     "retour": "Ce n'est pas « regarde ». Quel est le premier mot du Coran reçu à Hira ?"
+    },
+    {
+     "texte": "Pars !",
+     "correcte": false,
+     "retour": "Ce n'est pas « pars ». Quel est le premier mot du Coran reçu à Hira ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-grotte-hira#q": {
+   "faits": [
+    "fait-sira-grotte-hira-07",
+    "fait-sira-grotte-hira-10"
+   ],
+   "type": "parole"
+  },
+  "sira-grotte-hira#r1": {
+   "faits": [
+    "fait-sira-grotte-hira-04"
+   ],
+   "type": "combien"
+  },
+  "sira-grotte-hira#r2": {
+   "faits": [
+    "fait-sira-grotte-hira-12",
+    "fait-sira-grotte-hira-14"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

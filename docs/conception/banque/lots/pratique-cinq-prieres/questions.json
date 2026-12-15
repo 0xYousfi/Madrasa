@@ -1,0 +1,418 @@
+{
+ "questions": [
+  {
+   "id": "pratique-cinq-prieres#b01",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Chaque jour, combien de fois le musulman prie-t-il ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-01",
+   "faits": [
+    "fait-pratique-cinq-prieres-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Cinq fois",
+     "correcte": true,
+     "retour": "Oui ! Cinq prières, cinq rendez-vous avec Allah."
+    },
+    {
+     "texte": "Une fois",
+     "correcte": false,
+     "retour": "Plus que ça ! Compte les prières : Fajr, Dhouhr…"
+    },
+    {
+     "texte": "Deux fois",
+     "correcte": false,
+     "retour": "Plus que ça ! Compte les prières : Fajr, Dhouhr…"
+    },
+    {
+     "texte": "Trois fois",
+     "correcte": false,
+     "retour": "Plus que ça ! Compte les prières : Fajr, Dhouhr…"
+    },
+    {
+     "texte": "Sept fois",
+     "correcte": false,
+     "retour": "Moins que ça ! Compte les prières : Fajr, Dhouhr…"
+    },
+    {
+     "texte": "Dix fois",
+     "correcte": false,
+     "retour": "Moins que ça ! Compte les prières : Fajr, Dhouhr…"
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b02",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 1,
+   "enonce": "À quel moment fait-on la prière du Fajr ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-02",
+   "faits": [
+    "fait-pratique-cinq-prieres-02"
+   ],
+   "reponses": [
+    {
+     "texte": "À l'aube",
+     "correcte": true,
+     "retour": "Oui ! Le Fajr, à l'aube, quand le jour se lève."
+    },
+    {
+     "texte": "Vers midi",
+     "correcte": false,
+     "retour": "Vers midi, c'est le Dhouhr. Et le Fajr ?"
+    },
+    {
+     "texte": "L'après-midi",
+     "correcte": false,
+     "retour": "L'après-midi, c'est le 'Asr. Et le Fajr ?"
+    },
+    {
+     "texte": "Quand le soleil se couche",
+     "correcte": false,
+     "retour": "Au coucher du soleil, c'est le Maghrib. Et le Fajr ?"
+    },
+    {
+     "texte": "Quand la nuit est tombée",
+     "correcte": false,
+     "retour": "La nuit tombée, c'est le 'Icha. Et le Fajr ?"
+    },
+    {
+     "texte": "Juste après le goûter",
+     "correcte": false,
+     "retour": "Ce n'est pas le moment du Fajr. Pense au jour qui se lève."
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b03",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ a dit : par les cinq prières, Allah efface les fautes.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Comme une rivière qui lave tout.",
+   "fait_principal": "fait-pratique-cinq-prieres-10",
+   "faits": [
+    "fait-pratique-cinq-prieres-10",
+    "fait-pratique-cinq-prieres-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-cinq-prieres#b04",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "intrus",
+   "difficulte": 2,
+   "enonce": "Trouve l'intrus : lequel n'est pas une des cinq prières ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-12",
+   "faits": [
+    "fait-pratique-cinq-prieres-12"
+   ],
+   "reponses": [
+    {
+     "texte": "L'adhan",
+     "correcte": true,
+     "retour": "Bravo ! L'adhan, c'est l'appel à la prière."
+    },
+    {
+     "texte": "Le Fajr",
+     "correcte": false,
+     "retour": "Le Fajr est bien une prière, à l'aube. Cherche encore !"
+    },
+    {
+     "texte": "Le Dhouhr",
+     "correcte": false,
+     "retour": "Le Dhouhr est bien une prière, vers midi. Cherche encore !"
+    },
+    {
+     "texte": "Le 'Asr",
+     "correcte": false,
+     "retour": "Le 'Asr est bien une prière, l'après-midi. Cherche encore !"
+    },
+    {
+     "texte": "Le Maghrib",
+     "correcte": false,
+     "retour": "Le Maghrib est bien une prière, au coucher du soleil. Cherche encore !"
+    },
+    {
+     "texte": "Le 'Icha",
+     "correcte": false,
+     "retour": "Le 'Icha est bien une prière, la nuit. Cherche encore !"
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b05",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 2,
+   "enonce": "À quel moment fait-on la prière du 'Asr ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-04",
+   "faits": [
+    "fait-pratique-cinq-prieres-04"
+   ],
+   "reponses": [
+    {
+     "texte": "L'après-midi",
+     "correcte": true,
+     "retour": "Oui ! Le 'Asr, l'après-midi."
+    },
+    {
+     "texte": "À l'aube",
+     "correcte": false,
+     "retour": "À l'aube, c'est le Fajr. Et le 'Asr ?"
+    },
+    {
+     "texte": "Vers midi",
+     "correcte": false,
+     "retour": "Vers midi, c'est le Dhouhr. Le 'Asr vient juste après : quand ?"
+    },
+    {
+     "texte": "Quand le soleil se couche",
+     "correcte": false,
+     "retour": "Au coucher du soleil, c'est le Maghrib. Et le 'Asr ?"
+    },
+    {
+     "texte": "Quand la nuit est tombée",
+     "correcte": false,
+     "retour": "La nuit tombée, c'est le 'Icha. Et le 'Asr ?"
+    },
+    {
+     "texte": "Au réveil, avant le jour",
+     "correcte": false,
+     "retour": "Ce n'est pas le moment du 'Asr. Quand vient-il ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b06",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans l'exemple du Prophète ﷺ, on se lave cinq fois par jour dans la rivière.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Cinq fois, comme les cinq prières.",
+   "fait_principal": "fait-pratique-cinq-prieres-08",
+   "faits": [
+    "fait-pratique-cinq-prieres-08",
+    "fait-pratique-cinq-prieres-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-cinq-prieres#b07",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 2,
+   "enonce": "Complète la phrase à retenir : « Cinq prières, cinq… avec Allah. »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-13",
+   "faits": [
+    "fait-pratique-cinq-prieres-13"
+   ],
+   "reponses": [
+    {
+     "texte": "rendez-vous",
+     "correcte": true,
+     "retour": "Bravo ! Cinq prières, cinq rendez-vous avec Allah."
+    },
+    {
+     "texte": "voyages",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. Cinq prières, cinq… ?"
+    },
+    {
+     "texte": "chansons",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. Cinq prières, cinq… ?"
+    },
+    {
+     "texte": "jeux",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. Cinq prières, cinq… ?"
+    },
+    {
+     "texte": "repas",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. Cinq prières, cinq… ?"
+    },
+    {
+     "texte": "histoires",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. Cinq prières, cinq… ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b08",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Maghrib se prie vers midi.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Le Maghrib, c'est quand le soleil se couche.",
+   "fait_principal": "fait-pratique-cinq-prieres-05",
+   "faits": [
+    "fait-pratique-cinq-prieres-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-cinq-prieres#b09",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 3,
+   "enonce": "À quel moment fait-on la prière du 'Icha ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-cinq-prieres-06",
+   "faits": [
+    "fait-pratique-cinq-prieres-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Quand la nuit est tombée",
+     "correcte": true,
+     "retour": "Oui ! Le 'Icha, quand la nuit est tombée."
+    },
+    {
+     "texte": "Quand le soleil se couche",
+     "correcte": false,
+     "retour": "Au coucher du soleil, c'est le Maghrib. Le 'Icha vient après : quand ?"
+    },
+    {
+     "texte": "À l'aube",
+     "correcte": false,
+     "retour": "À l'aube, c'est le Fajr. Et le 'Icha ?"
+    },
+    {
+     "texte": "Vers midi",
+     "correcte": false,
+     "retour": "Vers midi, c'est le Dhouhr. Et le 'Icha ?"
+    },
+    {
+     "texte": "L'après-midi",
+     "correcte": false,
+     "retour": "L'après-midi, c'est le 'Asr. Et le 'Icha ?"
+    },
+    {
+     "texte": "Au lever du soleil",
+     "correcte": false,
+     "retour": "Ce n'est pas le moment du 'Icha. Pense à la nuit."
+    }
+   ]
+  },
+  {
+   "id": "pratique-cinq-prieres#b10",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans l'exemple de la rivière, les compagnons ont dit : il ne reste aucune saleté.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : la rivière lave tout. C'est comme les cinq prières.",
+   "fait_principal": "fait-pratique-cinq-prieres-09",
+   "faits": [
+    "fait-pratique-cinq-prieres-09",
+    "fait-pratique-cinq-prieres-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-cinq-prieres#b11",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Fajr se prie quand la nuit est tombée.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Le Fajr, c'est à l'aube.",
+   "fait_principal": "fait-pratique-cinq-prieres-02",
+   "faits": [
+    "fait-pratique-cinq-prieres-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-cinq-prieres#b12",
+   "lecon": "pratique-cinq-prieres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans le Coran, la prière est prescrite à des temps déterminés.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Chaque prière a son moment : Fajr, Dhouhr, 'Asr, Maghrib, 'Icha.",
+   "fait_principal": "fait-pratique-cinq-prieres-11",
+   "faits": [
+    "fait-pratique-cinq-prieres-11"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "pratique-cinq-prieres#q": {
+   "faits": [
+    "fait-pratique-cinq-prieres-05"
+   ],
+   "type": "quoi"
+  },
+  "pratique-cinq-prieres#r1": {
+   "faits": [
+    "fait-pratique-cinq-prieres-03"
+   ],
+   "type": "ou-quand"
+  },
+  "pratique-cinq-prieres#r2": {
+   "faits": [
+    "fait-pratique-cinq-prieres-07",
+    "fait-pratique-cinq-prieres-10"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

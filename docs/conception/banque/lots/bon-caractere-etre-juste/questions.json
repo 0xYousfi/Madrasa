@@ -1,0 +1,454 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-etre-juste#b01",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le papa d'an-Nou'mane lui a fait un cadeau.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Puis il est allé voir le Prophète ﷺ.",
+   "fait_principal": "fait-bon-caractere-etre-juste-02",
+   "faits": [
+    "fait-bon-caractere-etre-juste-02",
+    "fait-bon-caractere-etre-juste-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-etre-juste#b02",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui a voulu que le Prophète ﷺ soit témoin du cadeau ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-03",
+   "faits": [
+    "fait-bon-caractere-etre-juste-03",
+    "fait-bon-caractere-etre-juste-02"
+   ],
+   "reponses": [
+    {
+     "texte": "La maman d'an-Nou'mane",
+     "correcte": true,
+     "retour": "Oui ! Alors le papa est allé voir le Prophète ﷺ."
+    },
+    {
+     "texte": "Le grand-père d'an-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui, dans la famille, l'a demandé ?"
+    },
+    {
+     "texte": "Le voisin d'an-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas le voisin. Qui, dans la famille, l'a demandé ?"
+    },
+    {
+     "texte": "L'oncle d'an-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas l'oncle. Qui, dans la famille, l'a demandé ?"
+    },
+    {
+     "texte": "La tante d'an-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas la tante. Qui, dans la famille, l'a demandé ?"
+    },
+    {
+     "texte": "Un marchand de Médine",
+     "correcte": false,
+     "retour": "Ce n'est pas un marchand. Qui, dans la famille, l'a demandé ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b03",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Avec ta cousine, vous jouez à la console chacun son tour. Comment fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-12",
+   "faits": [
+    "fait-bon-caractere-etre-juste-12",
+    "fait-bon-caractere-etre-juste-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Chacun joue à son tour, le même temps",
+     "correcte": true,
+     "retour": "Bravo ! Chacun a son tour : c'est juste."
+    },
+    {
+     "texte": "Je joue plus longtemps, c'est chez moi",
+     "correcte": false,
+     "retour": "Ta cousine attend son tour. Comment être juste ?"
+    },
+    {
+     "texte": "Je lui laisse juste une minute",
+     "correcte": false,
+     "retour": "Une minute, c'est moins que toi. Comment être juste ?"
+    },
+    {
+     "texte": "Je garde la manette tout le temps",
+     "correcte": false,
+     "retour": "Elle ne jouerait jamais ! Comment être juste ?"
+    },
+    {
+     "texte": "Je saute son tour quand elle regarde ailleurs",
+     "correcte": false,
+     "retour": "Ce ne serait pas juste. Comment faire ?"
+    },
+    {
+     "texte": "Je joue, elle regarde",
+     "correcte": false,
+     "retour": "Elle aussi veut jouer. Comment être juste ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b04",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ a dit : soyez justes entre vos enfants.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Alors le papa a repris son cadeau.",
+   "fait_principal": "fait-bon-caractere-etre-juste-06",
+   "faits": [
+    "fait-bon-caractere-etre-juste-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-etre-juste#b05",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « Je suis juste avec… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-16",
+   "faits": [
+    "fait-bon-caractere-etre-juste-16"
+   ],
+   "reponses": [
+    {
+     "texte": "chacun",
+     "correcte": true,
+     "retour": "Bravo ! Je suis juste avec chacun."
+    },
+    {
+     "texte": "mes copains seulement",
+     "correcte": false,
+     "retour": "Pas seulement eux ! Avec qui est-on juste ?"
+    },
+    {
+     "texte": "les grands seulement",
+     "correcte": false,
+     "retour": "Pas seulement eux ! Avec qui est-on juste ?"
+    },
+    {
+     "texte": "les gentils seulement",
+     "correcte": false,
+     "retour": "Pas seulement eux ! Avec qui est-on juste ?"
+    },
+    {
+     "texte": "ma famille seulement",
+     "correcte": false,
+     "retour": "Pas seulement elle ! Avec qui est-on juste ?"
+    },
+    {
+     "texte": "celui que je préfère",
+     "correcte": false,
+     "retour": "Personne ne reste de côté. Avec qui est-on juste ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b06",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu distribues des autocollants. Ton meilleur copain en veut plus que les autres. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-11",
+   "faits": [
+    "fait-bon-caractere-etre-juste-11",
+    "fait-bon-caractere-etre-juste-16"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en donne autant à chacun",
+     "correcte": true,
+     "retour": "Bravo ! Même avec ceux qu'on aime un peu plus."
+    },
+    {
+     "texte": "Je lui en donne plus, c'est mon meilleur copain",
+     "correcte": false,
+     "retour": "On l'aime, mais on reste juste. Comment faire ?"
+    },
+    {
+     "texte": "Je lui donne les plus beaux",
+     "correcte": false,
+     "retour": "Les autres auraient les moins beaux. Comment être juste ?"
+    },
+    {
+     "texte": "Je lui donne d'abord, les autres prennent le reste",
+     "correcte": false,
+     "retour": "Il n'en resterait pas assez. Comment être juste ?"
+    },
+    {
+     "texte": "Je lui en donne en cachette",
+     "correcte": false,
+     "retour": "En cachette, ce n'est pas juste non plus. Comment faire ?"
+    },
+    {
+     "texte": "Je lui donne tous les autocollants brillants",
+     "correcte": false,
+     "retour": "Les autres n'en auraient pas. Comment être juste ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b07",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "À la récré, tu choisis ton équipe. Un enfant reste seul, sans équipe. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-14",
+   "faits": [
+    "fait-bon-caractere-etre-juste-14",
+    "fait-bon-caractere-etre-juste-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le prends dans mon équipe",
+     "correcte": true,
+     "retour": "Bravo ! On ne laisse personne de côté."
+    },
+    {
+     "texte": "Je prends seulement mes copains",
+     "correcte": false,
+     "retour": "Et lui, il resterait de côté. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis : on est déjà assez",
+     "correcte": false,
+     "retour": "Il resterait de côté. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais comme si je ne le voyais pas",
+     "correcte": false,
+     "retour": "Il resterait de côté. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le laisse arbitrer sans jouer",
+     "correcte": false,
+     "retour": "Il voulait jouer, lui aussi. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis à l'autre équipe de le prendre",
+     "correcte": false,
+     "retour": "Et s'ils ne le prennent pas ? Toi, que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b08",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « 'adl » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-15",
+   "faits": [
+    "fait-bon-caractere-etre-juste-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Être juste avec chacun",
+     "correcte": true,
+     "retour": "Oui ! Comme le Prophète ﷺ l'a demandé."
+    },
+    {
+     "texte": "Garder un secret",
+     "correcte": false,
+     "retour": "Ça, c'est l'amana. Et 'adl ?"
+    },
+    {
+     "texte": "Partager ce qu'on aime",
+     "correcte": false,
+     "retour": "Ça, c'est partager. Et 'adl ?"
+    },
+    {
+     "texte": "Dire merci",
+     "correcte": false,
+     "retour": "Ça, c'est remercier. Et 'adl ?"
+    },
+    {
+     "texte": "Ne pas se moquer",
+     "correcte": false,
+     "retour": "Ça, c'est le respect. Et 'adl ?"
+    },
+    {
+     "texte": "Aider à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est aider. Et 'adl ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b09",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "An-Nou'mane était un petit garçon, à Médine.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Son papa lui a fait un cadeau.",
+   "fait_principal": "fait-bon-caractere-etre-juste-01",
+   "faits": [
+    "fait-bon-caractere-etre-juste-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-etre-juste#b10",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Deux copains se disputent un ballon. Ils te demandent qui a raison. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-etre-juste-13",
+   "faits": [
+    "fait-bon-caractere-etre-juste-13",
+    "fait-bon-caractere-etre-juste-16"
+   ],
+   "reponses": [
+    {
+     "texte": "J'écoute les deux avant de répondre",
+     "correcte": true,
+     "retour": "Bravo ! On est juste avec chacun."
+    },
+    {
+     "texte": "Je donne raison à mon meilleur copain",
+     "correcte": false,
+     "retour": "Même un meilleur copain peut avoir tort. Comment être juste ?"
+    },
+    {
+     "texte": "Je donne raison au plus fort",
+     "correcte": false,
+     "retour": "Le plus fort n'a pas toujours raison. Comment être juste ?"
+    },
+    {
+     "texte": "Je donne raison au premier qui parle",
+     "correcte": false,
+     "retour": "Et l'autre ? Comment être juste ?"
+    },
+    {
+     "texte": "Je prends le ballon pour moi",
+     "correcte": false,
+     "retour": "Ce n'est pas juste non plus ! Comment faire ?"
+    },
+    {
+     "texte": "Je ris et je pars",
+     "correcte": false,
+     "retour": "Ils comptent sur toi. Comment être juste ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-etre-juste#b11",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Être juste, c'est donner plus à celui qu'on préfère.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Être juste, c'est ne laisser personne de côté.",
+   "fait_principal": "fait-bon-caractere-etre-juste-10",
+   "faits": [
+    "fait-bon-caractere-etre-juste-10",
+    "fait-bon-caractere-etre-juste-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-etre-juste#b12",
+   "lecon": "bon-caractere-etre-juste",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le papa d'an-Nou'mane avait donné la même chose à tous ses enfants.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Il a répondu non au Prophète ﷺ.",
+   "fait_principal": "fait-bon-caractere-etre-juste-05",
+   "faits": [
+    "fait-bon-caractere-etre-juste-05",
+    "fait-bon-caractere-etre-juste-04"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-etre-juste#q": {
+   "faits": [
+    "fait-bon-caractere-etre-juste-09",
+    "fait-bon-caractere-etre-juste-16"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-etre-juste#r1": {
+   "faits": [
+    "fait-bon-caractere-etre-juste-04"
+   ],
+   "type": "parole"
+  },
+  "bon-caractere-etre-juste#r2": {
+   "faits": [
+    "fait-bon-caractere-etre-juste-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

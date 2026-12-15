@@ -1,0 +1,489 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b01",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Qui cueillait un siwak dans un arbre quand le vent soufflait ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-02",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-02",
+    "fait-bon-caractere-ne-pas-se-moquer-03"
+   ],
+   "reponses": [
+    {
+     "texte": "'Abdallah ibn Mas'oud",
+     "correcte": true,
+     "retour": "Oui ! Et des gens ont ri de lui."
+    },
+    {
+     "texte": "Anas",
+     "correcte": false,
+     "retour": "Ce n'est pas Anas. Pense au compagnon dont on a ri."
+    },
+    {
+     "texte": "Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas Bilal. Pense au compagnon dont on a ri."
+    },
+    {
+     "texte": "An-Nou'mane",
+     "correcte": false,
+     "retour": "Ce n'est pas an-Nou'mane. Pense au compagnon dont on a ri."
+    },
+    {
+     "texte": "Abou Bakr",
+     "correcte": false,
+     "retour": "Ce n'est pas Abou Bakr. Pense au compagnon dont on a ri."
+    },
+    {
+     "texte": "'Omar",
+     "correcte": false,
+     "retour": "Ce n'est pas 'Omar. Pense au compagnon dont on a ri."
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b02",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Dans le Coran, Allah nous demande de ne pas nous moquer les uns des autres.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Alors je ne me moque de personne.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-08",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b03",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "En classe, un camarade se trompe en lisant. Des enfants pouffent. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-15",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-15",
+    "fait-bon-caractere-ne-pas-se-moquer-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne ris pas, et je l'écoute",
+     "correcte": true,
+     "retour": "Bravo ! Tout le monde peut se tromper."
+    },
+    {
+     "texte": "Je ris plus fort qu'eux",
+     "correcte": false,
+     "retour": "Il pourrait être triste. Que dit le Coran sur la moquerie ?"
+    },
+    {
+     "texte": "Je répète son erreur pour rire",
+     "correcte": false,
+     "retour": "Répéter pour rire, c'est se moquer. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais une grimace",
+     "correcte": false,
+     "retour": "Une grimace, c'est aussi se moquer. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le montre du doigt",
+     "correcte": false,
+     "retour": "Le montrer du doigt, c'est se moquer. Que fais-tu ?"
+    },
+    {
+     "texte": "Je chuchote une blague sur lui",
+     "correcte": false,
+     "retour": "Même tout bas, c'est se moquer. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b04",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Ouhoud est le nom d'une montagne.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Une grande montagne, près de Médine.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-06",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b05",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que 'Abdallah ibn Mas'oud cueillait dans l'arbre ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-02",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Un siwak",
+     "correcte": true,
+     "retour": "Oui ! Une petite branche pour se brosser les dents."
+    },
+    {
+     "texte": "Des dattes",
+     "correcte": false,
+     "retour": "Ce n'étaient pas des dattes. C'était pour se brosser les dents : quoi ?"
+    },
+    {
+     "texte": "Des figues",
+     "correcte": false,
+     "retour": "Ce n'étaient pas des figues. C'était pour se brosser les dents : quoi ?"
+    },
+    {
+     "texte": "Des olives",
+     "correcte": false,
+     "retour": "Ce n'étaient pas des olives. C'était pour se brosser les dents : quoi ?"
+    },
+    {
+     "texte": "Des feuilles pour un chameau",
+     "correcte": false,
+     "retour": "Ce n'était pas pour un chameau. C'était pour se brosser les dents : quoi ?"
+    },
+    {
+     "texte": "Du bois pour le feu",
+     "correcte": false,
+     "retour": "Ce n'était pas du bois pour le feu. C'était pour se brosser les dents : quoi ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b06",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "'Abdallah ibn Mas'oud était un compagnon du Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un jour, des gens ont ri de lui, et le Prophète ﷺ a parlé.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-01",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b07",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Des enfants ont embêté un camarade. Ils sont partis. Il est triste. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-12",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-12",
+    "fait-bon-caractere-ne-pas-se-moquer-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis un mot gentil",
+     "correcte": true,
+     "retour": "Bravo ! Un mot gentil, ça fait du bien."
+    },
+    {
+     "texte": "Je fais comme si de rien n'était",
+     "correcte": false,
+     "retour": "Il est triste. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je raconte la blague à d'autres",
+     "correcte": false,
+     "retour": "Ce serait encore se moquer. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je l'imite pour faire rire",
+     "correcte": false,
+     "retour": "Ce serait encore se moquer. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je lui dis : c'est de ta faute",
+     "correcte": false,
+     "retour": "Ce n'est pas de sa faute. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je pars jouer loin de lui",
+     "correcte": false,
+     "retour": "Il est triste et seul. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b08",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans le Coran, Allah demande de ne pas donner de surnoms qui blessent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Un surnom qui blesse, c'est aussi de la moquerie.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-09",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b09",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un nouveau arrive avec un vieux manteau. Un copain veut s'en moquer. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-16",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-16",
+    "fait-bon-caractere-ne-pas-se-moquer-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis : on ne se moque pas",
+     "correcte": true,
+     "retour": "Bravo ! Allah regarde nos cœurs et nos actions."
+    },
+    {
+     "texte": "Je ris avec mon copain",
+     "correcte": false,
+     "retour": "Le nouveau serait triste. Que dis-tu à ton copain ?"
+    },
+    {
+     "texte": "Je trouve un surnom pour le manteau",
+     "correcte": false,
+     "retour": "Un surnom qui blesse, c'est de la moquerie. Que dis-tu ?"
+    },
+    {
+     "texte": "Je montre le manteau aux autres",
+     "correcte": false,
+     "retour": "Ce serait se moquer aussi. Que dis-tu à ton copain ?"
+    },
+    {
+     "texte": "Je dis au nouveau qu'il est mal habillé",
+     "correcte": false,
+     "retour": "Ça blesse. Que dis-tu à ton copain ?"
+    },
+    {
+     "texte": "Je laisse faire en riant tout bas",
+     "correcte": false,
+     "retour": "Même tout bas, c'est rire de lui. Que dis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b10",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Des gens ont ri de 'Abdallah ibn Mas'oud quand le vent le balançait.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Qu'a dit le Prophète ﷺ ? Souviens-toi de la montagne d'Ouhoud !",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-04",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-04",
+    "fait-bon-caractere-ne-pas-se-moquer-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b11",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire « ihtiram » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-17",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-17"
+   ],
+   "reponses": [
+    {
+     "texte": "Respecter chacun, sans se moquer",
+     "correcte": true,
+     "retour": "Oui ! Je ne me moque de personne."
+    },
+    {
+     "texte": "Garder un secret",
+     "correcte": false,
+     "retour": "Ça, c'est l'amana. Et ihtiram ?"
+    },
+    {
+     "texte": "Être juste avec chacun",
+     "correcte": false,
+     "retour": "Ça, c'est le 'adl. Et ihtiram ?"
+    },
+    {
+     "texte": "Partager ce qu'on aime",
+     "correcte": false,
+     "retour": "Ça, c'est partager. Et ihtiram ?"
+    },
+    {
+     "texte": "Dire merci",
+     "correcte": false,
+     "retour": "Ça, c'est remercier. Et ihtiram ?"
+    },
+    {
+     "texte": "Aider à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est aider. Et ihtiram ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b12",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un camarade court moins vite. Personne ne le prend dans son équipe. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-13",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-13",
+    "fait-bon-caractere-ne-pas-se-moquer-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'invite à jouer avec moi",
+     "correcte": true,
+     "retour": "Bravo ! Allah regarde nos cœurs et nos actions."
+    },
+    {
+     "texte": "Je dis : il est trop lent",
+     "correcte": false,
+     "retour": "Ça blesse. Que peux-tu faire pour lui ?"
+    },
+    {
+     "texte": "Je fais la course pour rire de lui",
+     "correcte": false,
+     "retour": "Ce serait se moquer. Que peux-tu faire pour lui ?"
+    },
+    {
+     "texte": "Je l'imite en courant lentement",
+     "correcte": false,
+     "retour": "Ce serait se moquer. Que peux-tu faire pour lui ?"
+    },
+    {
+     "texte": "Je joue sans le regarder",
+     "correcte": false,
+     "retour": "Il reste seul. Que peux-tu faire pour lui ?"
+    },
+    {
+     "texte": "Je lui donne un surnom rigolo",
+     "correcte": false,
+     "retour": "Un surnom qui blesse, c'est de la moquerie. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b13",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Rire avec quelqu'un, ce n'est pas rire de quelqu'un.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. On rit ensemble, mais on ne se moque pas.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-14",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-14"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-ne-pas-se-moquer#b14",
+   "lecon": "bon-caractere-ne-pas-se-moquer",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Si tout le monde rit d'un camarade, on peut rire aussi.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. Même si tout le monde rit, je ne me moque de personne.",
+   "fait_principal": "fait-bon-caractere-ne-pas-se-moquer-11",
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-11",
+    "fait-bon-caractere-ne-pas-se-moquer-08"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-ne-pas-se-moquer#q": {
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-11",
+    "fait-bon-caractere-ne-pas-se-moquer-13",
+    "fait-bon-caractere-ne-pas-se-moquer-07"
+   ],
+   "type": "situation"
+  },
+  "bon-caractere-ne-pas-se-moquer#r1": {
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-05",
+    "fait-bon-caractere-ne-pas-se-moquer-06"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-ne-pas-se-moquer#r2": {
+   "faits": [
+    "fait-bon-caractere-ne-pas-se-moquer-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

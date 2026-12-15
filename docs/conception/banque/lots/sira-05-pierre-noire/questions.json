@@ -1,0 +1,453 @@
+{
+ "questions": [
+  {
+   "id": "sira-05-pierre-noire#b01",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Dans l'histoire de la Pierre noire, que faisaient les gens de La Mecque ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-01",
+   "faits": [
+    "fait-sira-05-pierre-noire-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Ils reconstruisaient la Kaaba.",
+     "correcte": true,
+     "retour": "Oui ! Et il fallait remettre la Pierre noire à sa place."
+    },
+    {
+     "texte": "Ils construisaient un grand palais.",
+     "correcte": false,
+     "retour": "Pas un palais. Quelle maison d'Allah reconstruisaient-ils ?"
+    },
+    {
+     "texte": "Ils préparaient un grand marché.",
+     "correcte": false,
+     "retour": "Pas un marché. Que reconstruisaient-ils, à La Mecque ?"
+    },
+    {
+     "texte": "Ils plantaient un jardin de palmiers.",
+     "correcte": false,
+     "retour": "Pas un jardin. Que reconstruisaient-ils, à La Mecque ?"
+    },
+    {
+     "texte": "Ils creusaient un nouveau puits.",
+     "correcte": false,
+     "retour": "Pas un puits. Que reconstruisaient-ils, à La Mecque ?"
+    },
+    {
+     "texte": "Ils fabriquaient des tentes.",
+     "correcte": false,
+     "retour": "Pas des tentes. Que reconstruisaient-ils, à La Mecque ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b02",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Pour la Pierre noire, qui est entré le premier par la porte ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-05",
+   "faits": [
+    "fait-sira-05-pierre-noire-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Muhammad ﷺ",
+     "correcte": true,
+     "retour": "Oui ! Et tous ont dit : c'est al-Amin, nous sommes d'accord !"
+    },
+    {
+     "texte": "Son grand-père",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui ont-ils appelé al-Amin ?"
+    },
+    {
+     "texte": "Son oncle",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui ont-ils appelé al-Amin ?"
+    },
+    {
+     "texte": "Un marchand venu du Yémen",
+     "correcte": false,
+     "retour": "Ce n'est pas un marchand. Qui ont-ils appelé al-Amin ?"
+    },
+    {
+     "texte": "Un berger de passage",
+     "correcte": false,
+     "retour": "Ce n'est pas un berger. Qui ont-ils appelé al-Amin ?"
+    },
+    {
+     "texte": "Un enfant de la ville",
+     "correcte": false,
+     "retour": "Ce n'est pas un enfant. Qui ont-ils appelé al-Amin ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b03",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Pour la Pierre noire, les tribus ont décidé : le premier qui entrera choisira.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Et le premier qui est entré, c'est Muhammad ﷺ.",
+   "fait_principal": "fait-sira-05-pierre-noire-04",
+   "faits": [
+    "fait-sira-05-pierre-noire-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-05-pierre-noire#b04",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "parole",
+   "difficulte": 2,
+   "enonce": "Pour la Pierre noire, qu'ont dit les gens quand Muhammad ﷺ est entré ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-06",
+   "faits": [
+    "fait-sira-05-pierre-noire-06",
+    "fait-sira-05-pierre-noire-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Voici al-Amin, nous sommes d'accord !",
+     "correcte": true,
+     "retour": "Oui ! Ils lui faisaient confiance pour choisir."
+    },
+    {
+     "texte": "Attendons encore quelqu'un !",
+     "correcte": false,
+     "retour": "Ils n'ont pas attendu. Quel surnom ont-ils dit en le voyant ?"
+    },
+    {
+     "texte": "Recommençons demain !",
+     "correcte": false,
+     "retour": "Ils n'ont pas remis à demain. Quel surnom ont-ils dit en le voyant ?"
+    },
+    {
+     "texte": "Tirons au sort entre nous !",
+     "correcte": false,
+     "retour": "Pas de tirage au sort. Quel surnom ont-ils dit en le voyant ?"
+    },
+    {
+     "texte": "Laissons choisir le plus riche !",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Quel surnom ont-ils dit en le voyant ?"
+    },
+    {
+     "texte": "Rentrons chez nous !",
+     "correcte": false,
+     "retour": "Ils sont restés. Quel surnom ont-ils dit en le voyant ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b05",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "À la fin, Muhammad ﷺ a placé la Pierre noire lui-même, de sa main.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Les tribus l'ont soulevée ensemble, puis il l'a placée.",
+   "fait_principal": "fait-sira-05-pierre-noire-12",
+   "faits": [
+    "fait-sira-05-pierre-noire-12"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-05-pierre-noire#b06",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Grâce au tissu, toutes les tribus ont soulevé la Pierre noire ensemble.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Chaque tribu a tenu un bord : chacun a eu sa part.",
+   "fait_principal": "fait-sira-05-pierre-noire-11",
+   "faits": [
+    "fait-sira-05-pierre-noire-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-05-pierre-noire#b07",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Dans l'histoire de la Pierre noire, qu'est-ce qu'une tribu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-13",
+   "faits": [
+    "fait-sira-05-pierre-noire-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Une très grande famille",
+     "correcte": true,
+     "retour": "Oui ! Chaque grande famille voulait l'honneur de placer la Pierre."
+    },
+    {
+     "texte": "Une petite maison",
+     "correcte": false,
+     "retour": "Ce n'est pas une maison. C'est un groupe de personnes : lequel ?"
+    },
+    {
+     "texte": "Un troupeau de chameaux",
+     "correcte": false,
+     "retour": "Ce ne sont pas des animaux. C'est un groupe de personnes : lequel ?"
+    },
+    {
+     "texte": "Une grosse pierre",
+     "correcte": false,
+     "retour": "Ce n'est pas une pierre. C'est un groupe de personnes : lequel ?"
+    },
+    {
+     "texte": "Un grand marché",
+     "correcte": false,
+     "retour": "Ce n'est pas un marché. C'est un groupe de personnes : lequel ?"
+    },
+    {
+     "texte": "Une montagne",
+     "correcte": false,
+     "retour": "Ce n'est pas une montagne. C'est un groupe de personnes : lequel ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b08",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Avec tes amis, vous devez porter un grand carton très lourd. Que proposes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-17",
+   "faits": [
+    "fait-sira-05-pierre-noire-17",
+    "fait-sira-05-pierre-noire-15"
+   ],
+   "reponses": [
+    {
+     "texte": "Que chacun tienne un coin, et on le porte ensemble.",
+     "correcte": true,
+     "retour": "Bravo ! Comme le tissu de la Pierre noire : chacun a sa part."
+    },
+    {
+     "texte": "Que le plus grand le porte.",
+     "correcte": false,
+     "retour": "Il est très lourd ! Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "Qu'on le laisse par terre.",
+     "correcte": false,
+     "retour": "Il faut le porter. Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "Qu'on le tire en se disputant.",
+     "correcte": false,
+     "retour": "On risque de le déchirer. Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "Que les autres se débrouillent sans moi.",
+     "correcte": false,
+     "retour": "Ensemble, c'est plus facile. Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "Qu'on attende qu'un grand le fasse.",
+     "correcte": false,
+     "retour": "Vous pouvez le faire ensemble. Quelle idée donne une part à chacun ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b09",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Trois amis veulent trois jeux différents. Personne ne cède. Que proposes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-18",
+   "faits": [
+    "fait-sira-05-pierre-noire-18",
+    "fait-sira-05-pierre-noire-15"
+   ],
+   "reponses": [
+    {
+     "texte": "On joue aux trois jeux, l'un après l'autre.",
+     "correcte": true,
+     "retour": "Bravo ! Une bonne idée peut rendre la paix à tous."
+    },
+    {
+     "texte": "On joue au jeu du plus grand.",
+     "correcte": false,
+     "retour": "Et les deux autres ? Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "On arrête de jouer.",
+     "correcte": false,
+     "retour": "Personne ne joue alors ! Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "On joue au mien, c'est mon ballon.",
+     "correcte": false,
+     "retour": "Et les autres ? Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "On crie jusqu'à ce que quelqu'un cède.",
+     "correcte": false,
+     "retour": "Crier fâche tout le monde. Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "On boude chacun dans un coin.",
+     "correcte": false,
+     "retour": "Bouder ne règle rien. Quelle idée donne une part à chacun ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b10",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Pour régler une dispute, le mieux est de crier plus fort que les autres.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : crier fâche tout le monde. On cherche une idée où chacun a sa part.",
+   "fait_principal": "fait-sira-05-pierre-noire-19",
+   "faits": [
+    "fait-sira-05-pierre-noire-19",
+    "fait-sira-05-pierre-noire-15"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-05-pierre-noire#b11",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Il reste une seule part de tarte, et trois enfants la veulent. Que proposes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-05-pierre-noire-20",
+   "faits": [
+    "fait-sira-05-pierre-noire-20",
+    "fait-sira-05-pierre-noire-15"
+   ],
+   "reponses": [
+    {
+     "texte": "La couper en trois, pour que chacun ait sa part.",
+     "correcte": true,
+     "retour": "Bravo ! Une bonne idée peut rendre la paix à tous."
+    },
+    {
+     "texte": "La prendre vite, avant les autres.",
+     "correcte": false,
+     "retour": "Et les deux autres ? Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "La donner à celui qui crie le plus.",
+     "correcte": false,
+     "retour": "Crier ne donne pas droit. Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "La jeter pour que personne ne l'ait.",
+     "correcte": false,
+     "retour": "Quel gâchis ! Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "Se disputer jusqu'au soir.",
+     "correcte": false,
+     "retour": "La dispute dure… Quelle idée donne une part à chacun ?"
+    },
+    {
+     "texte": "La cacher pour la manger plus tard.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Quelle idée donne une part à chacun ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-05-pierre-noire#b12",
+   "lecon": "sira-05-pierre-noire",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Quand la Kaaba a été reconstruite, les tribus se sont disputées pour la Pierre noire.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Puis une bonne idée du Prophète ﷺ a rendu la paix à tous.",
+   "fait_principal": "fait-sira-05-pierre-noire-02",
+   "faits": [
+    "fait-sira-05-pierre-noire-02"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "sira-05-pierre-noire#q": {
+   "faits": [
+    "fait-sira-05-pierre-noire-16",
+    "fait-sira-05-pierre-noire-15"
+   ],
+   "type": "situation"
+  },
+  "sira-05-pierre-noire#r1": {
+   "faits": [
+    "fait-sira-05-pierre-noire-09",
+    "fait-sira-05-pierre-noire-08"
+   ],
+   "type": "quoi"
+  },
+  "sira-05-pierre-noire#r2": {
+   "faits": [
+    "fait-sira-05-pierre-noire-10",
+    "fait-sira-05-pierre-noire-11"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

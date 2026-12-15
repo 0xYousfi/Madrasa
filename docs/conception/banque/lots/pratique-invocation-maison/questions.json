@@ -1,0 +1,273 @@
+{
+ "questions": [
+  {
+   "id": "pratique-invocation-maison#b01",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu rentres de l'école. Tu ouvres la porte de la maison. Que dis-tu d'abord ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-invocation-maison-07",
+   "faits": [
+    "fait-pratique-invocation-maison-07",
+    "fait-pratique-invocation-maison-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Bismillah",
+     "correcte": true,
+     "retour": "Bravo ! On entre avec le nom d'Allah."
+    },
+    {
+     "texte": "Al-hamdou lillah",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en entrant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Allahou akbar",
+     "correcte": false,
+     "retour": "On l'entend dans l'adhan. En entrant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Soubhana Llah",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en entrant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Amine",
+     "correcte": false,
+     "retour": "Amine, c'est après une invocation. En entrant, que dit-on ?"
+    },
+    {
+     "texte": "Astaghfirou Llah",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en entrant, quel nom dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-invocation-maison#b02",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Prophète ﷺ nous a appris à dire le nom d'Allah en entrant chez nous.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Alors le Chaytane ne trouve pas de place chez nous.",
+   "fait_principal": "fait-pratique-invocation-maison-01",
+   "faits": [
+    "fait-pratique-invocation-maison-01",
+    "fait-pratique-invocation-maison-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-invocation-maison#b03",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu pars à l'école avec Papa. Tu passes la porte. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-invocation-maison-08",
+   "faits": [
+    "fait-pratique-invocation-maison-08",
+    "fait-pratique-invocation-maison-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Bismillah, tawakkaltou 'ala Allah",
+     "correcte": true,
+     "retour": "Bravo ! Au nom d'Allah, je compte sur Allah."
+    },
+    {
+     "texte": "Al-hamdou lillah, rabbi l-'alamin",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en sortant, que dit-on ?"
+    },
+    {
+     "texte": "Allahou akbar, Allahou akbar",
+     "correcte": false,
+     "retour": "On l'entend dans l'adhan. En sortant, que dit-on ?"
+    },
+    {
+     "texte": "Soubhana Llah wa bihamdih",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en sortant, que dit-on ?"
+    },
+    {
+     "texte": "Astaghfirou Llah",
+     "correcte": false,
+     "retour": "C'est une belle parole, mais en sortant, que dit-on ?"
+    },
+    {
+     "texte": "Bismillah ar-Rahman ar-Rahim",
+     "correcte": false,
+     "retour": "Presque ! En sortant, après Bismillah, on dit : je compte sur Allah. Comment ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-invocation-maison#b04",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 2,
+   "enonce": "Quand dit-on « Bismillah, tawakkaltou 'ala Allah » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-invocation-maison-04",
+   "faits": [
+    "fait-pratique-invocation-maison-04"
+   ],
+   "reponses": [
+    {
+     "texte": "En sortant de la maison",
+     "correcte": true,
+     "retour": "Oui ! Au nom d'Allah, je compte sur Allah."
+    },
+    {
+     "texte": "Avant de manger",
+     "correcte": false,
+     "retour": "Avant de manger, on dit Bismillah. Et cette invocation ?"
+    },
+    {
+     "texte": "En se réveillant",
+     "correcte": false,
+     "retour": "Au réveil, on dit al-hamdou lillah. Et cette invocation ?"
+    },
+    {
+     "texte": "Après le repas",
+     "correcte": false,
+     "retour": "Après le repas, on dit al-hamdou lillah. Et cette invocation ?"
+    },
+    {
+     "texte": "En entendant l'adhan",
+     "correcte": false,
+     "retour": "Avec l'adhan, on répète ses mots. Et cette invocation ?"
+    },
+    {
+     "texte": "Avant de dormir",
+     "correcte": false,
+     "retour": "Avant de dormir, il y a une autre invocation. Et celle-ci ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-invocation-maison#b05",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "En sortant, on dit : Bismillah, tawakkaltou 'ala Allah. Le Prophète ﷺ a dit qu'on répond alors : tu es guidé et protégé.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah le guide et le protège.",
+   "fait_principal": "fait-pratique-invocation-maison-06",
+   "faits": [
+    "fait-pratique-invocation-maison-06",
+    "fait-pratique-invocation-maison-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-invocation-maison#b06",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète la phrase à retenir : « J'entre avec Bismillah, je sors avec… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-invocation-maison-10",
+   "faits": [
+    "fait-pratique-invocation-maison-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Bismillah",
+     "correcte": true,
+     "retour": "Bravo ! Une porte, un nom : Allah."
+    },
+    {
+     "texte": "Al-hamdou lillah",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. En entrant comme en sortant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Allahou akbar",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. En entrant comme en sortant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Soubhana Llah",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. En entrant comme en sortant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Astaghfirou Llah",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. En entrant comme en sortant, quel nom dit-on ?"
+    },
+    {
+     "texte": "Amine",
+     "correcte": false,
+     "retour": "Ce n'est pas le mot. En entrant comme en sortant, quel nom dit-on ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-invocation-maison#b07",
+   "lecon": "pratique-invocation-maison",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Bismillah, c'est seulement pour entrer à la maison.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux. On dit Bismillah en entrant, et aussi en sortant.",
+   "fait_principal": "fait-pratique-invocation-maison-09",
+   "faits": [
+    "fait-pratique-invocation-maison-09"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "pratique-invocation-maison#q": {
+   "faits": [
+    "fait-pratique-invocation-maison-04"
+   ],
+   "type": "parole"
+  },
+  "pratique-invocation-maison#r1": {
+   "faits": [
+    "fait-pratique-invocation-maison-02",
+    "fait-pratique-invocation-maison-01"
+   ],
+   "type": "quoi"
+  },
+  "pratique-invocation-maison#r2": {
+   "faits": [
+    "fait-pratique-invocation-maison-03",
+    "fait-pratique-invocation-maison-01"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

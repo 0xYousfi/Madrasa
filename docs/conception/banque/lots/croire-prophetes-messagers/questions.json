@@ -1,0 +1,241 @@
+{
+  "questions": [
+    {
+      "id": "croire-prophetes-messagers#b01",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a envoyé des messagers à beaucoup de peuples.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah a envoyé des messagers à beaucoup de peuples.",
+      "fait_principal": "fait-croire-prophetes-messagers-01",
+      "faits": [
+        "fait-croire-prophetes-messagers-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b02",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Chaque messager a appelé les gens à adorer Allah, Lui seul.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Tous avaient le même message : adorez Allah, Lui seul.",
+      "fait_principal": "fait-croire-prophetes-messagers-02",
+      "faits": [
+        "fait-croire-prophetes-messagers-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b03",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Le Prophète Muhammad ﷺ est le dernier des prophètes.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Après lui, il n'y a plus de prophète.",
+      "fait_principal": "fait-croire-prophetes-messagers-05",
+      "faits": [
+        "fait-croire-prophetes-messagers-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b04",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Tous les prophètes sont des frères, a enseigné le Prophète ﷺ.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Des prophètes frères, avec un seul message.",
+      "fait_principal": "fait-croire-prophetes-messagers-06",
+      "faits": [
+        "fait-croire-prophetes-messagers-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b05",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a dit : la religion des prophètes est une seule religion.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Les prophètes sont des frères, et leur religion est une.",
+      "fait_principal": "fait-croire-prophetes-messagers-07",
+      "faits": [
+        "fait-croire-prophetes-messagers-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b06",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Nouh, Ibrahim, Moussa et 'Issa sont des prophètes d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et il y en a beaucoup d'autres.",
+      "fait_principal": "fait-croire-prophetes-messagers-03",
+      "faits": [
+        "fait-croire-prophetes-messagers-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b07",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Nous croyons en tous les messagers d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Nous croyons en eux tous, et nous les aimons.",
+      "fait_principal": "fait-croire-prophetes-messagers-08",
+      "faits": [
+        "fait-croire-prophetes-messagers-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-prophetes-messagers#b08",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Après le nom d'un prophète, on dit « 'alayhi s-salam ». Que lui souhaite-t-on ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-prophetes-messagers-10",
+      "faits": [
+        "fait-croire-prophetes-messagers-10",
+        "fait-croire-prophetes-messagers-09"
+      ],
+      "reponses": [
+        {
+          "texte": "La paix",
+          "correcte": true,
+          "retour": "Oui ! « 'Alayhi s-salam » : que la paix soit sur lui."
+        },
+        {
+          "texte": "Un bon appétit",
+          "correcte": false,
+          "retour": "Ce n'est pas une formule du repas. Pense au mot « salam »."
+        },
+        {
+          "texte": "Une bonne nuit",
+          "correcte": false,
+          "retour": "Ce n'est pas une formule du soir. Pense au mot « salam »."
+        },
+        {
+          "texte": "Un bon voyage",
+          "correcte": false,
+          "retour": "Ce n'est pas pour partir en voyage. Pense au mot « salam »."
+        },
+        {
+          "texte": "Une bonne journée",
+          "correcte": false,
+          "retour": "Ce n'est pas un bonjour. Pense au mot « salam »."
+        },
+        {
+          "texte": "Un joyeux anniversaire",
+          "correcte": false,
+          "retour": "Ce n'est pas pour une fête. Pense au mot « salam »."
+        }
+      ]
+    },
+    {
+      "id": "croire-prophetes-messagers#b09",
+      "lecon": "croire-prophetes-messagers",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Tu racontes à Mamie l'histoire du prophète Nouh. Que dis-tu après son nom ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-prophetes-messagers-09",
+      "faits": [
+        "fait-croire-prophetes-messagers-09",
+        "fait-croire-prophetes-messagers-10"
+      ],
+      "reponses": [
+        {
+          "texte": "'alayhi s-salam",
+          "correcte": true,
+          "retour": "Bravo ! Que la paix soit sur lui."
+        },
+        {
+          "texte": "Bismillah",
+          "correcte": false,
+          "retour": "Bismillah, on le dit avant de commencer. Et après le nom d'un prophète ?"
+        },
+        {
+          "texte": "Al-hamdou lillah",
+          "correcte": false,
+          "retour": "On le dit pour remercier Allah. Et après le nom d'un prophète ?"
+        },
+        {
+          "texte": "Bon appétit",
+          "correcte": false,
+          "retour": "Ce n'est pas l'heure du repas ! Que dit-on après le nom d'un prophète ?"
+        },
+        {
+          "texte": "Bonne nuit",
+          "correcte": false,
+          "retour": "Ce n'est pas l'heure de dormir ! Que dit-on après le nom d'un prophète ?"
+        },
+        {
+          "texte": "Merci beaucoup",
+          "correcte": false,
+          "retour": "On ne dit pas merci au prophète : on dit une invocation de paix. Laquelle ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "croire-prophetes-messagers#q": {
+      "faits": [
+        "fait-croire-prophetes-messagers-05"
+      ],
+      "type": "qui"
+    },
+    "croire-prophetes-messagers#r1": {
+      "faits": [
+        "fait-croire-prophetes-messagers-06"
+      ],
+      "type": "quoi"
+    },
+    "croire-prophetes-messagers#r2": {
+      "faits": [
+        "fait-croire-prophetes-messagers-04"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

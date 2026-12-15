@@ -1,0 +1,224 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-kafirun#b01",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La sourate al-Kafirun apprend à n'adorer qu'Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! On n'adore qu'Allah, sans mélange.",
+   "fait_principal": "fait-coran-al-kafirun-03",
+   "faits": [
+    "fait-coran-al-kafirun-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kafirun#b02",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a conseillé de réciter al-Kafirun avant de dormir.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! On la récite, puis on dort.",
+   "fait_principal": "fait-coran-al-kafirun-06",
+   "faits": [
+    "fait-coran-al-kafirun-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kafirun#b03",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "C'est l'heure du coucher, tu es dans ton lit. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kafirun-13",
+   "faits": [
+    "fait-coran-al-kafirun-13",
+    "fait-coran-al-kafirun-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Réciter al-Kafirun, puis dormir.",
+     "correcte": true,
+     "retour": "Bravo ! Le Prophète ﷺ l'a conseillé avant de dormir."
+    },
+    {
+     "texte": "Regarder une vidéo sous la couette.",
+     "correcte": false,
+     "retour": "Ce n'est pas l'heure des vidéos. Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Manger des bonbons en cachette.",
+     "correcte": false,
+     "retour": "Ce n'est pas l'heure des bonbons. Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Rallumer la lumière pour jouer.",
+     "correcte": false,
+     "retour": "C'est l'heure de dormir. Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Faire du bruit pour réveiller la maison.",
+     "correcte": false,
+     "retour": "Tout le monde se repose. Quelle sourate peux-tu réciter ?"
+    },
+    {
+     "texte": "Bavarder jusqu'à très tard.",
+     "correcte": false,
+     "retour": "C'est l'heure de dormir. Quelle sourate peux-tu réciter ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kafirun#b04",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "À la récré, un camarade d'une autre religion tombe. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kafirun-11",
+   "faits": [
+    "fait-coran-al-kafirun-11",
+    "fait-coran-al-kafirun-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'aide à se relever.",
+     "correcte": true,
+     "retour": "Bravo ! Avec tout le monde, on reste juste et bon."
+    },
+    {
+     "texte": "Je continue à jouer sans le regarder.",
+     "correcte": false,
+     "retour": "Il a besoin d'aide. Avec tout le monde, on reste bon. Que fais-tu ?"
+    },
+    {
+     "texte": "Je rigole de sa chute.",
+     "correcte": false,
+     "retour": "Rire de lui le blesse. Avec tout le monde, on reste bon. Que fais-tu ?"
+    },
+    {
+     "texte": "J'attends qu'un autre enfant l'aide.",
+     "correcte": false,
+     "retour": "Tu es là, toi aussi ! Avec tout le monde, on reste bon."
+    },
+    {
+     "texte": "Je dis que ce n'est pas mon copain.",
+     "correcte": false,
+     "retour": "Il a besoin d'aide. Avec tout le monde, on reste bon. Que fais-tu ?"
+    },
+    {
+     "texte": "Je pars vite de l'autre côté.",
+     "correcte": false,
+     "retour": "Il a besoin d'aide. Avec tout le monde, on reste bon. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kafirun#b05",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu fais les équipes pour le foot. Un camarade n'a pas ta religion. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kafirun-12",
+   "faits": [
+    "fait-coran-al-kafirun-12",
+    "fait-coran-al-kafirun-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le choisis comme les autres, de façon juste.",
+     "correcte": true,
+     "retour": "Bravo ! Allah aime ceux qui sont justes."
+    },
+    {
+     "texte": "Je le choisis en dernier, exprès.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Allah aime ceux qui sont justes. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le laisse sur le banc.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Allah aime ceux qui sont justes. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis de jouer ailleurs.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Allah aime ceux qui sont justes. Que fais-tu ?"
+    },
+    {
+     "texte": "Je mets tous les bons joueurs avec moi.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Allah aime ceux qui sont justes. Que fais-tu ?"
+    },
+    {
+     "texte": "Je le fais toujours jouer gardien.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste. Allah aime ceux qui sont justes. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kafirun#b06",
+   "lecon": "coran-al-kafirun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "On n'adore qu'Allah, et on fait le bien avec tout le monde.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Ce sont les deux idées de la leçon sur al-Kafirun.",
+   "fait_principal": "fait-coran-al-kafirun-14",
+   "faits": [
+    "fait-coran-al-kafirun-14"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-kafirun#q": {
+   "faits": [
+    "fait-coran-al-kafirun-09",
+    "fait-coran-al-kafirun-04",
+    "fait-coran-al-kafirun-05"
+   ],
+   "type": "situation"
+  },
+  "coran-al-kafirun#r1": {
+   "faits": [
+    "fait-coran-al-kafirun-02"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-kafirun#r2": {
+   "faits": [
+    "fait-coran-al-kafirun-01"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

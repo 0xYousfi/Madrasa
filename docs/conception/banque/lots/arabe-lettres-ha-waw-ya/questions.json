@@ -1,0 +1,1164 @@
+{
+ "questions": [
+  {
+   "id": "arabe-lettres-ha-waw-ya#b01",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Je suis un petit rond tout seul, comme un œil. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-01",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-01"
+   ],
+   "reponses": [
+    {
+     "texte": "ه",
+     "correcte": true,
+     "retour": "Bravo ! ه, comme هِلَال, le croissant de lune."
+    },
+    {
+     "texte": "و",
+     "correcte": false,
+     "retour": "و a une petite boucle et une queue. Cherche un petit rond, sans queue ni point !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche un petit rond, sans queue ni point !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche un petit rond, sans queue ni point !"
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Cherche un petit rond, sans queue ni point !"
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche un petit rond, sans queue ni point !"
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche un petit rond, sans queue ni point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b02",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Dans la leçon, à quelle chose ressemble ه ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-01",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Un œil",
+     "correcte": true,
+     "retour": "Bravo ! ه est un petit rond, comme un œil."
+    },
+    {
+     "texte": "Une barque",
+     "correcte": false,
+     "retour": "La barque, c'est ب ت ث. Et ه ?"
+    },
+    {
+     "texte": "Un crochet",
+     "correcte": false,
+     "retour": "Le crochet, c'est ج ح خ. Et ه ?"
+    },
+    {
+     "texte": "Un bol",
+     "correcte": false,
+     "retour": "Le bol, c'est ن et ي. Et ه ?"
+    },
+    {
+     "texte": "Une vague",
+     "correcte": false,
+     "retour": "La vague, c'est ر ز. Et ه ?"
+    },
+    {
+     "texte": "Des dents",
+     "correcte": false,
+     "retour": "Les dents, c'est س ش. Et ه ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b03",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Comment se dit la lettre ه ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-02",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Comme un « h » léger, un souffle",
+     "correcte": true,
+     "retour": "Bravo ! ه, c'est un petit souffle."
+    },
+    {
+     "texte": "Avec une grosse voix",
+     "correcte": false,
+     "retour": "La grosse voix, c'est pour ص ض ط ظ. Et ه ?"
+    },
+    {
+     "texte": "En grattant, comme le « r » de « rat »",
+     "correcte": false,
+     "retour": "Celle qui gratte, c'est غ. Et ه ?"
+    },
+    {
+     "texte": "En sifflant, comme س",
+     "correcte": false,
+     "retour": "Le sifflement, c'est س. Et ه ?"
+    },
+    {
+     "texte": "La langue entre les dents",
+     "correcte": false,
+     "retour": "La langue entre les dents, c'est ث. Et ه ?"
+    },
+    {
+     "texte": "Les lèvres fermées",
+     "correcte": false,
+     "retour": "Les lèvres fermées ? Pour ه, on souffle doucement."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b04",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "ه se dit comme un « h » léger, comme un souffle.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Comme dans هِلَال, le croissant de lune.",
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-02",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b05",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire هِلَال ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-03",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Le croissant de lune",
+     "correcte": true,
+     "retour": "Bravo ! هِلَال, le croissant de lune, commence par ه."
+    },
+    {
+     "texte": "Le soleil",
+     "correcte": false,
+     "retour": "Le soleil, c'est شَمْس. Et هِلَال ?"
+    },
+    {
+     "texte": "Le nuage",
+     "correcte": false,
+     "retour": "Le nuage, c'est غَيْمَة. Et هِلَال ?"
+    },
+    {
+     "texte": "La rose",
+     "correcte": false,
+     "retour": "La rose, c'est وَرْدَة. Et هِلَال ?"
+    },
+    {
+     "texte": "La colombe",
+     "correcte": false,
+     "retour": "La colombe, c'est يَمَامَة. Et هِلَال ?"
+    },
+    {
+     "texte": "Le raisin",
+     "correcte": false,
+     "retour": "Le raisin, c'est عِنَب. Et هِلَال ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b06",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ce soir, Papa te montre un fin croissant de lune. Comment le dit-on en arabe ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-03",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-03"
+   ],
+   "reponses": [
+    {
+     "texte": "هِلَال",
+     "correcte": true,
+     "retour": "Bravo ! هِلَال, le croissant de lune."
+    },
+    {
+     "texte": "شَمْس",
+     "correcte": false,
+     "retour": "شَمْس, c'est le soleil. Et le croissant de lune ?"
+    },
+    {
+     "texte": "غَيْمَة",
+     "correcte": false,
+     "retour": "غَيْمَة, c'est le nuage. Et le croissant de lune ?"
+    },
+    {
+     "texte": "وَرْدَة",
+     "correcte": false,
+     "retour": "وَرْدَة, c'est la rose. Et le croissant de lune ?"
+    },
+    {
+     "texte": "يَمَامَة",
+     "correcte": false,
+     "retour": "يَمَامَة, c'est la colombe. Et le croissant de lune ?"
+    },
+    {
+     "texte": "نَحْلَة",
+     "correcte": false,
+     "retour": "نَحْلَة, c'est l'abeille. Et le croissant de lune ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b07",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le croissant de lune.",
+   "affiche": "هِلَال",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-04",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-04"
+   ],
+   "reponses": [
+    {
+     "texte": "ه",
+     "correcte": true,
+     "retour": "Bravo ! هِلَال commence par ه, le petit rond."
+    },
+    {
+     "texte": "و",
+     "correcte": false,
+     "retour": "و a une petite boucle et une queue. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ح",
+     "correcte": false,
+     "retour": "ح est un crochet, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b08",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une petite boucle, une queue qui descend, et aucun point. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-05",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-05"
+   ],
+   "reponses": [
+    {
+     "texte": "و",
+     "correcte": true,
+     "retour": "Bravo ! و, comme وَرْدَة, la rose."
+    },
+    {
+     "texte": "ه",
+     "correcte": false,
+     "retour": "ه est un petit rond, comme un œil. Cherche la petite boucle avec sa queue, sans point !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la petite boucle avec sa queue, sans point !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche la petite boucle avec sa queue, sans point !"
+    },
+    {
+     "texte": "ر",
+     "correcte": false,
+     "retour": "ر est une petite vague, sans point. Cherche la petite boucle avec sa queue, sans point !"
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche la petite boucle avec sa queue, sans point !"
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Cherche la petite boucle avec sa queue, sans point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b09",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "و a une petite boucle, et une queue qui descend.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Comme dans وَرْدَة, la rose.",
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-05",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b10",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Mamie cueille une rose dans le jardin. Comment dit-on « la rose » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-06",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-06"
+   ],
+   "reponses": [
+    {
+     "texte": "وَرْدَة",
+     "correcte": true,
+     "retour": "Bravo ! وَرْدَة, la rose."
+    },
+    {
+     "texte": "يَمَامَة",
+     "correcte": false,
+     "retour": "يَمَامَة, c'est la colombe. Et la rose ?"
+    },
+    {
+     "texte": "نَحْلَة",
+     "correcte": false,
+     "retour": "نَحْلَة, c'est l'abeille. Et la rose ?"
+    },
+    {
+     "texte": "هِلَال",
+     "correcte": false,
+     "retour": "هِلَال, c'est le croissant de lune. Et la rose ?"
+    },
+    {
+     "texte": "عِنَب",
+     "correcte": false,
+     "retour": "عِنَب, c'est le raisin. Et la rose ?"
+    },
+    {
+     "texte": "لَيْمُون",
+     "correcte": false,
+     "retour": "لَيْمُون, c'est le citron. Et la rose ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b11",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "وَرْدَة veut dire « la colombe ».",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : وَرْدَة, c'est la rose. La colombe, c'est يَمَامَة.",
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-06",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b12",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la rose.",
+   "affiche": "وَرْدَة",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-07",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-07"
+   ],
+   "reponses": [
+    {
+     "texte": "و",
+     "correcte": true,
+     "retour": "Bravo ! وَرْدَة commence par و."
+    },
+    {
+     "texte": "ه",
+     "correcte": false,
+     "retour": "ه est un petit rond, comme un œil. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ر",
+     "correcte": false,
+     "retour": "ر est une petite vague, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b13",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Comme د ذ ر ز, je ne me lie jamais à la lettre suivante. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-15",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-15"
+   ],
+   "reponses": [
+    {
+     "texte": "و",
+     "correcte": true,
+     "retour": "Bravo ! و ne se lie jamais à la lettre suivante."
+    },
+    {
+     "texte": "ه",
+     "correcte": false,
+     "retour": "ه est un petit rond, comme un œil. Elle se lie, elle. Cherche celle qui reste seule."
+    },
+    {
+     "texte": "ي",
+     "correcte": false,
+     "retour": "ي est un bol qui ondule, avec deux points dessous. Elle se lie, elle. Cherche celle qui reste seule."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Elle se lie, elle. Cherche celle qui reste seule."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Elle se lie, elle. Cherche celle qui reste seule."
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Elle se lie, elle. Cherche celle qui reste seule."
+    },
+    {
+     "texte": "ك",
+     "correcte": false,
+     "retour": "ك a un grand trait, avec une petite vague dedans. Elle se lie, elle. Cherche celle qui reste seule."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b14",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans وَرْدَة, و reste seule : elle ne tient pas la lettre d'après.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Comme د ذ ر ز, و ne se lie jamais à la suivante.",
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-15",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-15"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b15",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Je suis un bol qui ondule, avec deux points en dessous. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-08",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-08"
+   ],
+   "reponses": [
+    {
+     "texte": "ي",
+     "correcte": true,
+     "retour": "Bravo ! ي, comme يَمَامَة, la colombe."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Cherche le bol qui ondule, avec deux points dessous !"
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Cherche le bol qui ondule, avec deux points dessous !"
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche le bol qui ondule, avec deux points dessous !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche le bol qui ondule, avec deux points dessous !"
+    },
+    {
+     "texte": "ج",
+     "correcte": false,
+     "retour": "ج est un crochet, avec un point dans son ventre. Cherche le bol qui ondule, avec deux points dessous !"
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Cherche le bol qui ondule, avec deux points dessous !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b16",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "pourquoi",
+   "difficulte": 3,
+   "enonce": "ي et ت ont chacune deux points. Pourquoi ne sont-elles pas pareilles ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-08",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Les points de ي sont dessous",
+     "correcte": true,
+     "retour": "Bravo ! ي a ses deux points en dessous."
+    },
+    {
+     "texte": "Les points de ي sont dessus",
+     "correcte": false,
+     "retour": "Regarde bien sous ي !"
+    },
+    {
+     "texte": "ي a trois points",
+     "correcte": false,
+     "retour": "Compte encore : ي a deux points. Où sont-ils ?"
+    },
+    {
+     "texte": "ي n'a pas de point",
+     "correcte": false,
+     "retour": "ي a bien deux points. Où sont-ils ?"
+    },
+    {
+     "texte": "ي a un bâton",
+     "correcte": false,
+     "retour": "Pas de bâton pour ي. Regarde où sont ses points."
+    },
+    {
+     "texte": "ي a une dent",
+     "correcte": false,
+     "retour": "Pas de dent pour ي. Regarde où sont ses points."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b17",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire يَمَامَة ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-09",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-09"
+   ],
+   "reponses": [
+    {
+     "texte": "La colombe",
+     "correcte": true,
+     "retour": "Bravo ! يَمَامَة, la colombe, commence par ي."
+    },
+    {
+     "texte": "La rose",
+     "correcte": false,
+     "retour": "La rose, c'est وَرْدَة. Et يَمَامَة ?"
+    },
+    {
+     "texte": "L'abeille",
+     "correcte": false,
+     "retour": "L'abeille, c'est نَحْلَة. Et يَمَامَة ?"
+    },
+    {
+     "texte": "Le croissant de lune",
+     "correcte": false,
+     "retour": "Le croissant de lune, c'est هِلَال. Et يَمَامَة ?"
+    },
+    {
+     "texte": "La grenouille",
+     "correcte": false,
+     "retour": "La grenouille, c'est ضِفْدَع. Et يَمَامَة ?"
+    },
+    {
+     "texte": "L'éléphant",
+     "correcte": false,
+     "retour": "L'éléphant, c'est فِيل. Et يَمَامَة ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b18",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Une colombe se pose sur le balcon. Comment dit-on « la colombe » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-09",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-09"
+   ],
+   "reponses": [
+    {
+     "texte": "يَمَامَة",
+     "correcte": true,
+     "retour": "Bravo ! يَمَامَة, la colombe."
+    },
+    {
+     "texte": "نَحْلَة",
+     "correcte": false,
+     "retour": "نَحْلَة, c'est l'abeille. Et la colombe ?"
+    },
+    {
+     "texte": "وَرْدَة",
+     "correcte": false,
+     "retour": "وَرْدَة, c'est la rose. Et la colombe ?"
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et la colombe ?"
+    },
+    {
+     "texte": "فِيل",
+     "correcte": false,
+     "retour": "فِيل, c'est l'éléphant. Et la colombe ?"
+    },
+    {
+     "texte": "هِلَال",
+     "correcte": false,
+     "retour": "هِلَال, c'est le croissant de lune. Et la colombe ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b19",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la colombe.",
+   "affiche": "يَمَامَة",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-10",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-10"
+   ],
+   "reponses": [
+    {
+     "texte": "ي",
+     "correcte": true,
+     "retour": "Bravo ! يَمَامَة commence par ي, avec ses deux points dessous."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b20",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "يَمَامَة, la colombe, commence par ن.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : regarde sous la lettre ! يَمَامَة commence par ي.",
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-10",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-10",
+    "fait-arabe-lettres-ha-waw-ya-16"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b21",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "ي est un bol qui ondule. Quelle autre lettre est un bol ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-16",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-16"
+   ],
+   "reponses": [
+    {
+     "texte": "ن",
+     "correcte": true,
+     "retour": "Bravo ! ن est un bol, avec un point dessus."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Cherche le bol avec un point dessus."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche le bol avec un point dessus."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Cherche le bol avec un point dessus."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Cherche le bol avec un point dessus."
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Cherche le bol avec un point dessus."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche le bol avec un point dessus."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b22",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Quelles sont les trois dernières lettres de l'alphabet ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-11",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-11"
+   ],
+   "reponses": [
+    {
+     "texte": "ه و ي",
+     "correcte": true,
+     "retour": "Bravo ! ه و ي ferment l'alphabet."
+    },
+    {
+     "texte": "ك ل م",
+     "correcte": false,
+     "retour": "ك ل م viennent un peu avant. Et les trois dernières ?"
+    },
+    {
+     "texte": "ل م ن",
+     "correcte": false,
+     "retour": "ل م ن viennent juste avant. Et les trois dernières ?"
+    },
+    {
+     "texte": "ف ق ك",
+     "correcte": false,
+     "retour": "ف ق ك viennent avant. Et les trois dernières ?"
+    },
+    {
+     "texte": "ع غ ف",
+     "correcte": false,
+     "retour": "ع غ ف viennent avant. Et les trois dernières ?"
+    },
+    {
+     "texte": "م ن ه",
+     "correcte": false,
+     "retour": "Presque ! Il manque les deux toutes dernières."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b23",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Je suis la dernière lettre de l'alphabet arabe. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-12",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-12"
+   ],
+   "reponses": [
+    {
+     "texte": "ي",
+     "correcte": true,
+     "retour": "Bravo ! ي, ya, ferme l'alphabet."
+    },
+    {
+     "texte": "ه",
+     "correcte": false,
+     "retour": "ه est un petit rond, comme un œil. Cherche la toute dernière, avec deux points dessous."
+    },
+    {
+     "texte": "و",
+     "correcte": false,
+     "retour": "و a une petite boucle et une queue. Cherche la toute dernière, avec deux points dessous."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Cherche la toute dernière, avec deux points dessous."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Cherche la toute dernière, avec deux points dessous."
+    },
+    {
+     "texte": "ا",
+     "correcte": false,
+     "retour": "L'alif est un bâton tout droit. Cherche la toute dernière, avec deux points dessous."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche la toute dernière, avec deux points dessous."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b24",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète : « De alif à ya, je connais tout… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-13",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-13"
+   ],
+   "reponses": [
+    {
+     "texte": "l'alphabet",
+     "correcte": true,
+     "retour": "Bravo ! De alif à ya, tu connais tout l'alphabet !"
+    },
+    {
+     "texte": "le livre",
+     "correcte": false,
+     "retour": "Pas le livre. De alif à ya, ce sont les lettres…"
+    },
+    {
+     "texte": "le cahier",
+     "correcte": false,
+     "retour": "Pas le cahier. De alif à ya, ce sont les lettres…"
+    },
+    {
+     "texte": "l'imagier",
+     "correcte": false,
+     "retour": "Pas l'imagier. De alif à ya, ce sont les lettres…"
+    },
+    {
+     "texte": "le chemin",
+     "correcte": false,
+     "retour": "Pas le chemin. De alif à ya, ce sont les lettres…"
+    },
+    {
+     "texte": "le jardin",
+     "correcte": false,
+     "retour": "Pas le jardin. De alif à ya, ce sont les lettres…"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b25",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence l'alphabet, et par laquelle finit-il ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-13",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-13",
+    "fait-arabe-lettres-ha-waw-ya-12"
+   ],
+   "reponses": [
+    {
+     "texte": "alif et ya",
+     "correcte": true,
+     "retour": "Bravo ! De alif à ya."
+    },
+    {
+     "texte": "ba et ya",
+     "correcte": false,
+     "retour": "ba est la 2e lettre. Laquelle ouvre l'alphabet ?"
+    },
+    {
+     "texte": "alif et waw",
+     "correcte": false,
+     "retour": "waw est l'avant-dernière. Laquelle ferme l'alphabet ?"
+    },
+    {
+     "texte": "alif et noun",
+     "correcte": false,
+     "retour": "noun vient avant ha. Laquelle ferme l'alphabet ?"
+    },
+    {
+     "texte": "ba et ta",
+     "correcte": false,
+     "retour": "ba et ta sont au début. Et la fin ?"
+    },
+    {
+     "texte": "alif et mim",
+     "correcte": false,
+     "retour": "mim vient avant la fin. Laquelle ferme l'alphabet ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ha-waw-ya#b26",
+   "lecon": "arabe-lettres-ha-waw-ya",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 2,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "يُ يِ يَ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ha-waw-ya-14",
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-14"
+   ],
+   "reponses": [
+    {
+     "texte": "you, yi, ya",
+     "correcte": true,
+     "retour": "Bravo ! يُ you, يِ yi, يَ ya."
+    },
+    {
+     "texte": "ya, yi, you",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "yi, you, ya",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "you, ya, yi",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : le petit trait est dessous."
+    },
+    {
+     "texte": "ya, you, yi",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "yi, ya, you",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "arabe-lettres-ha-waw-ya#q": {
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-08"
+   ],
+   "type": "combien"
+  },
+  "arabe-lettres-ha-waw-ya#r1": {
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-06"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-ha-waw-ya#r2": {
+   "faits": [
+    "fait-arabe-lettres-ha-waw-ya-12"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

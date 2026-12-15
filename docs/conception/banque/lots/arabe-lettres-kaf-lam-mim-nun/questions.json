@@ -1,0 +1,1177 @@
+{
+ "questions": [
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b01",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "J'ai un grand trait, avec une petite vague dedans. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-01",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-01"
+   ],
+   "reponses": [
+    {
+     "texte": "ك",
+     "correcte": true,
+     "retour": "Bravo ! ك, comme كِتَاب, le livre."
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Cherche le grand trait avec sa petite vague !"
+    },
+    {
+     "texte": "ا",
+     "correcte": false,
+     "retour": "L'alif est un bâton tout droit. Cherche le grand trait avec sa petite vague !"
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche le grand trait avec sa petite vague !"
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche le grand trait avec sa petite vague !"
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche le grand trait avec sa petite vague !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche le grand trait avec sa petite vague !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b02",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Qu'y a-t-il dans la lettre ك ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-01",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Une petite vague",
+     "correcte": true,
+     "retour": "Bravo ! ك a une petite vague dedans."
+    },
+    {
+     "texte": "Un point",
+     "correcte": false,
+     "retour": "ك n'a pas de point. Regarde dedans : une petite…"
+    },
+    {
+     "texte": "Deux points",
+     "correcte": false,
+     "retour": "ك n'a pas de point. Regarde dedans : une petite…"
+    },
+    {
+     "texte": "Trois points",
+     "correcte": false,
+     "retour": "ك n'a pas de point. Regarde dedans : une petite…"
+    },
+    {
+     "texte": "Une petite dent",
+     "correcte": false,
+     "retour": "La dent, c'est ص. Et dans ك ?"
+    },
+    {
+     "texte": "Un petit bâton",
+     "correcte": false,
+     "retour": "Le bâton, c'est ط. Et dans ك ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b03",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "La maîtresse ouvre un livre pour la classe. Comment dit-on « le livre » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-02",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-02"
+   ],
+   "reponses": [
+    {
+     "texte": "كِتَاب",
+     "correcte": true,
+     "retour": "Bravo ! كِتَاب, le livre."
+    },
+    {
+     "texte": "صُنْدُوق",
+     "correcte": false,
+     "retour": "صُنْدُوق, c'est la boîte. Et le livre ?"
+    },
+    {
+     "texte": "ظَرْف",
+     "correcte": false,
+     "retour": "ظَرْف, c'est l'enveloppe. Et le livre ?"
+    },
+    {
+     "texte": "طَبْل",
+     "correcte": false,
+     "retour": "طَبْل, c'est le tambour. Et le livre ?"
+    },
+    {
+     "texte": "قَمَر",
+     "correcte": false,
+     "retour": "قَمَر, c'est la lune. Et le livre ?"
+    },
+    {
+     "texte": "مَوْز",
+     "correcte": false,
+     "retour": "مَوْز, c'est la banane. Et le livre ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b04",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 2,
+   "enonce": "Ce mot veut dire le livre. Lis-le : que dis-tu ?",
+   "affiche": "كِتَاب",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-14",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-14"
+   ],
+   "reponses": [
+    {
+     "texte": "kitab",
+     "correcte": true,
+     "retour": "Bravo ! كِتَاب se lit « kitab »."
+    },
+    {
+     "texte": "fil",
+     "correcte": false,
+     "retour": "فِيل se lit « fil ». Ici, la première lettre est ك."
+    },
+    {
+     "texte": "bab",
+     "correcte": false,
+     "retour": "بَاب se lit « bab ». Ici, la première lettre est ك."
+    },
+    {
+     "texte": "samak",
+     "correcte": false,
+     "retour": "سَمَك se lit « samak ». Ici, la première lettre est ك."
+    },
+    {
+     "texte": "tamr",
+     "correcte": false,
+     "retour": "تَمْر se lit « tamr ». Ici, la première lettre est ك."
+    },
+    {
+     "texte": "chams",
+     "correcte": false,
+     "retour": "شَمْس se lit « chams ». Ici, la première lettre est ك."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b05",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le livre.",
+   "affiche": "كِتَاب",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-03",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-03"
+   ],
+   "reponses": [
+    {
+     "texte": "ك",
+     "correcte": true,
+     "retour": "Bravo ! كِتَاب commence par ك, le kaf."
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b06",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Je suis grande, avec un crochet en bas. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-04",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-04"
+   ],
+   "reponses": [
+    {
+     "texte": "ل",
+     "correcte": true,
+     "retour": "Bravo ! ل, comme لَيْمُون, le citron."
+    },
+    {
+     "texte": "ا",
+     "correcte": false,
+     "retour": "L'alif est un bâton tout droit. Cherche la grande lettre avec un crochet en bas !"
+    },
+    {
+     "texte": "ك",
+     "correcte": false,
+     "retour": "ك a un grand trait, avec une petite vague dedans. Cherche la grande lettre avec un crochet en bas !"
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Cherche la grande lettre avec un crochet en bas !"
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Cherche la grande lettre avec un crochet en bas !"
+    },
+    {
+     "texte": "ج",
+     "correcte": false,
+     "retour": "ج est un crochet, avec un point dans son ventre. Cherche la grande lettre avec un crochet en bas !"
+    },
+    {
+     "texte": "ر",
+     "correcte": false,
+     "retour": "ر est une petite vague, sans point. Cherche la grande lettre avec un crochet en bas !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b07",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire لَيْمُون ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-05",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Le citron",
+     "correcte": true,
+     "retour": "Bravo ! لَيْمُون, le citron, commence par ل."
+    },
+    {
+     "texte": "La banane",
+     "correcte": false,
+     "retour": "La banane, c'est مَوْز. Et لَيْمُون ?"
+    },
+    {
+     "texte": "Le raisin",
+     "correcte": false,
+     "retour": "Le raisin, c'est عِنَب. Et لَيْمُون ?"
+    },
+    {
+     "texte": "La grenade",
+     "correcte": false,
+     "retour": "La grenade, c'est رُمَّان. Et لَيْمُون ?"
+    },
+    {
+     "texte": "L'olive",
+     "correcte": false,
+     "retour": "L'olive, c'est زَيْتُون. Et لَيْمُون ?"
+    },
+    {
+     "texte": "La figue",
+     "correcte": false,
+     "retour": "La figue, c'est تِين. Et لَيْمُون ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b08",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Maman coupe un citron pour la salade. Comment dit-on « le citron » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-05",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-05"
+   ],
+   "reponses": [
+    {
+     "texte": "لَيْمُون",
+     "correcte": true,
+     "retour": "Bravo ! لَيْمُون, le citron."
+    },
+    {
+     "texte": "مَوْز",
+     "correcte": false,
+     "retour": "مَوْز, c'est la banane. Et le citron ?"
+    },
+    {
+     "texte": "عِنَب",
+     "correcte": false,
+     "retour": "عِنَب, c'est le raisin. Et le citron ?"
+    },
+    {
+     "texte": "رُمَّان",
+     "correcte": false,
+     "retour": "رُمَّان, c'est la grenade. Et le citron ?"
+    },
+    {
+     "texte": "زَيْتُون",
+     "correcte": false,
+     "retour": "زَيْتُون, c'est l'olive. Et le citron ?"
+    },
+    {
+     "texte": "تِين",
+     "correcte": false,
+     "retour": "تِين, c'est la figue. Et le citron ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b09",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le citron.",
+   "affiche": "لَيْمُون",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-06",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-06"
+   ],
+   "reponses": [
+    {
+     "texte": "ل",
+     "correcte": true,
+     "retour": "Bravo ! لَيْمُون commence par ل, la grande."
+    },
+    {
+     "texte": "ك",
+     "correcte": false,
+     "retour": "ك a un grand trait, avec une petite vague dedans. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ا",
+     "correcte": false,
+     "retour": "L'alif est un bâton tout droit. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "م",
+     "correcte": false,
+     "retour": "م a une petite tête ronde et une queue. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b10",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "لَيْمُون, le citron, commence par ك.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : ك a une petite vague dedans. لَيْمُون commence par ل.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-06",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-06",
+    "fait-arabe-lettres-kaf-lam-mim-nun-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b11",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une petite tête ronde, une queue, et aucun point. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-07",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-07"
+   ],
+   "reponses": [
+    {
+     "texte": "م",
+     "correcte": true,
+     "retour": "Bravo ! م, comme مَوْز, la banane."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Cherche la tête ronde avec sa queue, sans point !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la tête ronde avec sa queue, sans point !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche la tête ronde avec sa queue, sans point !"
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Cherche la tête ronde avec sa queue, sans point !"
+    },
+    {
+     "texte": "ر",
+     "correcte": false,
+     "retour": "ر est une petite vague, sans point. Cherche la tête ronde avec sa queue, sans point !"
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Cherche la tête ronde avec sa queue, sans point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b12",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire مَوْز ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-08",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-08"
+   ],
+   "reponses": [
+    {
+     "texte": "La banane",
+     "correcte": true,
+     "retour": "Bravo ! مَوْز, la banane, commence par م."
+    },
+    {
+     "texte": "Le citron",
+     "correcte": false,
+     "retour": "Le citron, c'est لَيْمُون. Et مَوْز ?"
+    },
+    {
+     "texte": "Le raisin",
+     "correcte": false,
+     "retour": "Le raisin, c'est عِنَب. Et مَوْز ?"
+    },
+    {
+     "texte": "Les dattes",
+     "correcte": false,
+     "retour": "Les dattes, c'est تَمْر. Et مَوْز ?"
+    },
+    {
+     "texte": "La figue",
+     "correcte": false,
+     "retour": "La figue, c'est تِين. Et مَوْز ?"
+    },
+    {
+     "texte": "La grenade",
+     "correcte": false,
+     "retour": "La grenade, c'est رُمَّان. Et مَوْز ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b13",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "مَوْز veut dire « le citron ».",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : مَوْز, c'est la banane. Le citron, c'est لَيْمُون.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-08",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b14",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la banane.",
+   "affiche": "مَوْز",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-09",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-09"
+   ],
+   "reponses": [
+    {
+     "texte": "م",
+     "correcte": true,
+     "retour": "Bravo ! مَوْز commence par م, la ronde."
+    },
+    {
+     "texte": "ن",
+     "correcte": false,
+     "retour": "ن est un bol, avec un point dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ل",
+     "correcte": false,
+     "retour": "ل est grande, avec un crochet en bas. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ك",
+     "correcte": false,
+     "retour": "ك a un grand trait, avec une petite vague dedans. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b15",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Je suis un bol, avec un point au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-10",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-10"
+   ],
+   "reponses": [
+    {
+     "texte": "ن",
+     "correcte": true,
+     "retour": "Bravo ! ن, comme نَحْلَة, l'abeille."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Cherche le bol avec un point dessus !"
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche le bol avec un point dessus !"
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Cherche le bol avec un point dessus !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche le bol avec un point dessus !"
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Cherche le bol avec un point dessus !"
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Cherche le bol avec un point dessus !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b16",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "نَحْلَة veut dire « l'abeille ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! نَحْلَة, l'abeille, commence par ن.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-11",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b17",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Dans le jardin, une abeille vole de fleur en fleur. Comment dit-on « l'abeille » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-11",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-11"
+   ],
+   "reponses": [
+    {
+     "texte": "نَحْلَة",
+     "correcte": true,
+     "retour": "Bravo ! نَحْلَة, l'abeille."
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et l'abeille ?"
+    },
+    {
+     "texte": "فِيل",
+     "correcte": false,
+     "retour": "فِيل, c'est l'éléphant. Et l'abeille ?"
+    },
+    {
+     "texte": "سَمَك",
+     "correcte": false,
+     "retour": "سَمَك, c'est le poisson. Et l'abeille ?"
+    },
+    {
+     "texte": "جَمَل",
+     "correcte": false,
+     "retour": "جَمَل, c'est le chameau. Et l'abeille ?"
+    },
+    {
+     "texte": "دُبّ",
+     "correcte": false,
+     "retour": "دُبّ, c'est l'ours. Et l'abeille ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b18",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'abeille.",
+   "affiche": "نَحْلَة",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-12",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-12"
+   ],
+   "reponses": [
+    {
+     "texte": "ن",
+     "correcte": true,
+     "retour": "Bravo ! نَحْلَة commence par ن, le bol et son point."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ج",
+     "correcte": false,
+     "retour": "ج est un crochet, avec un point dans son ventre. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b19",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "نَحْلَة, l'abeille, commence par ب.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : le point est dessus. نَحْلَة commence par ن.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-12",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-12",
+    "fait-arabe-lettres-kaf-lam-mim-nun-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b20",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète : « Lam est grande, mim est ronde, et noun a son… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-13",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Point",
+     "correcte": true,
+     "retour": "Bravo ! Noun a son point."
+    },
+    {
+     "texte": "Bâton",
+     "correcte": false,
+     "retour": "Le bâton, c'est ط. Et noun ?"
+    },
+    {
+     "texte": "Crochet",
+     "correcte": false,
+     "retour": "Le crochet en bas, c'est lam. Et noun ?"
+    },
+    {
+     "texte": "Dent",
+     "correcte": false,
+     "retour": "La dent, c'est ص. Et noun ?"
+    },
+    {
+     "texte": "Coin",
+     "correcte": false,
+     "retour": "Le petit coin, c'est د. Et noun ?"
+    },
+    {
+     "texte": "Trait",
+     "correcte": false,
+     "retour": "Le grand trait, c'est kaf. Et noun ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b21",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Dans la phrase à retenir, que dit-on de mim ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-13",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Elle est ronde",
+     "correcte": true,
+     "retour": "Bravo ! Mim est ronde."
+    },
+    {
+     "texte": "Elle est grande",
+     "correcte": false,
+     "retour": "Grande, c'est lam. Et mim ?"
+    },
+    {
+     "texte": "Elle a son point",
+     "correcte": false,
+     "retour": "Le point, c'est noun. Et mim ?"
+    },
+    {
+     "texte": "Elle a une dent",
+     "correcte": false,
+     "retour": "Pas de dent pour mim. Et sa tête ?"
+    },
+    {
+     "texte": "Elle a deux points",
+     "correcte": false,
+     "retour": "Mim n'a pas de point. Et sa tête ?"
+    },
+    {
+     "texte": "Elle a un bâton",
+     "correcte": false,
+     "retour": "Pas de bâton pour mim. Et sa tête ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b22",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans la phrase à retenir, c'est lam qui est grande.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Lam est grande, mim est ronde, et noun a son point.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-13",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-13",
+    "fait-arabe-lettres-kaf-lam-mim-nun-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b23",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 2,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "كُ كَ كِ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-15",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-15"
+   ],
+   "reponses": [
+    {
+     "texte": "kou, ka, ki",
+     "correcte": true,
+     "retour": "Bravo ! كُ kou, كَ ka, كِ ki."
+    },
+    {
+     "texte": "ki, ka, kou",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "ka, ki, kou",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "kou, ki, ka",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : le petit trait est dessus."
+    },
+    {
+     "texte": "ka, kou, ki",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "ki, kou, ka",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b24",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 3,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "لِ لُ لَ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-16",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-16"
+   ],
+   "reponses": [
+    {
+     "texte": "li, lou, la",
+     "correcte": true,
+     "retour": "Bravo ! لِ li, لُ lou, لَ la."
+    },
+    {
+     "texte": "la, lou, li",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    },
+    {
+     "texte": "lou, li, la",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    },
+    {
+     "texte": "la, li, lou",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    },
+    {
+     "texte": "li, la, lou",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "lou, la, li",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b25",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 2,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "مَ مُ مِ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-17",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-17"
+   ],
+   "reponses": [
+    {
+     "texte": "ma, mou, mi",
+     "correcte": true,
+     "retour": "Bravo ! مَ ma, مُ mou, مِ mi."
+    },
+    {
+     "texte": "mi, mou, ma",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessus."
+    },
+    {
+     "texte": "mou, mi, ma",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessus."
+    },
+    {
+     "texte": "ma, mi, mou",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "mi, ma, mou",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessus."
+    },
+    {
+     "texte": "mou, ma, mi",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessus."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b26",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 3,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "نُ نِ نَ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-18",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-18"
+   ],
+   "reponses": [
+    {
+     "texte": "nou, ni, na",
+     "correcte": true,
+     "retour": "Bravo ! نُ nou, نِ ni, نَ na."
+    },
+    {
+     "texte": "na, ni, nou",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "ni, nou, na",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "nou, na, ni",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : le petit trait est dessous."
+    },
+    {
+     "texte": "na, nou, ni",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "ni, na, nou",
+     "correcte": false,
+     "retour": "Commence tout à droite : la petite boucle fait « ou »."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-kaf-lam-mim-nun#b27",
+   "lecon": "arabe-lettres-kaf-lam-mim-nun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans مَوْز, م est collée à la lettre qui la suit.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! م se lie à la lettre suivante.",
+   "fait_principal": "fait-arabe-lettres-kaf-lam-mim-nun-19",
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-19"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "arabe-lettres-kaf-lam-mim-nun#q": {
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-11"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-kaf-lam-mim-nun#r1": {
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-02"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-kaf-lam-mim-nun#r2": {
+   "faits": [
+    "fait-arabe-lettres-kaf-lam-mim-nun-04"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

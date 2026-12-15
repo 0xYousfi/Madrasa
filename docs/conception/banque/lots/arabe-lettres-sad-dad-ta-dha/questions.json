@@ -1,0 +1,1393 @@
+{
+ "questions": [
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b01",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Lequel de ces mots commence par une lettre lourde ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-01",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-01",
+    "fait-arabe-lettres-sad-dad-ta-dha-07"
+   ],
+   "reponses": [
+    {
+     "texte": "صُنْدُوق",
+     "correcte": true,
+     "retour": "Bravo ! صُنْدُوق commence par ص, une lettre lourde."
+    },
+    {
+     "texte": "سَمَك",
+     "correcte": false,
+     "retour": "سَمَك, c'est le poisson. Sa première lettre est légère."
+    },
+    {
+     "texte": "شَمْس",
+     "correcte": false,
+     "retour": "شَمْس, c'est le soleil. Sa première lettre est légère."
+    },
+    {
+     "texte": "تَمْر",
+     "correcte": false,
+     "retour": "تَمْر, ce sont les dattes. Sa première lettre est légère."
+    },
+    {
+     "texte": "تِين",
+     "correcte": false,
+     "retour": "تِين, c'est la figue. Sa première lettre est légère."
+    },
+    {
+     "texte": "دُبّ",
+     "correcte": false,
+     "retour": "دُبّ, c'est l'ours. Sa première lettre est légère."
+    },
+    {
+     "texte": "ذَهَب",
+     "correcte": false,
+     "retour": "ذَهَب, c'est l'or. Sa première lettre est légère."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b02",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Les lettres lourdes se disent avec une grosse voix. Laquelle est lourde ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-01",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-01"
+   ],
+   "reponses": [
+    {
+     "texte": "ط",
+     "correcte": true,
+     "retour": "Bravo ! ط est lourde, comme ص ض ظ."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Elle n'est pas dans les quatre lourdes."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Elle n'est pas dans les quatre lourdes."
+    },
+    {
+     "texte": "س",
+     "correcte": false,
+     "retour": "س a trois petites dents, sans point. Elle n'est pas dans les quatre lourdes."
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Elle n'est pas dans les quatre lourdes."
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Elle n'est pas dans les quatre lourdes."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Elle n'est pas dans les quatre lourdes."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b03",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "ط et ظ sont des lettres lourdes, comme ص et ض.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : ص ض ط ظ, les quatre lettres lourdes !",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-01",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b04",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Comment dit-on les lettres lourdes ص ض ط ظ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-02",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Avec une grosse voix",
+     "correcte": true,
+     "retour": "Bravo ! Une grosse voix pour les lettres lourdes."
+    },
+    {
+     "texte": "Avec une petite voix fine",
+     "correcte": false,
+     "retour": "Une petite voix fine ? Ces lettres sont lourdes !"
+    },
+    {
+     "texte": "En chuchotant tout bas",
+     "correcte": false,
+     "retour": "Pas en chuchotant. Ces lettres sont lourdes !"
+    },
+    {
+     "texte": "En soufflant tout doucement",
+     "correcte": false,
+     "retour": "Pas tout doucement. Ces lettres sont lourdes !"
+    },
+    {
+     "texte": "En sifflant très doucement",
+     "correcte": false,
+     "retour": "Pas en sifflant. Ces lettres sont lourdes !"
+    },
+    {
+     "texte": "Sans ouvrir la bouche",
+     "correcte": false,
+     "retour": "Il faut ouvrir la bouche ! Et quelle voix prends-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b05",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Comment est faite la lettre ص ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-03",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Une petite boucle et une dent",
+     "correcte": true,
+     "retour": "Bravo ! ص : une boucle et une dent."
+    },
+    {
+     "texte": "Une boucle et un bâton",
+     "correcte": false,
+     "retour": "La boucle et le bâton, c'est ط. Et ص ?"
+    },
+    {
+     "texte": "Trois petites dents",
+     "correcte": false,
+     "retour": "Les trois dents, c'est س. Et ص ?"
+    },
+    {
+     "texte": "Une petite vague",
+     "correcte": false,
+     "retour": "La petite vague, c'est ر. Et ص ?"
+    },
+    {
+     "texte": "Un petit coin",
+     "correcte": false,
+     "retour": "Le petit coin, c'est د. Et ص ?"
+    },
+    {
+     "texte": "Une barque",
+     "correcte": false,
+     "retour": "La barque, c'est ب ت ث. Et ص ?"
+    },
+    {
+     "texte": "Un crochet",
+     "correcte": false,
+     "retour": "Le crochet, c'est ج ح خ. Et ص ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b06",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une petite boucle et une dent, sans aucun point. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-03",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-03",
+    "fait-arabe-lettres-sad-dad-ta-dha-04"
+   ],
+   "reponses": [
+    {
+     "texte": "ص",
+     "correcte": true,
+     "retour": "Bravo ! ص, comme صُنْدُوق, la boîte."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Cherche la boucle et la dent, sans point !"
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche la boucle et la dent, sans point !"
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche la boucle et la dent, sans point !"
+    },
+    {
+     "texte": "س",
+     "correcte": false,
+     "retour": "س a trois petites dents, sans point. Cherche la boucle et la dent, sans point !"
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Cherche la boucle et la dent, sans point !"
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche la boucle et la dent, sans point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b07",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "pourquoi",
+   "difficulte": 3,
+   "enonce": "Une lettre a une boucle et une dent. Pourquoi n'est-ce pas ض ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-04",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-04",
+    "fait-arabe-lettres-sad-dad-ta-dha-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Parce qu'elle n'a pas de point",
+     "correcte": true,
+     "retour": "Bravo ! Sans point, c'est ص."
+    },
+    {
+     "texte": "Parce qu'elle a un bâton",
+     "correcte": false,
+     "retour": "Le bâton, c'est ط et ظ. Regarde plutôt le point."
+    },
+    {
+     "texte": "Parce qu'elle a trois dents",
+     "correcte": false,
+     "retour": "Trois dents, c'est س et ش. Regarde plutôt le point."
+    },
+    {
+     "texte": "Parce qu'elle a un point dessous",
+     "correcte": false,
+     "retour": "ض a son point dessus. Et cette lettre, a-t-elle un point ?"
+    },
+    {
+     "texte": "Parce qu'elle a deux points",
+     "correcte": false,
+     "retour": "Deux points ? Regarde bien : y a-t-il un point ?"
+    },
+    {
+     "texte": "Parce qu'elle a trois points",
+     "correcte": false,
+     "retour": "Trois points ? Regarde bien : y a-t-il un point ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b08",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une petite boucle, une dent, et un point au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-05",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-05"
+   ],
+   "reponses": [
+    {
+     "texte": "ض",
+     "correcte": true,
+     "retour": "Bravo ! ض, comme ضِفْدَع, la grenouille."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche la boucle, la dent et un point !"
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche la boucle, la dent et un point !"
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche la boucle, la dent et un point !"
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Cherche la boucle, la dent et un point !"
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Cherche la boucle, la dent et un point !"
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Cherche la boucle, la dent et un point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b09",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 2,
+   "enonce": "Complète : « ض, c'est ص avec… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-05",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-05"
+   ],
+   "reponses": [
+    {
+     "texte": "Un point au-dessus",
+     "correcte": true,
+     "retour": "Bravo ! Un point au-dessus, et ص devient ض."
+    },
+    {
+     "texte": "Un point dessous",
+     "correcte": false,
+     "retour": "Dessous ? Regarde où est le point de ض."
+    },
+    {
+     "texte": "Deux points au-dessus",
+     "correcte": false,
+     "retour": "Deux points ? ض n'en a qu'un."
+    },
+    {
+     "texte": "Trois points au-dessus",
+     "correcte": false,
+     "retour": "Trois points, c'est ش. ض n'en a qu'un."
+    },
+    {
+     "texte": "Un bâton en plus",
+     "correcte": false,
+     "retour": "Le bâton, c'est ط et ظ. Et ض ?"
+    },
+    {
+     "texte": "Une dent en plus",
+     "correcte": false,
+     "retour": "ض a la même dent que ص. Qu'a-t-elle en plus ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b10",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire صُنْدُوق ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-06",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-06"
+   ],
+   "reponses": [
+    {
+     "texte": "La boîte",
+     "correcte": true,
+     "retour": "Bravo ! صُنْدُوق, la boîte, commence par ص."
+    },
+    {
+     "texte": "Le tambour",
+     "correcte": false,
+     "retour": "Le tambour, c'est طَبْل. Et صُنْدُوق ?"
+    },
+    {
+     "texte": "L'enveloppe",
+     "correcte": false,
+     "retour": "L'enveloppe, c'est ظَرْف. Et صُنْدُوق ?"
+    },
+    {
+     "texte": "La grenouille",
+     "correcte": false,
+     "retour": "La grenouille, c'est ضِفْدَع. Et صُنْدُوق ?"
+    },
+    {
+     "texte": "La porte",
+     "correcte": false,
+     "retour": "La porte, c'est بَاب. Et صُنْدُوق ?"
+    },
+    {
+     "texte": "La maison",
+     "correcte": false,
+     "retour": "La maison, c'est بَيْت. Et صُنْدُوق ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b11",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Maman colle une étiquette sur la boîte à jouets. Quel mot écrit-elle ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-06",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-06"
+   ],
+   "reponses": [
+    {
+     "texte": "صُنْدُوق",
+     "correcte": true,
+     "retour": "Bravo ! صُنْدُوق, la boîte."
+    },
+    {
+     "texte": "طَبْل",
+     "correcte": false,
+     "retour": "طَبْل, c'est le tambour. Et la boîte ?"
+    },
+    {
+     "texte": "ظَرْف",
+     "correcte": false,
+     "retour": "ظَرْف, c'est l'enveloppe. Et la boîte ?"
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et la boîte ?"
+    },
+    {
+     "texte": "بَاب",
+     "correcte": false,
+     "retour": "بَاب, c'est la porte. Et la boîte ?"
+    },
+    {
+     "texte": "بَيْت",
+     "correcte": false,
+     "retour": "بَيْت, c'est la maison. Et la boîte ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b12",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la boîte.",
+   "affiche": "صُنْدُوق",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-07",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-07"
+   ],
+   "reponses": [
+    {
+     "texte": "ص",
+     "correcte": true,
+     "retour": "Bravo ! صُنْدُوق commence par ص, sans point."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "س",
+     "correcte": false,
+     "retour": "س a trois petites dents, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b13",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "صُنْدُوق, la boîte, commence par une boucle et une dent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! صُنْدُوق commence par ص.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-07",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-07",
+    "fait-arabe-lettres-sad-dad-ta-dha-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b14",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "ضِفْدَع veut dire « la grenouille ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! ضِفْدَع, la grenouille, commence par ض.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-08",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b15",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au bord de la mare, une grenouille saute. Comment dit-on « la grenouille » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-08",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-08"
+   ],
+   "reponses": [
+    {
+     "texte": "ضِفْدَع",
+     "correcte": true,
+     "retour": "Bravo ! ضِفْدَع, la grenouille."
+    },
+    {
+     "texte": "صُنْدُوق",
+     "correcte": false,
+     "retour": "صُنْدُوق, c'est la boîte. Et la grenouille ?"
+    },
+    {
+     "texte": "طَبْل",
+     "correcte": false,
+     "retour": "طَبْل, c'est le tambour. Et la grenouille ?"
+    },
+    {
+     "texte": "ظَرْف",
+     "correcte": false,
+     "retour": "ظَرْف, c'est l'enveloppe. Et la grenouille ?"
+    },
+    {
+     "texte": "سَمَك",
+     "correcte": false,
+     "retour": "سَمَك, c'est le poisson. Et la grenouille ?"
+    },
+    {
+     "texte": "جَمَل",
+     "correcte": false,
+     "retour": "جَمَل, c'est le chameau. Et la grenouille ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b16",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la grenouille.",
+   "affiche": "ضِفْدَع",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-09",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-09"
+   ],
+   "reponses": [
+    {
+     "texte": "ض",
+     "correcte": true,
+     "retour": "Bravo ! ضِفْدَع commence par ض, avec son point."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "خ",
+     "correcte": false,
+     "retour": "خ est un crochet, avec un point dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b17",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "ضِفْدَع, la grenouille, commence par ص.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : regarde le point ! ضِفْدَع commence par ض.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-09",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-09",
+    "fait-arabe-lettres-sad-dad-ta-dha-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b18",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une boucle et un bâton, sans aucun point. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-10",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-10"
+   ],
+   "reponses": [
+    {
+     "texte": "ط",
+     "correcte": true,
+     "retour": "Bravo ! ط, comme طَبْل, le tambour."
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche la boucle et le bâton, sans point !"
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche la boucle et le bâton, sans point !"
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Cherche la boucle et le bâton, sans point !"
+    },
+    {
+     "texte": "ا",
+     "correcte": false,
+     "retour": "L'alif est un bâton tout droit. Cherche la boucle et le bâton, sans point !"
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche la boucle et le bâton, sans point !"
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche la boucle et le bâton, sans point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b19",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Regarde ط, puis ص. Qu'a ط que ص n'a pas ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-10",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-10",
+    "fait-arabe-lettres-sad-dad-ta-dha-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Un bâton",
+     "correcte": true,
+     "retour": "Bravo ! ط : une boucle et un bâton."
+    },
+    {
+     "texte": "Un point",
+     "correcte": false,
+     "retour": "ط n'a pas de point. Regarde au-dessus de la boucle."
+    },
+    {
+     "texte": "Une dent de plus",
+     "correcte": false,
+     "retour": "La dent, c'est ص. Et ط ?"
+    },
+    {
+     "texte": "Trois points",
+     "correcte": false,
+     "retour": "ط n'a pas de point. Regarde au-dessus de la boucle."
+    },
+    {
+     "texte": "Un crochet",
+     "correcte": false,
+     "retour": "Le crochet, c'est ج ح خ. Et ط ?"
+    },
+    {
+     "texte": "Une vague",
+     "correcte": false,
+     "retour": "La vague, c'est ر ز. Et ط ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b20",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "J'ai une boucle, un bâton, et un point au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-11",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-11"
+   ],
+   "reponses": [
+    {
+     "texte": "ظ",
+     "correcte": true,
+     "retour": "Bravo ! ظ, comme ظَرْف, l'enveloppe."
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche la boucle, le bâton et un point !"
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Cherche la boucle, le bâton et un point !"
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche la boucle, le bâton et un point !"
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Cherche la boucle, le bâton et un point !"
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Cherche la boucle, le bâton et un point !"
+    },
+    {
+     "texte": "خ",
+     "correcte": false,
+     "retour": "خ est un crochet, avec un point dessus. Cherche la boucle, le bâton et un point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b21",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "ظ a la même forme que ط, avec un point en plus.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Une boucle, un bâton, et un point.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-11",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b22",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu voulais écrire ظ, mais tu as écrit ط. Qu'as-tu oublié ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-11",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-11",
+    "fait-arabe-lettres-sad-dad-ta-dha-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Le point au-dessus",
+     "correcte": true,
+     "retour": "Bravo ! Avec son point, ط devient ظ."
+    },
+    {
+     "texte": "Le bâton",
+     "correcte": false,
+     "retour": "ط a déjà son bâton. Que manque-t-il ?"
+    },
+    {
+     "texte": "La dent",
+     "correcte": false,
+     "retour": "La dent, c'est ص et ض. Que manque-t-il ?"
+    },
+    {
+     "texte": "Deux points dessous",
+     "correcte": false,
+     "retour": "ظ n'a pas de point dessous. Regarde au-dessus."
+    },
+    {
+     "texte": "Trois points au-dessus",
+     "correcte": false,
+     "retour": "ظ n'a qu'un point. Lequel manque ?"
+    },
+    {
+     "texte": "La boucle",
+     "correcte": false,
+     "retour": "ط a déjà sa boucle. Que manque-t-il ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b23",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Dans ton livre d'images, tu vois un tambour. Quel mot est écrit dessous ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-12",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-12"
+   ],
+   "reponses": [
+    {
+     "texte": "طَبْل",
+     "correcte": true,
+     "retour": "Bravo ! طَبْل, le tambour."
+    },
+    {
+     "texte": "صُنْدُوق",
+     "correcte": false,
+     "retour": "صُنْدُوق, c'est la boîte. Et le tambour ?"
+    },
+    {
+     "texte": "ظَرْف",
+     "correcte": false,
+     "retour": "ظَرْف, c'est l'enveloppe. Et le tambour ?"
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et le tambour ?"
+    },
+    {
+     "texte": "تَمْر",
+     "correcte": false,
+     "retour": "تَمْر, ce sont les dattes. Et le tambour ?"
+    },
+    {
+     "texte": "بَاب",
+     "correcte": false,
+     "retour": "بَاب, c'est la porte. Et le tambour ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b24",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "طَبْل veut dire « l'enveloppe ».",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : طَبْل, c'est le tambour. L'enveloppe, c'est ظَرْف.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-12",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-12"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b25",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le tambour.",
+   "affiche": "طَبْل",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-13",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-13"
+   ],
+   "reponses": [
+    {
+     "texte": "ط",
+     "correcte": true,
+     "retour": "Bravo ! طَبْل commence par ط, sans point."
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b26",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire ظَرْف ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-14",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-14"
+   ],
+   "reponses": [
+    {
+     "texte": "L'enveloppe",
+     "correcte": true,
+     "retour": "Bravo ! ظَرْف, l'enveloppe, commence par ظ."
+    },
+    {
+     "texte": "La boîte",
+     "correcte": false,
+     "retour": "La boîte, c'est صُنْدُوق. Et ظَرْف ?"
+    },
+    {
+     "texte": "Le tambour",
+     "correcte": false,
+     "retour": "Le tambour, c'est طَبْل. Et ظَرْف ?"
+    },
+    {
+     "texte": "La grenouille",
+     "correcte": false,
+     "retour": "La grenouille, c'est ضِفْدَع. Et ظَرْف ?"
+    },
+    {
+     "texte": "Le soleil",
+     "correcte": false,
+     "retour": "Le soleil, c'est شَمْس. Et ظَرْف ?"
+    },
+    {
+     "texte": "La porte",
+     "correcte": false,
+     "retour": "La porte, c'est بَاب. Et ظَرْف ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b27",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Papa glisse une carte pour Mamie dans une enveloppe. Comment dit-on « l'enveloppe » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-14",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-14"
+   ],
+   "reponses": [
+    {
+     "texte": "ظَرْف",
+     "correcte": true,
+     "retour": "Bravo ! ظَرْف, l'enveloppe."
+    },
+    {
+     "texte": "طَبْل",
+     "correcte": false,
+     "retour": "طَبْل, c'est le tambour. Et l'enveloppe ?"
+    },
+    {
+     "texte": "صُنْدُوق",
+     "correcte": false,
+     "retour": "صُنْدُوق, c'est la boîte. Et l'enveloppe ?"
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et l'enveloppe ?"
+    },
+    {
+     "texte": "ذَهَب",
+     "correcte": false,
+     "retour": "ذَهَب, c'est l'or. Et l'enveloppe ?"
+    },
+    {
+     "texte": "دُبّ",
+     "correcte": false,
+     "retour": "دُبّ, c'est l'ours. Et l'enveloppe ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b28",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "ظَرْف veut dire « l'enveloppe ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! ظَرْف commence par ظ, avec son point.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-14",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-14"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b29",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'enveloppe.",
+   "affiche": "ظَرْف",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-15",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-15"
+   ],
+   "reponses": [
+    {
+     "texte": "ظ",
+     "correcte": true,
+     "retour": "Bravo ! ظَرْف commence par ظ : boucle, bâton et point."
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ذ",
+     "correcte": false,
+     "retour": "ذ est un petit coin, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "خ",
+     "correcte": false,
+     "retour": "خ est un crochet, avec un point dessus. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b30",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète : « Une boucle et une dent, une boucle et un… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-16",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Bâton",
+     "correcte": true,
+     "retour": "Bravo ! Une boucle et un bâton : ط et ظ."
+    },
+    {
+     "texte": "Point",
+     "correcte": false,
+     "retour": "Le point ne fait pas la famille. Que voit-on sur ط ?"
+    },
+    {
+     "texte": "Crochet",
+     "correcte": false,
+     "retour": "Le crochet, c'est ج ح خ. Et ط ظ ?"
+    },
+    {
+     "texte": "Coin",
+     "correcte": false,
+     "retour": "Le petit coin, c'est د ذ. Et ط ظ ?"
+    },
+    {
+     "texte": "Vague",
+     "correcte": false,
+     "retour": "La vague, c'est ر ز. Et ط ظ ?"
+    },
+    {
+     "texte": "Barque",
+     "correcte": false,
+     "retour": "La barque, c'est ب ت ث. Et ط ظ ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b31",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Dans quelle famille range-t-on ظ ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-16",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-16"
+   ],
+   "reponses": [
+    {
+     "texte": "Avec ط : une boucle et un bâton",
+     "correcte": true,
+     "retour": "Bravo ! ط et ظ : une boucle et un bâton."
+    },
+    {
+     "texte": "Avec ص : une boucle et une dent",
+     "correcte": false,
+     "retour": "ص n'a pas de bâton. Et ظ ?"
+    },
+    {
+     "texte": "Avec ذ : le petit coin",
+     "correcte": false,
+     "retour": "ذ est un petit coin. ظ a une boucle !"
+    },
+    {
+     "texte": "Avec ز : la vague",
+     "correcte": false,
+     "retour": "ز est une vague. ظ a une boucle !"
+    },
+    {
+     "texte": "Avec ش : les dents",
+     "correcte": false,
+     "retour": "ش a trois dents. ظ a une boucle !"
+    },
+    {
+     "texte": "Avec ب : la barque",
+     "correcte": false,
+     "retour": "ب est une barque. ظ a une boucle !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b32",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "ص et ض sont de la même famille : une boucle et une dent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Seul le point de ض les sépare.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-16",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-16",
+    "fait-arabe-lettres-sad-dad-ta-dha-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-sad-dad-ta-dha#b33",
+   "lecon": "arabe-lettres-sad-dad-ta-dha",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "ط se lie à la lettre suivante, comme dans طَبْل.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Dans طَبْل, ط tient la lettre d'après.",
+   "fait_principal": "fait-arabe-lettres-sad-dad-ta-dha-17",
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-17"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "arabe-lettres-sad-dad-ta-dha#q": {
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-08"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-sad-dad-ta-dha#r1": {
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-12"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-sad-dad-ta-dha#r2": {
+   "faits": [
+    "fait-arabe-lettres-sad-dad-ta-dha-02",
+    "fait-arabe-lettres-sad-dad-ta-dha-01"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

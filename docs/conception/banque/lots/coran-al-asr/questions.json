@@ -1,0 +1,386 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-asr#b01",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 2,
+   "enonce": "Dans la leçon sur al-'Asr, combien de choses faut-il pour ne pas être perdant ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-08",
+   "faits": [
+    "fait-coran-al-asr-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Quatre",
+     "correcte": true,
+     "retour": "Oui ! Croire, faire le bien, se conseiller la vérité et la patience."
+    },
+    {
+     "texte": "Une",
+     "correcte": false,
+     "retour": "Il y en a plus. Croire en Allah… et ensuite ?"
+    },
+    {
+     "texte": "Deux",
+     "correcte": false,
+     "retour": "Il y en a plus. Croire, faire le bien… et ensuite ?"
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "Presque ! Croire, faire le bien, conseiller la vérité… et quoi encore ?"
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Un peu moins. Compte : croire, faire le bien, et se conseiller…"
+    },
+    {
+     "texte": "Dix",
+     "correcte": false,
+     "retour": "Beaucoup moins. Compte : croire, faire le bien, et se conseiller…"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-asr#b02",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Au début de la sourate al-'Asr, Allah jure par le temps.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Le premier verset dit : « Par le Temps ! »",
+   "fait_principal": "fait-coran-al-asr-03",
+   "faits": [
+    "fait-coran-al-asr-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-asr#b03",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Se conseiller la vérité fait partie des quatre choses d'al-'Asr.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Avec la foi, les bonnes actions, et la patience.",
+   "fait_principal": "fait-coran-al-asr-06",
+   "faits": [
+    "fait-coran-al-asr-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-asr#b04",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton ami veut dire un mensonge à la maîtresse. Comme dans al-'Asr, que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-14",
+   "faits": [
+    "fait-coran-al-asr-14",
+    "fait-coran-al-asr-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui conseille de dire la vérité.",
+     "correcte": true,
+     "retour": "Bravo ! Dans al-'Asr, on se conseille la vérité."
+    },
+    {
+     "texte": "Je l'aide à inventer une histoire.",
+     "correcte": false,
+     "retour": "Ce serait mentir avec lui. Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Je rigole avec lui.",
+     "correcte": false,
+     "retour": "Ce n'est pas un conseil. Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Je ne dis rien et je regarde.",
+     "correcte": false,
+     "retour": "Tu peux l'aider ! Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Je dis le mensonge à sa place.",
+     "correcte": false,
+     "retour": "Ce serait mentir aussi. Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Je lui dis que ce n'est pas grave.",
+     "correcte": false,
+     "retour": "Un mensonge, ce n'est pas rien. Que conseille la sourate al-'Asr ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-asr#b05",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ton petit cousin s'énerve : le gâteau n'est pas encore cuit. Que lui dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-15",
+   "faits": [
+    "fait-coran-al-asr-15",
+    "fait-coran-al-asr-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Patiente un peu, il sera bientôt cuit.",
+     "correcte": true,
+     "retour": "Bravo ! Dans al-'Asr, on se conseille la patience."
+    },
+    {
+     "texte": "Prends-le tout de suite, même pas cuit.",
+     "correcte": false,
+     "retour": "Il ne serait pas bon ! Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Crie plus fort, ça ira plus vite.",
+     "correcte": false,
+     "retour": "Crier ne cuit pas le gâteau. Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Tu as raison, attendre c'est nul.",
+     "correcte": false,
+     "retour": "Ce n'est pas un bon conseil. Que conseille la sourate al-'Asr ?"
+    },
+    {
+     "texte": "Ouvre le four toi-même.",
+     "correcte": false,
+     "retour": "Le four est chaud, et ce n'est pas un conseil de patience."
+    },
+    {
+     "texte": "Va bouder dans ta chambre.",
+     "correcte": false,
+     "retour": "Ce n'est pas un bon conseil. Que conseille la sourate al-'Asr ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-asr#b06",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as joué longtemps sur la tablette. Il reste du temps avant le dîner. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-11",
+   "faits": [
+    "fait-coran-al-asr-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je fais une bonne action, comme aider à mettre la table.",
+     "correcte": true,
+     "retour": "Bravo ! Ton temps est précieux : tu le remplis de bien."
+    },
+    {
+     "texte": "Je reprends la tablette jusqu'au dîner.",
+     "correcte": false,
+     "retour": "Encore la tablette ? Comment remplir ce temps de bien ?"
+    },
+    {
+     "texte": "Je cache la tablette pour la reprendre après.",
+     "correcte": false,
+     "retour": "Ce temps est précieux. Comment le remplir de bien ?"
+    },
+    {
+     "texte": "Je me plains que je m'ennuie.",
+     "correcte": false,
+     "retour": "Ce temps est précieux. Comment le remplir de bien ?"
+    },
+    {
+     "texte": "Je taquine mon petit frère pour m'amuser.",
+     "correcte": false,
+     "retour": "Taquiner n'est pas un bien. Comment remplir ce temps de bien ?"
+    },
+    {
+     "texte": "J'attends sur le canapé, sans rien faire.",
+     "correcte": false,
+     "retour": "Ce temps est précieux. Comment le remplir de bien ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-asr#b07",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Une minute passée, on peut la récupérer plus tard.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : une minute passée ne revient jamais. Le temps est précieux !",
+   "fait_principal": "fait-coran-al-asr-10",
+   "faits": [
+    "fait-coran-al-asr-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-asr#b08",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "C'est bientôt l'heure du coucher. Tu n'as pas fait de bonne action aujourd'hui. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-12",
+   "faits": [
+    "fait-coran-al-asr-12"
+   ],
+   "reponses": [
+    {
+     "texte": "J'en fais une maintenant, avant de dormir.",
+     "correcte": true,
+     "retour": "Bravo ! Il reste encore du temps pour le remplir de bien."
+    },
+    {
+     "texte": "Je la ferai un autre jour.",
+     "correcte": false,
+     "retour": "Il reste encore un peu de temps aujourd'hui ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je me couche sans y penser.",
+     "correcte": false,
+     "retour": "Il reste encore un peu de temps aujourd'hui ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je dis que je l'ai faite.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Il reste un peu de temps : que faire ?"
+    },
+    {
+     "texte": "Je demande à Maman de la faire à ma place.",
+     "correcte": false,
+     "retour": "La bonne action, c'est la tienne. Que peux-tu faire ?"
+    },
+    {
+     "texte": "J'attends la fin de la semaine.",
+     "correcte": false,
+     "retour": "Le temps passe vite ! Que peux-tu faire ce soir ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-asr#b09",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le soir, on peut se demander : qu'ai-je fait de bien de mon temps ?",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Et demain, on remplit encore son temps de bien.",
+   "fait_principal": "fait-coran-al-asr-13",
+   "faits": [
+    "fait-coran-al-asr-13"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-asr#b10",
+   "lecon": "coran-al-asr",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Dans al-'Asr, ceux qui ne sont pas perdants s'enjoignent la vérité. Que veut dire « s'enjoindre » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-asr-09",
+   "faits": [
+    "fait-coran-al-asr-09",
+    "fait-coran-al-asr-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Se conseiller les uns aux autres",
+     "correcte": true,
+     "retour": "Oui ! Ils se conseillent la vérité, et la patience."
+    },
+    {
+     "texte": "Se cacher les uns des autres",
+     "correcte": false,
+     "retour": "Pas du tout ! Ils se parlent. Que font-ils ?"
+    },
+    {
+     "texte": "Se disputer les uns avec les autres",
+     "correcte": false,
+     "retour": "Ce n'est pas une dispute. Que font-ils pour la vérité ?"
+    },
+    {
+     "texte": "Se moquer les uns des autres",
+     "correcte": false,
+     "retour": "Ce n'est pas se moquer. Que font-ils pour la vérité ?"
+    },
+    {
+     "texte": "S'oublier les uns les autres",
+     "correcte": false,
+     "retour": "Au contraire ! Que font-ils pour la vérité ?"
+    },
+    {
+     "texte": "Se quitter les uns les autres",
+     "correcte": false,
+     "retour": "Au contraire, ils restent ensemble. Que font-ils pour la vérité ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-al-asr#q": {
+   "faits": [
+    "fait-coran-al-asr-05",
+    "fait-coran-al-asr-06",
+    "fait-coran-al-asr-07"
+   ],
+   "type": "qui"
+  },
+  "coran-al-asr#r1": {
+   "faits": [
+    "fait-coran-al-asr-02",
+    "fait-coran-al-asr-03"
+   ],
+   "type": "sens"
+  },
+  "coran-al-asr#r2": {
+   "faits": [
+    "fait-coran-al-asr-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

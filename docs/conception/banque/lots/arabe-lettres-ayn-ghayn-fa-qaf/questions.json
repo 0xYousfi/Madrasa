@@ -1,0 +1,1168 @@
+{
+ "questions": [
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b01",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "D'où vient le son de la lettre ع ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-01",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Du fond de la gorge",
+     "correcte": true,
+     "retour": "Bravo ! ع vient du fond de la gorge."
+    },
+    {
+     "texte": "Du bout des lèvres",
+     "correcte": false,
+     "retour": "Pas des lèvres. Cherche plus loin, tout au fond !"
+    },
+    {
+     "texte": "Du nez",
+     "correcte": false,
+     "retour": "Pas du nez. Cherche tout au fond !"
+    },
+    {
+     "texte": "De la langue entre les dents",
+     "correcte": false,
+     "retour": "La langue entre les dents, c'est ث. Et ع ?"
+    },
+    {
+     "texte": "Des lèvres qui se ferment",
+     "correcte": false,
+     "retour": "Les lèvres fermées ? Pour ع, cherche tout au fond !"
+    },
+    {
+     "texte": "Du bout de la langue, en haut",
+     "correcte": false,
+     "retour": "Pas le bout de la langue. Cherche tout au fond !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b02",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Mon son vient du fond de la gorge, et je n'ai pas de point. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-01",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-01"
+   ],
+   "reponses": [
+    {
+     "texte": "ع",
+     "correcte": true,
+     "retour": "Bravo ! ع, comme عِنَب, le raisin."
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Cherche le son du fond de la gorge, sans point !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche le son du fond de la gorge, sans point !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche le son du fond de la gorge, sans point !"
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche le son du fond de la gorge, sans point !"
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche le son du fond de la gorge, sans point !"
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche le son du fond de la gorge, sans point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b03",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire عِنَب ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-02",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Le raisin",
+     "correcte": true,
+     "retour": "Bravo ! عِنَب, le raisin, commence par ع."
+    },
+    {
+     "texte": "La figue",
+     "correcte": false,
+     "retour": "La figue, c'est تِين. Et عِنَب ?"
+    },
+    {
+     "texte": "Les dattes",
+     "correcte": false,
+     "retour": "Les dattes, c'est تَمْر. Et عِنَب ?"
+    },
+    {
+     "texte": "La grenade",
+     "correcte": false,
+     "retour": "La grenade, c'est رُمَّان. Et عِنَب ?"
+    },
+    {
+     "texte": "L'olive",
+     "correcte": false,
+     "retour": "L'olive, c'est زَيْتُون. Et عِنَب ?"
+    },
+    {
+     "texte": "La lune",
+     "correcte": false,
+     "retour": "La lune, c'est قَمَر. Et عِنَب ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b04",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Mamie pose une grappe de raisin sur la table. Comment dit-on « le raisin » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-02",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-02"
+   ],
+   "reponses": [
+    {
+     "texte": "عِنَب",
+     "correcte": true,
+     "retour": "Bravo ! عِنَب, le raisin."
+    },
+    {
+     "texte": "تِين",
+     "correcte": false,
+     "retour": "تِين, c'est la figue. Et le raisin ?"
+    },
+    {
+     "texte": "تَمْر",
+     "correcte": false,
+     "retour": "تَمْر, ce sont les dattes. Et le raisin ?"
+    },
+    {
+     "texte": "رُمَّان",
+     "correcte": false,
+     "retour": "رُمَّان, c'est la grenade. Et le raisin ?"
+    },
+    {
+     "texte": "زَيْتُون",
+     "correcte": false,
+     "retour": "زَيْتُون, c'est l'olive. Et le raisin ?"
+    },
+    {
+     "texte": "فِيل",
+     "correcte": false,
+     "retour": "فِيل, c'est l'éléphant. Et le raisin ?"
+    },
+    {
+     "texte": "قَمَر",
+     "correcte": false,
+     "retour": "قَمَر, c'est la lune. Et le raisin ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b05",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le raisin.",
+   "affiche": "عِنَب",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-03",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-03"
+   ],
+   "reponses": [
+    {
+     "texte": "ع",
+     "correcte": true,
+     "retour": "Bravo ! عِنَب commence par ع, sans point."
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ح",
+     "correcte": false,
+     "retour": "ح est un crochet, sans point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ج",
+     "correcte": false,
+     "retour": "ج est un crochet, avec un point dans son ventre. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b06",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "عِنَب, le raisin, commence par غ.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : il n'y a pas de point. عِنَب commence par ع.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-03",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-03",
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b07",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai la forme de ع, avec un point au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-04",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-04"
+   ],
+   "reponses": [
+    {
+     "texte": "غ",
+     "correcte": true,
+     "retour": "Bravo ! غ, comme غَيْمَة, le nuage."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Cherche la forme de ع, avec un point !"
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la forme de ع, avec un point !"
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche la forme de ع, avec un point !"
+    },
+    {
+     "texte": "خ",
+     "correcte": false,
+     "retour": "خ est un crochet, avec un point dessus. Cherche la forme de ع, avec un point !"
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Cherche la forme de ع, avec un point !"
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Cherche la forme de ع, avec un point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b08",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "ع et غ ont la même forme ; seul le point change.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! ع n'a pas de point, غ en a un.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-04",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b09",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu écris غ, mais tu oublies son point. Quelle lettre as-tu écrite ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-04",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-04"
+   ],
+   "reponses": [
+    {
+     "texte": "ع",
+     "correcte": true,
+     "retour": "Bravo ! Sans son point, غ devient ع."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la forme de غ, sans point."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche la forme de غ, sans point."
+    },
+    {
+     "texte": "ح",
+     "correcte": false,
+     "retour": "ح est un crochet, sans point. Cherche la forme de غ, sans point."
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche la forme de غ, sans point."
+    },
+    {
+     "texte": "ط",
+     "correcte": false,
+     "retour": "ط a une boucle et un bâton, sans point. Cherche la forme de غ, sans point."
+    },
+    {
+     "texte": "د",
+     "correcte": false,
+     "retour": "د est un petit coin, sans point. Cherche la forme de غ, sans point."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b10",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 3,
+   "enonce": "Je gratte un peu, comme le « r » de « rat ». Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-05",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-05"
+   ],
+   "reponses": [
+    {
+     "texte": "غ",
+     "correcte": true,
+     "retour": "Bravo ! غ gratte un peu, comme dans غَيْمَة."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Cherche la lettre qui gratte, avec un point."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche la lettre qui gratte, avec un point."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la lettre qui gratte, avec un point."
+    },
+    {
+     "texte": "ج",
+     "correcte": false,
+     "retour": "ج est un crochet, avec un point dans son ventre. Cherche la lettre qui gratte, avec un point."
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Cherche la lettre qui gratte, avec un point."
+    },
+    {
+     "texte": "ز",
+     "correcte": false,
+     "retour": "ز est une petite vague, avec un point. Cherche la lettre qui gratte, avec un point."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b11",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 1,
+   "enonce": "Que veut dire غَيْمَة ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-06",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Le nuage",
+     "correcte": true,
+     "retour": "Bravo ! غَيْمَة, le nuage, commence par غ."
+    },
+    {
+     "texte": "La lune",
+     "correcte": false,
+     "retour": "La lune, c'est قَمَر. Et غَيْمَة ?"
+    },
+    {
+     "texte": "Le soleil",
+     "correcte": false,
+     "retour": "Le soleil, c'est شَمْس. Et غَيْمَة ?"
+    },
+    {
+     "texte": "Le raisin",
+     "correcte": false,
+     "retour": "Le raisin, c'est عِنَب. Et غَيْمَة ?"
+    },
+    {
+     "texte": "L'éléphant",
+     "correcte": false,
+     "retour": "L'éléphant, c'est فِيل. Et غَيْمَة ?"
+    },
+    {
+     "texte": "La boîte",
+     "correcte": false,
+     "retour": "La boîte, c'est صُنْدُوق. Et غَيْمَة ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b12",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "غَيْمَة veut dire « la lune ».",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : غَيْمَة, c'est le nuage. La lune, c'est قَمَر.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-06",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b13",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 3,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire le nuage.",
+   "affiche": "غَيْمَة",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-07",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-07"
+   ],
+   "reponses": [
+    {
+     "texte": "غ",
+     "correcte": true,
+     "retour": "Bravo ! غَيْمَة commence par غ, avec son point."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "خ",
+     "correcte": false,
+     "retour": "خ est un crochet, avec un point dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b14",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une petite boucle et un seul point au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-08",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-08"
+   ],
+   "reponses": [
+    {
+     "texte": "ف",
+     "correcte": true,
+     "retour": "Bravo ! ف, comme فِيل, l'éléphant."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Cherche une petite boucle, avec un seul point !"
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Cherche une petite boucle, avec un seul point !"
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Cherche une petite boucle, avec un seul point !"
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche une petite boucle, avec un seul point !"
+    },
+    {
+     "texte": "ص",
+     "correcte": false,
+     "retour": "ص a une boucle et une dent, sans point. Cherche une petite boucle, avec un seul point !"
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Cherche une petite boucle, avec un seul point !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b15",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "فِيل veut dire « l'éléphant ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! فِيل, l'éléphant, commence par ف.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-09",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b16",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Au zoo, tu vois un éléphant. Comment dit-on « l'éléphant » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-09",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-09"
+   ],
+   "reponses": [
+    {
+     "texte": "فِيل",
+     "correcte": true,
+     "retour": "Bravo ! فِيل, l'éléphant."
+    },
+    {
+     "texte": "جَمَل",
+     "correcte": false,
+     "retour": "جَمَل, c'est le chameau. Et l'éléphant ?"
+    },
+    {
+     "texte": "دُبّ",
+     "correcte": false,
+     "retour": "دُبّ, c'est l'ours. Et l'éléphant ?"
+    },
+    {
+     "texte": "أَسَد",
+     "correcte": false,
+     "retour": "أَسَد, c'est le lion. Et l'éléphant ?"
+    },
+    {
+     "texte": "سَمَك",
+     "correcte": false,
+     "retour": "سَمَك, c'est le poisson. Et l'éléphant ?"
+    },
+    {
+     "texte": "ضِفْدَع",
+     "correcte": false,
+     "retour": "ضِفْدَع, c'est la grenouille. Et l'éléphant ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b17",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 2,
+   "enonce": "À toi de lire. Comment se lit ce mot, qui veut dire l'éléphant ?",
+   "affiche": "فِيل",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-15",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-15"
+   ],
+   "reponses": [
+    {
+     "texte": "fil",
+     "correcte": true,
+     "retour": "Bravo ! فِيل se lit « fil »."
+    },
+    {
+     "texte": "tin",
+     "correcte": false,
+     "retour": "تِين se lit « tin ». Ici, la première lettre est ف."
+    },
+    {
+     "texte": "bab",
+     "correcte": false,
+     "retour": "بَاب se lit « bab ». Ici, la première lettre est ف."
+    },
+    {
+     "texte": "samak",
+     "correcte": false,
+     "retour": "سَمَك se lit « samak ». Ici, la première lettre est ف."
+    },
+    {
+     "texte": "chams",
+     "correcte": false,
+     "retour": "شَمْس se lit « chams ». Ici, la première lettre est ف."
+    },
+    {
+     "texte": "tamr",
+     "correcte": false,
+     "retour": "تَمْر se lit « tamr ». Ici, la première lettre est ف."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b18",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire l'éléphant.",
+   "affiche": "فِيل",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-10",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-10"
+   ],
+   "reponses": [
+    {
+     "texte": "ف",
+     "correcte": true,
+     "retour": "Bravo ! فِيل commence par ف, avec un point."
+    },
+    {
+     "texte": "ق",
+     "correcte": false,
+     "retour": "ق a une boucle ronde et deux points. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ب",
+     "correcte": false,
+     "retour": "ب est une barque, avec un point dessous. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ض",
+     "correcte": false,
+     "retour": "ض a une boucle, une dent et un point. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b19",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "J'ai une boucle bien ronde et deux points au-dessus. Qui suis-je ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-11",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-11"
+   ],
+   "reponses": [
+    {
+     "texte": "ق",
+     "correcte": true,
+     "retour": "Bravo ! ق, comme قَمَر, la lune."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Cherche la boucle ronde, avec deux points !"
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Cherche la boucle ronde, avec deux points !"
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Cherche la boucle ronde, avec deux points !"
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Cherche la boucle ronde, avec deux points !"
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Cherche la boucle ronde, avec deux points !"
+    },
+    {
+     "texte": "ظ",
+     "correcte": false,
+     "retour": "ظ a une boucle, un bâton et un point. Cherche la boucle ronde, avec deux points !"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b20",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "pourquoi",
+   "difficulte": 3,
+   "enonce": "Regarde cette lettre. Pourquoi n'est-ce pas ف ?",
+   "affiche": "ق",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-11",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-11",
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Elle a deux points ; ف n'en a qu'un",
+     "correcte": true,
+     "retour": "Bravo ! Deux points : c'est ق."
+    },
+    {
+     "texte": "Elle n'a pas de boucle",
+     "correcte": false,
+     "retour": "Elle a bien une boucle. Compte plutôt les points."
+    },
+    {
+     "texte": "Elle a trois points",
+     "correcte": false,
+     "retour": "Compte encore les points de ق !"
+    },
+    {
+     "texte": "Ses points sont dessous",
+     "correcte": false,
+     "retour": "Ses points sont dessus. Compte-les plutôt !"
+    },
+    {
+     "texte": "Elle a un bâton",
+     "correcte": false,
+     "retour": "Pas de bâton ici. Compte plutôt les points."
+    },
+    {
+     "texte": "Elle n'a pas de point",
+     "correcte": false,
+     "retour": "Regarde bien : il y a des points. Combien ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b21",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ce soir, la lune brille dans le ciel. Comment dit-on « la lune » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-12",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-12"
+   ],
+   "reponses": [
+    {
+     "texte": "قَمَر",
+     "correcte": true,
+     "retour": "Bravo ! قَمَر, la lune."
+    },
+    {
+     "texte": "شَمْس",
+     "correcte": false,
+     "retour": "شَمْس, c'est le soleil. Et la lune ?"
+    },
+    {
+     "texte": "غَيْمَة",
+     "correcte": false,
+     "retour": "غَيْمَة, c'est le nuage. Et la lune ?"
+    },
+    {
+     "texte": "عِنَب",
+     "correcte": false,
+     "retour": "عِنَب, c'est le raisin. Et la lune ?"
+    },
+    {
+     "texte": "فِيل",
+     "correcte": false,
+     "retour": "فِيل, c'est l'éléphant. Et la lune ?"
+    },
+    {
+     "texte": "طَبْل",
+     "correcte": false,
+     "retour": "طَبْل, c'est le tambour. Et la lune ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b22",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Par quelle lettre commence ce mot ? Il veut dire la lune.",
+   "affiche": "قَمَر",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-13",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-13"
+   ],
+   "reponses": [
+    {
+     "texte": "ق",
+     "correcte": true,
+     "retour": "Bravo ! قَمَر commence par ق, avec deux points."
+    },
+    {
+     "texte": "ف",
+     "correcte": false,
+     "retour": "ف a une petite boucle et un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "غ",
+     "correcte": false,
+     "retour": "غ a la forme de ع, avec un point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ع",
+     "correcte": false,
+     "retour": "ع n'a pas de point. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ث",
+     "correcte": false,
+     "retour": "ث est une barque, avec trois points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ت",
+     "correcte": false,
+     "retour": "ت est une barque, avec deux points dessus. Regarde la lettre tout à droite."
+    },
+    {
+     "texte": "ش",
+     "correcte": false,
+     "retour": "ش a trois petites dents et trois points. Regarde la lettre tout à droite."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b23",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "قَمَر, la lune, commence par ف.",
+   "affiche": null,
+   "vrai": false,
+   "etapes": null,
+   "retour": "C'est faux : compte les points ! قَمَر commence par ق.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-13",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-13",
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-14"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b24",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 1,
+   "enonce": "Complète : « Un point pour fa, deux points pour… »",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-14",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-14"
+   ],
+   "reponses": [
+    {
+     "texte": "qaf",
+     "correcte": true,
+     "retour": "Bravo ! Un point pour fa, deux points pour qaf."
+    },
+    {
+     "texte": "ghayn",
+     "correcte": false,
+     "retour": "ghayn n'a qu'un point. Et la boucle ronde ?"
+    },
+    {
+     "texte": "ayn",
+     "correcte": false,
+     "retour": "ayn n'a pas de point. Et la boucle ronde ?"
+    },
+    {
+     "texte": "tha",
+     "correcte": false,
+     "retour": "tha a trois points. Et la boucle ronde ?"
+    },
+    {
+     "texte": "chin",
+     "correcte": false,
+     "retour": "chin a trois points. Et la boucle ronde ?"
+    },
+    {
+     "texte": "ba",
+     "correcte": false,
+     "retour": "ba n'a qu'un point, dessous. Et la boucle ronde ?"
+    },
+    {
+     "texte": "dad",
+     "correcte": false,
+     "retour": "dad n'a qu'un point. Et la boucle ronde ?"
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b25",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "ف a un seul point, et ق en a deux.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Un point pour fa, deux points pour qaf.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-14",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-14",
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-08",
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b26",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "lis",
+   "difficulte": 3,
+   "enonce": "Lis de droite à gauche. Comment se lisent ces trois syllabes ?",
+   "affiche": "فِ فُ فَ",
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-16",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-16"
+   ],
+   "reponses": [
+    {
+     "texte": "fi, fou, fa",
+     "correcte": true,
+     "retour": "Bravo ! فِ fi, فُ fou, فَ fa."
+    },
+    {
+     "texte": "fa, fou, fi",
+     "correcte": false,
+     "retour": "Commence tout à droite : quel signe vois-tu sous ف ?"
+    },
+    {
+     "texte": "fou, fi, fa",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    },
+    {
+     "texte": "fa, fi, fou",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    },
+    {
+     "texte": "fi, fa, fou",
+     "correcte": false,
+     "retour": "Regarde la 2e syllabe : la petite boucle fait « ou »."
+    },
+    {
+     "texte": "fou, fa, fi",
+     "correcte": false,
+     "retour": "Commence tout à droite : le petit trait est dessous."
+    }
+   ]
+  },
+  {
+   "id": "arabe-lettres-ayn-ghayn-fa-qaf#b27",
+   "lecon": "arabe-lettres-ayn-ghayn-fa-qaf",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans فِيل, ف est attachée à la lettre d'après.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! ف se lie à la lettre suivante.",
+   "fait_principal": "fait-arabe-lettres-ayn-ghayn-fa-qaf-17",
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-17"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "arabe-lettres-ayn-ghayn-fa-qaf#q": {
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-09"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-ayn-ghayn-fa-qaf#r1": {
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-12"
+   ],
+   "type": "sens"
+  },
+  "arabe-lettres-ayn-ghayn-fa-qaf#r2": {
+   "faits": [
+    "fait-arabe-lettres-ayn-ghayn-fa-qaf-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-kawthar#b01",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate al-Kawthar ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-01",
+   "faits": [
+    "fait-coran-al-kawthar-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Trois",
+     "correcte": true,
+     "retour": "Oui ! Trois versets seulement : on l'apprend vite."
+    },
+    {
+     "texte": "Un",
+     "correcte": false,
+     "retour": "Il y en a un peu plus. Compte les versets d'al-Kawthar !"
+    },
+    {
+     "texte": "Deux",
+     "correcte": false,
+     "retour": "Presque ! Compte bien les versets d'al-Kawthar."
+    },
+    {
+     "texte": "Quatre",
+     "correcte": false,
+     "retour": "Quatre, c'est al-Ikhlas. Et al-Kawthar ?"
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Cinq, c'est al-Falaq. Al-Kawthar est plus courte."
+    },
+    {
+     "texte": "Six",
+     "correcte": false,
+     "retour": "Six, c'est an-Nas. Al-Kawthar est plus courte."
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kawthar#b02",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Al-Kawthar est un fleuve qu'Allah a promis au Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Le Prophète ﷺ l'a expliqué à ses compagnons.",
+   "fait_principal": "fait-coran-al-kawthar-08",
+   "faits": [
+    "fait-coran-al-kawthar-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kawthar#b03",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "En levant la tête, le Prophète ﷺ a annoncé : une sourate vient de descendre.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Puis il a récité al-Kawthar.",
+   "fait_principal": "fait-coran-al-kawthar-06",
+   "faits": [
+    "fait-coran-al-kawthar-06",
+    "fait-coran-al-kawthar-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kawthar#b04",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Qui a demandé : savez-vous ce qu'est al-Kawthar ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-07",
+   "faits": [
+    "fait-coran-al-kawthar-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Le Prophète ﷺ",
+     "correcte": true,
+     "retour": "Oui ! Puis il a expliqué : c'est un fleuve, plein de bien."
+    },
+    {
+     "texte": "Khadija",
+     "correcte": false,
+     "retour": "Ce n'est pas elle. Qui a récité la sourate, puis posé la question ?"
+    },
+    {
+     "texte": "Halima, la nourrice",
+     "correcte": false,
+     "retour": "Ce n'est pas Halima. Qui a récité la sourate, puis posé la question ?"
+    },
+    {
+     "texte": "Le grand-père du Prophète ﷺ",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui a récité la sourate, puis posé la question ?"
+    },
+    {
+     "texte": "L'oncle du Prophète ﷺ",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui a récité la sourate, puis posé la question ?"
+    },
+    {
+     "texte": "Un marchand de La Mecque",
+     "correcte": false,
+     "retour": "Ce n'est pas un marchand. Qui a récité la sourate, puis posé la question ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kawthar#b05",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 3,
+   "enonce": "Où se trouve le fleuve al-Kawthar ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-10",
+   "faits": [
+    "fait-coran-al-kawthar-10",
+    "fait-coran-al-kawthar-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Au Paradis",
+     "correcte": true,
+     "retour": "Oui ! Un fleuve au Paradis, qu'Allah a promis au Prophète ﷺ."
+    },
+    {
+     "texte": "À La Mecque",
+     "correcte": false,
+     "retour": "Ce fleuve n'est pas sur la terre. Où est-il ?"
+    },
+    {
+     "texte": "À Médine",
+     "correcte": false,
+     "retour": "Ce fleuve n'est pas sur la terre. Où est-il ?"
+    },
+    {
+     "texte": "Au Yémen",
+     "correcte": false,
+     "retour": "Ce fleuve n'est pas sur la terre. Où est-il ?"
+    },
+    {
+     "texte": "Dans le désert d'Arabie",
+     "correcte": false,
+     "retour": "Ce fleuve n'est pas sur la terre. Où est-il ?"
+    },
+    {
+     "texte": "Au bord de la mer",
+     "correcte": false,
+     "retour": "Ce fleuve n'est pas sur la terre. Où est-il ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kawthar#b06",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Pour ton anniversaire, tu reçois un très beau cadeau. Que fais-tu, comme dans al-Kawthar ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-11",
+   "faits": [
+    "fait-coran-al-kawthar-11",
+    "fait-coran-al-kawthar-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je remercie Allah, qui me donne beaucoup.",
+     "correcte": true,
+     "retour": "Bravo ! Quand on reçoit beaucoup, on remercie Allah."
+    },
+    {
+     "texte": "Je le cache pour ne pas le prêter.",
+     "correcte": false,
+     "retour": "Garder pour soi, ce n'est pas remercier. Qui te donne tout ?"
+    },
+    {
+     "texte": "J'en réclame tout de suite un autre.",
+     "correcte": false,
+     "retour": "Tu viens d'en recevoir un ! Qui faut-il remercier ?"
+    },
+    {
+     "texte": "Je dis qu'il est trop petit.",
+     "correcte": false,
+     "retour": "Ce cadeau est un bienfait. Qui faut-il remercier ?"
+    },
+    {
+     "texte": "Je l'oublie vite dans un coin.",
+     "correcte": false,
+     "retour": "Un beau cadeau mérite un merci. Qui faut-il remercier ?"
+    },
+    {
+     "texte": "Je me vante devant mes cousins.",
+     "correcte": false,
+     "retour": "Se vanter, ce n'est pas remercier. Qui te donne tout ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kawthar#b07",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Allah t'a donné une très belle journée. Comment Le remercier, comme dans al-Kawthar ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-12",
+   "faits": [
+    "fait-coran-al-kawthar-12",
+    "fait-coran-al-kawthar-04"
+   ],
+   "reponses": [
+    {
+     "texte": "En faisant ma prière pour Lui.",
+     "correcte": true,
+     "retour": "Bravo ! Allah me donne beaucoup : je Le remercie en priant."
+    },
+    {
+     "texte": "En jouant encore plus longtemps.",
+     "correcte": false,
+     "retour": "Jouer, c'est bien. Mais que demande al-Kawthar pour remercier Allah ?"
+    },
+    {
+     "texte": "En mangeant un deuxième dessert.",
+     "correcte": false,
+     "retour": "Ce n'est pas un merci. Que demande al-Kawthar ?"
+    },
+    {
+     "texte": "En regardant un dessin animé.",
+     "correcte": false,
+     "retour": "Ce n'est pas un merci. Que demande al-Kawthar ?"
+    },
+    {
+     "texte": "En me couchant plus tard.",
+     "correcte": false,
+     "retour": "Ce n'est pas un merci. Que demande al-Kawthar ?"
+    },
+    {
+     "texte": "En achetant un nouveau jouet.",
+     "correcte": false,
+     "retour": "Ce n'est pas un merci. Que demande al-Kawthar ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-kawthar#b08",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans al-Kawthar, Allah dit au Prophète ﷺ : « Nous t’avons certes, accordé l’Abondance. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! C'est le premier verset de la sourate al-Kawthar.",
+   "fait_principal": "fait-coran-al-kawthar-02",
+   "faits": [
+    "fait-coran-al-kawthar-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kawthar#b09",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit qu'il y a beaucoup de bien dans le fleuve al-Kawthar.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai ! Un fleuve plein de bien, qu'Allah lui a promis.",
+   "fait_principal": "fait-coran-al-kawthar-09",
+   "faits": [
+    "fait-coran-al-kawthar-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-kawthar#b10",
+   "lecon": "coran-al-kawthar",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu as passé une belle journée au parc avec Papi. En rentrant, que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-kawthar-14",
+   "faits": [
+    "fait-coran-al-kawthar-14",
+    "fait-coran-al-kawthar-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis merci à Allah pour cette belle journée.",
+     "correcte": true,
+     "retour": "Bravo ! Allah te donne beaucoup : tu Le remercies."
+    },
+    {
+     "texte": "Je boude parce que c'est fini.",
+     "correcte": false,
+     "retour": "La journée était belle ! Qui te l'a donnée ?"
+    },
+    {
+     "texte": "Je réclame encore une heure de parc.",
+     "correcte": false,
+     "retour": "Tu en as bien profité. Qui faut-il remercier ?"
+    },
+    {
+     "texte": "Je dis que c'était nul.",
+     "correcte": false,
+     "retour": "Ce n'est pas vrai, et ce n'est pas un merci. Qui remercier ?"
+    },
+    {
+     "texte": "Je pense déjà à la tablette.",
+     "correcte": false,
+     "retour": "Et la belle journée ? Qui faut-il remercier ?"
+    },
+    {
+     "texte": "Je me plains d'avoir mal aux pieds.",
+     "correcte": false,
+     "retour": "Tu as bien joué ! Qui faut-il remercier pour cette journée ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-al-kawthar#q": {
+   "faits": [
+    "fait-coran-al-kawthar-08",
+    "fait-coran-al-kawthar-10",
+    "fait-coran-al-kawthar-09"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-kawthar#r1": {
+   "faits": [
+    "fait-coran-al-kawthar-03",
+    "fait-coran-al-kawthar-04"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-kawthar#r2": {
+   "faits": [
+    "fait-coran-al-kawthar-05",
+    "fait-coran-al-kawthar-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}
