@@ -149,7 +149,7 @@ def plan_rahman(film):
         ('05_immense', immense, ['10'], 0.5, 1.2, dict(top=True)),
         ('06_retenir', R('Allah est ar-Rahman, ar-Rahim : Sa miséricorde est immense.', FOI, FOI_BG), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(['Allah a envoyé une seule part', 'de Sa miséricorde sur la terre.', 'Combien en a-t-Il gardé ?']),
+        ('07_question', Q(['Allah a gardé auprès de Lui', 'quatre-vingt-dix-neuf parts de miséricorde.', 'Est-ce vrai ?']),
          ['12'], 0.5, 2.2, dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -264,7 +264,7 @@ def plan_ramadan(film):
         ('05_iftar', iftar_table, ['07', '08', '09', '10'], 0.5, 0.8, dict(top=True)),
         ('06_deux_joies', two_lights, ['11', '12', '13'], 0.5, 1.0, dict(top=True)),
         ('07_retenir', R('Au Ramadan, j\'apprends la patience.', PRAT, PRAT_BG), ['14'], 0.6, 1.8, dict(no_caption=True)),
-        ('08_question', Q(['Avec quoi le Prophète ﷺ', 'rompait-il son jeûne ?']), ['15'], 0.5, 2.2,
+        ('08_question', Q(["À l'iftar, le Prophète ﷺ", 'commençait par des dattes.', 'Est-ce vrai ?']), ['15'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -339,7 +339,7 @@ def plan_nasr(film):
         ('04_que_faire', three_words, ['06', '07', '08', '09', '10'], 0.5, 1.0, dict(top=True)),
         ('05_retenir', R('Quand je réussis, je dis : al-hamdu lillah !', VIOLET, (LAV, 0xF8F4FF)), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Quand Allah donne la victoire,', 'que faut-il faire ?']), ['12'], 0.5, 2.2,
+        ('06_question', Q(['Dans an-Nasr, Allah demande au Prophète ﷺ', "de célébrer Sa gloire et d'implorer Son pardon.", 'Est-ce vrai ?']), ['12'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

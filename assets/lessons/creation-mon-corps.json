@@ -35,52 +35,37 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1975, hadith de 'Abdullah ibn 'Amr",
+      "reference": "Sahih al-Bukhari 1975, hadith de 'Abdullah ibn 'Amr (Kitab as-Sawm, livre 30 hadith 82)",
       "note": "Jeûne et romps, prie la nuit et dors : ton corps a un droit sur toi, tes yeux ont un droit sur toi. Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ?",
+    "prompt": "C'est l'heure de dormir, mais tu veux encore jouer. Que fais-tu ?",
     "choices": [
       {
-        "text": "Pour qu'on gagne à tous les jeux",
+        "text": "Je continue à jouer en cachette",
         "correct": false,
-        "feedback": "Gagner n'est pas le plus important. Que dit le Coran sur ces cadeaux ?"
+        "feedback": "Ton corps a besoin de dormir. Qu'a dit le Prophète ﷺ sur ton corps ?"
       },
       {
-        "text": "Pour qu'on dise merci à Allah",
+        "text": "Je vais dormir : mon corps a un droit sur moi",
         "correct": true,
-        "feedback": "Oui ! Ce sont des cadeaux : on dit merci à Allah, et on en prend soin."
+        "feedback": "Oui ! Le Prophète ﷺ a dit : ton corps a un droit sur toi."
       },
       {
-        "text": "Pour qu'on ait moins de travail",
+        "text": "Je demande encore une heure, puis une autre",
         "correct": false,
-        "feedback": "Ce n'est pas ce que dit le Coran. Que fait-on quand on reçoit un cadeau ?"
+        "feedback": "Ton corps attend son sommeil. Comment en prendre soin ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Complète : l'être humain a été créé dans la plus belle…",
-      "choices": [
-        {
-          "text": "forme",
-          "correct": true,
-          "feedback": "Oui ! Allah l'a créé dans la plus belle forme : ton corps est un cadeau."
-        },
-        {
-          "text": "maison",
-          "correct": false,
-          "feedback": "Ce n'est pas une maison. On parle de notre corps : la plus belle quoi ?"
-        },
-        {
-          "text": "couleur",
-          "correct": false,
-          "feedback": "Ce n'est pas une couleur. On parle de notre corps : la plus belle quoi ?"
-        }
-      ]
+      "prompt": "Allah a créé l'homme dans la forme la plus parfaite, dit le Coran.",
+      "vrai": true,
+      "feedback": "C'est vrai. Ton corps est un cadeau d'Allah : prends-en soin."
     },
     {
       "type": "vrai_faux",

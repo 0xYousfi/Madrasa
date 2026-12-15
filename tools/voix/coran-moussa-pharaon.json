@@ -193,11 +193,11 @@
     },
     {
       "id": "16",
-      "ecrit": "Devant la mer, avec l'armée derrière, pourquoi Moussa n'avait-il pas peur ?",
+      "ecrit": "Ce soir, il y a de l'orage, et tu as un peu peur. Que peux-tu dire, comme Moussa ?",
       "dit": [
         [
           "fr",
-          "Devant la mer, avec l'armée derrière, pourquoi"
+          "Ce soir, il y a de l'orage, et tu as un peu peur. Que peux-tu dire, comme"
         ],
         [
           "enreg",
@@ -206,7 +206,7 @@
         ],
         [
           "fr",
-          "n'avait-il pas peur ?"
+          "?"
         ]
       ]
     }

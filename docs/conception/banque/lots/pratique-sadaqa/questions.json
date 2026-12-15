@@ -420,7 +420,7 @@
     "fait-pratique-sadaqa-09",
     "fait-pratique-sadaqa-10"
    ],
-   "type": "quoi"
+   "type": "situation"
   },
   "pratique-sadaqa#r1": {
    "faits": [
@@ -428,7 +428,7 @@
     "fait-pratique-sadaqa-03",
     "fait-pratique-sadaqa-04"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "pratique-sadaqa#r2": {
    "faits": [

@@ -22,31 +22,26 @@
     {
       "type": "coran",
       "reference": "Sourate an-Nasr (110), versets 1-3",
-      "note": "L'aide d'Allah et la victoire ; les gens qui entrent en foule dans la religion d'Allah ; glorifier son Seigneur, Le louer et Lui demander pardon. Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "L'aide d'Allah et la victoire ; les gens qui entrent en foule dans la religion d'Allah ; glorifier son Seigneur, Le louer et Lui demander pardon. Sens selon as-Sa'di ; sur le verset 3, il ajoute que glorifier Allah et Lui demander pardon, c'est Le remercier (« فإن هذا من الشكر »). Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 484 d, hadith de 'Aïcha",
+      "reference": "Sahih Muslim 484d, hadith de 'Aïcha (Kitab as-Salat, livre 4 hadith 250)",
       "note": "Il disait très souvent « Subhan Allahi wa bihamdihi, astaghfirou Allaha wa atoubou ilayh », et il a expliqué que c'était le signe annoncé : « Lorsque vient le secours d'Allah ainsi que la victoire… » (traduction Hamidullah). Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Quand la victoire arrive, que fait le Prophète ﷺ ?",
+    "prompt": "Dans an-Nasr, Allah demande au Prophète ﷺ de célébrer Sa gloire et d'implorer Son pardon. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Il fait une grande fête",
-        "correct": false,
-        "feedback": "La fête, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
-      },
-      {
-        "text": "Il se repose après l'effort",
-        "correct": false,
-        "feedback": "Se reposer, ce n'est pas ce que dit la sourate. Quand on réussit, à qui pense-t-on ?"
-      },
-      {
-        "text": "Il glorifie Allah et Lui demande pardon",
+        "text": "C'est vrai",
         "correct": true,
-        "feedback": "Oui ! Allah le lui demande dans la sourate : Le glorifier, Le louer, Lui demander pardon."
+        "feedback": "Oui ! Le glorifier, Le louer, Lui demander pardon : c'est ainsi qu'on remercie."
+      },
+      {
+        "text": "C'est faux",
+        "correct": false,
+        "feedback": "Souviens-toi du dernier verset : que doit faire le Prophète ﷺ quand la victoire arrive ?"
       }
     ]
   },
@@ -76,9 +71,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Quand la victoire arrive, les gens entrent dans l'islam un par un, très lentement.",
-      "vrai": false,
-      "feedback": "C'est faux : la sourate annonce qu'ils entrent dans l'islam en foule !"
+      "prompt": "La sourate an-Nasr annonce que les gens entrent en foule dans la religion d'Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai : les gens entrent dans l'islam en foule !"
     }
   ],
   "mission": "Aujourd'hui, à chaque réussite, même petite, dis : al-hamdu lillah ! Et récite an-Nasr avec Papa ou Maman.",

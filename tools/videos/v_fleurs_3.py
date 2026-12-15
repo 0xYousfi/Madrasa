@@ -193,7 +193,7 @@ def plan_sadaqa(film):
         ('03_tirelire', piggy, ['07'], 0.5, 0.8, dict(top=True)),
         ('04_gestes', kind_acts, ['08', '09', '10', '11', '12'], 0.5, 1.0, dict(top=True)),
         ('05_retenir', R('Je donne pour Allah, même un sourire.', PRAT, PRAT_BG), ['13'], 0.6, 1.8, dict(no_caption=True)),
-        ('06_question', Q(['Lequel de ces gestes', 'est une sadaqa ?']), ['14'], 0.5, 2.2,
+        ('06_question', Q(['Un copain est triste,', "et tu n'as rien à lui donner.", 'Quelle sadaqa peux-tu lui faire ?']), ['14'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

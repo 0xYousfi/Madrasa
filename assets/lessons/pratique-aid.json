@@ -20,22 +20,22 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sunan Abi Dawud 1134, hadith d'Anas ibn Malik",
+      "reference": "Sunan Abi Dawud 1134, hadith d'Anas ibn Malik (livre 2 hadith 745)",
       "note": "À son arrivée à Médine, les gens avaient deux jours où ils jouaient ; Allah les a remplacés par deux jours meilleurs : le jour du sacrifice (al-Adha) et le jour de la rupture du jeûne (al-Fitr). Jugé sahih par al-Albani. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 953, hadith d'Anas ibn Malik",
-      "note": "Le jour de l'Aïd al-Fitr, il ne sortait pas avant d'avoir mangé des dattes, et il en mangeait un nombre impair. Numéro vérifié sur sunnah.com."
+      "reference": "Sahih al-Bukhari 953, hadith d'Anas ibn Malik (livre 13 hadith 5)",
+      "note": "Le jour de l'Aïd al-Fitr, il ne sortait pas avant d'avoir mangé des dattes, et il en mangeait un nombre impair. Le nombre impair vient d'une seconde chaîne, celle de Murajja ibn Raja', qu'al-Bukhari cite sans la relier (« وقال ») : au comité. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 986, hadith de Jabir ibn 'Abdillah",
+      "reference": "Sahih al-Bukhari 986, hadith de Jabir ibn 'Abdillah (livre 13 hadith 35)",
       "note": "Le jour de l'Aïd, il revenait par un autre chemin que celui de l'aller. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 952, hadith de 'Aïcha",
+      "reference": "Sahih al-Bukhari 952, hadith de 'Aïcha (livre 13 hadith 4)",
       "note": "Un jour d'Aïd : « Chaque peuple a sa fête, et voici notre fête. » Numéro vérifié sur sunnah.com."
     }
   ],
@@ -61,33 +61,18 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Que mangeait le Prophète ﷺ le matin de l'Aïd al-Fitr, avant de sortir ?",
-      "choices": [
-        {
-          "text": "Des dattes",
-          "correct": true,
-          "feedback": "Oui ! Des dattes, en nombre impair : une, trois, cinq…"
-        },
-        {
-          "text": "Du pain",
-          "correct": false,
-          "feedback": "Pas du pain. Un petit fruit sucré, en nombre impair : lequel ?"
-        },
-        {
-          "text": "Des olives",
-          "correct": false,
-          "feedback": "Pas des olives. Un petit fruit sucré, en nombre impair : lequel ?"
-        }
-      ]
+      "prompt": "Pour la fête du Fitr, le Prophète ﷺ prenait des dattes avant de sortir.",
+      "vrai": true,
+      "feedback": "C'est vrai : il ne sortait pas avant d'avoir mangé des dattes."
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Le Prophète ﷺ revenait de la prière de l'Aïd par le même chemin qu'à l'aller.",
-      "vrai": false,
-      "feedback": "C'est faux : il revenait par un autre chemin."
+      "prompt": "Le jour de l'Aïd, le Prophète ﷺ revenait par un autre chemin.",
+      "vrai": true,
+      "feedback": "C'est vrai : il ne revenait pas par le même chemin qu'à l'aller."
     }
   ],
   "mission": "Pour le prochain Aïd, prépare une carte « Aïd moubarak » pour quelqu'un de ta famille.",

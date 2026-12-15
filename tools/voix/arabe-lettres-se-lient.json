@@ -4,7 +4,7 @@
   "repliques": [
     {
       "id": "01",
-      "ecrit": "Papa écrit بَيْت sur une feuille. Tu connais ب… mais elle n'a pas la même forme !",
+      "ecrit": "Papa écrit جَبَل sur une feuille. Tu connais ب… mais elle n'a pas la même forme !",
       "dit": [
         [
           "fr",
@@ -12,8 +12,8 @@
         ],
         [
           "enreg",
-          "bayt",
-          "bayt"
+          "jabal",
+          "djabal"
         ],
         [
           "fr",

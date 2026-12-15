@@ -16,7 +16,7 @@
     "illustration": "maison_arqam",
     "illustration_alt": "Une petite maison de pierre à La Mecque, la nuit, une lampe allumée à la fenêtre"
   },
-  "story": "Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, **Khadija**. On raconte que son cousin **Ali**, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! Puis **Zayd**, qui vivait aussi dans sa maison. Et son ami fidèle, **Abou Bakr**. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. On raconte qu'ils se retrouvaient en cachette, chez **al-Arqam**, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. **Même peu nombreux, on garde sa foi.**",
+  "story": "Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, **Khadija**. On raconte que son cousin **Ali**, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! On raconte que **Zayd**, qui vivait aussi dans sa maison, a cru lui aussi. Et son ami fidèle, **Abou Bakr**. On raconte qu'il a parlé de l'islam à ses amis : plusieurs ont cru. On raconte qu'ils se retrouvaient en cachette, chez **al-Arqam**, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. **Même peu nombreux, on garde sa foi.**",
   "sources": [
     {
       "type": "sira",
@@ -30,8 +30,18 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3660, hadith de 'Ammar ibn Yasir",
+      "reference": "Sahih al-Bukhari 3660, hadith de 'Ammar ibn Yasir (Fada'il as-Sahaba, livre 62 hadith 12)",
       "note": "J'ai vu le Messager d'Allah ﷺ, et il n'avait avec lui que cinq esclaves, deux femmes et Abou Bakr. Appuie « Ils n'étaient pas nombreux » et les deux révisions. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3656, hadith d'Ibn 'Abbas (Fada'il as-Sahaba, livre 62 hadith 8)",
+      "note": "Le Prophète ﷺ dit d'Abou Bakr : « mon frère et mon compagnon » (traduction de sens). Appuie « son ami fidèle ». Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "sira",
+      "reference": "Ibn al-Athir, Usd al-Ghaba, notice de Khadija",
+      "note": "« وأول خلق الله أسلم بإجماع المسلمين » : Khadija a été la première à croire, d'un avis unanime des musulmans (traduction de sens). Page de l'édition à relever par le comité."
     }
   ],
   "question": {
@@ -45,7 +55,7 @@
       {
         "text": "Ali",
         "correct": false,
-        "feedback": "Ali, l'enfant, a cru très tôt. Mais quelqu'un a cru avant lui : qui ?"
+        "feedback": "Ce n'est pas Ali. Qui était la toute première, dans la maison du Prophète ﷺ ?"
       },
       {
         "text": "Khadija",

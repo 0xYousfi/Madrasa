@@ -256,16 +256,16 @@
   "rattacher": {
     "coran-moussa-pharaon#q": {
       "faits": [
+        "fait-coran-moussa-pharaon-16",
         "fait-coran-moussa-pharaon-07"
       ],
-      "type": "pourquoi"
+      "type": "situation"
     },
     "coran-moussa-pharaon#r1": {
       "faits": [
-        "fait-coran-moussa-pharaon-08",
-        "fait-coran-moussa-pharaon-09"
+        "fait-coran-moussa-pharaon-08"
       ],
-      "type": "quoi"
+      "type": "vrai-faux"
     },
     "coran-moussa-pharaon#r2": {
       "faits": [

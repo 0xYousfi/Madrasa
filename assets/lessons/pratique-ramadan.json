@@ -35,37 +35,32 @@
     },
     {
       "type": "hadith",
-      "reference": "Sunan Abi Dawud 2356, hadith d'Anas ibn Malik",
+      "reference": "Sunan Abi Dawud 2356, hadith d'Anas ibn Malik (livre 14 hadith 44)",
       "note": "Il rompait le jeûne avec des dattes fraîches ; sinon des dattes sèches ; sinon quelques gorgées d'eau. Jugé hasan sahih par al-Albani. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1904, hadith d'Abu Hurayra",
+      "reference": "Sahih al-Bukhari 1904, hadith d'Abu Hurayra (livre 30 hadith 14)",
       "note": "Le jeûneur a deux joies : quand il rompt son jeûne, et quand il rencontrera son Seigneur. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1960, hadith d'ar-Rubayyi' bint Mu'awwidh",
+      "reference": "Sahih al-Bukhari 1960, hadith d'ar-Rubayyi' bint Mu'awwidh (livre 30 hadith 67)",
       "note": "Les compagnons faisaient jeûner leurs enfants le jour d'Achoura et leur donnaient des jouets de laine jusqu'à l'heure de rompre le jeûne. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Avec quoi le Prophète ﷺ rompait-il son jeûne ?",
+    "prompt": "À l'iftar, le Prophète ﷺ commençait par des dattes. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Avec des dattes",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Des dattes fraîches, sinon des dattes sèches, sinon quelques gorgées d'eau."
       },
       {
-        "text": "Avec de la soupe",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "La soupe sent bon ! Mais le Prophète ﷺ commençait par quelque chose de plus simple. Quoi ?"
-      },
-      {
-        "text": "Avec du pain",
-        "correct": false,
-        "feedback": "Le Prophète ﷺ commençait par un petit fruit très doux. Lequel ?"
+        "feedback": "Écoute encore l'histoire : avec quoi rompait-il son jeûne ?"
       }
     ]
   },

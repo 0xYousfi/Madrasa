@@ -73,3 +73,11 @@ L'administrateur a approuvé toutes les propositions :
 - l'abeille : « aux couleurs variées » (16:69) ; « ayn » et « inab » comme dans les fichiers de lettres ;
 - plus de 25 % de vrai-faux accepté, comme aux niveaux 1 et 2 ;
 - au comité : les points listés dans la page de relecture et les notes des lots.
+
+## 15 décembre 2026 — banque, étape 5 : relecture du niveau 4
+
+L'administrateur a approuvé toutes les propositions :
+- vingt-sept questions des leçons réécrites, dont le Rahman #r1, le Ramadan #q et l'Aïd #r1 (aucune mauvaise réponse ne prête au Prophète ﷺ un geste, même neutre, qu'il n'a pas fait) ; croire-rahman-rahim b01 retirée ; détail dans `docs/conception/banque/lots/corrections-niveau4.md` ;
+- corrections des leçons : جَلَسَ n'est pas dans le Coran (conseil des syllabes), جَبَل au lieu de بَيْت avant le soukoun, sources ajoutées (4:163, 20:47, al-Bukhari 4838, 21:83-84), « On raconte que… » pour Zayd et les amis d'Abou Bakr ;
+- plus de 25 % d'un même type accepté ;
+- au comité : les points de la page de relecture.

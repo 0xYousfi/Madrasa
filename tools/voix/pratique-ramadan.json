@@ -168,11 +168,20 @@
     },
     {
       "id": "15",
-      "ecrit": "Avec quoi le Prophète ﷺ rompait-il son jeûne ?",
+      "ecrit": "À l'iftar, le Prophète ﷺ commençait par des dattes. Est-ce vrai ?",
       "dit": [
         [
           "fr",
-          "Avec quoi le Prophète"
+          "À l'"
+        ],
+        [
+          "enreg",
+          "iftar",
+          "iftar"
+        ],
+        [
+          "fr",
+          ", le Prophète"
         ],
         [
           "enreg",
@@ -181,7 +190,7 @@
         ],
         [
           "fr",
-          "rompait-il son jeûne ?"
+          "commençait par des dattes. Est-ce vrai ?"
         ]
       ]
     }

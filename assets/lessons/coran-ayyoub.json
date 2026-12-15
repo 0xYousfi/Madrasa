@@ -21,17 +21,22 @@
     {
       "type": "coran",
       "reference": "Sourate al-Anbiya (21), versets 83-84",
-      "note": "L'invocation d'Ayyoub : « Le mal m'a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux ! » ; Allah l'exauce, enlève son mal, lui rend sa famille et autant avec elle. Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "L'invocation d'Ayyoub : « Le mal m'a touché. Mais Toi, tu es le plus miséricordieux des miséricordieux ! » ; Allah l'exauce, enlève son mal, lui rend sa famille et autant avec elle. Sens selon as-Sa'di (sur 21:83 : il a perdu beaucoup de choses, pendant longtemps). Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "coran",
       "reference": "Sourate Sad (38), versets 41-44",
-      "note": "« Frappe [la terre] de ton pied : voici une eau fraîche pour te laver et voici de quoi boire. » ; sa famille lui est rendue ; « Oui, Nous l'avons trouvé vraiment endurant. Quel bon serviteur ! » Sens selon as-Sa'di (la famille et les biens d'avant l'épreuve). Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "« Frappe [la terre] de ton pied : voici une eau fraîche pour te laver et voici de quoi boire. » ; sa famille lui est rendue ; « Oui, Nous l'avons trouvé vraiment endurant. Quel bon serviteur ! » Sens selon as-Sa'di (la famille et les biens d'avant l'épreuve ; sur 38:42, « une source » : « لينبع لك منها عين »). Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 5641, hadith d'Abu Sa'id al-Khudri et d'Abu Hurayra",
+      "reference": "Sahih al-Bukhari 5641-5642, hadith d'Abu Sa'id al-Khudri et d'Abu Hurayra (une seule page sur sunnah.com ; livre 75 hadith 2)",
       "note": "Aucune fatigue, maladie, tristesse ni peine ne touche le musulman, pas même une épine, sans qu'Allah efface par elle de ses fautes. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate an-Nisa (4), verset 163",
+      "note": "« Nous t’avons fait une révélation comme Nous fîmes à Noé et aux Prophètes après lui. Et Nous avons fait révélation à Abraham, […] à Job […] » : Ayyoub (Job) est un prophète. Traduction : Hamidullah (Complexe du Roi Fahd)."
     }
   ],
   "question": {
@@ -56,26 +61,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Qu'est-ce qui a jailli quand Ayyoub a frappé le sol avec son pied ?",
-      "choices": [
-        {
-          "text": "Une source d'eau fraîche",
-          "correct": true,
-          "feedback": "Oui ! Il s'y est lavé, il en a bu, et il a guéri."
-        },
-        {
-          "text": "Un arbre plein de fruits",
-          "correct": false,
-          "feedback": "Pas un arbre. Ayyoub s'y est lavé, et il en a bu : qu'est-ce que c'était ?"
-        },
-        {
-          "text": "Un coffre plein d'or",
-          "correct": false,
-          "feedback": "Pas de l'or. Ayyoub s'y est lavé, et il en a bu : qu'est-ce que c'était ?"
-        }
-      ]
+      "prompt": "Une source d'eau fraîche a jailli pour Ayyoub. Il s'y est lavé, et il en a bu.",
+      "vrai": true,
+      "feedback": "C'est vrai. Et Ayyoub a guéri."
     },
     {
       "type": "vrai_faux",

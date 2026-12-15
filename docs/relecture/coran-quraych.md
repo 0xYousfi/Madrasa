@@ -16,10 +16,9 @@ Chukr : remercier Allah, qui nourrit et protège.
 - **Valeur :** Chukr, remercier Allah, qui nourrit et protège.
 - **Situation :** {enfant}, le frigo est plein, et la maison est bien chaude. As-tu déjà dit merci pour ça ?
 - **Histoire :** Les Qouraych habitaient La Mecque, près de la Kaaba. Chaque hiver, leurs caravanes partaient vers le Yémen. Chaque été, elles partaient vers le Cham. Elles rapportaient de la nourriture et des marchandises. Allah les nourrissait, et Il les protégeait de la peur. Dans la sourate Quraych, Allah leur rappelle ces cadeaux. Et Il dit : « Qu'ils adorent donc le Seigneur de cette Maison (la Kaaba). » Elle a quatre versets. Dans le Coran, elle vient juste après al-Fil. Allah me nourrit et me protège : je L'adore et je Le remercie.
-- **Question :** « Que demande Allah aux Qouraych dans cette sourate ? »
-  - De voyager encore plus (faux)
-  - **D'adorer le Seigneur de la Kaaba (bonne réponse)**
-  - De quitter La Mecque (faux)
+- **Question :** « La sourate Quraych dit : « Qu’ils adorent donc le Seigneur de cette Maison (la Kaaba). » Est-ce vrai ? »
+  - **C'est vrai (bonne réponse)**
+  - C'est faux (faux)
 - **Mission :** Ce soir, avant de manger, dis : al-hamdu lillah, Allah m'a nourri. Et récite Quraych avec Papa ou Maman.
 - **Conseil aux parents :** Al-Fil et Quraych vont ensemble : Allah protège la Kaaba, puis rappelle à ses habitants Ses bienfaits. Ouvrez le frigo avec votre enfant et comptez ensemble les cadeaux d'Allah : c'est la sourate vécue.
 - **Illustration :** Une caravane de chameaux sous la neige d'un côté, sous le soleil de l'autre (aucun personnage).

@@ -188,16 +188,16 @@
   "rattacher": {
     "creation-mon-corps#q": {
       "faits": [
-        "fait-creation-mon-corps-04",
-        "fait-creation-mon-corps-03"
+        "fait-creation-mon-corps-11",
+        "fait-creation-mon-corps-06"
       ],
-      "type": "pourquoi"
+      "type": "situation"
     },
     "creation-mon-corps#r1": {
       "faits": [
         "fait-creation-mon-corps-01"
       ],
-      "type": "complete"
+      "type": "vrai-faux"
     },
     "creation-mon-corps#r2": {
       "faits": [

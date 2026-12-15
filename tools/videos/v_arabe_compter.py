@@ -583,11 +583,11 @@ def table(c, t):
 
 def feuille(c, t, d, m):
     table(c, t)
-    w = shape('بَيْت', 230)[1]
+    w = shape('جَبَل', 230)[1]
     r = clamp01((t - 0.8) / 3.0)
     c.save()
     c.clipRect(skia.Rect(lerp(W / 2 + w / 2 + 20, W / 2 - w / 2 - 20, r), 100, W / 2 + w / 2 + 40, 590))
-    word(c, 'بَيْت', W / 2, 420, 230, INK)
+    word(c, 'جَبَل', W / 2, 420, 230, INK)
     c.restore()
     q = pop(t, d * 0.55)
     if q > 0:
@@ -600,23 +600,23 @@ def feuille(c, t, d, m):
 
 
 def mains(c, t, d, m):
-    """ب ي ت séparées glissent l'une vers l'autre et deviennent بَيْت."""
+    """ج ب ل séparées glissent l'une vers l'autre et deviennent جَبَل (ب au milieu, ـبـ)."""
     vgrad(c, PECHE, 0xFFF8F1)
     j = ease((t - 0.6) / 1.6) if '02' in m else 1.0
     y = 400
     if j < 1:
-        for k, (ch, off) in enumerate((('ب', 300), ('ي', 0), ('ت', -300))):
+        for k, (ch, off) in enumerate((('ج', 300), ('ب', 0), ('ل', -300))):
             word(c, ch, W / 2 + off * (1 - j) + (1 - k) * 110 * j, y, 200, INK, int(255 * (1 - j)))
     if j > 0:
-        gl, w = shape('بَيْت', 230)
+        gl, w = shape('جَبَل', 230)
         x0 = W / 2 - w / 2
         if j > 0.9 and '03' in m:     # les traits de liaison s'allument
-            b1 = cluster_box('بَيْت', 230, 2)
-            b0 = cluster_box('بَيْت', 230, 0)
+            b1 = cluster_box('جَبَل', 230, 2)
+            b0 = cluster_box('جَبَل', 230, 0)
             a = int(200 * ap(t, m, '03'))
             for bx in (b1[1] if b1 else 0, b1[0] if b1 else 0):
                 c.drawCircle(x0 + bx, y - 18, 22, paint(JAUNE, a))
-        word(c, 'بَيْت', W / 2, y, 230, INK, int(255 * j))
+        word(c, 'جَبَل', W / 2, y, 230, INK, int(255 * j))
 
 
 def ba_seul(c, t, d, m):
@@ -704,7 +704,7 @@ def bab(c, t, d, m):
 def retenir_mains(c, t, d, m):
     refrain(c, t, 'Les lettres se donnent la main, et les points ne bougent pas !', color=ORANGE,
             bg=(PECHE, 0xFFF8F1))
-    word(c, 'بَيْت', W / 2, 600, 110, ORANGE, int(255 * clamp01((t - 2.2) / 0.6)))
+    word(c, 'جَبَل', W / 2, 600, 110, ORANGE, int(255 * clamp01((t - 2.2) / 0.6)))
 
 
 def plan_mains(film):

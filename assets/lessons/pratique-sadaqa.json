@@ -25,69 +25,54 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2588, hadith d'Abu Hurayra",
+      "reference": "Sahih Muslim 2588, hadith d'Abu Hurayra (livre 45 hadith 90)",
       "note": "La sadaqa ne diminue en rien les biens. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 2989, hadith d'Abu Hurayra",
+      "reference": "Sahih al-Bukhari 2989, hadith d'Abu Hurayra (livre 56 hadith 198)",
       "note": "Sont des sadaqa : aider un homme à monter sur sa bête ou à y charger ses affaires, la bonne parole, chaque pas vers la prière, écarter du chemin ce qui gêne. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Jami' at-Tirmidhi 1956, hadith d'Abu Dharr",
-      "note": "Ton sourire au visage de ton frère est une sadaqa. Jugé hasan par at-Tirmidhi, sahih par al-Albani. Numéro vérifié sur sunnah.com."
+      "reference": "Jami' at-Tirmidhi 1956, hadith d'Abu Dharr (livre 27 hadith 62)",
+      "note": "Ton sourire au visage de ton frère est une sadaqa. Jugé hasan gharib par at-Tirmidhi ; hasan selon Dar as-Salam (affiché sur sunnah.com). Le jugement d'al-Albani est à confirmer par le comité. Numéro vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "D'après le Prophète ﷺ, lequel de ces gestes est une sadaqa ?",
+    "prompt": "Un copain est triste, et tu n'as rien à lui donner. Quelle sadaqa peux-tu lui faire ?",
     "choices": [
       {
-        "text": "Sourire à quelqu'un",
+        "text": "Lui sourire",
         "correct": true,
-        "feedback": "Oui ! Même un sourire est une sadaqa."
+        "feedback": "Bravo ! Même un sourire est une sadaqa."
       },
       {
-        "text": "Gagner une course",
+        "text": "Attendre d'avoir des sous",
         "correct": false,
-        "feedback": "Gagner, c'est pour soi. La sadaqa, c'est un cadeau pour quelqu'un d'autre. Lequel ?"
+        "feedback": "Pas besoin de sous ! Quelle sadaqa ne coûte rien ?"
       },
       {
-        "text": "Avoir un nouveau jouet",
+        "text": "Partir sans le regarder",
         "correct": false,
-        "feedback": "Un jouet, c'est pour soi. La sadaqa, c'est un cadeau pour quelqu'un d'autre. Lequel ?"
+        "feedback": "Il resterait triste. Quelle sadaqa ne coûte rien ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "À quoi ressemble celui qui donne pour Allah ?",
-      "choices": [
-        {
-          "text": "À une graine qui donne sept épis",
-          "correct": true,
-          "feedback": "Oui ! C'est l'image du Coran. Et chaque épi porte cent grains : ce qu'on donne grandit."
-        },
-        {
-          "text": "À un arbre qui perd ses feuilles",
-          "correct": false,
-          "feedback": "Un arbre qui perd ses feuilles, ça diminue ! Ce qu'on donne pour Allah grandit. À quoi ressemble-t-il ?"
-        },
-        {
-          "text": "À une rivière qui coule vers la mer",
-          "correct": false,
-          "feedback": "Ce n'est pas l'image du Coran. Pense à quelque chose de petit qui pousse : quoi ?"
-        }
-      ]
+      "prompt": "Dans le Coran, celui qui donne pour Allah ressemble à une graine aux sept épis.",
+      "vrai": true,
+      "feedback": "C'est vrai ! Et chaque épi porte cent grains : ce qu'on donne grandit."
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "La sadaqa diminue ce qu'on a.",
-      "vrai": false,
-      "feedback": "C'est faux. La sadaqa ne diminue pas ce qu'on a."
+      "prompt": "Le Prophète ﷺ a dit que la sadaqa ne diminue pas ce qu'on a.",
+      "vrai": true,
+      "feedback": "C'est vrai : donner pour Allah ne diminue pas ce qu'on a."
     }
   ],
   "mission": "Aujourd'hui, partage ton goûter, ou offre trois sourires pour Allah.",

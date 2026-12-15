@@ -21,7 +21,7 @@
     {
       "type": "coran",
       "reference": "Sourate al-Qasas (28), verset 4",
-      "note": "Pharaon tyrannise les gens du pays et les opprime. Sens selon as-Sa'di."
+      "note": "Pharaon tyrannise les gens du pays et les opprime ; ceux qu'il opprime sont les Banou Israïl, selon as-Sa'di (« هم بنو إسرائيل »). Sens selon as-Sa'di."
     },
     {
       "type": "coran",
@@ -37,50 +37,40 @@
       "type": "hadith",
       "reference": "Sahih al-Bukhari 2004, hadith d'Ibn 'Abbas",
       "note": "Le jour d'Achoura, jour où Allah a sauvé les Banou Israïl de leur ennemi ; Moussa le jeûnait ; le Prophète ﷺ le jeûne et l'ordonne. Pour le conseil aux parents. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate Ta-Ha (20), verset 47",
+      "note": "Allah envoie Moussa et Haroun à Pharaon : « Nous sommes tous deux, les Messagers de ton Seigneur. Envoie donc les Enfants d’Israël en notre compagnie et ne les châtie plus. » Appuie « Allah a envoyé Moussa pour les sauver ». Traduction : Hamidullah (Complexe du Roi Fahd)."
     }
   ],
   "question": {
-    "prompt": "Devant la mer, avec l'armée derrière, pourquoi Moussa n'avait-il pas peur ?",
+    "prompt": "Ce soir, il y a de l'orage, et tu as un peu peur. Que peux-tu dire, comme Moussa ?",
     "choices": [
       {
-        "text": "Parce qu'il avait un bateau",
+        "text": "Je n'ai peur de rien du tout",
         "correct": false,
-        "feedback": "Il n'y avait pas de bateau ! Qu'a dit Moussa à ses gens ?"
+        "feedback": "Avoir un peu peur, c'est normal. Qu'a dit Moussa devant la mer ?"
       },
       {
-        "text": "Parce qu'Allah était avec lui",
+        "text": "J'ai avec moi mon Seigneur",
         "correct": true,
-        "feedback": "Oui ! Il a dit : « Jamais, car j'ai avec moi mon Seigneur qui va me guider. »"
+        "feedback": "Oui ! Moussa a dit : « Jamais, car j’ai avec moi mon Seigneur qui va me guider. »"
       },
       {
-        "text": "Parce que l'armée était loin",
+        "text": "Personne ne peut m'aider",
         "correct": false,
-        "feedback": "L'armée était juste derrière eux ! Qu'a dit Moussa à ses gens ?"
+        "feedback": "Si : Allah est avec toi. Qu'a dit Moussa devant la mer ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Devant la mer, qu'a fait Moussa avec son bâton ?",
-      "choices": [
-        {
-          "text": "Il a frappé la mer",
-          "correct": true,
-          "feedback": "Oui ! Et la mer s'est ouverte, avec un chemin sec au milieu."
-        },
-        {
-          "text": "Il l'a planté dans le sable",
-          "correct": false,
-          "feedback": "Allah lui a dit de frapper quelque chose avec. Quoi ?"
-        },
-        {
-          "text": "Il l'a donné à ses gens",
-          "correct": false,
-          "feedback": "Moussa a gardé son bâton : Allah lui a dit de frapper quelque chose avec. Quoi ?"
-        }
-      ]
+      "prompt": "Allah a révélé à Moussa : « Frappe la mer de ton bâton ! »",
+      "vrai": true,
+      "feedback": "C'est vrai. La mer s'est ouverte, avec un chemin sec au milieu."
     },
     {
       "type": "vrai_faux",

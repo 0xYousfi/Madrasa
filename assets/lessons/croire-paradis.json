@@ -26,7 +26,7 @@
     {
       "type": "coran",
       "reference": "Sourate Muhammad (47), verset 15",
-      "note": "Les rivières du Paradis : d'eau qui ne se gâte pas, de lait au goût inchangé, de miel purifié. La leçon ne retient que l'eau, le lait et le miel. Sens selon as-Sa'di."
+      "note": "Les rivières du Paradis : d'eau qui ne se gâte pas, de lait au goût inchangé, de miel purifié. La leçon ne retient que l'eau, le lait et le miel ; la fin du verset (le Feu) n'est pas racontée aux enfants. Sens selon as-Sa'di."
     },
     {
       "type": "coran",
@@ -36,17 +36,17 @@
     {
       "type": "coran",
       "reference": "Sourate al-Waqi'a (56), versets 25-26",
-      "note": "Ils n'y entendront ni futilité ni péché, seulement les propos : « Paix ! Paix ! (Salâm ! Salâm !) ». Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "« Ils n’y entendront ni futilité ni blasphème ; mais seulement les propos : \"Paix ! Paix ! (Salâm ! Salâm !)\" » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1896, hadith de Sahl ibn Sa'd",
+      "reference": "Sahih al-Bukhari 1896, hadith de Sahl ibn Sa'd (Kitab as-Sawm, livre 30 hadith 6)",
       "note": "Il y a au Paradis une porte appelée ar-Rayyan ; par elle entrent ceux qui jeûnent. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3244, hadith d'Abu Hurayra",
-      "note": "Hadith qudsi : Allah a préparé pour Ses serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu, et ce qui n'est venu à l'esprit de personne. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
+      "reference": "Sahih al-Bukhari 3244, hadith d'Abu Hurayra (Bad' al-Khalq, livre 59 hadith 55)",
+      "note": "Hadith qudsi (Allah parle, le Prophète ﷺ rapporte) : Allah a préparé pour Ses serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu, et ce qui n'est venu à l'esprit de personne. Rapporté au discours indirect. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "coran",
@@ -55,22 +55,17 @@
     }
   ],
   "question": {
-    "prompt": "Comment sont les merveilles du Paradis ?",
+    "prompt": "Allah a préparé au Paradis des merveilles que personne ne peut imaginer. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Plus belles que tout ce qu'on imagine",
+        "text": "C'est vrai",
         "correct": true,
-        "feedback": "Oui ! Allah les a préparées. Aucun œil ne les a vues, et personne ne peut les imaginer."
+        "feedback": "Oui ! Aucun œil ne les a vues, et personne ne peut les imaginer."
       },
       {
-        "text": "Comme les plus beaux parcs d'ici",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Encore bien plus belles ! Qu'a dit le Prophète ﷺ : peut-on les imaginer ?"
-      },
-      {
-        "text": "Comme les plus beaux jouets",
-        "correct": false,
-        "feedback": "Encore bien plus belles ! Qu'a dit le Prophète ﷺ : peut-on les imaginer ?"
+        "feedback": "Écoute encore ce qu'a dit le Prophète ﷺ : peut-on les imaginer ?"
       }
     ]
   },

@@ -16,7 +16,7 @@
     "illustration": "soukoun_chadda",
     "illustration_alt": "Le soukoun et la chadda, écrits en grand au-dessus d'une lettre"
   },
-  "story": "Tu connais déjà les trois voyelles : fatha, kasra et damma. Voici deux nouveaux signes. Le **soukoun** : un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle. Comme dans **قُلْ** (qoul) : dis ! C'est le premier mot de la sourate al-Ikhlas. La **chadda** : un petit « w » au-dessus de la lettre. La lettre se dit deux fois, bien appuyée. Comme dans **أُمّ** (oumm) : maman ! Et dans **مُحَمَّد** (Mouhammad), le mim est doublé. **Le soukoun se repose, la chadda appuie !**",
+  "story": "Tu connais déjà les trois voyelles : fatha, kasra et damma. Voici deux nouveaux signes. Le **soukoun** : un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle. Comme dans **قُلْ** (qoul) : dis ! C'est le premier mot de la sourate al-Ikhlas. La **chadda** : un petit « w » au-dessus de la lettre. La lettre se dit deux fois, bien appuyée. Comme dans **أُمّ** (oumm) : maman ! Et dans **مُحَمَّد** (Mouhammad ﷺ), le mim est doublé. **Le soukoun se repose, la chadda appuie !**",
   "sources": [
     {
       "type": "autre",
@@ -70,7 +70,7 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Dans مُحَمَّد (Mouhammad), le mim est doublé.",
+      "prompt": "Dans مُحَمَّد (Mouhammad ﷺ), le mim est doublé.",
       "vrai": true,
       "feedback": "C'est vrai : il porte une chadda."
     }

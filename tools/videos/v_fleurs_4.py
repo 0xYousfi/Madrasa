@@ -459,7 +459,8 @@ def plan_taif(film):
         ('04_lumieres', taif_lights, ['12'], 0.5, 1.6, dict(top=True)),
         ('05_retenir', R('Comme le Prophète ﷺ, je pardonne et j\'espère le bien.', SIRA, SIRA_BG), ['13'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Qu\'a répondu le Prophète ﷺ', 'à l\'ange des montagnes ?']), ['14'], 0.5, 2.2,
+        ('06_question', Q(["L'ange des montagnes a proposé", 'de punir les gens de Taïf.', 'Le Prophète ﷺ a dit non : il a espéré',
+           'que leurs enfants adorent Allah seul.', 'Est-ce vrai ?']), ['14'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -536,7 +537,7 @@ def plan_quraych(film):
         ('04_sourate', mushaf(film, 106, '09'), ['09', '10'], 0.6, 0.8, dict(top=True)),
         ('05_retenir', R('Allah me nourrit et me protège : je L\'adore et je Le remercie.', VIOLET, VLAV), ['11'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('06_question', Q(['Que demande Allah aux Qouraych', 'dans cette sourate ?']), ['12'], 0.5, 2.2,
+        ('06_question', Q(['La sourate Quraych dit :', '« Qu’ils adorent donc le Seigneur', 'de cette Maison (la Kaaba). »', 'Est-ce vrai ?']), ['12'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -642,7 +643,7 @@ def plan_moussa(film):
         ('05_chemin', sea_open, ['12', '13', '14'], 0.5, 1.4, dict(top=True)),
         ('06_retenir', R('Avec Allah, je n\'ai pas peur : Il est avec moi.', VIOLET, VLAV), ['15'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(["Devant la mer, avec l'armée derrière,", "pourquoi Moussa n'avait-il pas peur ?"]), ['16'], 0.5, 2.2,
+        ('07_question', Q(["Ce soir, il y a de l'orage,", 'et tu as un peu peur.', 'Que peux-tu dire, comme Moussa ?']), ['16'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -706,7 +707,7 @@ def two_words(c, t, d, m):
         VL.label(c, 'oumm : maman', 900, 560, 44, a=int(255 * a1))
     if a2 > 0:
         word_hi(c, 'مُحَمَّد', 360, 420, 150, hi_clusters=(4, 5, 6), a=int(255 * a2))
-        VL.label(c, 'Mouhammad', 360, 560, 44, a=int(255 * a2))
+        VL.label(c, 'Mouhammad ﷺ', 360, 560, 44, a=int(255 * a2))
 
 
 def plan_soukoun(film):
@@ -828,7 +829,7 @@ def plan_corps(film):
         ('05_soin', care, ['10', '11'], 0.4, 1.2, dict(top=True)),
         ('06_retenir', R('Mon corps est un cadeau d\'Allah : j\'en prends soin.', CREA, CREA_BG), ['12'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(['Pourquoi Allah nous a-t-Il donné', 'l\'ouïe, la vue et le cœur ?']), ['13'], 0.5, 2.2,
+        ('07_question', Q(["C'est l'heure de dormir,", 'mais tu veux encore jouer.', 'Que fais-tu ?']), ['13'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

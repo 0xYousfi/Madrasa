@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-15",
  "schema": 1,
- "taille_totale": 10640911,
+ "taille_totale": 10640508,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -977,7 +977,7 @@
   {
    "chemin": "assets/lessons/arabe-lettres-se-lient.json",
    "taille": 3055,
-   "empreinte": "9c8c33caa922f32b"
+   "empreinte": "45f324b87625a100"
   },
   {
    "chemin": "assets/lessons/arabe-mots-coran.json",
@@ -1001,13 +1001,13 @@
   },
   {
    "chemin": "assets/lessons/arabe-soukoun-chadda.json",
-   "taille": 3165,
-   "empreinte": "70109a3ab7fc1e6c"
+   "taille": 3173,
+   "empreinte": "ae2c704c9afe1848"
   },
   {
    "chemin": "assets/lessons/arabe-syllabes.json",
-   "taille": 3046,
-   "empreinte": "fd717b0b6c2465e0"
+   "taille": 3058,
+   "empreinte": "ec32af281d58c95e"
   },
   {
    "chemin": "assets/lessons/arabe-tanwin.json",
@@ -1051,8 +1051,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-colere.json",
-   "taille": 4537,
-   "empreinte": "5ce01f9ddfe449ed"
+   "taille": 4111,
+   "empreinte": "d1de88cdad25e1ef"
   },
   {
    "chemin": "assets/lessons/bon-caractere-etre-juste.json",
@@ -1081,8 +1081,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-pardonner.json",
-   "taille": 4233,
-   "empreinte": "9153fbfe57d36428"
+   "taille": 4250,
+   "empreinte": "6dcb3bd8e3f2e76b"
   },
   {
    "chemin": "assets/lessons/bon-caractere-partager.json",
@@ -1091,8 +1091,8 @@
   },
   {
    "chemin": "assets/lessons/bon-caractere-patience.json",
-   "taille": 3953,
-   "empreinte": "2f7435494cd90dc9"
+   "taille": 4363,
+   "empreinte": "a5f87e2b85ca9bd7"
   },
   {
    "chemin": "assets/lessons/bon-caractere-promesse.json",
@@ -1146,8 +1146,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
-   "taille": 4501,
-   "empreinte": "32fff0dda4ff6d50"
+   "taille": 4615,
+   "empreinte": "09251fdd48380061"
   },
   {
    "chemin": "assets/lessons/coran-al-humaza.json",
@@ -1171,8 +1171,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-masad.json",
-   "taille": 4229,
-   "empreinte": "ba60d09a1d6b985e"
+   "taille": 4328,
+   "empreinte": "8581bfa9b2151a0c"
   },
   {
    "chemin": "assets/lessons/coran-al-maun.json",
@@ -1186,8 +1186,8 @@
   },
   {
    "chemin": "assets/lessons/coran-an-nasr.json",
-   "taille": 3847,
-   "empreinte": "f2f740fca29dec65"
+   "taille": 3803,
+   "empreinte": "6447bc1943c251c3"
   },
   {
    "chemin": "assets/lessons/coran-at-takathur.json",
@@ -1196,8 +1196,8 @@
   },
   {
    "chemin": "assets/lessons/coran-ayyoub.json",
-   "taille": 4528,
-   "empreinte": "e54d71eac77cacb9"
+   "taille": 4571,
+   "empreinte": "1990e2379b91cd0d"
   },
   {
    "chemin": "assets/lessons/coran-houd.json",
@@ -1226,8 +1226,8 @@
   },
   {
    "chemin": "assets/lessons/coran-moussa-pharaon.json",
-   "taille": 4336,
-   "empreinte": "df96ef9beea43e55"
+   "taille": 4359,
+   "empreinte": "a8467d76a6d13297"
   },
   {
    "chemin": "assets/lessons/coran-nouh-arche.json",
@@ -1236,8 +1236,8 @@
   },
   {
    "chemin": "assets/lessons/coran-quraych.json",
-   "taille": 3609,
-   "empreinte": "5ea466ad01641935"
+   "taille": 3520,
+   "empreinte": "7f9a2ee614acade5"
   },
   {
    "chemin": "assets/lessons/coran-reve-youssouf.json",
@@ -1261,8 +1261,8 @@
   },
   {
    "chemin": "assets/lessons/coran-youssouf-pardonne.json",
-   "taille": 4553,
-   "empreinte": "41ef32096acb3109"
+   "taille": 4116,
+   "empreinte": "99913154718ea44a"
   },
   {
    "chemin": "assets/lessons/creation-ciel-etoiles.json",
@@ -1286,8 +1286,8 @@
   },
   {
    "chemin": "assets/lessons/creation-mon-corps.json",
-   "taille": 4237,
-   "empreinte": "94a3557a52fb7014"
+   "taille": 3835,
+   "empreinte": "8645e364abfb3dd7"
   },
   {
    "chemin": "assets/lessons/creation-soleil-lune.json",
@@ -1336,8 +1336,8 @@
   },
   {
    "chemin": "assets/lessons/croire-paradis.json",
-   "taille": 4924,
-   "empreinte": "cfbf9dd8503e0335"
+   "taille": 4887,
+   "empreinte": "791388d78cd93005"
   },
   {
    "chemin": "assets/lessons/croire-prophetes-messagers.json",
@@ -1346,8 +1346,8 @@
   },
   {
    "chemin": "assets/lessons/croire-rahman-rahim.json",
-   "taille": 4548,
-   "empreinte": "9aca1d98d344cdde"
+   "taille": 3771,
+   "empreinte": "48023ea6993874de"
   },
   {
    "chemin": "assets/lessons/croire-six-piliers.json",
@@ -1371,8 +1371,8 @@
   },
   {
    "chemin": "assets/lessons/pratique-aid.json",
-   "taille": 4496,
-   "empreinte": "cc939a1ff1dc21f6"
+   "taille": 4301,
+   "empreinte": "b4c8632c38c33ce9"
   },
   {
    "chemin": "assets/lessons/pratique-bismillah.json",
@@ -1421,18 +1421,18 @@
   },
   {
    "chemin": "assets/lessons/pratique-ramadan.json",
-   "taille": 4726,
-   "empreinte": "4ccc971361eae71b"
+   "taille": 4599,
+   "empreinte": "eea1dd2372335756"
   },
   {
    "chemin": "assets/lessons/pratique-sadaqa.json",
-   "taille": 4253,
-   "empreinte": "a8e5cc5702156cab"
+   "taille": 3872,
+   "empreinte": "7c6b8626e2c055ee"
   },
   {
    "chemin": "assets/lessons/pratique-vendredi.json",
-   "taille": 4428,
-   "empreinte": "7f69320cb3e30b64"
+   "taille": 4449,
+   "empreinte": "5b23adcc13ea4d4d"
   },
   {
    "chemin": "assets/lessons/pratique-visiter-malade.json",
@@ -1506,8 +1506,8 @@
   },
   {
    "chemin": "assets/lessons/sira-moqueries.json",
-   "taille": 5054,
-   "empreinte": "8763067b872b2480"
+   "taille": 5744,
+   "empreinte": "6ee19f30cb660081"
   },
   {
    "chemin": "assets/lessons/sira-mosquee-medine.json",
@@ -1521,8 +1521,8 @@
   },
   {
    "chemin": "assets/lessons/sira-premiers-musulmans.json",
-   "taille": 4735,
-   "empreinte": "874b9be9bd7f1ff9"
+   "taille": 5446,
+   "empreinte": "134cbedbf93d7538"
   },
   {
    "chemin": "assets/lessons/sira-quatre-compagnons.json",
@@ -1531,8 +1531,8 @@
   },
   {
    "chemin": "assets/lessons/sira-taif.json",
-   "taille": 4623,
-   "empreinte": "3782607da58a8bc8"
+   "taille": 4464,
+   "empreinte": "a7c3c93ab98f9440"
   },
   {
    "chemin": "assets/niveaux.json",
@@ -1641,8 +1641,8 @@
   },
   {
    "chemin": "assets/quran/cites/versets.json",
-   "taille": 105285,
-   "empreinte": "af4fcf7c596b15bf"
+   "taille": 105808,
+   "empreinte": "a3421f88022a2d99"
   },
   {
    "chemin": "assets/quran/traduction_fr/1.json",

@@ -174,20 +174,11 @@
     },
     {
       "id": "12",
-      "ecrit": "Que demande Allah aux Qouraych dans cette sourate ?",
+      "ecrit": "La sourate Quraych dit : « Qu’ils adorent donc le Seigneur de cette Maison (la Kaaba). » Est-ce vrai ?",
       "dit": [
         [
           "fr",
-          "Que demande"
-        ],
-        [
-          "enreg",
-          "allah",
-          "Allah"
-        ],
-        [
-          "fr",
-          "aux"
+          "La sourate"
         ],
         [
           "enreg",
@@ -196,7 +187,16 @@
         ],
         [
           "fr",
-          "dans cette sourate ?"
+          "dit : Qu'ils adorent donc le Seigneur de cette Maison, la"
+        ],
+        [
+          "enreg",
+          "kaaba",
+          "Kaaba"
+        ],
+        [
+          "fr",
+          ". Est-ce vrai ?"
         ]
       ]
     }

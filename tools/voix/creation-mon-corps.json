@@ -130,22 +130,8 @@
     },
     {
       "id": "13",
-      "ecrit": "Pourquoi Allah nous a-t-Il donné l'ouïe, la vue et le cœur ?",
-      "dit": [
-        [
-          "fr",
-          "Pourquoi"
-        ],
-        [
-          "enreg",
-          "allah",
-          "Allah"
-        ],
-        [
-          "fr",
-          "nous a-t-Il donné l'ouïe, la vue et le cœur ?"
-        ]
-      ]
+      "ecrit": "C'est l'heure de dormir, mais tu veux encore jouer. Que fais-tu ?",
+      "dit": "C'est l'heure de dormir, mais tu veux encore jouer. Que fais-tu ?"
     }
   ]
 }

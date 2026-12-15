@@ -30,13 +30,13 @@
     "lecon": "coran-moussa-pharaon",
     "enonce": "Allah a envoyé Moussa pour délivrer les Banou Israïl.",
     "source_type": "coran",
-    "reference": "Sourate Ta-Ha (20), verset 47 (référence à ajouter à la leçon)",
-    "passage": "20:47 (dans assets/quran/cites, sous « versets 42-49 ») : « Envoie donc les Enfants d’Israël en notre compagnie et ne les châtie plus. » (Hamidullah, Complexe du Roi Fahd, assets/quran/cites/traduction_fr.json)",
-    "ne_dit_pas": "Aucune question tant que la source n'est pas dans la leçon.",
+    "reference": "Sourate Ta-Ha (20), verset 47",
+    "passage": "« Allez donc chez lui ! Puis, dites-lui : \"Nous sommes tous deux, les Messagers de ton Seigneur. Envoie donc les Enfants d’Israël en notre compagnie et ne les châtie plus. » (extrait) (Hamidullah, Complexe du Roi Fahd, assets/quran/cites/traduction_fr.json)",
+    "ne_dit_pas": "Rien sur ce que Pharaon faisait aux Banou Israïl. Aucune question écrite dans ce lot.",
     "niveau_min": 4,
     "sensible": false,
-    "statut": "a_verifier",
-    "note": "À VÉRIFIER : l'histoire dit « Allah a envoyé Moussa pour les sauver » ; aucune source de la leçon ne le porte. Ajouter 20:47 (ou 26:17)."
+    "statut": "verifie",
+    "note": "Source ajoutée à la leçon le 15 décembre 2026 (décision de l'administrateur, relecture du niveau 4) ; texte copié de traduction_fr.json (« versets 42-49 »)."
   },
   {
     "id": "fait-coran-moussa-pharaon-04",

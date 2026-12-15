@@ -209,7 +209,7 @@ def plan_youssouf(film):
         ('05_pardon', eleven_lights, ['11', '12', '13'], 0.5, 1.2, dict(top=True)),
         ('06_retenir', R('Comme Youssouf, je pardonne de bon cœur.', VIOLET, (LAV, 0xF8F4FF)), ['14'], 0.6, 1.8,
          dict(no_caption=True)),
-        ('07_question', Q(['Quand ses frères ont avoué leur faute,', 'qu\'a fait Youssouf ?']), ['15'], 0.5, 2.2,
+        ('07_question', Q(['Ton copain a raconté ton secret.', "Le lendemain, il s'excuse.", 'Que fais-tu, comme Youssouf ?']), ['15'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 
@@ -405,7 +405,7 @@ def plan_paradis(film):
         ('03_salam', peace_words, ['07', '08'], 0.5, 0.8, dict(top=True)),
         ('04_merveilles', light_door, ['09', '10', '11', '12'], 0.5, 1.2, dict(top=True)),
         ('05_retenir', seeds_refrain, ['13'], 0.6, 1.8, dict(no_caption=True)),
-        ('06_question', Q(['Qui a déjà vu', 'les merveilles du Paradis ?']), ['14'], 0.5, 2.2,
+        ('06_question', Q(['Allah a préparé au Paradis des merveilles', 'que personne ne peut imaginer.', 'Est-ce vrai ?']), ['14'], 0.5, 2.2,
          dict(no_caption=True, fade_out=0.8)),
     ]
 

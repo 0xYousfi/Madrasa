@@ -20,7 +20,7 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3231, hadith de 'Aïcha",
+      "reference": "Sahih al-Bukhari 3231, hadith de 'Aïcha (Bad' al-Khalq, livre 59 hadith 42)",
       "note": "Le jour le plus dur : Ibn 'Abd Yalil refuse son appel ; il repart affligé jusqu'à Qarn ath-Tha'alib ; un nuage, Jibril ; l'ange des montagnes propose de refermer les deux montagnes sur eux ; « J'espère plutôt qu'Allah fera sortir de leur descendance des gens qui adoreront Allah seul. » Numéro vérifié sur sunnah.com."
     },
     {
@@ -30,27 +30,22 @@
     },
     {
       "type": "hadith",
-      "reference": "Sunan Abi Dawud 3025, hadith de Jabir ibn 'Abdillah (sahih selon al-Albani)",
+      "reference": "Sunan Abi Dawud 3025, hadith de Jabir ibn 'Abdillah (Kitab al-Kharaj, livre 20 hadith 98 ; sahih selon al-Albani)",
       "note": "La délégation de Thaqif (les gens de Taïf) prête serment au Prophète ﷺ et devient musulmane. Appuie « plus tard, les gens de Taïf sont devenus musulmans ». Vérifié sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Après Taïf, l'ange des montagnes a proposé de punir son peuple. Qu'a répondu le Prophète ﷺ ?",
+    "prompt": "L'ange des montagnes a proposé de punir les gens de Taïf. Le Prophète ﷺ a dit non : il a espéré que leurs enfants adorent Allah seul. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Il n'a rien répondu à l'ange",
-        "correct": false,
-        "feedback": "Il a répondu à l'ange ! Il a dit non, et il a espéré le bien. Pour qui ?"
-      },
-      {
-        "text": "Il a espéré le bien pour leurs enfants",
+        "text": "C'est vrai",
         "correct": true,
-        "feedback": "Oui ! Il a dit : j'espère que leurs enfants adoreront Allah seul."
+        "feedback": "Oui ! Il a pardonné, et il a pensé aux enfants de Taïf."
       },
       {
-        "text": "Il a demandé à revenir plus tard",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Ce n'est pas ce qu'il a dit. Il a dit non, et il a espéré le bien : pour qui ?"
+        "feedback": "Souviens-toi : il a dit non à l'ange. Pour qui a-t-il espéré le bien ?"
       }
     ]
   },
@@ -82,7 +77,7 @@
       "difficulte": 3,
       "prompt": "Plus tard, les gens de Taïf sont devenus musulmans.",
       "vrai": true,
-      "feedback": "C'est vrai. Plus tard, les gens de Taïf sont venus à Médine et sont devenus musulmans."
+      "feedback": "C'est vrai. Le Prophète ﷺ avait espéré le bien pour eux !"
     }
   ],
   "mission": "Aujourd'hui, fais une invocation pour quelqu'un qui t'a fait de la peine : qu'Allah le guide.",

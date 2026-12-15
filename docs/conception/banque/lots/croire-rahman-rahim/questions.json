@@ -341,14 +341,14 @@
         "fait-croire-rahman-rahim-08",
         "fait-croire-rahman-rahim-09"
       ],
-      "type": "combien"
+      "type": "vrai-faux"
     },
     "croire-rahman-rahim#r1": {
       "faits": [
         "fait-croire-rahman-rahim-01",
         "fait-croire-rahman-rahim-05"
       ],
-      "type": "quoi"
+      "type": "vrai-faux"
     },
     "croire-rahman-rahim#r2": {
       "faits": [

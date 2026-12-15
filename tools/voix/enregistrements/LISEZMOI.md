@@ -47,6 +47,7 @@ La voix de synthèse française ne prononce pas bien l'arabe. Les mots arabes de
 | `lettre_ha` | ḥāʾ (حَاء), le son de la lettre : un « h » soufflé du milieu de la gorge | Lettres ج ح خ |
 | `lettre_kha` | khāʾ (خَاء), le son de la lettre : « kh », qui frotte dans la gorge | Lettres ج ح خ |
 | `jamal` | jamal (جَمَل), le chameau | Lettres ج ح خ |
+| `jabal` | jabal (جَبَل), la montagne | Les lettres se donnent la main |
 | `halib` | ḥalīb (حَلِيب), le lait | Lettres ج ح خ |
 | `khubz` | khubz (خُبْز), le pain | Lettres ج ح خ |
 | `aicha` | ʿĀʾisha (عَائِشَة) | Aider à la maison |

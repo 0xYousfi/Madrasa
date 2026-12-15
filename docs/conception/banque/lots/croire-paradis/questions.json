@@ -276,7 +276,7 @@
         "fait-croire-paradis-10",
         "fait-croire-paradis-09"
       ],
-      "type": "quoi"
+      "type": "vrai-faux"
     },
     "croire-paradis#r1": {
       "faits": [

@@ -408,10 +408,9 @@
   },
   "pratique-aid#r1": {
    "faits": [
-    "fait-pratique-aid-05",
-    "fait-pratique-aid-06"
+    "fait-pratique-aid-05"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "pratique-aid#r2": {
    "faits": [

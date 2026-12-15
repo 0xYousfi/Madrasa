@@ -22,7 +22,7 @@
     {
       "type": "coran",
       "reference": "Sourate Quraych (106), versets 1-4",
-      "note": "Les voyages d'hiver et d'été ; adorer le Seigneur de cette Maison, qui les a nourris contre la faim et rassurés contre la peur. Selon as-Sa'di : l'hiver vers le Yémen, l'été vers le Cham. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "Les voyages d'hiver et d'été ; adorer le Seigneur de cette Maison, qui les a nourris contre la faim et rassurés contre la peur. Selon as-Sa'di : l'hiver vers le Yémen, l'été vers le Cham. Note [1099] de Hamidullah : « En hiver: vers le Yémen. En été: vers la Syrie. » Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "coran",
@@ -31,22 +31,17 @@
     }
   ],
   "question": {
-    "prompt": "Que demande Allah aux Qouraych dans cette sourate ?",
+    "prompt": "La sourate Quraych dit : « Qu’ils adorent donc le Seigneur de cette Maison (la Kaaba). » Est-ce vrai ?",
     "choices": [
       {
-        "text": "De voyager encore plus",
-        "correct": false,
-        "feedback": "Les voyages étaient un cadeau d'Allah. Mais que leur demande-t-Il ?"
-      },
-      {
-        "text": "D'adorer le Seigneur de la Kaaba",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Celui qui les nourrit et les protège mérite d'être adoré."
       },
       {
-        "text": "De quitter La Mecque",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Au contraire, Allah les protégeait à La Mecque. Que leur demande-t-Il ?"
+        "feedback": "Écoute encore la sourate : qui doivent-ils adorer ?"
       }
     ]
   },

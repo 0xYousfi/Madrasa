@@ -12,7 +12,7 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "{enfant}, Papa écrit بَيْت sur une feuille. Tu connais ب… mais elle n'a pas la même forme !",
+    "text": "{enfant}, Papa écrit جَبَل sur une feuille. Tu connais ب… mais elle n'a pas la même forme !",
     "illustration": "lettres_liees",
     "illustration_alt": "La lettre ب écrite au début, au milieu et à la fin d'un mot"
   },
@@ -76,5 +76,5 @@
     }
   ],
   "mission": "Aujourd'hui, avec un grand, trouve ب au début, au milieu et à la fin.",
-  "parent_tip": "Écrivez بَيْت en grand. Votre enfant entoure ب, puis la cherche dans d'autres mots : début, milieu ou fin ?"
+  "parent_tip": "Écrivez جَبَل en grand. Votre enfant entoure ب, puis la cherche dans d'autres mots : début, milieu ou fin ?"
 }

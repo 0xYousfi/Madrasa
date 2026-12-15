@@ -15,7 +15,7 @@ Thabat : garder sa foi, même quand on est peu nombreux.
 ## Texte de la leçon
 - **Valeur :** Thabat, garder sa foi, même quand on est peu nombreux.
 - **Situation :** {enfant}, à la cantine, ton plateau n'est pas comme celui des autres. Un copain te demande pourquoi. Tu n'oses pas trop répondre.
-- **Histoire :** Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, Khadija. On raconte que son cousin Ali, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! Puis Zayd, qui vivait aussi dans sa maison. Et son ami fidèle, Abou Bakr. Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans. On raconte qu'ils se retrouvaient en cachette, chez al-Arqam, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. Même peu nombreux, on garde sa foi.
+- **Histoire :** Après Hira, le Prophète ﷺ a d'abord parlé de l'islam en secret, à ses proches. La première à croire a été sa femme, Khadija. On raconte que son cousin Ali, qui vivait chez lui, a cru ensuite. Ali n'était qu'un enfant ! On raconte que Zayd, qui vivait aussi dans sa maison, a cru lui aussi. Et son ami fidèle, Abou Bakr. On raconte qu'il a parlé de l'islam à ses amis : plusieurs ont cru. On raconte qu'ils se retrouvaient en cachette, chez al-Arqam, pour apprendre le Coran. Ils n'étaient pas nombreux. Mais ils ont gardé leur foi. Même peu nombreux, on garde sa foi.
 - **Question :** « Qui a cru en premier au Prophète ﷺ ? »
   - Abou Bakr (faux)
   - Ali (faux)

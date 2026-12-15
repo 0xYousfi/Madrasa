@@ -161,11 +161,20 @@
     },
     {
       "id": "12",
-      "ecrit": "Quand Allah donne la victoire, que faut-il faire ?",
+      "ecrit": "Dans an-Nasr, Allah demande au Prophète ﷺ de célébrer Sa gloire et d'implorer Son pardon. Est-ce vrai ?",
       "dit": [
         [
           "fr",
-          "Quand"
+          "Dans"
+        ],
+        [
+          "enreg",
+          "an_nasr",
+          "An-Nasr"
+        ],
+        [
+          "fr",
+          ","
         ],
         [
           "enreg",
@@ -174,7 +183,16 @@
         ],
         [
           "fr",
-          "donne la victoire, que faut-il faire ?"
+          "demande au Prophète"
+        ],
+        [
+          "enreg",
+          "saw",
+          "salla Llahou alayhi wa sallam"
+        ],
+        [
+          "fr",
+          "de célébrer Sa gloire et d'implorer Son pardon. Est-ce vrai ?"
         ]
       ]
     }

@@ -90,11 +90,11 @@
     },
     {
       "id": "06",
-      "ecrit": "Puis Zayd, qui vivait aussi dans sa maison.",
+      "ecrit": "On raconte que Zayd, qui vivait aussi dans sa maison, a cru lui aussi.",
       "dit": [
         [
           "fr",
-          "Puis"
+          "On raconte que"
         ],
         [
           "enreg",
@@ -103,7 +103,7 @@
         ],
         [
           "fr",
-          ", qui vivait aussi dans sa maison."
+          ", qui vivait aussi dans sa maison, a cru lui aussi."
         ]
       ]
     },
@@ -128,18 +128,8 @@
     },
     {
       "id": "08",
-      "ecrit": "Abou Bakr a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans.",
-      "dit": [
-        [
-          "enreg",
-          "abu_bakr",
-          "Abou Bakr"
-        ],
-        [
-          "fr",
-          "a parlé de l'islam à ses amis, et plusieurs sont devenus musulmans."
-        ]
-      ]
+      "ecrit": "On raconte qu'il a parlé de l'islam à ses amis : plusieurs ont cru.",
+      "dit": "On raconte qu'il a parlé de l'islam à ses amis : plusieurs ont cru."
     },
     {
       "id": "09",

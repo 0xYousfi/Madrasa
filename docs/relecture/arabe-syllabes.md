@@ -21,7 +21,7 @@ Statut : brouillon, en attente du comité.
   - Il s'est assis (faux)
   - Il est parti (faux)
 - **Mission :** Aujourd'hui, lis un des trois mots à Papa ou Maman, syllabe par syllabe.
-- **Conseil aux parents :** Lisez lentement en tapant dans les mains à chaque syllabe : ka-ta-ba. Montrez comment les lettres s'attachent : la forme change, mais la lettre reste la même. Ces trois verbes reviennent souvent dans le Coran.
+- **Conseil aux parents :** Lisez lentement en tapant dans les mains à chaque syllabe : ka-ta-ba. Montrez comment les lettres s'attachent : la forme change, mais la lettre reste la même. كَتَبَ et ذَهَبَ reviennent souvent dans le Coran.
 - **Illustration :** Trois syllabes arabes qui se rapprochent pour former un mot (aucun personnage).
 
 ## Sources

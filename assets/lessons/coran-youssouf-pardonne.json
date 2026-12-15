@@ -26,7 +26,7 @@
     {
       "type": "coran",
       "reference": "Sourate Yusuf (12), verset 58",
-      "note": "Ses frères viennent et entrent chez lui ; il les reconnaît, eux ne le reconnaissent pas. Selon as-Sa'di, ils venaient chercher des provisions pendant la disette."
+      "note": "Ses frères viennent et entrent chez lui ; il les reconnaît, eux ne le reconnaissent pas. Selon as-Sa'di, ils venaient en Égypte (« إلى مصر ») chercher des provisions pendant la disette."
     },
     {
       "type": "coran",
@@ -40,54 +40,39 @@
     }
   ],
   "question": {
-    "prompt": "Quand ses frères ont avoué leur faute, qu'a fait Youssouf ?",
+    "prompt": "Ton copain a raconté ton secret. Le lendemain, il s'excuse. Que fais-tu, comme Youssouf ?",
     "choices": [
       {
-        "text": "Il est parti voir le roi",
+        "text": "Je lui raconte un de ses secrets",
         "correct": false,
-        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'a-t-il dit à ses frères ?"
+        "feedback": "Se venger ne répare rien. Youssouf aurait pu se venger : qu'a-t-il fait ?"
       },
       {
-        "text": "Il leur a pardonné",
+        "text": "Je lui pardonne de bon cœur",
         "correct": true,
-        "feedback": "Oui ! Aucun reproche : il a même demandé à Allah de leur pardonner."
+        "feedback": "Oui ! Aucun reproche : Youssouf a même demandé à Allah de leur pardonner."
       },
       {
-        "text": "Il est retourné à son travail",
+        "text": "Je lui rappelle sa faute tous les jours",
         "correct": false,
-        "feedback": "Ce n'est pas ce que dit l'histoire. Qu'a-t-il dit à ses frères ?"
+        "feedback": "Youssouf n'a fait aucun reproche à ses frères. Et toi ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Que faisait Youssouf, devenu un homme important en Égypte ?",
-      "choices": [
-        {
-          "text": "Il s'occupait des réserves de nourriture",
-          "correct": true,
-          "feedback": "Oui ! Et ses frères sont venus chercher à manger."
-        },
-        {
-          "text": "Il gardait les troupeaux du roi",
-          "correct": false,
-          "feedback": "Ses frères sont venus le voir pour chercher à manger. De quoi s'occupait-il ?"
-        },
-        {
-          "text": "Il construisait les bateaux du roi",
-          "correct": false,
-          "feedback": "Ses frères sont venus le voir pour chercher à manger. De quoi s'occupait-il ?"
-        }
-      ]
+      "prompt": "En Égypte, Youssouf s'occupait des réserves de nourriture.",
+      "vrai": true,
+      "feedback": "C'est vrai. Et ses frères sont venus chercher à manger."
     },
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "Les frères ont tout de suite reconnu Youssouf.",
-      "vrai": false,
-      "feedback": "C'est faux : Youssouf les a reconnus, mais eux ne l'ont pas reconnu."
+      "prompt": "Youssouf a reconnu ses frères, mais eux ne l'ont pas reconnu.",
+      "vrai": true,
+      "feedback": "C'est vrai. Plus tard, il leur a dit qui il était."
     }
   ],
   "mission": "Aujourd'hui, si quelqu'un s'excuse, dis-lui : c'est oublié. Et demande à Allah du bien pour lui.",

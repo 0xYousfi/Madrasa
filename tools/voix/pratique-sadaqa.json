@@ -199,11 +199,11 @@
     },
     {
       "id": "14",
-      "ecrit": "Lequel de ces gestes est une sadaqa ?",
+      "ecrit": "Un copain est triste, et tu n'as rien à lui donner. Quelle sadaqa peux-tu lui faire ?",
       "dit": [
         [
           "fr",
-          "Lequel de ces gestes est une"
+          "Un copain est triste, et tu n'as rien à lui donner. Quelle"
         ],
         [
           "enreg",
@@ -212,7 +212,7 @@
         ],
         [
           "fr",
-          "?"
+          "peux-tu lui faire ?"
         ]
       ]
     }

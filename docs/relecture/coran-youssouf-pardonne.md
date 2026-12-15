@@ -16,10 +16,10 @@ Statut : brouillon, en attente du comité.
 - **Valeur :** 'Afw, pardonner de bon cœur à celui qui regrette.
 - **Situation :** {enfant}, ton copain a raconté ton secret à toute la classe. Le lendemain, il vient s'excuser, tout gêné.
 - **Histoire :** Tu te souviens de Youssouf et de ses frères jaloux ? Des années plus tard, Youssouf est devenu un homme important en Égypte. Il s'occupait des réserves de nourriture. Un jour, ses frères sont venus chercher à manger. Youssouf les a reconnus. Eux ne l'ont pas reconnu ! Plus tard, il leur a dit qu'il était Youssouf. Ses frères ont eu honte. Ils ont avoué qu'ils avaient fait une faute. Youssouf aurait pu se venger. Mais il ne leur a fait aucun reproche. Il leur a dit : « Qu'Allah vous pardonne. » Comme Youssouf, je pardonne de bon cœur.
-- **Question :** « Quand ses frères ont avoué leur faute, qu'a fait Youssouf ? »
-  - Il est parti voir le roi (faux)
-  - **Il leur a pardonné (bonne réponse)**
-  - Il est retourné à son travail (faux)
+- **Question :** « Ton copain a raconté ton secret. Le lendemain, il s'excuse. Que fais-tu, comme Youssouf ? »
+  - Je lui raconte un de ses secrets (faux)
+  - **Je lui pardonne de bon cœur (bonne réponse)**
+  - Je lui rappelle sa faute tous les jours (faux)
 - **Mission :** Aujourd'hui, si quelqu'un s'excuse, dis-lui : c'est oublié. Et demande à Allah du bien pour lui.
 - **Conseil aux parents :** Dans le verset 100, Youssouf parle de la discorde semée par le Chaytane, et non de la faute de ses frères : il ne les accuse plus. Pardonner, c'est aussi ne plus ressortir la faute. À la maison, après une dispute réglée, évitez « tu te souviens quand tu… ».
 - **Illustration :** De grands greniers à blé en Égypte, sous un ciel doré (aucun personnage).

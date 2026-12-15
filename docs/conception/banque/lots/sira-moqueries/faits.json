@@ -146,14 +146,14 @@
   "id": "fait-sira-moqueries-12",
   "lecon": "sira-moqueries",
   "enonce": "Il n'a pas répondu aux moqueries par des moqueries.",
-  "source_type": "coran",
-  "reference": "Déduit de la sourate al-Muzzammil (73), verset 10 (fiche docs/verification/sira-moqueries.md : « à valider »)",
-  "passage": "« Et endure ce qu’ils disent; et écarte-toi d’eux d’une façon convenable. » (traduction Hamidullah (assets/quran/cites/traduction_fr.json), copiée par script)",
-  "ne_dit_pas": "C'est une déduction, pas un texte : aucune question tant qu'une source directe n'est pas ajoutée (proposition : Sahih al-Bukhari 4838, livre 65 hadith 359, 'Abdallah ibn 'Amr, relu sur sunnah.com : « وَلاَ يَدْفَعُ السَّيِّئَةَ بِالسَّيِّئَةِ وَلَكِنْ يَعْفُو وَيَصْفَحُ » ; nouvelle source, à ajouter à la leçon si le comité l'accepte).",
+  "source_type": "hadith",
+  "reference": "Sahih al-Bukhari 4838 ('Abdallah ibn 'Amr), Kitab at-Tafsir, livre 65 hadith 359 (sunnah.com) ; et Sourate al-Muzzammil (73), verset 10",
+  "passage": "« وَلاَ يَدْفَعُ السَّيِّئَةَ بِالسَّيِّئَةِ وَلَكِنْ يَعْفُو وَيَصْفَحُ » — « il ne repousse pas le mal par le mal, mais il excuse et pardonne » (traduction de sens, agent Sources) ; 73:10 : « Et endure ce qu’ils disent; et écarte-toi d’eux d’une façon convenable. » (Hamidullah, Complexe du Roi Fahd, assets/quran/cites/traduction_fr.json)",
+  "ne_dit_pas": "Aucune question écrite dans ce lot (le retour de #q ne s'appuie plus sur ce fait).",
   "niveau_min": 4,
   "sensible": false,
-  "statut": "a_verifier",
-  "note": "À vérifier par le comité."
+  "statut": "verifie",
+  "note": "Al-Bukhari 4838 relu sur https://sunnah.com/bukhari:4838 et ajouté à la leçon le 15 décembre 2026 (décision de l'administrateur)."
  },
  {
   "id": "fait-sira-moqueries-13",

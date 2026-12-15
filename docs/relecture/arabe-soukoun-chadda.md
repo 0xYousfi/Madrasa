@@ -15,7 +15,7 @@ Statut : brouillon, en attente du comité.
 ## Texte de la leçon
 - **Valeur :** 'Ilm, apprendre à lire le Coran.
 - **Situation :** {enfant}, dans ton Coran, tu vois un petit rond et un petit « w ». Qu'est-ce que c'est ?
-- **Histoire :** Tu connais déjà les trois voyelles : fatha, kasra et damma. Voici deux nouveaux signes. Le soukoun : un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle. Comme dans قُلْ (qoul) : dis ! C'est le premier mot de la sourate al-Ikhlas. La chadda : un petit « w » au-dessus de la lettre. La lettre se dit deux fois, bien appuyée. Comme dans أُمّ (oumm) : maman ! Et dans مُحَمَّد (Mouhammad), le mim est doublé. Le soukoun se repose, la chadda appuie !
+- **Histoire :** Tu connais déjà les trois voyelles : fatha, kasra et damma. Voici deux nouveaux signes. Le soukoun : un petit rond au-dessus de la lettre. La lettre se repose, sans voyelle. Comme dans قُلْ (qoul) : dis ! C'est le premier mot de la sourate al-Ikhlas. La chadda : un petit « w » au-dessus de la lettre. La lettre se dit deux fois, bien appuyée. Comme dans أُمّ (oumm) : maman ! Et dans مُحَمَّد (Mouhammad ﷺ), le mim est doublé. Le soukoun se repose, la chadda appuie !
 - **Question :** « Que fait la chadda sur une lettre ? »
   - La lettre se repose (faux)
   - **La lettre se dit deux fois (bonne réponse)**

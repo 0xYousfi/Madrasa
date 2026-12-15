@@ -140,8 +140,18 @@
     },
     {
       "id": "14",
-      "ecrit": "Qui a déjà vu les merveilles du Paradis ?",
-      "dit": "Qui a déjà vu les merveilles du Paradis ?"
+      "ecrit": "Allah a préparé au Paradis des merveilles que personne ne peut imaginer. Est-ce vrai ?",
+      "dit": [
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "a préparé au Paradis des merveilles que personne ne peut imaginer. Est-ce vrai ?"
+        ]
+      ]
     }
   ]
 }

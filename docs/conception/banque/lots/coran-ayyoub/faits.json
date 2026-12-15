@@ -17,13 +17,13 @@
     "lecon": "coran-ayyoub",
     "enonce": "Ayyoub était un prophète.",
     "source_type": "coran",
-    "reference": "Sourate an-Nisa (4), verset 163 ; Sourate al-An'am (6), verset 84 (références à ajouter à la leçon)",
-    "passage": "4:163 et 6:84 nomment Ayyoub parmi les prophètes ; traduction Hamidullah non relevée (absente de assets/quran/cites/)",
-    "ne_dit_pas": "Aucune question tant que la source n'est pas dans la leçon.",
+    "reference": "Sourate an-Nisa (4), verset 163",
+    "passage": "« Nous t’avons fait une révélation comme Nous fîmes à Noé et aux Prophètes après lui. Et Nous avons fait révélation à Abraham, à Ismaël, à Isaac, à Jacob, aux Tribus, à Jésus, à Job, à Jonas, à Aaron et à Salomon, et Nous avons donné les Psaumes (Az-Zabûr) à David. » (Hamidullah, Complexe du Roi Fahd, assets/quran/cites/traduction_fr.json)",
+    "ne_dit_pas": "Rien d'autre. Aucune question écrite dans ce lot.",
     "niveau_min": 4,
     "sensible": false,
-    "statut": "a_verifier",
-    "note": "À VÉRIFIER : l'histoire dit « Ayyoub était un prophète », mais aucune source de la leçon ne le porte. Ajouter 4:163 ou 6:84 (texte par tools/sources_coran.py)."
+    "statut": "verifie",
+    "note": "Source ajoutée à la leçon le 15 décembre 2026 (décision de l'administrateur, relecture du niveau 4) ; texte copié de traduction_fr.json."
   },
   {
     "id": "fait-coran-ayyoub-03",

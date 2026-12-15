@@ -218,11 +218,20 @@
     },
     {
       "id": "14",
-      "ecrit": "Qu'a répondu le Prophète ﷺ à l'ange des montagnes ?",
+      "ecrit": "L'ange des montagnes a proposé de punir les gens de Taïf. Le Prophète ﷺ a dit non : il a espéré que leurs enfants adorent Allah seul. Est-ce vrai ?",
       "dit": [
         [
           "fr",
-          "Qu'a répondu le Prophète"
+          "L'ange des montagnes a proposé de punir les gens de"
+        ],
+        [
+          "enreg",
+          "taif",
+          "Taïf"
+        ],
+        [
+          "fr",
+          ". Le Prophète"
         ],
         [
           "enreg",
@@ -231,7 +240,16 @@
         ],
         [
           "fr",
-          "à l'ange des montagnes ?"
+          "a dit non : il a espéré que leurs enfants adorent"
+        ],
+        [
+          "enreg",
+          "allah",
+          "Allah"
+        ],
+        [
+          "fr",
+          "seul. Est-ce vrai ?"
         ]
       ]
     }

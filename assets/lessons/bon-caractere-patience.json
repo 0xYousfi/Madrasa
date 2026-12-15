@@ -20,7 +20,7 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1469, hadith d'Abu Sa'id al-Khudri",
+      "reference": "Sahih al-Bukhari 1469, hadith d'Abu Sa'id al-Khudri (livre 24 hadith 71)",
       "note": "Celui qui s'efforce à la patience, Allah le rend patient ; personne n'a reçu de don meilleur et plus vaste que la patience. Numéro vérifié sur sunnah.com."
     },
     {
@@ -37,6 +37,11 @@
       "type": "coran",
       "reference": "Sourate al-Muzzammil (73), verset 10",
       "note": "Endure ce qu'ils disent. Rappel de la leçon sur les moqueries."
+    },
+    {
+      "type": "coran",
+      "reference": "Sourate al-Anbiya (21), versets 83-84",
+      "note": "Ayyoub implore son Seigneur : « Le mal m’a touché. » Selon as-Sa'di, Allah l'a éprouvé par une dure épreuve, longtemps, et il est resté patient. Traduction : Hamidullah (Complexe du Roi Fahd). Rappel de la leçon sur Ayyoub (« Ayyoub a patienté dans la maladie »)."
     }
   ],
   "question": {

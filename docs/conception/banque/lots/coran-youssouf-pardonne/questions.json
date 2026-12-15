@@ -306,17 +306,16 @@
   "rattacher": {
     "coran-youssouf-pardonne#q": {
       "faits": [
-        "fait-coran-youssouf-pardonne-09",
-        "fait-coran-youssouf-pardonne-08"
+        "fait-coran-youssouf-pardonne-13",
+        "fait-coran-youssouf-pardonne-09"
       ],
-      "type": "quoi"
+      "type": "situation"
     },
     "coran-youssouf-pardonne#r1": {
       "faits": [
-        "fait-coran-youssouf-pardonne-02",
-        "fait-coran-youssouf-pardonne-01"
+        "fait-coran-youssouf-pardonne-02"
       ],
-      "type": "quoi"
+      "type": "vrai-faux"
     },
     "coran-youssouf-pardonne#r2": {
       "faits": [
