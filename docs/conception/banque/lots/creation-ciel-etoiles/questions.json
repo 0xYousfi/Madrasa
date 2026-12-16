@@ -1,0 +1,190 @@
+{
+  "questions": [
+    {
+      "id": "creation-ciel-etoiles#b01",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Le Coran compare les étoiles à des lampes.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Des lampes qui décorent la nuit.",
+      "fait_principal": "fait-creation-ciel-etoiles-02",
+      "faits": [
+        "fait-creation-ciel-etoiles-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-ciel-etoiles#b02",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le Coran dit : « Et au moyen des étoiles [les gens] se guident. »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Autrefois, les voyageurs regardaient les étoiles pour trouver leur chemin.",
+      "fait_principal": "fait-creation-ciel-etoiles-03",
+      "faits": [
+        "fait-creation-ciel-etoiles-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-ciel-etoiles#b03",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "La nuit, sans carte, des voyageurs cherchent leur chemin. Que regardent-ils ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-creation-ciel-etoiles-03",
+      "faits": [
+        "fait-creation-ciel-etoiles-03"
+      ],
+      "reponses": [
+        {
+          "texte": "Les étoiles",
+          "correcte": true,
+          "retour": "Oui ! Le Coran dit que les gens se guident par les étoiles."
+        },
+        {
+          "texte": "Les nuages",
+          "correcte": false,
+          "retour": "Les nuages bougent tout le temps ! Que regardent-ils, dans le ciel ?"
+        },
+        {
+          "texte": "Le vent",
+          "correcte": false,
+          "retour": "On ne voit pas le vent ! Que regardent-ils, dans le ciel ?"
+        },
+        {
+          "texte": "Les vagues",
+          "correcte": false,
+          "retour": "Les vagues bougent tout le temps ! Que regardent-ils, dans le ciel ?"
+        },
+        {
+          "texte": "Les oiseaux",
+          "correcte": false,
+          "retour": "La nuit, les oiseaux dorment ! Que regardent-ils, dans le ciel ?"
+        },
+        {
+          "texte": "Le sable",
+          "correcte": false,
+          "retour": "Le sable se ressemble partout ! Que regardent-ils, dans le ciel ?"
+        }
+      ]
+    },
+    {
+      "id": "creation-ciel-etoiles#b04",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans le verset récité, la nuit et le jour qui se suivent sont des signes.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Des signes pour ceux qui réfléchissent.",
+      "fait_principal": "fait-creation-ciel-etoiles-07",
+      "faits": [
+        "fait-creation-ciel-etoiles-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-ciel-etoiles#b05",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "En regardant le ciel plein d'étoiles, on peut dire : soubhana Llah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Gloire à Allah, qui a créé tout ça !",
+      "fait_principal": "fait-creation-ciel-etoiles-09",
+      "faits": [
+        "fait-creation-ciel-etoiles-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "creation-ciel-etoiles#b06",
+      "lecon": "creation-ciel-etoiles",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "En voiture, la nuit, tu vois plein d'étoiles par la fenêtre. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-creation-ciel-etoiles-10",
+      "faits": [
+        "fait-creation-ciel-etoiles-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Je les regarde, et je pense à Allah.",
+          "correcte": true,
+          "retour": "Oui ! Quand je regarde le ciel, je pense à Allah qui l'a créé."
+        },
+        {
+          "texte": "Je ferme vite les yeux.",
+          "correcte": false,
+          "retour": "Tu rates un beau signe d'Allah ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je dis que c'est rien de spécial.",
+          "correcte": false,
+          "retour": "C'est Allah qui les a créées ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je me plains d'être en voiture.",
+          "correcte": false,
+          "retour": "Regarde plutôt dehors ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je regarde seulement mes pieds.",
+          "correcte": false,
+          "retour": "Lève les yeux ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je tape à la fenêtre.",
+          "correcte": false,
+          "retour": "Ça dérange Papa ou Maman ! Que peux-tu faire ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "creation-ciel-etoiles#q": {
+      "faits": [
+        "fait-creation-ciel-etoiles-01",
+        "fait-creation-ciel-etoiles-03"
+      ],
+      "type": "vrai-faux"
+    },
+    "creation-ciel-etoiles#r1": {
+      "faits": [
+        "fait-creation-ciel-etoiles-04",
+        "fait-creation-ciel-etoiles-05"
+      ],
+      "type": "vrai-faux"
+    },
+    "creation-ciel-etoiles#r2": {
+      "faits": [
+        "fait-creation-ciel-etoiles-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

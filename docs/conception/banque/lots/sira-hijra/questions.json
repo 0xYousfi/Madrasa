@@ -1,0 +1,286 @@
+{
+ "questions": [
+  {
+   "id": "sira-hijra#b01",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 1,
+   "enonce": "Avec qui le Prophète ﷺ est-il parti de La Mecque, pendant la Hijra ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-hijra-03",
+   "faits": [
+    "fait-sira-hijra-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Abou Bakr",
+     "correcte": true,
+     "retour": "Oui ! Son ami Abou Bakr."
+    },
+    {
+     "texte": "'Umar",
+     "correcte": false,
+     "retour": "'Umar était un grand compagnon. Mais dans la grotte, qui était avec le Prophète ﷺ ?"
+    },
+    {
+     "texte": "'Uthman",
+     "correcte": false,
+     "retour": "Ce n'est pas lui. Qui était caché dans la grotte avec le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas Bilal. Qui était son ami dans la grotte ?"
+    },
+    {
+     "texte": "Zayd",
+     "correcte": false,
+     "retour": "Ce n'est pas Zayd. Qui a dit : s'ils regardent sous leurs pieds… ?"
+    },
+    {
+     "texte": "Hamza",
+     "correcte": false,
+     "retour": "Ce n'est pas Hamza. Qui était dans la grotte de Thawr ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-hijra#b02",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Allah a permis au Prophète ﷺ de partir de La Mecque.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il est parti avec son ami Abou Bakr.",
+   "fait_principal": "fait-sira-hijra-02",
+   "faits": [
+    "fait-sira-hijra-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-hijra#b03",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans la grotte, Abou Bakr a parlé. Il a dit : s'ils regardent sous leurs pieds, ils nous verront.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Les Qouraych étaient juste au-dessus !",
+   "fait_principal": "fait-sira-hijra-07",
+   "faits": [
+    "fait-sira-hijra-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-hijra#b04",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a répondu à Abou Bakr. Il a dit : que penses-tu de deux, quand Allah est le troisième ?",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Avec Allah, ils n'étaient pas seuls.",
+   "fait_principal": "fait-sira-hijra-08",
+   "faits": [
+    "fait-sira-hijra-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-hijra#b05",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Dans la grotte, il a été dit : « Ne t’afflige pas ». Qu'est-ce que ça veut dire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-hijra-10",
+   "faits": [
+    "fait-sira-hijra-10",
+    "fait-sira-hijra-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Ne sois pas triste",
+     "correcte": true,
+     "retour": "Oui ! Ne sois pas triste, car Allah est avec nous."
+    },
+    {
+     "texte": "Ne parle pas",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. « Ne t'afflige pas » parle du cœur. Que veut-il dire ?"
+    },
+    {
+     "texte": "Ne bouge pas",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. « Ne t'afflige pas » parle de ce qu'on ressent. Quoi ?"
+    },
+    {
+     "texte": "Ne dors pas",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à ce qu'on ressent dans son cœur."
+    },
+    {
+     "texte": "Ne regarde pas",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. « Ne t'afflige pas » parle du cœur. Que veut-il dire ?"
+    },
+    {
+     "texte": "Ne pars pas",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Pense à la tristesse : que veut dire ce mot ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-hijra#b06",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Quand le Prophète ﷺ est arrivé à Médine, les gens étaient très joyeux.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : les gens de Médine étaient fous de joie !",
+   "fait_principal": "fait-sira-hijra-11",
+   "faits": [
+    "fait-sira-hijra-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-hijra#b07",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Le soir, dans le noir, tu as un peu peur. Que peux-tu dire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-hijra-12",
+   "faits": [
+    "fait-sira-hijra-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Allah est avec moi.",
+     "correcte": true,
+     "retour": "Oui ! Comme dans la grotte : Allah est avec nous."
+    },
+    {
+     "texte": "Je suis tout seul.",
+     "correcte": false,
+     "retour": "Tu n'es pas seul. Que disait le Prophète ﷺ dans la grotte ?"
+    },
+    {
+     "texte": "Personne ne m'entend.",
+     "correcte": false,
+     "retour": "Allah entend tout. Que peux-tu dire ?"
+    },
+    {
+     "texte": "Je vais crier très fort.",
+     "correcte": false,
+     "retour": "Tu peux appeler Papa ou Maman. Et que dis-tu dans ton cœur ?"
+    },
+    {
+     "texte": "Rien ne peut m'aider.",
+     "correcte": false,
+     "retour": "Souviens-toi de la grotte. Qui était avec eux ?"
+    },
+    {
+     "texte": "Je cache ma tête et je tremble.",
+     "correcte": false,
+     "retour": "Et si tu te souvenais de la phrase à retenir ? Que dit-elle ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-hijra#b08",
+   "lecon": "sira-hijra",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Ta famille déménage dans une nouvelle ville. Ça fait un peu peur. Que te rappelles-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-hijra-13",
+   "faits": [
+    "fait-sira-hijra-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Comme pour la Hijra, Allah est avec nous.",
+     "correcte": true,
+     "retour": "Oui ! Le Prophète ﷺ est parti vers une ville nouvelle, et Allah était avec lui."
+    },
+    {
+     "texte": "Je suis seul au monde.",
+     "correcte": false,
+     "retour": "Tu n'es pas seul. Que disait le Prophète ﷺ à son ami ?"
+    },
+    {
+     "texte": "Je dois tout faire sans aide.",
+     "correcte": false,
+     "retour": "Allah t'aide, et ta famille aussi. Que te rappelles-tu ?"
+    },
+    {
+     "texte": "Personne ne pense à moi.",
+     "correcte": false,
+     "retour": "Allah pense à toi. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je dois rester caché toute la journée.",
+     "correcte": false,
+     "retour": "Pas besoin de te cacher ! Qui est avec toi ?"
+    },
+    {
+     "texte": "C'est trop dur, je ne dis rien.",
+     "correcte": false,
+     "retour": "C'est nouveau, c'est normal d'avoir peur. Que peux-tu te dire ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-hijra#q": {
+   "faits": [
+    "fait-sira-hijra-09"
+   ],
+   "type": "parole"
+  },
+  "sira-hijra#r1": {
+   "faits": [
+    "fait-sira-hijra-04"
+   ],
+   "type": "ou-quand"
+  },
+  "sira-hijra#r2": {
+   "faits": [
+    "fait-sira-hijra-06",
+    "fait-sira-hijra-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

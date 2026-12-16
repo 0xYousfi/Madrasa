@@ -1,0 +1,212 @@
+{
+  "questions": [
+    {
+      "id": "coran-issa-maryam#b01",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a choisi Maryam au-dessus des femmes des mondes.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Maryam était une femme très pieuse.",
+      "fait_principal": "fait-coran-issa-maryam-01",
+      "faits": [
+        "fait-coran-issa-maryam-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b02",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Allah a annoncé à Maryam qu'elle aurait un fils : Issa.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Les anges le lui ont annoncé, de la part d'Allah.",
+      "fait_principal": "fait-coran-issa-maryam-02",
+      "faits": [
+        "fait-coran-issa-maryam-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b03",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Issa est né sans papa.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. C'est un miracle d'Allah.",
+      "fait_principal": "fait-coran-issa-maryam-04",
+      "faits": [
+        "fait-coran-issa-maryam-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b04",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Une voix a dit à Maryam de secouer le tronc du palmier.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Des dattes fraîches allaient tomber.",
+      "fait_principal": "fait-coran-issa-maryam-07",
+      "faits": [
+        "fait-coran-issa-maryam-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b05",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Allah avait placé une source aux pieds de Maryam.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Elle pouvait boire, et manger des dattes.",
+      "fait_principal": "fait-coran-issa-maryam-08",
+      "faits": [
+        "fait-coran-issa-maryam-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b06",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "La voix a dit à Maryam : « Mange donc et bois »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Des dattes, et l'eau de la source.",
+      "fait_principal": "fait-coran-issa-maryam-09",
+      "faits": [
+        "fait-coran-issa-maryam-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b07",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Quand les gens ont posé des questions, Maryam a fait un signe vers le bébé.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et le bébé a parlé !",
+      "fait_principal": "fait-coran-issa-maryam-10",
+      "faits": [
+        "fait-coran-issa-maryam-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b08",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Issa a parlé aux gens alors qu'il était encore au berceau.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. C'est un miracle d'Allah.",
+      "fait_principal": "fait-coran-issa-maryam-11",
+      "faits": [
+        "fait-coran-issa-maryam-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b09",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le bébé Issa a dit qu'Allah lui a donné le Livre et l'a désigné prophète.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Issa est un prophète d'Allah.",
+      "fait_principal": "fait-coran-issa-maryam-13",
+      "faits": [
+        "fait-coran-issa-maryam-13"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b10",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La sourate Maryam porte le nom de la mère d'Issa.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Maryam, la mère d'Issa, a une sourate à son nom.",
+      "fait_principal": "fait-coran-issa-maryam-14",
+      "faits": [
+        "fait-coran-issa-maryam-14"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-issa-maryam#b11",
+      "lecon": "coran-issa-maryam",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans le Coran, Issa est appelé : fils de Maryam.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Maryam est sa mère.",
+      "fait_principal": "fait-coran-issa-maryam-03",
+      "faits": [
+        "fait-coran-issa-maryam-03"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "coran-issa-maryam#q": {
+      "faits": [
+        "fait-coran-issa-maryam-12",
+        "fait-coran-issa-maryam-16"
+      ],
+      "type": "vrai-faux"
+    },
+    "coran-issa-maryam#r1": {
+      "faits": [
+        "fait-coran-issa-maryam-06"
+      ],
+      "type": "quoi"
+    },
+    "coran-issa-maryam#r2": {
+      "faits": [
+        "fait-coran-issa-maryam-05"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

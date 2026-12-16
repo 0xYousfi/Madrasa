@@ -63,7 +63,9 @@ def main():
         fids = r['faits'] if isinstance(r, dict) else r
         for fid in fids:
             assert fid in ids_faits, (qid, fid)
-        typ = f", type = {q(r['type'])}" if isinstance(r, dict) and r.get('type') else ''
+        # une forme « vrai-faux » ne s'applique qu'une fois la question réécrite en vrai/faux dans la leçon
+        typ = (f", type = case when {q(r['type'])} = 'vrai-faux' and vrai is null then type else {q(r['type'])} end"
+               if isinstance(r, dict) and r.get('type') else '')
         out.append(f"update public.questions set fait_principal = {q(fids[0])}{typ} where id = {q(qid)};")
         for fid in fids[1:]:
             out.append(f"insert into public.question_faits values ({q(qid)}, {q(fid)}) on conflict do nothing;")

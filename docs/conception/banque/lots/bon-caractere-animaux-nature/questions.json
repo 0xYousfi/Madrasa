@@ -1,0 +1,501 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-animaux-nature#b01",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans l'histoire du puits, le chien assoiffé léchait la terre mouillée.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et l'homme est redescendu dans le puits pour lui.",
+   "fait_principal": "fait-bon-caractere-animaux-nature-04",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b02",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Dans l'histoire racontée par le Prophète ﷺ, l'homme assoiffé est descendu dans un puits.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a bu, puis il a vu le chien.",
+   "fait_principal": "fait-bon-caractere-animaux-nature-02",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-02",
+    "fait-bon-caractere-animaux-nature-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b03",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Les compagnons ont demandé au Prophète ﷺ si on est récompensé pour les animaux.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et le Prophète ﷺ a répondu : oui, pour tout être vivant.",
+   "fait_principal": "fait-bon-caractere-animaux-nature-07",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b04",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit qu'il y a une récompense pour tout être vivant.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Même pour un chien qui a soif !",
+   "fait_principal": "fait-bon-caractere-animaux-nature-08",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b05",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Avec Papi, tu as planté un arbre. Un oiseau mange ses fruits. Qu'est-ce que c'est ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-09",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Une sadaqa pour toi",
+     "correcte": true,
+     "retour": "Oui ! Chaque fois qu'un oiseau en mange, c'est une sadaqa."
+    },
+    {
+     "texte": "Un vol",
+     "correcte": false,
+     "retour": "L'oiseau a faim, il ne vole pas. Qu'est-ce que c'est pour toi ?"
+    },
+    {
+     "texte": "Une perte",
+     "correcte": false,
+     "retour": "Rien n'est perdu ! Qu'est-ce que c'est pour toi ?"
+    },
+    {
+     "texte": "Une bêtise de l'oiseau",
+     "correcte": false,
+     "retour": "L'oiseau a juste faim. Qu'est-ce que c'est pour toi ?"
+    },
+    {
+     "texte": "Une raison de chasser l'oiseau",
+     "correcte": false,
+     "retour": "Laisse-le manger ! Qu'est-ce que c'est pour toi ?"
+    },
+    {
+     "texte": "Un fruit gâché",
+     "correcte": false,
+     "retour": "Il nourrit un oiseau ! Qu'est-ce que c'est pour toi ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b06",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "La plante de Mamie a les feuilles toutes molles. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-13",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-13",
+    "fait-bon-caractere-animaux-nature-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'arrose avec Mamie",
+     "correcte": true,
+     "retour": "Bravo ! Prendre soin des plantes, c'est une sadaqa."
+    },
+    {
+     "texte": "J'arrache ses feuilles molles",
+     "correcte": false,
+     "retour": "Elle a peut-être soif. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je la laisse comme ça",
+     "correcte": false,
+     "retour": "Elle a peut-être soif. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je la mets dans le placard",
+     "correcte": false,
+     "retour": "Elle a besoin de lumière et d'eau. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lui verse mon jus de fruit",
+     "correcte": false,
+     "retour": "Le jus ne lui fait pas de bien. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je tire sur sa tige",
+     "correcte": false,
+     "retour": "Elle pourrait casser. Elle a soif : que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b07",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Au parc, tu vois des fourmis qui marchent en file. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-17",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-17",
+    "fait-bon-caractere-animaux-nature-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je les regarde sans les écraser",
+     "correcte": true,
+     "retour": "Bravo ! Doux avec tout être vivant, même tout petit."
+    },
+    {
+     "texte": "Je saute dessus",
+     "correcte": false,
+     "retour": "Elles sont vivantes. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je verse de l'eau sur elles",
+     "correcte": false,
+     "retour": "Elles sont vivantes. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je les écrase une par une",
+     "correcte": false,
+     "retour": "Elles sont vivantes. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je jette du sable dessus",
+     "correcte": false,
+     "retour": "Elles sont vivantes. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je leur donne des coups de bâton",
+     "correcte": false,
+     "retour": "Elles sont vivantes. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b08",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Dans le jardin, tu veux un bâton pour jouer. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-16",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-16",
+    "fait-bon-caractere-animaux-nature-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ramasse une branche tombée par terre",
+     "correcte": true,
+     "retour": "Bravo ! L'arbre garde ses branches."
+    },
+    {
+     "texte": "Je casse une branche de l'arbre",
+     "correcte": false,
+     "retour": "L'arbre est vivant. Où trouver un bâton ?"
+    },
+    {
+     "texte": "J'arrache une jeune pousse",
+     "correcte": false,
+     "retour": "Elle allait grandir ! Où trouver un bâton ?"
+    },
+    {
+     "texte": "Je tire sur l'arbre jusqu'à ce qu'il casse",
+     "correcte": false,
+     "retour": "L'arbre est vivant. Où trouver un bâton ?"
+    },
+    {
+     "texte": "J'arrache l'écorce de l'arbre",
+     "correcte": false,
+     "retour": "L'écorce protège l'arbre. Où trouver un bâton ?"
+    },
+    {
+     "texte": "Je plie un petit arbre jusqu'à le casser",
+     "correcte": false,
+     "retour": "Il allait grandir ! Où trouver un bâton ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b09",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un pigeon picore près de toi sur le trottoir. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-15",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-15",
+    "fait-bon-caractere-animaux-nature-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le laisse manger tranquillement",
+     "correcte": true,
+     "retour": "Bravo ! Doux avec tout être vivant."
+    },
+    {
+     "texte": "Je cours vers lui pour le faire s'envoler",
+     "correcte": false,
+     "retour": "Il mange tranquillement. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lui lance un caillou",
+     "correcte": false,
+     "retour": "Ça lui ferait mal. Que peux-tu faire ?"
+    },
+    {
+     "texte": "J'essaie de l'attraper par les ailes",
+     "correcte": false,
+     "retour": "Ça lui ferait peur et mal. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je tape du pied pour lui faire peur",
+     "correcte": false,
+     "retour": "Il mange tranquillement. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lui jette mon sac dessus",
+     "correcte": false,
+     "retour": "Ça lui ferait mal. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b10",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Chez Mamie, c'est l'heure du repas du poisson rouge. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-18",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-18",
+    "fait-bon-caractere-animaux-nature-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui donne à manger, comme Mamie l'a montré",
+     "correcte": true,
+     "retour": "Bravo ! Tu prends soin de lui."
+    },
+    {
+     "texte": "Je vide toute la boîte dans l'eau",
+     "correcte": false,
+     "retour": "C'est trop pour lui ! Comment le nourrir ?"
+    },
+    {
+     "texte": "Je tape sur le bocal",
+     "correcte": false,
+     "retour": "Ça lui fait peur. Comment le nourrir ?"
+    },
+    {
+     "texte": "J'oublie, il peut attendre",
+     "correcte": false,
+     "retour": "Il a faim aussi. Comment le nourrir ?"
+    },
+    {
+     "texte": "Je mets mes doigts dans l'eau pour l'attraper",
+     "correcte": false,
+     "retour": "Ça lui fait peur. Comment le nourrir ?"
+    },
+    {
+     "texte": "Je lui donne mon chocolat",
+     "correcte": false,
+     "retour": "Ce n'est pas bon pour lui. Comment le nourrir ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b11",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Dans la leçon sur les animaux et la nature, que veut dire « rahma » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-10",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Être doux avec tout être vivant",
+     "correcte": true,
+     "retour": "Oui ! Avec les animaux et les plantes aussi."
+    },
+    {
+     "texte": "Être bon avec ses voisins",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et la rahma ?"
+    },
+    {
+     "texte": "Attendre sans se fâcher",
+     "correcte": false,
+     "retour": "Ça, c'est la patience. Et la rahma ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ça, c'est le sidq. Et la rahma ?"
+    },
+    {
+     "texte": "Aider les siens à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est la khidma. Et la rahma ?"
+    },
+    {
+     "texte": "Dire merci à ceux qui nous aident",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et la rahma ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b12",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Prendre soin des animaux et des plantes, c'est une sadaqa.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Arroser une plante, donner de l'eau à un animal : c'est une sadaqa.",
+   "fait_principal": "fait-bon-caractere-animaux-nature-11",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-animaux-nature#b13",
+   "lecon": "bon-caractere-animaux-nature",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Il fait chaud. Les oiseaux du jardin cherchent à boire. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-animaux-nature-12",
+   "faits": [
+    "fait-bon-caractere-animaux-nature-12",
+    "fait-bon-caractere-animaux-nature-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je pose une coupelle d'eau avec Papa",
+     "correcte": true,
+     "retour": "Bravo ! Une récompense pour tout être vivant."
+    },
+    {
+     "texte": "Je les chasse avec le tuyau d'arrosage",
+     "correcte": false,
+     "retour": "Ils ont soif, pas besoin d'être chassés. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je cours vers eux en criant",
+     "correcte": false,
+     "retour": "Ils ont soif. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je ne fais rien, ils trouveront bien",
+     "correcte": false,
+     "retour": "Il fait si chaud ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je leur jette des cailloux",
+     "correcte": false,
+     "retour": "Ça leur ferait mal. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je mets du soda dans une coupelle",
+     "correcte": false,
+     "retour": "Le soda n'est pas bon pour eux. Que peux-tu faire ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-animaux-nature#q": {
+   "faits": [
+    "fait-bon-caractere-animaux-nature-06",
+    "fait-bon-caractere-animaux-nature-05"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-animaux-nature#r1": {
+   "faits": [
+    "fait-bon-caractere-animaux-nature-05"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-animaux-nature#r2": {
+   "faits": [
+    "fait-bon-caractere-animaux-nature-09"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

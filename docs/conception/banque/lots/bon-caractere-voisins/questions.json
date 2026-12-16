@@ -1,0 +1,535 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-voisins#b01",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a cru que les voisins allaient même hériter.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Jibril lui parlait si souvent des voisins !",
+   "fait_principal": "fait-bon-caractere-voisins-02",
+   "faits": [
+    "fait-bon-caractere-voisins-02",
+    "fait-bon-caractere-voisins-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-voisins#b02",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a donné à Abou Dharr le conseil de la soupe pour les voisins.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ajoute de l'eau, et offres-en à tes voisins !",
+   "fait_principal": "fait-bon-caractere-voisins-04",
+   "faits": [
+    "fait-bon-caractere-voisins-04",
+    "fait-bon-caractere-voisins-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-voisins#b03",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Avec Mamie, tu as fait beaucoup de gâteaux. Que proposes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-10",
+   "faits": [
+    "fait-bon-caractere-voisins-10",
+    "fait-bon-caractere-voisins-05"
+   ],
+   "reponses": [
+    {
+     "texte": "D'en porter quelques-uns aux voisins",
+     "correcte": true,
+     "retour": "Bravo ! Un bon voisin partage, comme dans le conseil de la soupe."
+    },
+    {
+     "texte": "De les cacher pour les manger plus tard",
+     "correcte": false,
+     "retour": "Il y en a beaucoup ! À qui peux-tu penser ?"
+    },
+    {
+     "texte": "De tout manger ce soir",
+     "correcte": false,
+     "retour": "Ça fait beaucoup ! À qui peux-tu penser ?"
+    },
+    {
+     "texte": "De les garder toute la semaine",
+     "correcte": false,
+     "retour": "Ils seront moins bons ! À qui peux-tu penser ?"
+    },
+    {
+     "texte": "D'en donner seulement aux copains de l'école",
+     "correcte": false,
+     "retour": "C'est gentil ! Et ceux qui habitent juste à côté ?"
+    },
+    {
+     "texte": "De ne rien dire à personne",
+     "correcte": false,
+     "retour": "Ils sentent si bon ! À qui peux-tu penser ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b04",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Il est tard, le soir. Tu as envie de sauter et de crier. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-09",
+   "faits": [
+    "fait-bon-caractere-voisins-09",
+    "fait-bon-caractere-voisins-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je joue calmement, pour ne pas déranger les voisins",
+     "correcte": true,
+     "retour": "Bravo ! Du calme le soir : voilà un bon voisin."
+    },
+    {
+     "texte": "Je saute encore plus fort",
+     "correcte": false,
+     "retour": "Les voisins se reposent peut-être. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je tape sur le mur",
+     "correcte": false,
+     "retour": "Le voisin l'entend de chez lui ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je crie dans l'escalier",
+     "correcte": false,
+     "retour": "Tout l'immeuble l'entend ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je mets la musique très fort",
+     "correcte": false,
+     "retour": "Les voisins se reposent peut-être. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je fais rebondir mon ballon par terre",
+     "correcte": false,
+     "retour": "Le voisin d'en bas l'entend ! Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b05",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu croises une voisine dans l'escalier. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-08",
+   "faits": [
+    "fait-bon-caractere-voisins-08",
+    "fait-bon-caractere-voisins-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis bonjour avec un sourire",
+     "correcte": true,
+     "retour": "Bravo ! Un bonjour, c'est déjà être un bon voisin."
+    },
+    {
+     "texte": "Je passe sans rien dire",
+     "correcte": false,
+     "retour": "Même un petit bonjour fait plaisir. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je fais comme si je ne la voyais pas",
+     "correcte": false,
+     "retour": "Un bonjour fait plaisir. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je cours pour passer devant elle",
+     "correcte": false,
+     "retour": "Un bonjour, c'est mieux. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je lui tire la langue",
+     "correcte": false,
+     "retour": "Ça pourrait lui faire de la peine. Que peux-tu lui dire ?"
+    },
+    {
+     "texte": "Je me cache derrière Maman",
+     "correcte": false,
+     "retour": "Même timide, un petit bonjour suffit. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b06",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Le voisin dit que son bébé dort. Tu joues dans le couloir. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-15",
+   "faits": [
+    "fait-bon-caractere-voisins-15",
+    "fait-bon-caractere-voisins-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je joue sans faire de bruit",
+     "correcte": true,
+     "retour": "Bravo ! Le bébé peut dormir tranquille."
+    },
+    {
+     "texte": "Je continue à crier",
+     "correcte": false,
+     "retour": "Le bébé risque de se réveiller. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je frappe à sa porte pour jouer",
+     "correcte": false,
+     "retour": "Le bébé dort. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je fais rouler mes voitures très fort",
+     "correcte": false,
+     "retour": "Le bébé risque de se réveiller. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je chante très fort",
+     "correcte": false,
+     "retour": "Le bébé risque de se réveiller. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je claque la porte",
+     "correcte": false,
+     "retour": "Le bébé risque de se réveiller. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b07",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ton ballon est tombé dans le jardin du voisin. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-14",
+   "faits": [
+    "fait-bon-caractere-voisins-14",
+    "fait-bon-caractere-voisins-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je sonne avec Papa pour le lui demander",
+     "correcte": true,
+     "retour": "Bravo ! On demande avant d'entrer chez lui."
+    },
+    {
+     "texte": "J'escalade la clôture",
+     "correcte": false,
+     "retour": "C'est chez lui, et tu pourrais tomber. Que peux-tu faire ?"
+    },
+    {
+     "texte": "J'entre sans demander",
+     "correcte": false,
+     "retour": "C'est chez lui. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je crie pour qu'il me le rende",
+     "correcte": false,
+     "retour": "Il ne sait peut-être pas qu'il est là. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je dis qu'il me l'a pris",
+     "correcte": false,
+     "retour": "Ce n'est pas vrai, il est juste tombé. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lance un autre ballon pour l'attraper",
+     "correcte": false,
+     "retour": "Il risque de tomber aussi ! Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b08",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Dans l'escalier de l'immeuble, tu as envie de claquer la porte. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-11",
+   "faits": [
+    "fait-bon-caractere-voisins-11",
+    "fait-bon-caractere-voisins-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je la ferme doucement",
+     "correcte": true,
+     "retour": "Bravo ! Le croyant ne fait pas de mal à son voisin."
+    },
+    {
+     "texte": "Je la claque très fort",
+     "correcte": false,
+     "retour": "Les voisins sursautent ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je la claque deux fois, pour rire",
+     "correcte": false,
+     "retour": "Les voisins sursautent ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je donne un coup de pied dedans",
+     "correcte": false,
+     "retour": "Ça fait du bruit, et ça abîme. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je la pousse en courant",
+     "correcte": false,
+     "retour": "Elle risque de claquer ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je la laisse claquer toute seule",
+     "correcte": false,
+     "retour": "Les voisins sursautent ! Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b09",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Un voisin arrive devant l'immeuble, les bras chargés. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-13",
+   "faits": [
+    "fait-bon-caractere-voisins-13",
+    "fait-bon-caractere-voisins-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui tiens la porte",
+     "correcte": true,
+     "retour": "Bravo ! Faire le bien avec ses voisins, c'est aussi ça."
+    },
+    {
+     "texte": "Je ferme vite la porte",
+     "correcte": false,
+     "retour": "Il a les bras pleins ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je passe devant lui en courant",
+     "correcte": false,
+     "retour": "Il a les bras pleins ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le regarde sans bouger",
+     "correcte": false,
+     "retour": "Tu peux l'aider. Comment ?"
+    },
+    {
+     "texte": "Je ris de ses gros sacs",
+     "correcte": false,
+     "retour": "Ça pourrait lui faire de la peine. Comment l'aider ?"
+    },
+    {
+     "texte": "Je lui dis de se dépêcher",
+     "correcte": false,
+     "retour": "Il a les bras pleins ! Comment l'aider ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b10",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Sur le balcon, tu as fini ton goûter. Que fais-tu de l'emballage ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-12",
+   "faits": [
+    "fait-bon-caractere-voisins-12",
+    "fait-bon-caractere-voisins-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le rapporte dans la cuisine, pour la poubelle",
+     "correcte": true,
+     "retour": "Bravo ! Rien ne tombe chez les voisins."
+    },
+    {
+     "texte": "Je le lâche par-dessus le balcon",
+     "correcte": false,
+     "retour": "Il tomberait chez les voisins ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le laisse s'envoler",
+     "correcte": false,
+     "retour": "Il tomberait chez les voisins ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le lance dans la rue",
+     "correcte": false,
+     "retour": "Il tomberait sur quelqu'un ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le pose sur la rambarde",
+     "correcte": false,
+     "retour": "Le vent pourrait l'emporter chez les voisins ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le glisse dans un pot de fleurs",
+     "correcte": false,
+     "retour": "Il ne doit pas rester là. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b11",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « ihsan al-jiwar » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-voisins-06",
+   "faits": [
+    "fait-bon-caractere-voisins-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Être bon avec ses voisins",
+     "correcte": true,
+     "retour": "Oui ! Comme le Prophète ﷺ l'a demandé."
+    },
+    {
+     "texte": "Dire merci à ceux qui nous aident",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et ihsan al-jiwar ?"
+    },
+    {
+     "texte": "Attendre sans se fâcher",
+     "correcte": false,
+     "retour": "Ça, c'est la patience. Et ihsan al-jiwar ?"
+    },
+    {
+     "texte": "Pardonner à celui qui nous a blessés",
+     "correcte": false,
+     "retour": "Ça, c'est le pardon. Et ihsan al-jiwar ?"
+    },
+    {
+     "texte": "Aider les siens à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est la khidma. Et ihsan al-jiwar ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ça, c'est le sidq. Et ihsan al-jiwar ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-voisins#b12",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Un bonjour et du calme le soir, c'est être un bon voisin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et un bol de soupe, de temps en temps !",
+   "fait_principal": "fait-bon-caractere-voisins-07",
+   "faits": [
+    "fait-bon-caractere-voisins-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-voisins#b13",
+   "lecon": "bon-caractere-voisins",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Faire du bruit tard le soir peut gêner les voisins.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le soir, on joue calmement.",
+   "fait_principal": "fait-bon-caractere-voisins-09",
+   "faits": [
+    "fait-bon-caractere-voisins-09"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-voisins#q": {
+   "faits": [
+    "fait-bon-caractere-voisins-05",
+    "fait-bon-caractere-voisins-04"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-voisins#r1": {
+   "faits": [
+    "fait-bon-caractere-voisins-01"
+   ],
+   "type": "qui"
+  },
+  "bon-caractere-voisins#r2": {
+   "faits": [
+    "fait-bon-caractere-voisins-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

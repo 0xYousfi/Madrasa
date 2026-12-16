@@ -1,0 +1,285 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-maun#b01",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La sourate al-Ma'un parle de celui qui repousse l'orphelin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Elle parle aussi de celui qui oublie le pauvre.",
+   "fait_principal": "fait-coran-al-maun-02",
+   "faits": [
+    "fait-coran-al-maun-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-maun#b02",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans al-Ma'un, il y a celui qui n'encourage pas à nourrir le pauvre.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il oublie le pauvre, et il repousse l'orphelin.",
+   "fait_principal": "fait-coran-al-maun-03",
+   "faits": [
+    "fait-coran-al-maun-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-maun#b03",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Al-Ma'un se termine ainsi : « et refusent l’ustensile (à celui qui en a besoin). »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : c'est son dernier verset. Les petites aides comptent !",
+   "fait_principal": "fait-coran-al-maun-05",
+   "faits": [
+    "fait-coran-al-maun-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-maun#b04",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton voisin de table a oublié sa gomme. Toi, tu en as deux. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-maun-07",
+   "faits": [
+    "fait-coran-al-maun-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui prête une de mes gommes.",
+     "correcte": true,
+     "retour": "Bravo ! Une toute petite aide, comme dans al-Ma'un."
+    },
+    {
+     "texte": "Je garde mes deux gommes.",
+     "correcte": false,
+     "retour": "Tu en as deux… Et lui, il n'en a aucune. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lui dis de se débrouiller.",
+     "correcte": false,
+     "retour": "Il est un peu perdu. Comment l'aider, tout simplement ?"
+    },
+    {
+     "texte": "Je range vite ma trousse.",
+     "correcte": false,
+     "retour": "Cacher sa gomme, c'est refuser une petite aide. Et si tu la prêtais ?"
+    },
+    {
+     "texte": "Je lui demande un bonbon en échange.",
+     "correcte": false,
+     "retour": "Prêter, c'est aider sans rien demander. Que fais-tu alors ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas entendre.",
+     "correcte": false,
+     "retour": "Il a besoin de toi. Que dit la phrase à retenir ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-maun#b05",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain te demande ton crayon bleu pour finir son dessin. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-maun-08",
+   "faits": [
+    "fait-coran-al-maun-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le lui prête.",
+     "correcte": true,
+     "retour": "Oui ! Il te le rendra, et tu l'as aidé."
+    },
+    {
+     "texte": "Je refuse : c'est mon crayon.",
+     "correcte": false,
+     "retour": "C'est bien ton crayon. Mais un prêt, ça aide beaucoup ! Et alors ?"
+    },
+    {
+     "texte": "Je lui dis de prendre le rouge.",
+     "correcte": false,
+     "retour": "Il a besoin du bleu pour son ciel. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je le cache sous ma feuille.",
+     "correcte": false,
+     "retour": "Cacher, c'est refuser une petite aide. Et si tu prêtais ?"
+    },
+    {
+     "texte": "Je lui dis : demande à quelqu'un d'autre.",
+     "correcte": false,
+     "retour": "Tu l'as, ce crayon ! Pourquoi ne pas le prêter ?"
+    },
+    {
+     "texte": "Je le prête seulement s'il me donne son goûter.",
+     "correcte": false,
+     "retour": "Prêter, c'est aider sans rien demander. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-maun#b06",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "La voisine n'a plus de sel. Maman te demande de lui en porter. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-maun-09",
+   "faits": [
+    "fait-coran-al-maun-09"
+   ],
+   "reponses": [
+    {
+     "texte": "J'apporte le sel avec le sourire.",
+     "correcte": true,
+     "retour": "Bravo ! Un peu de sel, c'est une petite aide d'al-Ma'un."
+    },
+    {
+     "texte": "Je dis que je suis occupé.",
+     "correcte": false,
+     "retour": "Ça prend une minute… Et la voisine attend. Que fais-tu ?"
+    },
+    {
+     "texte": "Je râle, puis j'y vais en traînant.",
+     "correcte": false,
+     "retour": "Tu y vas, c'est bien ! Mais avec quel visage ?"
+    },
+    {
+     "texte": "Je dis à Maman qu'on n'en a plus.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Et la voisine en a besoin !"
+    },
+    {
+     "texte": "Je fais semblant de ne pas entendre.",
+     "correcte": false,
+     "retour": "Maman t'a demandé, et la voisine attend. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis : elle n'a qu'à en acheter.",
+     "correcte": false,
+     "retour": "Elle en a besoin maintenant. Comment l'aider simplement ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-maun#b07",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Tu fais ta prière. Des invités te regardent. Pour qui pries-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-maun-10",
+   "faits": [
+    "fait-coran-al-maun-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Pour Allah",
+     "correcte": true,
+     "retour": "Oui ! Al-Ma'un parle de ceux qui prient pour être vus. Toi, tu pries pour Allah."
+    },
+    {
+     "texte": "Pour que les invités me trouvent sage",
+     "correcte": false,
+     "retour": "Prier pour être vu, c'est justement ce dont parle al-Ma'un. Pour qui pries-tu ?"
+    },
+    {
+     "texte": "Pour qu'on me fasse des compliments",
+     "correcte": false,
+     "retour": "Les compliments passent vite. Pour qui fait-on la prière ?"
+    },
+    {
+     "texte": "Pour avoir un cadeau après",
+     "correcte": false,
+     "retour": "La prière n'est pas pour un cadeau. Pour qui pries-tu ?"
+    },
+    {
+     "texte": "Pour qu'on me regarde",
+     "correcte": false,
+     "retour": "Al-Ma'un parle de ceux qui prient pour être vus. Et toi ?"
+    },
+    {
+     "texte": "Pour finir plus vite que les autres",
+     "correcte": false,
+     "retour": "Ce n'est pas une course ! Pour qui pries-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-maun#b08",
+   "lecon": "coran-al-maun",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Prêter une toute petite chose, comme une gomme, c'est déjà aider.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : les petites aides comptent, comme dans al-Ma'un.",
+   "fait_principal": "fait-coran-al-maun-11",
+   "faits": [
+    "fait-coran-al-maun-11"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "coran-al-maun#q": {
+   "faits": [
+    "fait-coran-al-maun-06",
+    "fait-coran-al-maun-05"
+   ],
+   "type": "sens"
+  },
+  "coran-al-maun#r1": {
+   "faits": [
+    "fait-coran-al-maun-02"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-maun#r2": {
+   "faits": [
+    "fait-coran-al-maun-04"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

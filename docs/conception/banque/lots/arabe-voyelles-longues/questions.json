@@ -1,0 +1,1453 @@
+{
+  "questions": [
+    {
+      "id": "arabe-voyelles-longues#b01",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "Devinette : je viens après une fatha, et le « a » devient long. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-01",
+      "faits": [
+        "fait-arabe-voyelles-longues-01"
+      ],
+      "reponses": [
+        {
+          "texte": "ا, l'alif",
+          "correcte": true,
+          "retour": "Bravo ! بَا : baa, un « a » long."
+        },
+        {
+          "texte": "ي, le ya",
+          "correcte": false,
+          "retour": "Le ya allonge le « i », après la kasra. Et le « a » ?"
+        },
+        {
+          "texte": "و, le waw",
+          "correcte": false,
+          "retour": "Le waw allonge le « ou », après la damma. Et le « a » ?"
+        },
+        {
+          "texte": "ب, le ba",
+          "correcte": false,
+          "retour": "ب porte la voyelle, il ne l'allonge pas. Cherche le grand bâton."
+        },
+        {
+          "texte": "ل, le lam",
+          "correcte": false,
+          "retour": "ل est un grand bâton avec un crochet. Cherche le bâton tout droit."
+        },
+        {
+          "texte": "ن, le noun",
+          "correcte": false,
+          "retour": "ن ne fait pas durer le son. Cherche le bâton tout droit."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b02",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 1,
+      "enonce": "Devinette : je viens après une kasra, et le « i » devient long. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-02",
+      "faits": [
+        "fait-arabe-voyelles-longues-02"
+      ],
+      "reponses": [
+        {
+          "texte": "ي, le ya",
+          "correcte": true,
+          "retour": "Bravo ! بِي : bii, un « i » long."
+        },
+        {
+          "texte": "ا, l'alif",
+          "correcte": false,
+          "retour": "L'alif allonge le « a », après la fatha. Et le « i » ?"
+        },
+        {
+          "texte": "و, le waw",
+          "correcte": false,
+          "retour": "Le waw allonge le « ou », après la damma. Et le « i » ?"
+        },
+        {
+          "texte": "ت, le ta",
+          "correcte": false,
+          "retour": "ت a deux points dessus. Cherche celle qui allonge le « i »."
+        },
+        {
+          "texte": "ن, le noun",
+          "correcte": false,
+          "retour": "ن a un point dessus. Cherche celle qui allonge le « i »."
+        },
+        {
+          "texte": "ب, le ba",
+          "correcte": false,
+          "retour": "ب porte la voyelle, il ne l'allonge pas. Pense à فِيل."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b03",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "qui",
+      "difficulte": 2,
+      "enonce": "Devinette : je viens après une damma, et le « ou » dure plus longtemps. Qui suis-je ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-03",
+      "faits": [
+        "fait-arabe-voyelles-longues-03"
+      ],
+      "reponses": [
+        {
+          "texte": "و, le waw",
+          "correcte": true,
+          "retour": "Bravo ! بُو : bouu, un « ou » long."
+        },
+        {
+          "texte": "ا, l'alif",
+          "correcte": false,
+          "retour": "L'alif allonge le « a », après la fatha. Et le « ou » ?"
+        },
+        {
+          "texte": "ي, le ya",
+          "correcte": false,
+          "retour": "Le ya allonge le « i », après la kasra. Et le « ou » ?"
+        },
+        {
+          "texte": "ر, le ra",
+          "correcte": false,
+          "retour": "ر n'a pas de petite tête ronde. Pense à نُور."
+        },
+        {
+          "texte": "د, le dal",
+          "correcte": false,
+          "retour": "د est un petit coin. Pense à نُور."
+        },
+        {
+          "texte": "م, le mim",
+          "correcte": false,
+          "retour": "م a une queue toute droite. Pense à نُور."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b04",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 1,
+      "enonce": "Regarde le ا après la fatha. Comment se lit cette syllabe ?",
+      "affiche": "بَا",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-01",
+      "faits": [
+        "fait-arabe-voyelles-longues-01"
+      ],
+      "reponses": [
+        {
+          "texte": "« baa », long",
+          "correcte": true,
+          "retour": "Bravo ! La fatha, puis ا : le « a » dure."
+        },
+        {
+          "texte": "« ba », court",
+          "correcte": false,
+          "retour": "Un ا suit la fatha : le son devient long !"
+        },
+        {
+          "texte": "« bii », long",
+          "correcte": false,
+          "retour": "Le petit trait est au-dessus : c'est une fatha, « a »."
+        },
+        {
+          "texte": "« bouu », long",
+          "correcte": false,
+          "retour": "Pas de petite boucle : c'est une fatha, « a »."
+        },
+        {
+          "texte": "« ab »",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ب, à droite."
+        },
+        {
+          "texte": "« bi », court",
+          "correcte": false,
+          "retour": "C'est une fatha, au-dessus. Et un ا la suit."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b05",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Une petite boucle, puis un و. Comment se lit cette syllabe ?",
+      "affiche": "بُو",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-03",
+      "faits": [
+        "fait-arabe-voyelles-longues-03"
+      ],
+      "reponses": [
+        {
+          "texte": "« bouu », long",
+          "correcte": true,
+          "retour": "Bravo ! La damma, puis و : le « ou » dure."
+        },
+        {
+          "texte": "« bou », court",
+          "correcte": false,
+          "retour": "Un و suit la damma : le son devient long !"
+        },
+        {
+          "texte": "« baa », long",
+          "correcte": false,
+          "retour": "La petite boucle, c'est une damma : « ou »."
+        },
+        {
+          "texte": "« bii », long",
+          "correcte": false,
+          "retour": "La petite boucle, c'est une damma : « ou »."
+        },
+        {
+          "texte": "« oub »",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ب, à droite."
+        },
+        {
+          "texte": "« bawa »",
+          "correcte": false,
+          "retour": "Le و n'a pas de voyelle : il allonge le « ou »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b06",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "Combien de lettres peuvent allonger la voix ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-04",
+      "faits": [
+        "fait-arabe-voyelles-longues-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois : ا, و et ي",
+          "correcte": true,
+          "retour": "Bravo ! Alif, waw, ya : ils allongent la voix !"
+        },
+        {
+          "texte": "Une seule : ا",
+          "correcte": false,
+          "retour": "Il y en a d'autres ! Pense à فِيل et à نُور."
+        },
+        {
+          "texte": "Deux : ا et و",
+          "correcte": false,
+          "retour": "Il en manque une ! Pense à فِيل."
+        },
+        {
+          "texte": "Deux : ا et ي",
+          "correcte": false,
+          "retour": "Il en manque une ! Pense à نُور."
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Un peu moins ! Alif, waw, ya…"
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Moins que ça ! Alif, waw, ya…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b07",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "complete",
+      "difficulte": 1,
+      "enonce": "Complète la phrase de la leçon : « Alif, waw, ya : ils … la voix ! »",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-04",
+      "faits": [
+        "fait-arabe-voyelles-longues-04"
+      ],
+      "reponses": [
+        {
+          "texte": "allongent",
+          "correcte": true,
+          "retour": "Bravo ! Alif, waw, ya : ils allongent la voix !"
+        },
+        {
+          "texte": "doublent",
+          "correcte": false,
+          "retour": "Doubler une lettre, c'est la chadda. Et ا, و, ي ?"
+        },
+        {
+          "texte": "reposent",
+          "correcte": false,
+          "retour": "Faire reposer, c'est le soukoun. Et ا, و, ي ?"
+        },
+        {
+          "texte": "baissent",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Avec eux, le son dure plus longtemps…"
+        },
+        {
+          "texte": "coupent",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Avec eux, le son dure plus longtemps…"
+        },
+        {
+          "texte": "cachent",
+          "correcte": false,
+          "retour": "On les voit bien ! Avec eux, le son dure plus longtemps…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b08",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Mamie écrit un mot. Tu cherches les lettres qui allongent le son. Lesquelles ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-04",
+      "faits": [
+        "fait-arabe-voyelles-longues-04"
+      ],
+      "reponses": [
+        {
+          "texte": "ا, و et ي",
+          "correcte": true,
+          "retour": "Bravo ! Alif, waw, ya allongent la voix."
+        },
+        {
+          "texte": "ب, ت et ث",
+          "correcte": false,
+          "retour": "Ce sont les lettres barques. Cherche alif, waw, ya."
+        },
+        {
+          "texte": "ج, ح et خ",
+          "correcte": false,
+          "retour": "Ce sont les lettres crochets. Cherche alif, waw, ya."
+        },
+        {
+          "texte": "د, ذ et ر",
+          "correcte": false,
+          "retour": "Ce ne sont pas elles. Cherche alif, waw, ya."
+        },
+        {
+          "texte": "س, ش et ص",
+          "correcte": false,
+          "retour": "Ce ne sont pas elles. Cherche alif, waw, ya."
+        },
+        {
+          "texte": "ل, م et ن",
+          "correcte": false,
+          "retour": "Ce ne sont pas elles. Cherche alif, waw, ya."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b09",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Un son long dure plus longtemps qu'un son court.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : avec ا, و ou ي, le son dure.",
+      "fait_principal": "fait-arabe-voyelles-longues-05",
+      "faits": [
+        "fait-arabe-voyelles-longues-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles-longues#b10",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Regarde cette syllabe : une fatha, puis un ا. Comment est son « a » ?",
+      "affiche": "بَا",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-05",
+      "faits": [
+        "fait-arabe-voyelles-longues-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Long : il dure plus longtemps",
+          "correcte": true,
+          "retour": "Bravo ! Le ا fait durer le « a »."
+        },
+        {
+          "texte": "Court : il s'arrête vite",
+          "correcte": false,
+          "retour": "Regarde le ا après la fatha. Que fait-il ?"
+        },
+        {
+          "texte": "Doublé, comme avec la chadda",
+          "correcte": false,
+          "retour": "La chadda double une lettre. Ici, c'est la voyelle qui dure."
+        },
+        {
+          "texte": "Sans voyelle, comme avec le soukoun",
+          "correcte": false,
+          "retour": "Avec le soukoun, la lettre se repose. Ici, le « a » dure."
+        },
+        {
+          "texte": "Il devient un « i »",
+          "correcte": false,
+          "retour": "Le « a » reste un « a ». Mais il dure !"
+        },
+        {
+          "texte": "Il devient un « ou »",
+          "correcte": false,
+          "retour": "Le « a » reste un « a ». Mais il dure !"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b11",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Une fatha toute seule, sans ا après elle : comment est son « a » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-06",
+      "faits": [
+        "fait-arabe-voyelles-longues-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Court",
+          "correcte": true,
+          "retour": "Bravo ! Sans lettre qui allonge, la voyelle est courte."
+        },
+        {
+          "texte": "Long",
+          "correcte": false,
+          "retour": "Pour un « a » long, il faut un ا après la fatha."
+        },
+        {
+          "texte": "Doublé, comme avec la chadda",
+          "correcte": false,
+          "retour": "La chadda est un petit « w ». Ici, il n'y en a pas."
+        },
+        {
+          "texte": "Il devient un « i » long",
+          "correcte": false,
+          "retour": "La fatha fait « a ». Et sans ا, il reste court."
+        },
+        {
+          "texte": "Sans son du tout",
+          "correcte": false,
+          "retour": "La fatha se dit : « a ». Mais court ou long ?"
+        },
+        {
+          "texte": "Il devient un « ou » long",
+          "correcte": false,
+          "retour": "La fatha fait « a ». Et sans ا, il reste court."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b12",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papa écrit بَ. Puis il ajoute un ا juste après. Que change le ا ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-01",
+      "faits": [
+        "fait-arabe-voyelles-longues-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Le « a » devient long",
+          "correcte": true,
+          "retour": "Bravo ! Le ا allonge la fatha : بَا."
+        },
+        {
+          "texte": "ب se dit deux fois",
+          "correcte": false,
+          "retour": "Ça, c'est la chadda. Que fait le ا ?"
+        },
+        {
+          "texte": "ب se repose, sans voyelle",
+          "correcte": false,
+          "retour": "Ça, c'est le soukoun. Que fait le ا ?"
+        },
+        {
+          "texte": "Le « a » devient « i »",
+          "correcte": false,
+          "retour": "Le « a » reste un « a ». Mais il dure !"
+        },
+        {
+          "texte": "Le « a » devient « ou »",
+          "correcte": false,
+          "retour": "Le « a » reste un « a ». Mais il dure !"
+        },
+        {
+          "texte": "Rien ne change",
+          "correcte": false,
+          "retour": "Quelque chose change ! Le son de la fatha…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b13",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Tu lis بِ. Pour que le « i » dure plus longtemps, quelle lettre ajoutes-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-02",
+      "faits": [
+        "fait-arabe-voyelles-longues-02"
+      ],
+      "reponses": [
+        {
+          "texte": "ي",
+          "correcte": true,
+          "retour": "Bravo ! بِي : la kasra, puis ي."
+        },
+        {
+          "texte": "ا",
+          "correcte": false,
+          "retour": "Le ا allonge le « a ». Pour le « i » ?"
+        },
+        {
+          "texte": "و",
+          "correcte": false,
+          "retour": "Le و allonge le « ou ». Pour le « i » ?"
+        },
+        {
+          "texte": "ب",
+          "correcte": false,
+          "retour": "Avec un autre ب, on lirait un autre son. Pense à فِيل."
+        },
+        {
+          "texte": "ن",
+          "correcte": false,
+          "retour": "ن ne fait pas durer le son. Pense à فِيل."
+        },
+        {
+          "texte": "ت",
+          "correcte": false,
+          "retour": "ت ne fait pas durer le son. Pense à فِيل."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b14",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans le Coran, on entend très souvent des sons longs.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Écoute bien la prochaine récitation.",
+      "fait_principal": "fait-arabe-voyelles-longues-10",
+      "faits": [
+        "fait-arabe-voyelles-longues-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles-longues#b15",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire نُور (nour) ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-09",
+      "faits": [
+        "fait-arabe-voyelles-longues-09"
+      ],
+      "reponses": [
+        {
+          "texte": "La lumière",
+          "correcte": true,
+          "retour": "Bravo ! نُور, la lumière, avec un « ou » long."
+        },
+        {
+          "texte": "La porte",
+          "correcte": false,
+          "retour": "La porte, c'est بَاب. Et نُور ?"
+        },
+        {
+          "texte": "L'éléphant",
+          "correcte": false,
+          "retour": "L'éléphant, c'est فِيل. Et نُور ?"
+        },
+        {
+          "texte": "La lune",
+          "correcte": false,
+          "retour": "La lune, c'est قَمَر. Et نُور ?"
+        },
+        {
+          "texte": "Le soleil",
+          "correcte": false,
+          "retour": "Le soleil, c'est شَمْس. Et نُور ?"
+        },
+        {
+          "texte": "L'étoile",
+          "correcte": false,
+          "retour": "L'étoile, c'est نَجْم. Et نُور ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b16",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 2,
+      "enonce": "Pourquoi le « i » de فِيل est-il long ?",
+      "affiche": "فِيل",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-08",
+      "faits": [
+        "fait-arabe-voyelles-longues-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Parce qu'un ي suit la kasra",
+          "correcte": true,
+          "retour": "Bravo ! La kasra, puis ي : fil, l'éléphant."
+        },
+        {
+          "texte": "Parce que ف a un point",
+          "correcte": false,
+          "retour": "Le point aide à reconnaître ف. Regarde après la kasra."
+        },
+        {
+          "texte": "Parce que ل est à la fin",
+          "correcte": false,
+          "retour": "ل ne change pas le « i ». Regarde ce qui suit la kasra."
+        },
+        {
+          "texte": "Parce que ف porte une chadda",
+          "correcte": false,
+          "retour": "Il n'y a pas de petit « w » ici. Regarde après la kasra."
+        },
+        {
+          "texte": "Parce que ل porte un soukoun",
+          "correcte": false,
+          "retour": "Il n'y a pas de petit rond ici. Regarde après la kasra."
+        },
+        {
+          "texte": "Parce que ف porte une damma",
+          "correcte": false,
+          "retour": "Sous ف, c'est un petit trait : une kasra. Et après ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b17",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Dans بَاب, la porte, quelle voyelle devient longue ?",
+      "affiche": "بَاب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-07",
+      "faits": [
+        "fait-arabe-voyelles-longues-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Le « a » de la fatha",
+          "correcte": true,
+          "retour": "Bravo ! La fatha, puis ا : bab."
+        },
+        {
+          "texte": "Le « i » de la kasra",
+          "correcte": false,
+          "retour": "Pas de petit trait dessous ici. Regarde au-dessus de ب."
+        },
+        {
+          "texte": "Le « ou » de la damma",
+          "correcte": false,
+          "retour": "Pas de petite boucle ici. Regarde au-dessus de ب."
+        },
+        {
+          "texte": "Aucune, elles sont courtes",
+          "correcte": false,
+          "retour": "Un ا suit la fatha : le son devient long !"
+        },
+        {
+          "texte": "Le dernier ب",
+          "correcte": false,
+          "retour": "Le dernier ب n'a pas de voyelle. Regarde le premier."
+        },
+        {
+          "texte": "Le « a » de ا",
+          "correcte": false,
+          "retour": "Le ا ne porte pas de voyelle : il allonge celle de ب."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b18",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Attention au son long ! Comment se lit ce mot ?",
+      "affiche": "تِين",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-11",
+      "faits": [
+        "fait-arabe-voyelles-longues-11"
+      ],
+      "reponses": [
+        {
+          "texte": "tine",
+          "correcte": true,
+          "retour": "Bravo ! La kasra, puis ي : tine, la figue."
+        },
+        {
+          "texte": "tane",
+          "correcte": false,
+          "retour": "Sous ت, c'est une kasra : « ti »."
+        },
+        {
+          "texte": "toune",
+          "correcte": false,
+          "retour": "Sous ت, c'est une kasra : « ti »."
+        },
+        {
+          "texte": "nit",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ت, à droite."
+        },
+        {
+          "texte": "tina",
+          "correcte": false,
+          "retour": "ن n'a pas de voyelle. Le mot finit par « n »."
+        },
+        {
+          "texte": "tayna",
+          "correcte": false,
+          "retour": "ي n'a pas de voyelle : il allonge le « i »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b19",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Lis ce mot de droite à gauche. Que dis-tu ?",
+      "affiche": "حُوت",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-12",
+      "faits": [
+        "fait-arabe-voyelles-longues-12"
+      ],
+      "reponses": [
+        {
+          "texte": "hout",
+          "correcte": true,
+          "retour": "Bravo ! La damma, puis و : hout, la baleine."
+        },
+        {
+          "texte": "hat",
+          "correcte": false,
+          "retour": "Sur ح, c'est une petite boucle : « hou »."
+        },
+        {
+          "texte": "hit",
+          "correcte": false,
+          "retour": "Sur ح, c'est une petite boucle : « hou »."
+        },
+        {
+          "texte": "touh",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ح, à droite."
+        },
+        {
+          "texte": "houta",
+          "correcte": false,
+          "retour": "ت n'a pas de voyelle. Le mot finit par « t »."
+        },
+        {
+          "texte": "hawata",
+          "correcte": false,
+          "retour": "و n'a pas de voyelle : il allonge le « ou »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b20",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Trois lettres et un ا qui allonge. Lis ce mot !",
+      "affiche": "كِتَاب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-13",
+      "faits": [
+        "fait-arabe-voyelles-longues-13"
+      ],
+      "reponses": [
+        {
+          "texte": "kitab",
+          "correcte": true,
+          "retour": "Bravo ! كِ, puis تَا long, puis ب : kitab, le livre."
+        },
+        {
+          "texte": "kataba",
+          "correcte": false,
+          "retour": "Ça, c'est كَتَبَ, il a écrit. Ici, il y a un ا."
+        },
+        {
+          "texte": "koutoub",
+          "correcte": false,
+          "retour": "Sous ك, c'est une kasra : « ki »."
+        },
+        {
+          "texte": "kitib",
+          "correcte": false,
+          "retour": "Sur ت, c'est une fatha, puis un ا : « taa »."
+        },
+        {
+          "texte": "batik",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ك, à droite."
+        },
+        {
+          "texte": "kitaba",
+          "correcte": false,
+          "retour": "ب n'a pas de voyelle. Le mot finit par « b »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b21",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Regarde la lettre après la damma. Comment se lit ce mot ?",
+      "affiche": "سُوق",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-15",
+      "faits": [
+        "fait-arabe-voyelles-longues-15"
+      ],
+      "reponses": [
+        {
+          "texte": "souq",
+          "correcte": true,
+          "retour": "Bravo ! La damma, puis و : souq, le marché."
+        },
+        {
+          "texte": "saq",
+          "correcte": false,
+          "retour": "Sur س, c'est une petite boucle : « sou »."
+        },
+        {
+          "texte": "siq",
+          "correcte": false,
+          "retour": "Sur س, c'est une petite boucle : « sou »."
+        },
+        {
+          "texte": "qous",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par س, à droite."
+        },
+        {
+          "texte": "souqa",
+          "correcte": false,
+          "retour": "ق n'a pas de voyelle. Le mot finit par « q »."
+        },
+        {
+          "texte": "sawaq",
+          "correcte": false,
+          "retour": "و n'a pas de voyelle : il allonge le « ou »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b22",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 1,
+      "enonce": "Un mot de la maison, avec un son long. Comment se lit-il ?",
+      "affiche": "دَار",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-16",
+      "faits": [
+        "fait-arabe-voyelles-longues-16"
+      ],
+      "reponses": [
+        {
+          "texte": "dar",
+          "correcte": true,
+          "retour": "Bravo ! La fatha, puis ا : dar, la maison."
+        },
+        {
+          "texte": "dir",
+          "correcte": false,
+          "retour": "Sur د, c'est un trait au-dessus : une fatha, « da »."
+        },
+        {
+          "texte": "dour",
+          "correcte": false,
+          "retour": "Sur د, c'est un trait au-dessus : une fatha, « da »."
+        },
+        {
+          "texte": "rad",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par د, à droite."
+        },
+        {
+          "texte": "dara",
+          "correcte": false,
+          "retour": "ر n'a pas de voyelle. Le mot finit par « r »."
+        },
+        {
+          "texte": "dayr",
+          "correcte": false,
+          "retour": "Après la fatha, c'est un ا, pas un ي : « daa »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b23",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "intrus",
+      "difficulte": 3,
+      "enonce": "Trouve l'intrus : quel mot n'a aucun son long ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-20",
+      "faits": [
+        "fait-arabe-voyelles-longues-20"
+      ],
+      "reponses": [
+        {
+          "texte": "قَلَم",
+          "correcte": true,
+          "retour": "Bravo ! قَلَم n'a ni ا, ni و, ni ي : qalam."
+        },
+        {
+          "texte": "بَاب",
+          "correcte": false,
+          "retour": "بَاب a un ا après la fatha : un « a » long."
+        },
+        {
+          "texte": "فِيل",
+          "correcte": false,
+          "retour": "فِيل a un ي après la kasra : un « i » long."
+        },
+        {
+          "texte": "نُور",
+          "correcte": false,
+          "retour": "نُور a un و après la damma : un « ou » long."
+        },
+        {
+          "texte": "تِين",
+          "correcte": false,
+          "retour": "تِين a un ي après la kasra : un « i » long."
+        },
+        {
+          "texte": "سُوق",
+          "correcte": false,
+          "retour": "سُوق a un و après la damma : un « ou » long."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b24",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans quel mot vois-tu un « ou » long ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-12",
+      "faits": [
+        "fait-arabe-voyelles-longues-12"
+      ],
+      "reponses": [
+        {
+          "texte": "حُوت",
+          "correcte": true,
+          "retour": "Bravo ! La damma, puis و : hout, la baleine."
+        },
+        {
+          "texte": "تِين",
+          "correcte": false,
+          "retour": "Dans تِين, c'est un « i » long. Cherche un و après une damma."
+        },
+        {
+          "texte": "بَاب",
+          "correcte": false,
+          "retour": "Dans بَاب, c'est un « a » long. Cherche un و après une damma."
+        },
+        {
+          "texte": "دِيك",
+          "correcte": false,
+          "retour": "Dans دِيك, c'est un « i » long. Cherche un و après une damma."
+        },
+        {
+          "texte": "كِتَاب",
+          "correcte": false,
+          "retour": "Dans كِتَاب, c'est un « a » long. Cherche un و après une damma."
+        },
+        {
+          "texte": "قَلَم",
+          "correcte": false,
+          "retour": "قَلَم n'a pas de son long. Cherche un و après une damma."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b25",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Lequel de ces mots a un « i » long ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-14",
+      "faits": [
+        "fait-arabe-voyelles-longues-14"
+      ],
+      "reponses": [
+        {
+          "texte": "دِيك",
+          "correcte": true,
+          "retour": "Bravo ! La kasra, puis ي : dik, le coq."
+        },
+        {
+          "texte": "سُوق",
+          "correcte": false,
+          "retour": "Dans سُوق, c'est un « ou » long. Cherche un ي après une kasra."
+        },
+        {
+          "texte": "دَار",
+          "correcte": false,
+          "retour": "Dans دَار, c'est un « a » long. Cherche un ي après une kasra."
+        },
+        {
+          "texte": "ثُوم",
+          "correcte": false,
+          "retour": "Dans ثُوم, c'est un « ou » long. Cherche un ي après une kasra."
+        },
+        {
+          "texte": "سَلَام",
+          "correcte": false,
+          "retour": "Dans سَلَام, c'est un « a » long. Cherche un ي après une kasra."
+        },
+        {
+          "texte": "جَمَل",
+          "correcte": false,
+          "retour": "جَمَل n'a pas de son long. Cherche un ي après une kasra."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b26",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Lequel de ces mots a un « a » long ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-19",
+      "faits": [
+        "fait-arabe-voyelles-longues-19"
+      ],
+      "reponses": [
+        {
+          "texte": "سَلَام",
+          "correcte": true,
+          "retour": "Bravo ! La fatha de ل, puis ا : salam, la paix."
+        },
+        {
+          "texte": "قَلَم",
+          "correcte": false,
+          "retour": "قَلَم a des fatha, mais aucun ا après. Elles restent courtes."
+        },
+        {
+          "texte": "جَمَل",
+          "correcte": false,
+          "retour": "جَمَل a des fatha, mais aucun ا après. Elles restent courtes."
+        },
+        {
+          "texte": "دِيك",
+          "correcte": false,
+          "retour": "Dans دِيك, c'est un « i » long. Cherche un ا après une fatha."
+        },
+        {
+          "texte": "حُوت",
+          "correcte": false,
+          "retour": "Dans حُوت, c'est un « ou » long. Cherche un ا après une fatha."
+        },
+        {
+          "texte": "تِين",
+          "correcte": false,
+          "retour": "Dans تِين, c'est un « i » long. Cherche un ا après une fatha."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b27",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le و de ثُوم, l'ail, fait durer le son « ou ».",
+      "affiche": "ثُوم",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : la damma, puis و. Thoum !",
+      "fait_principal": "fait-arabe-voyelles-longues-17",
+      "faits": [
+        "fait-arabe-voyelles-longues-17"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles-longues#b28",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans دَار, la maison, c'est un ي qui allonge le « a ».",
+      "affiche": "دَار",
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : c'est le ا, après la fatha. Dar !",
+      "fait_principal": "fait-arabe-voyelles-longues-16",
+      "faits": [
+        "fait-arabe-voyelles-longues-16"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles-longues#b29",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans حَلِيب, le lait, le son « i » est court.",
+      "affiche": "حَلِيب",
+      "vrai": false,
+      "etapes": null,
+      "retour": "C'est faux : un ي suit la kasra. Le « i » est long : halib.",
+      "fait_principal": "fait-arabe-voyelles-longues-18",
+      "faits": [
+        "fait-arabe-voyelles-longues-18"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-voyelles-longues#b30",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Dans كِتَاب, pourquoi le son « ta » est-il long ?",
+      "affiche": "كِتَاب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-13",
+      "faits": [
+        "fait-arabe-voyelles-longues-13"
+      ],
+      "reponses": [
+        {
+          "texte": "Parce qu'un ا suit la fatha de ت",
+          "correcte": true,
+          "retour": "Bravo ! تَا : un « a » long. Kitab, le livre."
+        },
+        {
+          "texte": "Parce que ت a deux points",
+          "correcte": false,
+          "retour": "Les points aident à reconnaître ت. Regarde après sa fatha."
+        },
+        {
+          "texte": "Parce que ب est à la fin",
+          "correcte": false,
+          "retour": "ب ne change pas le son de ت. Regarde ce qui suit ت."
+        },
+        {
+          "texte": "Parce que ك porte une kasra",
+          "correcte": false,
+          "retour": "La kasra de ك fait « ki », court. Regarde après ت."
+        },
+        {
+          "texte": "Parce que ت porte une chadda",
+          "correcte": false,
+          "retour": "Il n'y a pas de petit « w » sur ت. Regarde après ت."
+        },
+        {
+          "texte": "Parce que ت porte une damma",
+          "correcte": false,
+          "retour": "Sur ت, c'est un petit trait : une fatha. Et après ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b31",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Pourquoi lit-on قَلَم avec des sons tous courts ?",
+      "affiche": "قَلَم",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-20",
+      "faits": [
+        "fait-arabe-voyelles-longues-20"
+      ],
+      "reponses": [
+        {
+          "texte": "Parce qu'aucun ا, و ou ي ne suit ses voyelles",
+          "correcte": true,
+          "retour": "Bravo ! Sans lettre qui allonge : qalam, le crayon."
+        },
+        {
+          "texte": "Parce que ق porte une chadda",
+          "correcte": false,
+          "retour": "Il n'y a pas de petit « w » sur ق. Cherche ا, و ou ي."
+        },
+        {
+          "texte": "Parce que ل porte un soukoun",
+          "correcte": false,
+          "retour": "Sur ل, c'est une fatha, pas un petit rond. Cherche ا, و ou ي."
+        },
+        {
+          "texte": "Parce que ق est au début",
+          "correcte": false,
+          "retour": "La place de ق ne change rien. Cherche ا, و ou ي."
+        },
+        {
+          "texte": "Parce que م est à la fin",
+          "correcte": false,
+          "retour": "La place de م ne change rien. Cherche ا, و ou ي."
+        },
+        {
+          "texte": "Parce que ل porte une damma",
+          "correcte": false,
+          "retour": "Sur ل, c'est un petit trait : une fatha. Et après ?"
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b32",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 1,
+      "enonce": "Une kasra, puis un ي. Comment se lit ce mot ?",
+      "affiche": "دِيك",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-14",
+      "faits": [
+        "fait-arabe-voyelles-longues-14"
+      ],
+      "reponses": [
+        {
+          "texte": "dik",
+          "correcte": true,
+          "retour": "Bravo ! La kasra, puis ي : dik, le coq."
+        },
+        {
+          "texte": "dak",
+          "correcte": false,
+          "retour": "Sous د, c'est un petit trait dessous : une kasra, « di »."
+        },
+        {
+          "texte": "douk",
+          "correcte": false,
+          "retour": "Sous د, c'est un petit trait dessous : une kasra, « di »."
+        },
+        {
+          "texte": "kid",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par د, à droite."
+        },
+        {
+          "texte": "dika",
+          "correcte": false,
+          "retour": "ك n'a pas de voyelle. Le mot finit par « k »."
+        },
+        {
+          "texte": "diyak",
+          "correcte": false,
+          "retour": "ي n'a pas de voyelle : il allonge le « i »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-voyelles-longues#b33",
+      "lecon": "arabe-voyelles-longues",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Ce mot a deux sons courts, puis un long. Comment se lit-il ?",
+      "affiche": "حَلِيب",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-voyelles-longues-18",
+      "faits": [
+        "fait-arabe-voyelles-longues-18"
+      ],
+      "reponses": [
+        {
+          "texte": "halib",
+          "correcte": true,
+          "retour": "Bravo ! ha, puis li long, puis b : halib, le lait."
+        },
+        {
+          "texte": "halab",
+          "correcte": false,
+          "retour": "Sous ل, c'est une kasra, puis un ي : « lii »."
+        },
+        {
+          "texte": "houlib",
+          "correcte": false,
+          "retour": "Sur ح, c'est une fatha : « ha »."
+        },
+        {
+          "texte": "bilah",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ح, à droite."
+        },
+        {
+          "texte": "haliba",
+          "correcte": false,
+          "retour": "ب n'a pas de voyelle. Le mot finit par « b »."
+        },
+        {
+          "texte": "haliyab",
+          "correcte": false,
+          "retour": "ي n'a pas de voyelle : il allonge le « i »."
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-voyelles-longues#q": {
+      "faits": [
+        "fait-arabe-voyelles-longues-09"
+      ],
+      "type": "quoi"
+    },
+    "arabe-voyelles-longues#r1": {
+      "faits": [
+        "fait-arabe-voyelles-longues-02"
+      ],
+      "type": "lis"
+    },
+    "arabe-voyelles-longues#r2": {
+      "faits": [
+        "fait-arabe-voyelles-longues-08"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

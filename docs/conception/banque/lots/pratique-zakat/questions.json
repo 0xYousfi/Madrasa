@@ -1,0 +1,355 @@
+{
+ "questions": [
+  {
+   "id": "pratique-zakat#b01",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La zakat fait partie des cinq piliers de l'islam.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Elle est le troisième pilier, après la chahada et la prière.",
+   "fait_principal": "fait-pratique-zakat-01",
+   "faits": [
+    "fait-pratique-zakat-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-zakat#b02",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 2,
+   "enonce": "Chaque année, Papa donne une part de ses biens, comme Allah le demande. Quel pilier est-ce ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-zakat-03",
+   "faits": [
+    "fait-pratique-zakat-03",
+    "fait-pratique-zakat-02"
+   ],
+   "reponses": [
+    {
+     "texte": "La zakat",
+     "correcte": true,
+     "retour": "Oui ! La zakat se donne chaque année."
+    },
+    {
+     "texte": "Le jeûne",
+     "correcte": false,
+     "retour": "Le jeûne, c'est pendant le Ramadan. Et donner une part de ses biens ?"
+    },
+    {
+     "texte": "Le Hajj",
+     "correcte": false,
+     "retour": "Le Hajj, c'est le voyage à La Mecque. Et donner une part de ses biens ?"
+    },
+    {
+     "texte": "La prière",
+     "correcte": false,
+     "retour": "La prière, c'est cinq fois par jour. Et donner une part de ses biens ?"
+    },
+    {
+     "texte": "La chahada",
+     "correcte": false,
+     "retour": "La chahada, c'est le premier pilier. Et donner une part de ses biens ?"
+    },
+    {
+     "texte": "La sadaqa",
+     "correcte": false,
+     "retour": "La sadaqa, on la donne quand on veut. Quel pilier revient chaque année ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-zakat#b03",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "La zakat se donne chaque année.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Chaque année, à son heure.",
+   "fait_principal": "fait-pratique-zakat-03",
+   "faits": [
+    "fait-pratique-zakat-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-zakat#b04",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "La zakat est un devoir, demandé par Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ce n'est pas un cadeau qu'on choisit : Allah la demande.",
+   "fait_principal": "fait-pratique-zakat-02",
+   "faits": [
+    "fait-pratique-zakat-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-zakat#b05",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Tu offres un de tes jouets, juste parce que tu le veux. Quel don est-ce ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-zakat-10",
+   "faits": [
+    "fait-pratique-zakat-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Une sadaqa",
+     "correcte": true,
+     "retour": "Oui ! La sadaqa, on la donne quand on veut."
+    },
+    {
+     "texte": "La zakat",
+     "correcte": false,
+     "retour": "La zakat est un devoir, chaque année. Et un don fait quand on veut ?"
+    },
+    {
+     "texte": "Le Hajj",
+     "correcte": false,
+     "retour": "Le Hajj, c'est le voyage à La Mecque. Et un don quand on veut ?"
+    },
+    {
+     "texte": "L'adhan",
+     "correcte": false,
+     "retour": "L'adhan, c'est l'appel à la prière. Et un don quand on veut ?"
+    },
+    {
+     "texte": "Le salam",
+     "correcte": false,
+     "retour": "Le salam, c'est la paix qu'on se souhaite. Et un don quand on veut ?"
+    },
+    {
+     "texte": "L'iftar",
+     "correcte": false,
+     "retour": "L'iftar, c'est rompre le jeûne. Et un don quand on veut ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-zakat#b06",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Dans le Coran, Allah nomme un par un ceux qui reçoivent la zakat.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Coran les nomme un par un, en commençant par les pauvres.",
+   "fait_principal": "fait-pratique-zakat-09",
+   "faits": [
+    "fait-pratique-zakat-09",
+    "fait-pratique-zakat-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-zakat#b07",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "La zakat va aux pauvres et à ceux qui en ont besoin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Elle aide ceux qui en ont besoin.",
+   "fait_principal": "fait-pratique-zakat-08",
+   "faits": [
+    "fait-pratique-zakat-08"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "pratique-zakat#b08",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 3,
+   "enonce": "Que veut dire « tazkiya » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-zakat-11",
+   "faits": [
+    "fait-pratique-zakat-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Purifier son cœur en donnant ce qu'Allah demande",
+     "correcte": true,
+     "retour": "Oui ! La zakat purifie le cœur."
+    },
+    {
+     "texte": "Attendre sans se fâcher",
+     "correcte": false,
+     "retour": "Ça, c'est le sabr, la patience. Et la tazkiya ?"
+    },
+    {
+     "texte": "Pardonner à celui qui nous a blessés",
+     "correcte": false,
+     "retour": "Ça, c'est le pardon. Et la tazkiya ?"
+    },
+    {
+     "texte": "Aider les siens à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est la khidma. Et la tazkiya ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ça, c'est le sidq. Et la tazkiya ?"
+    },
+    {
+     "texte": "Être bon avec ses voisins",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et la tazkiya ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-zakat#b09",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Papa prépare la zakat de la famille. Que peux-tu faire ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-zakat-13",
+   "faits": [
+    "fait-pratique-zakat-13",
+    "fait-pratique-zakat-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Faire une invocation pour ceux qui la recevront",
+     "correcte": true,
+     "retour": "Bravo ! Tu aides avec ton cœur, et avec une invocation."
+    },
+    {
+     "texte": "Lui demander d'acheter un jouet avec",
+     "correcte": false,
+     "retour": "Cet argent est pour ceux qui en ont besoin. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Lui dire d'en donner moins",
+     "correcte": false,
+     "retour": "Ce n'est pas un cadeau qu'on choisit, c'est un devoir. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Lui dire d'attendre l'année prochaine",
+     "correcte": false,
+     "retour": "Elle se donne à son heure. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Partir jouer sans t'y intéresser",
+     "correcte": false,
+     "retour": "Tu peux participer, toi aussi. Comment ?"
+    },
+    {
+     "texte": "Lui dire de la garder pour nous",
+     "correcte": false,
+     "retour": "Elle va à ceux qui en ont besoin. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "pratique-zakat#b10",
+   "lecon": "pratique-zakat",
+   "reserve": "revision",
+   "type": "complete",
+   "difficulte": 2,
+   "enonce": "Complète la phrase de la leçon : la zakat purifie mon … et aide les autres.",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-pratique-zakat-12",
+   "faits": [
+    "fait-pratique-zakat-12",
+    "fait-pratique-zakat-06"
+   ],
+   "reponses": [
+    {
+     "texte": "cœur",
+     "correcte": true,
+     "retour": "Oui ! La zakat purifie mon cœur et aide les autres."
+    },
+    {
+     "texte": "linge",
+     "correcte": false,
+     "retour": "Le linge, on le lave avec de l'eau ! Que purifie la zakat ?"
+    },
+    {
+     "texte": "cartable",
+     "correcte": false,
+     "retour": "Le cartable, on le range ! Que purifie la zakat ?"
+    },
+    {
+     "texte": "jardin",
+     "correcte": false,
+     "retour": "Le jardin, on l'arrose ! Que purifie la zakat ?"
+    },
+    {
+     "texte": "assiette",
+     "correcte": false,
+     "retour": "L'assiette, on la lave ! Que purifie la zakat ?"
+    },
+    {
+     "texte": "vélo",
+     "correcte": false,
+     "retour": "Le vélo, on le nettoie ! Que purifie la zakat ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "pratique-zakat#q": {
+   "faits": [
+    "fait-pratique-zakat-02",
+    "fait-pratique-zakat-03",
+    "fait-pratique-zakat-10"
+   ],
+   "type": "quoi"
+  },
+  "pratique-zakat#r1": {
+   "faits": [
+    "fait-pratique-zakat-01"
+   ],
+   "type": "quoi"
+  },
+  "pratique-zakat#r2": {
+   "faits": [
+    "fait-pratique-zakat-05"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

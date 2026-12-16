@@ -1,0 +1,299 @@
+{
+ "questions": [
+  {
+   "id": "coran-al-humaza#b01",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Al-Humaza parle de celui qui amasse une fortune et la compte.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : il compte et recompte son argent.",
+   "fait_principal": "fait-coran-al-humaza-04",
+   "faits": [
+    "fait-coran-al-humaza-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-humaza#b02",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Al-Humaza répond « Mais non ! » à celui qui croit que son argent le gardera.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : l'argent ne garde personne pour toujours.",
+   "fait_principal": "fait-coran-al-humaza-06",
+   "faits": [
+    "fait-coran-al-humaza-06",
+    "fait-coran-al-humaza-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-al-humaza#b03",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À la récré, un enfant imite un copain en grimaçant. Tout le monde rit. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-humaza-07",
+   "faits": [
+    "fait-coran-al-humaza-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne ris pas avec lui.",
+     "correcte": true,
+     "retour": "Bravo ! Se moquer avec des grimaces, c'est ce dont parle al-Humaza."
+    },
+    {
+     "texte": "Je ris, comme tout le monde.",
+     "correcte": false,
+     "retour": "Tout le monde rit… sauf le copain. Que dit al-Humaza ?"
+    },
+    {
+     "texte": "J'imite le copain moi aussi.",
+     "correcte": false,
+     "retour": "Ça blesse encore plus le copain. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je filme pour montrer aux autres.",
+     "correcte": false,
+     "retour": "La moquerie irait encore plus loin. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je fais une grimace encore plus drôle.",
+     "correcte": false,
+     "retour": "Une grimace pour se moquer blesse. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je rigole, mais tout doucement.",
+     "correcte": false,
+     "retour": "Même tout doucement, c'est rire de lui. Que fais-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-humaza#b04",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Un copain est seul : on s'est moqué de lui. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-humaza-08",
+   "faits": [
+    "fait-coran-al-humaza-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Je vais lui sourire.",
+     "correcte": true,
+     "retour": "Oui ! Un sourire, ça console le cœur."
+    },
+    {
+     "texte": "Je le laisse seul.",
+     "correcte": false,
+     "retour": "Il est triste et seul. Comment le consoler ?"
+    },
+    {
+     "texte": "Je lui dis : ce n'est pas grave, c'était drôle.",
+     "correcte": false,
+     "retour": "Pour lui, ce n'était pas drôle. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je raconte la moquerie aux autres.",
+     "correcte": false,
+     "retour": "Ça le blesserait encore. Que peux-tu faire pour lui ?"
+    },
+    {
+     "texte": "Je regarde de loin.",
+     "correcte": false,
+     "retour": "Il a besoin d'un ami. Que dit la mission ?"
+    },
+    {
+     "texte": "J'attends qu'un autre aille le voir.",
+     "correcte": false,
+     "retour": "Et si c'était toi, ce soir ? Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-humaza#b05",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "En classe, un copain se trompe en lisant. Des enfants pouffent de rire. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-humaza-09",
+   "faits": [
+    "fait-coran-al-humaza-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne me moque pas, et je l'encourage.",
+     "correcte": true,
+     "retour": "Bravo ! Tout le monde se trompe en apprenant."
+    },
+    {
+     "texte": "Je répète son erreur en riant.",
+     "correcte": false,
+     "retour": "Ça le blesserait. Que dit al-Humaza sur la moquerie ?"
+    },
+    {
+     "texte": "Je ris avec les autres.",
+     "correcte": false,
+     "retour": "Rire de lui, c'est se moquer. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je lui dis qu'il lit comme un bébé.",
+     "correcte": false,
+     "retour": "Ces mots blessent. Qu'aurais-tu aimé entendre à sa place ?"
+    },
+    {
+     "texte": "Je fais une grimace aux autres pour qu'ils rient plus.",
+     "correcte": false,
+     "retour": "Une grimace pour se moquer blesse. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je soupire très fort.",
+     "correcte": false,
+     "retour": "Ce soupir le gênerait. Comment l'aider plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-humaza#b06",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un enfant dit : « J'ai plus de pièces que vous, donc je suis le chef ! » Qu'en penses-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-humaza-10",
+   "faits": [
+    "fait-coran-al-humaza-10"
+   ],
+   "reponses": [
+    {
+     "texte": "L'argent ne rend pas plus important.",
+     "correcte": true,
+     "retour": "Oui ! Al-Humaza parle de celui qui croit trop en son argent."
+    },
+    {
+     "texte": "Il a raison : le plus riche décide.",
+     "correcte": false,
+     "retour": "Avoir plus d'argent rend-il plus important ? Pense à al-Humaza."
+    },
+    {
+     "texte": "Il faut lui donner nos pièces.",
+     "correcte": false,
+     "retour": "Pas besoin ! L'argent rend-il vraiment plus important ?"
+    },
+    {
+     "texte": "Je vais compter mes pièces pour être le chef.",
+     "correcte": false,
+     "retour": "Compter et recompter son argent… De quoi parle al-Humaza ?"
+    },
+    {
+     "texte": "Celui qui a le plus de jouets est le plus fort.",
+     "correcte": false,
+     "retour": "Les jouets ne rendent pas plus important non plus. Et l'argent ?"
+    },
+    {
+     "texte": "Je vais lui obéir pour avoir des pièces.",
+     "correcte": false,
+     "retour": "L'argent rend-il vraiment quelqu'un plus important ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-al-humaza#b07",
+   "lecon": "coran-al-humaza",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate al-Humaza ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-al-humaza-01",
+   "faits": [
+    "fait-coran-al-humaza-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Neuf",
+     "correcte": true,
+     "retour": "Oui ! Neuf versets."
+    },
+    {
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Un peu plus ! Combien de versets ?"
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Plus que ça ! Combien de versets ?"
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "Plus que ça ! Combien de versets ?"
+    },
+    {
+     "texte": "Huit",
+     "correcte": false,
+     "retour": "Presque ! Un de plus."
+    },
+    {
+     "texte": "Onze",
+     "correcte": false,
+     "retour": "Un peu moins ! Combien de versets ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-al-humaza#q": {
+   "faits": [
+    "fait-coran-al-humaza-02"
+   ],
+   "type": "qui"
+  },
+  "coran-al-humaza#r1": {
+   "faits": [
+    "fait-coran-al-humaza-05"
+   ],
+   "type": "quoi"
+  },
+  "coran-al-humaza#r2": {
+   "faits": [
+    "fait-coran-al-humaza-03"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

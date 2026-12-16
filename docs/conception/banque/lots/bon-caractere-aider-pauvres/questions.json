@@ -1,0 +1,372 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-aider-pauvres#b01",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le Coran parle de gens qui donnent à manger au pauvre et à l'orphelin.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils donnent à manger, pour Allah.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-01",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-01"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b02",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Dans le Coran, des gens disent aux pauvres : nous vous nourrissons pour Allah.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils le font pour Allah, sans rien attendre en retour.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-03",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b03",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Les gens bons du Coran n'attendent des pauvres ni récompense ni merci.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Ils le font pour Allah seulement.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-04",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-04"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b04",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a dit : donner à manger et saluer, c'est le meilleur islam.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Saluer ceux qu'on connaît, et ceux qu'on ne connaît pas.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-06",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-06",
+    "fait-bon-caractere-aider-pauvres-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b05",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « it'am » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-aider-pauvres-08",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Nourrir et aider ceux qui en ont besoin, pour Allah",
+     "correcte": true,
+     "retour": "Oui ! Comme les gens bons du Coran."
+    },
+    {
+     "texte": "Être bon avec ses voisins",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et it'am ?"
+    },
+    {
+     "texte": "Attendre sans se fâcher",
+     "correcte": false,
+     "retour": "Ça, c'est la patience. Et it'am ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ça, c'est le sidq. Et it'am ?"
+    },
+    {
+     "texte": "Pardonner à celui qui nous a blessés",
+     "correcte": false,
+     "retour": "Ça, c'est le pardon. Et it'am ?"
+    },
+    {
+     "texte": "Être doux avec tout être vivant",
+     "correcte": false,
+     "retour": "Ça, c'est la rahma. Et it'am ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b06",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Pour une collecte, tu choisis quoi donner. Que prends-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-aider-pauvres-11",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-11",
+    "fait-bon-caractere-aider-pauvres-02"
+   ],
+   "reponses": [
+    {
+     "texte": "De bons aliments, comme ceux qu'on mange",
+     "correcte": true,
+     "retour": "Bravo ! On donne de bonnes choses."
+    },
+    {
+     "texte": "Un paquet ouvert depuis longtemps",
+     "correcte": false,
+     "retour": "On donne ce qu'on aimerait recevoir. Que prends-tu ?"
+    },
+    {
+     "texte": "Ce que personne ne veut manger",
+     "correcte": false,
+     "retour": "On donne ce qu'on aimerait recevoir. Que prends-tu ?"
+    },
+    {
+     "texte": "Des aliments trop vieux",
+     "correcte": false,
+     "retour": "On donne ce qu'on aimerait recevoir. Que prends-tu ?"
+    },
+    {
+     "texte": "Les miettes du fond du placard",
+     "correcte": false,
+     "retour": "On donne ce qu'on aimerait recevoir. Que prends-tu ?"
+    },
+    {
+     "texte": "Une boîte cabossée qu'on allait jeter",
+     "correcte": false,
+     "retour": "On donne ce qu'on aimerait recevoir. Que prends-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b07",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Avec Papa, tu prépares un don. Quels biscuits donnes-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-aider-pauvres-12",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-12",
+    "fait-bon-caractere-aider-pauvres-02"
+   ],
+   "reponses": [
+    {
+     "texte": "Des biscuits que j'aime, moi aussi",
+     "correcte": true,
+     "retour": "Bravo ! Comme les gens bons du Coran, qui aiment ce qu'ils donnent."
+    },
+    {
+     "texte": "Ceux que je n'aime pas",
+     "correcte": false,
+     "retour": "Les gens bons du Coran donnent ce qu'ils aiment. Lesquels choisis-tu ?"
+    },
+    {
+     "texte": "Ceux qui sont tout écrasés",
+     "correcte": false,
+     "retour": "On donne de bonnes choses. Lesquels choisis-tu ?"
+    },
+    {
+     "texte": "Le paquet presque vide",
+     "correcte": false,
+     "retour": "On donne de bonnes choses. Lesquels choisis-tu ?"
+    },
+    {
+     "texte": "Aucun, je les garde tous",
+     "correcte": false,
+     "retour": "Donner ce qu'on aime fait grandir le cœur. Lesquels choisis-tu ?"
+    },
+    {
+     "texte": "Ceux qui sont tombés par terre",
+     "correcte": false,
+     "retour": "On donne de bonnes choses. Lesquels choisis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b08",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu as aidé à porter des colis pour une famille. Personne ne dit merci. Que penses-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-aider-pauvres-13",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-13",
+    "fait-bon-caractere-aider-pauvres-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'ai fait pour Allah, ça me suffit",
+     "correcte": true,
+     "retour": "Bravo ! On aide sans attendre de merci."
+    },
+    {
+     "texte": "Je ne recommencerai plus",
+     "correcte": false,
+     "retour": "Tu l'as fait pour Allah, Lui le sait. Que penses-tu ?"
+    },
+    {
+     "texte": "Je vais leur réclamer un merci",
+     "correcte": false,
+     "retour": "On aide sans attendre de merci. Que penses-tu ?"
+    },
+    {
+     "texte": "Je vais le raconter partout",
+     "correcte": false,
+     "retour": "Tu l'as fait pour Allah, pas pour qu'on te félicite. Que penses-tu ?"
+    },
+    {
+     "texte": "Je boude toute la journée",
+     "correcte": false,
+     "retour": "Tu l'as fait pour Allah, Lui le sait. Que penses-tu ?"
+    },
+    {
+     "texte": "Je reprends un colis",
+     "correcte": false,
+     "retour": "Ce qui est donné est donné. Que penses-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b09",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Papa donne un repas à un monsieur qui en a besoin. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-aider-pauvres-14",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-14",
+    "fait-bon-caractere-aider-pauvres-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui dis bonjour avec un sourire",
+     "correcte": true,
+     "retour": "Bravo ! Donner à manger et saluer : le meilleur islam."
+    },
+    {
+     "texte": "Je le montre du doigt",
+     "correcte": false,
+     "retour": "Ça pourrait le gêner. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je regarde ailleurs sans rien dire",
+     "correcte": false,
+     "retour": "Un salam lui ferait plaisir. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je chuchote des choses sur lui",
+     "correcte": false,
+     "retour": "Ça pourrait lui faire de la peine. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je fais une grimace",
+     "correcte": false,
+     "retour": "Ça pourrait lui faire de la peine. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je tire Papa pour partir vite",
+     "correcte": false,
+     "retour": "Il aimerait un salam, comme tout le monde. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b10",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "J'aide les pauvres pour Allah, sans attendre de merci.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. C'est la phrase à retenir de la leçon.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-10",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-10"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-aider-pauvres#b11",
+   "lecon": "bon-caractere-aider-pauvres",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Chaque sac, chaque repas partagé, chaque salam compte.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Même un petit geste compte.",
+   "fait_principal": "fait-bon-caractere-aider-pauvres-09",
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-09"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-aider-pauvres#q": {
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-03",
+    "fait-bon-caractere-aider-pauvres-04"
+   ],
+   "type": "pourquoi"
+  },
+  "bon-caractere-aider-pauvres#r1": {
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-07"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-aider-pauvres#r2": {
+   "faits": [
+    "fait-bon-caractere-aider-pauvres-02"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

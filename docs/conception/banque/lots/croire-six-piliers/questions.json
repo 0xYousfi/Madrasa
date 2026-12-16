@@ -1,0 +1,329 @@
+{
+  "questions": [
+    {
+      "id": "croire-six-piliers#b01",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "La foi a six piliers, comme une maison solide.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Six piliers : c'est ma foi.",
+      "fait_principal": "fait-croire-six-piliers-01",
+      "faits": [
+        "fait-croire-six-piliers-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b02",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "intrus",
+      "difficulte": 2,
+      "enonce": "Lequel n'est pas un pilier de la foi ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-six-piliers-02",
+      "faits": [
+        "fait-croire-six-piliers-02",
+        "fait-croire-six-piliers-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Faire la prière",
+          "correcte": true,
+          "retour": "Oui ! La prière est un pilier de l'islam, pas de la foi."
+        },
+        {
+          "texte": "Croire en Allah",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        },
+        {
+          "texte": "Croire aux anges",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        },
+        {
+          "texte": "Croire aux livres",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        },
+        {
+          "texte": "Croire aux messagers",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        },
+        {
+          "texte": "Croire au Jour dernier",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        },
+        {
+          "texte": "Croire au destin",
+          "correcte": false,
+          "retour": "C'est bien un pilier de la foi. Cherche l'intrus !"
+        }
+      ]
+    },
+    {
+      "id": "croire-six-piliers#b03",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "C'est l'ange Jibril qui est venu interroger le Prophète ﷺ devant les compagnons.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Le Prophète ﷺ l'a dit après son départ.",
+      "fait_principal": "fait-croire-six-piliers-08",
+      "faits": [
+        "fait-croire-six-piliers-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b04",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Aucun des compagnons ne connaissait l'homme aux habits très blancs.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Personne ne le connaissait !",
+      "fait_principal": "fait-croire-six-piliers-05",
+      "faits": [
+        "fait-croire-six-piliers-05"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b05",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le visiteur portait des habits très blancs, et ses cheveux étaient très noirs.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et personne ne le connaissait.",
+      "fait_principal": "fait-croire-six-piliers-04",
+      "faits": [
+        "fait-croire-six-piliers-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b06",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Le Prophète ﷺ a dit : Jibril est venu vous apprendre votre religion.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Jibril est venu apprendre leur religion aux compagnons.",
+      "fait_principal": "fait-croire-six-piliers-09",
+      "faits": [
+        "fait-croire-six-piliers-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b07",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "L'homme a demandé au Prophète ﷺ : qu'est-ce que la foi ?",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et le Prophète ﷺ a répondu : six piliers.",
+      "fait_principal": "fait-croire-six-piliers-07",
+      "faits": [
+        "fait-croire-six-piliers-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b08",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "L'islam a cinq piliers, et la foi en a six.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Ne les mélange pas : cinq pour l'islam, six pour la foi.",
+      "fait_principal": "fait-croire-six-piliers-10",
+      "faits": [
+        "fait-croire-six-piliers-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b09",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Au parc, un copain dit : la foi a cinq piliers. Que réponds-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-six-piliers-10",
+      "faits": [
+        "fait-croire-six-piliers-10",
+        "fait-croire-six-piliers-01"
+      ],
+      "reponses": [
+        {
+          "texte": "La foi en a six ; l'islam en a cinq.",
+          "correcte": true,
+          "retour": "Oui ! Tu l'aides gentiment à ne pas mélanger."
+        },
+        {
+          "texte": "Oui, la foi a cinq piliers.",
+          "correcte": false,
+          "retour": "Cinq, ce sont les piliers de l'islam. Et la foi ?"
+        },
+        {
+          "texte": "La foi en a trois.",
+          "correcte": false,
+          "retour": "Il en manque ! Compte-les sur tes doigts."
+        },
+        {
+          "texte": "La foi en a dix.",
+          "correcte": false,
+          "retour": "C'est trop ! Compte-les sur tes doigts."
+        },
+        {
+          "texte": "La foi en a sept.",
+          "correcte": false,
+          "retour": "Presque ! Compte-les encore sur tes doigts."
+        },
+        {
+          "texte": "La foi n'a pas de piliers.",
+          "correcte": false,
+          "retour": "Elle en a, comme une maison solide ! Combien ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-six-piliers#b10",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Dans le Coran, les croyants croient en Allah, Ses anges, Ses livres et Ses messagers.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. C'est dans la sourate al-Baqara.",
+      "fait_principal": "fait-croire-six-piliers-11",
+      "faits": [
+        "fait-croire-six-piliers-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b11",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Les croyants ne font aucune distinction entre les messagers d'Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On croit en tous les messagers d'Allah.",
+      "fait_principal": "fait-croire-six-piliers-12",
+      "faits": [
+        "fait-croire-six-piliers-12"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-six-piliers#b12",
+      "lecon": "croire-six-piliers",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Que veut dire le mot « iman » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-six-piliers-13",
+      "faits": [
+        "fait-croire-six-piliers-13"
+      ],
+      "reponses": [
+        {
+          "texte": "La foi",
+          "correcte": true,
+          "retour": "Oui ! Iman, c'est la foi, avec ses six piliers."
+        },
+        {
+          "texte": "La prière",
+          "correcte": false,
+          "retour": "La prière, c'est la salat. Iman, c'est quoi ?"
+        },
+        {
+          "texte": "La patience",
+          "correcte": false,
+          "retour": "La patience, c'est le sabr. Iman, c'est quoi ?"
+        },
+        {
+          "texte": "La sagesse",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense aux six piliers."
+        },
+        {
+          "texte": "Le pardon",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense aux six piliers."
+        },
+        {
+          "texte": "La vérité",
+          "correcte": false,
+          "retour": "La vérité, c'est le sidq. Iman, c'est quoi ?"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "croire-six-piliers#q": {
+      "faits": [
+        "fait-croire-six-piliers-01",
+        "fait-croire-six-piliers-02"
+      ],
+      "type": "combien"
+    },
+    "croire-six-piliers#r1": {
+      "faits": [
+        "fait-croire-six-piliers-08"
+      ],
+      "type": "qui"
+    },
+    "croire-six-piliers#r2": {
+      "faits": [
+        "fait-croire-six-piliers-06"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+ "questions": [
+  {
+   "id": "sira-grand-pardon#b01",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "quoi",
+   "difficulte": 1,
+   "enonce": "Autour de la Kaaba, avec quoi le Prophète ﷺ frappait-il les idoles ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grand-pardon-05",
+   "faits": [
+    "fait-sira-grand-pardon-05",
+    "fait-sira-grand-pardon-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Avec un bâton",
+     "correcte": true,
+     "retour": "Oui ! Avec un bâton qu'il avait à la main."
+    },
+    {
+     "texte": "Avec une pierre",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
+    },
+    {
+     "texte": "Avec un marteau",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
+    },
+    {
+     "texte": "Avec une corde",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
+    },
+    {
+     "texte": "Avec une pelle",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
+    },
+    {
+     "texte": "Avec un seau d'eau",
+     "correcte": false,
+     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grand-pardon#b02",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "ou-quand",
+   "difficulte": 1,
+   "enonce": "Le jour où il est revenu à La Mecque, où étaient les idoles ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grand-pardon-04",
+   "faits": [
+    "fait-sira-grand-pardon-04"
+   ],
+   "reponses": [
+    {
+     "texte": "Autour de la Kaaba",
+     "correcte": true,
+     "retour": "Oui ! Il y en avait autour de la Kaaba."
+    },
+    {
+     "texte": "Dans la grotte de Thawr",
+     "correcte": false,
+     "retour": "Thawr, c'est la cachette de la Hijra. Et les idoles ?"
+    },
+    {
+     "texte": "Dans la grotte de Hira",
+     "correcte": false,
+     "retour": "Hira, c'est la révélation. Où étaient les idoles ?"
+    },
+    {
+     "texte": "Au marché de Médine",
+     "correcte": false,
+     "retour": "On est à La Mecque ! Où étaient les idoles ?"
+    },
+    {
+     "texte": "Au Yémen",
+     "correcte": false,
+     "retour": "On est à La Mecque ! Où étaient les idoles ?"
+    },
+    {
+     "texte": "Au Cham",
+     "correcte": false,
+     "retour": "On est à La Mecque ! Où étaient les idoles ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grand-pardon#b03",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ ne se vengeait jamais pour lui-même.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : 'Aïcha l'a raconté.",
+   "fait_principal": "fait-sira-grand-pardon-09",
+   "faits": [
+    "fait-sira-grand-pardon-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grand-pardon#b04",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ est revenu à La Mecque. Il disait : « La Vérité (l’Islam) est venue et l’Erreur a disparu. »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : autour de la Kaaba, en frappant les idoles.",
+   "fait_principal": "fait-sira-grand-pardon-06",
+   "faits": [
+    "fait-sira-grand-pardon-06",
+    "fait-sira-grand-pardon-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-grand-pardon#b05",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Tu as gagné la partie de dames contre ta cousine. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grand-pardon-11",
+   "faits": [
+    "fait-sira-grand-pardon-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je la félicite pour sa partie.",
+     "correcte": true,
+     "retour": "Bravo ! On gagne sans se moquer."
+    },
+    {
+     "texte": "Je danse en criant : tu as perdu !",
+     "correcte": false,
+     "retour": "Ça la rendrait triste. Que dit la mission ?"
+    },
+    {
+     "texte": "Je me moque de ses erreurs.",
+     "correcte": false,
+     "retour": "Se moquer blesse. Que peux-tu lui dire plutôt ?"
+    },
+    {
+     "texte": "Je raconte à tout le monde qu'elle est nulle.",
+     "correcte": false,
+     "retour": "Ce n'est pas gentil. Que fais-tu plutôt ?"
+    },
+    {
+     "texte": "Je range le jeu sans lui parler.",
+     "correcte": false,
+     "retour": "Et si tu lui disais un mot gentil ?"
+    },
+    {
+     "texte": "Je dis que j'ai gagné parce que je suis le meilleur.",
+     "correcte": false,
+     "retour": "Se vanter n'aide personne. Que peux-tu lui dire ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grand-pardon#b06",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ton cousin t'a taquiné toute la journée. Le soir, tu gagnes contre lui. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grand-pardon-12",
+   "faits": [
+    "fait-sira-grand-pardon-12"
+   ],
+   "reponses": [
+    {
+     "texte": "Je lui pardonne, et je joue gentiment.",
+     "correcte": true,
+     "retour": "Bravo ! Même quand c'est toi qui gagnes, tu choisis de pardonner."
+    },
+    {
+     "texte": "Je le taquine à mon tour.",
+     "correcte": false,
+     "retour": "C'est le moment de te venger… Qu'a fait le Prophète ﷺ ce jour-là ?"
+    },
+    {
+     "texte": "Je lui dis : bien fait pour toi !",
+     "correcte": false,
+     "retour": "Ça le blesserait. Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je ne veux plus jamais jouer avec lui.",
+     "correcte": false,
+     "retour": "Et si tu pardonnais ? Que dit la phrase à retenir ?"
+    },
+    {
+     "texte": "Je raconte toutes ses taquineries à table.",
+     "correcte": false,
+     "retour": "Ce serait une revanche. Que choisis-tu plutôt ?"
+    },
+    {
+     "texte": "Je cache ses cartes pour qu'il perde encore.",
+     "correcte": false,
+     "retour": "Ce serait une vengeance. Que choisis-tu plutôt ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-grand-pardon#b07",
+   "lecon": "sira-grand-pardon",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Hier, un copain t'a bousculé. Aujourd'hui, tu pourrais le bousculer aussi. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-grand-pardon-13",
+   "faits": [
+    "fait-sira-grand-pardon-13"
+   ],
+   "reponses": [
+    {
+     "texte": "Je ne me venge pas.",
+     "correcte": true,
+     "retour": "Bravo ! Le Prophète ﷺ ne se vengeait pas pour lui-même."
+    },
+    {
+     "texte": "Je le bouscule plus fort.",
+     "correcte": false,
+     "retour": "Ce serait une vengeance. Que faisait le Prophète ﷺ ?"
+    },
+    {
+     "texte": "Je demande à un grand de le bousculer.",
+     "correcte": false,
+     "retour": "C'est encore une vengeance. Que choisis-tu ?"
+    },
+    {
+     "texte": "Je lui fais un croche-pied en cachette.",
+     "correcte": false,
+     "retour": "En cachette, c'est quand même une vengeance. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis à tout le monde de ne plus lui parler.",
+     "correcte": false,
+     "retour": "Ce serait une revanche. Que choisis-tu plutôt ?"
+    },
+    {
+     "texte": "J'abîme son dessin.",
+     "correcte": false,
+     "retour": "Ce serait une vengeance. Que faisait le Prophète ﷺ ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "sira-grand-pardon#q": {
+   "faits": [
+    "fait-sira-grand-pardon-10",
+    "fait-sira-grand-pardon-09"
+   ],
+   "type": "quoi"
+  },
+  "sira-grand-pardon#r1": {
+   "faits": [
+    "fait-sira-grand-pardon-06"
+   ],
+   "type": "parole"
+  },
+  "sira-grand-pardon#r2": {
+   "faits": [
+    "fait-sira-grand-pardon-02"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

@@ -1,0 +1,750 @@
+{
+  "questions": [
+    {
+      "id": "arabe-mots-coran#b01",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 1,
+      "enonce": "Quel mot du Coran veut dire « Seigneur » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-02",
+      "faits": [
+        "fait-arabe-mots-coran-02"
+      ],
+      "reponses": [
+        {
+          "texte": "رَبِّ",
+          "correcte": true,
+          "retour": "Bravo ! رَبِّ, rab-bi : Seigneur."
+        },
+        {
+          "texte": "مَلِكِ",
+          "correcte": false,
+          "retour": "مَلِكِ veut dire le Souverain, le Roi. Cherche le mot avec une chadda."
+        },
+        {
+          "texte": "قُلۡ",
+          "correcte": false,
+          "retour": "قُلۡ veut dire « Dis ! ». Cherche le mot avec une chadda."
+        },
+        {
+          "texte": "نُور",
+          "correcte": false,
+          "retour": "نُور veut dire la lumière. Cherche le mot avec une chadda."
+        },
+        {
+          "texte": "سَلَام",
+          "correcte": false,
+          "retour": "سَلَام veut dire la paix. Cherche le mot avec une chadda."
+        },
+        {
+          "texte": "كِتَاب",
+          "correcte": false,
+          "retour": "كِتَاب veut dire le livre. Cherche le mot avec une chadda."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b02",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Quel mot d'an-Nas veut dire « le Souverain », le Roi ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-03",
+      "faits": [
+        "fait-arabe-mots-coran-03"
+      ],
+      "reponses": [
+        {
+          "texte": "مَلِكِ",
+          "correcte": true,
+          "retour": "Bravo ! مَلِكِ, ma-li-ki : le Souverain, le Roi."
+        },
+        {
+          "texte": "رَبِّ",
+          "correcte": false,
+          "retour": "رَبِّ veut dire Seigneur. Cherche ma-li-ki."
+        },
+        {
+          "texte": "قُلۡ",
+          "correcte": false,
+          "retour": "قُلۡ veut dire « Dis ! ». Cherche ma-li-ki."
+        },
+        {
+          "texte": "نُور",
+          "correcte": false,
+          "retour": "نُور veut dire la lumière. Cherche ma-li-ki."
+        },
+        {
+          "texte": "قَلَم",
+          "correcte": false,
+          "retour": "قَلَم veut dire le crayon. Cherche ma-li-ki."
+        },
+        {
+          "texte": "بَاب",
+          "correcte": false,
+          "retour": "بَاب veut dire la porte. Cherche ma-li-ki."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b03",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "رَبِّ, dans le Coran, veut dire « Seigneur ».",
+      "affiche": "رَبِّ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : rab-bi, Seigneur.",
+      "fait_principal": "fait-arabe-mots-coran-02",
+      "faits": [
+        "fait-arabe-mots-coran-02"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b04",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "مَلِكِ veut dire « le Souverain », le Roi.",
+      "affiche": "مَلِكِ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : ma-li-ki, dans la sourate an-Nas.",
+      "fait_principal": "fait-arabe-mots-coran-03",
+      "faits": [
+        "fait-arabe-mots-coran-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b05",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Dans la sourate an-Nas, قُلۡ veut dire « Dis ! ».",
+      "affiche": "قُلۡ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : qoul, dis !",
+      "fait_principal": "fait-arabe-mots-coran-01",
+      "faits": [
+        "fait-arabe-mots-coran-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b06",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 2,
+      "enonce": "Regarde la chadda sur ب. Comment se lit ce mot du Coran ?",
+      "affiche": "رَبِّ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-02",
+      "faits": [
+        "fait-arabe-mots-coran-02"
+      ],
+      "reponses": [
+        {
+          "texte": "rabbi",
+          "correcte": true,
+          "retour": "Bravo ! ب est doublé : rab-bi, Seigneur."
+        },
+        {
+          "texte": "rabba",
+          "correcte": false,
+          "retour": "Sous ب, c'est une kasra : « bi »."
+        },
+        {
+          "texte": "roubbou",
+          "correcte": false,
+          "retour": "Sur ر, c'est une fatha : « ra »."
+        },
+        {
+          "texte": "ribbi",
+          "correcte": false,
+          "retour": "Sur ر, c'est une fatha : « ra »."
+        },
+        {
+          "texte": "birra",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par ر, à droite."
+        },
+        {
+          "texte": "rabbou",
+          "correcte": false,
+          "retour": "Sous ب, c'est une kasra : « bi »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b07",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "lis",
+      "difficulte": 3,
+      "enonce": "Trois lettres, trois voyelles. Comment se lit ce mot du Coran ?",
+      "affiche": "مَلِكِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-08",
+      "faits": [
+        "fait-arabe-mots-coran-08"
+      ],
+      "reponses": [
+        {
+          "texte": "maliki",
+          "correcte": true,
+          "retour": "Bravo ! ma-li-ki : le Souverain, le Roi."
+        },
+        {
+          "texte": "malaka",
+          "correcte": false,
+          "retour": "Sous ل et sous ك, ce sont des kasra : « li », « ki »."
+        },
+        {
+          "texte": "mouliki",
+          "correcte": false,
+          "retour": "Sur م, c'est une fatha : « ma »."
+        },
+        {
+          "texte": "milki",
+          "correcte": false,
+          "retour": "ل porte une kasra, pas un soukoun : « li »."
+        },
+        {
+          "texte": "kilam",
+          "correcte": false,
+          "retour": "Tu as lu de gauche à droite. Commence par م, à droite."
+        },
+        {
+          "texte": "malakou",
+          "correcte": false,
+          "retour": "Sous ل et sous ك, ce sont des kasra : « li », « ki »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b08",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "En combien de morceaux lis-tu مَلِكِ ?",
+      "affiche": "مَلِكِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-08",
+      "faits": [
+        "fait-arabe-mots-coran-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Trois : ma-li-ki",
+          "correcte": true,
+          "retour": "Bravo ! Une voyelle sur chaque lettre : ma-li-ki."
+        },
+        {
+          "texte": "Un seul",
+          "correcte": false,
+          "retour": "Chaque lettre a sa voyelle. Compte : ma…"
+        },
+        {
+          "texte": "Deux",
+          "correcte": false,
+          "retour": "Il en manque un ! ma-li…"
+        },
+        {
+          "texte": "Quatre",
+          "correcte": false,
+          "retour": "Un peu moins ! Il n'y a que trois lettres."
+        },
+        {
+          "texte": "Cinq",
+          "correcte": false,
+          "retour": "Moins que ça ! Il n'y a que trois lettres."
+        },
+        {
+          "texte": "Six",
+          "correcte": false,
+          "retour": "Moins que ça ! Il n'y a que trois lettres."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b09",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "Dans مَلِكِ, quelle voyelle porte م, la première lettre ?",
+      "affiche": "مَلِكِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-09",
+      "faits": [
+        "fait-arabe-mots-coran-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Une fatha : « ma »",
+          "correcte": true,
+          "retour": "Bravo ! Un petit trait au-dessus : ma."
+        },
+        {
+          "texte": "Une kasra : « mi »",
+          "correcte": false,
+          "retour": "Le petit trait est au-dessus de م : c'est une fatha."
+        },
+        {
+          "texte": "Une damma : « mou »",
+          "correcte": false,
+          "retour": "Pas de petite boucle sur م. C'est un trait au-dessus."
+        },
+        {
+          "texte": "Un soukoun",
+          "correcte": false,
+          "retour": "Pas de petit rond sur م. C'est un trait au-dessus."
+        },
+        {
+          "texte": "Une chadda",
+          "correcte": false,
+          "retour": "Pas de petit « w » sur م. C'est un trait au-dessus."
+        },
+        {
+          "texte": "Aucune voyelle",
+          "correcte": false,
+          "retour": "Regarde bien : un petit trait au-dessus de م."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b10",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 3,
+      "enonce": "Dans مَلِكِ, quelles lettres portent une kasra ?",
+      "affiche": "مَلِكِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-10",
+      "faits": [
+        "fait-arabe-mots-coran-10"
+      ],
+      "reponses": [
+        {
+          "texte": "ل et ك",
+          "correcte": true,
+          "retour": "Bravo ! li, ki : deux petits traits dessous."
+        },
+        {
+          "texte": "م et ل",
+          "correcte": false,
+          "retour": "م porte une fatha, au-dessus. Cherche les traits dessous."
+        },
+        {
+          "texte": "م et ك",
+          "correcte": false,
+          "retour": "م porte une fatha, au-dessus. Cherche les traits dessous."
+        },
+        {
+          "texte": "Seulement ك",
+          "correcte": false,
+          "retour": "Il y en a une autre ! Regarde sous ل."
+        },
+        {
+          "texte": "Seulement ل",
+          "correcte": false,
+          "retour": "Il y en a une autre ! Regarde sous ك."
+        },
+        {
+          "texte": "Les trois lettres",
+          "correcte": false,
+          "retour": "م porte une fatha, au-dessus. Cherche les traits dessous."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b11",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 3,
+      "enonce": "Pourquoi lit-on « ma-li-ki », et pas « malk » ?",
+      "affiche": "مَلِكِ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-10",
+      "faits": [
+        "fait-arabe-mots-coran-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Parce que ل et ك portent une kasra",
+          "correcte": true,
+          "retour": "Bravo ! Chaque lettre a sa voyelle : ma-li-ki."
+        },
+        {
+          "texte": "Parce que ل porte une chadda",
+          "correcte": false,
+          "retour": "Il n'y a pas de petit « w » sur ل. Regarde dessous."
+        },
+        {
+          "texte": "Parce que م porte une kasra",
+          "correcte": false,
+          "retour": "Sur م, c'est une fatha : « ma ». Regarde ل et ك."
+        },
+        {
+          "texte": "Parce que ك porte un soukoun",
+          "correcte": false,
+          "retour": "Avec un soukoun, ك se reposerait. Regarde dessous."
+        },
+        {
+          "texte": "Parce qu'un ي allonge le « i »",
+          "correcte": false,
+          "retour": "Il n'y a pas de ي dans مَلِكِ. Regarde ل et ك."
+        },
+        {
+          "texte": "Parce que ل porte un soukoun",
+          "correcte": false,
+          "retour": "Avec un soukoun, on dirait « malk ». Regarde dessous."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b12",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans مَلِكِ, il n'y a ni soukoun, ni chadda, ni son long.",
+      "affiche": "مَلِكِ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : trois lettres, trois voyelles courtes. Ma-li-ki !",
+      "fait_principal": "fait-arabe-mots-coran-11",
+      "faits": [
+        "fait-arabe-mots-coran-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b13",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Dans قُلۡ, quelle voyelle porte ق ?",
+      "affiche": "قُلۡ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-12",
+      "faits": [
+        "fait-arabe-mots-coran-12"
+      ],
+      "reponses": [
+        {
+          "texte": "Une damma : « qou »",
+          "correcte": true,
+          "retour": "Bravo ! La petite boucle sur ق : qou."
+        },
+        {
+          "texte": "Une fatha : « qa »",
+          "correcte": false,
+          "retour": "Regarde : c'est une petite boucle, pas un trait."
+        },
+        {
+          "texte": "Une kasra : « qi »",
+          "correcte": false,
+          "retour": "Rien sous ق. Regarde la petite boucle au-dessus."
+        },
+        {
+          "texte": "Un soukoun",
+          "correcte": false,
+          "retour": "Le signe qui fait reposer est sur ل. Et sur ق ?"
+        },
+        {
+          "texte": "Une chadda",
+          "correcte": false,
+          "retour": "Pas de petit « w » ici. Regarde la petite boucle."
+        },
+        {
+          "texte": "Aucune voyelle",
+          "correcte": false,
+          "retour": "Regarde bien : une petite boucle au-dessus de ق."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b14",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Papi récite an-Nas. Tu suis du doigt. Quel est le tout premier mot ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-06",
+      "faits": [
+        "fait-arabe-mots-coran-06"
+      ],
+      "reponses": [
+        {
+          "texte": "قُلۡ",
+          "correcte": true,
+          "retour": "Bravo ! qoul, dis ! C'est le premier mot d'an-Nas."
+        },
+        {
+          "texte": "رَبِّ",
+          "correcte": false,
+          "retour": "رَبِّ vient un peu après, collé à بِ. Et le premier ?"
+        },
+        {
+          "texte": "مَلِكِ",
+          "correcte": false,
+          "retour": "مَلِكِ ouvre le verset suivant. Et le tout premier mot ?"
+        },
+        {
+          "texte": "نُور",
+          "correcte": false,
+          "retour": "نُور n'est pas dans an-Nas. Cherche qoul."
+        },
+        {
+          "texte": "بَاب",
+          "correcte": false,
+          "retour": "بَاب n'est pas dans an-Nas. Cherche qoul."
+        },
+        {
+          "texte": "سَلَام",
+          "correcte": false,
+          "retour": "سَلَام n'est pas dans an-Nas. Cherche qoul."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b15",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Dans an-Nas, رَبِّ est attaché à un petit بِ : on lit بِرَبِّ.",
+      "affiche": "بِرَبِّ",
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai : bi-rab-bi. Cherche-le dans le Coran de la maison !",
+      "fait_principal": "fait-arabe-mots-coran-07",
+      "faits": [
+        "fait-arabe-mots-coran-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b16",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Avec les voyelles, le soukoun et la chadda, tu peux lire des mots du Coran.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai ! Comme قُلۡ, رَبِّ et مَلِكِ.",
+      "fait_principal": "fait-arabe-mots-coran-13",
+      "faits": [
+        "fait-arabe-mots-coran-13"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "arabe-mots-coran#b17",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 1,
+      "enonce": "La phrase de la leçon dit : « … je lis le Coran ! » Comment le lis-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-14",
+      "faits": [
+        "fait-arabe-mots-coran-14"
+      ],
+      "reponses": [
+        {
+          "texte": "Lettre par lettre",
+          "correcte": true,
+          "retour": "Bravo ! Lettre par lettre, je lis le Coran !"
+        },
+        {
+          "texte": "Page par page",
+          "correcte": false,
+          "retour": "Ce n'est pas la phrase de la leçon. Pense aux petites lettres…"
+        },
+        {
+          "texte": "Sourate par sourate",
+          "correcte": false,
+          "retour": "Ce n'est pas la phrase de la leçon. Pense aux petites lettres…"
+        },
+        {
+          "texte": "Très vite",
+          "correcte": false,
+          "retour": "Pas besoin d'aller vite ! Pense aux petites lettres…"
+        },
+        {
+          "texte": "Sans regarder",
+          "correcte": false,
+          "retour": "Tu regardes bien ! Pense aux petites lettres…"
+        },
+        {
+          "texte": "D'un seul coup",
+          "correcte": false,
+          "retour": "Doucement ! Pense aux petites lettres…"
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b18",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "pourquoi",
+      "difficulte": 2,
+      "enonce": "Pourquoi le ب de رَبِّ est-il bien appuyé ?",
+      "affiche": "رَبِّ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-04",
+      "faits": [
+        "fait-arabe-mots-coran-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Il porte une chadda, le petit « w »",
+          "correcte": true,
+          "retour": "Bravo ! ب se dit deux fois : rab-bi."
+        },
+        {
+          "texte": "Il porte un soukoun, le petit rond",
+          "correcte": false,
+          "retour": "Regarde bien : c'est un petit « w », pas un rond."
+        },
+        {
+          "texte": "Il est à la fin du mot",
+          "correcte": false,
+          "retour": "Sa place ne change rien. Regarde le petit « w »."
+        },
+        {
+          "texte": "Il a un point dessous",
+          "correcte": false,
+          "retour": "Le point aide à reconnaître ب. Regarde le petit « w »."
+        },
+        {
+          "texte": "ر porte une chadda",
+          "correcte": false,
+          "retour": "Sur ر, c'est une fatha. Regarde le petit « w » sur ب."
+        },
+        {
+          "texte": "Un ا le suit",
+          "correcte": false,
+          "retour": "Il n'y a pas de ا dans رَبِّ. Regarde le petit « w »."
+        }
+      ]
+    },
+    {
+      "id": "arabe-mots-coran#b19",
+      "lecon": "arabe-mots-coran",
+      "reserve": "revision",
+      "type": "combien",
+      "difficulte": 1,
+      "enonce": "Dans رَبِّ, Seigneur, combien de fois dis-tu le son « b » ?",
+      "affiche": "رَبِّ",
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-arabe-mots-coran-04",
+      "faits": [
+        "fait-arabe-mots-coran-04"
+      ],
+      "reponses": [
+        {
+          "texte": "Deux fois : rab-bi",
+          "correcte": true,
+          "retour": "Bravo ! La chadda double ب."
+        },
+        {
+          "texte": "Une fois",
+          "correcte": false,
+          "retour": "Regarde le petit « w » sur ب : il double la lettre."
+        },
+        {
+          "texte": "Trois fois",
+          "correcte": false,
+          "retour": "Un peu moins ! rab-bi…"
+        },
+        {
+          "texte": "Quatre fois",
+          "correcte": false,
+          "retour": "Moins que ça ! rab-bi…"
+        },
+        {
+          "texte": "Pas du tout",
+          "correcte": false,
+          "retour": "On entend bien ب ! rab-bi…"
+        },
+        {
+          "texte": "Cinq fois",
+          "correcte": false,
+          "retour": "Moins que ça ! rab-bi…"
+        }
+      ]
+    }
+  ],
+  "rattacher": {
+    "arabe-mots-coran#q": {
+      "faits": [
+        "fait-arabe-mots-coran-04"
+      ],
+      "type": "quoi"
+    },
+    "arabe-mots-coran#r1": {
+      "faits": [
+        "fait-arabe-mots-coran-01"
+      ],
+      "type": "sens"
+    },
+    "arabe-mots-coran#r2": {
+      "faits": [
+        "fait-arabe-mots-coran-05"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

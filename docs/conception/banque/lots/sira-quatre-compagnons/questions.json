@@ -1,0 +1,221 @@
+{
+ "questions": [
+  {
+   "id": "sira-quatre-compagnons#b01",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "'Ali aime Allah et Son messager, et ils l'aiment, a dit le Prophète ﷺ.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Quel bel éloge pour 'Ali !",
+   "fait_principal": "fait-sira-quatre-compagnons-09",
+   "faits": [
+    "fait-sira-quatre-compagnons-09"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-quatre-compagnons#b02",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "qui",
+   "difficulte": 2,
+   "enonce": "Dans son rêve, à qui le Prophète ﷺ a-t-il donné le reste de son lait ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-quatre-compagnons-04",
+   "faits": [
+    "fait-sira-quatre-compagnons-04",
+    "fait-sira-quatre-compagnons-05"
+   ],
+   "reponses": [
+    {
+     "texte": "À 'Umar",
+     "correcte": true,
+     "retour": "Oui ! Et ce lait, c'était le savoir."
+    },
+    {
+     "texte": "À Abou Bakr",
+     "correcte": false,
+     "retour": "Abou Bakr était son ami fidèle. Mais le lait du rêve ?"
+    },
+    {
+     "texte": "À 'Uthman",
+     "correcte": false,
+     "retour": "'Uthman, c'est la pudeur. Et le lait du rêve ?"
+    },
+    {
+     "texte": "À 'Ali",
+     "correcte": false,
+     "retour": "'Ali, c'est le cousin. Et le lait du rêve ?"
+    },
+    {
+     "texte": "À Bilal",
+     "correcte": false,
+     "retour": "Ce n'est pas Bilal. Quel compagnon était fort et juste ?"
+    },
+    {
+     "texte": "À Zayd",
+     "correcte": false,
+     "retour": "Ce n'est pas Zayd. Quel compagnon a reçu beaucoup de savoir ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-quatre-compagnons#b03",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit d'Abou Bakr : c'est mon frère et mon compagnon.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Abou Bakr était son ami fidèle.",
+   "fait_principal": "fait-sira-quatre-compagnons-02",
+   "faits": [
+    "fait-sira-quatre-compagnons-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "sira-quatre-compagnons#b04",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Les autres ne veulent plus jouer avec ton ami. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-quatre-compagnons-10",
+   "faits": [
+    "fait-sira-quatre-compagnons-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Je reste son ami.",
+     "correcte": true,
+     "retour": "Bravo ! Fidèle, comme Abou Bakr."
+    },
+    {
+     "texte": "Je le laisse, pour jouer avec les autres.",
+     "correcte": false,
+     "retour": "Un ami fidèle reste là. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas le connaître.",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que ferait un ami fidèle ?"
+    },
+    {
+     "texte": "Je me moque de lui avec les autres.",
+     "correcte": false,
+     "retour": "Ça le blesserait. Quelle qualité d'Abou Bakr peux-tu vivre ?"
+    },
+    {
+     "texte": "Je lui dis de jouer tout seul.",
+     "correcte": false,
+     "retour": "Il a besoin d'un ami. Que fais-tu ?"
+    },
+    {
+     "texte": "J'attends de voir ce que font les autres.",
+     "correcte": false,
+     "retour": "Un ami fidèle n'attend pas. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-quatre-compagnons#b05",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Ton meilleur ami a pris le ballon d'un autre enfant. On te demande ce qui s'est passé. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-sira-quatre-compagnons-11",
+   "faits": [
+    "fait-sira-quatre-compagnons-11"
+   ],
+   "reponses": [
+    {
+     "texte": "Je dis ce qui s'est passé, même pour mon ami.",
+     "correcte": true,
+     "retour": "Bravo ! Juste, comme 'Umar."
+    },
+    {
+     "texte": "Je dis que c'est l'autre enfant qui a commencé.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai. Comment être juste ?"
+    },
+    {
+     "texte": "Je défends mon ami, quoi qu'il arrive.",
+     "correcte": false,
+     "retour": "Ton ami a tort, cette fois. Que ferait 'Umar ?"
+    },
+    {
+     "texte": "Je dis que je n'ai rien vu.",
+     "correcte": false,
+     "retour": "Tu as tout vu… Quelle qualité de 'Umar peux-tu vivre ?"
+    },
+    {
+     "texte": "Je dis à l'autre enfant de se taire.",
+     "correcte": false,
+     "retour": "Ce n'est pas juste pour lui. Que fais-tu ?"
+    },
+    {
+     "texte": "Je me sauve pour ne pas répondre.",
+     "correcte": false,
+     "retour": "Être juste demande un peu de courage. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "sira-quatre-compagnons#b06",
+   "lecon": "sira-quatre-compagnons",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "'Ali, le cousin du Prophète ﷺ, faisait partie de ses compagnons très proches.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et le Prophète ﷺ a dit : il aime Allah et Son messager.",
+   "fait_principal": "fait-sira-quatre-compagnons-08",
+   "faits": [
+    "fait-sira-quatre-compagnons-08"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "sira-quatre-compagnons#q": {
+   "faits": [
+    "fait-sira-quatre-compagnons-05",
+    "fait-sira-quatre-compagnons-04"
+   ],
+   "type": "quoi"
+  },
+  "sira-quatre-compagnons#r1": {
+   "faits": [
+    "fait-sira-quatre-compagnons-08"
+   ],
+   "type": "qui"
+  },
+  "sira-quatre-compagnons#r2": {
+   "faits": [
+    "fait-sira-quatre-compagnons-07"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

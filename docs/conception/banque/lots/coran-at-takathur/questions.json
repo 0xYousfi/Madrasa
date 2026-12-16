@@ -1,0 +1,285 @@
+{
+ "questions": [
+  {
+   "id": "coran-at-takathur#b01",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Le premier verset d'at-Takathur dit : « La course aux richesses vous distrait, »",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Cette course nous distrait de ce qui compte vraiment.",
+   "fait_principal": "fait-coran-at-takathur-02",
+   "faits": [
+    "fait-coran-at-takathur-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-at-takathur#b02",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Un jour, le Prophète ﷺ récitait at-Takathur. Puis il a parlé de l'argent.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Il a expliqué ce qui est vraiment à nous.",
+   "fait_principal": "fait-coran-at-takathur-05",
+   "faits": [
+    "fait-coran-at-takathur-05",
+    "fait-coran-at-takathur-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-at-takathur#b03",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Le Prophète ﷺ a dit que l'homme dit : « mon argent, mon argent ».",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Puis il a dit ce qui est vraiment à nous.",
+   "fait_principal": "fait-coran-at-takathur-06",
+   "faits": [
+    "fait-coran-at-takathur-06"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-at-takathur#b04",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a enseigné que ce qu'on a donné est vraiment à nous.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai : ce qu'on a mangé, porté, et donné.",
+   "fait_principal": "fait-coran-at-takathur-07",
+   "faits": [
+    "fait-coran-at-takathur-07"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "coran-at-takathur#b05",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "À la récré, tout le monde compte ses cartes pour avoir le plus. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-at-takathur-09",
+   "faits": [
+    "fait-coran-at-takathur-09"
+   ],
+   "reponses": [
+    {
+     "texte": "Je joue sans faire la course.",
+     "correcte": true,
+     "retour": "Bravo ! At-Takathur parle de cette course qui distrait."
+    },
+    {
+     "texte": "Je compte vite pour gagner.",
+     "correcte": false,
+     "retour": "Avoir plus que les autres, c'est la course dont parle la sourate. Et toi ?"
+    },
+    {
+     "texte": "J'échange tout pour en avoir plus.",
+     "correcte": false,
+     "retour": "Toujours plus… Que dit at-Takathur de cette course ?"
+    },
+    {
+     "texte": "Je dis que j'en ai mille à la maison.",
+     "correcte": false,
+     "retour": "Ce ne serait pas vrai, et c'est encore la course. Que fais-tu ?"
+    },
+    {
+     "texte": "Je boude parce que j'en ai moins.",
+     "correcte": false,
+     "retour": "Tu as déjà de belles cartes ! Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je prends les cartes d'un plus petit.",
+     "correcte": false,
+     "retour": "Ce n'est pas à toi. Et cette course, à quoi sert-elle ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-at-takathur#b06",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Ta chambre est pleine de jouets, et tu en veux encore un. Que peux-tu faire d'abord ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-at-takathur-08",
+   "faits": [
+    "fait-coran-at-takathur-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Dire merci à Allah pour ce que j'ai.",
+     "correcte": true,
+     "retour": "Oui ! Remercier, c'est le contraire de la course au toujours plus."
+    },
+    {
+     "texte": "Compter mes jouets encore une fois.",
+     "correcte": false,
+     "retour": "Compter et recompter… Que dit la mission ?"
+    },
+    {
+     "texte": "Pleurer jusqu'à l'avoir.",
+     "correcte": false,
+     "retour": "Et si tu regardais ce que tu as déjà ? Que dis-tu ?"
+    },
+    {
+     "texte": "Dire que je n'ai rien.",
+     "correcte": false,
+     "retour": "Ta chambre est pleine ! Que peux-tu dire à Allah ?"
+    },
+    {
+     "texte": "Vouloir les jouets de mon copain.",
+     "correcte": false,
+     "retour": "Toujours plus… C'est la course de la sourate. Que fais-tu ?"
+    },
+    {
+     "texte": "Faire une liste de tout ce qui me manque.",
+     "correcte": false,
+     "retour": "Et ce que tu as déjà ? Pour quoi dire merci ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-at-takathur#b07",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Le soir, tu repenses à ta journée, comme dans le hadith. Quelle question te poser ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-at-takathur-10",
+   "faits": [
+    "fait-coran-at-takathur-10"
+   ],
+   "reponses": [
+    {
+     "texte": "Qu'ai-je donné aujourd'hui ?",
+     "correcte": true,
+     "retour": "Oui ! Ce qu'on donne est vraiment à nous."
+    },
+    {
+     "texte": "Combien de cartes ai-je gagnées ?",
+     "correcte": false,
+     "retour": "Compter ses cartes, c'est la course. Que dit le hadith sur ce qui est à nous ?"
+    },
+    {
+     "texte": "Qui a plus de jouets que moi ?",
+     "correcte": false,
+     "retour": "C'est la course au toujours plus ! Quelle question serait meilleure ?"
+    },
+    {
+     "texte": "Combien ai-je de pièces ?",
+     "correcte": false,
+     "retour": "« Mon argent, mon argent »… Que demande le hadith plutôt ?"
+    },
+    {
+     "texte": "Qu'est-ce que je vais acheter demain ?",
+     "correcte": false,
+     "retour": "Penser à acheter encore… Et ce que tu as donné ?"
+    },
+    {
+     "texte": "Ai-je eu plus que les autres ?",
+     "correcte": false,
+     "retour": "Plus que les autres, c'est la course de la sourate. Et donner ?"
+    }
+   ]
+  },
+  {
+   "id": "coran-at-takathur#b08",
+   "lecon": "coran-at-takathur",
+   "reserve": "revision",
+   "type": "combien",
+   "difficulte": 1,
+   "enonce": "Combien de versets a la sourate at-Takathur ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-coran-at-takathur-01",
+   "faits": [
+    "fait-coran-at-takathur-01"
+   ],
+   "reponses": [
+    {
+     "texte": "Huit",
+     "correcte": true,
+     "retour": "Oui ! Huit versets."
+    },
+    {
+     "texte": "Sept",
+     "correcte": false,
+     "retour": "Presque ! Un de plus."
+    },
+    {
+     "texte": "Cinq",
+     "correcte": false,
+     "retour": "Plus que ça ! Combien de versets ?"
+    },
+    {
+     "texte": "Trois",
+     "correcte": false,
+     "retour": "Plus que ça ! Combien de versets ?"
+    },
+    {
+     "texte": "Neuf",
+     "correcte": false,
+     "retour": "Presque ! Un de moins."
+    },
+    {
+     "texte": "Six",
+     "correcte": false,
+     "retour": "Un peu plus ! Combien de versets ?"
+    }
+   ]
+  }
+ ],
+ "rattacher": {
+  "coran-at-takathur#q": {
+   "faits": [
+    "fait-coran-at-takathur-07"
+   ],
+   "type": "quoi"
+  },
+  "coran-at-takathur#r1": {
+   "faits": [
+    "fait-coran-at-takathur-03"
+   ],
+   "type": "sens"
+  },
+  "coran-at-takathur#r2": {
+   "faits": [
+    "fait-coran-at-takathur-04"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

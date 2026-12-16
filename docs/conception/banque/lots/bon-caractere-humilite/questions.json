@@ -1,0 +1,452 @@
+{
+ "questions": [
+  {
+   "id": "bon-caractere-humilite#b01",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Le Prophète ﷺ a dit : celui qui est humble pour Allah, Allah l'élève.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Allah élève les humbles.",
+   "fait_principal": "fait-bon-caractere-humilite-02",
+   "faits": [
+    "fait-bon-caractere-humilite-02"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-humilite#b02",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 3,
+   "enonce": "Aimer porter de beaux habits, ce n'est pas de l'orgueil.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Le Prophète ﷺ a dit : Allah est beau, Il aime la beauté.",
+   "fait_principal": "fait-bon-caractere-humilite-04",
+   "faits": [
+    "fait-bon-caractere-humilite-04",
+    "fait-bon-caractere-humilite-03"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-humilite#b03",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Être humble, ce n'est pas se cacher.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. C'est savoir que tout vient d'Allah.",
+   "fait_principal": "fait-bon-caractere-humilite-05",
+   "faits": [
+    "fait-bon-caractere-humilite-05"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-humilite#b04",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "sens",
+   "difficulte": 2,
+   "enonce": "Que veut dire « tawadu' » ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-07",
+   "faits": [
+    "fait-bon-caractere-humilite-07"
+   ],
+   "reponses": [
+    {
+     "texte": "Ne regarder personne de haut",
+     "correcte": true,
+     "retour": "Oui ! C'est l'humilité."
+    },
+    {
+     "texte": "Être bon avec ses voisins",
+     "correcte": false,
+     "retour": "Ça, c'est une autre leçon. Et le tawadu' ?"
+    },
+    {
+     "texte": "Attendre sans se fâcher",
+     "correcte": false,
+     "retour": "Ça, c'est la patience. Et le tawadu' ?"
+    },
+    {
+     "texte": "Dire la vérité",
+     "correcte": false,
+     "retour": "Ça, c'est le sidq. Et le tawadu' ?"
+    },
+    {
+     "texte": "Être doux avec tout être vivant",
+     "correcte": false,
+     "retour": "Ça, c'est la rahma. Et le tawadu' ?"
+    },
+    {
+     "texte": "Aider les siens à la maison",
+     "correcte": false,
+     "retour": "Ça, c'est la khidma. Et le tawadu' ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b05",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Ton dessin est affiché en classe. Un copain te dit : bravo ! Que réponds-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-13",
+   "faits": [
+    "fait-bon-caractere-humilite-13",
+    "fait-bon-caractere-humilite-08"
+   ],
+   "reponses": [
+    {
+     "texte": "Merci, al-hamdou lillah !",
+     "correcte": true,
+     "retour": "Bravo ! Tu remercies, sans te vanter."
+    },
+    {
+     "texte": "Oui, personne ne dessine mieux que moi !",
+     "correcte": false,
+     "retour": "Et si tu remerciais, sans te vanter ? Que réponds-tu ?"
+    },
+    {
+     "texte": "Le tien est moins beau",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que réponds-tu ?"
+    },
+    {
+     "texte": "Normal, je dessine mieux que tout le monde",
+     "correcte": false,
+     "retour": "On ne regarde personne de haut. Que réponds-tu ?"
+    },
+    {
+     "texte": "Évidemment, c'est toujours moi qui gagne",
+     "correcte": false,
+     "retour": "On ne regarde personne de haut. Que réponds-tu ?"
+    },
+    {
+     "texte": "Je ne réponds pas et je me retourne",
+     "correcte": false,
+     "retour": "Il est gentil avec toi. Que peux-tu lui répondre ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b06",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu as fait une erreur dans le jeu, et un copain te la montre. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-14",
+   "faits": [
+    "fait-bon-caractere-humilite-14",
+    "fait-bon-caractere-humilite-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je reconnais mon erreur",
+     "correcte": true,
+     "retour": "Bravo ! Accepter la vérité, c'est être humble."
+    },
+    {
+     "texte": "Je dis que c'est lui qui se trompe",
+     "correcte": false,
+     "retour": "Il a peut-être raison. Que fais-tu ?"
+    },
+    {
+     "texte": "Je change la règle pour gagner",
+     "correcte": false,
+     "retour": "Ce ne serait pas juste. Que fais-tu ?"
+    },
+    {
+     "texte": "J'arrête de jouer en boudant",
+     "correcte": false,
+     "retour": "Ce n'est qu'une erreur. Que fais-tu ?"
+    },
+    {
+     "texte": "Je crie que j'ai raison",
+     "correcte": false,
+     "retour": "Il a peut-être raison. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas entendre",
+     "correcte": false,
+     "retour": "Il a peut-être raison. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b07",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Maman te montre une faute dans ton cahier. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-15",
+   "faits": [
+    "fait-bon-caractere-humilite-15",
+    "fait-bon-caractere-humilite-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je la remercie, et je corrige",
+     "correcte": true,
+     "retour": "Bravo ! L'humble accepte la vérité."
+    },
+    {
+     "texte": "Je dis que ma façon est meilleure",
+     "correcte": false,
+     "retour": "Maman t'aide à apprendre. Que fais-tu ?"
+    },
+    {
+     "texte": "Je ferme le cahier en boudant",
+     "correcte": false,
+     "retour": "Une faute, ça se corrige. Que fais-tu ?"
+    },
+    {
+     "texte": "Je dis que c'est le cahier qui est mal fait",
+     "correcte": false,
+     "retour": "Maman t'aide à apprendre. Que fais-tu ?"
+    },
+    {
+     "texte": "Je réponds : je le savais déjà !",
+     "correcte": false,
+     "retour": "Alors tu peux la corriger ! Que fais-tu ?"
+    },
+    {
+     "texte": "Je laisse la faute, ce n'est pas grave",
+     "correcte": false,
+     "retour": "Une faute, ça se corrige. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b08",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 1,
+   "enonce": "Un copain lit moins vite que toi. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-16",
+   "faits": [
+    "fait-bon-caractere-humilite-16",
+    "fait-bon-caractere-humilite-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je l'encourage gentiment",
+     "correcte": true,
+     "retour": "Bravo ! L'humble ne rabaisse personne."
+    },
+    {
+     "texte": "Je ris quand il lit",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lis à sa place pour montrer",
+     "correcte": false,
+     "retour": "Il a besoin d'apprendre. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je dis à tous que je lis mieux",
+     "correcte": false,
+     "retour": "On ne regarde personne de haut. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je soupire très fort",
+     "correcte": false,
+     "retour": "Ça le gênerait. Que peux-tu faire ?"
+    },
+    {
+     "texte": "Je lui dis qu'il est trop lent",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que peux-tu faire ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b09",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 3,
+   "enonce": "Un enfant plus petit veut jouer au ballon avec vous. Que fais-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-17",
+   "faits": [
+    "fait-bon-caractere-humilite-17",
+    "fait-bon-caractere-humilite-03"
+   ],
+   "reponses": [
+    {
+     "texte": "Je le laisse jouer avec nous",
+     "correcte": true,
+     "retour": "Bravo ! L'humble ne regarde personne de haut."
+    },
+    {
+     "texte": "Je lui dis qu'il est trop petit pour nous",
+     "correcte": false,
+     "retour": "Il a envie de jouer, lui aussi. Que fais-tu ?"
+    },
+    {
+     "texte": "Je garde le ballon pour les grands",
+     "correcte": false,
+     "retour": "Il a envie de jouer, lui aussi. Que fais-tu ?"
+    },
+    {
+     "texte": "Je ris de sa façon de courir",
+     "correcte": false,
+     "retour": "Ça lui ferait de la peine. Que fais-tu ?"
+    },
+    {
+     "texte": "Je fais semblant de ne pas le voir",
+     "correcte": false,
+     "retour": "Il a envie de jouer, lui aussi. Que fais-tu ?"
+    },
+    {
+     "texte": "Je lui dis de partir",
+     "correcte": false,
+     "retour": "Il a envie de jouer, lui aussi. Que fais-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b10",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 1,
+   "enonce": "Quand on gagne, on peut féliciter les autres.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. Et on dit al-hamdou lillah.",
+   "fait_principal": "fait-bon-caractere-humilite-11",
+   "faits": [
+    "fait-bon-caractere-humilite-11"
+   ],
+   "reponses": []
+  },
+  {
+   "id": "bon-caractere-humilite#b11",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "situation",
+   "difficulte": 2,
+   "enonce": "Tu as réussi un puzzle très difficile. Que dis-tu ?",
+   "affiche": null,
+   "vrai": null,
+   "etapes": null,
+   "retour": null,
+   "fait_principal": "fait-bon-caractere-humilite-12",
+   "faits": [
+    "fait-bon-caractere-humilite-12",
+    "fait-bon-caractere-humilite-06"
+   ],
+   "reponses": [
+    {
+     "texte": "Al-hamdou lillah !",
+     "correcte": true,
+     "retour": "Bravo ! Tout vient d'Allah."
+    },
+    {
+     "texte": "Personne n'est aussi fort que moi !",
+     "correcte": false,
+     "retour": "Et si tu pensais à Allah ? Que dis-tu ?"
+    },
+    {
+     "texte": "Les autres n'y arriveraient jamais",
+     "correcte": false,
+     "retour": "On ne regarde personne de haut. Que dis-tu ?"
+    },
+    {
+     "texte": "Moi, je réussis tout",
+     "correcte": false,
+     "retour": "Et si tu pensais à Allah ? Que dis-tu ?"
+    },
+    {
+     "texte": "C'était facile pour moi, pas pour les autres",
+     "correcte": false,
+     "retour": "On ne regarde personne de haut. Que dis-tu ?"
+    },
+    {
+     "texte": "Même Papa n'y arriverait pas",
+     "correcte": false,
+     "retour": "Et si tu pensais à Allah ? Que dis-tu ?"
+    }
+   ]
+  },
+  {
+   "id": "bon-caractere-humilite#b12",
+   "lecon": "bon-caractere-humilite",
+   "reserve": "revision",
+   "type": "vrai-faux",
+   "difficulte": 2,
+   "enonce": "Je ne regarde personne de haut : Allah élève les humbles.",
+   "affiche": null,
+   "vrai": true,
+   "etapes": null,
+   "retour": "C'est vrai. C'est la phrase à retenir de la leçon.",
+   "fait_principal": "fait-bon-caractere-humilite-08",
+   "faits": [
+    "fait-bon-caractere-humilite-08"
+   ],
+   "reponses": []
+  }
+ ],
+ "rattacher": {
+  "bon-caractere-humilite#q": {
+   "faits": [
+    "fait-bon-caractere-humilite-02"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-humilite#r1": {
+   "faits": [
+    "fait-bon-caractere-humilite-03"
+   ],
+   "type": "quoi"
+  },
+  "bon-caractere-humilite#r2": {
+   "faits": [
+    "fait-bon-caractere-humilite-06"
+   ],
+   "type": "vrai-faux"
+  }
+ }
+}

@@ -1,0 +1,420 @@
+{
+  "questions": [
+    {
+      "id": "coran-luqman#b01",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Allah a donné la sagesse à Luqman.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Luqman était un homme très sage.",
+      "fait_principal": "fait-coran-luqman-01",
+      "faits": [
+        "fait-coran-luqman-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b02",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire le mot « hikma » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-luqman-14",
+      "faits": [
+        "fait-coran-luqman-14"
+      ],
+      "reponses": [
+        {
+          "texte": "La sagesse",
+          "correcte": true,
+          "retour": "Oui ! Allah a donné la hikma à Luqman."
+        },
+        {
+          "texte": "La patience",
+          "correcte": false,
+          "retour": "La patience, c'est le sabr. Et la hikma ?"
+        },
+        {
+          "texte": "La prière",
+          "correcte": false,
+          "retour": "La prière, c'est la salat. Et la hikma ?"
+        },
+        {
+          "texte": "La force",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Luqman et à ses conseils."
+        },
+        {
+          "texte": "La richesse",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Luqman et à ses conseils."
+        },
+        {
+          "texte": "La vitesse",
+          "correcte": false,
+          "retour": "Ce n'est pas ça. Pense à Luqman et à ses conseils."
+        }
+      ]
+    },
+    {
+      "id": "coran-luqman#b03",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Luqman a dit : « Ô mon fils, ne donne pas d’associé à Allah »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On n'adore rien d'autre qu'Allah.",
+      "fait_principal": "fait-coran-luqman-03",
+      "faits": [
+        "fait-coran-luqman-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b04",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Luqman a dit que l'association est une injustice énorme.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Adorer autre chose qu'Allah, c'est une très grande injustice.",
+      "fait_principal": "fait-coran-luqman-04",
+      "faits": [
+        "fait-coran-luqman-04"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b05",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Ordonner le bien fait partie des conseils de Luqman.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Et de patienter quand c'est difficile.",
+      "fait_principal": "fait-coran-luqman-08",
+      "faits": [
+        "fait-coran-luqman-08"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b06",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Luqman a conseillé d'endurer avec patience ce qui arrive.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. La patience, c'est un conseil de Luqman.",
+      "fait_principal": "fait-coran-luqman-09",
+      "faits": [
+        "fait-coran-luqman-09"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b07",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Luqman a dit à son fils : ne détourne pas ton visage des gens.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On ne se détourne pas des gens, par orgueil.",
+      "fait_principal": "fait-coran-luqman-10",
+      "faits": [
+        "fait-coran-luqman-10"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b08",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Luqman a dit à son fils de ne pas marcher sur la terre avec arrogance.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On marche tranquillement, sans se croire meilleur.",
+      "fait_principal": "fait-coran-luqman-11",
+      "faits": [
+        "fait-coran-luqman-11"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b09",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Luqman a dit : Allah est infiniment Doux et Parfaitement Connaisseur.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Allah connaît tout, même un grain dans un rocher.",
+      "fait_principal": "fait-coran-luqman-06",
+      "faits": [
+        "fait-coran-luqman-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "coran-luqman#b10",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "À table, tout le monde parle. Tu veux qu'on t'écoute. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-luqman-15",
+      "faits": [
+        "fait-coran-luqman-15",
+        "fait-coran-luqman-12"
+      ],
+      "reponses": [
+        {
+          "texte": "Je parle doucement, et j'attends mon tour.",
+          "correcte": true,
+          "retour": "Oui ! Comme Luqman l'a conseillé : baisse ta voix."
+        },
+        {
+          "texte": "Je crie plus fort que les autres.",
+          "correcte": false,
+          "retour": "On t'entendrait, mais Luqman a donné un conseil pour la voix. Lequel ?"
+        },
+        {
+          "texte": "Je tape sur la table.",
+          "correcte": false,
+          "retour": "Ça fait du bruit ! Que peux-tu faire plutôt ?"
+        },
+        {
+          "texte": "Je chante très fort.",
+          "correcte": false,
+          "retour": "Ça couvre les autres ! Que peux-tu faire plutôt ?"
+        },
+        {
+          "texte": "Je boude, et je ne dis plus rien.",
+          "correcte": false,
+          "retour": "Tu as le droit de parler ! Mais comment ?"
+        },
+        {
+          "texte": "Je sors de table sans rien dire.",
+          "correcte": false,
+          "retour": "Tu as le droit de parler ! Mais comment ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-luqman#b11",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Un copain te parle, mais tu préfères ton jeu. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-luqman-16",
+      "faits": [
+        "fait-coran-luqman-16",
+        "fait-coran-luqman-10"
+      ],
+      "reponses": [
+        {
+          "texte": "Je me tourne vers lui, et je l'écoute.",
+          "correcte": true,
+          "retour": "Oui ! Luqman a dit : ne détourne pas ton visage des gens."
+        },
+        {
+          "texte": "Je lui tourne le dos.",
+          "correcte": false,
+          "retour": "Il serait triste. Qu'a conseillé Luqman pour le visage ?"
+        },
+        {
+          "texte": "Je continue sans le regarder.",
+          "correcte": false,
+          "retour": "Il te parle ! Qu'a conseillé Luqman pour le visage ?"
+        },
+        {
+          "texte": "Je fais semblant de ne pas entendre.",
+          "correcte": false,
+          "retour": "Ce n'est pas gentil. Qu'a conseillé Luqman ?"
+        },
+        {
+          "texte": "Je lui dis de partir.",
+          "correcte": false,
+          "retour": "Ce n'est pas gentil. Qu'a conseillé Luqman ?"
+        },
+        {
+          "texte": "Je soupire très fort.",
+          "correcte": false,
+          "retour": "Il le sentirait. Qu'a conseillé Luqman pour le visage ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-luqman#b12",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "C'est l'heure de la prière, et tu joues. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-luqman-17",
+      "faits": [
+        "fait-coran-luqman-17",
+        "fait-coran-luqman-07"
+      ],
+      "reponses": [
+        {
+          "texte": "Je pose mon jeu, et je vais prier.",
+          "correcte": true,
+          "retour": "Oui ! Luqman a dit à son fils : accomplis la prière."
+        },
+        {
+          "texte": "Je joue encore une heure.",
+          "correcte": false,
+          "retour": "Et la prière ? Qu'a conseillé Luqman à son fils ?"
+        },
+        {
+          "texte": "Je dis que j'ai déjà prié.",
+          "correcte": false,
+          "retour": "Ce ne serait pas vrai ! Que fais-tu ?"
+        },
+        {
+          "texte": "Je me cache pour finir mon jeu.",
+          "correcte": false,
+          "retour": "Et la prière ? Qu'a conseillé Luqman à son fils ?"
+        },
+        {
+          "texte": "J'attends qu'on m'appelle dix fois.",
+          "correcte": false,
+          "retour": "Tu peux y aller tout de suite ! Que fais-tu ?"
+        },
+        {
+          "texte": "Je prie en courant, très vite.",
+          "correcte": false,
+          "retour": "La prière se fait avec calme. Que fais-tu ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-luqman#b13",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 3,
+      "enonce": "Papi te donne un conseil : range tes chaussures. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-coran-luqman-18",
+      "faits": [
+        "fait-coran-luqman-18"
+      ],
+      "reponses": [
+        {
+          "texte": "Je l'écoute, et je les range.",
+          "correcte": true,
+          "retour": "Oui ! Comme le fils de Luqman, tu écoutes les bons conseils."
+        },
+        {
+          "texte": "Je fais semblant de ne pas entendre.",
+          "correcte": false,
+          "retour": "Papi te donne un bon conseil. Que fais-tu ?"
+        },
+        {
+          "texte": "Je dis que ce n'est pas important.",
+          "correcte": false,
+          "retour": "C'est un bon conseil ! Que fais-tu ?"
+        },
+        {
+          "texte": "Je réponds : plus tard, peut-être.",
+          "correcte": false,
+          "retour": "Pourquoi attendre ? Que fais-tu ?"
+        },
+        {
+          "texte": "Je les cache sous le lit.",
+          "correcte": false,
+          "retour": "Ce n'est pas ranger ! Que fais-tu ?"
+        },
+        {
+          "texte": "Je ris, et je pars jouer.",
+          "correcte": false,
+          "retour": "Papi te donne un bon conseil. Que fais-tu ?"
+        }
+      ]
+    },
+    {
+      "id": "coran-luqman#b14",
+      "lecon": "coran-luqman",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Les conseils de Luqman sont dans le Coran.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Dans la sourate Luqman, pour nous aussi !",
+      "fait_principal": "fait-coran-luqman-13",
+      "faits": [
+        "fait-coran-luqman-13"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "coran-luqman#q": {
+      "faits": [
+        "fait-coran-luqman-05"
+      ],
+      "type": "vrai-faux"
+    },
+    "coran-luqman#r1": {
+      "faits": [
+        "fait-coran-luqman-12"
+      ],
+      "type": "vrai-faux"
+    },
+    "coran-luqman#r2": {
+      "faits": [
+        "fait-coran-luqman-07"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}

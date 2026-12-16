@@ -1,0 +1,372 @@
+{
+  "questions": [
+    {
+      "id": "croire-destin#b01",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Croire au destin, c'est le sixième pilier de la foi.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Après Allah, les anges, les livres, les messagers et le Jour dernier.",
+      "fait_principal": "fait-croire-destin-01",
+      "faits": [
+        "fait-croire-destin-01"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-destin#b02",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "quoi",
+      "difficulte": 2,
+      "enonce": "Quel est le sixième pilier de la foi ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-destin-01",
+      "faits": [
+        "fait-croire-destin-01"
+      ],
+      "reponses": [
+        {
+          "texte": "Croire au destin",
+          "correcte": true,
+          "retour": "Oui ! C'est le sixième pilier de la foi."
+        },
+        {
+          "texte": "Faire la prière",
+          "correcte": false,
+          "retour": "C'est un pilier de l'islam ! Et le sixième pilier de la foi ?"
+        },
+        {
+          "texte": "Jeûner le Ramadan",
+          "correcte": false,
+          "retour": "C'est un pilier de l'islam ! Et le sixième pilier de la foi ?"
+        },
+        {
+          "texte": "Donner la zakat",
+          "correcte": false,
+          "retour": "C'est un pilier de l'islam ! Et le sixième pilier de la foi ?"
+        },
+        {
+          "texte": "Faire le pèlerinage",
+          "correcte": false,
+          "retour": "C'est un pilier de l'islam ! Et le sixième pilier de la foi ?"
+        },
+        {
+          "texte": "Dire la chahada",
+          "correcte": false,
+          "retour": "C'est un pilier de l'islam ! Et le sixième pilier de la foi ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-destin#b03",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Coran dit : « Nous avons créé toute chose avec mesure »",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. C'est dans la sourate al-Qamar.",
+      "fait_principal": "fait-croire-destin-03",
+      "faits": [
+        "fait-croire-destin-03"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-destin#b04",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 1,
+      "enonce": "Il pleut le jour du pique-nique. Tout était prêt ! Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-destin-11",
+      "faits": [
+        "fait-croire-destin-11",
+        "fait-croire-destin-08"
+      ],
+      "reponses": [
+        {
+          "texte": "Je dis la formule, et on pique-nique au salon.",
+          "correcte": true,
+          "retour": "Oui ! Allah l'a décidé, et on trouve autre chose."
+        },
+        {
+          "texte": "Je boude toute la journée.",
+          "correcte": false,
+          "retour": "C'est normal d'être déçu. Mais que dit-on, puis que fait-on ?"
+        },
+        {
+          "texte": "Je dis : si seulement on était partis hier !",
+          "correcte": false,
+          "retour": "Le Prophète ﷺ a dit de ne pas dire « si seulement ». Que dit-on ?"
+        },
+        {
+          "texte": "Je dis : plus jamais de pique-nique !",
+          "correcte": false,
+          "retour": "Ne baisse pas les bras ! Que peut-on faire à la place ?"
+        },
+        {
+          "texte": "Je me fâche contre la pluie.",
+          "correcte": false,
+          "retour": "La pluie vient d'Allah. Que dit-on, puis que fait-on ?"
+        },
+        {
+          "texte": "Je me fâche contre Papa.",
+          "correcte": false,
+          "retour": "Papa n'y est pour rien ! Que dit-on, puis que fait-on ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-destin#b05",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Ton dessin est raté. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-destin-12",
+      "faits": [
+        "fait-croire-destin-12",
+        "fait-croire-destin-06"
+      ],
+      "reponses": [
+        {
+          "texte": "Je recommence, sans baisser les bras.",
+          "correcte": true,
+          "retour": "Oui ! On essaie encore, et on demande l'aide d'Allah."
+        },
+        {
+          "texte": "Je jette mes crayons.",
+          "correcte": false,
+          "retour": "Ne baisse pas les bras ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je dis que je ne dessinerai plus jamais.",
+          "correcte": false,
+          "retour": "Ne baisse pas les bras ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je déchire tous mes dessins.",
+          "correcte": false,
+          "retour": "Tes autres dessins sont réussis ! Que peux-tu faire ?"
+        },
+        {
+          "texte": "J'attends que Maman le refasse.",
+          "correcte": false,
+          "retour": "Maman peut t'aider, mais c'est ton dessin. Que peux-tu faire ?"
+        },
+        {
+          "texte": "Je boude dans mon coin.",
+          "correcte": false,
+          "retour": "C'est normal d'être déçu. Mais que peux-tu faire ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-destin#b06",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "situation",
+      "difficulte": 2,
+      "enonce": "Demain, il y a une dictée. Que fais-tu ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-destin-13",
+      "faits": [
+        "fait-croire-destin-13",
+        "fait-croire-destin-04",
+        "fait-croire-destin-05"
+      ],
+      "reponses": [
+        {
+          "texte": "Je révise, et je demande l'aide d'Allah.",
+          "correcte": true,
+          "retour": "Oui ! Tu fais de ton mieux, et tu fais confiance à Allah."
+        },
+        {
+          "texte": "Je ne révise pas : c'est le destin.",
+          "correcte": false,
+          "retour": "Le destin ne veut pas dire ne rien faire ! Que fais-tu ?"
+        },
+        {
+          "texte": "Je demande l'aide d'Allah, sans réviser.",
+          "correcte": false,
+          "retour": "C'est bien de demander. Mais il faut aussi chercher ce qui est utile !"
+        },
+        {
+          "texte": "Je joue toute la soirée.",
+          "correcte": false,
+          "retour": "Et la dictée ? Que fais-tu pour t'y préparer ?"
+        },
+        {
+          "texte": "Je dis que je serai malade demain.",
+          "correcte": false,
+          "retour": "Ce ne serait pas vrai ! Que fais-tu pour t'y préparer ?"
+        },
+        {
+          "texte": "Je pense que je vais rater.",
+          "correcte": false,
+          "retour": "Ne baisse pas les bras ! Que fais-tu pour t'y préparer ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-destin#b07",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Le Prophète ﷺ a dit : ne baisse pas les bras.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On essaie encore.",
+      "fait_principal": "fait-croire-destin-06",
+      "faits": [
+        "fait-croire-destin-06"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-destin#b08",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 2,
+      "enonce": "Quand une chose rate, le Prophète ﷺ a dit de ne pas dire : si seulement…",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On dit plutôt : qaddara Llahou wa ma cha'a fa'al.",
+      "fait_principal": "fait-croire-destin-07",
+      "faits": [
+        "fait-croire-destin-07"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-destin#b09",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "sens",
+      "difficulte": 2,
+      "enonce": "Que veut dire « qaddara Llahou wa ma cha'a fa'al » ?",
+      "affiche": null,
+      "vrai": null,
+      "etapes": null,
+      "retour": null,
+      "fait_principal": "fait-croire-destin-09",
+      "faits": [
+        "fait-croire-destin-09"
+      ],
+      "reponses": [
+        {
+          "texte": "Allah l'a décidé, et Il fait ce qu'Il veut.",
+          "correcte": true,
+          "retour": "Oui ! On le dit quand une chose ne marche pas."
+        },
+        {
+          "texte": "Au nom d'Allah.",
+          "correcte": false,
+          "retour": "Ça, c'est bismillah. Et qaddara Llah ?"
+        },
+        {
+          "texte": "Gloire à Allah.",
+          "correcte": false,
+          "retour": "Ça, c'est soubhana Llah. Et qaddara Llah ?"
+        },
+        {
+          "texte": "Louange à Allah.",
+          "correcte": false,
+          "retour": "Ça, c'est al-hamdou li Llah. Et qaddara Llah ?"
+        },
+        {
+          "texte": "Que la paix soit sur vous.",
+          "correcte": false,
+          "retour": "Ça, c'est le salam. Et qaddara Llah ?"
+        },
+        {
+          "texte": "Allah est le plus grand.",
+          "correcte": false,
+          "retour": "Ça, c'est Allahou akbar. Et qaddara Llah ?"
+        }
+      ]
+    },
+    {
+      "id": "croire-destin#b10",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 3,
+      "enonce": "Tu perds un match. Tu peux dire qaddara Llah, puis t'entraîner encore.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. On fait de son mieux, et on fait confiance à Allah.",
+      "fait_principal": "fait-croire-destin-14",
+      "faits": [
+        "fait-croire-destin-14"
+      ],
+      "reponses": []
+    },
+    {
+      "id": "croire-destin#b11",
+      "lecon": "croire-destin",
+      "reserve": "revision",
+      "type": "vrai-faux",
+      "difficulte": 1,
+      "enonce": "Croire au destin, c'est faire de son mieux, puis faire confiance à Allah.",
+      "affiche": null,
+      "vrai": true,
+      "etapes": null,
+      "retour": "C'est vrai. Je fais de mon mieux, et je fais confiance à Allah.",
+      "fait_principal": "fait-croire-destin-10",
+      "faits": [
+        "fait-croire-destin-10"
+      ],
+      "reponses": []
+    }
+  ],
+  "rattacher": {
+    "croire-destin#q": {
+      "faits": [
+        "fait-croire-destin-08",
+        "fait-croire-destin-07"
+      ],
+      "type": "parole"
+    },
+    "croire-destin#r1": {
+      "faits": [
+        "fait-croire-destin-05",
+        "fait-croire-destin-04"
+      ],
+      "type": "vrai-faux"
+    },
+    "croire-destin#r2": {
+      "faits": [
+        "fait-croire-destin-02"
+      ],
+      "type": "vrai-faux"
+    }
+  }
+}
