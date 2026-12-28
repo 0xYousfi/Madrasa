@@ -1,120 +1,242 @@
 {
-  "etape": "brut",
-  "dossier": "essais/fal/hijra",
-  "plafond_passage_usd": 0.5,
-  "note": "Pilote Hijra : audition de voix françaises natives (ElevenLabs Turbo en français, MiniMax avec renfort français), 10 voix sur les deux premières phrases. Environ 0,20 $.",
-  "brut": [
-    {
-      "id": "el-turbo-charlotte",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "Charlotte",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+ "etape": "brut",
+ "dossier": "essais/fal/hijra",
+ "plafond_passage_usd": 0.5,
+ "note": "Pilote Hijra : la voix choisie (n° 10, MiniMax speech-02-hd, Deep_Voice_Man, vitesse 0,95, renfort français) pour les 13 répliques du récit et les 5 voix de la pause-question. Environ 0,12 $.",
+ "brut": [
+  {
+   "id": "01",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "el-turbo-alice",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "Alice",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "02",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "el-turbo-lily",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "Lily",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "03",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Allah lui a permis de partir à Médine.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "el-turbo-daniel",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "Daniel",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il est parti la nuit, avec son ami Abou Bakr.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "el-turbo-george",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "George",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "05",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ils se sont cachés dans une grotte, la grotte de Thaour.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "el-turbo-brian",
-      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice": "Brian",
-        "language_code": "fr"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les Kouraïch les cherchaient partout !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "minimax-wise_woman",
-      "modele": "fal-ai/minimax/speech-02-hd",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice_setting": {
-          "voice_id": "Wise_Woman",
-          "speed": 0.95
-        },
-        "language_boost": "French"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "07",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ils sont arrivés juste au-dessus de la grotte.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "minimax-calm_woman",
-      "modele": "fal-ai/minimax/speech-02-hd",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice_setting": {
-          "voice_id": "Calm_Woman",
-          "speed": 0.95
-        },
-        "language_boost": "French"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "minimax-patient_man",
-      "modele": "fal-ai/minimax/speech-02-hd",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice_setting": {
-          "voice_id": "Patient_Man",
-          "speed": 0.95
-        },
-        "language_boost": "French"
-      },
-      "sous_dossier": "voix-essais"
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "09",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Le Prophète salla Llahou alayhi wa sallam a répondu : que penses-tu de deux, quand Allah est le troisième ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
     },
-    {
-      "id": "minimax-deep_voice_man",
-      "modele": "fal-ai/minimax/speech-02-hd",
-      "entree": {
-        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
-        "voice_setting": {
-          "voice_id": "Deep_Voice_Man",
-          "speed": 0.95
-        },
-        "language_boost": "French"
-      },
-      "sous_dossier": "voix-essais"
-    }
-  ]
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ne t’afflige pas, car Allah est avec nous. Cela veut dire : ne sois pas triste.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "11",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Puis ils sont arrivés à Médine.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "12",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les gens de Médine étaient fous de joie !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "13",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Quand Allah est avec moi, je n'ai rien à craindre.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "p-q",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les Kouraïch sont juste au-dessus de la grotte. Ils sont deux, cachés dedans. Qui est avec eux ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Allah",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Kouraïch",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui ! Écoute ce que le Prophète salla Llahou alayhi wa sallam a répondu…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les Kouraïch sont au-dessus, pas avec eux. Écoute ce que le Prophète salla Llahou alayhi wa sallam a répondu…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 0.95
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  }
+ ]
 }
