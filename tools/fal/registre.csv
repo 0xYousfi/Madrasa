@@ -162,3 +162,28 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-28 20:16,fal-ai/flux/dev,0.590,megapixels,0.0147,image p06-deux-tapis graine 23
 2026-12-28 20:16,fal-ai/flux/dev,0.590,megapixels,0.0147,image p13-cote-a-cote graine 5
 2026-12-28 20:16,fal-ai/flux/dev,0.590,megapixels,0.0147,image p13-cote-a-cote graine 23
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,52.000,caractères,0.0052,01
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,66.000,caractères,0.0066,02
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,37.000,caractères,0.0037,03
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,04
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,20.000,caractères,0.0020,05
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,06
+2026-12-28 20:41,fal-ai/minimax/speech-02-hd,73.000,caractères,0.0073,07
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,8.000,caractères,0.0008,08
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,55.000,caractères,0.0055,09
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,37.000,caractères,0.0037,10
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,56.000,caractères,0.0056,11
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,44.000,caractères,0.0044,12
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,42.000,caractères,0.0042,13
+2026-12-28 20:42,fal-ai/minimax/speech-02-hd,30.000,caractères,0.0030,14
+2026-12-28 20:43,fal-ai/minimax/speech-02-hd,60.000,caractères,0.0060,p-q
+2026-12-28 20:43,fal-ai/minimax/speech-02-hd,18.000,caractères,0.0018,p-c1
+2026-12-28 20:43,fal-ai/minimax/speech-02-hd,21.000,caractères,0.0021,p-c2
+2026-12-28 20:43,fal-ai/minimax/speech-02-hd,50.000,caractères,0.0050,p-r1
+2026-12-28 20:43,fal-ai/minimax/speech-02-hd,66.000,caractères,0.0066,p-r2
+2026-12-28 20:46,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p01-salon-priere
+2026-12-28 20:48,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p02-apres-priere
+2026-12-28 20:51,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p13-cote-a-cote
+2026-12-28 20:52,fal-ai/minimax/hailuo-02/standard/image-to-video,6.000,seconds,0.2700,clip p05-tapis-journee
+2026-12-28 20:54,fal-ai/minimax/hailuo-02/standard/image-to-video,6.000,seconds,0.2700,clip p09-univers
+2026-12-28 20:56,fal-ai/minimax/hailuo-02/standard/image-to-video,6.000,seconds,0.2700,clip p11-allee-droite
