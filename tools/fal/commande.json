@@ -1,242 +1,112 @@
 {
  "etape": "brut",
  "dossier": "essais/fal/hijra",
- "plafond_passage_usd": 0.5,
- "note": "Pilote Hijra : la voix choisie (n° 10, MiniMax speech-02-hd, Deep_Voice_Man, vitesse 0,95, renfort français) pour les 13 répliques du récit et les 5 voix de la pause-question. Environ 0,12 $.",
+ "plafond_passage_usd": 0.3,
+ "note": "Pilote Hijra : voix n° 10 à vitesse 1,0 ; essais de prononciation des mots arabes (texte actuel, écriture arabe avec renfort français ou automatique, autre transcription). Environ 0,08 $.",
  "brut": [
   {
-   "id": "01",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "02",
+   "id": "02-A-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
     "text": "À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "03",
+   "id": "02-B-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Allah lui a permis de partir à Médine.",
+    "text": "À La Mecque, les قريش voulaient faire du mal au Prophète صلى الله عليه وسلم.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "04",
+   "id": "02-B-auto",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Il est parti la nuit, avec son ami Abou Bakr.",
+    "text": "À La Mecque, les قريش voulaient faire du mal au Prophète صلى الله عليه وسلم.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
-    "language_boost": "French"
+    "language_boost": "auto"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "05",
+   "id": "02-D-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Ils se sont cachés dans une grotte, la grotte de Thaour.",
+    "text": "À La Mecque, les Qouraïch voulaient faire du mal au Prophète, sallâ-llâhou ‘alayhi wa sallam.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "06",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les Kouraïch les cherchaient partout !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "07",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ils sont arrivés juste au-dessus de la grotte.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "08",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "09",
+   "id": "09-A-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
     "text": "Le Prophète salla Llahou alayhi wa sallam a répondu : que penses-tu de deux, quand Allah est le troisième ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "10",
+   "id": "09-B-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Ne t’afflige pas, car Allah est avec nous. Cela veut dire : ne sois pas triste.",
+    "text": "Le Prophète صلى الله عليه وسلم a répondu : que penses-tu de deux, quand الله est le troisième ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "11",
+   "id": "09-B-auto",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Puis ils sont arrivés à Médine.",
+    "text": "Le Prophète صلى الله عليه وسلم a répondu : que penses-tu de deux, quand الله est le troisième ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
-    "language_boost": "French"
+    "language_boost": "auto"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-arabe"
   },
   {
-   "id": "12",
+   "id": "09-D-french",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Les gens de Médine étaient fous de joie !",
+    "text": "Le Prophète, sallâ-llâhou ‘alayhi wa sallam, a répondu : que penses-tu de deux, quand Allâh est le troisième ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
+     "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "13",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Quand Allah est avec moi, je n'ai rien à craindre.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "p-q",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les Kouraïch sont juste au-dessus de la grotte. Ils sont deux, cachés dedans. Qui est avec eux ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-c1",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Allah",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-c2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Kouraïch",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-r1",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Oui ! Écoute ce que le Prophète salla Llahou alayhi wa sallam a répondu…",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-r2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les Kouraïch sont au-dessus, pas avec eux. Écoute ce que le Prophète salla Llahou alayhi wa sallam a répondu…",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 0.95
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
+   "sous_dossier": "voix-arabe"
   }
  ]
 }
