@@ -1,38 +1,320 @@
 {
- "etape": "images",
+ "etape": [
+  "brut",
+  "clips"
+ ],
  "dossier": "essais/fal/fatiha",
- "note": "Vidéo al-Fatiha : plans 1, 6 et 13 refaits, 2 graines (télévision, cadres et fenêtre au lieu du mur uni ; tapis de même taille). Environ 0,09 $. Le mushaf ouvert (plan 4) est dessiné par nos outils, pas par l'IA.",
- "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.2,
- "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
- "plans": [
+ "plafond_passage_usd": 2.3,
+ "note": "Vidéo al-Fatiha : les 6 clips (Kling 2.5 Turbo Pro pour la famille, Hailuo 02 pour les lieux) et les voix (n° 10, vitesse 1,0, mots arabes en arabe). Environ 1,95 $.",
+ "brut": [
   {
-   "id": "p01-salon-priere",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "Cozy modern family living room in soft late-afternoon light, seen from behind a sofa. In the background, a bare plain cream wall, completely empty and smooth. A prayer rug lies on the floor facing that wall. A father in a simple beige sweater and long trousers stands still on the prayer rug, facing the wall, seen only from behind, his arms folded in front of his body and hidden by his back, head slightly bowed. In the foreground, a 7-year-old child seen only from behind, back to the camera, sits on the back of the sofa and watches him quietly. Warm light from a side window with a light curtain.",
-   "eviter": "face, close-up face, text, letters, calligraphy"
+   "id": "01",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu regardes Papa prier. Debout, il murmure des mots.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "id": "p06-deux-tapis",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "Two prayer rugs laid side by side on a wooden floor, facing a bare plain cream wall: on the left a large adult-size prayer rug, on the right a much smaller child-size prayer rug, half its size, with the same pattern. Seen from behind at the height of a child, warm soft light from a side window, calm and tender, empty room.",
-   "eviter": "text, letters, calligraphy, picture frames, logo, watermark, glowing light, halo"
+   "id": "02",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Après la prière, tu lui demandes : qu'est-ce que tu disais, Papa ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "id": "p13-cote-a-cote",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "Cozy living room in warm late-afternoon light, a bare plain cream wall, completely empty and smooth. Two prayer rugs lie side by side facing the wall, a large one and a much smaller child-size one. A father in a simple beige sweater stands on the large rug, facing the wall, seen only from behind, his arms folded in front of his body and hidden by his back. Beside him, a 7-year-old child seen only from behind, back to the camera, steps onto the small rug.",
-   "eviter": "face, close-up face, text, letters, calligraphy"
+   "id": "03",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Papa disait الفاتحة, celle qui ouvre.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "C'est la première sourate du Coran.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "05",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Elle a sept versets.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et on la récite dans chaque prière.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "07",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu dis :",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "09",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Cela veut dire : Louange à الله, Seigneur de l’Univers.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الله répond : Mon serviteur M'a loué.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "11",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À la fin, tu demandes : Guide-nous dans le droit chemin…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "12",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et الله répond : il aura ce qu'il a demandé.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "13",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الفاتحة, c'est une conversation avec الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "14",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Avec الفاتحة, je parle à الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "p-q",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الفاتحة, la première sourate du Coran : on la récite quand ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Dans chaque prière",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Seulement le vendredi",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui ! Regarde : du matin au soir, à chaque prière.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Pas seulement le vendredi ! Regarde le soleil passer sur le tapis…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
   }
  ],
- "candidats_prix": []
+ "clips": [
+  {
+   "plan": "p01-salon-priere",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-salon-priere-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   },
+   "prompt": "The father stays standing still in prayer facing the wall, only breathing gently; the child on the sofa, seen from behind, tilts the head a little while watching; the curtain moves softly in warm light; calm, stylized 3D animation. Faces stay hidden. No one bows, no one walks."
+  },
+  {
+   "plan": "p02-apres-priere",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p02-apres-priere-77.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   },
+   "prompt": "The child, seen from behind, leans a little toward the father as if asking a question; the father turns his head gently toward the child and nods; warm light, calm, stylized 3D animation. The child's face stays hidden."
+  },
+  {
+   "plan": "p13-cote-a-cote",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p13-cote-a-cote-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   },
+   "prompt": "The father and the child stand still side by side facing the wall, seen from behind, ready to pray; the child looks up at the father for a moment, then faces the wall again; soft moving sunlight; calm, stylized 3D animation. Faces stay hidden. No one bows, no one walks."
+  },
+  {
+   "plan": "p05-tapis-journee",
+   "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p05-tapis-journee-77.jpg",
+   "duree": 6,
+   "options": {
+    "duration": "6"
+   },
+   "prompt": "Camera static. The patch of sunlight from the window slowly slides across the floor and the prayer rug, as if the day passes from morning to evening; the curtain moves softly. Nothing else moves."
+  },
+  {
+   "plan": "p09-univers",
+   "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p09-univers-77.jpg",
+   "duree": 6,
+   "options": {
+    "duration": "6"
+   },
+   "prompt": "Slow gentle pan from left to right over the landscape; small waves on the sea, grass and leaves sway softly, clouds drift slowly. Nothing else moves."
+  },
+  {
+   "plan": "p11-allee-droite",
+   "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p11-allee-droite-77.jpg",
+   "duree": 6,
+   "options": {
+    "duration": "6"
+   },
+   "prompt": "Slow dolly forward along the straight alley; leaves and flowers sway gently in a light breeze. Nothing else moves."
+  }
+ ]
 }

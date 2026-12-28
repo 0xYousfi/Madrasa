@@ -13,3 +13,13 @@
 | p13 côte à côte | aucune | Un seul tapis, télévision ou cadres, fenêtre. À refaire. |
 
 Aucune personne pieuse, aucun visage d'enfant, aucune lumière symbolique dans les images gardées.
+
+## Passage 2 (plans refaits, 2 graines)
+
+| Plan | Gardée | Remarques |
+| --- | --- | --- |
+| p01 salon, prière | 5 | Papa de dos, face au mur, bras cachés ; l'enfant de dos sur le canapé. Papa est à côté du tapis ; petit objet brun en bas à droite, retiré par un léger recadrage au montage. La 23 montre l'enfant de profil : écartée. |
+| p06 deux tapis | 5 | Les deux tapis ont encore la même taille : accepté par le propriétaire (« la place de Papa et la tienne »). |
+| p13 côte à côte | 23 | Deux tapis, Papa et l'enfant côte à côte, de dos, debout entre les tapis : le clip les garde immobiles, prêts à prier. |
+
+Le mushaf (plans 3, 4 et 8) est dessiné par nos outils : tools/videos/fatiha_mushaf.py.
