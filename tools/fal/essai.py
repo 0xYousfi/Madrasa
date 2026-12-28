@@ -63,17 +63,19 @@ def etape_images():
             print(f"  image {plan['id']}-{g}.jpg")
 
     # ensuite seulement, la grille des prix des modèles vidéo (elle ne bloque plus les images)
+    candidats = CMD.get('candidats_prix', CANDIDATS_VIDEO)
     lignes = ['# Modèles image→vidéo : prix relevés par la grille de fal.ai', '',
               '| Modèle | Prix unitaire ($) | Unité |', '|---|---|---|']
-    for m in CMD.get('candidats_prix', CANDIDATS_VIDEO):
+    for m in candidats:
         try:
             p = fal.prix(m)
         except Exception as e:  # la grille peut refuser : on note et on continue
             p = ('?', f'erreur {e}')
         lignes.append(f'| `{m}` | {p[0] if p else "—"} | {p[1] if p else "absent"} |')
     SORTIE.mkdir(parents=True, exist_ok=True)
-    (SORTIE / 'catalogue.md').write_text('\n'.join(lignes) + '\n', encoding='utf-8')
-    print('\n'.join(lignes))
+    if candidats:
+        (SORTIE / 'catalogue.md').write_text('\n'.join(lignes) + '\n', encoding='utf-8')
+        print('\n'.join(lignes))
 
     print(f'Dépense du mois : {fal.depense_du_mois():.3f} $')
 

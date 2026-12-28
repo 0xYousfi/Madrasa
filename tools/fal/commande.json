@@ -1,136 +1,61 @@
 {
   "etape": "images",
   "dossier": "essais/fal/hijra",
-  "note": "Pilote Hijra : images des 13 plans neufs (2 versions chacun) ; plans 1 et 14 reprennent les images et clips déjà faits (déménagement 11, Médine 5). Environ 0,40 $.",
+  "note": "Pilote Hijra : nouvelle génération de 5 plans refusés au contrôle Sources (silhouettes au loin, vue de l'intérieur de la grotte, lumière au sol). Environ 0,22 $.",
   "modele_image": "fal-ai/flux/dev",
   "plafond_passage_usd": 1,
   "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
-  "candidats_prix": [
-    "fal-ai/elevenlabs/tts/multilingual-v2",
-    "fal-ai/elevenlabs/tts/turbo-v2.5",
-    "fal-ai/minimax/speech-02-hd",
-    "fal-ai/minimax/speech-02-turbo",
-    "fal-ai/kokoro/french",
-    "fal-ai/chatterbox/text-to-speech/multilingual",
-    "fal-ai/dia-tts"
-  ],
   "plans": [
-    {
-      "id": "p02-maman-porte",
-      "graines": [
-        3,
-        19
-      ],
-      "prompt": "A mother in modest long clothing and a soft headscarf opening the door of an empty child's bedroom in a new home, seen from the side at a distance, face not detailed; a 7-year-old child seen only from behind, back to the camera, standing in the doorway looking at a large new window showing unfamiliar rooftops of a small town, bare wooden floor, one open cardboard box with a plush toy peeking out, a little uncertain but gentle atmosphere.",
-      "eviter": "close-up face, text, crying child"
-    },
-    {
-      "id": "p12-enfant-fenetre",
-      "graines": [
-        7,
-        31
-      ],
-      "prompt": "A 7-year-old child seen only from behind, back to the camera, standing at a large new bedroom window, a light curtain moving gently, warm light coming in and spreading on the wooden floor, unfamiliar rooftops of a small town outside, peaceful and reassuring.",
-      "eviter": "face, text"
-    },
-    {
-      "id": "p15-enfant-lit",
-      "graines": [
-        13,
-        44
-      ],
-      "prompt": "A cozy unpacked child's bedroom, a 7-year-old child seen only from behind, back to the camera, sitting on the bed hugging a plush toy, a folded empty cardboard box leaning against the wall, the new window glowing with warm light, feeling of home.",
-      "eviter": "face, text, second child"
-    },
     {
       "id": "p03-vallee",
       "graines": [
-        2,
-        23
+        61,
+        77,
+        90
       ],
-      "prompt": "Wide view from a rocky hillside over an ancient small desert town of flat-roofed earthen houses nestled in a narrow valley between rose ochre mountains, 7th century Arabia, quiet and still, soft late golden light, sun not visible, empty streets, no landmarks, no temple.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light, Kaaba, black cube, mosque, minaret, dome"
-    },
-    {
-      "id": "p04-porte",
-      "graines": [
-        2,
-        23
-      ],
-      "prompt": "A simple old wooden door of an earthen house standing half open, beyond it a sandy path winding out of the valley toward distant soft hills, calm open horizon, sense of a journey beginning.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
+      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Wide view from a rocky hillside over an ancient small desert town of flat-roofed earthen houses in a narrow valley between rose ochre mountains, totally empty streets, quiet and still, soft late golden light, sun not visible, no tall building, no temple.",
+      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
     },
     {
       "id": "p05-nuit",
       "graines": [
-        2,
-        23
+        61,
+        77,
+        90
       ],
-      "prompt": "An empty sandy path between dark blue desert hills at night under a calm starry sky, no moon, the path leading away into the distance, peaceful deep indigo tones with a faint warm glow on the sand.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
-    },
-    {
-      "id": "p06-thawr",
-      "graines": [
-        2,
-        23
-      ],
-      "prompt": "A rugged rocky desert mountain with large rounded boulders, a small dark cave opening tucked among the rocks halfway up, seen from below at a distance, soft warm diffuse light, sky barely visible and plain, timeless and quiet.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
-    },
-    {
-      "id": "p07-traces",
-      "graines": [
-        2,
-        23
-      ],
-      "prompt": "Close-to-ground view of sandy pebbly desert ground covered with many sandal prints going in all directions, a little dust in the air, warm soft light, playful rather than threatening.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
-    },
-    {
-      "id": "p08-corniche",
-      "graines": [
-        2,
-        23
-      ],
-      "prompt": "Low-angle view of a small dark cave opening in a rocky mountainside; on the rock ledge directly above the opening, fresh sandal prints in the dust and a few tiny pebbles rolling toward the edge, a thin trickle of dust falling past the cave mouth, tense but gentle stillness, soft warm light.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
-    },
-    {
-      "id": "p09-bord",
-      "graines": [
-        2,
-        23
-      ],
-      "prompt": "Extreme close-up of the edge of a rock ledge, one sandal print right at the edge in the dust, just below it the deep dark opening of a cave, a single small pebble balanced on the edge, soft warm light, intimate and suspenseful but not scary.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
+      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Night desert landscape: dark blue rolling hills under a calm starry sky, no moon, no light source on the ground, smooth untouched sand with no tracks, peaceful deep indigo tones with a faint warm glow on the sand.",
+      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
     },
     {
       "id": "p10-immense",
       "graines": [
-        2,
-        23
+        61,
+        77,
+        90
       ],
-      "prompt": "Very wide calm view of a vast rocky desert mountain range, a tiny cave opening barely visible in the side of one mountain, immense peaceful space, soft warm even light, plain pale sky, deep stillness and serenity.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
+      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Very wide calm view of a vast rocky desert mountain range seen from far away, a tiny dark cave opening in the side of one mountain, smooth untouched sand in the foreground, immense peaceful space, soft warm even light, plain pale sky.",
+      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
     },
     {
       "id": "p11-apaise",
       "graines": [
-        2,
-        23
+        61,
+        77,
+        90
       ],
-      "prompt": "The small cave opening in the rocky mountainside, now perfectly calm, dust settled, the ledge above empty and smooth, soft warm light, gentle and reassuring atmosphere.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light"
+      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Exterior view from outside and below, at a distance: a small dark cave opening in a rocky mountainside, calm, dust settled, the rock ledge above it empty and smooth, soft warm light, gentle reassuring atmosphere. The camera is outside the cave, never inside.",
+      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
     },
     {
       "id": "p13-oasis",
       "graines": [
-        2,
-        23
+        61,
+        77,
+        90
       ],
-      "prompt": "A sandy path arriving at a lush oasis town, rows of tall date palms and low earthen houses, wide welcoming view, soft warm light, green and gold tones.",
-      "eviter": "people, person, human figure, face, hands, feet, crowd, child, camel, horse, rider, silhouette, shadow of a person, text, letters, moon, spider web, bird, halo, glowing light, Kaaba, black cube, mosque, minaret, dome"
+      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. A wide sandy road arriving at a lush oasis town, rows of tall date palms and low flat-roofed earthen houses, no dome, no tower, totally empty road with no tracks, welcoming view, soft warm light, green and gold tones.",
+      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
     }
-  ]
+  ],
+  "candidats_prix": []
 }
