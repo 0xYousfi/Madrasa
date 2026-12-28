@@ -32,19 +32,38 @@ def _requete(url, donnees=None, methode=None):
     req.add_header('Authorization', f'Key {_cle()}')
     if corps:
         req.add_header('Content-Type', 'application/json')
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read().decode() or '{}')
+    for essai in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.loads(r.read().decode() or '{}')
+        except urllib.error.HTTPError as e:
+            corps = e.read().decode(errors='replace')[:500]
+            print(f'  fal.ai répond {e.code} sur {url.split("?")[0]} : {corps}')
+            if e.code == 429 and essai < 3:
+                attente = 15 * (essai + 1)
+                print(f'  trop de demandes : nouvel essai dans {attente} s')
+                time.sleep(attente)
+                continue
+            raise
+
+
+# Prix affichés par fal.ai (relevés le 28 décembre 2026), utilisés si la grille ne répond pas.
+PRIX_CONNUS = {'fal-ai/flux/dev': (0.025, 'megapixels'), 'fal-ai/flux/schnell': (0.003, 'megapixels')}
 
 
 def prix(endpoint):
     """(prix unitaire, unité) d'un modèle, ou None s'il n'existe pas."""
+    time.sleep(1)
     url = 'https://api.fal.ai/v1/models/pricing?' + urllib.parse.urlencode({'endpoint_id': endpoint})
     try:
         rep = _requete(url)
     except urllib.error.HTTPError as e:
         if e.code in (400, 404, 422):
             return None
-        raise
+        if endpoint in PRIX_CONNUS:
+            print(f'  grille indisponible : prix connu utilisé pour {endpoint}')
+            return PRIX_CONNUS[endpoint]
+        return ('?', 'non relevé')
     for p in rep.get('prices', []):
         if p.get('endpoint_id') == endpoint:
             return float(p.get('unit_price', 0)), p.get('unit', '?')

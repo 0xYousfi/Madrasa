@@ -1,6 +1,6 @@
 {
   "etape": "images",
-  "note": "Pilote Hijra, 28 décembre 2026 : images de départ des deux plans de comparaison (contrôlées par Sources avant d'être animées).",
+  "note": "Pilote Hijra, 28 décembre 2026 : images de départ des deux plans de comparaison (contrôlées par Sources avant d’être animées). Deuxième essai après un refus « 429 ».",
   "modele_image": "fal-ai/flux/dev",
   "plafond_passage_usd": 1,
   "plans": [
