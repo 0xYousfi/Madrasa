@@ -14,12 +14,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fal  # noqa: E402
 
 RACINE = Path(__file__).resolve().parents[2]
-SORTIE = RACINE / 'essais' / 'fal'
 CMD = json.loads((Path(fal.ICI) / 'commande.json').read_text(encoding='utf-8'))
+SORTIE = RACINE / CMD.get('dossier', 'essais/fal')
 PLAFOND_PASSAGE = float(CMD.get('plafond_passage_usd', 3))
 
-STYLE = ("Stylized 3D animated feature film look, soft rounded shapes, warm gentle lighting, "
+STYLE_DEFAUT = ("Stylized 3D animated feature film look, soft rounded shapes, warm gentle lighting, "
          "rich but soft colors, cinematic 16:9 composition, child-friendly, high detail, no text, no logo, no watermark.")
+STYLE = CMD.get('style', STYLE_DEFAUT)
 
 CANDIDATS_VIDEO = [
     'fal-ai/ltx-video-13b-distilled/image-to-video', 'fal-ai/ltx-video/image-to-video',
@@ -54,7 +55,7 @@ def etape_images():
     for plan in CMD['plans']:
         for g in plan['graines']:
             rep = fal.generer(CMD['modele_image'], {
-                'prompt': plan['prompt'] + ' ' + STYLE, 'image_size': 'landscape_16_9',
+                'prompt': plan['prompt'] + ' ' + STYLE + (' Avoid: ' + plan['eviter'] if plan.get('eviter') else ''), 'image_size': 'landscape_16_9',
                 'num_images': 1, 'seed': g, 'enable_safety_checker': True})
             png = fal.telecharger(rep['images'][0]['url'], SORTIE / 'images' / f"{plan['id']}-{g}.png")
             jpg(png, png.with_suffix('.jpg'))
@@ -64,7 +65,7 @@ def etape_images():
     # ensuite seulement, la grille des prix des modèles vidéo (elle ne bloque plus les images)
     lignes = ['# Modèles image→vidéo : prix relevés par la grille de fal.ai', '',
               '| Modèle | Prix unitaire ($) | Unité |', '|---|---|---|']
-    for m in CANDIDATS_VIDEO:
+    for m in CMD.get('candidats_prix', CANDIDATS_VIDEO):
         try:
             p = fal.prix(m)
         except Exception as e:  # la grille peut refuser : on note et on continue
