@@ -1,0 +1,18 @@
+{
+  "etape": "images",
+  "note": "Pilote Hijra, 28 décembre 2026 : images de départ des deux plans de comparaison (contrôlées par Sources avant d'être animées).",
+  "modele_image": "fal-ai/flux/dev",
+  "plafond_passage_usd": 1,
+  "plans": [
+    {
+      "id": "demenagement",
+      "graines": [11, 27],
+      "prompt": "A warm moving-day scene in front of a small new house in a quiet French town street with trees. A father in a simple sweater carries a big cardboard box, a mother wearing a modest headscarf (hijab) and a long loose dress carries a lamp and a plant. In the foreground, a young child seen only from behind, back to the camera, face not visible, holds a small cardboard box with a teddy bear peeking out, looking at the new house. Moving boxes on the pavement, late-afternoon golden light."
+    },
+    {
+      "id": "medine",
+      "graines": [5, 42],
+      "prompt": "An empty, joyful festive street in an ancient desert town of mud-brick houses with wooden doors, decorated for a celebration: colorful fabric banners and garlands hanging between rooftops, date palm trees, palm fronds laid along the walls, hand drums resting on a low bench, baskets of dates, soft morning sunlight, gentle dust in the air. Absolutely no people, no faces, no silhouettes, no figures, no shadows of people."
+    }
+  ]
+}

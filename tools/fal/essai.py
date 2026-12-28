@@ -1,0 +1,97 @@
+"""Essai du pilote vidéo (Hijra) : ce que fait ce passage est écrit dans tools/fal/commande.json.
+
+Étape « images » : vérifie la clé, relève le prix des modèles image→vidéo candidats
+(essais/fal/catalogue.md), et crée les images de départ des deux plans de comparaison
+(essais/fal/images/). Étape « clips » : anime ces images avec les modèles choisis.
+Toute dépense est notée dans tools/fal/registre.csv ; un plafond par passage et par mois est appliqué.
+"""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fal  # noqa: E402
+
+RACINE = Path(__file__).resolve().parents[2]
+SORTIE = RACINE / 'essais' / 'fal'
+CMD = json.loads((Path(fal.ICI) / 'commande.json').read_text(encoding='utf-8'))
+PLAFOND_PASSAGE = float(CMD.get('plafond_passage_usd', 3))
+
+STYLE = ("Stylized 3D animated feature film look, soft rounded shapes, warm gentle lighting, "
+         "rich but soft colors, cinematic 16:9 composition, child-friendly, high detail, no text, no logo, no watermark.")
+
+CANDIDATS_VIDEO = [
+    'fal-ai/ltx-video-13b-distilled/image-to-video', 'fal-ai/ltx-video/image-to-video',
+    'fal-ai/wan-i2v', 'fal-ai/wan/v2.2-a14b/image-to-video', 'fal-ai/wan-25-preview/image-to-video',
+    'fal-ai/bytedance/seedance/v1/lite/image-to-video', 'fal-ai/bytedance/seedance/v1/pro/image-to-video',
+    'fal-ai/minimax/hailuo-02/standard/image-to-video', 'fal-ai/pixverse/v4.5/image-to-video',
+    'fal-ai/kling-video/v2.1/standard/image-to-video', 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video',
+    'fal-ai/kling-video/v2.1/master/image-to-video', 'fal-ai/veo3/fast/image-to-video',
+]
+
+
+def jpg(png, jpg_):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(png), '-q:v', '3', str(jpg_)], check=True)
+    Path(png).unlink()
+
+
+def etape_images():
+    print('Clé fal.ai : vérification par la grille des prix…')
+    p_img = fal.prix(CMD['modele_image'])
+    if not p_img:
+        raise SystemExit(f"Modèle d'image introuvable : {CMD['modele_image']}")
+    print(f"  {CMD['modele_image']} : {p_img[0]} $ par {p_img[1]} — la clé fonctionne.")
+
+    lignes = ['# Modèles image→vidéo : prix relevés par la grille de fal.ai', '',
+              '| Modèle | Prix unitaire ($) | Unité |', '|---|---|---|']
+    for m in CANDIDATS_VIDEO:
+        p = fal.prix(m)
+        lignes.append(f'| `{m}` | {p[0] if p else "—"} | {p[1] if p else "absent"} |')
+    SORTIE.mkdir(parents=True, exist_ok=True)
+    (SORTIE / 'catalogue.md').write_text('\n'.join(lignes) + '\n', encoding='utf-8')
+    print('\n'.join(lignes))
+
+    # coût prévu : 1024×576 ≈ 0,59 mégapixel par image
+    n = sum(len(p['graines']) for p in CMD['plans'])
+    cout_unit = p_img[0] * (0.59 if 'mega' in p_img[1].lower() else 1)
+    prevu = n * cout_unit
+    if prevu > PLAFOND_PASSAGE:
+        raise SystemExit(f'Passage trop cher : {prevu:.2f} $ > {PLAFOND_PASSAGE} $')
+    fal.verifier_budget(prevu)
+
+    for plan in CMD['plans']:
+        for g in plan['graines']:
+            rep = fal.generer(CMD['modele_image'], {
+                'prompt': plan['prompt'] + ' ' + STYLE, 'image_size': 'landscape_16_9',
+                'num_images': 1, 'seed': g, 'enable_safety_checker': True})
+            png = fal.telecharger(rep['images'][0]['url'], SORTIE / 'images' / f"{plan['id']}-{g}.png")
+            jpg(png, png.with_suffix('.jpg'))
+            fal.noter(CMD['modele_image'], 0.59, p_img[1], cout_unit, f"image {plan['id']} graine {g}")
+            print(f"  image {plan['id']}-{g}.jpg")
+    print(f'Dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
+def etape_clips():
+    images = SORTIE / 'images'
+    for c in CMD['clips']:
+        p = fal.prix(c['modele'])
+        if not p:
+            print(f"  {c['modele']} : introuvable, ignoré"); continue
+        duree = float(c.get('duree', 5))
+        cout = p[0] * (duree if 'sec' in p[1].lower() else 1)
+        if cout > PLAFOND_PASSAGE:
+            print(f"  {c['modele']} : {cout:.2f} $ > plafond du passage, ignoré"); continue
+        fal.verifier_budget(cout)
+        entree = {'prompt': c['prompt'], 'image_url': c['image_url'], **c.get('options', {})}
+        rep = fal.generer(c['modele'], entree)
+        url = (rep.get('video') or {}).get('url') or rep.get('url')
+        nom = f"{c['plan']}--{c['modele'].replace('/', '_')}.mp4"
+        fal.telecharger(url, SORTIE / 'clips' / nom)
+        fal.noter(c['modele'], duree, p[1], cout, f"clip {c['plan']}")
+        print(f"  clip {nom} ({cout:.3f} $)")
+    print(f'Dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
+if __name__ == '__main__':
+    {'images': etape_images, 'clips': etape_clips}[CMD['etape']]()

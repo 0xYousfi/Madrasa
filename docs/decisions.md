@@ -81,3 +81,20 @@ L'administrateur a approuvé toutes les propositions :
 - corrections des leçons : جَلَسَ n'est pas dans le Coran (conseil des syllabes), جَبَل au lieu de بَيْت avant le soukoun, sources ajoutées (4:163, 20:47, al-Bukhari 4838, 21:83-84), « On raconte que… » pour Zayd et les amis d'Abou Bakr ;
 - plus de 25 % d'un même type accepté ;
 - au comité : les points de la page de relecture.
+
+## 21 décembre 2026 — format des leçons après un premier retour de terrain
+
+Retour : une maman dit que « vidéo puis question » ne tient pas son enfant (7 ans, il sait lire). Point avec tous les agents.
+- **Récits (Sira, prophètes, sourates) : on garde la vidéo**, refaite avec des images générées par IA et animées, un plan nouveau toutes les 2 à 3 s, une vraie voix humaine.
+- **Le reste (bon caractère, pratique, arabe) : des jeux créatifs**, dans l'esprit du jeu des dattes (pas comme le jeu des ablutions).
+- Pilote : la Hijra en vidéo et deux jeux (la marmite des voisins, le train des lettres) ; on les montre à l'enfant avant de tout refaire.
+- Le projecteur interactif est une piste pour après la fin de l'appli.
+
+## 28 décembre 2026 — vidéos des récits : règles et budget
+
+- **On dessine les personnes ordinaires** (la famille, l'école, les amis) ; **jamais les pieux** (prophètes, compagnons, anges, gens de la Sira), **ni Allah**. Les récits se racontent par les lieux et les objets.
+- **L'enfant est montré de dos** : aucun enfant ne se sent exclu, fille ou garçon.
+- **Vidéo d'une minute au plus**, avec **une question au milieu**, qui ne sort pas de la leçon et aide à faire passer son idée ; une réponse en arabe est écrite en arabe.
+- **Vraie vidéo** : images de départ créées par IA, puis transformées en courts clips (vrai mouvement pour les plans où l'on agit, mouvement de caméra pour les paysages).
+- **Voix provisoire** de synthèse en attendant les enregistrements de l'administrateur.
+- **Budget : 100 € par mois au plus, à partir du 1er janvier 2027**, jusqu'à la fin de l'appli. Toute dépense est notée dans `tools/fal/registre.csv` et le script refuse de dépasser le plafond (`.github/workflows/fal.yml`). Un essai de comparaison des modèles (moins d'1 €) est fait fin décembre.

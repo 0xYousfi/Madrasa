@@ -1,0 +1,41 @@
+name: Vidéos des récits (fal.ai)
+
+# Génère images et clips pour les vidéos des récits, selon tools/fal/commande.json.
+# La clé n'est que dans le secret du dépôt FAL_KEY. Chaque dépense est notée dans
+# tools/fal/registre.csv ; un plafond par passage et par mois (100 €) est appliqué par le script.
+# Les résultats (essais/fal) et le registre sont ajoutés au dépôt par un commit automatique.
+
+on:
+  push:
+    branches: [main]
+    paths: ['tools/fal/commande.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fal
+  cancel-in-progress: false
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      FAL_KEY: ${{ secrets.FAL_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Générer
+        run: python3 tools/fal/essai.py
+      - name: Ajouter les résultats au dépôt
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add essais/fal tools/fal/registre.csv 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Vidéos des récits : résultats fal.ai (GitHub Actions)"
+          git pull --rebase -q && git push
