@@ -78,25 +78,28 @@ def etape_images():
 
 
 def etape_clips():
-    images = SORTIE / 'images'
+    total = 0.0
     for c in CMD['clips']:
-        p = fal.prix(c['modele'])
-        if not p:
-            print(f"  {c['modele']} : introuvable, ignoré"); continue
-        duree = float(c.get('duree', 5))
-        cout = p[0] * (duree if 'sec' in p[1].lower() else 1)
-        if cout > PLAFOND_PASSAGE:
-            print(f"  {c['modele']} : {cout:.2f} $ > plafond du passage, ignoré"); continue
-        fal.verifier_budget(cout)
-        entree = {'prompt': c['prompt'], 'image_url': c['image_url'], **c.get('options', {})}
-        rep = fal.generer(c['modele'], entree)
-        url = (rep.get('video') or {}).get('url') or rep.get('url')
-        nom = f"{c['plan']}--{c['modele'].replace('/', '_')}.mp4"
-        fal.telecharger(url, SORTIE / 'clips' / nom)
-        fal.noter(c['modele'], duree, p[1], cout, f"clip {c['plan']}")
-        print(f"  clip {nom} ({cout:.3f} $)")
-    print(f'Dépense du mois : {fal.depense_du_mois():.3f} $')
-
+        try:
+            p = fal.prix(c['modele'])
+            if not p or p[0] == '?':
+                print(f"  {c['modele']} : prix introuvable, ignoré"); continue
+            duree = float(c.get('duree', 5))
+            cout = p[0] * (duree if 'sec' in p[1].lower() else 1)
+            if total + cout > PLAFOND_PASSAGE:
+                print(f"  {c['modele']} : le passage dépasserait {PLAFOND_PASSAGE} $, arrêt"); break
+            fal.verifier_budget(cout)
+            entree = {'prompt': c['prompt'], 'image_url': c['image_url'], **c.get('options', {})}
+            rep = fal.generer(c['modele'], entree)
+            url = (rep.get('video') or {}).get('url') or rep.get('url')
+            nom = f"{c['plan']}--{c['modele'].split('/')[1]}.mp4"
+            fal.telecharger(url, SORTIE / 'clips' / nom)
+            fal.noter(c['modele'], duree, p[1], cout, f"clip {c['plan']}")
+            total += cout
+            print(f"  clip {nom} ({cout:.3f} $)")
+        except Exception as e:  # un modèle qui échoue n'empêche pas les autres
+            print(f"  {c['modele']} : échec ({e})")
+    print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 if __name__ == '__main__':
     {'images': etape_images, 'clips': etape_clips}[CMD['etape']]()

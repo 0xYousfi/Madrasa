@@ -48,7 +48,10 @@ def _requete(url, donnees=None, methode=None):
 
 
 # Prix affichés par fal.ai (relevés le 28 décembre 2026), utilisés si la grille ne répond pas.
-PRIX_CONNUS = {'fal-ai/flux/dev': (0.025, 'megapixels'), 'fal-ai/flux/schnell': (0.003, 'megapixels')}
+PRIX_CONNUS = {'fal-ai/flux/dev': (0.025, 'megapixels'), 'fal-ai/flux/schnell': (0.003, 'megapixels'),
+               'fal-ai/ltx-video/image-to-video': (0.02, 'videos'),
+               'fal-ai/minimax/hailuo-02/standard/image-to-video': (0.045, 'seconds'),
+               'fal-ai/kling-video/v2.5-turbo/pro/image-to-video': (0.07, 'seconds')}
 
 
 def prix(endpoint):
