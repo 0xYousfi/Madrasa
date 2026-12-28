@@ -1,242 +1,101 @@
 {
- "etape": "brut",
- "dossier": "essais/fal/hijra",
- "plafond_passage_usd": 0.5,
- "note": "Pilote Hijra : voix n° 10 à vitesse 1,0, mots arabes écrits en arabe (essais 2 et 6 choisis), pour les 13 répliques et les 5 voix de la pause. Environ 0,10 $.",
- "brut": [
+ "etape": "images",
+ "dossier": "essais/fal/fatiha",
+ "note": "Vidéo al-Fatiha : les 9 images du storyboard validé (docs/conception/pilote-video/coran-al-fatiha.md), 3 graines chacune. Environ 0,40 $.",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.8,
+ "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
+ "plans": [
   {
-   "id": "01",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p01-salon-priere",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "A cozy modern family living room in soft late-afternoon light, a plain cream wall without any frames, a prayer rug laid on the floor facing that wall. A father in a simple sweater and long trousers stands still on the prayer rug, seen only from behind at a distance, head slightly bowed, his arms in front of him hidden by his body. In the foreground, a 7-year-old child seen only from behind, back to the camera, face not visible, sits on a sofa and watches him quietly. A low wooden shelf near the window holds a closed book with a plain green cover on a carved wooden book stand.",
+   "eviter": "face, close-up face, text, letters, calligraphy, picture frames, mirror, television, second child, shoes on the rug"
   },
   {
-   "id": "02",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "À La Mecque, les قريش voulaient faire du mal au Prophète صلى الله عليه وسلم.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p02-apres-priere",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "Same cozy living room with the plain cream wall, the prayer is over: a father in a simple sweater sits cross-legged on the prayer rug, seen from the side at a distance, face not detailed, turning gently toward the child; a 7-year-old child seen only from behind, back to the camera, kneels at the edge of the rug beside him, as if asking a question; warm late-afternoon light.",
+   "eviter": "close-up face, text, letters, calligraphy, picture frames, second child"
   },
   {
-   "id": "03",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الله lui a permis de partir à Médine.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p03-livre-pupitre",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "A closed book with a plain deep green cloth cover without any marking, resting on a carved wooden folding book stand on a low wooden shelf by a window with a light curtain, soft warm late-afternoon light, quiet and respectful still life.",
+   "eviter": "text, letters, calligraphy, writing, title, emblem, logo, watermark"
   },
   {
-   "id": "04",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il est parti la nuit, avec son ami أبو بكر.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p04-page-ornee",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "Top-down close view of an open old book resting on a carved wooden book stand, the right-hand page decorated with an ornate illuminated border of gold and soft floral patterns in lavender and deep violet, framing a large blank cream rectangle, the facing page softly out of focus, warm gentle light.",
+   "eviter": "text, letters, calligraphy, writing, script, numbers, logo, watermark"
   },
   {
-   "id": "05",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ils se sont cachés dans une grotte, la grotte de ثور.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p05-tapis-journee",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "An empty prayer rug laid on the wooden floor of a calm living room, facing a plain cream wall, a side window casting a warm patch of sunlight onto the floor near the rug, light curtain, peaceful still atmosphere.",
+   "eviter": "text, letters, calligraphy, picture frames, logo, watermark"
   },
   {
-   "id": "06",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les قريش les cherchaient partout !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p06-deux-tapis",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "Two prayer rugs laid side by side on a wooden floor, a large one and a small child-size one, both facing a plain cream wall, seen from behind at the height of a child, warm soft light from a side window, calm and tender.",
+   "eviter": "text, letters, calligraphy, picture frames, logo, watermark, glowing light, halo"
   },
   {
-   "id": "07",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ils sont arrivés juste au-dessus de la grotte.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p09-univers",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "Vast peaceful landscape in warm soft daylight: a calm sea, green hills, a forest, far mountains and a wide clear sky with a few soft clouds, everything in harmony, wide 16:9 view.",
+   "eviter": "text, letters, logo, watermark, sun rays, light beams, halo, glowing light, boats, buildings"
   },
   {
-   "id": "08",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "أبو بكر a dit : s'ils regardent sous leurs pieds, ils nous verront !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "p11-allee-droite",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "A short straight garden alley of pale stone between two neat rows of green trees and flower beds, seen from its start at child height, ending in a soft green garden, peaceful warm morning light.",
+   "eviter": "text, letters, logo, watermark, gate, arch, stairs, glowing light, halo, sun rays"
   },
   {
-   "id": "09",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Le Prophète صلى الله عليه وسلم a répondu : que penses-tu de deux, quand الله est le troisième ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "10",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ne t’afflige pas, car الله est avec nous. Cela veut dire : ne sois pas triste.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "11",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Puis ils sont arrivés à Médine.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "12",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les gens de Médine étaient fous de joie !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "13",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Quand الله est avec moi, je n'ai rien à craindre.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "p-q",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les قريش sont juste au-dessus de la grotte. Ils sont deux, cachés dedans. Qui est avec eux ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-c1",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الله",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-c2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "قريش",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-r1",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Oui ! Écoute ce que le Prophète صلى الله عليه وسلم a répondu…",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-r2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les قريش sont au-dessus, pas avec eux. Écoute ce que le Prophète صلى الله عليه وسلم a répondu…",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
+   "id": "p13-cote-a-cote",
+   "graines": [
+    61,
+    77,
+    90
+   ],
+   "prompt": "Same cozy living room with the plain cream wall in warm late-afternoon light: a father in a simple sweater stands on a large prayer rug, seen only from behind, his arms in front of him hidden by his body; beside him a 7-year-old child seen only from behind, back to the camera, face not visible, is stepping onto a small child-size prayer rug.",
+   "eviter": "face, close-up face, text, letters, calligraphy, picture frames, mirror, television, second child"
   }
- ]
+ ],
+ "candidats_prix": []
 }

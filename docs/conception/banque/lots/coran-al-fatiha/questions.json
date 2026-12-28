@@ -180,7 +180,7 @@
      "retour": "Pas seulement le soir. Dans quelles prières la récite-t-on ?"
     },
     {
-     "texte": "Seulement dans la prière du vendredi",
+     "texte": "Seulement le vendredi",
      "correcte": false,
      "retour": "Pas seulement le vendredi. Réfléchis encore."
     },

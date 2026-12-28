@@ -2,6 +2,7 @@
   "id": "sira-hijra",
   "video": "sira-hijra-v2",
   "pause_question": {
+    "banque": "sira-hijra#b09",
     "t": 35.71,
     "image": "sira-hijra-v2-pause.jpg",
     "contexte": "Les Qouraych sont juste au-dessus…",
