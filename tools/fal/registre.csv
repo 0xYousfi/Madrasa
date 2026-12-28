@@ -75,3 +75,13 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-28 16:03,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p15-enfant-lit
 2026-12-28 16:05,fal-ai/minimax/hailuo-02/standard/image-to-video,6.000,seconds,0.2700,clip p08-corniche
 2026-12-28 16:06,fal-ai/minimax/hailuo-02/standard/image-to-video,6.000,seconds,0.2700,clip p13-oasis
+2026-12-28 16:25,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-charlotte
+2026-12-28 16:25,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-alice
+2026-12-28 16:25,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-lily
+2026-12-28 16:26,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-daniel
+2026-12-28 16:26,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-george
+2026-12-28 16:26,fal-ai/elevenlabs/tts/turbo-v2.5,178.000,caractères,0.0089,el-turbo-brian
+2026-12-28 16:26,fal-ai/minimax/speech-02-hd,178.000,caractères,0.0178,minimax-wise_woman
+2026-12-28 16:26,fal-ai/minimax/speech-02-hd,178.000,caractères,0.0178,minimax-calm_woman
+2026-12-28 16:26,fal-ai/minimax/speech-02-hd,178.000,caractères,0.0178,minimax-patient_man
+2026-12-28 16:26,fal-ai/minimax/speech-02-hd,178.000,caractères,0.0178,minimax-deep_voice_man
