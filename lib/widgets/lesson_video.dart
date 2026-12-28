@@ -18,7 +18,7 @@ Uri videoUri(String file) => Contenu.media(file);
 /// sur la vidéo), ou un toucher n'importe où sur l'image
 /// (une couche transparente posée au-dessus, car sur le web la vidéo ne reçoit pas les touchers).
 ///
-/// Récits : avec [pause], la vidéo s'arrête sur sa question (une seule fois par séance). Sur le web,
+/// Récits : avec [pause], la vidéo s'arrête sur sa question, à chaque fois qu'on la revoit. Sur le web,
 /// on ne peut ni flouter ni recouvrir proprement la vidéo, et l'instant exact de l'arrêt n'est connu
 /// qu'à 200 ms près : la lecture s'arrête juste avant `pause.t`, l'image figée exacte se pose dessus
 /// ([PauseQuestionOverlay]), puis la vidéo reprend à `pause.t`. Une marque ⏸ sur la barre de lecture
@@ -47,7 +47,7 @@ class _LessonVideoState extends State<LessonVideo> {
   /// La souris est sur la vidéo : le bouton pause est net ; sinon il s'efface à moitié.
   bool _hover = false;
 
-  /// La question est à l'écran / a déjà été posée pendant cette séance.
+  /// La question est à l'écran / a été posée depuis le dernier passage avant elle.
   bool _enPause = false;
   bool _posee = false;
 
@@ -67,8 +67,11 @@ class _LessonVideoState extends State<LessonVideo> {
   void _surveiller() {
     final p = widget.pause;
     final c = _controller;
-    if (p == null || c == null || _posee || _enPause || !c.value.isPlaying) return;
+    if (p == null || c == null || _enPause) return;
     final ici = c.value.position;
+    // On revient avant la question (vidéo revue, ou barre ramenée en arrière) : elle sera reposée.
+    if (_posee && ici < p.moment - const Duration(seconds: 1)) _posee = false;
+    if (_posee || !c.value.isPlaying) return;
     final avant = p.moment - const Duration(milliseconds: 250);
     // Seulement en lisant jusqu'à la question : pas si l'on a sauté plus loin avec la barre.
     if (ici >= avant && ici < p.moment + const Duration(milliseconds: 1500)) {
