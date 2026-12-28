@@ -128,8 +128,33 @@ def etape_voix():
     print(f'Voix : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 
+
+def etape_brut():
+    """Appels libres (essais de voix…) : chaque entrée donne le modèle, l'entrée et le nombre de caractères."""
+    total = 0.0
+    for e in CMD['brut']:
+        try:
+            p = fal.prix(e['modele']) or ('?', '?')
+            n = len(e['entree'].get('text', ''))
+            cout = p[0] * n / 1000 if isinstance(p[0], float) and 'char' in str(p[1]) else 0.03
+            if total + cout > PLAFOND_PASSAGE:
+                print('  plafond du passage atteint, arrêt'); break
+            fal.verifier_budget(cout)
+            rep = fal.generer(e['modele'], e['entree'])
+            url = (rep.get('audio') or {}).get('url') or rep.get('url') or (rep.get('audio_file') or {}).get('url')
+            if not url:
+                print(f"  {e['id']} : réponse sans fichier {list(rep)}"); continue
+            fal.telecharger(url, SORTIE / e.get('sous_dossier', 'brut') / f"{e['id']}.mp3")
+            fal.noter(e['modele'], n, 'caractères', cout, e['id'])
+            total += cout
+            print(f"  {e['id']} : {cout:.4f} $")
+        except Exception as ex:
+            print(f"  {e['id']} : échec ({ex})")
+    print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
 if __name__ == '__main__':
     etapes = CMD['etape'] if isinstance(CMD['etape'], list) else [CMD['etape']]
     for e in etapes:
         print(f'— étape {e}')
-        {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix}[e]()
+        {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut}[e]()

@@ -1,132 +1,120 @@
 {
-  "etape": [
-    "voix",
-    "clips"
-  ],
+  "etape": "brut",
   "dossier": "essais/fal/hijra",
-  "plafond_passage_usd": 1.6,
-  "note": "Pilote Hijra : voix provisoire ElevenLabs (13 répliques, la question et ses réponses, 2 voix d'essai) et 4 clips (Kling : Maman et la porte, l'enfant sur son lit ; Hailuo : cailloux devant la grotte, palmes de l'oasis). Environ 1,35 $.",
-  "voix": {
-    "modele": "fal-ai/elevenlabs/tts/multilingual-v2",
-    "voix": "Rachel",
-    "lignes": [
-      {
-        "id": "01",
-        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur."
-      },
-      {
-        "id": "02",
-        "texte": "À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam."
-      },
-      {
-        "id": "03",
-        "texte": "Allah lui a permis de partir à Médine."
-      },
-      {
-        "id": "04",
-        "texte": "Il est parti la nuit, avec son ami Abou Bakr."
-      },
-      {
-        "id": "05",
-        "texte": "Ils se sont cachés dans une grotte, la grotte de Thaour."
-      },
-      {
-        "id": "06",
-        "texte": "Les Kouraïch les cherchaient partout !"
-      },
-      {
-        "id": "07",
-        "texte": "Ils sont arrivés juste au-dessus de la grotte."
-      },
-      {
-        "id": "08",
-        "texte": "Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront !"
-      },
-      {
-        "id": "09",
-        "texte": "Le Prophète salla Llahou alayhi wa sallam a répondu : que penses-tu de deux, quand Allah est le troisième ?"
-      },
-      {
-        "id": "10",
-        "texte": "Ne t’afflige pas, car Allah est avec nous. Cela veut dire : ne sois pas triste."
-      },
-      {
-        "id": "11",
-        "texte": "Puis ils sont arrivés à Médine."
-      },
-      {
-        "id": "12",
-        "texte": "Les gens de Médine étaient fous de joie !"
-      },
-      {
-        "id": "13",
-        "texte": "Quand Allah est avec moi, je n'ai rien à craindre."
-      },
-      {
-        "id": "q",
-        "texte": "Ils sont deux dans la grotte. Mais qui est avec eux ?"
-      },
-      {
-        "id": "q-allah",
-        "texte": "Allah"
-      },
-      {
-        "id": "q-qouraych",
-        "texte": "Les Kouraïch"
-      },
-      {
-        "id": "essai-george",
-        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
-        "voix": "George"
-      },
-      {
-        "id": "essai-charlotte",
-        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
-        "voix": "Charlotte"
-      }
-    ]
-  },
-  "clips": [
+  "plafond_passage_usd": 0.5,
+  "note": "Pilote Hijra : audition de voix françaises natives (ElevenLabs Turbo en français, MiniMax avec renfort français), 10 voix sur les deux premières phrases. Environ 0,20 $.",
+  "brut": [
     {
-      "plan": "p02-maman-porte",
-      "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p02-maman-porte-19.jpg",
-      "duree": 5,
-      "options": {
-        "duration": "5"
+      "id": "el-turbo-charlotte",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "Charlotte",
+        "language_code": "fr"
       },
-      "prompt": "The mother gently opens the door wider; the child, seen from behind, takes a small step into the empty room and looks at the window; warm light, calm, stylized 3D animation. Faces stay hidden."
+      "sous_dossier": "voix-essais"
     },
     {
-      "plan": "p15-enfant-lit",
-      "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p15-enfant-lit-44.jpg",
-      "duration": 5,
-      "duree": 5,
-      "options": {
-        "duration": "5"
+      "id": "el-turbo-alice",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "Alice",
+        "language_code": "fr"
       },
-      "prompt": "The child, seen from behind, hugs the plush toy a little tighter and rocks gently; curtains move softly in warm light; peaceful, stylized 3D animation. Face stays hidden."
+      "sous_dossier": "voix-essais"
     },
     {
-      "plan": "p08-corniche",
-      "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
-      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p08-corniche-23.jpg",
-      "duree": 6,
-      "options": {
-        "duration": "6"
+      "id": "el-turbo-lily",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "Lily",
+        "language_code": "fr"
       },
-      "prompt": "Camera static. A few tiny pebbles and a thin stream of dust slowly fall from above the cave entrance and settle gently on the ground. Nothing else moves."
+      "sous_dossier": "voix-essais"
     },
     {
-      "plan": "p13-oasis",
-      "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
-      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p13-oasis-77.jpg",
-      "duree": 6,
-      "options": {
-        "duration": "6"
+      "id": "el-turbo-daniel",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "Daniel",
+        "language_code": "fr"
       },
-      "prompt": "Slow camera glide forward along the empty road; date palm fronds sway gently in a warm breeze; soft dust in the sunlight. Nothing else moves."
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "el-turbo-george",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "George",
+        "language_code": "fr"
+      },
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "el-turbo-brian",
+      "modele": "fal-ai/elevenlabs/tts/turbo-v2.5",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice": "Brian",
+        "language_code": "fr"
+      },
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "minimax-wise_woman",
+      "modele": "fal-ai/minimax/speech-02-hd",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice_setting": {
+          "voice_id": "Wise_Woman",
+          "speed": 0.95
+        },
+        "language_boost": "French"
+      },
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "minimax-calm_woman",
+      "modele": "fal-ai/minimax/speech-02-hd",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice_setting": {
+          "voice_id": "Calm_Woman",
+          "speed": 0.95
+        },
+        "language_boost": "French"
+      },
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "minimax-patient_man",
+      "modele": "fal-ai/minimax/speech-02-hd",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice_setting": {
+          "voice_id": "Patient_Man",
+          "speed": 0.95
+        },
+        "language_boost": "French"
+      },
+      "sous_dossier": "voix-essais"
+    },
+    {
+      "id": "minimax-deep_voice_man",
+      "modele": "fal-ai/minimax/speech-02-hd",
+      "entree": {
+        "text": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur. À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam.",
+        "voice_setting": {
+          "voice_id": "Deep_Voice_Man",
+          "speed": 0.95
+        },
+        "language_boost": "French"
+      },
+      "sous_dossier": "voix-essais"
     }
   ]
 }
