@@ -48,6 +48,43 @@ PARTIE2 = [
 ]
 
 
+# Les répliques coupées en deux plans : la coupure tombe dans le silence le plus proche de l'endroit
+# prévu (mis à l'échelle de la durée de la voix), pour que toute nouvelle voix se coupe au bon mot.
+# (coupure prévue, durée de la voix pour laquelle elle a été choisie)
+COUPURES = {'01': (2.3, 4.963), '10': (2.4, 4.833)}
+
+
+def duree_audio(f):
+    return float(subprocess.run(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
+                                capture_output=True, text=True).stdout.strip())
+
+
+def coupure(voix):
+    prevue, ancienne = COUPURES[voix]
+    f = VOIX / f'{voix}.mp3'
+    cible = prevue * duree_audio(f) / ancienne
+    log = subprocess.run(['ffmpeg', '-v', 'info', '-i', str(f), '-af', 'silencedetect=n=-35dB:d=0.18', '-f', 'null', '-'],
+                         capture_output=True, text=True).stderr
+    debuts = [float(x.split('silence_start: ')[1].split()[0]) for x in log.splitlines() if 'silence_start' in x]
+    fins = [float(x.split('silence_end: ')[1].split()[0]) for x in log.splitlines() if 'silence_end' in x]
+    milieux = [(a + b) / 2 for a, b in zip(debuts, fins)]
+    return round(min(milieux, key=lambda m: abs(m - cible)), 2) if milieux else round(cible, 2)
+
+
+def preparer(plans):
+    """Remplace les coupures prévues par les vraies, et allonge un plan si sa voix est plus longue."""
+    sortie = []
+    for typ, src, voix, debut, fin, duree, mvt, *reste in plans:
+        if voix in COUPURES:
+            c = coupure(voix)
+            debut = c if debut else 0
+            fin = c if fin else None
+        longueur = (fin if fin else duree_audio(VOIX / f'{voix}.mp3')) - debut
+        duree = round(max(duree, longueur + 0.15 + 0.4), 2)
+        sortie.append((typ, src, voix, debut, fin, duree, mvt, *reste))
+    return sortie
+
+
 def texte_filtre(texte, egal=False):
     if not texte:
         return ''
@@ -119,7 +156,7 @@ def main():
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '/tmp/hijra_pilote')
     out.mkdir(parents=True, exist_ok=True)
     parties = []
-    for nom, plans in (('partie1', PARTIE1), ('partie2', PARTIE2)):
+    for nom, plans in (('partie1', preparer(PARTIE1)), ('partie2', preparer(PARTIE2))):
         morceaux = []
         for i, pl in enumerate(plans):
             typ, src, voix, debut, fin, duree, mvt, *reste = pl
