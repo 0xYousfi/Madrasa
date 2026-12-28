@@ -125,7 +125,11 @@ jobs:
           set -o pipefail
           psql "$SUPABASE_DB_URL" -v ON_ERROR_STOP=1 -q -f supabase/tests/regles.sql 2>&1 | sed 's/^psql:[^ ]* //; s/^NOTICE:  //'
 
+      # Affichage seulement : il ne doit jamais faire échouer l'exécution. La liste des répétitions
+      # possibles parcourt toute la banque et dépasse le délai de Supabase quand la banque grossit.
       - name: Ce que contient la base
+        continue-on-error: true
+        timeout-minutes: 5
         env:
           SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
         run: |

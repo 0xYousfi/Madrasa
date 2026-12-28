@@ -375,3 +375,8 @@ Ordre de commande conseillé, pour ne pas payer de clip sur une image refusée :
 - [ ] La récitation `001002.mp3` est jouée entière, à vitesse 1,0, seule.
 - [ ] Les sous-titres des versets sont copiés de `traduction_fr/1.json` par le script, pas retapés.
 - [ ] Les voix : chaque réplique est égale au texte de la leçon (section 3) ; les mots arabes sont en écriture arabe ; Deep_Voice_Man, vitesse 1,0.
+
+
+## 10. Le mushaf (décision du 28 décembre)
+
+Le propriétaire veut que le mushaf soit reconnu comme le Coran, et non comme un simple livre. Plan 3 : l'image gardée (p03, graine 77), avec « القرآن الكريم » en or dans un médaillon et un double cadre doré, ajoutés par nos outils. Plan 4 (et plan 8) : la page d'al-Fatiha entièrement dessinée par nos outils, texte exact de `assets/quran/1.json`. L'image p04 de l'IA est écartée : ses fleurs en relief semblaient posées sur les pages, et ses pages étaient vides. Script : `tools/videos/fatiha_mushaf.py`. Règle pour tous les plans qui montrent le Coran : sur un pupitre ou une étagère, jamais par terre, rien dessus, aucun pied à côté, aucune écriture générée par l'IA, rien d'inconvenant autour.

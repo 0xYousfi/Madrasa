@@ -1,100 +1,37 @@
 {
  "etape": "images",
  "dossier": "essais/fal/fatiha",
- "note": "Vidéo al-Fatiha : les 9 images du storyboard validé (docs/conception/pilote-video/coran-al-fatiha.md), 3 graines chacune. Environ 0,40 $.",
+ "note": "Vidéo al-Fatiha : plans 1, 6 et 13 refaits, 2 graines (télévision, cadres et fenêtre au lieu du mur uni ; tapis de même taille). Environ 0,09 $. Le mushaf ouvert (plan 4) est dessiné par nos outils, pas par l'IA.",
  "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.8,
+ "plafond_passage_usd": 0.2,
  "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
  "plans": [
   {
    "id": "p01-salon-priere",
    "graines": [
-    61,
-    77,
-    90
+    5,
+    23
    ],
-   "prompt": "A cozy modern family living room in soft late-afternoon light, a plain cream wall without any frames, a prayer rug laid on the floor facing that wall. A father in a simple sweater and long trousers stands still on the prayer rug, seen only from behind at a distance, head slightly bowed, his arms in front of him hidden by his body. In the foreground, a 7-year-old child seen only from behind, back to the camera, face not visible, sits on a sofa and watches him quietly. A low wooden shelf near the window holds a closed book with a plain green cover on a carved wooden book stand.",
-   "eviter": "face, close-up face, text, letters, calligraphy, picture frames, mirror, television, second child, shoes on the rug"
-  },
-  {
-   "id": "p02-apres-priere",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "Same cozy living room with the plain cream wall, the prayer is over: a father in a simple sweater sits cross-legged on the prayer rug, seen from the side at a distance, face not detailed, turning gently toward the child; a 7-year-old child seen only from behind, back to the camera, kneels at the edge of the rug beside him, as if asking a question; warm late-afternoon light.",
-   "eviter": "close-up face, text, letters, calligraphy, picture frames, second child"
-  },
-  {
-   "id": "p03-livre-pupitre",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "A closed book with a plain deep green cloth cover without any marking, resting on a carved wooden folding book stand on a low wooden shelf by a window with a light curtain, soft warm late-afternoon light, quiet and respectful still life.",
-   "eviter": "text, letters, calligraphy, writing, title, emblem, logo, watermark"
-  },
-  {
-   "id": "p04-page-ornee",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "Top-down close view of an open old book resting on a carved wooden book stand, the right-hand page decorated with an ornate illuminated border of gold and soft floral patterns in lavender and deep violet, framing a large blank cream rectangle, the facing page softly out of focus, warm gentle light.",
-   "eviter": "text, letters, calligraphy, writing, script, numbers, logo, watermark"
-  },
-  {
-   "id": "p05-tapis-journee",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "An empty prayer rug laid on the wooden floor of a calm living room, facing a plain cream wall, a side window casting a warm patch of sunlight onto the floor near the rug, light curtain, peaceful still atmosphere.",
-   "eviter": "text, letters, calligraphy, picture frames, logo, watermark"
+   "prompt": "Cozy modern family living room in soft late-afternoon light, seen from behind a sofa. In the background, a bare plain cream wall, completely empty and smooth. A prayer rug lies on the floor facing that wall. A father in a simple beige sweater and long trousers stands still on the prayer rug, facing the wall, seen only from behind, his arms folded in front of his body and hidden by his back, head slightly bowed. In the foreground, a 7-year-old child seen only from behind, back to the camera, sits on the back of the sofa and watches him quietly. Warm light from a side window with a light curtain.",
+   "eviter": "face, close-up face, text, letters, calligraphy"
   },
   {
    "id": "p06-deux-tapis",
    "graines": [
-    61,
-    77,
-    90
+    5,
+    23
    ],
-   "prompt": "Two prayer rugs laid side by side on a wooden floor, a large one and a small child-size one, both facing a plain cream wall, seen from behind at the height of a child, warm soft light from a side window, calm and tender.",
+   "prompt": "Two prayer rugs laid side by side on a wooden floor, facing a bare plain cream wall: on the left a large adult-size prayer rug, on the right a much smaller child-size prayer rug, half its size, with the same pattern. Seen from behind at the height of a child, warm soft light from a side window, calm and tender, empty room.",
    "eviter": "text, letters, calligraphy, picture frames, logo, watermark, glowing light, halo"
-  },
-  {
-   "id": "p09-univers",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "Vast peaceful landscape in warm soft daylight: a calm sea, green hills, a forest, far mountains and a wide clear sky with a few soft clouds, everything in harmony, wide 16:9 view.",
-   "eviter": "text, letters, logo, watermark, sun rays, light beams, halo, glowing light, boats, buildings"
-  },
-  {
-   "id": "p11-allee-droite",
-   "graines": [
-    61,
-    77,
-    90
-   ],
-   "prompt": "A short straight garden alley of pale stone between two neat rows of green trees and flower beds, seen from its start at child height, ending in a soft green garden, peaceful warm morning light.",
-   "eviter": "text, letters, logo, watermark, gate, arch, stairs, glowing light, halo, sun rays"
   },
   {
    "id": "p13-cote-a-cote",
    "graines": [
-    61,
-    77,
-    90
+    5,
+    23
    ],
-   "prompt": "Same cozy living room with the plain cream wall in warm late-afternoon light: a father in a simple sweater stands on a large prayer rug, seen only from behind, his arms in front of him hidden by his body; beside him a 7-year-old child seen only from behind, back to the camera, face not visible, is stepping onto a small child-size prayer rug.",
-   "eviter": "face, close-up face, text, letters, calligraphy, picture frames, mirror, television, second child"
+   "prompt": "Cozy living room in warm late-afternoon light, a bare plain cream wall, completely empty and smooth. Two prayer rugs lie side by side facing the wall, a large one and a much smaller child-size one. A father in a simple beige sweater stands on the large rug, facing the wall, seen only from behind, his arms folded in front of his body and hidden by his back. Beside him, a 7-year-old child seen only from behind, back to the camera, steps onto the small rug.",
+   "eviter": "face, close-up face, text, letters, calligraphy"
   }
  ],
  "candidats_prix": []
