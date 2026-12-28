@@ -104,5 +104,32 @@ def etape_clips():
             print(f"  {c['modele']} : échec ({e})")
     print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
+
+def etape_voix():
+    v = CMD['voix']
+    p = fal.prix(v['modele']) or (0.1, '1000 characters')
+    total = 0.0
+    for l in v['lignes']:
+        for voix in [l.get('voix', v['voix'])]:
+            cout = p[0] * len(l['texte']) / 1000
+            if total + cout > PLAFOND_PASSAGE:
+                print('  voix : plafond du passage atteint, arrêt'); return
+            fal.verifier_budget(cout)
+            try:
+                rep = fal.generer(v['modele'], {'text': l['texte'], 'voice': voix})
+            except Exception as e:
+                print(f"  voix {voix} refusée ({e}) : voix par défaut")
+                rep = fal.generer(v['modele'], {'text': l['texte']})
+            url = (rep.get('audio') or {}).get('url') or rep.get('url')
+            fal.telecharger(url, SORTIE / 'voix' / f"{l['id']}.mp3")
+            fal.noter(v['modele'], len(l['texte']), 'caractères', cout, f"voix {l['id']} ({voix})")
+            total += cout
+            print(f"  voix {l['id']} ({voix}) {cout:.4f} $")
+    print(f'Voix : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
 if __name__ == '__main__':
-    {'images': etape_images, 'clips': etape_clips}[CMD['etape']]()
+    etapes = CMD['etape'] if isinstance(CMD['etape'], list) else [CMD['etape']]
+    for e in etapes:
+        print(f'— étape {e}')
+        {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix}[e]()

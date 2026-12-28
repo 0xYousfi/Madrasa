@@ -1,20 +1,132 @@
 {
-  "etape": "images",
-  "dossier": "essais/fal/hijra",
-  "note": "Pilote Hijra : la nuit (plan 5) refaite sans aucune mention de personne ni de lune, qui en faisaient apparaître. Environ 0,05 $.",
-  "modele_image": "fal-ai/flux/dev",
-  "plafond_passage_usd": 1,
-  "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
-  "plans": [
-    {
-      "id": "p05-nuit",
-      "graines": [
-        101,
-        117,
-        133
-      ],
-      "prompt": "Starry night sky full of small stars above smooth rolling dark blue sand dunes, wide panoramic desert landscape, deep indigo tones, a faint warm glow along the horizon, calm and peaceful."
-    }
+  "etape": [
+    "voix",
+    "clips"
   ],
-  "candidats_prix": []
+  "dossier": "essais/fal/hijra",
+  "plafond_passage_usd": 1.6,
+  "note": "Pilote Hijra : voix provisoire ElevenLabs (13 répliques, la question et ses réponses, 2 voix d'essai) et 4 clips (Kling : Maman et la porte, l'enfant sur son lit ; Hailuo : cailloux devant la grotte, palmes de l'oasis). Environ 1,35 $.",
+  "voix": {
+    "modele": "fal-ai/elevenlabs/tts/multilingual-v2",
+    "voix": "Rachel",
+    "lignes": [
+      {
+        "id": "01",
+        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur."
+      },
+      {
+        "id": "02",
+        "texte": "À La Mecque, les Kouraïch voulaient faire du mal au Prophète salla Llahou alayhi wa sallam."
+      },
+      {
+        "id": "03",
+        "texte": "Allah lui a permis de partir à Médine."
+      },
+      {
+        "id": "04",
+        "texte": "Il est parti la nuit, avec son ami Abou Bakr."
+      },
+      {
+        "id": "05",
+        "texte": "Ils se sont cachés dans une grotte, la grotte de Thaour."
+      },
+      {
+        "id": "06",
+        "texte": "Les Kouraïch les cherchaient partout !"
+      },
+      {
+        "id": "07",
+        "texte": "Ils sont arrivés juste au-dessus de la grotte."
+      },
+      {
+        "id": "08",
+        "texte": "Abou Bakr a dit : s'ils regardent sous leurs pieds, ils nous verront !"
+      },
+      {
+        "id": "09",
+        "texte": "Le Prophète salla Llahou alayhi wa sallam a répondu : que penses-tu de deux, quand Allah est le troisième ?"
+      },
+      {
+        "id": "10",
+        "texte": "Ne t’afflige pas, car Allah est avec nous. Cela veut dire : ne sois pas triste."
+      },
+      {
+        "id": "11",
+        "texte": "Puis ils sont arrivés à Médine."
+      },
+      {
+        "id": "12",
+        "texte": "Les gens de Médine étaient fous de joie !"
+      },
+      {
+        "id": "13",
+        "texte": "Quand Allah est avec moi, je n'ai rien à craindre."
+      },
+      {
+        "id": "q",
+        "texte": "Ils sont deux dans la grotte. Mais qui est avec eux ?"
+      },
+      {
+        "id": "q-allah",
+        "texte": "Allah"
+      },
+      {
+        "id": "q-qouraych",
+        "texte": "Les Kouraïch"
+      },
+      {
+        "id": "essai-george",
+        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
+        "voix": "George"
+      },
+      {
+        "id": "essai-charlotte",
+        "texte": "Ta famille déménage dans une nouvelle ville. Tout est nouveau, et ça fait un peu peur.",
+        "voix": "Charlotte"
+      }
+    ]
+  },
+  "clips": [
+    {
+      "plan": "p02-maman-porte",
+      "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p02-maman-porte-19.jpg",
+      "duree": 5,
+      "options": {
+        "duration": "5"
+      },
+      "prompt": "The mother gently opens the door wider; the child, seen from behind, takes a small step into the empty room and looks at the window; warm light, calm, stylized 3D animation. Faces stay hidden."
+    },
+    {
+      "plan": "p15-enfant-lit",
+      "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p15-enfant-lit-44.jpg",
+      "duration": 5,
+      "duree": 5,
+      "options": {
+        "duration": "5"
+      },
+      "prompt": "The child, seen from behind, hugs the plush toy a little tighter and rocks gently; curtains move softly in warm light; peaceful, stylized 3D animation. Face stays hidden."
+    },
+    {
+      "plan": "p08-corniche",
+      "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p08-corniche-23.jpg",
+      "duree": 6,
+      "options": {
+        "duration": "6"
+      },
+      "prompt": "Camera static. A few tiny pebbles and a thin stream of dust slowly fall from above the cave entrance and settle gently on the ground. Nothing else moves."
+    },
+    {
+      "plan": "p13-oasis",
+      "modele": "fal-ai/minimax/hailuo-02/standard/image-to-video",
+      "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/hijra/images/p13-oasis-77.jpg",
+      "duree": 6,
+      "options": {
+        "duration": "6"
+      },
+      "prompt": "Slow camera glide forward along the empty road; date palm fronds sway gently in a warm breeze; soft dust in the sunlight. Nothing else moves."
+    }
+  ]
 }

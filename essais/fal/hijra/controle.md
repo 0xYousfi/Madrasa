@@ -16,3 +16,5 @@ Gardées : p03-vallee-61, p10-immense-61, p11-apaise-90 (grotte vue de l'extéri
 Retirées : les autres (silhouettes, lune ou croissant, traces de pas, vue trop proche de l'intérieur).
 
 **Leçon retenue pour toutes les vidéos :** écrire « aucune personne » dans le prompt fait souvent apparaître… une personne. Les prompts des plans sans personne décrivent seulement le paysage, sans mentionner les gens ni la lune, et évitent les mots « chemin qui s'éloigne » (qui appellent un marcheur). Chaque image reste contrôlée avant d'être animée.
+
+Troisième passage : la nuit — p05-nuit-101 gardée (aucune personne, aucune lune) ; 117 (lueur d'aube) et 133 retirées.
