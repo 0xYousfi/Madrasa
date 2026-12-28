@@ -32,6 +32,7 @@ Une leçon suit toujours le même chemin : **une situation du quotidien → l'hi
 | `mission` | oui | L'action concrète à faire dans la vraie vie. |
 | `parent_tip` | oui | Une idée pour que le parent prolonge la discussion. |
 | `video` | non | Vidéo de la leçon, à la place de l'illustration : `web/videos/<video>.mp4` et son image `web/videos/<video>.jpg` (voir `tools/videos/LISEZMOI.md`). |
+| `pause_question` | non | Récits : la question posée au milieu de la vidéo (décisions des 21 et 28 décembre 2026). `t` : l'instant de l'arrêt en secondes ; `image` : l'image figée exacte à cet instant (`web/videos/`) ; `contexte` (facultatif) : la petite ligne au-dessus ; `prompt` : la question, courte (10 mots au plus) ; `dit` : ce que dit la voix ; `choices` : 2 ou 3 réponses `{text, lecture?, correct, feedback}`, une seule bonne ; une réponse en arabe est écrite en arabe, avec sa `lecture` en lettres latines. Voix en ligne : `questions/<video>-p-q.mp3`, `-p-c1.mp3`, `-p-r1.mp3`… La suite du récit donne la réponse : pas de point, pas de deuxième essai. |
 | `surah` | non | Leçons de Coran : numéro de la sourate (ex. `112`). L'appli affiche alors la sourate en arabe, et chaque verset se touche pour l'écouter. Le texte vient de `assets/quran/<numéro>.json` (voir `docs/coran-texte-et-audio.md`). |
 
 ## Règles de contenu

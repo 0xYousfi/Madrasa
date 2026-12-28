@@ -1,6 +1,27 @@
 {
   "id": "sira-hijra",
-  "video": "sira-hijra",
+  "video": "sira-hijra-v2",
+  "pause_question": {
+    "t": 33.1,
+    "image": "sira-hijra-v2-pause.jpg",
+    "contexte": "Les Qouraych sont juste au-dessus…",
+    "prompt": "Qui est avec eux dans la grotte ?",
+    "dit": "Les Qouraych sont juste au-dessus de la grotte. Ils sont deux, cachés dedans. Qui est avec eux ?",
+    "choices": [
+      {
+        "text": "الله",
+        "lecture": "Allah",
+        "correct": true,
+        "feedback": "Oui ! Écoute ce que le Prophète ﷺ a répondu…"
+      },
+      {
+        "text": "قُرَيْش",
+        "lecture": "Qouraych",
+        "correct": false,
+        "feedback": "Les Qouraych sont au-dessus, pas avec eux. Écoute ce que le Prophète ﷺ a répondu…"
+      }
+    ]
+  },
   "universe": "sira",
   "order": 12,
   "age_group": "6-7",

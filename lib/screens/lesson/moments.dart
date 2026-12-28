@@ -29,26 +29,38 @@ extension _Moments on _LessonViewState {
             boxShadow: [BoxShadow(color: universe.fg.withValues(alpha: 0.18), offset: const Offset(0, 8))],
           ),
           child: lesson.video != null
-              ? LessonVideo(id: lesson.video!)
+              ? LessonVideo(id: lesson.video!, pause: lesson.pauseQuestion, onPause: _enPause)
               : LessonIllustration(name: lesson.illustration, alt: lesson.illustrationAlt),
         ),
         const SizedBox(height: 18),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            ListenButton(text: '${lesson.situation} ${lesson.story}', rond: universe.fg),
-            const SizedBox(width: 14),
-            Expanded(child: Text(lesson.situation, style: bodyStyle(18, weight: FontWeight.w800, height: 1.3))),
-          ],
-        ),
-        const SizedBox(height: 10),
-        Align(
-          alignment: Alignment.centerLeft,
-          child: TextButton.icon(
-            onPressed: () => _histoireEntiere(context, lesson),
-            icon: const Icon(Icons.notes_rounded, color: AppColors.muted),
-            label: Text('Lire toute l\'histoire (avec Papa ou Maman)',
-                style: bodyStyle(14, weight: FontWeight.w700, color: AppColors.muted)),
+        IgnorePointer(
+          ignoring: _pauseVideo,
+          child: AnimatedOpacity(
+            opacity: _pauseVideo ? 0.3 : 1,
+            duration: const Duration(milliseconds: 400),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    ListenButton(text: '${lesson.situation} ${lesson.story}', rond: universe.fg),
+                    const SizedBox(width: 14),
+                    Expanded(child: Text(lesson.situation, style: bodyStyle(18, weight: FontWeight.w800, height: 1.3))),
+                  ],
+                ),
+                const SizedBox(height: 10),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton.icon(
+                    onPressed: () => _histoireEntiere(context, lesson),
+                    icon: const Icon(Icons.notes_rounded, color: AppColors.muted),
+                    label: Text('Lire toute l\'histoire (avec Papa ou Maman)',
+                        style: bodyStyle(14, weight: FontWeight.w700, color: AppColors.muted)),
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ],

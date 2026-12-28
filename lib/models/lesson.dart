@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 
+import 'pause_question.dart';
 import 'profiles.dart';
 import '../content/contenu.dart';
 
@@ -141,6 +142,7 @@ class Lesson {
     required this.rawParentTip,
     this.surah,
     this.video,
+    this.pauseQuestion,
     this.revision = const [],
   });
 
@@ -172,6 +174,9 @@ class Lesson {
 
   /// Vidéo de la leçon (`web/videos/<video>.mp4` et `.jpg`), à la place de l'illustration.
   final String? video;
+
+  /// La question posée au milieu de la vidéo (récits), sinon null.
+  final PauseQuestion? pauseQuestion;
 
   /// Les questions de révision, plus difficiles que la question de la leçon
   /// (« Je me souviens », models/revision_questions.dart). Format : docs/format-lecon.md.
@@ -210,6 +215,9 @@ class Lesson {
       rawParentTip: j['parent_tip'] as String,
       surah: j['surah'] as int?,
       video: j['video'] as String?,
+      pauseQuestion: j['pause_question'] == null
+          ? null
+          : PauseQuestion.fromJson(j['pause_question'] as Map<String, dynamic>),
       revision: [
         for (final (i, r) in ((j['revision'] as List?) ?? const []).indexed)
           RevisionQuestion.fromJson(r as Map<String, dynamic>, i + 1),

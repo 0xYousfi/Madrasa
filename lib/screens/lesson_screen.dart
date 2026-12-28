@@ -116,6 +116,13 @@ class _LessonViewState extends State<_LessonView> {
 
   late bool _porte = widget.porte;
 
+  /// La vidéo est arrêtée sur sa question : le reste de l'écran s'efface et ne se touche plus.
+  bool _pauseVideo = false;
+
+  void _enPause(bool p) {
+    if (mounted && p != _pauseVideo) setState(() => _pauseVideo = p);
+  }
+
   Lesson get lesson => widget.lesson;
 
   @override
@@ -210,7 +217,15 @@ class _LessonViewState extends State<_LessonView> {
               ),
             ),
           ),
-          if (bas != null) Padding(padding: const EdgeInsets.fromLTRB(18, 4, 18, 16), child: bas),
+          if (bas != null)
+            IgnorePointer(
+              ignoring: _pauseVideo,
+              child: AnimatedOpacity(
+                opacity: _pauseVideo ? 0.3 : 1,
+                duration: const Duration(milliseconds: 400),
+                child: Padding(padding: const EdgeInsets.fromLTRB(18, 4, 18, 16), child: bas),
+              ),
+            ),
         ],
       ),
     );

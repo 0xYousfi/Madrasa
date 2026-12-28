@@ -2,8 +2,11 @@
 
     python3 tools/videos/hijra_pilote.py [dossier_sortie]
 
-Produit partie1.mp4 (jusqu'à la question), partie2.mp4 (après), et apercu.mp4 (les deux parties
-avec la carte de la question au milieu, pour regarder la vidéo d'un trait). 1280×720, 30 i/s.
+Produit partie1.mp4 (jusqu'à la question), partie2.mp4 (après), puis la vidéo unique de l'appli
+sira-hijra-v2.mp4 (les deux parties bout à bout), son affiche sira-hijra-v2.jpg et l'image figée de la
+question sira-hijra-v2-pause.jpg (la dernière image de la partie 1). 1280×720, 30 i/s.
+La question n'est plus dessinée dans la vidéo : l'appli la pose sur l'image figée, à la fin de la
+partie 1 (`pause_question.t` dans assets/lessons/sira-hijra.json : la durée de partie1.mp4).
 Les plans fixes sont animés ici (mouvement de caméra lent, sans à-coups) ; les clips viennent de fal.ai.
 """
 import subprocess
@@ -104,24 +107,6 @@ def plan_clip(src, duree, voix, debut, fin, texte, sortie):
                     '-c:a', 'aac', '-b:a', '128k', '-r', str(FPS), str(sortie)], check=True)
 
 
-def carte_question(sortie):
-    """Carte de la question (aperçu seulement : dans l'appli, c'est l'écran de question qui la montre)."""
-    duree = 7.0
-    q = 'Ils sont deux dans la grotte.|Mais qui est avec eux ?'.split('|')
-    f = [f"drawtext=fontfile={POLICE}:text='{l}':fontsize=48:fontcolor=0x1F4E8C:x=(w-text_w)/2:y={170 + i * 70}"
-         for i, l in enumerate(q)]
-    for i, (rep, debut) in enumerate([('Allah', 3.4), ('Les Qouraych', 4.9)]):
-        f.append(f"drawtext=fontfile={POLICE}:text='{rep}':fontsize=40:fontcolor=white:x={300 + i * 420}:y=450:"
-                 f"box=1:boxcolor=0x1F4E8C:boxborderw=26:enable='gte(t,{debut})'")
-    a = ('[1:a]adelay=300|300[q];[2:a]adelay=3400|3400[r1];[3:a]adelay=4900|4900[r2];'
-         f'[q][r1][r2]amix=inputs=3:normalize=0,apad,atrim=end={duree},aformat=sample_rates=44100:channel_layouts=stereo[a]')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', f'color=c=0xE1EEFF:s={W}x{HT}:r={FPS}:d={duree}',
-                    '-i', str(VOIX / 'q.mp3'), '-i', str(VOIX / 'q-allah.mp3'), '-i', str(VOIX / 'q-qouraych.mp3'),
-                    '-filter_complex', f"[0:v]{','.join(f)},format=yuv420p[v];{a}", '-map', '[v]', '-map', '[a]',
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '128k',
-                    '-r', str(FPS), str(sortie)], check=True)
-
-
 def assembler(morceaux, sortie):
     liste = sortie.with_suffix('.txt')
     liste.write_text(''.join(f"file '{m}'\n" for m in morceaux))
@@ -147,9 +132,16 @@ def main():
             morceaux.append(m)
         assembler(morceaux, out / f'{nom}.mp4')
         parties.append(out / f'{nom}.mp4')
-    carte_question(out / 'question.mp4')
-    assembler([parties[0], out / 'question.mp4', parties[1]], out / 'apercu.mp4')
-    print('\n'.join(str(p) for p in [*parties, out / 'apercu.mp4']))
+    video = out / 'sira-hijra-v2.mp4'
+    assembler(parties, video)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-0.05', '-i', str(parties[0]), '-frames:v', '1',
+                    '-q:v', '3', str(out / 'sira-hijra-v2-pause.jpg')], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '4', '-i', str(parties[0]), '-frames:v', '1',
+                    '-q:v', '4', str(out / 'sira-hijra-v2.jpg')], check=True)
+    duree = subprocess.run(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0',
+                            str(parties[0])], capture_output=True, text=True).stdout.strip()
+    print(f'pause_question.t = {float(duree):.2f} (durée de la partie 1)')
+    print('\n'.join(str(p) for p in [*parties, video]))
 
 
 if __name__ == '__main__':

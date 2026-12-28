@@ -4,7 +4,9 @@ import 'package:video_player/video_player.dart';
 
 import '../theme.dart';
 import '../content/contenu.dart';
+import '../models/pause_question.dart';
 import 'ecoute.dart';
+import 'pause_question.dart';
 
 /// Adresse d'un fichier de `web/videos/`, publié avec le site (hébergé sur GitHub Pages).
 /// Sur le web, l'adresse est relative au site ; sur téléphone, c'est l'adresse complète.
@@ -15,11 +17,23 @@ Uri videoUri(String file) => Contenu.media(file);
 /// Pause : un bouton ⏸ toujours visible pendant la lecture (à moitié effacé quand la souris n'est pas
 /// sur la vidéo), ou un toucher n'importe où sur l'image
 /// (une couche transparente posée au-dessus, car sur le web la vidéo ne reçoit pas les touchers).
+///
+/// Récits : avec [pause], la vidéo s'arrête sur sa question (une seule fois par séance). Sur le web,
+/// on ne peut ni flouter ni recouvrir proprement la vidéo, et l'instant exact de l'arrêt n'est connu
+/// qu'à 200 ms près : la lecture s'arrête juste avant `pause.t`, l'image figée exacte se pose dessus
+/// ([PauseQuestionOverlay]), puis la vidéo reprend à `pause.t`. Une marque ⏸ sur la barre de lecture
+/// annonce l'arrêt dès le début.
 class LessonVideo extends StatefulWidget {
-  const LessonVideo({super.key, required this.id});
+  const LessonVideo({super.key, required this.id, this.pause, this.onPause});
 
   /// Nom des fichiers, sans extension : `web/videos/<id>.mp4` et `web/videos/<id>.jpg`.
   final String id;
+
+  /// La question du milieu de la vidéo, sinon null.
+  final PauseQuestion? pause;
+
+  /// Prévenu quand la vidéo s'arrête sur sa question (true) et quand elle repart (false).
+  final ValueChanged<bool>? onPause;
 
   @override
   State<LessonVideo> createState() => _LessonVideoState();
@@ -33,6 +47,10 @@ class _LessonVideoState extends State<LessonVideo> {
   /// La souris est sur la vidéo : le bouton pause est net ; sinon il s'efface à moitié.
   bool _hover = false;
 
+  /// La question est à l'écran / a déjà été posée pendant cette séance.
+  bool _enPause = false;
+  bool _posee = false;
+
   @override
   void dispose() {
     Ecoute.lacher(this);
@@ -41,7 +59,38 @@ class _LessonVideoState extends State<LessonVideo> {
   }
 
   void _refresh() {
+    _surveiller();
     if (mounted) setState(() {});
+  }
+
+  /// Arrête la vidéo juste avant sa question (le lecteur web ne donne la position qu'à ~200 ms près).
+  void _surveiller() {
+    final p = widget.pause;
+    final c = _controller;
+    if (p == null || c == null || _posee || _enPause || !c.value.isPlaying) return;
+    final ici = c.value.position;
+    final avant = p.moment - const Duration(milliseconds: 250);
+    // Seulement en lisant jusqu'à la question : pas si l'on a sauté plus loin avec la barre.
+    if (ici >= avant && ici < p.moment + const Duration(milliseconds: 1500)) {
+      _posee = true;
+      _enPause = true;
+      c.pause();
+      widget.onPause?.call(true);
+    }
+  }
+
+  void _reprendre() {
+    final c = _controller;
+    final p = widget.pause;
+    if (!mounted) return;
+    setState(() => _enPause = false);
+    widget.onPause?.call(false);
+    if (c == null || p == null) return;
+    c.seekTo(p.moment).then((_) {
+      if (!mounted) return;
+      Ecoute.prendre(this, () => _controller?.pause());
+      c.play();
+    });
   }
 
   Future<void> _start() async {
@@ -53,6 +102,11 @@ class _LessonVideoState extends State<LessonVideo> {
     try {
       await controller.initialize();
       controller.addListener(_refresh);
+      // L'image figée de la question se charge pendant la lecture, pour être prête à l'arrêt.
+      final p = widget.pause;
+      if (p != null && mounted) {
+        precacheImage(NetworkImage(videoUri(p.image).toString()), context).catchError((_) {});
+      }
       Ecoute.prendre(this, () => _controller?.pause());
       await controller.play();
       if (!mounted) {
@@ -76,7 +130,7 @@ class _LessonVideoState extends State<LessonVideo> {
 
   void _toggle() {
     final c = _controller;
-    if (c == null) return;
+    if (c == null || _enPause) return;
     if (c.value.isPlaying) {
       c.pause();
     } else {
@@ -106,7 +160,7 @@ class _LessonVideoState extends State<LessonVideo> {
               fit: BoxFit.cover,
               errorBuilder: (_, __, ___) => Container(color: AppColors.tealBg),
             ),
-          if (ready)
+          if (ready && !_enPause)
             Positioned.fill(
               child: GestureDetector(
                 behavior: HitTestBehavior.opaque,
@@ -114,7 +168,7 @@ class _LessonVideoState extends State<LessonVideo> {
                 child: const SizedBox.expand(),
               ),
             ),
-          if (ready && c!.value.isPlaying)
+          if (ready && c!.value.isPlaying && !_enPause)
             Positioned(
               left: 10,
               bottom: 14,
@@ -140,7 +194,7 @@ class _LessonVideoState extends State<LessonVideo> {
               ),
               ),
             ),
-          if (!ready || !c!.value.isPlaying)
+          if (!_enPause && (!ready || !c!.value.isPlaying))
             Center(
               child: _loading
                   ? const CircularProgressIndicator(color: Colors.white)
@@ -177,6 +231,10 @@ class _LessonVideoState extends State<LessonVideo> {
                     style: bodyStyle(13, color: AppColors.sunInk)),
               ),
             ),
+          if (_enPause)
+            Positioned.fill(
+              child: PauseQuestionOverlay(question: widget.pause!, video: widget.id, onFini: _reprendre),
+            ),
           if (ready)
             Positioned(
               left: 0,
@@ -184,7 +242,7 @@ class _LessonVideoState extends State<LessonVideo> {
               bottom: 0,
               child: VideoProgressIndicator(
                 c!,
-                allowScrubbing: true,
+                allowScrubbing: !_enPause,
                 colors: const VideoProgressColors(
                   playedColor: AppColors.sun,
                   bufferedColor: Color(0x66FFFFFF),
@@ -192,8 +250,41 @@ class _LessonVideoState extends State<LessonVideo> {
                 ),
               ),
             ),
+          if (ready && widget.pause != null && c!.value.duration > Duration.zero)
+            _marque(c!.value.duration),
         ],
       ),
+      ),
+    );
+  }
+
+  /// La marque ⏸ sur la barre de lecture, à l'endroit de la question (miel une fois posée).
+  Widget _marque(Duration duree) {
+    final f = (widget.pause!.moment.inMilliseconds / duree.inMilliseconds).clamp(0.0, 1.0);
+    return Positioned.fill(
+      child: IgnorePointer(
+        child: LayoutBuilder(
+          builder: (_, box) => Stack(
+            children: [
+              Positioned(
+                left: box.maxWidth * f - 9,
+                bottom: 0,
+                child: Container(
+                  width: 18,
+                  height: 18,
+                  decoration: BoxDecoration(
+                    color: _posee && !_enPause ? AppColors.sun : const Color(0xFF1F4E8C),
+                    shape: BoxShape.circle,
+                    border: Border.all(color: const Color(0xFFFFF6E8), width: 2),
+                  ),
+                  child: _posee && !_enPause
+                      ? null
+                      : const Icon(Icons.pause_rounded, size: 11, color: Color(0xFFFFF6E8)),
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
     );
   }

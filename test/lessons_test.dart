@@ -175,6 +175,21 @@ void main() {
         expect(File('web/videos/$video.jpg').existsSync(), isTrue, reason: '$video.jpg');
       });
 
+      test('la question du milieu de la vidéo est bien formée', () {
+        final p = lesson.pauseQuestion;
+        if (p == null) return;
+        expect(raw['video'], isNotNull, reason: 'pause_question sans vidéo');
+        expect(File('web/videos/${p.image}').existsSync(), isTrue, reason: p.image);
+        expect(p.choices.length, inInclusiveRange(2, 3));
+        expect(p.choices.where((c) => c.correct).length, 1, reason: 'une seule bonne réponse');
+        for (final c in p.choices) {
+          expect(c.feedback.trim(), isNotEmpty);
+          // Une réponse en arabe est écrite en arabe, avec sa lecture dessous.
+          if (c.arabe) expect(c.lecture, isNotNull, reason: '${c.text} : lecture manquante');
+        }
+        expect(p.prompt.split(RegExp(r'\s+')).length, lessThanOrEqualTo(10), reason: 'question trop longue pour l\'image');
+      });
+
       test('le gras (**) est bien fermé', () {
         expect('**'.allMatches(lesson.story).length.isEven, isTrue);
       });
