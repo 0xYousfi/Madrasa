@@ -1,60 +1,19 @@
 {
   "etape": "images",
   "dossier": "essais/fal/hijra",
-  "note": "Pilote Hijra : nouvelle génération de 5 plans refusés au contrôle Sources (silhouettes au loin, vue de l'intérieur de la grotte, lumière au sol). Environ 0,22 $.",
+  "note": "Pilote Hijra : la nuit (plan 5) refaite sans aucune mention de personne ni de lune, qui en faisaient apparaître. Environ 0,05 $.",
   "modele_image": "fal-ai/flux/dev",
   "plafond_passage_usd": 1,
   "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
   "plans": [
     {
-      "id": "p03-vallee",
-      "graines": [
-        61,
-        77,
-        90
-      ],
-      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Wide view from a rocky hillside over an ancient small desert town of flat-roofed earthen houses in a narrow valley between rose ochre mountains, totally empty streets, quiet and still, soft late golden light, sun not visible, no tall building, no temple.",
-      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
-    },
-    {
       "id": "p05-nuit",
       "graines": [
-        61,
-        77,
-        90
+        101,
+        117,
+        133
       ],
-      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Night desert landscape: dark blue rolling hills under a calm starry sky, no moon, no light source on the ground, smooth untouched sand with no tracks, peaceful deep indigo tones with a faint warm glow on the sand.",
-      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
-    },
-    {
-      "id": "p10-immense",
-      "graines": [
-        61,
-        77,
-        90
-      ],
-      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Very wide calm view of a vast rocky desert mountain range seen from far away, a tiny dark cave opening in the side of one mountain, smooth untouched sand in the foreground, immense peaceful space, soft warm even light, plain pale sky.",
-      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
-    },
-    {
-      "id": "p11-apaise",
-      "graines": [
-        61,
-        77,
-        90
-      ],
-      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. Exterior view from outside and below, at a distance: a small dark cave opening in a rocky mountainside, calm, dust settled, the rock ledge above it empty and smooth, soft warm light, gentle reassuring atmosphere. The camera is outside the cave, never inside.",
-      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
-    },
-    {
-      "id": "p13-oasis",
-      "graines": [
-        61,
-        77,
-        90
-      ],
-      "prompt": "A completely deserted landscape with absolutely no living beings: no person, no tiny figure in the distance, no walker, no animal. A wide sandy road arriving at a lush oasis town, rows of tall date palms and low flat-roofed earthen houses, no dome, no tower, totally empty road with no tracks, welcoming view, soft warm light, green and gold tones.",
-      "eviter": "person, people, tiny figure, silhouette, walker, child, animal, footprints, tracks, moon, dome, tower, light inside cave, view from inside a cave"
+      "prompt": "Starry night sky full of small stars above smooth rolling dark blue sand dunes, wide panoramic desert landscape, deep indigo tones, a faint warm glow along the horizon, calm and peaceful."
     }
   ],
   "candidats_prix": []
