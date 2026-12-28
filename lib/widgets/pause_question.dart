@@ -11,6 +11,7 @@ import 'lesson_video.dart' show videoUri;
 import 'voix.dart';
 
 part 'pause_question_dessin.dart';
+part 'pause_question_textes.dart';
 
 /// La pause-question d'une vidéo de récit, « comme au cinéma » (maquettes du 28 décembre 2026,
 /// direction C v2) : l'image figée reste nette, la lumière baisse vers un brun chaud (jamais du noir),
@@ -36,9 +37,13 @@ class PauseQuestionOverlay extends StatefulWidget {
 }
 
 class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with TickerProviderStateMixin {
-  /// L'apparition : la lumière baisse, la question glisse, les boutons montent.
+  /// L'apparition : la lumière baisse, la question glisse.
   late final AnimationController _entree =
-      AnimationController(vsync: this, duration: const Duration(milliseconds: 1100))..forward();
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 700))..forward();
+
+  /// Les boutons montent seulement après la question lue, et un temps de silence.
+  late final AnimationController _boutons =
+      AnimationController(vsync: this, duration: const Duration(milliseconds: 800));
 
   /// L'image respire à peine (zoom de 1,00 à 1,03), pour ne pas sembler « morte ».
   late final AnimationController _souffle =
@@ -61,10 +66,8 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
 
   PauseQuestion get q => widget.question;
 
-  List<String> get _lecture => [
-        PauseQuestion.voixQuestion(widget.video),
-        for (var i = 0; i < q.choices.length; i++) PauseQuestion.voixReponse(widget.video, q.choices[i].rang),
-      ];
+  /// Chaque lecture a son numéro : relire (haut-parleur) arrête la lecture en cours.
+  int _lecture = 0;
 
   @override
   void initState() {
@@ -82,6 +85,7 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
     _reprise?.cancel();
     Voix.arreter();
     _entree.dispose();
+    _boutons.dispose();
     _souffle.dispose();
     _grains.dispose();
     _anneau.dispose();
@@ -89,11 +93,35 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
     super.dispose();
   }
 
+  /// La question, un temps de silence, puis chaque réponse, montrée pendant qu'elle est lue.
   Future<void> _lire({bool premiere = false}) async {
-    await Voix.jouer(_lecture, quand: (i) {
-      if (mounted && _choisi == null) setState(() => _lu = i > 0 ? i - 1 : null);
-    });
-    if (!mounted || _choisi != null || _fini) return;
+    final jeton = ++_lecture;
+    bool vivant() => mounted && _choisi == null && !_fini && jeton == _lecture;
+    if (_lu != null) setState(() => _lu = null);
+    // La question (au moins le temps de la lire des yeux, si la voix manque).
+    await Future.wait([
+      Voix.jouer([PauseQuestion.voixQuestion(widget.video)]),
+      Future.delayed(const Duration(milliseconds: 1800)),
+    ]);
+    if (!vivant()) return;
+    await Future.delayed(const Duration(milliseconds: 1000));
+    if (!vivant()) return;
+    if (!_boutons.isCompleted) {
+      setState(() {});
+      await _boutons.forward();
+      if (!vivant()) return;
+    }
+    for (var i = 0; i < q.choices.length; i++) {
+      setState(() => _lu = i);
+      await Future.wait([
+        Voix.jouer([PauseQuestion.voixReponse(widget.video, q.choices[i].rang)]),
+        Future.delayed(const Duration(milliseconds: 1100)),
+      ]);
+      if (!vivant()) return;
+      await Future.delayed(const Duration(milliseconds: 450));
+      if (!vivant()) return;
+    }
+    setState(() => _lu = null);
     if (premiere) {
       // Pas de réponse : un seul rappel après 10 s, puis la vidéo reprend 15 s plus tard.
       _rappel = Timer(const Duration(seconds: 10), () {
@@ -141,7 +169,7 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
 
   _Etat _etat(int i) {
     final c = _choisi;
-    if (c == null) return _lu == i ? _Etat.lu : _Etat.libre;
+    if (c == null) return _lu == null ? _Etat.libre : (_lu == i ? _Etat.lu : _Etat.retrait);
     if (i == c) return q.choices[i].correct ? _Etat.juste : _Etat.faux;
     // L'autre bouton : la bonne réponse s'éclaire quand on s'est trompé ; sinon il s'efface.
     return q.choices[i].correct ? _Etat.juste : _Etat.efface;
@@ -167,7 +195,7 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
           ),
           // La lumière baisse vers un brun chaud, plus fort en haut et en bas (là où l'on écrit).
           FadeTransition(
-            opacity: CurvedAnimation(parent: _entree, curve: const Interval(0, 0.36, curve: Curves.easeOut)),
+            opacity: CurvedAnimation(parent: _entree, curve: const Interval(0, 0.6, curve: Curves.easeOut)),
             child: const DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
@@ -185,8 +213,8 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
             right: 150 * k,
             top: 26 * k,
             child: _apparition(
-              from: 0.25,
-              to: 0.55,
+              from: 0.35,
+              to: 1,
               dy: -0.25,
               child: AnimatedSwitcher(
                 duration: const Duration(milliseconds: 300),
@@ -198,7 +226,7 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
           Positioned(
             left: 34 * k,
             top: 34 * k,
-            child: _apparition(from: 0.25, to: 0.55, child: _rond(k)),
+            child: _apparition(from: 0.35, to: 1, child: _rond(k)),
           ),
           // Les deux réponses, en bas, sous les pouces.
           Positioned(
@@ -206,14 +234,18 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
             right: 150 * k,
             bottom: 44 * k,
             height: 246 * k,
-            child: Row(
+            // Pas de toucher avant que les boutons soient là.
+            child: IgnorePointer(
+              ignoring: _boutons.isDismissed,
+              child: Row(
               children: [
                 for (var i = 0; i < q.choices.length; i++) ...[
                   if (i > 0) SizedBox(width: 60 * k),
                   Expanded(
                     child: _apparition(
-                      from: 0.5 + 0.14 * i,
-                      to: 0.86 + 0.14 * i,
+                      parent: _boutons,
+                      from: 0.3 * i,
+                      to: 0.7 + 0.3 * i,
                       dy: 0.35,
                       rebond: true,
                       child: _Bouton(
@@ -229,6 +261,7 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
                   ),
                 ],
               ],
+            ),
             ),
           ),
           // Les grains dorés au-dessus de la bonne réponse.
@@ -253,12 +286,19 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
   }
 
   /// Fondu et petit glissement (ou montée avec rebond) entre [from] et [to] de l'apparition.
-  Widget _apparition({required double from, required double to, double dy = 0, bool rebond = false, required Widget child}) {
+  Widget _apparition(
+      {AnimationController? parent,
+      required double from,
+      required double to,
+      double dy = 0,
+      bool rebond = false,
+      required Widget child}) {
+    final source = parent ?? _entree;
     final intervalle = Interval(from.clamp(0.0, 1.0), to.clamp(0.0, 1.0));
-    final fondu = CurvedAnimation(parent: _entree, curve: intervalle);
+    final fondu = CurvedAnimation(parent: source, curve: intervalle);
     // Le rebond dépasse 1 : il sert au mouvement, jamais à l'opacité.
     final mouvement = CurvedAnimation(
-        parent: _entree,
+        parent: source,
         curve: Interval(intervalle.begin, intervalle.end, curve: rebond ? Curves.easeOutBack : Curves.easeOut));
     return FadeTransition(
       opacity: fondu,
@@ -266,114 +306,6 @@ class _PauseQuestionOverlayState extends State<PauseQuestionOverlay> with Ticker
         animation: mouvement,
         builder: (_, c) => FractionalTranslation(translation: Offset(0, dy * (1 - mouvement.value)), child: c),
         child: child,
-      ),
-    );
-  }
-
-  static List<Shadow> _ombres(double k) =>
-      [Shadow(color: _C.ombre.withValues(alpha: 0.9), offset: Offset(0, 4 * k), blurRadius: 14 * k)];
-
-  TextStyle _baloo(double size, FontWeight w, Color c, double k) => GoogleFonts.getFont('Baloo Bhaijaan 2',
-      fontSize: size, fontWeight: w, color: c, height: 1.15, shadows: _ombres(k));
-
-  Widget _question(double k) {
-    final contexte = q.contexte;
-    return Semantics(
-      key: const ValueKey('question'),
-      label: 'Question : ${contexte ?? ''} ${q.prompt}',
-      excludeSemantics: true,
-      child: GestureDetector(
-        onTap: _choisi == null ? () => _lire() : null,
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            if (contexte != null) ...[
-              Text(contexte,
-                  textAlign: TextAlign.center,
-                  maxLines: 1,
-                  overflow: TextOverflow.visible,
-                  style: _baloo(math.max(50 * k, 12.5), FontWeight.w700, _C.creme, k)),
-              SizedBox(height: 18 * k, width: 380 * k, child: CustomPaint(painter: _Filet())),
-            ],
-            Text(q.prompt,
-                textAlign: TextAlign.center,
-                maxLines: 2,
-                style: _baloo(math.max(70 * k, 17), FontWeight.w800, _C.mielClair, k)),
-          ],
-        ),
-      ),
-    );
-  }
-
-  /// Le retour, à la place de la question. ﷺ s'écrit avec la police arabe.
-  Widget _retour(double k, String texte) {
-    final taille = math.max(64 * k, 16.0);
-    final base = _baloo(taille, FontWeight.w800, _C.creme, k);
-    final morceaux = texte.split('ﷺ');
-    return Semantics(
-      key: const ValueKey('retour'),
-      liveRegion: true,
-      label: texte,
-      excludeSemantics: true,
-      child: Text.rich(
-        TextSpan(children: [
-          for (var i = 0; i < morceaux.length; i++) ...[
-            if (i > 0)
-              TextSpan(
-                  text: 'ﷺ',
-                  style: GoogleFonts.getFont('Amiri',
-                      fontSize: taille * 1.05, color: _C.mielClair, shadows: _ombres(k), height: 1.0)),
-            TextSpan(text: morceaux[i]),
-          ],
-        ]),
-        textAlign: TextAlign.center,
-        maxLines: 3,
-        style: base,
-      ),
-    );
-  }
-
-  /// Le rond en haut à gauche : le haut-parleur pendant la question, l'anneau de la reprise après.
-  Widget _rond(double k) {
-    final r = math.max(88 * k, 40.0);
-    final cible = math.max(r, 48.0);
-    if (_choisi != null) {
-      return SizedBox(
-        width: cible,
-        height: cible,
-        child: Center(
-          child: AnimatedBuilder(
-            animation: _anneau,
-            builder: (_, __) => CustomPaint(
-              size: Size.square(r),
-              painter: _Anneau(_anneau.value),
-            ),
-          ),
-        ),
-      );
-    }
-    return Semantics(
-      button: true,
-      label: 'Écouter encore la question',
-      child: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTap: () => _lire(),
-        child: SizedBox(
-          width: cible,
-          height: cible,
-          child: Center(
-            child: Container(
-              width: r,
-              height: r,
-              decoration: BoxDecoration(
-                color: _C.creme,
-                shape: BoxShape.circle,
-                boxShadow: [BoxShadow(color: _C.mielClair.withValues(alpha: 0.6), spreadRadius: 3 * k + 1)],
-              ),
-              child: Icon(Icons.volume_up_rounded, size: r * 0.58, color: _C.brun),
-            ),
-          ),
-        ),
       ),
     );
   }

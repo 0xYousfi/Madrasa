@@ -20,7 +20,8 @@ class _C {
   static const soleil = Color(0xFFF5A524);
 }
 
-enum _Etat { libre, lu, juste, faux, efface }
+/// lu : la voix lit cette réponse (elle s'agrandit et s'entoure de miel) ; retrait : une autre est lue.
+enum _Etat { libre, lu, retrait, juste, faux, efface }
 
 /// Une réponse : un gros bouton de « verre de sable », avec une épaisseur dessous
 /// (on a envie d'appuyer) et un fin liseré doré, comme une enluminure.
@@ -49,6 +50,7 @@ class _Bouton extends StatelessWidget {
     final faux = etat == _Etat.faux;
     final efface = etat == _Etat.efface;
     final lu = etat == _Etat.lu;
+    final retrait = etat == _Etat.retrait;
     final levre = 12 * k + 2;
     final rayon = BorderRadius.circular(200);
     final enfonce = faux ? 6 * k + 2 : 0.0;
@@ -58,8 +60,12 @@ class _Bouton extends StatelessWidget {
       button: true,
       label: 'Réponse ${index + 1} sur $total : $libelle',
       child: AnimatedOpacity(
-        opacity: efface ? 0.12 : (faux ? 0.45 : 1),
-        duration: const Duration(milliseconds: 450),
+        opacity: efface ? 0.12 : (faux ? 0.45 : (retrait ? 0.5 : 1)),
+        duration: const Duration(milliseconds: 300),
+        child: AnimatedScale(
+        scale: lu ? 1.08 : 1,
+        duration: const Duration(milliseconds: 260),
+        curve: Curves.easeOutBack,
         child: AnimatedBuilder(
           animation: pulse,
           builder: (_, child) => Transform.scale(scale: 1 + 0.06 * math.sin(math.pi * pulse.value), child: child),
@@ -88,7 +94,12 @@ class _Bouton extends StatelessWidget {
                     decoration: BoxDecoration(
                       borderRadius: rayon,
                       boxShadow: juste || lu
-                          ? [BoxShadow(color: const Color(0xFFFFC86E).withValues(alpha: juste ? 0.75 : 0.45), blurRadius: 36 * k + 6)]
+                          ? [
+                              BoxShadow(
+                                  color: const Color(0xFFFFC86E).withValues(alpha: lu ? 0.9 : 0.75),
+                                  blurRadius: 40 * k + 8,
+                                  spreadRadius: lu ? 4 * k + 1 : 0)
+                            ]
                           : null,
                     ),
                     child: ClipRRect(
@@ -99,12 +110,13 @@ class _Bouton extends StatelessWidget {
                           duration: const Duration(milliseconds: 350),
                           decoration: BoxDecoration(
                             borderRadius: rayon,
-                            color: juste ? null : _C.verre.withValues(alpha: lu ? 0.86 : 0.72),
+                            color: juste ? null : (lu ? const Color(0xFFFFFBF2) : _C.verre.withValues(alpha: 0.72)),
                             gradient: juste
                                 ? const LinearGradient(
                                     begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [_C.miel1, _C.miel2])
                                 : null,
-                            border: Border.all(color: const Color(0xFFFFFAF0), width: 3 * k + 0.5),
+                            border: Border.all(
+                                color: lu ? _C.soleil : const Color(0xFFFFFAF0), width: lu ? 7 * k + 2 : 3 * k + 0.5),
                           ),
                           padding: EdgeInsets.all(9 * k + 1),
                           child: DecoratedBox(
@@ -124,6 +136,7 @@ class _Bouton extends StatelessWidget {
               ],
             ),
           ),
+        ),
         ),
       ),
     );
