@@ -170,7 +170,12 @@ def main():
         assembler(morceaux, out / f'{nom}.mp4')
         parties.append(out / f'{nom}.mp4')
     video = out / 'sira-hijra-v2.mp4'
-    assembler(parties, video)
+    brut = out / 'complet.mp4'
+    assembler(parties, brut)
+    # Une vidéo de l'appli pèse au plus 4 Mo (test/identifiants_test.dart) : débit plafonné.
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(brut), '-c:v', 'libx264', '-preset', 'slow', '-crf', '24',
+                    '-maxrate', '420k', '-bufsize', '840k', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '80k',
+                    '-movflags', '+faststart', str(video)], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-0.05', '-i', str(parties[0]), '-frames:v', '1',
                     '-q:v', '3', str(out / 'sira-hijra-v2-pause.jpg')], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '4', '-i', str(parties[0]), '-frames:v', '1',
