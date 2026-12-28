@@ -21,8 +21,8 @@ Uri videoUri(String file) => Contenu.media(file);
 /// Récits : avec [pause], la vidéo s'arrête sur sa question, à chaque fois qu'on la revoit. Sur le web,
 /// on ne peut ni flouter ni recouvrir proprement la vidéo, et l'instant exact de l'arrêt n'est connu
 /// qu'à 200 ms près : la lecture s'arrête juste avant `pause.t`, l'image figée exacte se pose dessus
-/// ([PauseQuestionOverlay]), puis la vidéo reprend à `pause.t`. Une marque ⏸ sur la barre de lecture
-/// annonce l'arrêt dès le début.
+/// ([PauseQuestionOverlay]), puis la vidéo reprend à `pause.t`. Rien ne l'annonce sur la barre de
+/// lecture : la question reste une surprise, comme au cinéma (choix du 28 décembre 2026).
 class LessonVideo extends StatefulWidget {
   const LessonVideo({super.key, required this.id, this.pause, this.onPause});
 
@@ -253,41 +253,8 @@ class _LessonVideoState extends State<LessonVideo> {
                 ),
               ),
             ),
-          if (ready && widget.pause != null && c!.value.duration > Duration.zero)
-            _marque(c!.value.duration),
         ],
       ),
-      ),
-    );
-  }
-
-  /// La marque ⏸ sur la barre de lecture, à l'endroit de la question (miel une fois posée).
-  Widget _marque(Duration duree) {
-    final f = (widget.pause!.moment.inMilliseconds / duree.inMilliseconds).clamp(0.0, 1.0);
-    return Positioned.fill(
-      child: IgnorePointer(
-        child: LayoutBuilder(
-          builder: (_, box) => Stack(
-            children: [
-              Positioned(
-                left: box.maxWidth * f - 9,
-                bottom: 0,
-                child: Container(
-                  width: 18,
-                  height: 18,
-                  decoration: BoxDecoration(
-                    color: _posee && !_enPause ? AppColors.sun : const Color(0xFF1F4E8C),
-                    shape: BoxShape.circle,
-                    border: Border.all(color: const Color(0xFFFFF6E8), width: 2),
-                  ),
-                  child: _posee && !_enPause
-                      ? null
-                      : const Icon(Icons.pause_rounded, size: 11, color: Color(0xFFFFF6E8)),
-                ),
-              ),
-            ],
-          ),
-        ),
       ),
     );
   }
