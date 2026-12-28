@@ -23,3 +23,10 @@ Aucune personne pieuse, aucun visage d'enfant, aucune lumière symbolique dans l
 | p13 côte à côte | 23 | Deux tapis, Papa et l'enfant côte à côte, de dos, debout entre les tapis : le clip les garde immobiles, prêts à prier. |
 
 Le mushaf (plans 3, 4 et 8) est dessiné par nos outils : tools/videos/fatiha_mushaf.py.
+
+## Passage 3 (demande du propriétaire : Papa vraiment en prière, l'enfant derrière, puis à côté sur le tapis)
+
+| Plan | Gardée | Remarques |
+| --- | --- | --- |
+| p01 prière, enfant derrière | 5 | Papa de dos, coudes pliés, mains sur la poitrine ; l'enfant assis derrière lui sur le tapis, de dos. La 23 n'a pas de Papa. |
+| p13 prient ensemble | aucune | 5 : pas de petit tapis, bras le long du corps ; 23 : l'enfant assis, la main levée. Refait : les deux sur un même tapis. |
