@@ -129,3 +129,30 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-28 18:25,fal-ai/minimax/speech-02-hd,4.000,caractères,0.0004,p-c2
 2026-12-28 18:25,fal-ai/minimax/speech-02-hd,61.000,caractères,0.0061,p-r1
 2026-12-28 18:25,fal-ai/minimax/speech-02-hd,94.000,caractères,0.0094,p-r2
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p01-salon-priere graine 61
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p01-salon-priere graine 77
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p01-salon-priere graine 90
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p02-apres-priere graine 61
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p02-apres-priere graine 77
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p02-apres-priere graine 90
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p03-livre-pupitre graine 61
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p03-livre-pupitre graine 77
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p03-livre-pupitre graine 90
+2026-12-28 19:45,fal-ai/flux/dev,0.590,megapixels,0.0147,image p04-page-ornee graine 61
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p04-page-ornee graine 77
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p04-page-ornee graine 90
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p05-tapis-journee graine 61
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p05-tapis-journee graine 77
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p05-tapis-journee graine 90
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p06-deux-tapis graine 61
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p06-deux-tapis graine 77
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p06-deux-tapis graine 90
+2026-12-28 19:46,fal-ai/flux/dev,0.590,megapixels,0.0147,image p09-univers graine 61
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p09-univers graine 77
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p09-univers graine 90
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p11-allee-droite graine 61
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p11-allee-droite graine 77
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p11-allee-droite graine 90
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p13-cote-a-cote graine 61
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p13-cote-a-cote graine 77
+2026-12-28 19:47,fal-ai/flux/dev,0.590,megapixels,0.0147,image p13-cote-a-cote graine 90
