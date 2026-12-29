@@ -2,13 +2,26 @@
  "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
  "plafond_passage_usd": 0.02,
- "note": "Al-Fatiha film vivant : la phrase d'ouverture du narrateur (voix n° 10), refaite : le premier essai a été refusé par fal (erreur 422). Moins d'un centime.",
+ "note": "Al-Fatiha film vivant : phrase d'ouverture du narrateur reformulée (le filtre de fal a refusé « Tu joues tout près de Papa… » par erreur). Deux formulations, moins d'un centime.",
  "brut": [
   {
    "id": "narr-01",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Tu joues tout près de Papa, pendant qu'il prie.",
+    "text": "Papa fait sa prière. Toi, tu t'amuses avec ton petit chameau.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "narr-01b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "C'est l'heure de la prière. Papa prie, et toi, tu t'amuses.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
