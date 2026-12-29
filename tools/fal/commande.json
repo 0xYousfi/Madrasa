@@ -1,32 +1,99 @@
 {
- "etape": "levres_seules",
+ "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.5,
- "note": "Al-Fatiha film vivant, étape 2 sur 2 : les lèvres de Papa (Kling LipSync) sur le secret (deux morceaux), la main sur l'épaule et le droit chemin, à partir des pistes de voix montées (essais/fal/fatiha-v4/pistes). Environ 0,42 $.",
- "levres_seules": [
+ "plafond_passage_usd": 0.1,
+ "note": "Al-Fatiha film vivant : le narrateur revient (voix n° 10) ; audition de 6 voix d'homme pour Papa, et la phrase d'ouverture du narrateur. Environ 0,04 $.",
+ "brut": [
   {
-   "id": "p5a",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp3",
-   "cout": 0.14
+   "id": "papa-patient_man",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Patient_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
   },
   {
-   "id": "p5b",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp3",
-   "cout": 0.07
+   "id": "papa-casual_guy",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Casual_Guy",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
   },
   {
-   "id": "p8",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp3",
-   "cout": 0.07
+   "id": "papa-elegant_man",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Elegant_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
   },
   {
-   "id": "p9",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp3",
-   "cout": 0.14
+   "id": "papa-determined_man",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Determined_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
+  },
+  {
+   "id": "papa-young_knight",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Young_Knight",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
+  },
+  {
+   "id": "papa-imposing_manner",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa-essais"
+  },
+  {
+   "id": "narr-01",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu joues près de Papa, qui prie.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   }
  ]
 }
