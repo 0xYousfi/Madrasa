@@ -2,7 +2,7 @@
 
     python3 tools/videos/coran_al_fatiha_v4.py [dossier_sortie]
 
-Clips Kling (essais/fal/fatiha-v4/clips), lèvres de Papa (essais/fal/fatiha-v4/levres, Kling LipSync sur les pistes
+Narrateur (voix n° 10) et Papa (Imposing_Manner). Clips Kling (essais/fal/fatiha-v4/clips), lèvres de Papa (essais/fal/fatiha-v4/levres, Kling LipSync sur les pistes
 de essais/fal/fatiha-v4/pistes), voix de Papa (n° 10) et de l'enfant (Lively_Girl) dans essais/fal/fatiha-v4/voix,
 récitation humaine (al-Hudhaify, 001002), mushaf dessiné par nos outils. Les outils de montage (sons d'ambiance,
 sous-titres, mushaf qui s'éclaire, trait doré) viennent de coran_al_fatiha_pilote.py.
@@ -29,9 +29,10 @@ PAS = k.PAS_LIGNE
 
 
 def serrer(dossier):
-    """Les silences de la voix ramenés à 0,3 s (comme pour les pistes des lèvres)."""
+    """Les silences de la voix ramenés à 0,3 s (comme pour les pistes des lèvres). Narrateur et enfant :
+    essais/fal/fatiha-v4/voix (narrateur = voix n° 10) ; Papa : essais/fal/fatiha-v4/voix-papa (Imposing_Manner)."""
     dossier.mkdir(parents=True, exist_ok=True)
-    for f in sorted((F / 'voix').glob('*.mp3')):
+    for f in sorted((F / 'voix').glob('*.mp3')) + sorted((F / 'voix-papa').glob('*.mp3')):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-af',
                         'silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.3:'
                         'stop_threshold=-40dB:stop_silence=0.3', str(dossier / (f.stem + '.wav'))], check=True)
@@ -58,15 +59,16 @@ def main():
     rec_bas = bas_volume(RECITATION, -14, o('recitation-bas.wav'))
 
     # ---------------------------------------------------------------- Partie 1
-    # 1. L'enfant joue sur sa chaise ; Papa prie, on l'entend réciter doucement ; l'enfant s'arrête et écoute.
-    #    (Le clip est coupé à 7,2 s : plus loin, l'enfant se tourne et on devinerait sa joue.)
-    k.clip(CLIP / 'p1-jeu--kling-video.mp4', [(rec_bas, 0.5, 0, None)], o('a1.mp4'), duree_min=7.2, apres=0.05)
+    # 1. Le narrateur : « Tu joues près de Papa, qui prie. » Puis on entend Papa réciter doucement ; l'enfant
+    #    s'arrête et écoute. (Le clip est coupé avant 9,2 s : plus loin, l'enfant se tourne et on devinerait sa joue.)
+    d1 = duree_audio(v('narr-01'))
+    k.clip(CLIP / 'p1-jeu--kling-video.mp4', [(v('narr-01'), 0.15, 0, None), (rec_bas, 0.3 + d1, 0, None)],
+           o('a1.mp4'), duree_min=6.0, apres=0.05)
     # 2. « Papa, qu'est-ce que tu disais ? » puis Papa répond (lèvres).
-    p2 = F / 'levres' / 'plan2-levres.mp4'
+    p2 = LEV / 'p2-v6-levres.mp4'
     k.fixe(image_de(p2, o('p2-debut.jpg')), (1.0, 1.02, 0, 0, 0, 0), [(v('enfant-02'), 0.1, 0, None)], o('a2a.mp4'),
            duree_min=2.1, apres=0.05)
-    # la piste des lèvres de ce plan est la voix d'origine (test du 29 décembre), pas la voix resserrée
-    k.clip(p2, [(LEV / 'plan2-voix.mp3', 0.0, 0, None)], o('a2b.mp4'), duree_min=3.9, apres=0.1)
+    k.clip(p2, [(PIST / 'p2.mp3', 0.0, 0, None)], o('a2b.mp4'), duree_min=2.8, apres=0.2)
     # 3. Le mushaf : la couverture, la page ; le titre s'éclaire ; « Elle a sept versets » : les versets s'allument.
     k.fixe(mushaf.couverture(), (1.0, 1.06, 0, 0, 0, 0), [(v('papa-03a'), 0.1, 0, 1.0)], o('a3a.mp4'), duree_min=1.0,
            apres=0.0)
@@ -87,7 +89,7 @@ def main():
     k.clip(CLIP / 'p4-soleil--kling-video.mp4', [(v('papa-04'), 0.1, 0, None)], o('b1.mp4'), duree_min=3.0)
     # 5. Le secret (lèvres) ; l'enfant se redresse. « Il me répond ? » est coupé pour tenir dans la minute
     #    (premier choix de coupe du storyboard).
-    k.clip(LEV / 'p5a-levres.mp4', [(PIST / 'p5a.mp3', 0.0, 0, None)], o('b2.mp4'), duree_min=6.2, apres=0.1)
+    k.clip(LEV / 'p5a-v6-levres.mp4', [(PIST / 'p5a.mp3', 0.0, 0, None)], o('b2.mp4'), duree_min=5.25, apres=0.1)
     # 6. Le verset 2 : « Tu dis : » puis la récitation entière, un trait doré suit le verset. Pas d'ambiance.
     d6, d_rec = duree_audio(v('papa-06')), duree_audio(RECITATION)
     debut_rec = 0.1 + d6 + 0.15
@@ -104,18 +106,18 @@ def main():
     k.encoder(k.camera(verset2, (1.55, 1.62, 0, -0.01, -0.14, -0.14)), round(debut_rec + d_rec + 0.2, 2),
               [(v('papa-06'), 0.1, 0, None), (RECITATION, debut_rec, 0, None)], o('b3.mp4'), ambiance=None)
     # 7. Le sens (lèvres), avec la traduction Hamidullah mot pour mot.
-    k.clip(LEV / 'p5b-levres.mp4', [(PIST / 'p5b.mp3', 0.0, 0, None)], o('b4.mp4'), duree_min=4.05, apres=0.05,
+    k.clip(LEV / 'p5b-v6-levres.mp4', [(PIST / 'p5b.mp3', 0.0, 0, None)], o('b4.mp4'), duree_min=4.7, apres=0.05,
            texte=k.texte_filtre('Louange à Allah, Seigneur de l’Univers.|(Coran, 1:2)'))
     # 8. ★ La main sur l'épaule : 2 s de pièce calme, puis la réponse d'Allah, rapportée par Papa (lèvres).
-    p8v = LEV / 'p8-levres.mp4'
-    k.fixe(image_de(p8v, o('p8-debut.jpg')), (1.0, 1.0, 0, 0, 0, 0), [(k.AMB['salon'], 0.0, 0, 0.3)], o('b5a.mp4'),
-           duree_min=0.3, apres=0.0)
+    p8v = LEV / 'p8-v6-levres.mp4'
+    k.fixe(image_de(p8v, o('p8-debut.jpg')), (1.0, 1.0, 0, 0, 0, 0), [(k.AMB['salon'], 0.0, 0, 0.4)], o('b5a.mp4'),
+           duree_min=0.4, apres=0.0)
     k.clip(p8v, [(PIST / 'p8.mp3', 0.0, 0, None)], o('b5b.mp4'), duree_min=5.0, apres=0.1)
     # 9. Le droit chemin (lèvres) ; « Et Allah répond encore ? » ; « Oui : il aura ce qu'il a demandé. »
     sous_titre = k.texte_filtre('Guide-nous dans le droit chemin,|(Coran, 1:6)').replace(
-        "alpha='min(1,max(0,(t-0.3)/0.5))'", "alpha='min(1,max(0,(t-0.3)/0.5))':enable='lt(t,3.5)'")
-    k.clip(LEV / 'p9-levres.mp4', [(PIST / 'p9.mp3', 0.0, 0, None), (v('enfant-09'), 3.5, 0, None)], o('b6.mp4'),
-           duree_min=7.0, apres=0.1, texte=sous_titre)
+        "alpha='min(1,max(0,(t-0.3)/0.5))'", "alpha='min(1,max(0,(t-0.3)/0.5))':enable='lt(t,4.1)'")
+    k.clip(LEV / 'p9-v6-levres.mp4', [(PIST / 'p9.mp3', 0.0, 0, None), (v('enfant-09'), 4.15, 0, None)], o('b6.mp4'),
+           duree_min=7.6, apres=0.1, texte=sous_titre)
     # 10. « Moi aussi, je veux parler à Allah ! » « Viens, on prie ensemble. » Ils marchent vers le mur.
     d10 = duree_audio(v('enfant-10'))
     k.clip(CLIP / 'p10-marche--kling-video.mp4', [(v('enfant-10'), 0.1, 0, None), (v('papa-10'), 0.25 + d10, 0, None)],

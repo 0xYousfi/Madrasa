@@ -1,38 +1,21 @@
 {
- "etape": "levres_seules",
+ "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.55,
- "note": "Al-Fatiha film vivant : les lèvres de Papa refaites avec sa nouvelle voix (Imposing_Manner) sur 5 morceaux. Environ 0,49 $.",
- "levres_seules": [
+ "plafond_passage_usd": 0.02,
+ "note": "Al-Fatiha film vivant : la phrase d'ouverture du narrateur (voix n° 10), refaite : le premier essai a été refusé par fal (erreur 422). Moins d'un centime.",
+ "brut": [
   {
-   "id": "p2-v6",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p2.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p2.mp3",
-   "cout": 0.07
-  },
-  {
-   "id": "p5a-v6",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp3",
-   "cout": 0.14
-  },
-  {
-   "id": "p5b-v6",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp3",
-   "cout": 0.07
-  },
-  {
-   "id": "p8-v6",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp3",
-   "cout": 0.07
-  },
-  {
-   "id": "p9-v6",
-   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp4",
-   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp3",
-   "cout": 0.14
+   "id": "narr-01",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu joues tout près de Papa, pendant qu'il prie.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   }
  ]
 }
