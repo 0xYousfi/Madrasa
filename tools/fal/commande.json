@@ -1,125 +1,18 @@
 {
- "etape": [
-  "retouche",
-  "brut"
- ],
+ "etape": "prix",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.3,
- "note": "Al-Fatiha en film vivant (storyboard docs/conception/pilote-video/coran-al-fatiha-v4.md) : les 6 images de départ, retouches FLUX Kontext en chaîne à partir de p01-k1 (même salon, même Papa), et une audition de 4 voix d'enfant. Environ 0,25 $.",
- "retouches": [
-  {
-   "id": "K0",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-k1.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Make the orange prayer rug narrower and much longer, so that it extends straight from the father's feet forward to the cream wall, its far end touching the wall; the father stands on its near end, both feet at the back edge, facing the wall, right hand over left hand on his chest. Remove the child and the small chair. Lay a small green child-size prayer rug rolled up near the blue chest of drawers on the left. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K1",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "@K0",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Add a 7-year-old child sitting cross-legged on the wooden floor about two meters behind the father, seen from behind, back to the camera, in the lower right foreground, playing with a few wooden blocks and a small wooden camel toy on the floor in front of him, away from the prayer rug. The father keeps praying standing, hands on his chest. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K2",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "@K0",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Medium shot, camera closer and lower at a child's eye level. The prayer is over: the father now sits cross-legged on the near end of his prayer rug, turned toward the camera in a gentle three-quarter view, smiling softly, his face clearly visible. In the left foreground, close to the camera, the 7-year-old child kneels facing him, seen only from behind: back of the head, shoulders and back, no face. Unroll the small green rug beside the big rug. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K3",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "@K2",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The father gently rests his right hand on the child's shoulder and looks at the child with a calm, tender expression. The child stays still, seen only from behind. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K4",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "@K0",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The father no longer prays: he stands near the sofa side of the room, holding the hand of the 7-year-old child; both are seen from behind, back to the camera, a few steps behind the rugs, about to walk toward them. The big orange prayer rug points toward the wall; the small green child-size rug is now unrolled just to the right of it, at the same level. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "@K0",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The 7-year-old child, seen only from behind, now stands on the small green prayer rug just to the right of the father, nearly at the same level, facing the wall like him, right hand over left on the chest, copying him. Both are barefoot. Two small slippers rest on the floor behind the green rug. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  }
+ "prix": [
+  "fal-ai/minimax/voice-design",
+  "fal-ai/minimax/voice-clone",
+  "fal-ai/minimax/speech-02-hd",
+  "fal-ai/minimax/speech-2.5-hd",
+  "fal-ai/elevenlabs/text-to-voice",
+  "fal-ai/elevenlabs/voice-design",
+  "fal-ai/elevenlabs/tts/eleven-v3",
+  "fal-ai/chatterbox/text-to-speech/multilingual",
+  "fal-ai/kling-video/lipsync/audio-to-video",
+  "fal-ai/sync-lipsync/v2",
+  "fal-ai/latentsync"
  ],
- "brut": [
-  {
-   "id": "enfant-decent_boy",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa, qu'est-ce que tu disais ?",
-    "voice_setting": {
-     "voice_id": "Decent_Boy",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-enfant"
-  },
-  {
-   "id": "enfant-lively_girl",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa, qu'est-ce que tu disais ?",
-    "voice_setting": {
-     "voice_id": "Lively_Girl",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-enfant"
-  },
-  {
-   "id": "enfant-sweet_girl_2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa, qu'est-ce que tu disais ?",
-    "voice_setting": {
-     "voice_id": "Sweet_Girl_2",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-enfant"
-  },
-  {
-   "id": "enfant-exuberant_girl",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa, qu'est-ce que tu disais ?",
-    "voice_setting": {
-     "voice_id": "Exuberant_Girl",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-enfant"
-  }
- ]
+ "note": "Relevé gratuit des prix : voix sur mesure (voice design) et synchronisation des lèvres. Les 4 retouches de correction attendent le choix de la voix de l'enfant."
 }

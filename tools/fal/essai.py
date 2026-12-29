@@ -183,9 +183,23 @@ def etape_retouche():
     print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 
+def etape_prix():
+    """Relève seulement les prix (gratuit) : CMD['prix'] est une liste de modèles ; écrit prix.md dans le dossier."""
+    lignes = ['| Modèle | Prix ($) | Unité |', '|---|---|---|']
+    for m in CMD['prix']:
+        try:
+            p = fal.prix(m)
+        except Exception as ex:
+            p = ('?', f'erreur {ex}')
+        lignes.append(f'| `{m}` | {p[0] if p else "—"} | {p[1] if p else "absent"} |')
+    SORTIE.mkdir(parents=True, exist_ok=True)
+    (SORTIE / 'prix.md').write_text('\n'.join(lignes) + '\n', encoding='utf-8')
+    print('\n'.join(lignes))
+
+
 if __name__ == '__main__':
     etapes = CMD['etape'] if isinstance(CMD['etape'], list) else [CMD['etape']]
     for e in etapes:
         print(f'— étape {e}')
         {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut,
-         'retouche': etape_retouche}[e]()
+         'retouche': etape_retouche, 'prix': etape_prix}[e]()
