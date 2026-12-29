@@ -153,8 +153,36 @@ def etape_brut():
     print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 
+def etape_retouche():
+    """Retouche d'une image existante sur instruction (FLUX Kontext…) : chaque entrée donne le modèle, l'URL de
+    l'image de départ, l'instruction et l'identifiant de sortie. Le prix est relevé et affiché avant ; une retouche
+    plus chère que 0,10 $ est refusée."""
+    total = 0.0
+    for e in CMD['retouches']:
+        try:
+            p = fal.prix(e['modele'])
+            print(f"  prix de {e['modele']} : {p}")
+            cout = p[0] if p and isinstance(p[0], (int, float)) else 0.05
+            if cout > 0.10:
+                print(f"  {e['id']} : trop cher ({cout} $), refusé"); continue
+            if total + cout > PLAFOND_PASSAGE:
+                print('  plafond du passage atteint, arrêt'); break
+            fal.verifier_budget(cout)
+            entree = {'prompt': e['prompt'], 'image_url': e['image_url'], **e.get('options', {})}
+            rep = fal.generer(e['modele'], entree)
+            png = fal.telecharger(rep['images'][0]['url'], SORTIE / 'images' / f"{e['id']}.png")
+            jpg(png, png.with_suffix('.jpg'))
+            fal.noter(e['modele'], 1, 'image', cout, f"retouche {e['id']}")
+            total += cout
+            print(f"  {e['id']}.jpg : {cout:.3f} $")
+        except Exception as ex:
+            print(f"  {e['id']} : échec ({ex})")
+    print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
 if __name__ == '__main__':
     etapes = CMD['etape'] if isinstance(CMD['etape'], list) else [CMD['etape']]
     for e in etapes:
         print(f'— étape {e}')
-        {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut}[e]()
+        {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut,
+         'retouche': etape_retouche}[e]()

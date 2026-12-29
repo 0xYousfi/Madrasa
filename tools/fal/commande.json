@@ -1,59 +1,28 @@
 {
- "etape": "images",
+ "etape": "retouche",
  "dossier": "essais/fal/fatiha",
- "note": "Vidéo al-Fatiha, version 3 (corrections du propriétaire et propositions des agents) : vrai tapis de prière posé dans la longueur, pieds au bout arrière ; Papa clairement adulte ; l'enfant sur une petite chaise qui regarde Papa ; fin, l'enfant prie derrière Papa ; plans 2, 5 et 6 refaits. Environ 0,20 $.",
- "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.3,
- "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
- "plans": [
+ "plafond_passage_usd": 0.2,
+ "note": "Vidéo al-Fatiha : test de retouche (FLUX Kontext) de l'image p01-v3-5 au lieu de nouveaux tirages : tapis dans la longueur, l'enfant sur une chaise qui regarde Papa ; puis la fin, l'enfant prie derrière Papa. 2 retouches, environ 0,08 $.",
+ "retouches": [
   {
-   "id": "p01-v3",
-   "graines": [
-    5,
-    23,
-    47
-   ],
-   "prompt": "Cozy family living room, bare plain cream wall, completely empty and smooth, warm late-afternoon light from a side window with a light curtain, a low wooden shelf at the side with a blue keyring on it. Three-quarter rear view. a rectangular Islamic prayer rug with a pointed mihrab arch pattern, laid lengthwise pointing straight toward the wall, the arch end of the rug near the wall. On it, an adult father in his thirties, tall with broad shoulders, short dark hair with a few grey hairs and a short neat beard, wearing a simple beige sweater and long dark trousers, barefoot, stands in prayer facing the wall, seen from behind, his bare feet at the back end of the rug, his elbows bent and his hands placed on his chest, head slightly bowed; his slippers are neatly placed on the floor just behind the rug. Further back, away from the rug, a 7-year-old child sits on a small low wooden chair with a cushion, seen from behind, head turned toward the father, quietly watching him; the child's face is not visible.",
-   "eviter": "face of the child, text, letters, calligraphy"
+   "id": "p01-k1",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-v3-5.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "Keep the same room, the same father, the same light and the same 3D animation style. Change only these things: turn the prayer rug so that it lies lengthwise, its long side going straight from the camera toward the wall, its short end touching the wall; the father stands on the rug at its end nearest to the camera, his heels at the back edge of the rug, facing the wall, hands on his chest, as he is now. Remove the floor cushion. Put the child on a small low wooden chair on the floor behind the father, a little away from the rug, seen from behind, with the head turned toward the father, the child's face not visible."
   },
   {
-   "id": "p13-v3",
-   "graines": [
-    5,
-    23,
-    47
-   ],
-   "prompt": "Cozy family living room, bare plain cream wall, completely empty and smooth, warm late-afternoon light from a side window with a light curtain, a low wooden shelf at the side with a blue keyring on it. Three-quarter rear view. Two rectangular Islamic prayer rugs with a pointed mihrab arch pattern, laid lengthwise one behind the other, both pointing straight toward the wall: the father's rug in front, near the wall, and a smaller green child's prayer rug just behind it. On the front rug, an adult father in his thirties, tall with broad shoulders, short dark hair with a few grey hairs and a short neat beard, wearing a simple beige sweater and long dark trousers, barefoot, stands in prayer, his feet at the back end of his rug, elbows bent, hands on his chest. On the rug behind him, a 7-year-old child stands in prayer the same way, feet at the back end of the small rug, elbows bent, hands on the chest. Both seen only from behind; faces not visible.",
-   "eviter": "face, text, letters, calligraphy, sitting, holding hands"
-  },
-  {
-   "id": "p02-v3",
-   "graines": [
-    5,
-    23,
-    47
-   ],
-   "prompt": "Cozy family living room, bare plain cream wall, completely empty and smooth, warm late-afternoon light from a side window with a light curtain, a low wooden shelf at the side with a blue keyring on it. a rectangular Islamic prayer rug with a pointed mihrab arch pattern, laid lengthwise pointing straight toward the wall, the arch end of the rug near the wall, empty, in the background. In front of it, an adult father in his thirties, tall with broad shoulders, short dark hair with a few grey hairs and a short neat beard, wearing a simple beige sweater and long dark trousers, barefoot, kneels on the floor and turns toward a 7-year-old child, listening with a kind smile, seen in three-quarter view. The child stands in the foreground, seen strictly from behind, back to the camera, the back of the head visible, the face not visible, asking a question.",
-   "eviter": "face of the child, child in profile, text, letters, calligraphy"
-  },
-  {
-   "id": "p05-v3",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "Cozy family living room, bare plain cream wall, completely empty and smooth, warm late-afternoon light from a side window with a light curtain, a low wooden shelf at the side with a blue keyring on it. Three-quarter view at the height of a child. a rectangular Islamic prayer rug with a pointed mihrab arch pattern, laid lengthwise pointing straight toward the wall, the arch end of the rug near the wall, alone on the wooden floor, a patch of warm sunlight from the window falling across it. Empty, calm room.",
-   "eviter": "text, letters, calligraphy"
-  },
-  {
-   "id": "p06-v3",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "Cozy family living room, bare plain cream wall, completely empty and smooth, warm late-afternoon light from a side window with a light curtain, a low wooden shelf at the side with a blue keyring on it. Three-quarter rear view at the height of a child. Two rectangular Islamic prayer rugs with a pointed mihrab arch pattern, laid lengthwise one behind the other, both pointing straight toward the wall: a large rug in front near the wall and a smaller green child's rug just behind it. Soft warm light, calm and tender, empty room.",
-   "eviter": "text, letters, calligraphy"
+   "id": "p13-k1",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-v3-5.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "Keep the same room, the same father, the same light and the same 3D animation style. Change only these things: turn the father's prayer rug so that it lies lengthwise, its long side going straight from the camera toward the wall, its short end touching the wall, with the father standing on it, hands on his chest, as he is now. Remove the floor cushion. Add a smaller green prayer rug on the floor directly behind the father's rug, also lengthwise toward the wall. The child stands on the small green rug, directly behind the father, facing the wall, in prayer, elbows bent and hands placed on the chest, seen only from behind, face not visible."
   }
- ],
- "candidats_prix": []
+ ]
 }
