@@ -76,16 +76,16 @@ def main():
            duree_min=2.1, apres=0.05)
     k.clip(p2, [(PIST / 'p2.mp3', 0.0, 0, 2.75)], o('a2b.mp4'), duree_min=2.75, apres=0.05)
     # 3. Le mushaf : la couverture, la page ; le titre s'éclaire ; « Elle a sept versets » : les versets s'allument.
-    k.fixe(mushaf.couverture(), (1.0, 1.06, 0, 0, 0, 0), [(v('papa-03a'), 0.1, 0, 1.0)], o('a3a.mp4'), duree_min=1.0,
+    k.fixe(mushaf.couverture(), (1.0, 1.06, 0, 0, 0, 0), [(v('papa-03a'), 0.1, 0, 0.7)], o('a3a.mp4'), duree_min=0.8,
            apres=0.0)
     d3a, d3b = duree_audio(v('papa-03a')), duree_audio(v('papa-03b'))
     pages = [k.lire(mushaf.page(allumes=i)) for i in range(8)]
-    debut = (d3a - 1.0) + 0.15
+    debut = (d3a - 0.7) + 0.15
     duree3 = round(debut + max(d3b + 0.2, 7 * PAS) + 0.2, 2)
 
     def page_f(_t, s):
         return pages[0] if s < debut else pages[min(7, int((s - debut) / PAS) + 1)]
-    pistes3 = [(v('papa-03a'), 0.0, 1.0, None), (v('papa-03b'), debut, 0, None)]
+    pistes3 = [(v('papa-03a'), 0.0, 0.7, None), (v('papa-03b'), debut, 0, None)]
     pistes3 += [(k.AMB['tic'], debut + PAS * i, 0, None) for i in range(7)]
     k.encoder(k.camera(page_f, (1.0, 1.04, 0, 0, 0, 0)), duree3, pistes3, o('a3b.mp4'))
     p1 = [o(n) for n in ('a1.mp4', 'a2a.mp4', 'a2b.mp4', 'a3a.mp4', 'a3b.mp4')]
@@ -97,7 +97,9 @@ def main():
     #    (premier choix de coupe du storyboard).
     k.clip(LEV / 'p5a-v6-levres.mp4', [(PIST / 'p5a.mp3', 0.0, 0, 5.0)], o('b2.mp4'), duree_min=5.0, apres=0.05)
     # 6. Le verset 2 : « Tu dis : » puis la récitation entière, un trait doré suit le verset. Pas d'ambiance.
-    d6, d_rec = duree_audio(v('papa-06')), duree_audio(RECITATION)
+    # Papa : « Tu dis : » (on garde la fin de « Écoute. Tu dis : » pour tenir dans la minute)
+    d_rec = duree_audio(RECITATION)
+    d6 = duree_audio(v('papa-06')) - 1.15
     debut_rec = 0.1 + d6 + 0.1
     p8 = k.lire(mushaf.page(surligne=2))
     y2 = int(round((18 + 146 + 47) * mushaf.S / 2))
@@ -110,7 +112,7 @@ def main():
         cv2.line(im, (760, y2 + 10), (int(760 - 240 * a), y2 + 10), (214, 160, 60), 4, cv2.LINE_AA)
         return im
     k.encoder(k.camera(verset2, (1.55, 1.62, 0, -0.01, -0.14, -0.14)), round(debut_rec + d_rec + 0.1, 2),
-              [(v('papa-06'), 0.1, 0, None), (RECITATION, debut_rec, 0, None)], o('b3.mp4'), ambiance=None)
+              [(v('papa-06'), 0.1, 1.15, None), (RECITATION, debut_rec, 0, None)], o('b3.mp4'), ambiance=None)
     # 7. Le sens (lèvres), avec la traduction Hamidullah mot pour mot.
     k.clip(LEV / 'p5b-v6-levres.mp4', [(PIST / 'p5b.mp3', 0.0, 0, 4.62)], o('b4.mp4'), duree_min=4.6, apres=0.05,
            texte=k.texte_filtre('Louange à Allah, Seigneur de l’Univers.|(Coran, 1:2)'))
@@ -129,7 +131,7 @@ def main():
     k.clip(CLIP / 'p10-marche--kling-video.mp4', [(v('enfant-10'), 0.1, 0, None), (v('papa-10'), 0.25 + d10, 0, None)],
            o('b7.mp4'), duree_min=3.8, apres=0.1)
     # 11. Ils prient ensemble ; l'enfant dit la phrase à retenir, qui s'écrit sur le bandeau violet.
-    k.clip(CLIP / 'p11-prier--kling-video.mp4', [(v('enfant-11'), 0.3, 0, None)], o('b8.mp4'), duree_min=3.1, apres=0.35,
+    k.clip(CLIP / 'p11-prier--kling-video.mp4', [(v('enfant-11'), 0.3, 0, None)], o('b8.mp4'), duree_min=2.9, apres=0.3,
            texte=k.texte_filtre('=Avec al-Fatiha,|je parle à Allah.', violet=True))
     p2_ = [o(f'b{i}.mp4') for i in (1, 2, 3, 4)] + [o('b5a.mp4'), o('b5b.mp4'), o('b6.mp4'), o('b7.mp4'), o('b8.mp4')]
 
