@@ -1,48 +1,28 @@
 {
  "etape": "retouche",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.2,
- "note": "Al-Fatiha film vivant : l'enfant reste un enfant neutre de dos (règle du 28 décembre), avec la voix de fille Lively_Girl ; 4 retouches de correction (le jeu loin du tapis, l'enfant sans barbe, la prière derrière Papa, chaussons hors des tapis). Environ 0,16 $.",
+ "plafond_passage_usd": 0.1,
+ "note": "Al-Fatiha film vivant : 2 dernières retouches sans déplacement (l'enfant joue à la place de la chaise, loin du tapis ; les chaussons hors du tapis, l'enfant à droite de Papa). Environ 0,08 $.",
  "retouches": [
   {
-   "id": "K1b",
+   "id": "K1c",
    "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K1.jpg",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-k1.jpg",
    "options": {
     "seed": 5,
     "guidance_scale": 3.5
    },
-   "prompt": "Move the playing child off the prayer rug: the child now sits on the wooden floor in the lower right foreground, about two meters behind the father and clearly away from the rug, still seen from behind, playing with the wooden blocks and the small wooden camel toy. The father keeps praying alone on his rug. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
+   "prompt": "Remove the small wooden chair. At exactly the same place, the child now sits cross-legged on the wooden floor, seen from behind, playing with a few wooden blocks and a small wooden camel toy on the floor in front of the child. Nothing else moves: the father keeps praying alone on his rug, hands on his chest. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
   },
   {
-   "id": "K2b",
+   "id": "K5c",
    "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K2.jpg",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K5b.jpg",
    "options": {
     "seed": 5,
     "guidance_scale": 3.5
    },
-   "prompt": "The kneeling figure in the foreground must be a 7-year-old child with short soft dark hair, small round child's head, small shoulders and a child's body, simple clothes: remove the beard and any facial hair, seen strictly from behind, back of the head, shoulders and back, no face, no cheek visible. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K3b",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K3.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The kneeling figure in the foreground must be a 7-year-old child with short soft dark hair, small round child's head, small shoulders and a child's body, simple clothes: remove the beard and any facial hair, seen strictly from behind, back of the head, shoulders and back, no face, no cheek visible. The father's right hand rests gently on the child's shoulder. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  },
-  {
-   "id": "K5b",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K5.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Put back the big orange prayer rug under the father, exactly as in the other images; the father stands on it, both feet at the back edge, right hand over left on his chest. Directly behind the father, closer to the camera, lay the small green child-size prayer rug; on it stands the child, a 7-year-old child with short soft dark hair, small round child's head, small shoulders and a child's body, simple clothes, facing the wall in prayer, right hand over left on the chest, seen only from behind. Move the slippers off the rugs, onto the wooden floor behind them. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
+   "prompt": "Remove the pair of slippers from the prayer rug and place them on the wooden floor behind the rug. Change nothing else. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
   }
  ]
 }

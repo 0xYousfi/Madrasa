@@ -9,3 +9,11 @@
 | K5 | à corriger | Le tapis orange a disparu, les chaussons sont sur le tapis. |
 
 Voix de l'enfant : ni la voix de garçon de MiniMax (adulte), ni la même rajeunie, ni la voix créée sur mesure (3 $) ne conviennent au propriétaire. Décision : l'enfant reste un enfant de dos, neutre (règle du 28 décembre : aucun enfant exclu), avec la voix de fille « Lively_Girl » (à 7 ans, elle passe pour un enfant). À la fin, il prie derrière Papa. Retouches K1b, K2b, K3b, K5b.
+
+## Passage 3 (corrections)
+
+| Image | Verdict | Remarques |
+| --- | --- | --- |
+| K1b | non | L'enfant reste sur le tapis : Kontext ne déplace pas les personnes. Refait (K1c) à partir de p01-k1, où l'enfant est déjà loin du tapis. |
+| K2b, K3b | gardées | Un vrai enfant, de dos ; la barbe de Papa est plus légère (petit écart accepté). |
+| K5b | presque | Papa sur le tapis orange, l'enfant à sa droite (place de la Sunna pour un enfant seul avec un adulte, accordée par le propriétaire) ; les chaussons sont sur le tapis : K5c les retire. |
