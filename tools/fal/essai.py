@@ -243,6 +243,24 @@ def etape_levres():
     print(f'  test {e["id"]} : clip, voix, lèvres ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 
+def etape_levres_seules():
+    """Synchronisation des lèvres sur des clips déjà faits : CMD['levres_seules'] = [{id, video_url, audio_url, cout}]."""
+    total = sum(e['cout'] for e in CMD['levres_seules'])
+    if total > PLAFOND_PASSAGE:
+        raise SystemExit(f'Passage trop cher : {total} $ > {PLAFOND_PASSAGE} $')
+    fal.verifier_budget(total)
+    modele = CMD.get('modele_levres', 'fal-ai/kling-video/lipsync/audio-to-video')
+    print(f'  prix de {modele} : {fal.prix(modele)}')
+    for e in CMD['levres_seules']:
+        try:
+            r = fal.generer(modele, {'video_url': e['video_url'], 'audio_url': e['audio_url']})
+            fal.telecharger(r['video']['url'], SORTIE / 'levres' / f"{e['id']}-levres.mp4")
+            fal.noter(modele, 5, 's', e['cout'], f"lèvres {e['id']}")
+            print(f"  {e['id']} : {e['cout']:.2f} $")
+        except Exception as ex:
+            print(f"  {e['id']} : échec ({ex})")
+
+
 def etape_prix():
     """Relève seulement les prix (gratuit) : CMD['prix'] est une liste de modèles ; écrit prix.md dans le dossier."""
     lignes = ['| Modèle | Prix ($) | Unité |', '|---|---|---|']
@@ -263,4 +281,5 @@ if __name__ == '__main__':
         print(f'— étape {e}')
         {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut,
          'retouche': etape_retouche, 'prix': etape_prix,
-         'voix_sur_mesure': etape_voix_sur_mesure, 'levres': etape_levres}[e]()
+         'voix_sur_mesure': etape_voix_sur_mesure, 'levres': etape_levres,
+         'levres_seules': etape_levres_seules}[e]()

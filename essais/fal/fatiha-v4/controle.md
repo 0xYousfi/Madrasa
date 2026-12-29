@@ -26,3 +26,15 @@ Voix de l'enfant : ni la voix de garçon de MiniMax (adulte), ni la même rajeun
 | K5c | gardée | Les chaussons sont retirés ; l'enfant prie à droite de Papa. |
 
 Images retenues : p01-k1 (plan 1), K0, K2b, K3b, K4, K5c.
+
+## Clips (étape 1)
+
+| Clip | Verdict | Remarques |
+| --- | --- | --- |
+| p1 jeu | gardé, coupé vers 8 s | L'enfant joue avec son chameau sur sa chaise, puis lève la tête vers Papa. Vers 9,5 s, on devine sa joue en se tournant : la fin est coupée. |
+| p4 soleil | gardé | Papa immobile, la lumière glisse et se réchauffe. |
+| p5 secret | gardé | Papa parle et se penche, l'enfant se redresse ; Papa ouvre le bras vers la fenêtre. Enfant de dos. |
+| p8 épaule | gardé | Calme, la main sur l'épaule. |
+| p9 chemin | gardé | Papa trace une ligne, l'enfant lève la main. |
+| p10 marche | gardé | Main dans la main, de dos, vers le mur. |
+| p11 prier | gardé | Papa sur son tapis, l'enfant à sa droite, mains sur la poitrine (l'enfant est à côté du tapis, accepté). |
