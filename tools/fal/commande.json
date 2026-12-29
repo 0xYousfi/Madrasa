@@ -1,21 +1,14 @@
 {
- "etape": "levres",
+ "etape": [
+  "brut",
+  "clips"
+ ],
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.5,
- "note": "Al-Fatiha film vivant : test des lèvres sur le plan 2 (assis ensemble, image K2b) : clip Kling 5 s, réplique de Papa (voix n° 10), synchronisation Kling LipSync ; et la réplique de l'enfant (voix Lively_Girl). Environ 0,43 $.",
- "levres": {
-  "id": "plan2",
-  "cout_prevu": 0.43,
-  "clip": {
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K2b.jpg",
-   "cout": 0.35,
-   "options": {
-    "duration": "5"
-   },
-   "prompt": "Medium shot at a child's eye level. The father sits cross-legged on his prayer rug, three-quarter view toward the camera, and talks gently to the child with a warm smile, his mouth moving as he speaks, nodding, one open hand. In the left foreground the child, seen only from behind, leans a little toward him and listens. The child's face is never visible. Calm, stylized 3D animation."
-  },
-  "voix": {
+ "plafond_passage_usd": 3.8,
+ "note": "Al-Fatiha film vivant, étape 1 sur 2 : les 7 clips Kling (le plan 2 est déjà fait) et toutes les voix (Papa : n° 10 ; l'enfant : Lively_Girl). Environ 3,55 $. Étape 2 : les lèvres de Papa sur les plans 5, 8 et 9, à partir des pistes de voix montées.",
+ "brut": [
+  {
+   "id": "papa-02",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
     "text": "Je disais الفاتحة, celle qui ouvre.",
@@ -24,25 +17,347 @@
      "speed": 1.0
     },
     "language_boost": "French"
-   }
+   },
+   "sous_dossier": "voix"
   },
-  "levres": {
-   "modele": "fal-ai/kling-video/lipsync/audio-to-video",
-   "cout": 0.07
+  {
+   "id": "papa-03a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "C'est la première sourate du Coran.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
-  "autres_voix": [
-   {
-    "id": "plan2-enfant",
-    "modele": "fal-ai/minimax/speech-02-hd",
-    "entree": {
-     "text": "Papa, qu'est-ce que tu disais ?",
-     "voice_setting": {
-      "voice_id": "Lively_Girl",
-      "speed": 1.0
-     },
-     "language_boost": "French"
-    }
-   }
-  ]
- }
+  {
+   "id": "papa-03b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Elle a sept versets.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et on la récite dans chaque prière.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-05",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu dis :",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-07",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Cela veut dire : Louange à الله, Seigneur de l’Univers.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et الله répond : Mon serviteur M'a loué.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-09a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À la fin, tu demandes : Guide-nous dans le droit chemin…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-09b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui : il aura ce qu'il a demandé.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Viens, on prie ensemble.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-p-q",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الفاتحة, la première sourate du Coran : on la récite quand ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-p-c1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Dans chaque prière",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-p-c2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Seulement le vendredi",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-p-r1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui ! Regarde : du matin au soir, à chaque prière.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "papa-p-r2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Pas seulement le vendredi ! Regarde le soleil passer sur le tapis…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "enfant-02",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Papa, qu'est-ce que tu disais ?",
+    "voice_setting": {
+     "voice_id": "Lively_Girl",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "enfant-05",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il me répond ?",
+    "voice_setting": {
+     "voice_id": "Lively_Girl",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "enfant-09",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et الله répond encore ?",
+    "voice_setting": {
+     "voice_id": "Lively_Girl",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "enfant-10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Moi aussi, je veux parler à الله !",
+    "voice_setting": {
+     "voice_id": "Lively_Girl",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "enfant-11",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Avec الفاتحة, je parle à الله.",
+    "voice_setting": {
+     "voice_id": "Lively_Girl",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  }
+ ],
+ "clips": [
+  {
+   "plan": "p1-jeu",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-k1.jpg",
+   "duree": 10,
+   "options": {
+    "duration": "10",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary"
+   },
+   "prompt": "Static camera. On the right, a 7-year-old child, seen only from behind, sits on a small low wooden chair away from the prayer rug and plays quietly with a small wooden camel toy in the hands, making it walk on the knees. After a few seconds the child slowly stops, keeps the camel in one hand, straightens the back and lifts the head toward the father, then stays still, listening. The father stands still on his prayer rug facing the wall, right hand over left on his chest, only breathing gently. The curtain moves softly. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p4-soleil",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K0.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary, flicker, father moving, father turning"
+   },
+   "prompt": "Static camera, time-lapse feeling. The father stands perfectly still on his prayer rug, seen from behind, facing the wall, right hand over left on his chest. The patch of sunlight from the window slowly slides across the floor and over the rug, as if the day passes from morning to evening; the light gets warmer. The father does not move at all. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p5-secret",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K2b.jpg",
+   "duree": 10,
+   "options": {
+    "duration": "10",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary"
+   },
+   "prompt": "Medium shot at a child's eye level. The father, three-quarter view, leans slightly toward the child as if telling a secret and talks softly, with a warm smile. In the foreground the child, seen only from behind, suddenly sits up straight, surprised and delighted, then tilts the head a little. Near the end, the father talks again and opens his right arm in a wide, slow gesture toward the bright window on the right, as if showing the whole world outside; the child keeps looking at the father. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p8-epaule",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K3b.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary"
+   },
+   "prompt": "Medium shot at a child's eye level, very calm. The father keeps his right hand gently on the child's shoulder, looks at the child with tenderness, stays silent for two seconds, then speaks a short sentence softly. The child, seen only from behind, stays completely still, listening. Only the curtain moves slightly. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p9-chemin",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K2b.jpg",
+   "duree": 10,
+   "options": {
+    "duration": "10",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary"
+   },
+   "prompt": "Medium shot at a child's eye level. The father, three-quarter view, talks calmly and traces a straight line forward in the air with his flat hand. The child, seen only from behind, raises one hand a little as if asking a question. The father nods, smiles and answers softly. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p10-marche",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K4.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary, running, falling, legs sliding"
+   },
+   "prompt": "Both seen from behind, back to the camera: the child holds the father's hand and gently pulls him; together they take three slow steps toward the cream wall where the prayer rugs are. Nobody prays yet. Steady camera following slightly behind them. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  },
+  {
+   "plan": "p11-prier",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K5c.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5",
+    "negative_prompt": "bowing, prostration, kneeling in prayer, sitting in prayer, child's face visible, child turning around, child's profile, cheek, someone walking in front of the praying father, toy rolling toward the father, text, letters, writing, book, mirror, screen, picture frames, light rays, halo, glowing light, extra person, second child, shoes on the rug, fast motion, scary"
+   },
+   "prompt": "Static camera slowly pulling back. Seen from behind, the father stands on the big prayer rug facing the cream wall, right hand over left on his chest; just to his right, the child, seen only from behind, glances at the father's hands and places the hands on the chest the same way, then both stand still in prayer. Soft warm light, the curtain moves gently. Calm, gentle, stylized 3D animation, warm late-afternoon light. The child's face is never visible. No bowing, no prostration. No one walks in front of the praying father."
+  }
+ ]
 }
