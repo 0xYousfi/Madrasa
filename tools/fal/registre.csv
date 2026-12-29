@@ -239,3 +239,31 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-29 16:48,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,voix plan2
 2026-12-29 16:51,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.0700,lèvres plan2
 2026-12-29 16:51,fal-ai/minimax/speech-02-hd,31.000,caractères,0.0031,plan2-enfant
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,papa-02
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,papa-03a
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,20.000,caractères,0.0020,papa-03b
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,papa-04
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,73.000,caractères,0.0073,papa-05
+2026-12-29 17:01,fal-ai/minimax/speech-02-hd,8.000,caractères,0.0008,papa-06
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,55.000,caractères,0.0055,papa-07
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,40.000,caractères,0.0040,papa-08
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,56.000,caractères,0.0056,papa-09a
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,33.000,caractères,0.0033,papa-09b
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,24.000,caractères,0.0024,papa-10
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,60.000,caractères,0.0060,papa-p-q
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,18.000,caractères,0.0018,papa-p-c1
+2026-12-29 17:02,fal-ai/minimax/speech-02-hd,21.000,caractères,0.0021,papa-p-c2
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,50.000,caractères,0.0050,papa-p-r1
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,66.000,caractères,0.0066,papa-p-r2
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,31.000,caractères,0.0031,enfant-02
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,14.000,caractères,0.0014,enfant-05
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,23.000,caractères,0.0023,enfant-09
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,34.000,caractères,0.0034,enfant-10
+2026-12-29 17:03,fal-ai/minimax/speech-02-hd,30.000,caractères,0.0030,enfant-11
+2026-12-29 17:07,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,10.000,seconds,0.7000,clip p1-jeu
+2026-12-29 17:10,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p4-soleil
+2026-12-29 17:14,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,10.000,seconds,0.7000,clip p5-secret
+2026-12-29 17:16,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p8-epaule
+2026-12-29 17:20,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,10.000,seconds,0.7000,clip p9-chemin
+2026-12-29 17:23,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p10-marche
+2026-12-29 17:26,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p11-prier
