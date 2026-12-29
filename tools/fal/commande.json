@@ -1,99 +1,99 @@
 {
  "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.1,
- "note": "Al-Fatiha film vivant : le narrateur revient (voix n° 10) ; audition de 6 voix d'homme pour Papa, et la phrase d'ouverture du narrateur. Environ 0,04 $.",
+ "plafond_passage_usd": 0.05,
+ "note": "Al-Fatiha film vivant : les 7 répliques de Papa avec sa voix choisie (Imposing_Manner, n° 6 de l'audition) ; le narrateur garde la voix n° 10. Environ 0,03 $. Ensuite : les lèvres refaites.",
  "brut": [
   {
-   "id": "papa-patient_man",
+   "id": "papa-02",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Patient_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa-essais"
-  },
-  {
-   "id": "papa-casual_guy",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Casual_Guy",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa-essais"
-  },
-  {
-   "id": "papa-elegant_man",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Elegant_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa-essais"
-  },
-  {
-   "id": "papa-determined_man",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Determined_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa-essais"
-  },
-  {
-   "id": "papa-young_knight",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Young_Knight",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa-essais"
-  },
-  {
-   "id": "papa-imposing_manner",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre. Et voici un secret : quand tu la récites dans la prière, الله te répond !",
+    "text": "Je disais الفاتحة, celle qui ouvre.",
     "voice_setting": {
      "voice_id": "Imposing_Manner",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-papa-essais"
+   "sous_dossier": "voix-papa"
   },
   {
-   "id": "narr-01",
+   "id": "papa-05",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Tu joues près de Papa, qui prie.",
+    "text": "Et voici un secret : quand tu la récites dans la prière, الله te répond !",
     "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
+     "voice_id": "Imposing_Manner",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-07",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Cela veut dire : Louange à الله, Seigneur de l’Univers.",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et الله répond : Mon serviteur M'a loué.",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-09a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À la fin, tu demandes : Guide-nous dans le droit chemin…",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-09b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui : il aura ce qu'il a demandé.",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Viens, on prie ensemble.",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
   }
  ]
 }
