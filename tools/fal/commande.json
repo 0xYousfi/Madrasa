@@ -1,99 +1,38 @@
 {
- "etape": "brut",
+ "etape": "levres_seules",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.05,
- "note": "Al-Fatiha film vivant : les 7 répliques de Papa avec sa voix choisie (Imposing_Manner, n° 6 de l'audition) ; le narrateur garde la voix n° 10. Environ 0,03 $. Ensuite : les lèvres refaites.",
- "brut": [
+ "plafond_passage_usd": 0.55,
+ "note": "Al-Fatiha film vivant : les lèvres de Papa refaites avec sa nouvelle voix (Imposing_Manner) sur 5 morceaux. Environ 0,49 $.",
+ "levres_seules": [
   {
-   "id": "papa-02",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Je disais الفاتحة, celle qui ouvre.",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
+   "id": "p2-v6",
+   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p2.mp4",
+   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p2.mp3",
+   "cout": 0.07
   },
   {
-   "id": "papa-05",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Et voici un secret : quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
+   "id": "p5a-v6",
+   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp4",
+   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5a.mp3",
+   "cout": 0.14
   },
   {
-   "id": "papa-07",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Cela veut dire : Louange à الله, Seigneur de l’Univers.",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
+   "id": "p5b-v6",
+   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp4",
+   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p5b.mp3",
+   "cout": 0.07
   },
   {
-   "id": "papa-08",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Et الله répond : Mon serviteur M'a loué.",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
+   "id": "p8-v6",
+   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp4",
+   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p8.mp3",
+   "cout": 0.07
   },
   {
-   "id": "papa-09a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "À la fin, tu demandes : Guide-nous dans le droit chemin…",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
-  },
-  {
-   "id": "papa-09b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Oui : il aura ce qu'il a demandé.",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
-  },
-  {
-   "id": "papa-10",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Viens, on prie ensemble.",
-    "voice_setting": {
-     "voice_id": "Imposing_Manner",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-papa"
+   "id": "p9-v6",
+   "video_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp4",
+   "audio_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/pistes/p9.mp3",
+   "cout": 0.14
   }
  ]
 }

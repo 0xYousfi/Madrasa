@@ -1,18 +1,23 @@
 {
+ "voix_papa": "Imposing_Manner (essais/fal/fatiha-v4/voix-papa), silences ramenés à 0,3 s",
+ "p2": {
+  "papa-02": 0.1
+ },
  "p5a": {
-  "papa-05": 0.1
+  "papa-05": 0.1,
+  "coupe": 5.4
  },
  "p5b": {
   "papa-07": 0.1,
-  "lent": 1.08,
-  "debut_dans_p5": 6.2
+  "debut_dans_p5": 5.4,
+  "lent": 1.05
  },
  "p8": {
-  "papa-08": 1.7
+  "papa-08": 1.6
  },
  "p9": {
   "papa-09a": 0.1,
-  "papa-09b": 4.9
- },
- "voix": "silences ramenés à 0,3 s (silenceremove), voir coran_al_fatiha_v4.py"
+  "enfant-09": 4.15,
+  "papa-09b": 5.55
+ }
 }
