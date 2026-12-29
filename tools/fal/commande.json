@@ -2,33 +2,59 @@
  "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
  "plafond_passage_usd": 0.02,
- "note": "Al-Fatiha film vivant : phrase d'ouverture du narrateur reformulée (le filtre de fal a refusé « Tu joues tout près de Papa… » par erreur). Deux formulations, moins d'un centime.",
+ "note": "Al-Fatiha film vivant : moins de narrateur ; Papa continue lui-même l'explication (le mushaf, chaque prière, « Tu dis : »), voix Imposing_Manner. Le narrateur garde l'ouverture et la question. Environ 0,01 $.",
  "brut": [
   {
-   "id": "narr-01",
+   "id": "papa-03a",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Papa fait sa prière. Toi, tu t'amuses avec ton petit chameau.",
+    "text": "C'est la première sourate du Coran.",
     "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
+     "voice_id": "Imposing_Manner",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-papa"
   },
   {
-   "id": "narr-01b",
+   "id": "papa-03b",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "C'est l'heure de la prière. Papa prie, et toi, tu t'amuses.",
+    "text": "Elle a sept versets.",
     "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
+     "voice_id": "Imposing_Manner",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et on la récite dans chaque prière.",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
+  },
+  {
+   "id": "papa-06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Écoute. Tu dis :",
+    "voice_setting": {
+     "voice_id": "Imposing_Manner",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-papa"
   }
  ]
 }
