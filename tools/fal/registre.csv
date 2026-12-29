@@ -235,3 +235,7 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-29 16:02,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche K5b
 2026-12-29 16:32,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche K1c
 2026-12-29 16:32,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche K5c
+2026-12-29 16:48,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,s,0.3500,clip plan2
+2026-12-29 16:48,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,voix plan2
+2026-12-29 16:51,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.0700,lèvres plan2
+2026-12-29 16:51,fal-ai/minimax/speech-02-hd,31.000,caractères,0.0031,plan2-enfant
