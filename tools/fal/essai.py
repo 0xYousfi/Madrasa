@@ -158,6 +158,7 @@ def etape_retouche():
     l'image de départ, l'instruction et l'identifiant de sortie. Le prix est relevé et affiché avant ; une retouche
     plus chère que 0,10 $ est refusée."""
     total = 0.0
+    urls = {}       # « @id » : l'image d'une retouche précédente du même passage (retouches en chaîne)
     for e in CMD['retouches']:
         try:
             p = fal.prix(e['modele'])
@@ -168,8 +169,10 @@ def etape_retouche():
             if total + cout > PLAFOND_PASSAGE:
                 print('  plafond du passage atteint, arrêt'); break
             fal.verifier_budget(cout)
-            entree = {'prompt': e['prompt'], 'image_url': e['image_url'], **e.get('options', {})}
+            depart = urls[e['image_url'][1:]] if e['image_url'].startswith('@') else e['image_url']
+            entree = {'prompt': e['prompt'], 'image_url': depart, **e.get('options', {})}
             rep = fal.generer(e['modele'], entree)
+            urls[e['id']] = rep['images'][0]['url']
             png = fal.telecharger(rep['images'][0]['url'], SORTIE / 'images' / f"{e['id']}.png")
             jpg(png, png.with_suffix('.jpg'))
             fal.noter(e['modele'], 1, 'image', cout, f"retouche {e['id']}")
