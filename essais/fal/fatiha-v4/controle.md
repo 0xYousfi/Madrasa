@@ -17,3 +17,12 @@ Voix de l'enfant : ni la voix de garçon de MiniMax (adulte), ni la même rajeun
 | K1b | non | L'enfant reste sur le tapis : Kontext ne déplace pas les personnes. Refait (K1c) à partir de p01-k1, où l'enfant est déjà loin du tapis. |
 | K2b, K3b | gardées | Un vrai enfant, de dos ; la barbe de Papa est plus légère (petit écart accepté). |
 | K5b | presque | Papa sur le tapis orange, l'enfant à sa droite (place de la Sunna pour un enfant seul avec un adulte, accordée par le propriétaire) ; les chaussons sont sur le tapis : K5c les retire. |
+
+## Passage 4
+
+| Image | Verdict | Remarques |
+| --- | --- | --- |
+| K1c | non | L'enfant est remis sur le tapis, à côté de Papa (3e échec). Le plan 1 partira de p01-k1 (l'enfant sur sa petite chaise, loin du tapis) : c'est le clip qui le fera jouer avec un petit jouet dans les mains, puis s'arrêter pour écouter. |
+| K5c | gardée | Les chaussons sont retirés ; l'enfant prie à droite de Papa. |
+
+Images retenues : p01-k1 (plan 1), K0, K2b, K3b, K4, K5c.

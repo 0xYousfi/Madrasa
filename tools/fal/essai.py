@@ -213,6 +213,36 @@ def etape_voix_sur_mesure():
             print(f"  {l['id']} : échec ({ex})")
 
 
+def etape_levres():
+    """Test d'un plan parlé : un clip (image → vidéo), la réplique dite par la voix, puis la synchronisation des
+    lèvres sur le clip. CMD['levres'] : {id, clip: {modele, image_url, prompt, options}, voix: {modele, entree},
+    levres: {modele}, cout_prevu}."""
+    e = CMD['levres']
+    if e['cout_prevu'] > PLAFOND_PASSAGE:
+        raise SystemExit(f"Passage trop cher : {e['cout_prevu']} $ > {PLAFOND_PASSAGE} $")
+    fal.verifier_budget(e['cout_prevu'])
+    d = SORTIE / 'levres'
+    c = e['clip']
+    rep = fal.generer(c['modele'], {'prompt': c['prompt'], 'image_url': c['image_url'], **c.get('options', {})})
+    url_clip = rep['video']['url']
+    fal.telecharger(url_clip, d / f"{e['id']}-clip.mp4")
+    fal.noter(c['modele'], float(c.get('options', {}).get('duration', 5)), 's', c['cout'], f"clip {e['id']}")
+    v = e['voix']
+    rv = fal.generer(v['modele'], v['entree'])
+    url_voix = rv['audio']['url']
+    fal.telecharger(url_voix, d / f"{e['id']}-voix.mp3")
+    fal.noter(v['modele'], len(v['entree']['text']), 'caractères', 0.1 * len(v['entree']['text']) / 1000, f"voix {e['id']}")
+    l = e['levres']
+    rl = fal.generer(l['modele'], {'video_url': url_clip, 'audio_url': url_voix})
+    fal.telecharger(rl['video']['url'], d / f"{e['id']}-levres.mp4")
+    fal.noter(l['modele'], 5, 's', l['cout'], f"lèvres {e['id']}")
+    for x in e.get('autres_voix', []):
+        r = fal.generer(x['modele'], x['entree'])
+        fal.telecharger(r['audio']['url'], d / f"{x['id']}.mp3")
+        fal.noter(x['modele'], len(x['entree']['text']), 'caractères', 0.1 * len(x['entree']['text']) / 1000, x['id'])
+    print(f'  test {e["id"]} : clip, voix, lèvres ; dépense du mois : {fal.depense_du_mois():.3f} $')
+
+
 def etape_prix():
     """Relève seulement les prix (gratuit) : CMD['prix'] est une liste de modèles ; écrit prix.md dans le dossier."""
     lignes = ['| Modèle | Prix ($) | Unité |', '|---|---|---|']
@@ -233,4 +263,4 @@ if __name__ == '__main__':
         print(f'— étape {e}')
         {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut,
          'retouche': etape_retouche, 'prix': etape_prix,
-         'voix_sur_mesure': etape_voix_sur_mesure}[e]()
+         'voix_sur_mesure': etape_voix_sur_mesure, 'levres': etape_levres}[e]()

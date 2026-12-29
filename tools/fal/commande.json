@@ -1,28 +1,48 @@
 {
- "etape": "retouche",
+ "etape": "levres",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.1,
- "note": "Al-Fatiha film vivant : 2 dernières retouches sans déplacement (l'enfant joue à la place de la chaise, loin du tapis ; les chaussons hors du tapis, l'enfant à droite de Papa). Environ 0,08 $.",
- "retouches": [
-  {
-   "id": "K1c",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-k1.jpg",
+ "plafond_passage_usd": 0.5,
+ "note": "Al-Fatiha film vivant : test des lèvres sur le plan 2 (assis ensemble, image K2b) : clip Kling 5 s, réplique de Papa (voix n° 10), synchronisation Kling LipSync ; et la réplique de l'enfant (voix Lively_Girl). Environ 0,43 $.",
+ "levres": {
+  "id": "plan2",
+  "cout_prevu": 0.43,
+  "clip": {
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K2b.jpg",
+   "cout": 0.35,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
+    "duration": "5"
    },
-   "prompt": "Remove the small wooden chair. At exactly the same place, the child now sits cross-legged on the wooden floor, seen from behind, playing with a few wooden blocks and a small wooden camel toy on the floor in front of the child. Nothing else moves: the father keeps praying alone on his rug, hands on his chest. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
+   "prompt": "Medium shot at a child's eye level. The father sits cross-legged on his prayer rug, three-quarter view toward the camera, and talks gently to the child with a warm smile, his mouth moving as he speaks, nodding, one open hand. In the left foreground the child, seen only from behind, leans a little toward him and listens. The child's face is never visible. Calm, stylized 3D animation."
   },
-  {
-   "id": "K5c",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha-v4/images/K5b.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Remove the pair of slippers from the prayer rug and place them on the wooden floor behind the rug. Change nothing else. Keep exactly the same room, the same father (short beard, beige sweater, khaki trousers, barefoot), the same lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no frames, no mirror, no screen, no light rays or halo."
-  }
- ]
+  "voix": {
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Je disais الفاتحة, celle qui ouvre.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   }
+  },
+  "levres": {
+   "modele": "fal-ai/kling-video/lipsync/audio-to-video",
+   "cout": 0.07
+  },
+  "autres_voix": [
+   {
+    "id": "plan2-enfant",
+    "modele": "fal-ai/minimax/speech-02-hd",
+    "entree": {
+     "text": "Papa, qu'est-ce que tu disais ?",
+     "voice_setting": {
+      "voice_id": "Lively_Girl",
+      "speed": 1.0
+     },
+     "language_boost": "French"
+    }
+   }
+  ]
+ }
 }
