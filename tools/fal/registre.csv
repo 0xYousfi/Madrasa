@@ -267,3 +267,7 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-29 17:20,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,10.000,seconds,0.7000,clip p9-chemin
 2026-12-29 17:23,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p10-marche
 2026-12-29 17:26,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip p11-prier
+2026-12-29 17:35,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.1400,lèvres p5a
+2026-12-29 17:38,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.0700,lèvres p5b
+2026-12-29 17:40,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.0700,lèvres p8
+2026-12-29 17:43,fal-ai/kling-video/lipsync/audio-to-video,5.000,s,0.1400,lèvres p9
