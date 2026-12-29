@@ -183,6 +183,36 @@ def etape_retouche():
     print(f'Passage : {total:.3f} $ ; dépense du mois : {fal.depense_du_mois():.3f} $')
 
 
+def etape_voix_sur_mesure():
+    """Crée une voix sur mesure (MiniMax voice design, prix relevé avant ; refus au-delà de 3,50 $), garde son
+    identifiant dans <dossier>/voix_id.txt, puis dit les répliques demandées avec elle (speech-02-hd)."""
+    e = CMD['voix_sur_mesure']
+    p = fal.prix(e['modele'])
+    print(f"  prix de {e['modele']} : {p}")
+    cout = p[0] if p and isinstance(p[0], (int, float)) else None
+    if cout is None or cout > 3.5 or cout > PLAFOND_PASSAGE:
+        raise SystemExit(f'Voix sur mesure refusée : prix {p}, plafond du passage {PLAFOND_PASSAGE} $')
+    fal.verifier_budget(cout)
+    rep = fal.generer(e['modele'], {'prompt': e['prompt'], 'preview_text': e['apercu']})
+    vid = rep['custom_voice_id']
+    dossier = SORTIE / e.get('sous_dossier', 'voix-sur-mesure')
+    dossier.mkdir(parents=True, exist_ok=True)
+    (dossier / 'voix_id.txt').write_text(vid + '\n', encoding='utf-8')
+    fal.telecharger(rep['audio']['url'], dossier / 'apercu.mp3')
+    fal.noter(e['modele'], 1, 'voix', cout, f"voix sur mesure {vid}")
+    print(f'  voix créée : {vid}')
+    for l in e.get('lignes', []):
+        try:
+            r = fal.generer('fal-ai/minimax/speech-02-hd', {'text': l['texte'], 'language_boost': 'French',
+                                                            'voice_setting': {'voice_id': vid, 'speed': 1.0}})
+            fal.telecharger(r['audio']['url'], dossier / f"{l['id']}.mp3")
+            c = 0.1 * len(l['texte']) / 1000
+            fal.noter('fal-ai/minimax/speech-02-hd', len(l['texte']), 'caractères', c, l['id'])
+            print(f"  {l['id']} : {c:.4f} $")
+        except Exception as ex:
+            print(f"  {l['id']} : échec ({ex})")
+
+
 def etape_prix():
     """Relève seulement les prix (gratuit) : CMD['prix'] est une liste de modèles ; écrit prix.md dans le dossier."""
     lignes = ['| Modèle | Prix ($) | Unité |', '|---|---|---|']
@@ -202,4 +232,5 @@ if __name__ == '__main__':
     for e in etapes:
         print(f'— étape {e}')
         {'images': etape_images, 'clips': etape_clips, 'voix': etape_voix, 'brut': etape_brut,
-         'retouche': etape_retouche, 'prix': etape_prix}[e]()
+         'retouche': etape_retouche, 'prix': etape_prix,
+         'voix_sur_mesure': etape_voix_sur_mesure}[e]()

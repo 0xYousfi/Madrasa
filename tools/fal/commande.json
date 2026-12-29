@@ -1,18 +1,34 @@
 {
- "etape": "prix",
+ "etape": "voix_sur_mesure",
  "dossier": "essais/fal/fatiha-v4",
- "prix": [
-  "fal-ai/minimax/voice-design",
-  "fal-ai/minimax/voice-clone",
-  "fal-ai/minimax/speech-02-hd",
-  "fal-ai/minimax/speech-2.5-hd",
-  "fal-ai/elevenlabs/text-to-voice",
-  "fal-ai/elevenlabs/voice-design",
-  "fal-ai/elevenlabs/tts/eleven-v3",
-  "fal-ai/chatterbox/text-to-speech/multilingual",
-  "fal-ai/kling-video/lipsync/audio-to-video",
-  "fal-ai/sync-lipsync/v2",
-  "fal-ai/latentsync"
- ],
- "note": "Relevé gratuit des prix : voix sur mesure (voice design) et synchronisation des lèvres. Les 4 retouches de correction attendent le choix de la voix de l'enfant."
+ "plafond_passage_usd": 3.3,
+ "note": "Al-Fatiha film vivant : la voix de l'enfant, créée sur mesure (MiniMax voice design, 3 $ une seule fois, réutilisée dans toutes les vidéos), et les 5 répliques de l'enfant. Environ 3,01 $.",
+ "voix_sur_mesure": {
+  "modele": "fal-ai/minimax/voice-design",
+  "sous_dossier": "voix-enfant-sur-mesure",
+  "prompt": "A cheerful, curious 7-year-old French boy from France. A real young child's voice: light, high-pitched, soft and warm, with clear standard French pronunciation, natural and lively, speaking at a calm pace. Not an adult, not a teenager.",
+  "apercu": "Papa, qu'est-ce que tu disais ? Moi aussi, je veux apprendre !",
+  "lignes": [
+   {
+    "id": "e1",
+    "texte": "Papa, qu'est-ce que tu disais ?"
+   },
+   {
+    "id": "e2",
+    "texte": "Il me répond ?"
+   },
+   {
+    "id": "e3",
+    "texte": "Et الله répond encore ?"
+   },
+   {
+    "id": "e4",
+    "texte": "Moi aussi, je veux parler à الله !"
+   },
+   {
+    "id": "e5",
+    "texte": "Avec الفاتحة, je parle à الله."
+   }
+  ]
+ }
 }
