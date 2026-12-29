@@ -30,3 +30,10 @@ Le mushaf (plans 3, 4 et 8) est dessiné par nos outils : tools/videos/fatiha_mu
 | --- | --- | --- |
 | p01 prière, enfant derrière | 5 | Papa de dos, coudes pliés, mains sur la poitrine ; l'enfant assis derrière lui sur le tapis, de dos. La 23 n'a pas de Papa. |
 | p13 prient ensemble | aucune | 5 : pas de petit tapis, bras le long du corps ; 23 : l'enfant assis, la main levée. Refait : les deux sur un même tapis. |
+
+## Passage 4
+
+| Plan | Gardée | Remarques |
+| --- | --- | --- |
+| p13 même tapis | aucune | 7 : l'enfant à genoux tient la main de Papa ; 31 : ils se tiennent la main à côté du tapis. |
+| clip p01 (enfant assis sur le tapis) | bon, mais remplacé | Le propriétaire veut l'enfant sur une petite chaise derrière Papa, et Papa seul sur son tapis. |

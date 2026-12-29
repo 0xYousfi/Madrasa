@@ -1,35 +1,29 @@
 {
- "etape": [
-  "images",
-  "clips"
- ],
+ "etape": "images",
  "dossier": "essais/fal/fatiha",
- "note": "Vidéo al-Fatiha : clip du plan 1 (image p01-priere-derriere-5 contrôlée : Papa en prière, l'enfant assis derrière) et plan 13 refait (les deux côte à côte sur un même tapis, l'enfant à droite). Environ 0,38 $.",
+ "note": "Vidéo al-Fatiha, à la demande du propriétaire : plan 1, Papa prie sur son tapis, l'enfant assis derrière lui sur une petite chaise ; fin, deux tapis, l'enfant prie derrière Papa, les mains sur la poitrine. 2 graines. Environ 0,06 $.",
  "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.45,
+ "plafond_passage_usd": 0.15,
  "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
  "plans": [
   {
-   "id": "p13-meme-tapis",
+   "id": "p01-chaise",
    "graines": [
-    7,
-    31
+    5,
+    23
    ],
-   "prompt": "Seen from behind at the height of a child, in a cozy living room facing a bare plain cream wall, completely empty and smooth. One wide prayer rug lies on the floor facing the wall. On it, a father in a simple beige sweater and long trousers and a 7-year-old child stand side by side in prayer, the child at the father's right side, both standing still with their elbows bent and their hands placed on their chest. Both are seen only from behind, faces not visible. Warm late-afternoon light from a side window.",
-   "eviter": "face, close-up face, text, letters, calligraphy, sitting"
+   "prompt": "Seen from behind, in a cozy living room facing a bare plain cream wall, completely empty and smooth. A prayer rug lies on the floor facing the wall, and a father in a simple beige sweater and long trousers stands on it in prayer, seen only from behind, his elbows bent and his hands placed on his chest, head slightly bowed. Behind him, in the foreground, a 7-year-old child sits on a small low wooden chair, back to the camera, face not visible, watching him quietly. Warm late-afternoon light from a side window with a light curtain.",
+   "eviter": "face, close-up face, text, letters, calligraphy"
+  },
+  {
+   "id": "p13-deux-rangs",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Seen from behind, in a cozy living room facing a bare plain cream wall, completely empty and smooth. Two prayer rugs lie on the floor one behind the other, both facing the wall. On the front rug, near the wall, a father in a simple beige sweater and long trousers stands in prayer, his elbows bent and his hands placed on his chest. On the rug behind him, closer to the camera, a 7-year-old child stands in prayer the same way, elbows bent, hands on the chest. Both are seen only from behind, faces not visible. Warm late-afternoon light from a side window.",
+   "eviter": "face, close-up face, text, letters, calligraphy, sitting, holding hands"
   }
  ],
- "candidats_prix": [],
- "clips": [
-  {
-   "plan": "p01-priere-derriere",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/fatiha/images/p01-priere-derriere-5.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   },
-   "prompt": "The father stands still in prayer facing the wall, his hands on his chest, only breathing gently; the child sits quietly behind him on the rug and watches, without moving; the light moves softly. Calm, stylized 3D animation. Faces stay hidden. No one bows, no one walks."
-  }
- ]
+ "candidats_prix": []
 }
