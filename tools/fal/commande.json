@@ -1,64 +1,55 @@
 {
- "etape": "brut",
- "dossier": "essais/fal/naissance",
- "plafond_passage_usd": 0.04,
- "note": "Naissance du Prophète ﷺ : essai du réglage d'émotion de la voix n° 10 (surpris pour les questions, joyeux pour les exclamations), à comparer aux voix actuelles. Environ 0,02 $.",
- "brut": [
+ "etape": "images",
+ "dossier": "essais/fal/ikhlas",
+ "note": "Vidéo d'al-Ikhlas (storyboard accepté le 30 décembre) : 5 images, 2 graines chacune. Aucun compagnon ni aucune personne de la Sira : lieux vides ; Papa et l'enfant de dos dans la voiture ; aucun texte. Environ 0,15 $.",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.25,
+ "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
+ "plans": [
   {
-   "id": "v01c",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Puis elle te demande : et le Prophète صلى الله عليه وسلم, où est-il né ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-ton"
+   "id": "i1-voiture",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Inside a family car on a sunny day, view from the very back of the car: an adult father with short dark hair and a short neat beard, beige sweater, drives, seen only from behind (back of his head and shoulders, hands on the steering wheel); in the back seat, a 7-year-old child in neutral clothes sits in a booster seat, seen only from behind. Through the windshield, a calm country road with green trees and a bright blue sky.",
+   "eviter": "face, profile, text, letters, logos, license plates, screens"
   },
   {
-   "id": "p-q",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الكعبة, c'est la maison de qui ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-ton"
+   "id": "i2-mosquee",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A very simple small ancient mosque in Medina, Arabia, 7th century: low walls of mud brick, a flat roof of palm trunks and palm leaves, an open doorway, palm trees around, warm evening light, soft pink sky. Completely empty, nobody.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, minarets, domes, modern buildings, light rays, halo"
   },
   {
-   "id": "v08",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Un lundi, à La Mecque : محمد صلى الله عليه وسلم !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "happy"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-ton"
+   "id": "i3-nattes",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Inside a very simple small ancient mosque in Medina, Arabia, 7th century: a flat roof of palm leaves supported by palm-trunk pillars, sandy floor covered with rows of simple woven straw mats, soft evening light coming through the doorway, a small oil lamp hanging. Completely empty, nobody.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, minarets, domes, modern buildings, light rays, halo"
   },
   {
-   "id": "p-r1",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Oui ! الكعبة est la maison de الله.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "happy"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-ton"
+   "id": "i4-palmeraie",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A quiet sandy path winding through a palm grove in Medina, Arabia, 7th century: tall date palms, low mud-brick walls, dappled warm afternoon light. Completely empty, nobody.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, minarets, domes, modern buildings, light rays, halo"
+  },
+  {
+   "id": "i5-ciel",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A vast open sky above a calm country road seen from a low point of view: soft white clouds, the sky fading from pale blue to gold near the horizon, gentle green hills, peaceful and immense. Nobody.",
+   "eviter": "people, cars, text, letters, light rays, halo, sun face"
   }
  ]
 }
