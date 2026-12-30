@@ -1,146 +1,64 @@
 {
- "etape": "brut",
- "dossier": "essais/fal/jeu-arche",
- "plafond_passage_usd": 0.06,
- "note": "Jeu « Deux par deux » : les voix du narrateur, à nouveau (la commande précédente les écrivait dans medias/, que la génération n'enregistre pas). Dans essais/fal/jeu-arche/voix. Environ 0,04 $.",
- "brut": [
+ "etape": "images",
+ "dossier": "essais/fal/nouh",
+ "note": "Vidéo de Nouh (storyboard docs/conception/pilote-video/coran-nouh-arche.md, nouvelle situation de la cour de récréation, accord du propriétaire le 30 décembre) : 6 images, 2 graines chacune. Nouh jamais montré ; les moqueurs non montrés ; l'eau calme. Environ 0,18 $.",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.25,
+ "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
+ "plans": [
   {
-   "id": "consigne",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الله a dit à Nouh de faire monter un couple de chaque espèce. À toi : fais monter les animaux deux par deux !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "c1-cour",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A sunny primary school playground at recess: a few crumpled papers and wrappers lying on the ground; in the foreground a 7-year-old child in neutral clothes (simple sweater and trousers, neutral short hair), seen only from behind, face not visible, bending to pick up a paper; further away, a small group of three children in neutral clothes, seen from behind or from far away, laughing and pointing. Bright colorful school walls, a tree, hopscotch on the ground.",
+   "eviter": "face of the foreground child, profile, close-up faces, text, letters, logos, adults"
   },
   {
-   "id": "pas-celui",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Pas celui-là ! Cherche bien.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "c2-cour-fin",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "The same sunny primary school playground, now clean: in the foreground a 7-year-old child in neutral clothes (simple sweater and trousers, neutral short hair), seen only from behind, face not visible puts a paper into a green bin, and another child in neutral clothes, seen from behind, comes to help, holding papers. Warm, happy mood.",
+   "eviter": "faces, profile, text, letters, logos, adults"
   },
   {
-   "id": "bravo",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Bravo ! Un couple de plus dans l'arche.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "happy"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "n2-village",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "An ancient village of the far past: simple mud and stone houses on a wide green plain near low hills, palm trees and fields, soft morning light, peaceful. Nobody, no people, no animals.",
+   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea, modern buildings, minarets, domes"
   },
   {
-   "id": "fin",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Bravo ! Tous les animaux sont dans l'arche, deux par deux.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "happy"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "n4-chantier",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A construction site on a wide plain in the far past: the large unfinished hull of a big wooden boat made of planks, resting on wooden supports, a few wooden planks and simple tools lying on the ground, sawdust, warm light. Nobody, no people.",
+   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea"
   },
   {
-   "id": "autre-mouton",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre mouton ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "n6-chantier-fin",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "The same construction site: the big wooden boat made of planks is almost finished, with a roof and a side door, planks stacked nearby, evening light. Nobody, no people.",
+   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea"
   },
   {
-   "id": "autre-canard",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre canard ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "autre-lapin",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre lapin ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "autre-chameau",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre chameau ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "autre-elephant",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre éléphant ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "autre-girafe",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Où est l'autre girafe ?",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0,
-     "emotion": "surprised"
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "id": "n9-flotte",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A big wooden ark made of planks floating peacefully on a calm wide water under a clearing sky, soft golden light breaking through gentle clouds, calm reflections, serene and reassuring, no storm, no waves. Nobody visible.",
+   "eviter": "people, figures, animals visible, storm, big waves, lightning, dark scary sky, text, letters, rainbow"
   }
  ]
 }
