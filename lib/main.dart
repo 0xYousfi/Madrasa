@@ -11,6 +11,7 @@ import 'screens/lesson_screen.dart';
 import 'screens/papi_screen.dart';
 import 'screens/parents_screen.dart';
 import 'screens/challenge_screen.dart';
+import 'screens/games/ark_game_screen.dart';
 import 'screens/games/catch_game_screen.dart';
 import 'screens/games/cube_game_screen.dart';
 import 'screens/games/games_room_screen.dart';
@@ -136,6 +137,7 @@ Map<String, WidgetBuilder> appRoutes() => {
       '/jeux/cubes': (_) => const TowerGameScreen(),
       '/jeux/cube': (_) => const CubeGameScreen(),
       '/jeux/labyrinthe': (_) => const MazeGameScreen(),
+      '/jeux/arche': (_) => const ArkGameScreen(),
     };
 
 /// Une page rechargée sans son argument : on remplace tout de suite l'écran par la carte.

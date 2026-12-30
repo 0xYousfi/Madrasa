@@ -28,7 +28,7 @@ class GamesRoomScreen extends StatelessWidget {
                 const SizedBox(height: 12),
               ],
               const SizedBox(height: 6),
-              Text('D\'autres jeux arrivent : la suite des lanternes, l\'intrus, les suites logiques…',
+              Text('D\'autres jeux arrivent : l\'écho des lettres, la graine patiente, le partage juste…',
                   textAlign: TextAlign.center, style: bodyStyle(13, weight: FontWeight.w600, color: AppColors.muted)),
             ],
           ),
