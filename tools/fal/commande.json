@@ -1,64 +1,158 @@
 {
- "etape": "images",
+ "etape": "clips",
  "dossier": "essais/fal/jeu-arche",
- "note": "Jeu « Deux par deux » : les 5 autres animaux sur fond vert (canard, lapin, chameau, éléphant, girafe) et le décor de l'arche (sans personne, sans eau), 2 graines chacun. Environ 0,18 $ (budget de janvier).",
- "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.25,
- "style": "STYLE: stylized 3D animated feature film character, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light, painterly textures, cute and tender for young children, full body fully visible, centered, nothing cropped",
- "plans": [
+ "plafond_passage_usd": 5.6,
+ "note": "Jeu « Deux par deux » : 15 clips Kling 5 s (canard, lapin, chameau, éléphant, girafe : marche, attente, joie), à détourer nous-mêmes. Environ 5,25 $ (budget de janvier).",
+ "clips": [
   {
-   "id": "canard",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "A single cute duck, full body, seen from the side facing right, standing on its two orange feet, soft yellow feathers, orange beak, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+   "plan": "canard-marche",
+   "prompt": "The duck waddles calmly forward toward the right with cute little steps; the camera smoothly tracks it so it stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/canard-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   },
   {
-   "id": "lapin",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "A single cute rabbit, full body, seen from the side facing right, sitting upright on its four paws, soft beige-grey fur, long ears, white fluffy tail, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+   "plan": "canard-attend",
+   "prompt": "The duck stands in place, blinks, ruffles its feathers softly and turns its head left and right. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/canard-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   },
   {
-   "id": "chameau",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "A single cute camel with one hump, full body, seen from the side facing right, standing on its four long legs, sandy beige fur, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+   "plan": "canard-joie",
+   "prompt": "The duck happily flaps its little wings and hops in place two times, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/canard-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   },
   {
-   "id": "elephant",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "A single cute young elephant, full body, seen from the side facing right, standing on its four legs, soft grey skin, big round ears, small curled trunk, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+   "plan": "lapin-marche",
+   "prompt": "The rabbit hops calmly forward toward the right with small soft hops; the camera smoothly tracks it so it stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/lapin-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   },
   {
-   "id": "girafe",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "A single cute young giraffe, full body including the whole long neck and head, seen from the side facing right, standing on its four legs, golden yellow coat with brown patches, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+   "plan": "lapin-attend",
+   "prompt": "The rabbit sits in place, twitches its nose and ears, blinks and looks around gently. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/lapin-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   },
   {
-   "id": "decor-arche",
-   "graines": [
-    23,
-    5
-   ],
-   "prompt": "STYLE OVERRIDE: wide landscape scene. A large wooden ark made of planks resting on a gentle green grassy hill under a calm sunny sky, seen from the side, a wide wooden ramp lowered from its open side door down to the meadow on the left; a wide empty flat meadow with flowers in the foreground and on the left, soft clouds, warm golden afternoon light, peaceful. Nobody, no people, no animals, no water, no rain, no flood.",
-   "eviter": "people, figures, animals, water, sea, rain, flood, storm, text, letters, dark sky"
+   "plan": "lapin-joie",
+   "prompt": "The rabbit happily jumps up in place two times and wiggles its ears, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/lapin-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "chameau-marche",
+   "prompt": "The camel walks calmly forward toward the right with a gentle swaying gait; the camera smoothly tracks it so it stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/chameau-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "chameau-attend",
+   "prompt": "The camel stands in place, chews slowly, blinks and turns its head gently. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/chameau-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "chameau-joie",
+   "prompt": "The camel happily bobs its head and does a small joyful skip in place, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/chameau-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "elephant-marche",
+   "prompt": "The elephant walks calmly forward toward the right with heavy soft steps, its ears flapping gently; the camera smoothly tracks it so it stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/elephant-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "elephant-attend",
+   "prompt": "The elephant stands in place, flaps its ears, swings its little trunk and blinks. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/elephant-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "elephant-joie",
+   "prompt": "The elephant happily raises its trunk and does a small joyful bounce in place, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/elephant-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "girafe-marche",
+   "prompt": "The giraffe walks calmly forward toward the right with long graceful steps; the camera smoothly tracks it so it stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/girafe-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "girafe-attend",
+   "prompt": "The giraffe stands in place, blinks, flicks its ears and gently sways its long neck. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/girafe-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "girafe-joie",
+   "prompt": "The giraffe happily nods its head and does a small joyful skip in place, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/girafe-5.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   }
  ]
 }
