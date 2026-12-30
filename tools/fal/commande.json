@@ -1,89 +1,167 @@
 {
  "etape": "brut",
  "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.03,
- "note": "Al-Fatiha film vivant, version narrateur seul (choix du propriétaire) : les phrases nouvelles du narrateur (voix n° 10) ; Papa et l'enfant ne parlent plus. Environ 0,02 $.",
+ "plafond_passage_usd": 0.08,
+ "note": "Al-Fatiha, narrateur seul, texte retravaillé (transitions entre les scènes, accord du propriétaire le 30 décembre) : 13 phrases du narrateur (voix n° 10). Environ 0,06 $.",
  "brut": [
   {
-   "id": "n01",
+   "id": "m01a",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Papa prie. Toi, tu t'amuses avec ton chameau.",
+    "text": "Tu joues avec ton petit chameau, pendant que Papa prie.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n01b",
+   "id": "m01b",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Soudain, tu t'arrêtes. Tu écoutes.",
+    "text": "Papa murmure des mots très doux. Tu t'arrêtes pour écouter.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n02",
+   "id": "m02a",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Après la prière, tu lui demandes ce qu'il disait.",
+    "text": "Quand Papa a fini, tu lui demandes ce qu'il disait.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n02b",
+   "id": "m02b",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Il disait الفاتحة, celle qui ouvre.",
+    "text": "Il te sourit : c'était الفاتحة, celle qui ouvre.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n05",
+   "id": "m03a",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Puis il te confie un secret : quand tu la récites dans la prière, الله te répond !",
+    "text": "Elle ouvre le Coran : c'est la toute première sourate.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n10",
+   "id": "m03b",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Alors, vous allez prier ensemble.",
+    "text": "Regarde, elle a sept versets.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   },
   {
-   "id": "n11",
+   "id": "m04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "On la récite dans chaque prière, du matin jusqu'au soir.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m05a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Puis Papa se penche vers toi, pour te confier un secret.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m05b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Quand tu la récites dans la prière, الله te répond !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu dis :",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Alors tu te lèves. Toi aussi, tu veux parler à الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m11a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Papa et toi, vous priez ensemble.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-narrateur-2"
+  },
+  {
+   "id": "m11b",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
     "text": "Avec الفاتحة, tu parles à الله.",
@@ -93,7 +171,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-narrateur"
+   "sous_dossier": "voix-narrateur-2"
   }
  ]
 }
