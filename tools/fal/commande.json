@@ -1,28 +1,28 @@
 {
- "etape": "retouche",
+ "etape": "clips",
  "dossier": "essais/fal/ikhlas",
- "plafond_passage_usd": 0.1,
- "note": "Al-Ikhlas : retirer la personne du siège passager (i1-voiture-b-23), 2 graines. Environ 0,08 $.",
- "retouches": [
+ "plafond_passage_usd": 0.8,
+ "note": "Al-Ikhlas : 2 clips Kling 5 s (la voiture, retouchée sans passager ; la mosquée). Environ 0,70 $.",
+ "clips": [
   {
-   "id": "i1-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-voiture-b-23.jpg",
+   "plan": "i1-voiture",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The car drives calmly along the country road: the trees pass by on both sides through the windows, light and shadows slide gently over the seats. The father keeps driving, the child sits calmly; both stay seen strictly from behind, faces never visible. Nobody else appears. Calm, gentle, stylized 3D animation, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-k23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Remove the person sitting in the front passenger seat on the right: that seat is now empty. Keep exactly the same car, the same father driving on the left seen from behind, the same child in the middle of the rear seat seen strictly from behind (only the back of the head), the same road, lighting, colors and stylized 3D animation style. No face, no profile, no text."
+    "duration": "5"
+   }
   },
   {
-   "id": "i1-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-voiture-b-23.jpg",
+   "plan": "i2-mosquee",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The palm leaves sway gently in the evening breeze, a little sand drifts on the ground, the pink sky slowly turns golden. Nobody appears, no people, nothing else moves. Calm, stylized 3D animation, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i2-mosquee-5.jpg",
+   "duree": 5,
    "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Remove the person sitting in the front passenger seat on the right: that seat is now empty. Keep exactly the same car, the same father driving on the left seen from behind, the same child in the middle of the rear seat seen strictly from behind (only the back of the head), the same road, lighting, colors and stylized 3D animation style. No face, no profile, no text."
+    "duration": "5"
+   }
   }
  ]
 }
