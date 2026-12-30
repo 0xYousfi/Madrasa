@@ -1,177 +1,82 @@
 {
- "etape": "brut",
- "dossier": "essais/fal/fatiha-v4",
- "plafond_passage_usd": 0.08,
- "note": "Al-Fatiha, narrateur seul, texte retravaillé (transitions entre les scènes, accord du propriétaire le 30 décembre) : 13 phrases du narrateur (voix n° 10). Environ 0,06 $.",
- "brut": [
+ "etape": "images",
+ "dossier": "essais/fal/naissance",
+ "note": "Vidéo de la naissance du Prophète ﷺ (storyboard accepté le 30 décembre) : 8 images, 2 graines chacune. Aucune personne de la Sira, aucune lumière qui les représente ; famille dessinée, l'enfant de dos ; aucun texte (nous écrivons nous-mêmes محمد et « lundi »). Environ 0,25 $.",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.35,
+ "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
+ "plans": [
   {
-   "id": "m01a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Tu joues avec ton petit chameau, pendant que Papa prie.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n1-album",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Cozy family living room in the evening, warm lamp light, a soft beige sofa, a low wooden shelf with a plant, a window with light curtains. Rear view from behind the sofa. On the sofa, a mother in modest long clothing and a soft headscarf, seen from behind and slightly from the side, and next to her a 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face not visible. An open photo album rests on their knees; its pages show small soft pastel photos, blurry, no recognizable faces. Tender, cozy mood.",
+   "eviter": "face of the child, text, letters, writing, calligraphy, men"
   },
   {
-   "id": "m01b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa murmure des mots très doux. Tu t'arrêtes pour écouter.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n2-mecque",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "An ancient small town of the 6th century in Arabia, seen from a hill at dawn: simple cube-shaped houses of mud brick and stone, flat roofs, in a dry sandy valley completely surrounded by rocky ochre mountains, a few palm trees, a soft pink and gold sky, thin morning haze. Nobody, no people, no animals.",
+   "eviter": "people, figures, modern buildings, towers, minarets, domes, clock tower, cars, text, letters"
   },
   {
-   "id": "m02a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Quand Papa a fini, tu lui demandes ce qu'il disait.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n3-kaaba",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "In the middle of an ancient small town of the 6th century in Arabia, an open sandy courtyard; in its center, a simple cube-shaped stone building covered with a plain matte black cloth, completely plain, no writing, no patterns, no golden band, no embroidery. Simple mud brick houses around, rocky mountains behind, soft early morning light. Nobody, no people.",
+   "eviter": "people, figures, text, letters, writing, calligraphy, golden band, embroidery, patterns on the cloth, minarets, domes, modern buildings, clock tower, crowds"
   },
   {
-   "id": "m02b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il te sourit : c'était الفاتحة, celle qui ouvre.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n4-empreinte",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Close view of one large round elephant footprint pressed into soft golden sand on a desert path at the edge of a valley; far in the soft-focus background, rocky mountains and a tiny ancient town of cube houses. Calm, peaceful soft morning light. No animals, no people.",
+   "eviter": "elephant, animals, people, soldiers, weapons, text, letters"
   },
   {
-   "id": "m03a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Elle ouvre le Coran : c'est la toute première sourate.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n5-maison",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A quiet narrow street of an ancient town of the 6th century in Arabia at the first light of dawn: an old house with mud brick walls and a simple closed wooden door, a small palm tree beside it, a pale blue and gold sky. Nobody, no people, no glow, no special light.",
+   "eviter": "people, figures, glowing light, rays, halo, text, letters, modern objects"
   },
   {
-   "id": "m03b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Regarde, elle a sept versets.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n6-parchemin",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A single blank old parchment sheet, slightly unrolled, lying on a warm wooden table, soft golden light, gentle shadows, completely empty, nothing written on it.",
+   "eviter": "text, letters, writing, calligraphy, symbols, drawings, ink"
   },
   {
-   "id": "m04",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "On la récite dans chaque prière, du matin jusqu'au soir.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n7-calendrier",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Cozy family living room in the evening, warm lamp light, a soft beige sofa, a low wooden shelf with a plant, a window with light curtains. Close view of a wall near the shelf: a simple paper wall calendar hanging on a nail, its page completely blank, no numbers, no words; the soft blurred sofa behind.",
+   "eviter": "text, letters, numbers, writing, people"
   },
   {
-   "id": "m05a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Puis Papa se penche vers toi, pour te confier un secret.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
-  },
-  {
-   "id": "m05b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Quand tu la récites dans la prière, الله te répond !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
-  },
-  {
-   "id": "m06",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Tu dis :",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
-  },
-  {
-   "id": "m10",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Alors tu te lèves. Toi aussi, tu veux parler à الله.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
-  },
-  {
-   "id": "m11a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Papa et toi, vous priez ensemble.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
-  },
-  {
-   "id": "m11b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Avec الفاتحة, tu parles à الله.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-narrateur-2"
+   "id": "n8-fin",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Cozy family living room in the evening, warm lamp light, a soft beige sofa, a low wooden shelf with a plant, a window with light curtains. Rear view from behind the sofa. On the sofa, a mother in modest long clothing and a soft headscarf, seen from behind, her arm gently around a 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face not visible. The closed photo album rests on the child's knees. Peaceful, loving mood.",
+   "eviter": "face of the child, text, letters, writing, calligraphy, men"
   }
  ]
 }
