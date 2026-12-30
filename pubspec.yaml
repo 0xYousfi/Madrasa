@@ -27,6 +27,7 @@ flutter:
   assets:
     - assets/lessons/
     - assets/jeux/
+    - assets/jeux/arche/
     - assets/path.json
     - assets/niveaux.json
     - assets/contenu.json
