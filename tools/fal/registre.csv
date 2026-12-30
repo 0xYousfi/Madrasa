@@ -464,3 +464,7 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n6-chantier-fin-k23
 2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n9-flotte-k5
 2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n9-flotte-k23
+2026-12-30 19:50,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n4-chantier
+2026-12-30 19:52,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n7-pluie
+2026-12-30 19:55,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n9-flotte
+2026-12-30 19:58,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip c2-cour-fin
