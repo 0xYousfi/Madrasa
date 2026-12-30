@@ -6,6 +6,7 @@ import '../theme.dart';
 import '../content/contenu.dart';
 import '../models/pause_question.dart';
 import 'ecoute.dart';
+import 'jeu_arche/jeu_arche.dart';
 import 'pause_question.dart';
 
 /// Adresse d'un fichier de `web/videos/`, publié avec le site (hébergé sur GitHub Pages).
@@ -24,13 +25,19 @@ Uri videoUri(String file) => Contenu.media(file);
 /// ([PauseQuestionOverlay]), puis la vidéo reprend à `pause.t`. Rien ne l'annonce sur la barre de
 /// lecture : la question reste une surprise, comme au cinéma (choix du 28 décembre 2026).
 class LessonVideo extends StatefulWidget {
-  const LessonVideo({super.key, required this.id, this.pause, this.onPause});
+  const LessonVideo({super.key, required this.id, this.pause, this.pauseJeu, this.onPause});
 
   /// Nom des fichiers, sans extension : `web/videos/<id>.mp4` et `web/videos/<id>.jpg`.
   final String id;
 
   /// La question du milieu de la vidéo, sinon null.
   final PauseQuestion? pause;
+
+  /// Récits choisis : un jeu à la place de la question ; il s'ouvre en grand, puis la vidéo reprend.
+  final PauseJeu? pauseJeu;
+
+  /// L'instant de la pause (question ou jeu), s'il y en a une.
+  Duration? get _moment => pause?.moment ?? pauseJeu?.moment;
 
   /// Prévenu quand la vidéo s'arrête sur sa question (true) et quand elle repart (false).
   final ValueChanged<bool>? onPause;
@@ -65,31 +72,55 @@ class _LessonVideoState extends State<LessonVideo> {
 
   /// Arrête la vidéo juste avant sa question (le lecteur web ne donne la position qu'à ~200 ms près).
   void _surveiller() {
-    final p = widget.pause;
+    final m = widget._moment;
     final c = _controller;
-    if (p == null || c == null || _enPause) return;
+    if (m == null || c == null || _enPause) return;
     final ici = c.value.position;
     // On revient avant la question (vidéo revue, ou barre ramenée en arrière) : elle sera reposée.
-    if (_posee && ici < p.moment - const Duration(seconds: 1)) _posee = false;
+    if (_posee && ici < m - const Duration(seconds: 1)) _posee = false;
     if (_posee || !c.value.isPlaying) return;
-    final avant = p.moment - const Duration(milliseconds: 250);
+    final avant = m - const Duration(milliseconds: 250);
     // Seulement en lisant jusqu'à la question : pas si l'on a sauté plus loin avec la barre.
-    if (ici >= avant && ici < p.moment + const Duration(milliseconds: 1500)) {
+    if (ici >= avant && ici < m + const Duration(milliseconds: 1500)) {
       _posee = true;
       _enPause = true;
       c.pause();
       widget.onPause?.call(true);
+      if (widget.pause == null && widget.pauseJeu != null) _ouvrirJeu(widget.pauseJeu!);
     }
+  }
+
+  /// Le jeu s'ouvre en grand par-dessus la leçon ; quand il est fini (ou fermé), la vidéo reprend.
+  Future<void> _ouvrirJeu(PauseJeu j) async {
+    await Navigator.of(context).push(MaterialPageRoute<void>(
+      fullscreenDialog: true,
+      builder: (ctx) => Scaffold(
+        body: SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+            child: switch (j.jeu) {
+              'arche' => JeuArche(
+                  color: AppColors.teal,
+                  finLabel: 'La suite de l\'histoire',
+                  onFini: () => Navigator.of(ctx).pop(),
+                ),
+              _ => TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('Continuer')),
+            },
+          ),
+        ),
+      ),
+    ));
+    _reprendre();
   }
 
   void _reprendre() {
     final c = _controller;
-    final p = widget.pause;
+    final m = widget._moment;
     if (!mounted) return;
     setState(() => _enPause = false);
     widget.onPause?.call(false);
-    if (c == null || p == null) return;
-    c.seekTo(p.moment).then((_) {
+    if (c == null || m == null) return;
+    c.seekTo(m).then((_) {
       if (!mounted) return;
       Ecoute.prendre(this, () => _controller?.pause());
       c.play();
@@ -234,7 +265,7 @@ class _LessonVideoState extends State<LessonVideo> {
                     style: bodyStyle(13, color: AppColors.sunInk)),
               ),
             ),
-          if (_enPause)
+          if (_enPause && widget.pause != null)
             Positioned.fill(
               child: PauseQuestionOverlay(question: widget.pause!, video: widget.id, onFini: _reprendre),
             ),

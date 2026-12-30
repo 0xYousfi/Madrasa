@@ -1,0 +1,160 @@
+"""Nouh et l'arche en film vivant, racontée par le narrateur seul (voix n° 10), avec le jeu au milieu.
+
+    python3 tools/videos/coran_nouh.py [dossier_sortie]
+
+Storyboard : docs/conception/pilote-video/coran-nouh-arche.md (texte relu par l'agent Sources). La vidéo s'arrête
+après « … un couple de chaque espèce » : c'est là que le jeu « Deux par deux » s'ouvre (`pause_jeu`). Nouh n'est
+jamais montré ; l'eau est calme. Les animaux qui montent la rampe sont ceux du jeu (assets/jeux/arche/).
+Produit coran-nouh-arche-v2.mp4 (≤ 4 Mo), son affiche et l'instant de la pause.
+"""
+import json
+import random
+import subprocess
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import coran_al_fatiha_pilote as k  # noqa: E402
+from hijra_pilote import assembler, duree_audio  # noqa: E402
+
+RACINE = Path(__file__).resolve().parents[2]
+N = RACINE / 'essais' / 'fal' / 'nouh'
+IMG, CLIP = N / 'images', N / 'clips'
+JEU = RACINE / 'assets' / 'jeux' / 'arche'
+SERRE = ('silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.3:'
+         'stop_threshold=-40dB:stop_silence=0.25,atempo=1.07')
+NUIT = ",eq=brightness='-0.2*min(1,t/5)':saturation='1-0.35*min(1,t/5)':eval=frame"
+
+
+def pluie(src, sortie):
+    """Une pluie douce dessinée par-dessus le clip (fines gouttes claires), et le ciel un peu plus gris."""
+    lec = cv2.VideoCapture(str(src))
+    fps = lec.get(cv2.CAP_PROP_FPS) or 24
+    ok, im = lec.read()
+    h, w = im.shape[:2]
+    rnd = random.Random(3)
+    gouttes = [[rnd.uniform(0, w), rnd.uniform(0, h), rnd.uniform(14, 26)] for _ in range(260)]
+    tmp = sortie.with_suffix('.brut.mp4')
+    ecr = cv2.VideoWriter(str(tmp), cv2.VideoWriter_fourcc(*'mp4v'), fps, (w, h))
+    i = 0
+    while ok:
+        a = min(1.0, i / (fps * 1.5))  # la pluie arrive en 1,5 s
+        gris = cv2.addWeighted(im, 1 - 0.18 * a, np.full_like(im, 150), 0.18 * a, 0)
+        calque = np.zeros_like(im)
+        for g in gouttes:
+            g[1] = (g[1] + g[2] * 1.6) % h
+            g[0] = (g[0] + g[2] * 0.15) % w
+            cv2.line(calque, (int(g[0]), int(g[1])), (int(g[0] + g[2] * 0.1), int(g[1] + g[2])), (235, 235, 240), 1,
+                     cv2.LINE_AA)
+        ecr.write(cv2.addWeighted(gris, 1, calque, 0.55 * a, 0))
+        ok, im = lec.read()
+        i += 1
+    ecr.release()
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(tmp), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+                    '-pix_fmt', 'yuv420p', str(sortie)], check=True)
+    return sortie
+
+
+def montee(sortie, duree=4.5):
+    """Deux couples du jeu (mouton, chameau) montent la rampe jusqu'à la porte de l'arche, puis disparaissent."""
+    meta = json.loads((RACINE / 'assets' / 'jeux' / 'arche.json').read_text())
+    fps, cols = meta['fps'], meta['cols']
+    decor = Image.open(JEU / 'decor.jpg').convert('RGBA').resize((k.W, k.HT))
+
+    def images(a):
+        inf = meta['animaux'][a]
+        planche = Image.open(JEU / f'{a}-marche.webp')
+        return [planche.crop(((i % cols) * inf['w'], (i // cols) * inf['h'], (i % cols) * inf['w'] + inf['w'],
+                              (i // cols) * inf['h'] + inf['h'])) for i in range(inf['mouvements']['marche'])]
+    anims = {'mouton': images('mouton'), 'chameau': images('chameau')}
+    taille = {'mouton': 0.78, 'chameau': 1.08}
+    pied, porte = np.array([0.43, 0.82]), np.array([0.585, 0.695])
+    depart = np.array([0.30, 0.90])
+    file = [('chameau', 0.0, 1.0), ('chameau', 0.55, 0.9), ('mouton', 1.3, 1.0), ('mouton', 1.8, 0.9)]
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{k.W}x{k.HT}', '-r',
+                          '30', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
+                          str(sortie)], stdin=subprocess.PIPE)
+    for n in range(int(duree * 30)):
+        t = n / 30
+        fr = decor.copy()
+        for a, t0, pet in sorted(file, key=lambda x: -x[1]):
+            u = (t - t0) / 2.6
+            if u < 0 or u > 1:
+                continue
+            pos = depart + (pied - depart) * min(1, u * 2) if u < 0.5 else pied + (porte - pied) * (u - 0.5) * 2
+            alpha = 1.0 if u < 0.85 else (1 - u) / 0.15
+            hauteur = int(k.HT * 0.2 * taille[a] * pet * (0.7 + (pos[1] - 0.69) / 0.3 * 0.42))
+            im = anims[a][int(t * fps) % len(anims[a])]
+            im = im.resize((int(im.width * hauteur / im.height), hauteur), Image.LANCZOS)
+            if alpha < 1:
+                im.putalpha(im.getchannel('A').point(lambda v, al=alpha: int(v * al)))
+            fr.alpha_composite(im, (int(pos[0] * k.W - im.width / 2), int(pos[1] * k.HT - im.height)))
+        p.stdin.write(fr.convert('RGB').tobytes())
+    p.stdin.close()
+    p.wait()
+    return sortie
+
+
+def main():
+    out = Path(sys.argv[1] if len(sys.argv) > 1 else '/tmp/nouh')
+    out.mkdir(parents=True, exist_ok=True)
+    o = lambda nom: out / nom  # noqa: E731
+    (out / 'voix').mkdir(exist_ok=True)
+    for f in sorted((N / 'voix').glob('*.mp3')):
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-af', SERRE, str(out / 'voix' / f'{f.stem}.wav')],
+                       check=True)
+    v = lambda n: out / 'voix' / f'{n}.wav'  # noqa: E731
+    d = lambda n: duree_audio(v(n))  # noqa: E731
+    k.ambiances(out / 'ambiances')
+
+    def suite(*noms, debut=0.2, pas=0.3):
+        """Les voix les unes après les autres."""
+        pistes, t = [], debut
+        for n in noms:
+            pistes.append((v(n), t, 0, None))
+            t += d(n) + pas
+        return pistes
+
+    # ---------------------------------------------------------------- Partie 1 (jusqu'au jeu)
+    k.fixe(IMG / 'c1-cour-5.jpg', (1.0, 1.08, 0, 0, 0, 0), suite('o1a', 'o1b', 'o1c'), o('a1.mp4'), apres=0.4,
+           ambiance='nature')
+    k.fixe(IMG / 'n2-village-23.jpg', (1.0, 1.07, 0, 0.02, 0, 0), suite('o2'), o('a2.mp4'), apres=0.2, ambiance='nature')
+    k.fixe(IMG / 'n2-village-23.jpg', (1.07, 1.12, 0.02, 0.04, 0, 0), suite('o3a', 'o3b', 'o3c'), o('a3.mp4'), apres=0.3,
+           ambiance='nature', video_f=NUIT)
+    k.clip(CLIP / 'n4-chantier--kling-video.mp4', suite('o4'), o('a4.mp4'), duree_min=3.5, apres=0.2, ambiance='nature')
+    k.fixe(IMG / 'n4-chantier-k23.jpg', (1.25, 1.3, -0.12, -0.14, 0.08, 0.08), suite('o5'), o('a5.mp4'), apres=0.3,
+           ambiance='nature')
+    k.fixe(IMG / 'n6-chantier-fin-k23.jpg', (1.0, 1.08, 0, 0, 0, 0),
+           [(v('o6a'), 0.2, 0, None), (v('o6b'), 0.9 + d('o6a'), 0, None)], o('a6.mp4'), apres=0.3, ambiance='nature')
+    k.clip(pluie(CLIP / 'n7-pluie--kling-video.mp4', o('pluie.mp4')), suite('o7a', 'o7b'), o('a7.mp4'), duree_min=4.0,
+           apres=0.5, ambiance='nature')
+    p1 = [o(f'a{i}.mp4') for i in range(1, 8)]
+
+    # ---------------------------------------------------------------- Partie 2 (après le jeu)
+    k.clip(montee(o('montee.mp4')), suite('o8', debut=0.6), o('b1.mp4'), duree_min=4.0, apres=0.3, ambiance='nature')
+    k.clip(CLIP / 'n9-flotte--kling-video.mp4', suite('o9', debut=0.5), o('b2.mp4'), duree_min=3.5, apres=0.4,
+           ambiance='nature')
+    k.clip(CLIP / 'c2-cour-fin--kling-video.mp4', suite('o10a', 'o10b'), o('b3.mp4'), duree_min=5.0, apres=1.4,
+           ambiance='nature', texte=k.texte_filtre('=Même si on se moque,|je continue.', violet=True))
+    p2 = [o(f'b{i}.mp4') for i in range(1, 4)]
+
+    assembler(p1, o('partie1.mp4'))
+    assembler(p2, o('partie2.mp4'))
+    assembler([o('partie1.mp4'), o('partie2.mp4')], o('complet.mp4'))
+    video = o('coran-nouh-arche-v2.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(o('complet.mp4')), '-c:v', 'libx264', '-preset', 'slow',
+                    '-crf', '25', '-maxrate', '380k', '-bufsize', '760k', '-pix_fmt', 'yuv420p', '-c:a', 'aac',
+                    '-b:a', '80k', '-movflags', '+faststart', str(video)], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '2', '-i', str(o('partie1.mp4')), '-frames:v', '1', '-q:v', '4',
+                    str(o('coran-nouh-arche-v2.jpg'))], check=True)
+    t = float(subprocess.run(['ffprobe', '-v', '0', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of',
+                              'csv=p=0', str(o('partie1.mp4'))], capture_output=True, text=True).stdout)
+    print(f'pause_jeu.t = {t - 0.08:.2f} ; total {duree_audio(video):.1f} s')
+
+
+if __name__ == '__main__':
+    main()

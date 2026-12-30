@@ -11,12 +11,15 @@
   "status": "brouillon",
   "validated_by": null,
   "situation": {
-    "text": "{enfant}, tu apprends à faire du vélo avec Papa. Tu tombes, et tes cousins rigolent. Tu as envie de tout arrêter.",
-    "illustration": "velo_parc",
-    "illustration_alt": "Un petit vélo posé dans l'herbe d'un parc"
+    "text": "{enfant}, à la récré, tu vois des papiers par terre dans la cour. Tu proposes à tes copains : « On les ramasse ensemble ? » Ils rigolent et repartent jouer. Tu as envie de laisser tomber.",
+    "illustration": "cour_papiers",
+    "illustration_alt": "Une cour de récréation vide, avec des papiers par terre près d'une poubelle"
   },
-  "video": "coran-nouh-arche",
-  "jeu": "arche",
+  "video": "coran-nouh-arche-v2",
+  "pause_jeu": {
+    "t": 38.34,
+    "jeu": "arche"
+  },
   "story": "Il y a très longtemps, Allah a envoyé le prophète **Nouh** à son peuple. Pendant très, très longtemps, il les a appelés à adorer Allah seul. Mais peu de gens l'ont écouté. Un jour, Allah lui a demandé de construire un grand bateau : l'arche. Chaque fois que des gens passaient, ils se moquaient de lui. Que va faire Nouh ? Il a continué à construire l'arche. Puis l'eau est venue, du ciel et de la terre. Nouh est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux. Allah les a sauvés. **Même si on se moque, je continue.**",
   "sources": [
     {
@@ -86,6 +89,6 @@
       "feedback": "C'est faux : peu de gens l'ont écouté, mais il a continué."
     }
   ],
-  "mission": "Aujourd'hui, termine une chose difficile que tu voulais abandonner : un puzzle, un dessin ou un exercice.",
+  "mission": "Aujourd'hui, avec Papa ou Maman, ramasse cinq papiers qui traînent dehors. Jette-les à la poubelle, puis lave-toi les mains.",
   "parent_tip": "Racontez-lui une fois où vous avez continué malgré les moqueries ou la difficulté. Puis félicitez son effort, pas seulement le résultat."
 }

@@ -14,15 +14,15 @@ Sabr : continuer avec patience.
 
 ## Texte de la leçon
 - **Valeur :** Sabr, continuer avec patience.
-- **Situation :** {enfant}, tu apprends à faire du vélo avec Papa. Tu tombes, et tes cousins rigolent. Tu as envie de tout arrêter.
+- **Situation :** {enfant}, à la récré, tu vois des papiers par terre dans la cour. Tu proposes à tes copains : « On les ramasse ensemble ? » Ils rigolent et repartent jouer. Tu as envie de laisser tomber. *(30 décembre 2026 : la situation du vélo remplacée, à la demande du propriétaire, par une situation plus proche du récit — appeler au bien et être moqué ; relue par Scénario, Pédagogue et Sources.)*
 - **Histoire :** Il y a très longtemps, Allah a envoyé le prophète Nouh à son peuple. Pendant très, très longtemps, il les a appelés à adorer Allah seul. Mais peu de gens l'ont écouté. Un jour, Allah lui a demandé de construire un grand bateau : l'arche. Chaque fois que des gens passaient, ils se moquaient de lui. Que va faire Nouh ? Il a continué à construire l'arche. Puis l'eau est venue, du ciel et de la terre. Nouh est monté dans l'arche avec les croyants, et un couple de chaque espèce d'animaux. Allah les a sauvés. Même si on se moque, je continue.
 - **Question :** « Que fait Nouh pendant que les gens se moquent de lui ? »
   - Il construit une grande maison (faux)
   - **Il continue à construire l'arche (bonne réponse)**
   - Il plante un grand jardin (faux)
-- **Mission :** Aujourd'hui, termine une chose difficile que tu voulais abandonner : un puzzle, un dessin ou un exercice.
+- **Mission :** Aujourd'hui, avec Papa ou Maman, ramasse cinq papiers qui traînent dehors. Jette-les à la poubelle, puis lave-toi les mains.
 - **Conseil aux parents :** Racontez-lui une fois où vous avez continué malgré les moqueries ou la difficulté. Puis félicitez son effort, pas seulement le résultat.
-- **Illustration :** Un petit vélo posé dans l'herbe d'un parc (aucun personnage).
+- **Illustration :** Une cour de récréation vide, avec des papiers par terre près d'une poubelle (aucun personnage).
 
 ## Sources
 | Source | Référence | Ce qu'elle appuie | À vérifier |

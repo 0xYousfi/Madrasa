@@ -29,7 +29,7 @@ extension _Moments on _LessonViewState {
             boxShadow: [BoxShadow(color: universe.fg.withValues(alpha: 0.18), offset: const Offset(0, 8))],
           ),
           child: lesson.video != null
-              ? LessonVideo(id: lesson.video!, pause: lesson.pauseQuestion, onPause: _enPause)
+              ? LessonVideo(id: lesson.video!, pause: lesson.pauseQuestion, pauseJeu: lesson.pauseJeu, onPause: _enPause)
               : LessonIllustration(name: lesson.illustration, alt: lesson.illustrationAlt),
         ),
         const SizedBox(height: 18),

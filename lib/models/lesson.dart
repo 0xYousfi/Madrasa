@@ -143,6 +143,7 @@ class Lesson {
     this.surah,
     this.video,
     this.pauseQuestion,
+    this.pauseJeu,
     this.jeu,
     this.revision = const [],
   });
@@ -178,6 +179,9 @@ class Lesson {
 
   /// La question posée au milieu de la vidéo (récits), sinon null.
   final PauseQuestion? pauseQuestion;
+
+  /// Le jeu qui remplace la question au milieu de la vidéo (récits choisis), sinon null.
+  final PauseJeu? pauseJeu;
 
   /// Le moment de jeu de la leçon, entre la vidéo et la question (« arche » : Deux par deux), sinon null.
   final String? jeu;
@@ -222,6 +226,7 @@ class Lesson {
       pauseQuestion: j['pause_question'] == null
           ? null
           : PauseQuestion.fromJson(j['pause_question'] as Map<String, dynamic>),
+      pauseJeu: j['pause_jeu'] == null ? null : PauseJeu.fromJson(j['pause_jeu'] as Map<String, dynamic>),
       jeu: j['jeu'] as String?,
       revision: [
         for (final (i, r) in ((j['revision'] as List?) ?? const []).indexed)

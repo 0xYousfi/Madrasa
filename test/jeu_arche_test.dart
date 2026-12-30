@@ -18,9 +18,14 @@ void main() {
     expect(coupleArche(AgeBand.grands), 4);
   });
 
-  test('la leçon de Nouh a son moment de jeu', () {
+  test('la vidéo de Nouh s\'arrête sur le jeu, à la place de la question', () {
     final j = jsonDecode(File('assets/lessons/coran-nouh-arche.json').readAsStringSync()) as Map<String, dynamic>;
-    expect(Lesson.fromJson(j).jeu, 'arche');
+    final l = Lesson.fromJson(j);
+    expect(l.pauseJeu?.jeu, 'arche');
+    expect(l.pauseJeu!.t, greaterThan(0));
+    expect(l.pauseQuestion, isNull);
+    expect(l.jeu, isNull, reason: 'plus de moment de jeu séparé après la vidéo');
+    expect(File('web/videos/${l.video}.mp4').existsSync(), isTrue);
   });
 
   test('les planches d\'images : chaque animal a ses 3 mouvements, embarqués', () {

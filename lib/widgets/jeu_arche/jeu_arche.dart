@@ -20,9 +20,12 @@ part 'planches.dart';
 /// saute de joie et monte dans l'arche. Coran 11:40 : « un couple de chaque espèce » ; aucune liste d'animaux
 /// n'est donnée par les sources, le jeu n'en donne pas. Nouh n'est jamais montré ; ni eau, ni pluie.
 class JeuArche extends StatefulWidget {
-  const JeuArche({super.key, required this.color, required this.onFini});
+  const JeuArche({super.key, required this.color, required this.onFini, this.finLabel = 'À toi de répondre'});
 
   final Color color;
+
+  /// Le bouton de la fin (dans la vidéo : « La suite de l'histoire »).
+  final String finLabel;
 
   /// Tous les couples sont montés : on passe à la question de la leçon.
   final VoidCallback onFini;
@@ -242,7 +245,7 @@ class _JeuArcheState extends State<JeuArche> with SingleTickerProviderStateMixin
                   ),
                   if (!_parti)
                     _Accueil(color: widget.color, onStart: _commencer),
-                  if (_fini) _Fin(color: widget.color, onFini: widget.onFini),
+                  if (_fini) _Fin(color: widget.color, label: widget.finLabel, onFini: widget.onFini),
                 ]);
               }),
             ),

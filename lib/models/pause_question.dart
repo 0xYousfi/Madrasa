@@ -82,3 +82,19 @@ class PauseChoice {
         rawFeedback: j['feedback'] as String,
       );
 }
+
+
+/// Le jeu qui remplace la question au milieu d'une vidéo de récit (décision du 30 décembre 2026) : la vidéo
+/// s'arrête à [t], le jeu [jeu] s'ouvre en grand ; quand il est fini, la vidéo reprend à [t].
+/// Format : docs/format-lecon.md (`pause_jeu`).
+class PauseJeu {
+  const PauseJeu({required this.t, required this.jeu});
+
+  final double t;
+  final String jeu;
+
+  Duration get moment => Duration(milliseconds: (t * 1000).round());
+
+  factory PauseJeu.fromJson(Map<String, dynamic> j) =>
+      PauseJeu(t: (j['t'] as num).toDouble(), jeu: j['jeu'] as String);
+}

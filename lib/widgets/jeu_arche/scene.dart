@@ -182,9 +182,10 @@ class _Accueil extends StatelessWidget {
 
 /// La fin : tous les couples sont dans l'arche.
 class _Fin extends StatelessWidget {
-  const _Fin({required this.color, required this.onFini});
+  const _Fin({required this.color, required this.label, required this.onFini});
 
   final Color color;
+  final String label;
   final VoidCallback onFini;
 
   @override
@@ -203,7 +204,7 @@ class _Fin extends StatelessWidget {
           Text('Dans la vraie vie : range tes jouets deux par deux, avec Papa ou Maman.',
               textAlign: TextAlign.center, style: bodyStyle(14, weight: FontWeight.w700, color: AppColors.muted)),
           const SizedBox(height: 14),
-          PillButton(label: 'À toi de répondre', onPressed: onFini, background: color),
+          PillButton(label: label, onPressed: onFini, background: color),
         ]),
       ),
     );
