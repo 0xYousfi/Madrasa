@@ -1,64 +1,68 @@
 {
- "etape": "images",
+ "etape": "retouche",
  "dossier": "essais/fal/nouh",
- "note": "Vidéo de Nouh (storyboard docs/conception/pilote-video/coran-nouh-arche.md, nouvelle situation de la cour de récréation, accord du propriétaire le 30 décembre) : 6 images, 2 graines chacune. Nouh jamais montré ; les moqueurs non montrés ; l'eau calme. Environ 0,18 $.",
- "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.25,
- "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
- "plans": [
+ "plafond_passage_usd": 0.3,
+ "note": "Vidéo de Nouh : la même arche que le jeu d'un bout à l'autre (retouches du décor decor-arche-23) : le chantier, l'arche presque finie, l'arche qui flotte au calme. 3 retouches × 2 graines. Environ 0,24 $.",
+ "retouches": [
   {
-   "id": "c1-cour",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "A sunny primary school playground at recess: a few crumpled papers and wrappers lying on the ground; in the foreground a 7-year-old child in neutral clothes (simple sweater and trousers, neutral short hair), seen only from behind, face not visible, bending to pick up a paper; further away, a small group of three children in neutral clothes, seen from behind or from far away, laughing and pointing. Bright colorful school walls, a tree, hopscotch on the ground.",
-   "eviter": "face of the foreground child, profile, close-up faces, text, letters, logos, adults"
+   "id": "n4-chantier-k5",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The ark is now unfinished: only the bottom of its wooden hull is built, its rounded planks open at the top, with no roof and no door yet; a few wooden planks, a saw and a hammer lie on the grass nearby; no ramp. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   },
   {
-   "id": "c2-cour-fin",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "The same sunny primary school playground, now clean: in the foreground a 7-year-old child in neutral clothes (simple sweater and trousers, neutral short hair), seen only from behind, face not visible puts a paper into a green bin, and another child in neutral clothes, seen from behind, comes to help, holding papers. Warm, happy mood.",
-   "eviter": "faces, profile, text, letters, logos, adults"
+   "id": "n4-chantier-k23",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 23,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The ark is now unfinished: only the bottom of its wooden hull is built, its rounded planks open at the top, with no roof and no door yet; a few wooden planks, a saw and a hammer lie on the grass nearby; no ramp. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   },
   {
-   "id": "n2-village",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "An ancient village of the far past: simple mud and stone houses on a wide green plain near low hills, palm trees and fields, soft morning light, peaceful. Nobody, no people, no animals.",
-   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea, modern buildings, minarets, domes"
+   "id": "n6-chantier-fin-k5",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The ark is almost finished: its hull and roof are built, but a few roof planks are still missing, and a neat stack of wooden planks and a hammer lie on the grass next to it; no ramp yet. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   },
   {
-   "id": "n4-chantier",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "A construction site on a wide plain in the far past: the large unfinished hull of a big wooden boat made of planks, resting on wooden supports, a few wooden planks and simple tools lying on the ground, sawdust, warm light. Nobody, no people.",
-   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea"
+   "id": "n6-chantier-fin-k23",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 23,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The ark is almost finished: its hull and roof are built, but a few roof planks are still missing, and a neat stack of wooden planks and a hammer lie on the grass next to it; no ramp yet. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   },
   {
-   "id": "n6-chantier-fin",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "The same construction site: the big wooden boat made of planks is almost finished, with a roof and a side door, planks stacked nearby, evening light. Nobody, no people.",
-   "eviter": "people, figures, faces, text, letters, writing, light rays, halo, water, sea"
+   "id": "n9-flotte-k5",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The whole landscape is now covered by calm, gentle water up to the horizon: the same wooden ark, with its roof and closed door, floats peacefully on the calm water, softly reflected; the sky clears with warm golden light. No waves, no storm, no hill visible, nothing scary. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   },
   {
-   "id": "n9-flotte",
-   "graines": [
-    5,
-    23
-   ],
-   "prompt": "A big wooden ark made of planks floating peacefully on a calm wide water under a clearing sky, soft golden light breaking through gentle clouds, calm reflections, serene and reassuring, no storm, no waves. Nobody visible.",
-   "eviter": "people, figures, animals visible, storm, big waves, lightning, dark scary sky, text, letters, rainbow"
+   "id": "n9-flotte-k23",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "options": {
+    "seed": 23,
+    "guidance_scale": 3.5
+   },
+   "prompt": "The whole landscape is now covered by calm, gentle water up to the horizon: the same wooden ark, with its roof and closed door, floats peacefully on the calm water, softly reflected; the sky clears with warm golden light. No waves, no storm, no hill visible, nothing scary. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
   }
  ]
 }
