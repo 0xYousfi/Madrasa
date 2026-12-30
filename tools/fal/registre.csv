@@ -426,3 +426,13 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 16:15,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip girafe-marche
 2026-12-30 16:26,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip girafe-attend
 2026-12-30 16:29,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip girafe-joie
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,109.000,caractères,0.0109,consigne
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,28.000,caractères,0.0028,pas-celui
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,39.000,caractères,0.0039,bravo
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,58.000,caractères,0.0058,fin
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,23.000,caractères,0.0023,autre-mouton
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,23.000,caractères,0.0023,autre-canard
+2026-12-30 16:32,fal-ai/minimax/speech-02-hd,22.000,caractères,0.0022,autre-lapin
+2026-12-30 16:33,fal-ai/minimax/speech-02-hd,24.000,caractères,0.0024,autre-chameau
+2026-12-30 16:33,fal-ai/minimax/speech-02-hd,25.000,caractères,0.0025,autre-elephant
+2026-12-30 16:33,fal-ai/minimax/speech-02-hd,23.000,caractères,0.0023,autre-girafe
