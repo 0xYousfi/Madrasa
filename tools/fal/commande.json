@@ -1,35 +1,9 @@
 {
  "etape": "brut",
  "dossier": "essais/fal/naissance",
- "plafond_passage_usd": 0.12,
- "note": "Naissance du Prophète ﷺ : la voix du narrateur (voix n° 10) et les voix de la question du milieu (banque sira-naissance#b08). Environ 0,08 $.",
+ "plafond_passage_usd": 0.04,
+ "note": "Naissance du Prophète ﷺ : essai du réglage d'émotion de la voix n° 10 (surpris pour les questions, joyeux pour les exclamations), à comparer aux voix actuelles. Environ 0,02 $.",
  "brut": [
-  {
-   "id": "v01a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Tu regardes tes photos de bébé avec Maman.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v01b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Elle te raconte le jour de ta naissance.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
   {
    "id": "v01c",
    "modele": "fal-ai/minimax/speech-02-hd",
@@ -37,167 +11,12 @@
     "text": "Puis elle te demande : et le Prophète صلى الله عليه وسلم, où est-il né ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
+     "speed": 1.0,
+     "emotion": "surprised"
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v02",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il y a très longtemps, une ville dormait entre les montagnes : La Mecque.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v03a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Au milieu de la ville, il y avait الكعبة.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v03b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الكعبة, c'est la maison de الله.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v04a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Cette année-là, الله avait protégé الكعبة d'une armée venue avec des éléphants.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v04b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "On l'appelle l'année de l'éléphant.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v05a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Un lundi, un bébé est né dans une famille respectée de La Mecque.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v05b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Sa maman s'appelait آمنة.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v06a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "On raconte que son grand-père lui a choisi un nom : محمد.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v06b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Ce nom veut dire : celui qu'on loue beaucoup.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v07a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Plus tard, le Prophète صلى الله عليه وسلم jeûnait le lundi.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v07b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il a expliqué que c'était le jour où il était né.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "v08",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Un lundi, à La Mecque : محمد صلى الله عليه وسلم !",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
+   "sous_dossier": "voix-ton"
   },
   {
    "id": "p-q",
@@ -206,37 +25,26 @@
     "text": "الكعبة, c'est la maison de qui ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
+     "speed": 1.0,
+     "emotion": "surprised"
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-pause"
+   "sous_dossier": "voix-ton"
   },
   {
-   "id": "p-c1",
+   "id": "v08",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "الله",
+    "text": "Un lundi, à La Mecque : محمد صلى الله عليه وسلم !",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
+     "speed": 1.0,
+     "emotion": "happy"
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-c2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Du roi de La Mecque",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
+   "sous_dossier": "voix-ton"
   },
   {
    "id": "p-r1",
@@ -245,24 +53,12 @@
     "text": "Oui ! الكعبة est la maison de الله.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
+     "speed": 1.0,
+     "emotion": "happy"
     },
     "language_boost": "French"
    },
-   "sous_dossier": "voix-pause"
-  },
-  {
-   "id": "p-r2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Non, pas du roi. Écoute bien la suite…",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix-pause"
+   "sous_dossier": "voix-ton"
   }
  ]
 }
