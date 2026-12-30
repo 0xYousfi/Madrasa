@@ -1,28 +1,248 @@
 {
- "etape": "clips",
+ "etape": "brut",
  "dossier": "essais/fal/ikhlas",
- "plafond_passage_usd": 0.8,
- "note": "Al-Ikhlas : 2 clips Kling 5 s (la voiture, retouchée sans passager ; la mosquée). Environ 0,70 $.",
- "clips": [
+ "plafond_passage_usd": 0.12,
+ "note": "Al-Ikhlas : la voix du narrateur (voix n° 10, ton « surpris » sur les questions, « joyeux » sur les exclamations) et les voix de la question du milieu (banque coran-al-ikhlas#b03). Environ 0,08 $.",
+ "brut": [
   {
-   "plan": "i1-voiture",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The car drives calmly along the country road: the trees pass by on both sides through the windows, light and shadows slide gently over the seats. The father keeps driving, the child sits calmly; both stay seen strictly from behind, faces never visible. Nobody else appears. Calm, gentle, stylized 3D animation, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-k23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "w01a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Dans la voiture, Papa récite une toute petite sourate.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "i2-mosquee",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The palm leaves sway gently in the evening breeze, a little sand drifts on the ground, the pink sky slowly turns golden. Nobody appears, no people, nothing else moves. Calm, stylized 3D animation, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i2-mosquee-5.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "w01b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Une fois, deux fois, trois fois. Pourquoi la répète-t-il ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w02",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "C'est الإخلاص, une sourate de quatre versets.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w03",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Elle parle de الله : Il est Un, et rien ne Lui est égal.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w04",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Le Prophète صلى الله عليه وسلم a dit qu'elle vaut le tiers du Coran !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w05",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Un jour, un compagnon dirigeait la prière de ses amis.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w06",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À chaque prière, il terminait par الإخلاص.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w07a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ses amis l'ont raconté au Prophète صلى الله عليه وسلم.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w07b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il a dit : demandez-lui pourquoi.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w09a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Que va dire le Prophète صلى الله عليه وسلم ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w09b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il a dit : annoncez-lui que الله l'aime !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "w10",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Maintenant, toi aussi, tu la récites avec Papa.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "p-q",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "De qui parle cette sourate ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الله",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "D'un prophète",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui ! Elle parle de الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Non, pas d'un prophète. Écoute bien la suite…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
   }
  ]
 }
