@@ -24,6 +24,9 @@ insert into public.pauses_video (lecon, question, reponses, enonce_court, contex
   ('coran-al-fatiha', 'coran-al-fatiha#b06', array[1, 4], 'Al-Fatiha, on la récite quand ?',
    'Al-Fatiha, la première sourate du Coran…', 'Al-Fatiha, la première sourate du Coran : on la récite quand ?',
    array['Oui ! Regarde : du matin au soir, à chaque prière.',
-         'Pas seulement le vendredi ! Regarde le soleil passer sur le tapis…'])
+         'Pas seulement le vendredi ! Regarde le soleil passer sur le tapis…']),
+  ('sira-naissance', 'sira-naissance#b08', array[1, 2], 'La Kaaba, c''est la maison de qui ?',
+   'Au milieu de la ville, il y avait la Kaaba…', 'La Kaaba, c''est la maison de qui ?',
+   array['Oui ! La Kaaba est la maison d''Allah.', 'Non, pas du roi. Écoute bien la suite…'])
   on conflict (lecon) do update set question = excluded.question, reponses = excluded.reponses,
     enonce_court = excluded.enonce_court, contexte = excluded.contexte, dit = excluded.dit, retours = excluded.retours;

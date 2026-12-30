@@ -27,7 +27,9 @@ SERRE = ('silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:st
 
 def serrer(dossier):
     dossier.mkdir(parents=True, exist_ok=True)
-    for f in sorted((N / 'voix').glob('*.mp3')):
+    # voix-ton : les questions (« surpris ») et les exclamations (« joyeux »), choisies par le propriétaire ; elles
+    # remplacent les voix neutres du même nom.
+    for f in sorted((N / 'voix').glob('*.mp3')) + sorted((N / 'voix-ton').glob('v*.mp3')):
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(f), '-af', SERRE, str(dossier / (f.stem + '.wav'))],
                        check=True)
     return lambda n: dossier / f'{n}.wav'
