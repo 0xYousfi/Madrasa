@@ -458,3 +458,9 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n6-chantier-fin graine 23
 2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n9-flotte graine 5
 2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n9-flotte graine 23
+2026-12-30 19:40,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n4-chantier-k5
+2026-12-30 19:40,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n4-chantier-k23
+2026-12-30 19:40,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n6-chantier-fin-k5
+2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n6-chantier-fin-k23
+2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n9-flotte-k5
+2026-12-30 19:41,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n9-flotte-k23
