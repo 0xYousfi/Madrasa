@@ -36,7 +36,8 @@ def serrer(dossier):
 
 
 def couper(src, debut, duree, sortie, lent=1.0):
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(debut), '-i', str(src), '-t', str(duree), '-an', '-vf',
+    # -t avant -i : la durée est prise sur la source, puis ralentie (sinon le ralenti est coupé à `duree`).
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(debut), '-t', str(duree), '-i', str(src), '-an', '-vf',
                     f'setpts=PTS*{lent}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', str(sortie)],
                    check=True)
     return sortie

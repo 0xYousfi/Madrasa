@@ -15,7 +15,28 @@
     "illustration": "voiture_route",
     "illustration_alt": "L'intérieur d'une voiture, une route et un ciel bleu par le pare-brise"
   },
-  "video": "coran-al-ikhlas",
+  "video": "coran-al-ikhlas-v2",
+  "pause_question": {
+    "banque": "coran-al-ikhlas#b03",
+    "t": 25.43,
+    "image": "coran-al-ikhlas-v2-pause.jpg",
+    "contexte": "Al-Ikhlas, une sourate de quatre versets…",
+    "prompt": "De qui parle cette sourate ?",
+    "dit": "De qui parle cette sourate ?",
+    "choices": [
+      {
+        "text": "الله",
+        "lecture": "Allah",
+        "correct": true,
+        "feedback": "Oui ! Elle parle d'Allah."
+      },
+      {
+        "text": "D'un prophète",
+        "correct": false,
+        "feedback": "Non, pas d'un prophète. Écoute bien la suite…"
+      }
+    ]
+  },
   "story": "Papa récitait **al-Ikhlas**, une sourate de quatre versets. Elle dit qui est Allah : Il est Un, et rien ne Lui est égal. Le Prophète ﷺ a dit qu'elle vaut le tiers du Coran ! Un jour, un compagnon dirigeait la prière de ses amis. À chaque prière, il terminait par al-Ikhlas. Ses amis l'ont raconté au Prophète ﷺ. Il a dit : demandez-lui pourquoi. Le compagnon a répondu : elle décrit le Tout Miséricordieux, et j'aime la réciter. Que va dire le Prophète ﷺ ? Il a dit : annoncez-lui qu'Allah l'aime ! **Al-Ikhlas : je la récite avec amour.**",
   "surah": 112,
   "sources": [

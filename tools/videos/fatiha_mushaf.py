@@ -52,13 +52,12 @@ def couverture():
     return im.resize((W, H), Image.LANCZOS)
 
 
-_FOND = None
+_FOND = {}
 
 
-def _fond():
-    """Le fond (la pièce floutée) et la page vide avec son cadre : dessinés une seule fois."""
-    global _FOND
-    if _FOND is None:
+def _fond(titre='سُورَةُ الفَاتِحَةِ'):
+    """Le fond (la pièce floutée) et la page vide avec son cadre et son titre : dessinés une seule fois par titre."""
+    if titre not in _FOND:
         bg = Image.open(P03).convert('RGB').resize((s(1024), s(576))).filter(ImageFilter.GaussianBlur(s(18)))
         px0, py0, px1, py1 = s(262), s(18), s(762), s(558)
         sh = Image.new('L', bg.size, 0)
@@ -81,10 +80,10 @@ def _fond():
         cx = (px0 + px1) // 2
         d.rounded_rectangle((cx - s(150), py0 + s(52), cx + s(150), py0 + s(100)), radius=s(24), fill=TEAL,
                             outline=OR, width=s(3))
-        d.text((cx, py0 + s(78)), 'سُورَةُ الفَاتِحَةِ', font=ImageFont.truetype(AB, s(30)), fill=(255, 244, 214),
+        d.text((cx, py0 + s(78)), titre, font=ImageFont.truetype(AB, s(30)), fill=(255, 244, 214),
                anchor='mm', direction='rtl')
-        _FOND = (bg, cx, py0)
-    return _FOND
+        _FOND[titre] = (bg, cx, py0)
+    return _FOND[titre]
 
 
 def page(allumes=0, surligne=None):
@@ -115,6 +114,33 @@ def page(allumes=0, surligne=None):
             d.ellipse((ex - s(15), ey - s(15), ex + s(15), ey + s(15)), fill=(255, 240, 200), outline=OR, width=s(3))
             d.text((ex, ey + s(1)), an(n), font=fn, fill=BRUN, anchor='mm')
         y += s(47)
+    return im.resize((W, H), Image.LANCZOS)
+
+
+def page_sourate(numero, titre, allumes=0):
+    """La page d'une courte sourate (un verset par ligne), texte exact de assets/quran/<numero>.json, avec la basmala
+    en tête (sans numéro) ; les `allumes` premiers versets éclairés."""
+    q = json.load(open(RACINE / f'assets/quran/{numero}.json'))
+    bg, cx, py0 = _fond(titre)
+    im = bg.copy()
+    d = ImageDraw.Draw(im)
+    fq = ImageFont.truetype(QF, s(32))
+    fn = ImageFont.truetype(AB, s(18))
+    lignes = [(q['basmala'], None)] + [(v, k + 1) for k, v in enumerate(q['verses'])]
+    pas = s(62)
+    y = py0 + s(150) + (s(330) - pas * len(lignes)) // 2
+    for t, n in lignes:
+        w = d.textlength(t, font=fq, direction='rtl')
+        marge = s(44) if n else 0
+        lx = cx - (w + marge) / 2
+        if n and n <= allumes:
+            d.rounded_rectangle((lx - s(10), y - s(36), lx + marge + w + s(10), y + s(13)), radius=s(10), fill=DORE_PALE)
+        d.text((lx + marge + w, y), t, font=fq, fill=BRUN if n else TEAL, anchor='rs', direction='rtl')
+        if n:
+            ex, ey = lx + s(14), y - s(11)
+            d.ellipse((ex - s(15), ey - s(15), ex + s(15), ey + s(15)), fill=(255, 240, 200), outline=OR, width=s(3))
+            d.text((ex, ey + s(1)), an(n), font=fn, fill=BRUN, anchor='mm')
+        y += pas
     return im.resize((W, H), Image.LANCZOS)
 
 
