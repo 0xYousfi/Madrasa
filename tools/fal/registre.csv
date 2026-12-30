@@ -375,3 +375,21 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 12:31,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche i1-k23
 2026-12-30 12:35,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip i1-voiture
 2026-12-30 12:38,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip i2-mosquee
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,54.000,caractères,0.0054,w01a
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,58.000,caractères,0.0058,w01b
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,45.000,caractères,0.0045,w02
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,56.000,caractères,0.0056,w03
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,69.000,caractères,0.0069,w04
+2026-12-30 13:15,fal-ai/minimax/speech-02-hd,54.000,caractères,0.0054,w05
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,42.000,caractères,0.0042,w06
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,54.000,caractères,0.0054,w07a
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,33.000,caractères,0.0033,w07b
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,82.000,caractères,0.0082,w08
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,44.000,caractères,0.0044,w09a
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,41.000,caractères,0.0041,w09b
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,47.000,caractères,0.0047,w10
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,28.000,caractères,0.0028,p-q
+2026-12-30 13:16,fal-ai/minimax/speech-02-hd,4.000,caractères,0.0004,p-c1
+2026-12-30 13:17,fal-ai/minimax/speech-02-hd,13.000,caractères,0.0013,p-c2
+2026-12-30 13:17,fal-ai/minimax/speech-02-hd,25.000,caractères,0.0025,p-r1
+2026-12-30 13:17,fal-ai/minimax/speech-02-hd,45.000,caractères,0.0045,p-r2
