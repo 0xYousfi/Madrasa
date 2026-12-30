@@ -1,38 +1,268 @@
 {
- "etape": "clips",
+ "etape": "brut",
  "dossier": "essais/fal/naissance",
- "plafond_passage_usd": 1.2,
- "note": "Naissance du Prophète ﷺ : 3 clips Kling 5 s (l'album, La Mecque à l'aube, la fin). La Kaaba reste en image fixe animée par nous (pas de risque qu'un clip ajoute des personnes). Environ 1,05 $.",
- "clips": [
+ "plafond_passage_usd": 0.12,
+ "note": "Naissance du Prophète ﷺ : la voix du narrateur (voix n° 10) et les voix de la question du milieu (banque sira-naissance#b08). Environ 0,08 $.",
+ "brut": [
   {
-   "plan": "n1-album",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The mother slowly turns a page of the photo album; the child leans a little closer to look; the curtains move softly in the breeze; warm light. Everything stays calm and gentle, stylized 3D animation. The child stays seen only from behind, face never visible. No text, no new people.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n1-k5.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "v01a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu regardes tes photos de bébé avec Maman.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "n2-mecque",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "Very slow camera push forward over the ancient town at dawn; the palm leaves sway gently; thin morning haze drifts; the sun rises slowly. No people, no animals, nothing else moves.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n2-mecque-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "v01b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Elle te raconte le jour de ta naissance.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "n8-fin",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The mother gently hugs the child closer; the child rests the head on her shoulder; both stay seen from behind; the curtains move softly; warm evening light. Everything stays calm and gentle, stylized 3D animation. The child stays seen only from behind, face never visible. No text, no new people.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n8-fin-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "v01c",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Puis elle te demande : et le Prophète صلى الله عليه وسلم, où est-il né ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v02",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il y a très longtemps, une ville dormait entre les montagnes : La Mecque.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v03a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Au milieu de la ville, il y avait الكعبة.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v03b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الكعبة, c'est la maison de الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v04a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Cette année-là, الله avait protégé الكعبة d'une armée venue avec des éléphants.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v04b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "On l'appelle l'année de l'éléphant.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v05a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Un lundi, un bébé est né dans une famille respectée de La Mecque.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v05b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Sa maman s'appelait آمنة.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v06a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "On raconte que son grand-père lui a choisi un nom : محمد.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v06b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ce nom veut dire : celui qu'on loue beaucoup.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v07a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Plus tard, le Prophète صلى الله عليه وسلم jeûnait le lundi.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v07b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il a expliqué que c'était le jour où il était né.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "v08",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Un lundi, à La Mecque : محمد صلى الله عليه وسلم !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "p-q",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الكعبة, c'est la maison de qui ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الله",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-c2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Du roi de La Mecque",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Oui ! الكعبة est la maison de الله.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
+  },
+  {
+   "id": "p-r2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Non, pas du roi. Écoute bien la suite…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix-pause"
   }
  ]
 }
