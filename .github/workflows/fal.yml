@@ -21,7 +21,7 @@ concurrency:
 jobs:
   generer:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90  # 15 clips Kling d'affilée prennent plus de 40 minutes
     env:
       FAL_KEY: ${{ secrets.FAL_KEY }}
     steps:
