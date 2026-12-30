@@ -1,68 +1,48 @@
 {
- "etape": "retouche",
+ "etape": "clips",
  "dossier": "essais/fal/nouh",
- "plafond_passage_usd": 0.3,
- "note": "Vidéo de Nouh : la même arche que le jeu d'un bout à l'autre (retouches du décor decor-arche-23) : le chantier, l'arche presque finie, l'arche qui flotte au calme. 3 retouches × 2 graines. Environ 0,24 $.",
- "retouches": [
+ "plafond_passage_usd": 1.5,
+ "note": "Vidéo de Nouh : 4 clips Kling 5 s (le chantier, la pluie douce sur l'arche, l'arche qui flotte au calme, la cour à la fin). Environ 1,40 $.",
+ "clips": [
   {
-   "id": "n4-chantier-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "plan": "n4-chantier",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "A light breeze moves the grass and the flowers, the clouds drift slowly in the sky, a little sawdust swirls near the planks. The camera slowly pushes in toward the unfinished wooden ark. No people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n4-chantier-k23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The ark is now unfinished: only the bottom of its wooden hull is built, its rounded planks open at the top, with no roof and no door yet; a few wooden planks, a saw and a hammer lie on the grass nearby; no ramp. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
+    "duration": "5"
+   }
   },
   {
-   "id": "n4-chantier-k23",
-   "modele": "fal-ai/flux-pro/kontext",
+   "plan": "n7-pluie",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The sky slowly fills with soft grey clouds and a gentle light rain begins to fall on the wooden ark and the meadow; small drops sparkle in the soft light. No storm, no lightning, no wind gusts, no people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
    "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The ark is now unfinished: only the bottom of its wooden hull is built, its rounded planks open at the top, with no roof and no door yet; a few wooden planks, a saw and a hammer lie on the grass nearby; no ramp. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
+    "duration": "5"
+   }
   },
   {
-   "id": "n6-chantier-fin-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "plan": "n9-flotte",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The wooden ark floats and bobs very gently on the calm water, soft ripples spread around it, the clouds part and the warm golden light grows brighter. No waves, no people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n9-flotte-k23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The ark is almost finished: its hull and roof are built, but a few roof planks are still missing, and a neat stack of wooden planks and a hammer lie on the grass next to it; no ramp yet. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
+    "duration": "5"
+   }
   },
   {
-   "id": "n6-chantier-fin-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
+   "plan": "c2-cour-fin",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The child seen from behind on the right puts a paper into the green bin; the other child walks over with a smile and drops more papers into the bin too; they stay calm and friendly. The child on the right stays seen from behind, face never visible. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c2-cour-fin-23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The ark is almost finished: its hull and roof are built, but a few roof planks are still missing, and a neat stack of wooden planks and a hammer lie on the grass next to it; no ramp yet. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
-  },
-  {
-   "id": "n9-flotte-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The whole landscape is now covered by calm, gentle water up to the horizon: the same wooden ark, with its roof and closed door, floats peacefully on the calm water, softly reflected; the sky clears with warm golden light. No waves, no storm, no hill visible, nothing scary. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
-  },
-  {
-   "id": "n9-flotte-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The whole landscape is now covered by calm, gentle water up to the horizon: the same wooden ark, with its roof and closed door, floats peacefully on the calm water, softly reflected; the sky clears with warm golden light. No waves, no storm, no hill visible, nothing scary. Keep exactly the same camera, the same hill, sky, light, colors and stylized 3D animation style. Nobody, no people, no animals, no text."
+    "duration": "5"
+   }
   }
  ]
 }
