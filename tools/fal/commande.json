@@ -1,28 +1,146 @@
 {
- "etape": "clips",
- "dossier": "essais/fal/jeu-arche",
- "plafond_passage_usd": 0.8,
- "note": "Jeu « Deux par deux » : les 2 clips de la girafe arrêtés par la limite de 40 minutes de GitHub (attente, joie). Environ 0,70 $ (budget de janvier).",
- "clips": [
+ "etape": "brut",
+ "dossier": "medias/audio/jeux",
+ "plafond_passage_usd": 0.06,
+ "note": "Jeu « Deux par deux » (leçon de Nouh) : les voix du narrateur (voix n° 10) pour les consignes du jeu, directement dans medias/audio/jeux/arche/. Environ 0,04 $.",
+ "brut": [
   {
-   "plan": "girafe-attend",
-   "prompt": "The giraffe stands in place, blinks, flicks its ears and gently sways its long neck. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/girafe-5.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "consigne",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الله a dit à Nouh de faire monter un couple de chaque espèce. À toi : fais monter les animaux deux par deux !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
   },
   {
-   "plan": "girafe-joie",
-   "prompt": "The giraffe happily nods its head and does a small joyful skip in place, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/girafe-5.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "pas-celui",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Pas celui-là ! Cherche bien.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "bravo",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Bravo ! Un couple de plus dans l'arche.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "fin",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Bravo ! Tous les animaux sont dans l'arche, deux par deux.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-mouton",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre mouton ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-canard",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre canard ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-lapin",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre lapin ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-chameau",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre chameau ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-elephant",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre éléphant ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
+  },
+  {
+   "id": "autre-girafe",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Où est l'autre girafe ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "arche"
   }
  ]
 }
