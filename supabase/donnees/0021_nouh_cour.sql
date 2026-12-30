@@ -26,7 +26,19 @@ update public.reponses set texte = 'Je rigole avec eux et j''arrête.', retour =
 update public.reponses set texte = 'Je ne propose plus jamais rien.', retour = 'Ta bonne idée compte. Que dit la phrase à retenir ?'
   where question = 'coran-nouh-arche#b11' and rang = 6;
 
--- La question du puzzle reste (continuer quand c'est difficile), rattachée au fait de la situation.
-update public.questions set fait_principal = 'fait-coran-nouh-arche-13' where id = 'coran-nouh-arche#b12';
-delete from public.question_faits where question = 'coran-nouh-arche#b12' and fait = 'fait-coran-nouh-arche-14';
-insert into public.question_faits values ('coran-nouh-arche#b12', 'fait-coran-nouh-arche-13') on conflict do nothing;
+-- La question du puzzle suit la nouvelle mission (fait 14). Elle garde son fait principal : deux questions du même
+-- type sur le même fait seraient un doublon (règle 3, index cle_unique).
+update public.questions set enonce = 'Avec Papa, tu ramasses des papiers dehors. Il en manque encore deux. Tu as envie d''arrêter. Que fais-tu ?'
+  where id = 'coran-nouh-arche#b12';
+update public.reponses set texte = 'Je continue jusqu''à cinq papiers.', retour = 'Bravo ! Tu continues, même quand c''est long.'
+  where question = 'coran-nouh-arche#b12' and rang = 1;
+update public.reponses set texte = 'Je laisse les papiers par terre.', retour = 'Ils resteraient par terre. Que fais-tu quand c''est long ?'
+  where question = 'coran-nouh-arche#b12' and rang = 2;
+update public.reponses set texte = 'Je demande à Papa de finir pour moi.', retour = 'Papa t''aide un peu, mais qui finit la mission ?'
+  where question = 'coran-nouh-arche#b12' and rang = 3;
+update public.reponses set texte = 'Je dis que c''est trop nul.', retour = 'C''est juste un peu long. Que fais-tu quand c''est long ?'
+  where question = 'coran-nouh-arche#b12' and rang = 4;
+update public.reponses set texte = 'Je rentre jouer à la place.', retour = 'La mission attend encore. Que fais-tu quand c''est long ?'
+  where question = 'coran-nouh-arche#b12' and rang = 5;
+update public.reponses set texte = 'Je cache les papiers derrière un arbre.', retour = 'Les cacher ne nettoie rien. Que fais-tu quand c''est long ?'
+  where question = 'coran-nouh-arche#b12' and rang = 6;
