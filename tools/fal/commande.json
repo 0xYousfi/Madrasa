@@ -1,38 +1,64 @@
 {
- "etape": "clips",
+ "etape": "images",
  "dossier": "essais/fal/jeu-arche",
- "plafond_passage_usd": 1.2,
- "note": "Jeu « Deux par deux » : essai d'animal animé par l'IA, étape 2 : 3 clips Kling 5 s du mouton (marche, attente, joie), à détourer nous-mêmes. Environ 1,05 $ (budget de janvier).",
- "clips": [
+ "note": "Jeu « Deux par deux » : les 5 autres animaux sur fond vert (canard, lapin, chameau, éléphant, girafe) et le décor de l'arche (sans personne, sans eau), 2 graines chacun. Environ 0,18 $ (budget de janvier).",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.25,
+ "style": "STYLE: stylized 3D animated feature film character, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light, painterly textures, cute and tender for young children, full body fully visible, centered, nothing cropped",
+ "plans": [
   {
-   "plan": "mouton-marche",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The sheep walks calmly forward toward the right with a soft cute bouncy gait; the camera smoothly tracks it so the sheep stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "canard",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "A single cute duck, full body, seen from the side facing right, standing on its two orange feet, soft yellow feathers, orange beak, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
+   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
   },
   {
-   "plan": "mouton-attend",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The sheep stands still in place, breathing softly, blinking, flicking its ears and gently turning its head left and right, then looking back to the side. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "lapin",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "A single cute rabbit, full body, seen from the side facing right, sitting upright on its four paws, soft beige-grey fur, long ears, white fluffy tail, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
+   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
   },
   {
-   "plan": "mouton-joie",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The sheep happily hops in place two times with its four legs, wiggles its little tail and shakes its fluffy wool with joy, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "chameau",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "A single cute camel with one hump, full body, seen from the side facing right, standing on its four long legs, sandy beige fur, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
+   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+  },
+  {
+   "id": "elephant",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "A single cute young elephant, full body, seen from the side facing right, standing on its four legs, soft grey skin, big round ears, small curled trunk, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
+   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+  },
+  {
+   "id": "girafe",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "A single cute young giraffe, full body including the whole long neck and head, seen from the side facing right, standing on its four legs, golden yellow coat with brown patches, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
+   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs, green fur"
+  },
+  {
+   "id": "decor-arche",
+   "graines": [
+    23,
+    5
+   ],
+   "prompt": "STYLE OVERRIDE: wide landscape scene. A large wooden ark made of planks resting on a gentle green grassy hill under a calm sunny sky, seen from the side, a wide wooden ramp lowered from its open side door down to the meadow on the left; a wide empty flat meadow with flowers in the foreground and on the left, soft clouds, warm golden afternoon light, peaceful. Nobody, no people, no animals, no water, no rain, no flood.",
+   "eviter": "people, figures, animals, water, sea, rain, flood, storm, text, letters, dark sky"
   }
  ]
 }
