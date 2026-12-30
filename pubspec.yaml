@@ -26,6 +26,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/lessons/
+    - assets/jeux/
     - assets/path.json
     - assets/niveaux.json
     - assets/contenu.json

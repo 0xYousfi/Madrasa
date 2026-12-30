@@ -143,6 +143,7 @@ class Lesson {
     this.surah,
     this.video,
     this.pauseQuestion,
+    this.jeu,
     this.revision = const [],
   });
 
@@ -177,6 +178,9 @@ class Lesson {
 
   /// La question posée au milieu de la vidéo (récits), sinon null.
   final PauseQuestion? pauseQuestion;
+
+  /// Le moment de jeu de la leçon, entre la vidéo et la question (« arche » : Deux par deux), sinon null.
+  final String? jeu;
 
   /// Les questions de révision, plus difficiles que la question de la leçon
   /// (« Je me souviens », models/revision_questions.dart). Format : docs/format-lecon.md.
@@ -218,6 +222,7 @@ class Lesson {
       pauseQuestion: j['pause_question'] == null
           ? null
           : PauseQuestion.fromJson(j['pause_question'] as Map<String, dynamic>),
+      jeu: j['jeu'] as String?,
       revision: [
         for (final (i, r) in ((j['revision'] as List?) ?? const []).indexed)
           RevisionQuestion.fromJson(r as Map<String, dynamic>, i + 1),

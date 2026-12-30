@@ -1,0 +1,60 @@
+{
+ "fps": 12,
+ "cols": 8,
+ "animaux": {
+  "mouton": {
+   "w": 209,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  },
+  "canard": {
+   "w": 174,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  },
+  "lapin": {
+   "w": 180,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  },
+  "chameau": {
+   "w": 219,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  },
+  "elephant": {
+   "w": 300,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  },
+  "girafe": {
+   "w": 130,
+   "h": 220,
+   "mouvements": {
+    "marche": 24,
+    "attend": 30,
+    "joie": 36
+   }
+  }
+ }
+}

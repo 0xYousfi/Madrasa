@@ -5,6 +5,7 @@ import '../models/lesson.dart';
 import '../models/progress.dart';
 import '../models/universes.dart';
 import '../theme.dart';
+import '../widgets/jeu_arche/jeu_arche.dart';
 import '../widgets/mission_card.dart';
 import '../widgets/celebrations.dart';
 import '../widgets/common.dart';
@@ -102,7 +103,7 @@ class _LessonView extends StatefulWidget {
 }
 
 /// Les moments d'une leçon (maquettes 12 à 17) : l'histoire (et sa sourate), la question, la mission.
-enum _Moment { histoire, sourate, question, mission }
+enum _Moment { histoire, sourate, jeu, question, mission }
 
 class _LessonViewState extends State<_LessonView> {
   _Moment _moment = _Moment.histoire;
@@ -184,13 +185,14 @@ class _LessonViewState extends State<_LessonView> {
   Widget build(BuildContext context) {
     final universe = universeById(lesson.universe);
     final rang = switch (_moment) {
-      _Moment.histoire || _Moment.sourate => 0,
+      _Moment.histoire || _Moment.sourate || _Moment.jeu => 0,
       _Moment.question => 1,
       _Moment.mission => 2,
     };
     final (Widget corps, Widget? bas) = switch (_moment) {
       _Moment.histoire => (this._histoire(universe), this._basHistoire()),
       _Moment.sourate => (this._sourate(universe), null),
+      _Moment.jeu => (this._jeu(universe), null),
       _Moment.question => (this._question(universe), this._basQuestion()),
       _Moment.mission => (this._mission(), this._basMission()),
     };

@@ -1,8 +1,8 @@
 {
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
- "version": "2026-12-15",
+ "version": "2026-12-30",
  "schema": 1,
- "taille_totale": 10640508,
+ "taille_totale": 15868914,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -905,6 +905,106 @@
    "empreinte": "b4053b51a4fed7f4"
   },
   {
+   "chemin": "assets/jeux/arche.json",
+   "taille": 766,
+   "empreinte": "26b89fb997623d38"
+  },
+  {
+   "chemin": "assets/jeux/arche/canard-attend.webp",
+   "taille": 245876,
+   "empreinte": "4afca3dc4b1a1aed"
+  },
+  {
+   "chemin": "assets/jeux/arche/canard-joie.webp",
+   "taille": 308086,
+   "empreinte": "807a0b098960594e"
+  },
+  {
+   "chemin": "assets/jeux/arche/canard-marche.webp",
+   "taille": 199222,
+   "empreinte": "f0fb2452f864dc99"
+  },
+  {
+   "chemin": "assets/jeux/arche/chameau-attend.webp",
+   "taille": 360180,
+   "empreinte": "a91fbb0151961b38"
+  },
+  {
+   "chemin": "assets/jeux/arche/chameau-joie.webp",
+   "taille": 430774,
+   "empreinte": "60e5bf2895cee730"
+  },
+  {
+   "chemin": "assets/jeux/arche/chameau-marche.webp",
+   "taille": 303948,
+   "empreinte": "a25f37ec0bba97aa"
+  },
+  {
+   "chemin": "assets/jeux/arche/decor.jpg",
+   "taille": 60088,
+   "empreinte": "c50749794ba29b35"
+  },
+  {
+   "chemin": "assets/jeux/arche/elephant-attend.webp",
+   "taille": 286142,
+   "empreinte": "5cb0d031082ccc96"
+  },
+  {
+   "chemin": "assets/jeux/arche/elephant-joie.webp",
+   "taille": 360980,
+   "empreinte": "c7ec40ba07d51aa3"
+  },
+  {
+   "chemin": "assets/jeux/arche/elephant-marche.webp",
+   "taille": 264610,
+   "empreinte": "f380d1f87ab4a6a1"
+  },
+  {
+   "chemin": "assets/jeux/arche/girafe-attend.webp",
+   "taille": 262702,
+   "empreinte": "3222600b612ed5e8"
+  },
+  {
+   "chemin": "assets/jeux/arche/girafe-joie.webp",
+   "taille": 335852,
+   "empreinte": "17a395ee2eeaf0f8"
+  },
+  {
+   "chemin": "assets/jeux/arche/girafe-marche.webp",
+   "taille": 220348,
+   "empreinte": "cf1953f391d1ed02"
+  },
+  {
+   "chemin": "assets/jeux/arche/lapin-attend.webp",
+   "taille": 226084,
+   "empreinte": "c90b293df968fa1d"
+  },
+  {
+   "chemin": "assets/jeux/arche/lapin-joie.webp",
+   "taille": 297068,
+   "empreinte": "2d7c289d116550d7"
+  },
+  {
+   "chemin": "assets/jeux/arche/lapin-marche.webp",
+   "taille": 218518,
+   "empreinte": "c081cb5bf79fe126"
+  },
+  {
+   "chemin": "assets/jeux/arche/mouton-attend.webp",
+   "taille": 276774,
+   "empreinte": "bcd192fd4abd06fa"
+  },
+  {
+   "chemin": "assets/jeux/arche/mouton-joie.webp",
+   "taille": 334934,
+   "empreinte": "30e7c489be7ad13f"
+  },
+  {
+   "chemin": "assets/jeux/arche/mouton-marche.webp",
+   "taille": 232798,
+   "empreinte": "862dfc8407872549"
+  },
+  {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
    "taille": 3109,
    "empreinte": "0eb47001bc196480"
@@ -1141,8 +1241,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-fatiha.json",
-   "taille": 4049,
-   "empreinte": "061eb0001b3d9f8b"
+   "taille": 4722,
+   "empreinte": "737c8aebfac5fc6f"
   },
   {
    "chemin": "assets/lessons/coran-al-fil.json",
@@ -1156,8 +1256,8 @@
   },
   {
    "chemin": "assets/lessons/coran-al-ikhlas.json",
-   "taille": 4146,
-   "empreinte": "c25ae35c2dd51ef2"
+   "taille": 4743,
+   "empreinte": "53a52e2179d9cb72"
   },
   {
    "chemin": "assets/lessons/coran-al-kafirun.json",
@@ -1231,8 +1331,8 @@
   },
   {
    "chemin": "assets/lessons/coran-nouh-arche.json",
-   "taille": 3769,
-   "empreinte": "496640d6365e645d"
+   "taille": 3787,
+   "empreinte": "1d359e338b87b31c"
   },
   {
    "chemin": "assets/lessons/coran-quraych.json",
@@ -1481,8 +1581,8 @@
   },
   {
    "chemin": "assets/lessons/sira-hijra.json",
-   "taille": 4354,
-   "empreinte": "06cd4d86faac9918"
+   "taille": 5104,
+   "empreinte": "b648a45c0515dd5f"
   },
   {
    "chemin": "assets/lessons/sira-isra.json",
@@ -1516,8 +1616,8 @@
   },
   {
    "chemin": "assets/lessons/sira-naissance.json",
-   "taille": 4316,
-   "empreinte": "a7e0cf585b2e9b01"
+   "taille": 4934,
+   "empreinte": "3056e3916ef2b736"
   },
   {
    "chemin": "assets/lessons/sira-premiers-musulmans.json",
