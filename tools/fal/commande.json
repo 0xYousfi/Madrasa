@@ -1,14 +1,28 @@
 {
  "etape": "brut",
- "dossier": "essais/fal/nouh",
- "plafond_passage_usd": 0.12,
- "note": "Vidéo de Nouh : la voix du narrateur (voix n° 10), texte relu par l'agent Sources le 30 décembre. Environ 0,08 $.",
+ "dossier": "essais/fal/jeu-arche",
+ "plafond_passage_usd": 0.06,
+ "note": "Jeu « Deux par deux » dans la vidéo (spécification du designer, accord du propriétaire le 30 décembre) : 12 phrases variées du narrateur (voix n° 10). Environ 0,04 $.",
  "brut": [
   {
-   "id": "o1a",
+   "id": "entree",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "À la récré, tu vois des papiers par terre.",
+    "text": "À toi ! Fais monter les animaux deux par deux.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "aide1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Touche un animal, puis son pareil.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
@@ -18,114 +32,10 @@
    "sous_dossier": "voix"
   },
   {
-   "id": "o1b",
+   "id": "aide2",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Tu dis : « On les ramasse ensemble ? »",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o1c",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Tes copains rigolent. Tu as envie de laisser tomber.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o2",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il y a très longtemps, الله a envoyé le prophète نوح à son peuple.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o3a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il est resté très, très longtemps parmi eux.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o3b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Il les a appelés à adorer الله seul.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o3c",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Mais peu de gens ont cru avec lui.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o4",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Un jour, الله lui a demandé de construire un grand bateau : l'arche.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o5",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Chaque fois que des chefs de son peuple passaient, ils se moquaient de lui.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o6a",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Que va faire نوح ?",
+    "text": "Regarde bien : lequel lui ressemble ?",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0,
@@ -136,10 +46,36 @@
    "sous_dossier": "voix"
   },
   {
-   "id": "o6b",
+   "id": "non2",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Il a continué à construire l'arche !",
+    "text": "Hmm… regarde encore.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "non3",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Presque ! Cherche son pareil.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "oui1",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les voilà ensemble !",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0,
@@ -150,49 +86,10 @@
    "sous_dossier": "voix"
   },
   {
-   "id": "o7a",
+   "id": "oui2",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Puis l'eau est venue, du ciel et de la terre.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o7b",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "الله lui a dit de faire monter un couple de chaque espèce.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o8",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Les croyants sont montés avec lui.",
-    "voice_setting": {
-     "voice_id": "Deep_Voice_Man",
-     "speed": 1.0
-    },
-    "language_boost": "French"
-   },
-   "sous_dossier": "voix"
-  },
-  {
-   "id": "o9",
-   "modele": "fal-ai/minimax/speech-02-hd",
-   "entree": {
-    "text": "Et الله a sauvé نوح et les gens de l'arche !",
+    "text": "Tu as trouvé !",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0,
@@ -203,10 +100,10 @@
    "sous_dossier": "voix"
   },
   {
-   "id": "o10a",
+   "id": "oui3",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Comme نوح a continué, tu continues à ramasser.",
+    "text": "Deux par deux, comme الله l'a dit.",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0
@@ -216,10 +113,51 @@
    "sous_dossier": "voix"
   },
   {
-   "id": "o10b",
+   "id": "encore",
    "modele": "fal-ai/minimax/speech-02-hd",
    "entree": {
-    "text": "Et un copain vient t'aider !",
+    "text": "Encore un couple !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "fin2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Ces couples sont tous dans l'arche !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "suite",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Écoute la suite de l'histoire…",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "tous",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Regarde : ils montent tous, deux par deux !",
     "voice_setting": {
      "voice_id": "Deep_Voice_Man",
      "speed": 1.0,
