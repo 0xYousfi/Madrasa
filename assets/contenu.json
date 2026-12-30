@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-30",
  "schema": 1,
- "taille_totale": 15868914,
+ "taille_totale": 15891855,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -1005,6 +1005,31 @@
    "empreinte": "862dfc8407872549"
   },
   {
+   "chemin": "assets/jeux/arche/sons/carillon.mp3",
+   "taille": 7593,
+   "empreinte": "6baab5787b1f9b96"
+  },
+  {
+   "chemin": "assets/jeux/arche/sons/ding.mp3",
+   "taille": 5242,
+   "empreinte": "ec26af5386545039"
+  },
+  {
+   "chemin": "assets/jeux/arche/sons/pop.mp3",
+   "taille": 1324,
+   "empreinte": "9bb5aa559825a75b"
+  },
+  {
+   "chemin": "assets/jeux/arche/sons/sabots.mp3",
+   "taille": 7123,
+   "empreinte": "aec14ba02c528924"
+  },
+  {
+   "chemin": "assets/jeux/arche/sons/toc.mp3",
+   "taille": 1481,
+   "empreinte": "de47a76977fe95b6"
+  },
+  {
    "chemin": "assets/lessons/arabe-01-lettre-alif.json",
    "taille": 3109,
    "empreinte": "0eb47001bc196480"
@@ -1331,8 +1356,8 @@
   },
   {
    "chemin": "assets/lessons/coran-nouh-arche.json",
-   "taille": 3787,
-   "empreinte": "1d359e338b87b31c"
+   "taille": 3965,
+   "empreinte": "53489b2afc103d48"
   },
   {
    "chemin": "assets/lessons/coran-quraych.json",

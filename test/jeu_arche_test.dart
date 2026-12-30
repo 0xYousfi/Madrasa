@@ -10,12 +10,13 @@ import 'package:explorateurs/models/profiles.dart';
 import 'package:explorateurs/models/progress.dart';
 import 'package:explorateurs/widgets/jeu_arche/jeu_arche.dart';
 
-/// « Deux par deux », le moment de jeu de la leçon de Nouh (docs/jeux/arche.md).
+/// « Deux par deux », joué dans la vidéo de Nouh (docs/jeux/arche.md).
 void main() {
-  test('le nombre de couples selon l\'âge', () {
+  test('le nombre de couples et le temps selon l\'âge', () {
     expect(coupleArche(AgeBand.petits), 2);
     expect(coupleArche(AgeBand.moyens), 3);
     expect(coupleArche(AgeBand.grands), 4);
+    expect(tempsArche(AgeBand.petits), greaterThan(tempsArche(AgeBand.grands)));
   });
 
   test('la vidéo de Nouh s\'arrête sur le jeu, à la place de la question', () {
@@ -24,50 +25,56 @@ void main() {
     expect(l.pauseJeu?.jeu, 'arche');
     expect(l.pauseJeu!.t, greaterThan(0));
     expect(l.pauseQuestion, isNull);
-    expect(l.jeu, isNull, reason: 'plus de moment de jeu séparé après la vidéo');
     expect(File('web/videos/${l.video}.mp4').existsSync(), isTrue);
   });
 
-  test('les planches d\'images : chaque animal a ses 3 mouvements, embarqués', () {
+  test('les planches, le décor et les sons sont embarqués ; les voix existent', () {
     final meta = jsonDecode(File('assets/jeux/arche.json').readAsStringSync()) as Map<String, dynamic>;
-    final animaux = meta['animaux'] as Map<String, dynamic>;
-    expect(animaux, isNotEmpty);
-    for (final e in animaux.entries) {
+    for (final e in (meta['animaux'] as Map<String, dynamic>).entries) {
       for (final m in ['marche', 'attend', 'joie']) {
         expect(File('assets/jeux/arche/${e.key}-$m.webp').existsSync(), isTrue, reason: '${e.key} $m');
       }
     }
     expect(File('assets/jeux/arche/decor.jpg').existsSync(), isTrue);
+    for (final s in ['pop', 'toc', 'carillon', 'ding', 'sabots']) {
+      expect(File('assets/jeux/arche/sons/$s.mp3').existsSync(), isTrue, reason: s);
+    }
+    for (final v in ['entree', 'aide1', 'aide2', 'pas-celui', 'non2', 'non3', 'oui1', 'oui2', 'oui3', 'encore', 'fin2',
+      'suite', 'tous', 'autre-mouton', 'autre-girafe']) {
+      expect(File('medias/audio/jeux/arche/$v.mp3').existsSync(), isTrue, reason: v);
+    }
   });
 
-  testWidgets('le jeu s\'ouvre sur le verset, puis se joue sans erreur', (tester) async {
+  testWidgets('le jeu se joue dans un cadre, sans écran ni bouton à part', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await progressStore.load(profileId: 'enfant2');
-    tester.view.physicalSize = const Size(390, 1000);
+    tester.view.physicalSize = const Size(390, 800);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     var fini = false;
     await tester.pumpWidget(MaterialApp(
       home: Scaffold(
-        body: SingleChildScrollView(
-          child: JeuArche(color: const Color(0xFF1F4E8C), onFini: () => fini = true),
-        ),
+        body: Center(child: SizedBox(width: 360, height: 360, child: JeuArche(onFini: () => fini = true))),
       ),
     ));
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pump(const Duration(milliseconds: 800));
     expect(find.textContaining('un couple de chaque espèce'), findsOneWidget);
-    await tester.tap(find.text('C\'est parti !'));
-    await tester.pump();
-    expect(find.text('Touche un animal : il va à l\'arche.'), findsOneWidget);
-    // Des touchers dans le pré : un animal part vers l'arche, ou rien ne se passe.
-    final scene = tester.getRect(find.descendant(of: find.byType(AspectRatio), matching: find.byType(CustomPaint)).first);
-    for (final f in [0.2, 0.5, 0.8]) {
-      await tester.tapAt(Offset(scene.left + scene.width * f, scene.top + scene.height * 0.88));
-      await tester.pump(const Duration(milliseconds: 300));
-    }
-    for (var i = 0; i < 20; i++) {
+    expect(find.text('C\'est parti !'), findsNothing);
+    // Les animaux entrent dans le pré, puis on touche un peu partout.
+    for (var i = 0; i < 30; i++) {
       await tester.pump(const Duration(milliseconds: 100));
     }
-    expect(fini, isFalse);
+    for (final f in [0.2, 0.5, 0.8]) {
+      await tester.tapAt(Offset(15 + 360 * f, 220 + 360 * 0.9));
+      await tester.pump(const Duration(milliseconds: 200));
+    }
+    // Le bouton discret « passer » : la vidéo reprend.
+    await tester.tap(find.byIcon(Icons.skip_next_rounded));
+    await tester.pump();
+    expect(fini, isTrue);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pump(const Duration(seconds: 6));
     expect(tester.takeException(), isNull);
   });
 }

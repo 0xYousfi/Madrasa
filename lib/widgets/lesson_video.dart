@@ -56,6 +56,9 @@ class _LessonVideoState extends State<LessonVideo> {
 
   /// La question est à l'écran / a été posée depuis le dernier passage avant elle.
   bool _enPause = false;
+
+  /// Le jeu est en cours dans le cadre (et [_jeuSort] : il s'en va, la vidéo va reprendre).
+  bool _jeu = false, _jeuSort = false;
   bool _posee = false;
 
   @override
@@ -86,31 +89,31 @@ class _LessonVideoState extends State<LessonVideo> {
       _enPause = true;
       c.pause();
       widget.onPause?.call(true);
-      if (widget.pause == null && widget.pauseJeu != null) _ouvrirJeu(widget.pauseJeu!);
+      if (widget.pause == null && widget.pauseJeu != null) _ouvrirJeu();
     }
   }
 
-  /// Le jeu s'ouvre en grand par-dessus la leçon ; quand il est fini (ou fermé), la vidéo reprend.
-  Future<void> _ouvrirJeu(PauseJeu j) async {
-    await Navigator.of(context).push(MaterialPageRoute<void>(
-      fullscreenDialog: true,
-      builder: (ctx) => Scaffold(
-        body: SafeArea(
-          child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
-            child: switch (j.jeu) {
-              'arche' => JeuArche(
-                  color: AppColors.teal,
-                  finLabel: 'La suite de l\'histoire',
-                  onFini: () => Navigator.of(ctx).pop(),
-                ),
-              _ => TextButton(onPressed: () => Navigator.of(ctx).pop(), child: const Text('Continuer')),
-            },
-          ),
-        ),
-      ),
-    ));
-    _reprendre();
+  /// Récits choisis : le jeu se joue DANS le cadre de la vidéo. L'image figée laisse place au décor du jeu (le même),
+  /// le cadre s'agrandit en carré sur téléphone ; à la fin, il revient et la vidéo repart.
+  void _ouvrirJeu() {
+    setState(() => _jeu = true);
+    _controller?.seekTo(widget._moment!);
+    Future.delayed(const Duration(milliseconds: 650), () {
+      if (mounted) Scrollable.ensureVisible(context, duration: const Duration(milliseconds: 300), alignment: 0.1);
+    });
+  }
+
+  void _finJeu() {
+    if (!_jeu || _jeuSort) return;
+    setState(() => _jeuSort = true);
+    Future.delayed(const Duration(milliseconds: 650), () {
+      if (!mounted) return;
+      setState(() {
+        _jeu = false;
+        _jeuSort = false;
+      });
+      _reprendre();
+    });
   }
 
   void _reprendre() {
@@ -132,6 +135,7 @@ class _LessonVideoState extends State<LessonVideo> {
       _loading = true;
       _failed = false;
     });
+    if (widget.pauseJeu != null) JeuArche.precharger(); // les animaux sont prêts quand le jeu arrive
     final controller = VideoPlayerController.networkUrl(videoUri('${widget.id}.mp4'));
     try {
       await controller.initialize();
@@ -178,16 +182,32 @@ class _LessonVideoState extends State<LessonVideo> {
   Widget build(BuildContext context) {
     final c = _controller;
     final ready = c != null && c.value.isInitialized;
-    return MouseRegion(
+    return LayoutBuilder(builder: (context, box) {
+      final etroit = box.maxWidth < 640;
+      final cible = _jeu && !_jeuSort && etroit ? 1.0 : 16 / 9;
+      return MouseRegion(
       onEnter: (_) => setState(() => _hover = true),
       onExit: (_) => setState(() => _hover = false),
-      child: AspectRatio(
-      aspectRatio: 16 / 9,
+      child: TweenAnimationBuilder<double>(
+      tween: Tween(end: cible),
+      duration: const Duration(milliseconds: 600),
+      curve: Curves.easeInOut,
+      builder: (context, rapport, enfant) => AspectRatio(aspectRatio: rapport, child: enfant),
       child: Stack(
         fit: StackFit.expand,
         children: [
           if (ready)
-            VideoPlayer(c!)
+            // Le cadre peut devenir carré pendant le jeu : la vidéo est recadrée, jamais déformée.
+            ClipRect(
+              child: FittedBox(
+                fit: BoxFit.cover,
+                child: SizedBox(
+                  width: c!.value.size.width == 0 ? 1280 : c!.value.size.width,
+                  height: c!.value.size.height == 0 ? 720 : c!.value.size.height,
+                  child: VideoPlayer(c!),
+                ),
+              ),
+            )
           else
             Image.network(
               videoUri('${widget.id}.jpg').toString(),
@@ -265,11 +285,20 @@ class _LessonVideoState extends State<LessonVideo> {
                     style: bodyStyle(13, color: AppColors.sunInk)),
               ),
             ),
+          if (_jeu)
+            Positioned.fill(
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: _jeuSort ? 0 : 1),
+                duration: const Duration(milliseconds: 450),
+                builder: (context, o, enfant) => Opacity(opacity: o, child: enfant),
+                child: JeuArche(etroit: etroit, onFini: _finJeu),
+              ),
+            ),
           if (_enPause && widget.pause != null)
             Positioned.fill(
               child: PauseQuestionOverlay(question: widget.pause!, video: widget.id, onFini: _reprendre),
             ),
-          if (ready)
+          if (ready && !_jeu)
             Positioned(
               left: 0,
               right: 0,
@@ -288,5 +317,6 @@ class _LessonVideoState extends State<LessonVideo> {
       ),
       ),
     );
+    });
   }
 }

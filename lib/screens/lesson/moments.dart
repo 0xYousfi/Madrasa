@@ -70,9 +70,9 @@ extension _Moments on _LessonViewState {
   Widget _basHistoire() => SizedBox(
         width: double.infinity,
         child: PillButton(
-          label: lesson.surah != null ? 'La sourate' : (lesson.jeu != null ? 'À toi de jouer' : 'À toi de répondre'),
+          label: lesson.surah != null ? 'La sourate' : 'À toi de répondre',
           height: 62,
-          onPressed: () => _aller(lesson.surah != null ? _Moment.sourate : _apresHistoire),
+          onPressed: () => _aller(lesson.surah != null ? _Moment.sourate : _Moment.question),
         ),
       );
 
@@ -80,17 +80,9 @@ extension _Moments on _LessonViewState {
   Widget _sourate(Universe universe) => SourateVerset(
         number: lesson.surah!,
         color: universe.fg,
-        onFini: () => _aller(_apresHistoire),
+        onFini: () => _aller(_Moment.question),
       );
 
-  /// Après l'histoire (et sa sourate) : le jeu de la leçon s'il y en a un, sinon la question.
-  _Moment get _apresHistoire => lesson.jeu != null ? _Moment.jeu : _Moment.question;
-
-  /// Le moment de jeu (récits choisis) : il aide à comprendre la vidéo, puis on passe à la question.
-  Widget _jeu(Universe universe) => switch (lesson.jeu) {
-        'arche' => JeuArche(color: universe.fg, onFini: () => _aller(_Moment.question)),
-        _ => const SizedBox.shrink(),
-      };
 
   /// La question : la voix, les grosses tuiles ; on peut réessayer.
   Widget _question(Universe universe) {

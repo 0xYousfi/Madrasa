@@ -18,6 +18,14 @@ class _Planches {
   final Map<String, Map<String, _Planche>> animaux;
   final int fps, cols;
 
+  static Future<_Planches?>? _cache;
+
+  /// Chargées une seule fois (dès le début de la vidéo), puis gardées.
+  static Future<_Planches?> cache() => _cache ??= charger().then((p) {
+        if (p == null) _cache = null; // on réessaiera la prochaine fois
+        return p;
+      });
+
   static Future<_Planches?> charger() async {
     try {
       final meta = await Contenu.json('assets/jeux/arche.json') as Map<String, dynamic>;
