@@ -1,20 +1,28 @@
 {
- "etape": "images",
+ "etape": "retouche",
  "dossier": "essais/fal/ikhlas",
- "note": "Al-Ikhlas : la voiture refaite (sur les deux premières, l'enfant était assis devant, de profil). Caméra derrière la banquette arrière, l'enfant et Papa de dos. 3 graines, environ 0,05 $.",
- "modele_image": "fal-ai/flux/dev",
  "plafond_passage_usd": 0.1,
- "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
- "plans": [
+ "note": "Al-Ikhlas : retirer la personne du siège passager (i1-voiture-b-23), 2 graines. Environ 0,08 $.",
+ "retouches": [
   {
-   "id": "i1-voiture-b",
-   "graines": [
-    5,
-    23,
-    47
-   ],
-   "prompt": "Inside a family car on a sunny day, the camera is placed low in the trunk area, behind the rear seat, looking forward. In the middle of the image, the rear seat: a 7-year-old child in neutral clothes sits in a booster seat directly in front of the camera, seen strictly from behind: we only see the back of the child's head with short dark hair and the top of the shoulders above the seat back. In front, on the left, the father drives, seen strictly from behind: the back of his head with short dark hair, his shoulders in a beige sweater, his hands on the steering wheel. Through the windshield, a calm country road with green trees and a bright blue sky.",
-   "eviter": "face, profile, cheek, child in the front seat, text, letters, logos, license plates, screens"
+   "id": "i1-k5",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-voiture-b-23.jpg",
+   "options": {
+    "seed": 5,
+    "guidance_scale": 3.5
+   },
+   "prompt": "Remove the person sitting in the front passenger seat on the right: that seat is now empty. Keep exactly the same car, the same father driving on the left seen from behind, the same child in the middle of the rear seat seen strictly from behind (only the back of the head), the same road, lighting, colors and stylized 3D animation style. No face, no profile, no text."
+  },
+  {
+   "id": "i1-k23",
+   "modele": "fal-ai/flux-pro/kontext",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/ikhlas/images/i1-voiture-b-23.jpg",
+   "options": {
+    "seed": 23,
+    "guidance_scale": 3.5
+   },
+   "prompt": "Remove the person sitting in the front passenger seat on the right: that seat is now empty. Keep exactly the same car, the same father driving on the left seen from behind, the same child in the middle of the rear seat seen strictly from behind (only the back of the head), the same road, lighting, colors and stylized 3D animation style. No face, no profile, no text."
   }
  ]
 }
