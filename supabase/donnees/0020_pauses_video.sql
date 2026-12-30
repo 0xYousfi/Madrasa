@@ -33,3 +33,15 @@ insert into public.pauses_video (lecon, question, reponses, enonce_court, contex
    array['Oui ! Elle parle d''Allah.', 'Non, pas d''un prophète. Écoute bien la suite…'])
   on conflict (lecon) do update set question = excluded.question, reponses = excluded.reponses,
     enonce_court = excluded.enonce_court, contexte = excluded.contexte, dit = excluded.dit, retours = excluded.retours;
+
+-- Adam (préparé le 30 décembre 2026 pour la vidéo de janvier) : nouvelle question de la banque, coran-adam#b14
+-- (révision), « à valider » sur la page de relecture. La pause elle-même sera ajoutée avec la vidéo.
+insert into public.questions (id, lecon, reserve, type, difficulte, enonce, affiche, vrai, etapes, retour, fait_principal, statut, origine) values
+  ('coran-adam#b14', 'coran-adam', 'revision', 'qui', 1, 'Allah a appris à Adam le nom de toutes les choses. Les anges, eux, connaissaient-ils ces noms ?', null, null, null, null, 'fait-coran-adam-03', 'proposee', 'agent')
+  on conflict (id) do nothing;
+insert into public.reponses values ('coran-adam#b14', 1, 'Non', true, 'Oui, c''est ça : même les anges ne les connaissaient pas !') on conflict do nothing;
+insert into public.reponses values ('coran-adam#b14', 2, 'Oui', false, 'Non, même les anges ne les connaissaient pas.') on conflict do nothing;
+insert into public.question_faits values ('coran-adam#b14', 'fait-coran-adam-02') on conflict do nothing;
+insert into public.question_faits values ('coran-adam#b14', 'fait-coran-adam-03') on conflict do nothing;
+update public.questions q set statut = 'a_valider' where id = 'coran-adam#b14' and statut = 'proposee'
+  and (doublon_accepte or (select p.id from public.plus_proche(q) p limit 1) is null);

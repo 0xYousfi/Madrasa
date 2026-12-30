@@ -1,0 +1,64 @@
+{
+ "etape": "images",
+ "dossier": "essais/fal/adam",
+ "note": "Vidéo d'Adam (storyboard docs/conception/pilote-video/coran-adam.md) : 6 images, 2 graines chacune. Ni Adam, ni sa femme, ni les anges, ni le Shaytan : paysages, jardin, objets ; famille dessinée, l'enfant de dos ; aucun texte. Environ 0,18 $.",
+ "modele_image": "fal-ai/flux/dev",
+ "plafond_passage_usd": 0.25,
+ "style": "STYLE: stylized 3D animated feature film still, soft rounded simplified shapes, matte velvety materials, warm gentle golden key light with soft bluish shadows, painterly textures, shallow depth of field, clear foreground / midground / background layers for parallax, calm and tender mood for young children, color palette of warm sand #E8C99A, rose ochre #C98B5E, soft terracotta #B9694A, palm green #5E8C4E, honey light #F4B860, pale blue sky #E1EEFF, deep indigo shadows #1F4E8C, no pure black, eye level of a child, 16:9 cinematic composition, empty calm lower third",
+ "plans": [
+  {
+   "id": "a1-tache",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Cozy family living room in the afternoon: on a soft patterned carpet, a tipped-over glass and a big orange juice stain; in the background, a 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face not visible runs away toward a hallway door. Warm light.",
+   "eviter": "face, profile, text, letters, adults"
+  },
+  {
+   "id": "a2-papi",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A child's bedroom in the evening, warm bedside lamp, a small bookshelf, stars on the curtains. a kind grandfather with a short white beard, a cardigan and a cap sits on the edge of the bed, seen from the side and slightly from behind, an old book on his knees; next to him under the blanket, a 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face not visible, leaning on the pillow. Tender, calm mood.",
+   "eviter": "face of the child, profile of the child, text, letters, scary"
+  },
+  {
+   "id": "a3-paysage",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A vast untouched landscape at dawn: green valleys, a winding river, high mountains, flocks of birds in a pink and gold sky, flowers in the foreground. Nobody, no buildings.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, light rays, halo, scary, buildings, animals on the ground"
+  },
+  {
+   "id": "a5-jardin",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "A magnificent lush garden: fruit trees heavy with fruits, flowing clear streams, soft grass and flowers, gentle golden light, a peaceful paradise-like garden. Nobody.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, light rays, halo, scary"
+  },
+  {
+   "id": "a6-arbre",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "In the middle of a lush garden, one single beautiful tree standing alone in a small clearing, its leaves softly lit, flowers in the grass around it, calm golden light. Nobody, nothing scary.",
+   "eviter": "people, figures, faces, text, letters, writing, calligraphy, light rays, halo, scary, snake, fruit on the ground, dark"
+  },
+  {
+   "id": "a9-nettoyer",
+   "graines": [
+    5,
+    23
+   ],
+   "prompt": "Cozy family living room: a 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face not visible, kneeling on the carpet, rubs an orange juice stain with a cloth; a mother in modest long clothing and a soft headscarf kneels beside the child, seen from the side and slightly from behind, smiling, holding a bucket. Warm afternoon light.",
+   "eviter": "face of the child, profile of the child, text, letters"
+  }
+ ]
+}
