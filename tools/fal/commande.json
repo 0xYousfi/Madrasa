@@ -1,28 +1,38 @@
 {
- "etape": "retouche",
+ "etape": "clips",
  "dossier": "essais/fal/naissance",
- "plafond_passage_usd": 0.1,
- "note": "Naissance du Prophète ﷺ : l'album ouvert sur les genoux de Maman et de l'enfant (retouche de n8-fin-23), 2 graines. Environ 0,08 $.",
- "retouches": [
+ "plafond_passage_usd": 1.2,
+ "note": "Naissance du Prophète ﷺ : 3 clips Kling 5 s (l'album, La Mecque à l'aube, la fin). La Kaaba reste en image fixe animée par nous (pas de risque qu'un clip ajoute des personnes). Environ 1,05 $.",
+ "clips": [
   {
-   "id": "n1-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n8-fin-23.jpg",
+   "plan": "n1-album",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The mother slowly turns a page of the photo album; the child leans a little closer to look; the curtains move softly in the breeze; warm light. Everything stays calm and gentle, stylized 3D animation. The child stays seen only from behind, face never visible. No text, no new people.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n1-k5.jpg",
+   "duree": 5,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The mother and the child, both still seen from behind on the sofa, now hold an open photo album together on their knees and look down at it; the mother's hand points at a page. The album pages show small soft pastel photos, blurry, with no recognizable faces. Keep exactly the same room, the same sofa, the same mother (soft headscarf, modest long clothing), the same child, the same warm lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no light rays or halo. Remove the book lying on the floor."
+    "duration": "5"
+   }
   },
   {
-   "id": "n1-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n8-fin-23.jpg",
+   "plan": "n2-mecque",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "Very slow camera push forward over the ancient town at dawn; the palm leaves sway gently; thin morning haze drifts; the sun rises slowly. No people, no animals, nothing else moves.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n2-mecque-23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The mother and the child, both still seen from behind on the sofa, now hold an open photo album together on their knees and look down at it; the mother's hand points at a page. The album pages show small soft pastel photos, blurry, with no recognizable faces. Keep exactly the same room, the same sofa, the same mother (soft headscarf, modest long clothing), the same child, the same warm lighting, colors and stylized 3D animation style. The child is only ever seen from behind: no face, no cheek, no profile. No text, no writing, no light rays or halo. Remove the book lying on the floor."
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "n8-fin",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The mother gently hugs the child closer; the child rests the head on her shoulder; both stay seen from behind; the curtains move softly; warm evening light. Everything stays calm and gentle, stylized 3D animation. The child stays seen only from behind, face never visible. No text, no new people.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/naissance/images/n8-fin-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   }
  ]
 }
