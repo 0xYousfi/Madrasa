@@ -361,3 +361,11 @@ Chaque dépense va dans `tools/fal/registre.csv`.
 - [ ] Sous-titres des versets copiés de `traduction_fr/1.json` par le script, affichés après la récitation.
 - [ ] Montage réel ≤ 60 s ; `t` de la pause remesuré.
 - [ ] Prix de Kling LipSync et de Kontext revérifiés par la grille avant de payer.
+
+## Version retenue : narrateur seul (30 décembre 2026)
+
+Le propriétaire a choisi le narrateur seul (voix n° 10) : ni Papa ni l'enfant ne parlent. Les clips vivants restent.
+Texte retravaillé pour lier les scènes (`essais/fal/fatiha-v4/voix-narrateur-2`), voix à ×1,07, montage par
+`tools/videos/coran_al_fatiha_narrateur.py`. Papa est figé pendant la prière (au début : zone figée sur la première
+image ; à la fin : dernière image tenue), car on ne bouge pas pendant la prière. Durée 65 s, acceptée par le propriétaire.
+Question du milieu : `coran-al-fatiha#b06`, à 26,23 s, voix du narrateur.

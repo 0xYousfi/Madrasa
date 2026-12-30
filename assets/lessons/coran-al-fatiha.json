@@ -15,7 +15,27 @@
     "illustration": "tapis_priere",
     "illustration_alt": "Un tapis de prière dans un salon calme, la lumière du soir par la fenêtre"
   },
-  "video": "coran-al-fatiha",
+  "video": "coran-al-fatiha-v2",
+  "pause_question": {
+    "banque": "coran-al-fatiha#b06",
+    "t": 26.23,
+    "image": "coran-al-fatiha-v2-pause.jpg",
+    "contexte": "Al-Fatiha, la première sourate du Coran…",
+    "prompt": "Al-Fatiha, on la récite quand ?",
+    "dit": "Al-Fatiha, la première sourate du Coran : on la récite quand ?",
+    "choices": [
+      {
+        "text": "Dans chaque prière",
+        "correct": true,
+        "feedback": "Oui ! Regarde : du matin au soir, à chaque prière."
+      },
+      {
+        "text": "Seulement le vendredi",
+        "correct": false,
+        "feedback": "Pas seulement le vendredi ! Regarde le soleil passer sur le tapis…"
+      }
+    ]
+  },
   "story": "Papa disait **al-Fatiha**, « celle qui ouvre ». C'est la première sourate du Coran. Elle a sept versets, et on la récite dans chaque prière. Et voici un secret : quand tu la récites dans la prière, Allah te répond ! Tu dis : Al-hamdu lillahi rabbi l-'alamin. Cela veut dire : « Louange à Allah, Seigneur de l'Univers. » Allah répond : Mon serviteur M'a loué. À la fin, tu demandes : « Guide-nous dans le droit chemin, … » Et Allah répond : il aura ce qu'il a demandé. Al-Fatiha, c'est une conversation avec Allah. **Avec al-Fatiha, je parle à Allah.**",
   "surah": 1,
   "sources": [
