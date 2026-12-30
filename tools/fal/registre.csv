@@ -411,3 +411,16 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 15:24,fal-ai/flux/dev,0.590,megapixels,0.0147,image girafe graine 5
 2026-12-30 15:24,fal-ai/flux/dev,0.590,megapixels,0.0147,image decor-arche graine 23
 2026-12-30 15:24,fal-ai/flux/dev,0.590,megapixels,0.0147,image decor-arche graine 5
+2026-12-30 15:38,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip canard-marche
+2026-12-30 15:42,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip canard-attend
+2026-12-30 15:47,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip canard-joie
+2026-12-30 15:49,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip lapin-marche
+2026-12-30 15:52,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip lapin-attend
+2026-12-30 15:55,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip lapin-joie
+2026-12-30 15:58,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip chameau-marche
+2026-12-30 16:01,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip chameau-attend
+2026-12-30 16:04,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip chameau-joie
+2026-12-30 16:07,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip elephant-marche
+2026-12-30 16:09,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip elephant-attend
+2026-12-30 16:12,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip elephant-joie
+2026-12-30 16:15,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip girafe-marche
