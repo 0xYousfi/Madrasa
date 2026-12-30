@@ -1,20 +1,38 @@
 {
- "etape": "images",
+ "etape": "clips",
  "dossier": "essais/fal/jeu-arche",
- "note": "Jeu « Deux par deux » : essai d'animal animé par l'IA (accord du propriétaire le 30 décembre, sur le budget de janvier). Étape 1 : le mouton sur fond vert uni (pour le détourer nous-mêmes), 3 graines. Environ 0,05 $.",
- "modele_image": "fal-ai/flux/dev",
- "plafond_passage_usd": 0.1,
- "style": "STYLE: stylized 3D animated feature film character, soft rounded simplified shapes, matte velvety materials, fluffy soft wool, warm gentle golden key light, painterly textures, cute and tender for young children, full body fully visible, centered, nothing cropped",
- "plans": [
+ "plafond_passage_usd": 1.2,
+ "note": "Jeu « Deux par deux » : essai d'animal animé par l'IA, étape 2 : 3 clips Kling 5 s du mouton (marche, attente, joie), à détourer nous-mêmes. Environ 1,05 $ (budget de janvier).",
+ "clips": [
   {
-   "id": "mouton",
-   "graines": [
-    5,
-    23,
-    47
-   ],
-   "prompt": "A single cute sheep, full body, seen from the side facing right, standing calmly on its four legs, fluffy cream-white wool, dark grey face and legs, friendly eyes, in the style of the same animated film. Isolated on a solid flat pure chroma green background (#00B140), evenly lit, no ground, no floor, no shadow, no other objects.",
-   "eviter": "text, letters, people, ground, grass, floor, shadow, second animal, cropped legs"
+   "plan": "mouton-marche",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The sheep walks calmly forward toward the right with a soft cute bouncy gait; the camera smoothly tracks it so the sheep stays in the center of the frame, always seen from the side. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "mouton-attend",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The sheep stands still in place, breathing softly, blinking, flicking its ears and gently turning its head left and right, then looking back to the side. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
+  },
+  {
+   "plan": "mouton-joie",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The sheep happily hops in place two times with its four legs, wiggles its little tail and shakes its fluffy wool with joy, then lands softly. The camera does not move. The background stays a plain flat green, no ground appears, nothing else appears. Stylized 3D animated film, smooth and gentle.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/mouton-23.jpg",
+   "duree": 5,
+   "options": {
+    "duration": "5"
+   }
   }
  ]
 }
