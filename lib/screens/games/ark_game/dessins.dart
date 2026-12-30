@@ -74,9 +74,8 @@ class _ArkHud extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(children: [
+          Wrap(spacing: 10, crossAxisAlignment: WrapCrossAlignment.center, children: [
             Text('Couples dans l\'arche : $pairs / $total', style: bodyStyle(15, weight: FontWeight.w800, color: color)),
-            const SizedBox(width: 10),
             Text('${ar(pairs)} / ${ar(total)}', style: titleStyle(18, color: color)),
           ]),
           const SizedBox(height: 4),
