@@ -1,8 +1,8 @@
 {
  "etape": "brut",
- "dossier": "medias/audio/jeux",
+ "dossier": "essais/fal/jeu-arche",
  "plafond_passage_usd": 0.06,
- "note": "Jeu « Deux par deux » (leçon de Nouh) : les voix du narrateur (voix n° 10) pour les consignes du jeu, directement dans medias/audio/jeux/arche/. Environ 0,04 $.",
+ "note": "Jeu « Deux par deux » : les voix du narrateur, à nouveau (la commande précédente les écrivait dans medias/, que la génération n'enregistre pas). Dans essais/fal/jeu-arche/voix. Environ 0,04 $.",
  "brut": [
   {
    "id": "consigne",
@@ -15,7 +15,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "pas-celui",
@@ -28,7 +28,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "bravo",
@@ -42,7 +42,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "fin",
@@ -56,7 +56,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-mouton",
@@ -70,7 +70,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-canard",
@@ -84,7 +84,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-lapin",
@@ -98,7 +98,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-chameau",
@@ -112,7 +112,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-elephant",
@@ -126,7 +126,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   },
   {
    "id": "autre-girafe",
@@ -140,7 +140,7 @@
     },
     "language_boost": "French"
    },
-   "sous_dossier": "arche"
+   "sous_dossier": "voix"
   }
  ]
 }
