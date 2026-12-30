@@ -358,3 +358,13 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 11:29,fal-ai/minimax/speech-02-hd,32.000,caractères,0.0032,p-q
 2026-12-30 11:29,fal-ai/minimax/speech-02-hd,49.000,caractères,0.0049,v08
 2026-12-30 11:29,fal-ai/minimax/speech-02-hd,35.000,caractères,0.0035,p-r1
+2026-12-30 12:13,fal-ai/flux/dev,0.590,megapixels,0.0147,image i1-voiture graine 5
+2026-12-30 12:13,fal-ai/flux/dev,0.590,megapixels,0.0147,image i1-voiture graine 23
+2026-12-30 12:13,fal-ai/flux/dev,0.590,megapixels,0.0147,image i2-mosquee graine 5
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i2-mosquee graine 23
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i3-nattes graine 5
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i3-nattes graine 23
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i4-palmeraie graine 5
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i4-palmeraie graine 23
+2026-12-30 12:14,fal-ai/flux/dev,0.590,megapixels,0.0147,image i5-ciel graine 5
+2026-12-30 12:15,fal-ai/flux/dev,0.590,megapixels,0.0147,image i5-ciel graine 23
