@@ -331,3 +331,6 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 10:11,fal-ai/flux/dev,0.590,megapixels,0.0147,image n8-fin graine 23
 2026-12-30 10:21,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n1-k5
 2026-12-30 10:21,fal-ai/flux-pro/kontext,1.000,image,0.0400,retouche n1-k23
+2026-12-30 10:34,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n1-album
+2026-12-30 10:37,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n2-mecque
+2026-12-30 10:41,fal-ai/kling-video/v2.5-turbo/pro/image-to-video,5.000,seconds,0.3500,clip n8-fin
