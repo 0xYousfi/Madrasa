@@ -1,48 +1,233 @@
 {
- "etape": "clips",
+ "etape": "brut",
  "dossier": "essais/fal/nouh",
- "plafond_passage_usd": 1.5,
- "note": "Vidéo de Nouh : 4 clips Kling 5 s (le chantier, la pluie douce sur l'arche, l'arche qui flotte au calme, la cour à la fin). Environ 1,40 $.",
- "clips": [
+ "plafond_passage_usd": 0.12,
+ "note": "Vidéo de Nouh : la voix du narrateur (voix n° 10), texte relu par l'agent Sources le 30 décembre. Environ 0,08 $.",
+ "brut": [
   {
-   "plan": "n4-chantier",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "A light breeze moves the grass and the flowers, the clouds drift slowly in the sky, a little sawdust swirls near the planks. The camera slowly pushes in toward the unfinished wooden ark. No people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n4-chantier-k23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "o1a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "À la récré, tu vois des papiers par terre.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "n7-pluie",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The sky slowly fills with soft grey clouds and a gentle light rain begins to fall on the wooden ark and the meadow; small drops sparkle in the soft light. No storm, no lightning, no wind gusts, no people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "o1b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tu dis : « On les ramasse ensemble ? »",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "n9-flotte",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The wooden ark floats and bobs very gently on the calm water, soft ripples spread around it, the clouds part and the warm golden light grows brighter. No waves, no people, no animals. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n9-flotte-k23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "o1c",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Tes copains rigolent. Tu as envie de laisser tomber.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   },
   {
-   "plan": "c2-cour-fin",
-   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
-   "prompt": "The child seen from behind on the right puts a paper into the green bin; the other child walks over with a smile and drops more papers into the bin too; they stay calm and friendly. The child on the right stays seen from behind, face never visible. Calm and gentle, stylized 3D animation, nobody else appears, no text.",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c2-cour-fin-23.jpg",
-   "duree": 5,
-   "options": {
-    "duration": "5"
-   }
+   "id": "o2",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il y a très longtemps, الله a envoyé le prophète نوح à son peuple.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o3a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il est resté très, très longtemps parmi eux.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o3b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il les a appelés à adorer الله seul.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o3c",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Mais peu de gens ont cru avec lui.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o4",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Un jour, الله lui a demandé de construire un grand bateau : l'arche.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o5",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Chaque fois que des chefs de son peuple passaient, ils se moquaient de lui.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o6a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Que va faire نوح ?",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "surprised"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o6b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Il a continué à construire l'arche !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o7a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Puis l'eau est venue, du ciel et de la terre.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o7b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "الله lui a dit de faire monter un couple de chaque espèce.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o8",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Les croyants sont montés avec lui.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o9",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et الله a sauvé نوح et les gens de l'arche !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o10a",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Comme نوح a continué, tu continues à ramasser.",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
+  },
+  {
+   "id": "o10b",
+   "modele": "fal-ai/minimax/speech-02-hd",
+   "entree": {
+    "text": "Et un copain vient t'aider !",
+    "voice_setting": {
+     "voice_id": "Deep_Voice_Man",
+     "speed": 1.0,
+     "emotion": "happy"
+    },
+    "language_boost": "French"
+   },
+   "sous_dossier": "voix"
   }
  ]
 }
