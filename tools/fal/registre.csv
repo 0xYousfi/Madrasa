@@ -446,3 +446,15 @@ date,modele,unites,unite,cout_usd,quoi
 2026-12-30 16:43,fal-ai/minimax/speech-02-hd,24.000,caractères,0.0024,autre-chameau
 2026-12-30 16:43,fal-ai/minimax/speech-02-hd,25.000,caractères,0.0025,autre-elephant
 2026-12-30 16:43,fal-ai/minimax/speech-02-hd,23.000,caractères,0.0023,autre-girafe
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image c1-cour graine 5
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image c1-cour graine 23
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image c2-cour-fin graine 5
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image c2-cour-fin graine 23
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image n2-village graine 5
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image n2-village graine 23
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image n4-chantier graine 5
+2026-12-30 17:42,fal-ai/flux/dev,0.590,megapixels,0.0147,image n4-chantier graine 23
+2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n6-chantier-fin graine 5
+2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n6-chantier-fin graine 23
+2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n9-flotte graine 5
+2026-12-30 17:43,fal-ai/flux/dev,0.590,megapixels,0.0147,image n9-flotte graine 23
