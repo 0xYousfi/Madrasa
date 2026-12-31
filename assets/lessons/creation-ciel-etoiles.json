@@ -30,8 +30,8 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 4569, hadith d'Ibn 'Abbas",
-      "note": "Au dernier tiers de la nuit, il se leva, regarda vers le ciel et récita : « En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence » (3:190, traduction Hamidullah ; la leçon le redit sans guillemets). Numéro vérifié sur sunnah.com."
+      "reference": "Sahih al-Bukhari 4569 (livre 65 hadith 91), hadith d'Ibn 'Abbas",
+      "note": "Au dernier tiers de la nuit, il s'assit, regarda vers le ciel et récita : « En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence » (3:190, traduction Hamidullah ; la leçon le redit sans guillemets). Numéro vérifié sur sunnah.com."
     },
     {
       "type": "coran",
@@ -40,47 +40,27 @@
     }
   ],
   "question": {
-    "prompt": "À quoi servent les étoiles ?",
+    "prompt": "Dans le Coran, les étoiles décorent le ciel et aident à trouver son chemin. Est-ce vrai ?",
     "choices": [
       {
-        "text": "À chauffer la terre",
-        "correct": false,
-        "feedback": "Pas d'après les versets de l'histoire ! Pense aux lampes et aux voyageurs."
-      },
-      {
-        "text": "À décorer le ciel et à guider",
+        "text": "C'est vrai",
         "correct": true,
-        "feedback": "Oui ! Le Coran parle de lampes dans la nuit, et de repères pour les voyageurs."
+        "feedback": "Oui ! Des lampes dans la nuit, et des repères pour les voyageurs."
       },
       {
-        "text": "À annoncer la pluie et le vent",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Pense plutôt à la nuit, et à ceux qui cherchent leur chemin !"
+        "feedback": "Écoute encore : pense aux lampes, et aux voyageurs."
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Une nuit, qu'a fait le Prophète ﷺ en se levant ?",
-      "choices": [
-        {
-          "text": "Il a regardé le ciel et récité un verset",
-          "correct": true,
-          "feedback": "Oui ! Un verset sur la création des cieux et de la terre."
-        },
-        {
-          "text": "Il a compté les étoiles une par une",
-          "correct": false,
-          "feedback": "Il a regardé le ciel, et il a dit quelque chose. Quoi ?"
-        },
-        {
-          "text": "Il a réveillé ses compagnons pour voyager",
-          "correct": false,
-          "feedback": "Ce n'est pas ce que dit l'histoire. Il a regardé le ciel, et il a… ?"
-        }
-      ]
+      "prompt": "Une nuit, le Prophète ﷺ a regardé le ciel, puis il a récité un verset.",
+      "vrai": true,
+      "feedback": "C'est vrai. Un verset sur la création des cieux et de la terre."
     },
     {
       "type": "vrai_faux",

@@ -480,16 +480,16 @@
  "rattacher": {
   "bon-caractere-animaux-nature#q": {
    "faits": [
-    "fait-bon-caractere-animaux-nature-06",
+    "fait-bon-caractere-animaux-nature-14",
     "fait-bon-caractere-animaux-nature-05"
    ],
-   "type": "quoi"
+   "type": "situation"
   },
   "bon-caractere-animaux-nature#r1": {
    "faits": [
     "fait-bon-caractere-animaux-nature-05"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "bon-caractere-animaux-nature#r2": {
    "faits": [

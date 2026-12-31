@@ -31,51 +31,31 @@
     {
       "type": "hadith",
       "reference": "Jami' at-Tirmidhi 3505, hadith de Sa'd ibn Abi Waqqas",
-      "note": "L'invocation de Dhun-Noun dans le ventre du poisson ; aucun musulman ne l'invoque pour une chose sans qu'Allah lui réponde. Jugé sahih par al-Albani. Numéro vérifié (sunnah.com, recherche). Pour le conseil aux parents."
+      "note": "L'invocation de Dhun-Noun dans le ventre du poisson ; aucun musulman ne l'invoque pour une chose sans qu'Allah lui réponde. Jugé sahih par al-Albani. Numéro relu sur sunnah.com. Pour le conseil aux parents."
     }
   ],
   "question": {
-    "prompt": "Qu'a fait Younous dans le ventre du poisson ?",
+    "prompt": "Dans le ventre du poisson, Younous a invoqué Allah. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Il est monté sur un bateau",
-        "correct": false,
-        "feedback": "Le bateau, c'était avant ! Et dans le noir, dans le poisson ?"
-      },
-      {
-        "text": "Il a invoqué Allah",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Même dans le noir, Allah l'a entendu et l'a sauvé."
       },
       {
-        "text": "Il a mangé des dattes",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Les dattes, c'est l'histoire de Maryam ! Et Younous, dans le noir ?"
+        "feedback": "Écoute encore : dans le noir, à qui Younous a-t-il parlé ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Pourquoi Younous a-t-il dû aller dans la mer ?",
-      "choices": [
-        {
-          "text": "On a tiré au sort sur un bateau trop chargé",
-          "correct": true,
-          "feedback": "Oui ! Et un énorme poisson l'a avalé."
-        },
-        {
-          "text": "Le bateau s'était cassé",
-          "correct": false,
-          "feedback": "Le bateau n'était pas cassé, il était trop chargé. Qu'a-t-on fait alors ?"
-        },
-        {
-          "text": "Il voulait rejoindre une île",
-          "correct": false,
-          "feedback": "Le bateau était trop chargé : qu'a-t-on fait alors ?"
-        }
-      ]
+      "prompt": "On a tiré au sort sur le bateau trop chargé. Younous a dû aller dans la mer.",
+      "vrai": true,
+      "feedback": "C'est vrai. Et un poisson l'a avalé."
     },
     {
       "type": "vrai_faux",

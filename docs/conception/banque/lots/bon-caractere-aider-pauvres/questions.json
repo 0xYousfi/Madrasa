@@ -354,13 +354,13 @@
     "fait-bon-caractere-aider-pauvres-03",
     "fait-bon-caractere-aider-pauvres-04"
    ],
-   "type": "pourquoi"
+   "type": "situation"
   },
   "bon-caractere-aider-pauvres#r1": {
    "faits": [
     "fait-bon-caractere-aider-pauvres-07"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "bon-caractere-aider-pauvres#r2": {
    "faits": [

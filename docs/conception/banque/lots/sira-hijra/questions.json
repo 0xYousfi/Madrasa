@@ -4,49 +4,18 @@
    "id": "sira-hijra#b01",
    "lecon": "sira-hijra",
    "reserve": "revision",
-   "type": "qui",
+   "type": "vrai-faux",
    "difficulte": 1,
-   "enonce": "Avec qui le Prophète ﷺ est-il parti de La Mecque, pendant la Hijra ?",
+   "enonce": "Pendant la Hijra, le Prophète ﷺ est parti avec son ami Abou Bakr.",
    "affiche": null,
-   "vrai": null,
+   "vrai": true,
    "etapes": null,
-   "retour": null,
+   "retour": "C'est vrai. Abou Bakr était avec lui, jusque dans la grotte.",
    "fait_principal": "fait-sira-hijra-03",
    "faits": [
     "fait-sira-hijra-03"
    ],
-   "reponses": [
-    {
-     "texte": "Abou Bakr",
-     "correcte": true,
-     "retour": "Oui ! Son ami Abou Bakr."
-    },
-    {
-     "texte": "'Umar",
-     "correcte": false,
-     "retour": "'Umar était un grand compagnon. Mais dans la grotte, qui était avec le Prophète ﷺ ?"
-    },
-    {
-     "texte": "'Uthman",
-     "correcte": false,
-     "retour": "Ce n'est pas lui. Qui était caché dans la grotte avec le Prophète ﷺ ?"
-    },
-    {
-     "texte": "Bilal",
-     "correcte": false,
-     "retour": "Ce n'est pas Bilal. Qui était son ami dans la grotte ?"
-    },
-    {
-     "texte": "Zayd",
-     "correcte": false,
-     "retour": "Ce n'est pas Zayd. Qui a dit : s'ils regardent sous leurs pieds… ?"
-    },
-    {
-     "texte": "Hamza",
-     "correcte": false,
-     "retour": "Ce n'est pas Hamza. Qui était dans la grotte de Thawr ?"
-    }
-   ]
+   "reponses": []
   },
   {
    "id": "sira-hijra#b02",
@@ -187,9 +156,9 @@
      "retour": "Oui ! Comme dans la grotte : Allah est avec nous."
     },
     {
-     "texte": "Je suis tout seul.",
+     "texte": "Il n'y a personne avec moi.",
      "correcte": false,
-     "retour": "Tu n'es pas seul. Que disait le Prophète ﷺ dans la grotte ?"
+     "retour": "Allah est avec toi. Que disait le Prophète ﷺ dans la grotte ?"
     },
     {
      "texte": "Personne ne m'entend.",
@@ -235,9 +204,9 @@
      "retour": "Oui ! Le Prophète ﷺ est parti vers une ville nouvelle, et Allah était avec lui."
     },
     {
-     "texte": "Je suis seul au monde.",
+     "texte": "Je n'ai personne avec moi.",
      "correcte": false,
-     "retour": "Tu n'es pas seul. Que disait le Prophète ﷺ à son ami ?"
+     "retour": "Allah est avec toi, et ta famille aussi. Que disait le Prophète ﷺ à son ami ?"
     },
     {
      "texte": "Je dois tout faire sans aide.",
@@ -250,7 +219,7 @@
      "retour": "Allah pense à toi. Que dit la phrase à retenir ?"
     },
     {
-     "texte": "Je dois rester caché toute la journée.",
+     "texte": "Je dois me cacher toute la journée.",
      "correcte": false,
      "retour": "Pas besoin de te cacher ! Qui est avec toi ?"
     },
@@ -267,7 +236,7 @@
    "faits": [
     "fait-sira-hijra-09"
    ],
-   "type": "parole"
+   "type": "vrai-faux"
   },
   "sira-hijra#r1": {
    "faits": [

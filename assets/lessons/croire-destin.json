@@ -20,7 +20,7 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 8, hadith de 'Umar ibn al-Khattab",
+      "reference": "Sahih Muslim 8a (livre 1 hadith 1), hadith de 'Umar ibn al-Khattab",
       "note": "Croire au destin, son bien et son mal : le sixième pilier. Numéro vérifié sur sunnah.com."
     },
     {
@@ -35,8 +35,8 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2664, hadith d'Abu Hurayra",
-      "note": "Le croyant fort ; « Attache-toi à ce qui t'est utile, demande l'aide d'Allah et ne baisse pas les bras ; si quelque chose t'atteint, ne dis pas : si j'avais fait…, mais dis : qaddara Llahou wa ma cha'a fa'al, car « si » ouvre la porte au Chaytane. » Numéro vérifié (sunnah.com, recherche)."
+      "reference": "Sahih Muslim 2664 (livre 46 hadith 52), hadith d'Abu Hurayra",
+      "note": "Le croyant fort ; « Attache-toi à ce qui t'est utile, demande l'aide d'Allah et ne baisse pas les bras ; si quelque chose t'atteint, ne dis pas : si j'avais fait…, mais dis : qaddara Llahou wa ma cha'a fa'al, car « si » ouvre la porte au Chaytane. » Numéro relu sur sunnah.com."
     }
   ],
   "question": {
@@ -61,26 +61,11 @@
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande… quoi ?",
-      "choices": [
-        {
-          "text": "L'aide d'Allah",
-          "correct": true,
-          "feedback": "Oui ! Et ne baisse pas les bras."
-        },
-        {
-          "text": "L'aide d'un ami",
-          "correct": false,
-          "feedback": "Un ami peut aider ! Mais le Prophète ﷺ a parlé d'une aide plus grande. Laquelle ?"
-        },
-        {
-          "text": "L'aide d'un grand",
-          "correct": false,
-          "feedback": "Un grand peut aider ! Mais le Prophète ﷺ a parlé d'une aide plus grande. Laquelle ?"
-        }
-      ]
+      "prompt": "Le Prophète ﷺ a dit : cherche ce qui t'est utile, et demande l'aide d'Allah.",
+      "vrai": true,
+      "feedback": "C'est vrai. Et ne baisse pas les bras !"
     },
     {
       "type": "vrai_faux",

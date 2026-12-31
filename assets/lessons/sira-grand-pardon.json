@@ -20,7 +20,7 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 4287, hadith de 'Abdullah ibn Mas'ud",
+      "reference": "Sahih al-Bukhari 4287 (livre 64 hadith 320), hadith de 'Abdullah ibn Mas'ud",
       "note": "Le jour de la conquête, trois cent soixante idoles autour de la Kaaba ; il les frappait avec un bâton en disant : « La Vérité (l'Islam) est venue et l'Erreur a disparu. » (17:81, traduction Hamidullah). Numéro vérifié sur sunnah.com."
     },
     {
@@ -30,12 +30,22 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 1780, hadith d'Abu Hurayra",
-      "note": "Le jour de la conquête : « celui qui ferme sa porte est en sécurité », rendu par « à l'abri » comme dans l'histoire du soir papi-portes. Numéro vérifié (sunnah.com, recherche). Remplace le récit d'Ibn Ishaq « Que pensez-vous que je vais faire de vous ? … Allez, vous êtes libres », retiré : faible avec ces mots (al-Albani, ad-Da'ifa 1163 ; Islamqa n° 290672). Décision du 14 décembre 2026."
+      "reference": "Sahih Muslim 1780a (livre 32 hadith 104), hadith d'Abu Hurayra",
+      "note": "Le jour de la conquête : « celui qui entre dans la maison d'Abou Soufyane est en sécurité » ; « les gens fermèrent leurs portes ». Remplace le récit d'Ibn Ishaq « Que pensez-vous que je vais faire de vous ? … Allez, vous êtes libres », retiré : faible. Numéro relu sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3560, hadith de 'Aïcha",
+      "reference": "Sunan Abi Dawud 3021 (livre 20 hadith 94), hadith d'Ibn 'Abbas",
+      "note": "« Et celui qui ferme sa porte est en sécurité », rendu par « à l'abri » comme dans l'histoire du soir papi-portes. Jugé hasan par al-Albani. Numéro relu sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 4276, hadith d'Ibn 'Abbas",
+      "note": "Il est sorti vers La Mecque avec une grande armée, pendant le Ramadan. Base de « Il était venu avec une grande armée »."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3560 (livre 61 hadith 69), hadith de 'Aïcha",
       "note": "Le Messager d'Allah ﷺ ne s'est jamais vengé pour lui-même, sauf quand on transgressait les interdits d'Allah. Base de « Il ne se vengeait jamais pour lui-même ». Numéro vérifié sur sunnah.com. « Il leur a pardonné » résume le pardon général (Ar-Rahiq) ; le nom de tulaqa' (« les libérés ») donné aux Mecquois de ce jour est établi (al-Bukhari 4333, Muslim 1059, d'après Islamqa n° 290672), mais la leçon ne le raconte pas."
     },
     {
@@ -45,22 +55,17 @@
     }
   ],
   "question": {
-    "prompt": "Les gens de La Mecque avaient peur. Qu'a fait le Prophète ﷺ ?",
+    "prompt": "Les gens de La Mecque avaient peur. Le Prophète ﷺ ne s'est pas vengé : il leur a pardonné. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Il leur a raconté la Hijra",
-        "correct": false,
-        "feedback": "Il ne leur a pas raconté d'histoire. Qu'a-t-il choisi de faire ?"
-      },
-      {
-        "text": "Il leur a pardonné",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Il leur a pardonné, même après des années de mal."
       },
       {
-        "text": "Il est reparti sans leur parler",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Il leur a parlé ! Et il a choisi quelque chose de très beau. Quoi ?"
+        "feedback": "Souviens-toi : il ne se vengeait jamais pour lui-même. Qu'a-t-il choisi ?"
       }
     ]
   },
@@ -96,5 +101,5 @@
     }
   ],
   "mission": "Aujourd'hui, si tu gagnes un jeu, ne te moque pas de l'autre. Félicite-le pour sa partie.",
-  "parent_tip": "Le jour de la conquête, il a fait annoncer : qui ferme sa porte est à l'abri (Muslim 1780). On ne raconte pas la phrase « allez, vous êtes libres » : sa chaîne est faible. Faites le lien avec Youssouf (niveau 4) et Taïf : le Prophète ﷺ pardonne quand il est le plus faible, et aussi quand il est le plus fort."
+  "parent_tip": "Le jour de la conquête, il a fait annoncer : qui ferme sa porte est à l'abri (Abu Dawud 3021). On ne raconte pas la phrase « allez, vous êtes libres » : sa chaîne est faible. Faites le lien avec Youssouf (niveau 4) et Taïf : le Prophète ﷺ pardonne quand il est le plus faible, et aussi quand il est le plus fort."
 }

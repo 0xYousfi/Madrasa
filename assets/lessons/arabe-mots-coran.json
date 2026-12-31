@@ -16,7 +16,7 @@
     "illustration": "mots_an_nas",
     "illustration_alt": "Trois mots de la sourate an-Nas écrits en grand"
   },
-  "story": "Tu connais les lettres, les voyelles, le soukoun et la chadda. Alors tu peux lire des mots du Coran ! **قُلْ** : qoul : dis ! **رَبِّ** : rab-bi : Seigneur. Tu vois la chadda ? Le ba est doublé. **مَلِكِ** : ma-li-ki : Roi. Ces trois mots sont dans la sourate an-Nas ! **Lettre par lettre, je lis le Coran !**",
+  "story": "Tu connais les lettres, les voyelles, le soukoun et la chadda. Alors tu peux lire des mots du Coran ! **قُلْ** : qoul : dis ! **رَبِّ** : rab-bi : Seigneur. Tu vois la chadda ? Le ba est doublé. **مَلِكِ** : ma-li-ki : le Souverain, le Roi. Ces trois mots sont dans la sourate an-Nas ! **Lettre par lettre, je lis le Coran !**",
   "sources": [
     {
       "type": "coran",
@@ -53,22 +53,22 @@
     {
       "type": "choix",
       "difficulte": 2,
-      "prompt": "Que veut dire قُلْ (qoul) ?",
+      "prompt": "Que veut dire قُلۡ (qoul) ?",
       "choices": [
         {
           "text": "Dis !",
           "correct": true,
-          "feedback": "Oui ! Le premier mot d'al-Ikhlas."
+          "feedback": "Oui ! Le premier mot de la sourate an-Nas."
         },
         {
           "text": "Seigneur",
           "correct": false,
-          "feedback": "Seigneur, c'est رَبِّ ! Et قُلْ ?"
+          "feedback": "Seigneur, c'est رَبِّ ! Et قُلۡ ?"
         },
         {
-          "text": "Roi",
+          "text": "Le Souverain",
           "correct": false,
-          "feedback": "Roi, c'est مَلِكِ ! Et قُلْ ?"
+          "feedback": "Le Souverain, le Roi, c'est مَلِكِ ! Et قُلۡ ?"
         }
       ]
     },
@@ -81,5 +81,5 @@
     }
   ],
   "mission": "Aujourd'hui, montre du doigt ces trois mots dans la sourate an-Nas, dans le Coran de la maison.",
-  "parent_tip": "Ouvrez le mushaf à la dernière page et laissez votre enfant chercher les trois mots. Ne cherchez pas la vitesse : la joie de lire seul compte plus que tout. Le mot « an-Nas » utilise l'alif long, qui viendra plus tard."
+  "parent_tip": "Ouvrez le mushaf à la dernière page et laissez votre enfant chercher les trois mots. Ne cherchez pas la vitesse : la joie de lire seul compte plus que tout. Le mot « an-Nas » a un alif long, déjà vu. Son ال viendra au niveau suivant."
 }

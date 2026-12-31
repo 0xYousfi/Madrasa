@@ -20,7 +20,7 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 8, hadith de 'Umar ibn al-Khattab",
+      "reference": "Sahih Muslim 8a (livre 1 hadith 1), hadith de 'Umar ibn al-Khattab",
       "note": "Le hadith de Jibril : un homme aux habits très blancs et aux cheveux très noirs, que personne ne connaissait, interroge le Prophète ﷺ sur l'islam, la foi (croire en Allah, Ses anges, Ses livres, Ses messagers, le Jour dernier et le destin, son bien et son mal) et l'ihsan ; « C'était Jibril, venu vous apprendre votre religion. » Numéro vérifié sur sunnah.com."
     },
     {
@@ -75,9 +75,9 @@
     {
       "type": "vrai_faux",
       "difficulte": 3,
-      "prompt": "L'homme aux habits très blancs s'est assis loin du Prophète ﷺ, au fond.",
-      "vrai": false,
-      "feedback": "C'est faux : il s'est assis tout près du Prophète ﷺ, pour lui poser ses questions."
+      "prompt": "L'homme aux habits très blancs s'est assis tout près du Prophète ﷺ.",
+      "vrai": true,
+      "feedback": "C'est vrai : genoux contre genoux, pour lui poser ses questions."
     }
   ],
   "mission": "Ce soir, compte les six piliers sur tes doigts avec Papa ou Maman.",

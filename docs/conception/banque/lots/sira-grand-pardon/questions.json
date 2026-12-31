@@ -4,50 +4,19 @@
    "id": "sira-grand-pardon#b01",
    "lecon": "sira-grand-pardon",
    "reserve": "revision",
-   "type": "quoi",
+   "type": "vrai-faux",
    "difficulte": 1,
-   "enonce": "Autour de la Kaaba, avec quoi le Prophète ﷺ frappait-il les idoles ?",
+   "enonce": "Autour de la Kaaba, le Prophète ﷺ frappait les idoles avec un bâton.",
    "affiche": null,
-   "vrai": null,
+   "vrai": true,
    "etapes": null,
-   "retour": null,
+   "retour": "C'est vrai. Il disait : la Vérité est venue.",
    "fait_principal": "fait-sira-grand-pardon-05",
    "faits": [
     "fait-sira-grand-pardon-05",
     "fait-sira-grand-pardon-04"
    ],
-   "reponses": [
-    {
-     "texte": "Avec un bâton",
-     "correcte": true,
-     "retour": "Oui ! Avec un bâton qu'il avait à la main."
-    },
-    {
-     "texte": "Avec une pierre",
-     "correcte": false,
-     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
-    },
-    {
-     "texte": "Avec un marteau",
-     "correcte": false,
-     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
-    },
-    {
-     "texte": "Avec une corde",
-     "correcte": false,
-     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
-    },
-    {
-     "texte": "Avec une pelle",
-     "correcte": false,
-     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
-    },
-    {
-     "texte": "Avec un seau d'eau",
-     "correcte": false,
-     "retour": "Ce n'est pas ça. Qu'avait-il à la main ?"
-    }
-   ]
+   "reponses": []
   },
   {
    "id": "sira-grand-pardon#b02",
@@ -174,7 +143,7 @@
      "retour": "Et si tu lui disais un mot gentil ?"
     },
     {
-     "texte": "Je dis que j'ai gagné parce que je suis le meilleur.",
+     "texte": "Je dis que j'ai gagné parce que je joue mieux qu'elle.",
      "correcte": false,
      "retour": "Se vanter n'aide personne. Que peux-tu lui dire ?"
     }
@@ -283,7 +252,7 @@
     "fait-sira-grand-pardon-10",
     "fait-sira-grand-pardon-09"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "sira-grand-pardon#r1": {
    "faits": [

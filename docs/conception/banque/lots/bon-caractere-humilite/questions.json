@@ -432,15 +432,16 @@
  "rattacher": {
   "bon-caractere-humilite#q": {
    "faits": [
-    "fait-bon-caractere-humilite-02"
+    "fait-bon-caractere-humilite-11",
+    "fait-bon-caractere-humilite-12"
    ],
-   "type": "quoi"
+   "type": "situation"
   },
   "bon-caractere-humilite#r1": {
    "faits": [
     "fait-bon-caractere-humilite-03"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "bon-caractere-humilite#r2": {
    "faits": [

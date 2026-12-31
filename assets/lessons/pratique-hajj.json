@@ -19,6 +19,11 @@
   "story": "Le Hajj est le cinquième pilier de l'islam. Une fois dans sa vie, celui qui le peut va à La Mecque. Des musulmans arrivent du monde entier ! Allah avait annoncé à Ibrahim que les gens viendraient de partout. Les hommes portent deux tissus blancs : tout le monde se ressemble. Ils disent : Labbayka Llahoumma labbayk ! Me voici, ô Allah, me voici ! Ils tournent sept fois autour de la Kaaba. Ils marchent entre Safa et Marwa, comme Hajar. Ils se tiennent à Arafat, et ils invoquent Allah. Le Prophète ﷺ a dit : la récompense d'un hajj accepté, c'est le Paradis. **Labbayka Llahoumma labbayk : me voici, ô Allah !**",
   "sources": [
     {
+      "type": "hadith",
+      "reference": "Sahih Muslim 1337, hadith d'Abu Hurayra",
+      "note": "Le Hajj est demandé une fois dans la vie. Base de « une fois dans sa vie »."
+    },
+    {
       "type": "coran",
       "reference": "Sourate Al 'Imran (3), verset 97",
       "note": "Le pèlerinage à la Maison est un devoir envers Allah pour qui en a les moyens. Sens selon as-Sa'di."
@@ -30,23 +35,28 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1549, hadith d'Ibn 'Umar",
+      "reference": "Sahih al-Bukhari 1549 (livre 25 hadith 35), hadith d'Ibn 'Umar",
       "note": "La talbiya : « Labbayka Llahoumma labbayk, labbayka la charika laka labbayk… » Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1603, hadith d'Ibn 'Umar",
+      "reference": "Sahih al-Bukhari 1603 (livre 25 hadith 89), hadith d'Ibn 'Umar",
       "note": "Les sept tours autour de la Kaaba (le ramal aux trois premiers). Numéro vérifié sur sunnah.com."
     },
     {
       "type": "coran",
       "reference": "Sourate al-Baqara (2), verset 158",
-      "note": "Safa et Marwa font partie des rites d'Allah. Rappel : Hajar (histoire de Papi du niveau 3, Bukhari 3364)."
+      "note": "Safa et Marwa font partie des rites d'Allah. Rappel : Hajar (histoire de Papi du niveau 3 ; le nom Hajar vient d'al-Bukhari 3358, 3364 dit « la mère d'Ismaïl »)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 1773, hadith d'Abu Hurayra",
+      "reference": "Sahih al-Bukhari 1773 (livre 26 hadith 1), hadith d'Abu Hurayra",
       "note": "La récompense d'un hajj accepté (mabrour) n'est autre que le Paradis. Numéro vérifié sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Jami' at-Tirmidhi 889, hadith de 'Abd ar-Rahman ibn Ya'mar",
+      "note": "« Le Hajj, c'est Arafat. » Jugé sahih (Dar as-Salam, sunnah.com) ; jugement d'al-Albani à relever par le comité."
     },
     {
       "type": "autre",

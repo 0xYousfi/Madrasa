@@ -13,29 +13,29 @@
   "validated_by": null,
   "situation": {
     "text": "{enfant}, à l'école, chacun présente son meilleur ami. Et le Prophète ﷺ, qui étaient ses amis ?",
-    "illustration": "quatre_lampes",
-    "illustration_alt": "Quatre lampes allumées, chacune avec un nom écrit dessous"
+    "illustration": "quatre_noms",
+    "illustration_alt": "Quatre noms calligraphiés : Abou Bakr, 'Umar, 'Uthman, 'Ali"
   },
   "story": "Le Prophète ﷺ avait des compagnons très proches. **Abou Bakr** était son ami fidèle, depuis le début. Le Prophète ﷺ a dit : c'est mon frère et mon compagnon. **'Umar** était fort et juste. En rêve, le Prophète ﷺ a bu du lait. Puis il en a donné le reste à 'Umar : c'était le savoir. **'Uthman** était très pudique et très généreux. Le Prophète ﷺ a dit que même les anges étaient pudiques devant lui. **'Ali** était le cousin du Prophète ﷺ. Le Prophète ﷺ a dit de lui : il aime Allah et Son messager. Et ils l'aiment. **J'aime les compagnons, et je prends exemple sur eux.**",
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3656, hadith d'Ibn 'Abbas",
+      "reference": "Sahih al-Bukhari 3656 (livre 62 hadith 8), hadith d'Ibn 'Abbas",
       "note": "Si je devais prendre un ami intime (khalil), je prendrais Abou Bakr ; mais il est mon frère et mon compagnon. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 82, hadith d'Ibn 'Umar",
+      "reference": "Sahih al-Bukhari 82 (livre 3 hadith 24), hadith d'Ibn 'Umar",
       "note": "En rêve, il boit du lait puis donne le reste à 'Umar ; interprétation : le savoir. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2401, hadith de 'Aïcha",
-      "note": "« Ne serais-je pas pudique devant un homme devant qui les anges sont pudiques ? », au sujet de 'Uthman. Numéro vérifié (sunnah.com, recherche)."
+      "reference": "Sahih Muslim 2401 (livre 44 hadith 39), hadith de 'Aïcha",
+      "note": "« Ne serais-je pas pudique devant un homme devant qui les anges sont pudiques ? », au sujet de 'Uthman. Numéro relu sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3009, hadith de Sahl ibn Sa'd",
+      "reference": "Sahih al-Bukhari 3009 (livre 56 hadith 218), hadith de Sahl ibn Sa'd",
       "note": "Le jour de Khaybar : « Je donnerai l'étendard à un homme qui aime Allah et Son messager, et qu'Allah et Son messager aiment » ; c'était 'Ali. Le contexte du combat n'est pas raconté. Numéro vérifié sur sunnah.com."
     },
     {
@@ -45,22 +45,17 @@
     }
   ],
   "question": {
-    "prompt": "Que représentait le lait dans le rêve du Prophète ﷺ sur 'Umar ?",
+    "prompt": "En rêve, le Prophète ﷺ a donné le reste de son lait à 'Umar. Il a dit : c'était le savoir. Est-ce vrai ?",
     "choices": [
       {
-        "text": "La force",
-        "correct": false,
-        "feedback": "'Umar était fort, c'est vrai ! Mais le lait du rêve voulait dire autre chose."
-      },
-      {
-        "text": "Le savoir",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! 'Umar avait reçu beaucoup de savoir."
       },
       {
-        "text": "La richesse",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Pas la richesse ! Qu'est-ce que le lait représentait ?"
+        "feedback": "Souviens-toi du rêve : que voulait dire le lait donné à 'Umar ?"
       }
     ]
   },

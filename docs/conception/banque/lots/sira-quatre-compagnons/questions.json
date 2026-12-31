@@ -64,7 +64,8 @@
      "correcte": false,
      "retour": "Ce n'est pas Zayd. Quel compagnon a reçu beaucoup de savoir ?"
     }
-   ]
+   ],
+   "retiree": "31 décembre 2026 : geste prêté au Prophète ﷺ dans les mauvaises réponses ; même rêve que #q réécrite"
   },
   {
    "id": "sira-quatre-compagnons#b03",
@@ -100,7 +101,7 @@
    ],
    "reponses": [
     {
-     "texte": "Je reste son ami.",
+     "texte": "Je continue à jouer avec lui.",
      "correcte": true,
      "retour": "Bravo ! Fidèle, comme Abou Bakr."
     },
@@ -120,7 +121,7 @@
      "retour": "Ça le blesserait. Quelle qualité d'Abou Bakr peux-tu vivre ?"
     },
     {
-     "texte": "Je lui dis de jouer tout seul.",
+     "texte": "Je lui dis d'aller jouer ailleurs.",
      "correcte": false,
      "retour": "Il a besoin d'un ami. Que fais-tu ?"
     },
@@ -203,7 +204,7 @@
     "fait-sira-quatre-compagnons-05",
     "fait-sira-quatre-compagnons-04"
    ],
-   "type": "quoi"
+   "type": "vrai-faux"
   },
   "sira-quatre-compagnons#r1": {
    "faits": [

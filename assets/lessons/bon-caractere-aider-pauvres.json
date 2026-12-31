@@ -25,57 +25,42 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 12, hadith de 'Abdullah ibn 'Amr",
+      "reference": "Sahih al-Bukhari 12 (livre 2 hadith 5), hadith de 'Abdullah ibn 'Amr",
       "note": "Quel islam est le meilleur ? « Nourrir, et saluer ceux que tu connais et ceux que tu ne connais pas. » Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2699, hadith d'Abu Hurayra",
-      "note": "Allah aide Son serviteur tant que le serviteur aide son frère. Numéro vérifié (sunnah.com, recherche)."
+      "reference": "Sahih Muslim 2699a (livre 48 hadith 48), hadith d'Abu Hurayra",
+      "note": "Allah aide Son serviteur tant que le serviteur aide son frère. Numéro relu sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Pourquoi les gens du Coran donnent-ils à manger aux pauvres ?",
+    "prompt": "Avec Maman, tu as rempli un sac pour une famille qui en a besoin. Pour qui le fais-tu ?",
     "choices": [
       {
-        "text": "Pour qu'on les remercie",
+        "text": "Pour qu'on me dise merci",
         "correct": false,
-        "feedback": "Ils disent justement qu'ils ne veulent ni récompense ni merci ! Pour qui le font-ils ?"
+        "feedback": "Les gens bons du Coran ne veulent ni récompense ni merci. Pour qui ?"
       },
       {
         "text": "Pour Allah",
         "correct": true,
-        "feedback": "Oui ! Ils le font pour Allah, sans rien attendre en retour."
+        "feedback": "Oui ! Comme les gens bons du Coran, sans rien attendre en retour."
       },
       {
-        "text": "Parce qu'ils n'aiment pas cette nourriture",
+        "text": "Pour qu'on me fasse un cadeau",
         "correct": false,
-        "feedback": "Au contraire, ils l'aiment aussi ! Pour qui la donnent-ils ?"
+        "feedback": "On aide sans rien attendre en retour. Pour qui le fais-tu ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Le Prophète ﷺ a dit : tant que tu aides ton frère… que se passe-t-il ?",
-      "choices": [
-        {
-          "text": "Ton frère te fait un cadeau",
-          "correct": false,
-          "feedback": "Ce serait gentil ! Mais le Prophète ﷺ a parlé de l'aide de Quelqu'un. De qui ?"
-        },
-        {
-          "text": "Allah t'aide",
-          "correct": true,
-          "feedback": "Oui ! Allah aide celui qui aide son frère."
-        },
-        {
-          "text": "Tout le monde te dit merci",
-          "correct": false,
-          "feedback": "Souviens-toi : on aide sans attendre de merci ! Qui t'aide, alors ?"
-        }
-      ]
+      "prompt": "Tant qu'on aide les autres, Allah nous aide : le Prophète ﷺ l'a enseigné.",
+      "vrai": true,
+      "feedback": "C'est vrai. Alors, aidons les autres !"
     },
     {
       "type": "vrai_faux",

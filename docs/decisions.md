@@ -98,3 +98,10 @@ Retour : une maman dit que « vidéo puis question » ne tient pas son enfant (7
 - **Vraie vidéo** : images de départ créées par IA, puis transformées en courts clips (vrai mouvement pour les plans où l'on agit, mouvement de caméra pour les paysages).
 - **Voix provisoire** de synthèse en attendant les enregistrements de l'administrateur.
 - **Budget : 100 € par mois au plus, à partir du 1er janvier 2027**, jusqu'à la fin de l'appli. Toute dépense est notée dans `tools/fal/registre.csv` et le script refuse de dépasser le plafond (`.github/workflows/fal.yml`). Un essai de comparaison des modèles (moins d'1 €) est fait fin décembre.
+
+## 31 décembre 2026 — relecture du niveau 5
+
+- Toute la relecture du niveau 5 est approuvée (détail : `docs/conception/banque/lots/corrections-niveau5.md`).
+- **Une lumière ne représente jamais un compagnon** (ni lampe, ni halo par personne) : on écrit son nom.
+- La règle du niveau 4 s'applique aussi aux questions « qui » et « où » de la Sira : une mauvaise réponse ne prête pas au Prophète ﷺ un départ, une construction ou un don qu'il n'a pas faits.
+- Une question dont un fait est « à vérifier » n'est pas validée : elle attend le comité.

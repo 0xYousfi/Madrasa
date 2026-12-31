@@ -43,16 +43,26 @@
     {
       "type": "coran",
       "reference": "Sourate at-Tawba (9), verset 40",
-      "note": "Le second de deux, quand ils étaient dans la grotte ; « Ne t'afflige pas, car Allah est avec nous. » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
+      "note": "Deuxième de deux, quand ils étaient dans la grotte ; « Ne t'afflige pas, car Allah est avec nous. » Sens selon as-Sa'di. Traduction : Hamidullah (Complexe du Roi Fahd)."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3653, hadith d'Abu Bakr",
+      "reference": "Sahih al-Bukhari 3905 (livre 63 hadith 130), hadith de 'Aïcha",
+      "note": "La permission d'émigrer, le départ avec Abou Bakr, la grotte de Thawr. Numéro relu sur sunnah.com."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3653 (livre 62 hadith 5), hadith d'Abu Bakr",
       "note": "Dans la grotte : « Si l'un d'eux regardait sous ses pieds, il nous verrait » ; « Que penses-tu de deux dont Allah est le troisième ? » Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 3925, hadith d'al-Bara' ibn 'Azib",
+      "reference": "Sahih Muslim 2381, hadith d'Abu Bakr",
+      "note": "« Je voyais les pieds des associateurs au-dessus de nos têtes » : base de « Ils sont arrivés juste au-dessus de la grotte ». Va avec al-Bukhari 3653."
+    },
+    {
+      "type": "hadith",
+      "reference": "Sahih al-Bukhari 3925 (livre 63 hadith 150), hadith d'al-Bara' ibn 'Azib",
       "note": "Je n'ai jamais vu les gens de Médine aussi joyeux qu'à l'arrivée du Prophète ﷺ. Numéro vérifié sur sunnah.com."
     },
     {
@@ -62,22 +72,17 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a dit le Prophète ﷺ à Abou Bakr dans la grotte ?",
+    "prompt": "Dans la grotte, le Prophète ﷺ a parlé à Abou Bakr. Il a dit : « Ne t’afflige pas, car Allah est avec nous. » Est-ce vrai ?",
     "choices": [
       {
-        "text": "Lis !",
-        "correct": false,
-        "feedback": "« Lis ! », c'est Jibril qui l'a dit, dans la grotte de Hira. Et dans la grotte de Thawr ?"
-      },
-      {
-        "text": "Ne t'afflige pas, car Allah est avec nous",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Avec Allah, ils n'étaient pas seuls."
       },
       {
-        "text": "La Vérité (l'Islam) est venue et l'Erreur a disparu",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Ça, il l'a dit plus tard, devant la Kaaba ! Et à Abou Bakr, dans la grotte ?"
+        "feedback": "Souviens-toi de la grotte de Thawr. Qui était avec eux ?"
       }
     ]
   },

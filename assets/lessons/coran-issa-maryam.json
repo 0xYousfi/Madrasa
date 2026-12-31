@@ -35,47 +35,27 @@
     }
   ],
   "question": {
-    "prompt": "Qu'a dit le bébé Issa quand il a parlé ?",
+    "prompt": "Le bébé Issa a parlé. Il a dit : « Je suis vraiment le serviteur d’Allah. » Est-ce vrai ?",
     "choices": [
       {
-        "text": "Ô mon père ! J'ai vu [en songe], onze étoiles",
-        "correct": false,
-        "feedback": "Ça, c'est Youssouf, qui parlait à son père ! Et le bébé Issa ?"
-      },
-      {
-        "text": "Je suis vraiment le serviteur d'Allah",
+        "text": "C'est vrai",
         "correct": true,
         "feedback": "Oui ! Issa est le serviteur d'Allah et Son prophète."
       },
       {
-        "text": "Allah est avec nous",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Ça, c'est une parole de la Hijra ! Le bébé Issa a dit quelque chose de plus important."
+        "feedback": "Écoute encore : qu'a dit le bébé, quand il a parlé ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Sous quel arbre Maryam a-t-elle mis au monde Issa ?",
-      "choices": [
-        {
-          "text": "Un palmier",
-          "correct": true,
-          "feedback": "Oui ! Une voix lui a dit de manger des dattes."
-        },
-        {
-          "text": "Un olivier",
-          "correct": false,
-          "feedback": "Une voix lui a dit de manger les fruits de cet arbre : des dattes. Quel arbre ?"
-        },
-        {
-          "text": "Un pommier",
-          "correct": false,
-          "feedback": "Une voix lui a dit de manger les fruits de cet arbre : des dattes. Quel arbre ?"
-        }
-      ]
+      "prompt": "Maryam a mis au monde Issa près du tronc d'un palmier.",
+      "vrai": true,
+      "feedback": "C'est vrai. Une voix lui a dit de secouer le palmier, pour manger des dattes."
     },
     {
       "type": "vrai_faux",

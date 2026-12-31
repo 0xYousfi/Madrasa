@@ -169,7 +169,7 @@
      "retour": "Bravo ! Un peu de sel, c'est une petite aide d'al-Ma'un."
     },
     {
-     "texte": "Je dis que je suis occupé.",
+     "texte": "Je dis que je n'ai pas le temps.",
      "correcte": false,
      "retour": "Ça prend une minute… Et la voisine attend. Que fais-tu ?"
     },

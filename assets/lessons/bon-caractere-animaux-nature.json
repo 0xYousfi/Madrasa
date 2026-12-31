@@ -20,12 +20,12 @@
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 2363, hadith d'Abu Hurayra",
+      "reference": "Sahih al-Bukhari 2363 (livre 42 hadith 11), hadith d'Abu Hurayra",
       "note": "L'homme assoiffé, le puits, le chien qui lèche la terre de soif ; il remplit sa chaussure d'eau et le fait boire ; Allah le remercie et lui pardonne ; « Il y a une récompense pour tout être vivant. » Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 2320, hadith d'Anas ibn Malik",
+      "reference": "Sahih al-Bukhari 2320 (livre 41 hadith 1), hadith d'Anas ibn Malik",
       "note": "Le musulman qui plante un arbre ou sème, et dont un oiseau, un homme ou une bête mange, a une sadaqa. Numéro vérifié sur sunnah.com."
     },
     {
@@ -35,47 +35,32 @@
     }
   ],
   "question": {
-    "prompt": "Allah a remercié l'homme du puits, et Il lui a pardonné. Qu'avait-il fait ?",
+    "prompt": "Il fait très chaud. Le chat du voisin tire la langue. Que fais-tu, comme l'homme du puits ?",
     "choices": [
       {
-        "text": "Il avait bu, puis il était reparti",
+        "text": "Je le laisse, il trouvera bien à boire",
         "correct": false,
-        "feedback": "Il a bu, c'est vrai ! Mais en remontant, qui a-t-il vu ?"
+        "feedback": "Il a très soif. Qu'a fait l'homme du puits pour le chien ?"
       },
       {
-        "text": "Il avait fait boire un chien assoiffé",
+        "text": "Je demande à Maman de l'eau pour lui",
         "correct": true,
-        "feedback": "Oui ! Il a fait boire le chien ; Allah l'a remercié et lui a pardonné."
+        "feedback": "Bravo ! Comme l'homme du puits, qui a fait boire le chien."
       },
       {
-        "text": "Il avait planté un arbre pour les oiseaux",
+        "text": "Je cours vers lui pour jouer",
         "correct": false,
-        "feedback": "Planter, c'est aussi une sadaqa ! Mais l'homme du puits a aidé un animal. Lequel ?"
+        "feedback": "Il a chaud et soif. Qu'a fait l'homme du puits ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Avec quoi l'homme du puits a-t-il donné à boire au chien ?",
-      "choices": [
-        {
-          "text": "Avec sa chaussure",
-          "correct": true,
-          "feedback": "Oui ! Il l'a remplie d'eau dans le puits."
-        },
-        {
-          "text": "Avec un seau",
-          "correct": false,
-          "feedback": "Il a pris autre chose : quelque chose qu'il portait aux pieds. Quoi ?"
-        },
-        {
-          "text": "Avec ses mains",
-          "correct": false,
-          "feedback": "Il a pris autre chose : quelque chose qu'il portait aux pieds. Quoi ?"
-        }
-      ]
+      "prompt": "Avec sa chaussure remplie d'eau, l'homme du puits a fait boire le chien.",
+      "vrai": true,
+      "feedback": "C'est vrai. Il est redescendu dans le puits pour la remplir."
     },
     {
       "type": "vrai_faux",

@@ -25,47 +25,27 @@
     }
   ],
   "question": {
-    "prompt": "D'après Luqman, où était cachée la graine qu'Allah voit ?",
+    "prompt": "Luqman a parlé d'un grain au fond d'un rocher : Allah le fera venir. Est-ce vrai ?",
     "choices": [
       {
-        "text": "Dans un rocher",
+        "text": "C'est vrai",
         "correct": true,
-        "feedback": "Oui ! Allah voit tout, même une graine cachée dans un rocher."
+        "feedback": "Oui ! Rien n'est caché pour Allah, même un tout petit grain."
       },
       {
-        "text": "Dans une poche",
+        "text": "C'est faux",
         "correct": false,
-        "feedback": "Luqman a parlé d'une cachette encore plus dure. Laquelle ?"
-      },
-      {
-        "text": "Dans un panier",
-        "correct": false,
-        "feedback": "Luqman a parlé d'une cachette très dure. Laquelle ?"
+        "feedback": "Écoute encore Luqman : même un grain dans un rocher… ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Luqman a dit à son fils : « Sois modeste dans ta démarche, et … ta voix. » Quel mot manque ?",
-      "choices": [
-        {
-          "text": "lève",
-          "correct": false,
-          "feedback": "Luqman conseillait le calme ! Que faire de sa voix ?"
-        },
-        {
-          "text": "change",
-          "correct": false,
-          "feedback": "Luqman parlait du bruit qu'on fait. Que faire de sa voix ?"
-        },
-        {
-          "text": "baisse",
-          "correct": true,
-          "feedback": "Oui ! « Sois modeste dans ta démarche, et baisse ta voix… »"
-        }
-      ]
+      "prompt": "Luqman a dit à son fils : « Sois modeste dans ta démarche, et baisse ta voix »",
+      "vrai": true,
+      "feedback": "C'est vrai. On marche tranquillement, et on parle doucement."
     },
     {
       "type": "vrai_faux",

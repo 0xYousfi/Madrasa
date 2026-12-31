@@ -16,7 +16,7 @@
     "illustration": "epi_penche",
     "illustration_alt": "Un épi de blé lourd qui penche la tête"
   },
-  "story": "Le Prophète ﷺ était le meilleur des hommes. Pourtant, il ne regardait jamais les autres de haut. À la maison, il aidait sa famille. Puis, à l'heure de la prière, il allait prier. Il a dit : celui qui est humble pour Allah, Allah l'élève. Et il a expliqué ce qu'est l'orgueil. C'est refuser la vérité, et rabaisser les gens. Être humble, ce n'est pas se cacher : c'est savoir que tout vient d'Allah. **Je ne regarde personne de haut : Allah élève les humbles.**",
+  "story": "Le Prophète ﷺ était le meilleur des hommes. Pourtant, il ne regardait pas les autres de haut. À la maison, il aidait sa famille. Puis, à l'heure de la prière, il allait prier. Il a dit : celui qui est humble pour Allah, Allah l'élève. Et il a expliqué ce qu'est l'orgueil. C'est refuser la vérité, et rabaisser les gens. Être humble, ce n'est pas se cacher : c'est savoir que tout vient d'Allah. **Je ne regarde personne de haut : Allah élève les humbles.**",
   "sources": [
     {
       "type": "hadith",
@@ -25,57 +25,42 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2588, hadith d'Abu Hurayra",
+      "reference": "Sahih Muslim 2588 (livre 45 hadith 90), hadith d'Abu Hurayra",
       "note": "Personne ne s'humilie pour Allah sans qu'Allah l'élève. Numéro vérifié sur sunnah.com."
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 91, hadith d'Ibn Mas'ud",
-      "note": "L'orgueil, c'est refuser la vérité et mépriser les gens. La première partie du hadith (le Paradis) n'est pas citée aux 6-7 ans. Numéro vérifié (sunnah.com, recherche)."
+      "reference": "Sahih Muslim 91a (livre 1 hadith 171), hadith d'Ibn Mas'ud",
+      "note": "L'orgueil, c'est refuser la vérité et mépriser les gens. La première partie du hadith (le Paradis) n'est pas citée aux 6-7 ans. Numéro relu sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Le Prophète ﷺ a dit : celui qui est humble pour Allah… que lui arrive-t-il ?",
+    "prompt": "Tu as gagné la course. Tu as envie de crier : c'est moi qui gagne toujours ! Que fais-tu ?",
     "choices": [
       {
-        "text": "Il devient très riche",
+        "text": "Je crie : « J'ai encore gagné ! »",
         "correct": false,
-        "feedback": "L'argent ne rend pas grand ! Le Prophète ﷺ a parlé de ce que fait Allah. Quoi ?"
+        "feedback": "Et ceux qui ont perdu ? Que peux-tu leur dire ?"
       },
       {
-        "text": "Tout le monde l'oublie",
-        "correct": false,
-        "feedback": "Au contraire ! Le Prophète ﷺ a dit qu'Allah fait quelque chose pour lui. Quoi ?"
-      },
-      {
-        "text": "Allah l'élève",
+        "text": "Je dis al-hamdou lillah, et je félicite les autres",
         "correct": true,
-        "feedback": "Oui ! Celui qui est humble pour Allah, Allah l'élève."
+        "feedback": "Bravo ! Allah élève les humbles."
+      },
+      {
+        "text": "Je me moque de ceux qui ont perdu",
+        "correct": false,
+        "feedback": "Ça leur ferait de la peine. Que peux-tu faire ?"
       }
     ]
   },
   "revision": [
     {
-      "type": "choix",
+      "type": "vrai_faux",
       "difficulte": 2,
-      "prompt": "Qu'est-ce que l'orgueil, d'après le Prophète ﷺ ?",
-      "choices": [
-        {
-          "text": "Refuser la vérité, et rabaisser les gens",
-          "correct": true,
-          "feedback": "Oui ! L'humble, lui, ne regarde personne de haut."
-        },
-        {
-          "text": "Aimer porter de beaux habits",
-          "correct": false,
-          "feedback": "Le Prophète ﷺ n'a pas parlé d'habits. Qu'a-t-il expliqué ?"
-        },
-        {
-          "text": "Reconnaître qu'on s'est trompé",
-          "correct": false,
-          "feedback": "Reconnaître son erreur, c'est le contraire ! L'orgueilleux refuse… quoi ?"
-        }
-      ]
+      "prompt": "Le Prophète ﷺ a dit : l'orgueil, c'est refuser la vérité et rabaisser les gens.",
+      "vrai": true,
+      "feedback": "C'est vrai. L'humble, lui, accepte la vérité et ne regarde personne de haut."
     },
     {
       "type": "vrai_faux",

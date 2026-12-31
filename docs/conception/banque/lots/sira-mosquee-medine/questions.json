@@ -152,50 +152,19 @@
    "id": "sira-mosquee-medine#b06",
    "lecon": "sira-mosquee-medine",
    "reserve": "revision",
-   "type": "ou-quand",
+   "type": "vrai-faux",
    "difficulte": 3,
-   "enonce": "Où le Prophète ﷺ a-t-il construit une mosquée, avec des troncs de palmiers ?",
+   "enonce": "Arrivé à Médine, le Prophète ﷺ y a construit une mosquée.",
    "affiche": null,
-   "vrai": null,
+   "vrai": true,
    "etapes": null,
-   "retour": null,
+   "retour": "C'est vrai. Les compagnons ont travaillé avec lui.",
    "fait_principal": "fait-sira-mosquee-medine-01",
    "faits": [
     "fait-sira-mosquee-medine-01",
     "fait-sira-mosquee-medine-04"
    ],
-   "reponses": [
-    {
-     "texte": "À Médine",
-     "correcte": true,
-     "retour": "Oui ! En arrivant à Médine."
-    },
-    {
-     "texte": "À Taïf",
-     "correcte": false,
-     "retour": "Ce n'est pas Taïf. Où est-il arrivé après la Hijra ?"
-    },
-    {
-     "texte": "Au Yémen",
-     "correcte": false,
-     "retour": "Ce n'est pas le Yémen. Où est-il arrivé après la Hijra ?"
-    },
-    {
-     "texte": "Au Cham",
-     "correcte": false,
-     "retour": "Ce n'est pas le Cham. Où est-il arrivé après la Hijra ?"
-    },
-    {
-     "texte": "Près de la grotte de Hira",
-     "correcte": false,
-     "retour": "Hira, c'est la révélation. Où est-il arrivé après la Hijra ?"
-    },
-    {
-     "texte": "En Égypte",
-     "correcte": false,
-     "retour": "Ce n'est pas l'Égypte. Où vivaient Sa'd et les gens qui l'ont accueilli ?"
-    }
-   ]
+   "reponses": []
   },
   {
    "id": "sira-mosquee-medine#b07",
@@ -267,7 +236,7 @@
      "retour": "Oui ! On partage, comme Sa'd avec son frère."
     },
     {
-     "texte": "Je joue seul avec mes jouets.",
+     "texte": "Je joue avec mes jouets sans lui.",
      "correcte": false,
      "retour": "Il n'a rien pour jouer… Que ferait un frère ?"
     },

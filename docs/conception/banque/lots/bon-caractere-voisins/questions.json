@@ -24,7 +24,7 @@
    "reserve": "revision",
    "type": "vrai-faux",
    "difficulte": 3,
-   "enonce": "Le Prophète ﷺ a donné à Abou Dharr le conseil de la soupe pour les voisins.",
+   "enonce": "Le Prophète ﷺ a donné à Abou Dharr le conseil de la soupe.",
    "affiche": null,
    "vrai": true,
    "etapes": null,
@@ -517,13 +517,13 @@
     "fait-bon-caractere-voisins-05",
     "fait-bon-caractere-voisins-04"
    ],
-   "type": "quoi"
+   "type": "situation"
   },
   "bon-caractere-voisins#r1": {
    "faits": [
     "fait-bon-caractere-voisins-01"
    ],
-   "type": "qui"
+   "type": "vrai-faux"
   },
   "bon-caractere-voisins#r2": {
    "faits": [

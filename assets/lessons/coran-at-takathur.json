@@ -26,27 +26,27 @@
     },
     {
       "type": "hadith",
-      "reference": "Sahih Muslim 2958, hadith de Mutarrif, d'après son père",
-      "note": "Il récitait « at-takathur » et dit : le fils d'Adam dit « mon argent, mon argent » ; as-tu de ton argent autre chose que ce que tu as mangé et consommé, porté et usé, ou donné en aumône ? Numéro vérifié (sunnah.com, recherche)."
+      "reference": "Sahih Muslim 2958a (livre 55 hadith 4), hadith de Mutarrif, d'après son père",
+      "note": "Il récitait « at-takathur » et dit : le fils d'Adam dit « mon argent, mon argent » ; as-tu de ton argent autre chose que ce que tu as mangé et consommé, porté et usé, ou donné en aumône ? Numéro relu sur sunnah.com."
     }
   ],
   "question": {
-    "prompt": "Qu'est-ce qui est vraiment à nous, selon le Prophète ﷺ ?",
+    "prompt": "Le Prophète ﷺ a dit ce qui est vraiment à nous. Ce soir, que fais-tu pour en avoir plus ?",
     "choices": [
       {
-        "text": "Tout ce qu'on garde dans sa chambre",
-        "correct": false,
-        "feedback": "Ce n'est pas ce qu'a dit le Prophète ﷺ. Qu'est-ce qui est vraiment à nous ?"
-      },
-      {
-        "text": "Ce qu'on a mangé, porté, et donné",
+        "text": "Je donne une part de mon goûter",
         "correct": true,
-        "feedback": "Oui ! C'est ce que le Prophète ﷺ a expliqué."
+        "feedback": "Oui ! Ce qu'on donne est vraiment à nous."
       },
       {
-        "text": "Ce qu'on a de plus que les autres",
+        "text": "Je cache mes jouets sous le lit",
         "correct": false,
-        "feedback": "Avoir plus que les autres, c'est justement la course dont parle la sourate !"
+        "feedback": "Ce qu'on cache reste dans la chambre. Qu'est-ce qui est vraiment à nous ?"
+      },
+      {
+        "text": "Je compte mes cartes",
+        "correct": false,
+        "feedback": "Compter, c'est la course de la sourate ! Et donner ?"
       }
     ]
   },

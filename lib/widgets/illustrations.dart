@@ -42,6 +42,7 @@ final Map<String, CustomPainter> _painters = {
   'la_mecque_nuit': _MeccaNightPainter(),
   'coffre_cle': _ChestKeyPainter(),
   'eau_robinet': _TapWaterPainter(),
+  'quatre_noms': _FourNamesPainter(),
 };
 
 /// Un coffre en bois fermé et une grande clé. Aucun personnage.
@@ -308,6 +309,37 @@ class _BrokenVasePainter extends CustomPainter {
     canvas.drawPath(tri(100, 140, 110, 130, 122, 140), p(0xFF6FA3E0));
     canvas.drawCircle(const Offset(128, 104), 4, p(0xFFE86A6A));
     canvas.drawCircle(const Offset(146, 110), 3, p(0xFFF5A524));
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+/// Quatre noms calligraphiés sur des cartouches : Abou Bakr, 'Umar, 'Uthman, 'Ali.
+/// Aucun personnage, aucune lumière ni silhouette qui les représente : seulement leurs noms.
+class _FourNamesPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    canvas.scale(size.width / 350, size.height / 150);
+    canvas.drawRect(const Rect.fromLTWH(0, 0, 350, 150), Paint()..color = const Color(0xFFF6EEDC));
+    const noms = ['أَبُو بَكْر', 'عُمَر', 'عُثْمَان', 'عَلِيّ'];
+    for (var i = 0; i < 4; i++) {
+      final r = RRect.fromRectAndRadius(Rect.fromLTWH(14 + i * 82.0, 40, 76, 70), const Radius.circular(14));
+      canvas.drawRRect(r.shift(const Offset(0, 3)), Paint()..color = const Color(0x22000000));
+      canvas.drawRRect(r, Paint()..color = const Color(0xFFFFFAF0));
+      canvas.drawRRect(
+          r.deflate(5),
+          Paint()
+            ..color = const Color(0xFFC9A227)
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 1.5);
+      final tp = TextPainter(
+        text: TextSpan(text: noms[i], style: const TextStyle(fontSize: 20, color: Color(0xFF1F5F5B), height: 1.2)),
+        textDirection: TextDirection.rtl,
+        textAlign: TextAlign.center,
+      )..layout(maxWidth: 70);
+      tp.paint(canvas, Offset(r.center.dx - tp.width / 2, r.center.dy - tp.height / 2));
+    }
   }
 
   @override

@@ -16,11 +16,11 @@
     "illustration": "zakat_partage",
     "illustration_alt": "Une pile de pièces dont une petite part part vers des mains ouvertes, représentées par des bols"
   },
-  "story": "La zakat est le troisième pilier de l'islam. Quand un adulte a assez d'argent, il en donne une petite part chaque année. Ce n'est pas un cadeau qu'on choisit : c'est un devoir, demandé par Allah. Dans le Coran, Allah dit que la zakat purifie. Elle rend l'argent propre, et le cœur aussi ! La zakat va aux pauvres et à ceux qui en ont besoin. Le Coran les nomme un par un. La sadaqa, on la donne quand on veut. La zakat, on la donne chaque année, à son heure. **La zakat purifie mon cœur et aide les autres.**",
+  "story": "La zakat est le troisième pilier de l'islam. Quand on a assez d'argent, il en donne une petite part chaque année. Ce n'est pas un cadeau qu'on choisit : c'est un devoir, demandé par Allah. Dans le Coran, Allah dit que la zakat purifie. Elle purifie le cœur, et Allah bénit les biens. La zakat va aux pauvres et à ceux qui en ont besoin. Le Coran les nomme un par un. La sadaqa, on la donne quand on veut. La zakat, on la donne chaque année, à son heure. **La zakat purifie mon cœur et aide les autres.**",
   "sources": [
     {
       "type": "hadith",
-      "reference": "Sahih al-Bukhari 8 et Sahih Muslim 16, hadith d'Ibn 'Umar",
+      "reference": "Sahih al-Bukhari 8 et Sahih Muslim 16a (livre 1 hadith 19), hadith d'Ibn 'Umar",
       "note": "L'islam est bâti sur cinq piliers : l'attestation, la prière, la zakat, le jeûne de Ramadan et le hajj. Ordre retenu par le comité (10 décembre 2026) : celui de Muslim 16, où Ibn 'Umar rectifie l'ordre. Bukhari 8 vérifié sur sunnah.com ; Muslim 16 à vérifier par le comité."
     },
     {
@@ -87,7 +87,7 @@
       "difficulte": 3,
       "prompt": "D'après le Coran, la zakat purifie.",
       "vrai": true,
-      "feedback": "C'est vrai : elle rend l'argent propre, et le cœur aussi."
+      "feedback": "C'est vrai : elle purifie ceux qui la donnent."
     }
   ],
   "mission": "Aujourd'hui, demande à Papa ou Maman à qui va la zakat de la famille, et fais une invocation pour ces personnes.",

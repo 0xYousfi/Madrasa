@@ -143,7 +143,7 @@
           "retour": "Tu rates un beau signe d'Allah ! Que peux-tu faire ?"
         },
         {
-          "texte": "Je dis que c'est rien de spécial.",
+          "texte": "Je dis que ce n'est rien de spécial.",
           "correcte": false,
           "retour": "C'est Allah qui les a créées ! Que peux-tu faire ?"
         },
