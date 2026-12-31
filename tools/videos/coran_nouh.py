@@ -5,7 +5,7 @@
 Storyboard : docs/conception/pilote-video/coran-nouh-arche.md (texte relu par l'agent Sources). La vidéo s'arrête
 après « … un couple de chaque espèce » : c'est là que le jeu « Deux par deux » s'ouvre (`pause_jeu`). Nouh n'est
 jamais montré ; l'eau est calme. Les animaux qui montent la rampe sont ceux du jeu (assets/jeux/arche/).
-Produit coran-nouh-arche-v2.mp4 (≤ 4 Mo), son affiche et l'instant de la pause.
+Produit coran-nouh-arche-v3.mp4 (≤ 4 Mo), son affiche et l'instant de la pause.
 """
 import json
 import random
@@ -23,14 +23,14 @@ from hijra_pilote import assembler, duree_audio  # noqa: E402
 
 RACINE = Path(__file__).resolve().parents[2]
 N = RACINE / 'essais' / 'fal' / 'nouh'
+V3 = RACINE / 'essais' / 'fal' / 'nouh-v3'
 IMG, CLIP = N / 'images', N / 'clips'
 JEU = RACINE / 'assets' / 'jeux' / 'arche'
 SERRE = ('silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.3:'
          'stop_threshold=-40dB:stop_silence=0.25,atempo=1.07')
-NUIT = ",eq=brightness='-0.2*min(1,t/5)':saturation='1-0.35*min(1,t/5)':eval=frame"
 
 
-def pluie(src, sortie):
+def pluie(src, sortie, arrivee=1.5):
     """Une pluie douce dessinée par-dessus le clip (fines gouttes claires), et le ciel un peu plus gris."""
     lec = cv2.VideoCapture(str(src))
     fps = lec.get(cv2.CAP_PROP_FPS) or 24
@@ -42,7 +42,7 @@ def pluie(src, sortie):
     ecr = cv2.VideoWriter(str(tmp), cv2.VideoWriter_fourcc(*'mp4v'), fps, (w, h))
     i = 0
     while ok:
-        a = min(1.0, i / (fps * 1.5))  # la pluie arrive en 1,5 s
+        a = min(1.0, i / (fps * arrivee)) if arrivee else 1.0  # la pluie arrive en 1,5 s (ou est déjà là)
         gris = cv2.addWeighted(im, 1 - 0.18 * a, np.full_like(im, 150), 0.18 * a, 0)
         calque = np.zeros_like(im)
         for g in gouttes:
@@ -149,21 +149,24 @@ def main():
         return pistes
 
     # ---------------------------------------------------------------- Partie 1 (jusqu'au jeu)
-    k.fixe(IMG / 'c1-cour-5.jpg', (1.0, 1.08, 0, 0, 0, 0), suite('o1a', 'o1b', 'o1c'), o('a1.mp4'), apres=0.4,
+    # v3 : l'enfant de dos ramasse un papier pendant que les copains rigolent (clip), puis ils repartent jouer.
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.1',
+                    str(o('silence.wav'))], check=True)
+    k.clip(V3 / 'clips' / 'c1-ramasse--kling-video.mp4', suite('o1a', 'o1b'), o('a1.mp4'), duree_min=4.8, apres=0.2,
+           ambiance='nature')
+    k.fixe(V3 / 'images' / 'c1-rires-k23.jpg', (1.0, 1.06, 0, 0, 0, 0), suite('o1c', debut=0.1), o('a1b.mp4'), apres=0.4,
            ambiance='nature')
     k.fixe(IMG / 'n2-village-23.jpg', (1.0, 1.07, 0, 0.02, 0, 0), suite('o2'), o('a2.mp4'), apres=0.2, ambiance='nature')
-    k.fixe(IMG / 'n2-village-23.jpg', (1.07, 1.12, 0.02, 0.04, 0, 0), suite('o3a', 'o3b', 'o3c'), o('a3.mp4'), apres=0.3,
-           ambiance='nature', video_f=NUIT)
+    k.fixe(V3 / 'images' / 'n3-soir-k23.jpg', (1.0, 1.08, 0, 0.02, 0, 0), suite('o3a', 'o3b', 'o3c'), o('a3.mp4'),
+           apres=0.3, ambiance='nature')
     k.clip(CLIP / 'n4-chantier--kling-video.mp4', suite('o4'), o('a4.mp4'), duree_min=3.5, apres=0.2, ambiance='nature')
-    k.fixe(IMG / 'n4-chantier-k23.jpg', (1.25, 1.3, -0.12, -0.14, 0.08, 0.08), suite('o5'), o('a5.mp4'), apres=0.3,
+    k.fixe(V3 / 'images' / 'n5-chemin-k23.jpg', (1.0, 1.1, 0, -0.03, 0, 0.02), suite('o5'), o('a5.mp4'), apres=0.3,
            ambiance='nature')
     k.fixe(IMG / 'n6-chantier-fin-k23.jpg', (1.0, 1.08, 0, 0, 0, 0),
            [(v('o6a'), 0.2, 0, None), (v('o6b'), 0.9 + d('o6a'), 0, None)], o('a6.mp4'), apres=0.3, ambiance='nature')
     k.clip(pluie(CLIP / 'n7-pluie--kling-video.mp4', o('pluie.mp4')), suite('o7a', 'o7b'), o('a7.mp4'), duree_min=4.0,
            apres=0.5, ambiance='nature')
     PERIODE, BOUCLE = 5.2, 6.2
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.1',
-                    str(o('silence.wav'))], check=True)
     k.clip(boucle(o('boucle.mp4'), PERIODE, BOUCLE), [(o('silence.wav'), 0, 0, None)], o('a8.mp4'), duree_min=BOUCLE,
            apres=0, ambiance='nature')
     # La fin du plan de pluie se fond dans la boucle (ses images 4,4 → 5,2 s valent celles d'avant son début).
@@ -174,29 +177,35 @@ def main():
                     f'offset={da7 - 0.8:.3f}[v]', '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast',
                     '-crf', '20', '-c:a', 'copy', '-r', str(k.FPS), str(o('a7x.mp4'))], check=True)
     o('a7x.mp4').replace(o('a7.mp4'))
-    p1 = [o(f'a{i}.mp4') for i in range(1, 8)]
+    p1 = [o('a1.mp4'), o('a1b.mp4')] + [o(f'a{i}.mp4') for i in range(2, 8)]
 
     # ---------------------------------------------------------------- Partie 2 (après le jeu)
-    k.clip(montee(o('montee.mp4')), suite('o8', debut=0.6), o('b1.mp4'), duree_min=4.0, apres=0.3, ambiance='nature')
-    k.clip(CLIP / 'n9-flotte--kling-video.mp4', suite('o9', debut=0.5), o('b2.mp4'), duree_min=3.5, apres=0.4,
+    k.clip(pluie(montee(o('montee.mp4')), o('montee-pluie.mp4'), arrivee=0), suite('o8', debut=0.6), o('b1.mp4'),
+           duree_min=4.0, apres=0.3, ambiance='nature')
+    # v3 : la porte de l'arche est fermée sous la pluie, puis l'arche fermée flotte et la pluie s'arrête (clip).
+    k.fixe(V3 / 'images' / 'n8b-porte-k23.jpg', (1.06, 1.0, 0, 0, 0, 0), [(o('silence.wav'), 0, 0, None)], o('porte.mp4'),
+           duree_min=2.6, apres=0, ambiance='nature')
+    k.clip(pluie(o('porte.mp4'), o('porte-pluie.mp4'), arrivee=0), [(o('silence.wav'), 0, 0, None)], o('b1b.mp4'),
+           duree_min=2.6, apres=0, ambiance='nature')
+    k.clip(V3 / 'clips' / 'n9-fermee--kling-video.mp4', suite('o9', debut=0.5), o('b2.mp4'), duree_min=4.0, apres=0.4,
            ambiance='nature')
     k.clip(CLIP / 'c2-cour-fin--kling-video.mp4', suite('o10a', 'o10b'), o('b3.mp4'), duree_min=5.0, apres=1.4,
            ambiance='nature', texte=k.texte_filtre('=Même si on se moque,|je continue.', violet=True))
-    p2 = [o(f'b{i}.mp4') for i in range(1, 4)]
+    p2 = [o('b1.mp4'), o('b1b.mp4'), o('b2.mp4'), o('b3.mp4')]
 
     assembler(p1, o('partie1.mp4'))
     assembler(p2, o('partie2.mp4'))
     assembler([o('partie1.mp4'), o('a8.mp4'), o('partie2.mp4')], o('complet.mp4'))
     t = float(subprocess.run(['ffprobe', '-v', '0', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of',
                               'csv=p=0', str(o('partie1.mp4'))], capture_output=True, text=True).stdout)
-    video = o('coran-nouh-arche-v2.mp4')
+    video = o('coran-nouh-arche-v3.mp4')
     cles = f'{t:.3f},{t + PERIODE:.3f},{t + BOUCLE:.3f}'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(o('complet.mp4')), '-force_key_frames', cles,
                     '-c:v', 'libx264', '-preset', 'slow',
                     '-crf', '25', '-maxrate', '380k', '-bufsize', '760k', '-pix_fmt', 'yuv420p', '-c:a', 'aac',
                     '-b:a', '80k', '-movflags', '+faststart', str(video)], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '2', '-i', str(o('partie1.mp4')), '-frames:v', '1', '-q:v', '4',
-                    str(o('coran-nouh-arche-v2.jpg'))], check=True)
+                    str(o('coran-nouh-arche-v3.jpg'))], check=True)
     print(f'pause_jeu = {{"t": {t - 0.08:.2f}, "jeu": "arche", "boucle": [{t:.2f}, {t + PERIODE:.2f}]}} ; '
           f'total {duree_audio(video):.1f} s')
 

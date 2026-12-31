@@ -62,3 +62,9 @@ Même texte, mêmes voix (aucune voix à refaire) ; chaque plan devient un vrai 
 
 **Coût** : 11 retouches ≈ 0,44 $ (commande prête : `tools/fal/prets/coran-nouh-v3-images.json`), puis 9 clips
 Kling 2.5 turbo pro ≈ 3,15 $, après contrôle des images. Total ≈ 3,60 $.
+
+**Montée (31 décembre)** : le solde ne permettait que 2 clips (0,70 $) : l'enfant qui ramasse pendant que les
+copains rigolent, et l'arche fermée qui flotte. Les autres plans de la v3 sont montés avec les nouvelles images
+(cour qui repart jouer, village le soir, chemin vide, porte fermée sous la pluie) ; leurs clips viendront quand le
+solde sera rechargé. La pluie reste sur la montée des animaux. `coran-nouh-arche-v3` : 61,7 s, 3,6 Mo, jeu à
+38,34 s, boucle sous le jeu 38,42 → 43,62 s.
