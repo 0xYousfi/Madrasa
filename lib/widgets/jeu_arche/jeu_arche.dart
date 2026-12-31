@@ -23,13 +23,16 @@ part 'habillage.dart';
 /// Coran 11:40 : « un couple de chaque espèce » ; aucune liste d'animaux n'est donnée par les sources, le jeu n'en
 /// donne pas. Nouh n'est jamais montré ; la pluie reste douce, l'eau ne monte pas pendant le jeu.
 class JeuArche extends StatefulWidget {
-  const JeuArche({super.key, required this.onFini, this.etroit = true});
+  const JeuArche({super.key, required this.onFini, this.etroit = true, this.fond = true});
 
   /// La fin (tous les couples sont montés) : la vidéo reprend.
   final VoidCallback onFini;
 
   /// Téléphone : le cadre devient un carré centré sur l'arche ; sinon, tout le décor (16:9).
   final bool etroit;
+
+  /// Le jeu dessine son décor et sa pluie. Faux quand la vidéo tourne en boucle dessous : elle les donne déjà.
+  final bool fond;
 
   /// À lancer dès que la vidéo démarre : les planches d'animaux sont prêtes quand le jeu arrive.
   static Future<void> precharger() => _Planches.cache();
@@ -342,6 +345,7 @@ class _JeuArcheState extends State<JeuArche> with SingleTickerProviderStateMixin
               hauteur: _hauteur,
               porte: _porte,
               attend: _premier?.etat == _Etat.attend ? _premier : null,
+              fond: widget.fond,
             ),
           ),
         ),

@@ -59,6 +59,35 @@ def pluie(src, sortie):
     return sortie
 
 
+def boucle(sortie, periode=5.2, duree=6.2):
+    """Le passage qui tourne en boucle sous le jeu : le décor du jeu (la même image, sans mouvement de caméra),
+    un peu gris, et la même pluie douce. Chaque goutte revient à sa place au bout de [periode] secondes : la boucle
+    ne se voit pas. Une seconde de plus après la boucle, pour que le lecteur web ait le temps de revenir au début."""
+    decor = cv2.resize(cv2.imread(str(JEU / 'decor.jpg')), (k.W, k.HT))
+    h, w = k.HT, k.W
+    gris = cv2.addWeighted(decor, 0.82, np.full_like(decor, 150), 0.18, 0)
+    rnd = random.Random(3)
+    n_per = int(round(periode * 30))
+    gouttes = []
+    for _ in range(260):
+        long_ = rnd.uniform(14, 26)
+        tours_y = max(1, round(long_ * 1.6 * 30 / 24 * n_per / h))   # tours entiers pendant la période
+        tours_x = round(long_ * 0.15 * 30 / 24 * n_per / w)
+        gouttes.append((rnd.uniform(0, w), rnd.uniform(0, h), long_, tours_x * w / n_per, tours_y * h / n_per))
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{w}x{h}', '-r',
+                          '30', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
+                          str(sortie)], stdin=subprocess.PIPE)
+    for i in range(int(round(duree * 30))):
+        calque = np.zeros_like(decor)
+        for x0, y0, lg, vx, vy in gouttes:
+            x, y = (x0 + vx * i) % w, (y0 + vy * i) % h
+            cv2.line(calque, (int(x), int(y)), (int(x + lg * 0.1), int(y + lg)), (235, 235, 240), 1, cv2.LINE_AA)
+        p.stdin.write(cv2.addWeighted(gris, 1, calque, 0.55, 0).tobytes())
+    p.stdin.close()
+    p.wait()
+    return sortie
+
+
 def montee(sortie, duree=4.5):
     """Deux couples du jeu (mouton, chameau) montent la rampe jusqu'à la porte de l'arche, puis disparaissent."""
     meta = json.loads((RACINE / 'assets' / 'jeux' / 'arche.json').read_text())
@@ -132,6 +161,19 @@ def main():
            [(v('o6a'), 0.2, 0, None), (v('o6b'), 0.9 + d('o6a'), 0, None)], o('a6.mp4'), apres=0.3, ambiance='nature')
     k.clip(pluie(CLIP / 'n7-pluie--kling-video.mp4', o('pluie.mp4')), suite('o7a', 'o7b'), o('a7.mp4'), duree_min=4.0,
            apres=0.5, ambiance='nature')
+    PERIODE, BOUCLE = 5.2, 6.2
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.1',
+                    str(o('silence.wav'))], check=True)
+    k.clip(boucle(o('boucle.mp4'), PERIODE, BOUCLE), [(o('silence.wav'), 0, 0, None)], o('a8.mp4'), duree_min=BOUCLE,
+           apres=0, ambiance='nature')
+    # La fin du plan de pluie se fond dans la boucle (ses images 4,4 → 5,2 s valent celles d'avant son début).
+    da7 = duree_audio(o('a7.mp4'))
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(o('a7.mp4')), '-ss', f'{PERIODE - 0.8}', '-t', '0.8', '-i',
+                    str(o('boucle.mp4')), '-filter_complex',
+                    f'[0:v]settb=AVTB,setsar=1,fps={k.FPS}[a];[1:v]settb=AVTB,setsar=1,fps={k.FPS},format=yuv420p,setpts=PTS-STARTPTS[b];[a][b]xfade=transition=fade:duration=0.8:'
+                    f'offset={da7 - 0.8:.3f}[v]', '-map', '[v]', '-map', '0:a', '-c:v', 'libx264', '-preset', 'veryfast',
+                    '-crf', '20', '-c:a', 'copy', '-r', str(k.FPS), str(o('a7x.mp4'))], check=True)
+    o('a7x.mp4').replace(o('a7.mp4'))
     p1 = [o(f'a{i}.mp4') for i in range(1, 8)]
 
     # ---------------------------------------------------------------- Partie 2 (après le jeu)
@@ -144,16 +186,19 @@ def main():
 
     assembler(p1, o('partie1.mp4'))
     assembler(p2, o('partie2.mp4'))
-    assembler([o('partie1.mp4'), o('partie2.mp4')], o('complet.mp4'))
+    assembler([o('partie1.mp4'), o('a8.mp4'), o('partie2.mp4')], o('complet.mp4'))
+    t = float(subprocess.run(['ffprobe', '-v', '0', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of',
+                              'csv=p=0', str(o('partie1.mp4'))], capture_output=True, text=True).stdout)
     video = o('coran-nouh-arche-v2.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(o('complet.mp4')), '-c:v', 'libx264', '-preset', 'slow',
+    cles = f'{t:.3f},{t + PERIODE:.3f},{t + BOUCLE:.3f}'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(o('complet.mp4')), '-force_key_frames', cles,
+                    '-c:v', 'libx264', '-preset', 'slow',
                     '-crf', '25', '-maxrate', '380k', '-bufsize', '760k', '-pix_fmt', 'yuv420p', '-c:a', 'aac',
                     '-b:a', '80k', '-movflags', '+faststart', str(video)], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '2', '-i', str(o('partie1.mp4')), '-frames:v', '1', '-q:v', '4',
                     str(o('coran-nouh-arche-v2.jpg'))], check=True)
-    t = float(subprocess.run(['ffprobe', '-v', '0', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of',
-                              'csv=p=0', str(o('partie1.mp4'))], capture_output=True, text=True).stdout)
-    print(f'pause_jeu.t = {t - 0.08:.2f} ; total {duree_audio(video):.1f} s')
+    print(f'pause_jeu = {{"t": {t - 0.08:.2f}, "jeu": "arche", "boucle": [{t:.2f}, {t + PERIODE:.2f}]}} ; '
+          f'total {duree_audio(video):.1f} s')
 
 
 if __name__ == '__main__':

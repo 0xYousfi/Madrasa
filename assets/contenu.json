@@ -2,7 +2,7 @@
  "note": "Manifeste du pack de contenu, fabriqué par tools/contenu.py. Ne pas modifier à la main.",
  "version": "2026-12-31",
  "schema": 1,
- "taille_totale": 15888884,
+ "taille_totale": 15888914,
  "fichiers": [
   {
    "chemin": "assets/arabe/ateliers.json",
@@ -1356,8 +1356,8 @@
   },
   {
    "chemin": "assets/lessons/coran-nouh-arche.json",
-   "taille": 3965,
-   "empreinte": "53489b2afc103d48"
+   "taille": 3995,
+   "empreinte": "f08bd7015981d52f"
   },
   {
    "chemin": "assets/lessons/coran-quraych.json",

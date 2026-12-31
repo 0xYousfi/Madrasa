@@ -24,6 +24,10 @@ void main() {
     final l = Lesson.fromJson(j);
     expect(l.pauseJeu?.jeu, 'arche');
     expect(l.pauseJeu!.t, greaterThan(0));
+    // La vidéo tourne en boucle sous le jeu (la pluie continue) : la boucle commence juste après l'arrêt.
+    expect(l.pauseJeu!.boucle, isNotNull);
+    expect(l.pauseJeu!.boucle!.$1, greaterThanOrEqualTo(l.pauseJeu!.t));
+    expect(l.pauseJeu!.boucle!.$2 - l.pauseJeu!.boucle!.$1, greaterThan(3));
     expect(l.pauseQuestion, isNull);
     expect(File('web/videos/${l.video}.mp4').existsSync(), isTrue);
   });

@@ -6,9 +6,9 @@ doit être celle des vidéos (« si on doit payer, on paye ») ; la première ve
 trop simple.*
 
 **Où** : DANS la vidéo de la leçon `coran-nouh-arche` (champ `"pause_jeu": {"t": 38.34, "jeu": "arche"}`), à la place
-de la question du milieu. La vidéo s'arrête sur l'arche ; l'image figée devient le décor du jeu (le même) ; sur
+de la question du milieu. La vidéo ne s'arrête pas : un passage de 5,2 s (le décor du jeu sous la même pluie, `boucle` dans `pause_jeu`) tourne en boucle sous le jeu, plus doucement, et le jeu ne dessine que les animaux par-dessus ; sur
 téléphone, le cadre passe en 0,6 s du 16:9 à un carré centré sur l'arche (la vidéo est recadrée, jamais déformée).
-À la fin, le cadre revient et la vidéo reprend au même instant. Pas d'autre écran, pas de temps mort : les planches
+À la fin, le cadre revient et la vidéo repart après la boucle. Pas d'autre écran, pas de temps mort : les planches
 sont chargées dès le début de la vidéo. Le jeu n'est pas dans la salle de jeux.
 
 **Sources** (revérifiées le 30 décembre) : Coran 11:40, Hamidullah mot pour mot, affiché à l'accueil du jeu :

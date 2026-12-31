@@ -77,8 +77,18 @@ class _LessonVideoState extends State<LessonVideo> {
   void _surveiller() {
     final m = widget._moment;
     final c = _controller;
-    if (m == null || c == null || _enPause) return;
+    if (m == null || c == null) return;
     final ici = c.value.position;
+    final debut = widget.pauseJeu?.boucleDebut, fin = widget.pauseJeu?.boucleFin;
+    if (_jeu && !_jeuSort && debut != null && fin != null) {
+      // Sous le jeu, le passage tourne en boucle : la pluie continue.
+      if (ici >= fin - const Duration(milliseconds: 120) || ici < debut - const Duration(milliseconds: 400)) {
+        c.seekTo(debut);
+      }
+      if (!c.value.isPlaying) c.play();
+      return;
+    }
+    if (_enPause) return;
     // On revient avant la question (vidéo revue, ou barre ramenée en arrière) : elle sera reposée.
     if (_posee && ici < m - const Duration(seconds: 1)) _posee = false;
     if (_posee || !c.value.isPlaying) return;
@@ -87,8 +97,15 @@ class _LessonVideoState extends State<LessonVideo> {
     if (ici >= avant && ici < m + const Duration(milliseconds: 1500)) {
       _posee = true;
       _enPause = true;
-      c.pause();
       widget.onPause?.call(true);
+      if (widget.pause == null && widget.pauseJeu?.boucle != null) {
+        // La vidéo ne s'arrête pas : elle tourne en boucle sous le jeu, plus doucement, sans couper ses voix.
+        Ecoute.lacher(this);
+        c.setVolume(0.35);
+        _ouvrirJeu();
+        return;
+      }
+      c.pause();
       if (widget.pause == null && widget.pauseJeu != null) _ouvrirJeu();
     }
   }
@@ -97,7 +114,7 @@ class _LessonVideoState extends State<LessonVideo> {
   /// le cadre s'agrandit en carré sur téléphone ; à la fin, il revient et la vidéo repart.
   void _ouvrirJeu() {
     setState(() => _jeu = true);
-    _controller?.seekTo(widget._moment!);
+    if (widget.pauseJeu?.boucle == null) _controller?.seekTo(widget._moment!);
     Future.delayed(const Duration(milliseconds: 650), () {
       if (mounted) Scrollable.ensureVisible(context, duration: const Duration(milliseconds: 300), alignment: 0.1);
     });
@@ -118,7 +135,9 @@ class _LessonVideoState extends State<LessonVideo> {
 
   void _reprendre() {
     final c = _controller;
-    final m = widget._moment;
+    // Après un jeu en boucle, la vidéo repart à la fin de la boucle.
+    final m = widget.pause == null ? (widget.pauseJeu?.boucleFin ?? widget._moment) : widget._moment;
+    c?.setVolume(1);
     if (!mounted) return;
     setState(() => _enPause = false);
     widget.onPause?.call(false);
@@ -201,6 +220,8 @@ class _LessonVideoState extends State<LessonVideo> {
             ClipRect(
               child: FittedBox(
                 fit: BoxFit.cover,
+                // Recadrée comme le décor du jeu (un peu à droite du centre, sur l'arche).
+                alignment: const Alignment(0.28, 0),
                 child: SizedBox(
                   width: c!.value.size.width == 0 ? 1280 : c!.value.size.width,
                   height: c!.value.size.height == 0 ? 720 : c!.value.size.height,
@@ -291,7 +312,7 @@ class _LessonVideoState extends State<LessonVideo> {
                 tween: Tween(begin: 0, end: _jeuSort ? 0 : 1),
                 duration: const Duration(milliseconds: 450),
                 builder: (context, o, enfant) => Opacity(opacity: o, child: enfant),
-                child: JeuArche(etroit: etroit, onFini: _finJeu),
+                child: JeuArche(etroit: etroit, fond: widget.pauseJeu?.boucle == null, onFini: _finJeu),
               ),
             ),
           if (_enPause && widget.pause != null)

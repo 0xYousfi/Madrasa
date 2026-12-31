@@ -88,13 +88,25 @@ class PauseChoice {
 /// s'arrête à [t], le jeu [jeu] s'ouvre en grand ; quand il est fini, la vidéo reprend à [t].
 /// Format : docs/format-lecon.md (`pause_jeu`).
 class PauseJeu {
-  const PauseJeu({required this.t, required this.jeu});
+  const PauseJeu({required this.t, required this.jeu, this.boucle});
 
   final double t;
   final String jeu;
 
-  Duration get moment => Duration(milliseconds: (t * 1000).round());
+  /// Le passage de la vidéo (début, fin en secondes) qui tourne en boucle sous le jeu : la pluie continue,
+  /// rien ne se fige. Après le jeu, la vidéo repart à la fin de la boucle. Sans boucle, la vidéo s'arrête.
+  final (double, double)? boucle;
 
-  factory PauseJeu.fromJson(Map<String, dynamic> j) =>
-      PauseJeu(t: (j['t'] as num).toDouble(), jeu: j['jeu'] as String);
+  Duration get moment => Duration(milliseconds: (t * 1000).round());
+  Duration? get boucleDebut => boucle == null ? null : Duration(milliseconds: (boucle!.$1 * 1000).round());
+  Duration? get boucleFin => boucle == null ? null : Duration(milliseconds: (boucle!.$2 * 1000).round());
+
+  factory PauseJeu.fromJson(Map<String, dynamic> j) {
+    final b = j['boucle'] as List?;
+    return PauseJeu(
+      t: (j['t'] as num).toDouble(),
+      jeu: j['jeu'] as String,
+      boucle: b == null ? null : ((b[0] as num).toDouble(), (b[1] as num).toDouble()),
+    );
+  }
 }

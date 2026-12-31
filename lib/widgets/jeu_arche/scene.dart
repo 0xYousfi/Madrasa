@@ -89,6 +89,7 @@ class _ScenePainter extends CustomPainter {
     required this.hauteur,
     required this.porte,
     required this.attend,
+    this.fond = true,
   });
 
   final List<_Bete> betes;
@@ -99,17 +100,22 @@ class _ScenePainter extends CustomPainter {
   final double porte;
   final _Bete? attend;
 
+  /// Faux : la vidéo en boucle montre déjà le décor et la pluie, on ne dessine que le jeu par-dessus.
+  final bool fond;
+
   @override
   void paint(Canvas canvas, Size size) {
     final decor = planches?.decor;
     final (x0, x1) = _Scene.cadre;
-    if (decor != null) {
+    if (!fond) {
+      // rien : l'image de la vidéo est dessous
+    } else if (decor != null) {
       final src = Rect.fromLTWH(decor.width * x0, 0, decor.width * (x1 - x0), decor.height.toDouble());
       canvas.drawImageRect(decor, src, Offset.zero & size, Paint()..filterQuality = FilterQuality.medium);
     } else {
       _decorDessine(canvas, size);
     }
-    _flaques(canvas, size);
+    if (fond) _flaques(canvas, size);
     if (porte > 0) {
       final p = _Scene.ecran(_Scene.porte, size);
       canvas.drawCircle(p.translate(0, -size.height * 0.04), size.height * 0.07,
@@ -126,7 +132,7 @@ class _ScenePainter extends CustomPainter {
     for (final g in grains) {
       canvas.drawCircle(_Scene.ecran(g.pos, size), 2.6, Paint()..color = g.couleur.withValues(alpha: g.vie.clamp(0, 1)));
     }
-    _pluie(canvas, size);
+    if (fond) _pluie(canvas, size);
   }
 
   void _animal(Canvas canvas, Size size, _Bete b) {
