@@ -38,3 +38,27 @@ jeu s'ouvre par-dessus la leçon, puis la vidéo reprend. Le champ `jeu` (moment
 leçon de Nouh.
 
 **Montage** : `tools/videos/coran_nouh.py` (pluie douce dessinée par nous sur le clip ; les animaux du jeu montent la rampe). 52,9 s, pause du jeu à 38,34 s.
+
+## Version 3 (31 décembre) : tout est animé
+
+Retour du propriétaire : la v2 avait trop d'images fixes avec une caméra qui bouge ; l'enfant doit être vu en
+train de ramasser pendant que les autres rigolent ; une arche pleine est fermée, elle ne flotte pas porte ouverte.
+Même texte, mêmes voix (aucune voix à refaire) ; chaque plan devient un vrai clip (5 s) où quelque chose bouge.
+
+| Plan | Image de départ | Ce qui bouge dans le clip |
+| --- | --- | --- |
+| 1 | `c1-ramasse` (retouche de la cour) | L'enfant de dos se penche et ramasse un papier ; au fond, les copains rigolent |
+| 2 | `c1-rires` (retouche) | Les copains rigolent gentiment et repartent jouer au ballon |
+| 3 | `n2-village` (existe) | Les palmiers bougent, la fumée monte, des oiseaux passent |
+| 4 | `n3-soir` (retouche) | La nuit tombe, les lampes s'allument, les étoiles apparaissent |
+| 5 | `n4-chantier` (clip existant) | — |
+| 6 | `n5-chemin` (retouche) | Un peu de poussière sur le chemin vide, des oiseaux s'envolent ; rires au loin (son) |
+| 7 | `n6-chantier-fin` (existe) | La caméra s'approche, des copeaux tombent, coups de marteau au loin (son) |
+| 8 | `n7-pluie` (clip existant, du décor du jeu) | — puis le jeu, sur la même image |
+| 9 | `n8-animaux` (retouche du décor) | Les animaux montent la rampe deux par deux sous la pluie douce |
+| 10 | `n8b-porte` (retouche) | La porte est fermée, la pluie tombe, la caméra recule |
+| 11 | `n9-fermee` (retouche) | L'arche fermée flotte au calme ; la pluie s'arrête, le soleil revient |
+| 12 | `c2-cour-fin` (clip existant) | — |
+
+**Coût** : 11 retouches ≈ 0,44 $ (commande prête : `tools/fal/prets/coran-nouh-v3-images.json`), puis 9 clips
+Kling 2.5 turbo pro ≈ 3,15 $, après contrôle des images. Total ≈ 3,60 $.
