@@ -1,118 +1,28 @@
 {
- "etape": "retouche",
+ "etape": "clips",
  "dossier": "essais/fal/nouh-v3",
- "plafond_passage_usd": 0.5,
- "note": "Vidéo de Nouh, version animée (storyboard docs/conception/pilote-video/coran-nouh-arche.md, v3) : 11 images de départ retouchées depuis les images déjà faites (même style, même arche que le jeu). L'enfant de dos ; ni Nouh, ni les croyants, ni les moqueurs ; l'arche fermée quand elle flotte. Environ 0,44 $.",
- "retouches": [
+ "plafond_passage_usd": 0.75,
+ "note": "Vidéo de Nouh, version animée : les 2 clips des remarques du propriétaire (l'enfant qui ramasse pendant que les copains rigolent ; l'arche fermée qui flotte). Environ 0,70 $, sur le solde restant (0,90 $).",
+ "clips": [
   {
-   "id": "c1-ramasse-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c1-cour-5.jpg",
+   "plan": "c1-ramasse",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The child seen from behind bends down, picks up the crumpled paper from the ground and stands up holding it; the child's face stays hidden, always seen from behind. In the background, the three classmates laugh together, one points toward the playground, then they turn away to play. Gentle breeze in the trees. Friendly and calm, stylized 3D animation, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh-v3/images/c1-ramasse-k5.jpg",
+   "duree": 5,
    "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "In the foreground, the 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face never visible, bends down and picks up a crumpled paper from the ground with one hand. In the background, the three classmates laugh together, one points toward the playground. No text. Keep exactly the same camera, light, colors and stylized 3D animation style."
+    "duration": "5"
+   }
   },
   {
-   "id": "c1-ramasse-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c1-cour-5.jpg",
+   "plan": "n9-fermee",
+   "modele": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "prompt": "The wooden ark with its door closed floats and bobs very gently on the calm water, soft ripples spread around it; the last light raindrops stop, the clouds part and the warm golden sunlight grows brighter. The door stays closed. No waves, no people, no animals. Calm and gentle, stylized 3D animation, no text.",
+   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh-v3/images/n9-fermee-k23.jpg",
+   "duree": 5,
    "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "In the foreground, the 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face never visible, bends down and picks up a crumpled paper from the ground with one hand. In the background, the three classmates laugh together, one points toward the playground. No text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "c1-rires-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c1-cour-5.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Closer view from just behind the 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face never visible, who holds a crumpled paper: in front, the three classmates laugh kindly and turn away to run and play with a ball. Friendly, not mean, nothing scary. No text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "c1-rires-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/c1-cour-5.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Closer view from just behind the 7-year-old child in neutral clothes (simple sweater and trousers), seen only from behind, face never visible, who holds a crumpled paper: in front, the three classmates laugh kindly and turn away to run and play with a ball. Friendly, not mean, nothing scary. No text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n3-soir-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n2-village-23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The same village at dusk: deep blue sky with the first stars, warm lamps lit in a few windows, smoke rising from a roof, palm trees in a soft evening breeze. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n5-chemin-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n2-village-23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The same village path, seen lower and closer: an empty dusty path, footprints in the sand, a little dust swirling; far away on a green hill, the wooden hull of a boat under construction. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n8-animaux-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Soft gentle rain falls and the sky is grey-blue. Animals walk calmly two by two up the wooden ramp toward the open door of the ark: a pair of sheep, then a pair of camels, then a pair of giraffes behind them. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n8-animaux-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Soft gentle rain falls and the sky is grey-blue. Animals walk calmly two by two up the wooden ramp toward the open door of the ark: a pair of sheep, then a pair of camels, then a pair of giraffes behind them. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n8b-porte-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/jeu-arche/images/decor-arche-23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "Soft gentle rain falls, the grass is wet and shiny, the sky is grey-blue. The door of the ark is now fully closed, flush with the hull, and the ramp is gone. Nobody, no people, no animals outside, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n9-fermee-k5",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n9-flotte-k23.jpg",
-   "options": {
-    "seed": 5,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The door of the ark is fully closed, flush with the hull, and there is no ramp or plank. The ark floats peacefully on calm wide water; light rain is ending and warm sunlight breaks through soft clouds. Nothing scary, no big waves. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
-  },
-  {
-   "id": "n9-fermee-k23",
-   "modele": "fal-ai/flux-pro/kontext",
-   "image_url": "https://raw.githubusercontent.com/0xYousfi/Madrasa/main/essais/fal/nouh/images/n9-flotte-k23.jpg",
-   "options": {
-    "seed": 23,
-    "guidance_scale": 3.5
-   },
-   "prompt": "The door of the ark is fully closed, flush with the hull, and there is no ramp or plank. The ark floats peacefully on calm wide water; light rain is ending and warm sunlight breaks through soft clouds. Nothing scary, no big waves. Nobody, no people, no text. Keep exactly the same camera, light, colors and stylized 3D animation style."
+    "duration": "5"
+   }
   }
  ]
 }
