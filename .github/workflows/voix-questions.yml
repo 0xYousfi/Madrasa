@@ -1,0 +1,52 @@
+name: Voix des questions (Piper)
+
+# Quand une leçon change, refait les petites voix de ses questions et de ses retours (tools/voix/questions.py :
+# seuls les textes nouveaux ou changés sont refaits). Ensuite, relance l'envoi sur R2 et la version web : un envoi
+# fait par ce workflow ne relance pas les autres tout seul.
+on:
+  push:
+    branches: [main]
+    paths: ['assets/lessons/*.json', 'tools/voix/questions.py', '.github/workflows/voix-questions.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: voix-questions
+
+jobs:
+  voix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installer Piper et la voix française
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1 || true
+          pip install piper-tts==1.2.0 numpy
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium
+          curl -sSLf -o voix.onnx "$base/fr_FR-siwis-medium.onnx"
+          curl -sSLf -o voix.onnx.json "$base/fr_FR-siwis-medium.onnx.json"
+
+      - name: Fabriquer les voix des questions
+        run: python3 tools/voix/questions.py voix.onnx
+
+      - name: Enregistrer, puis relancer l'envoi sur R2 et la version web
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add medias/audio/questions assets/audio/chapitres tools/voix/sortie
+          if git diff --cached --quiet; then echo "Rien de nouveau."; exit 0; fi
+          git commit -m "Voix des questions (provisoire, Piper) fabriquées par GitHub Actions"
+          git pull --rebase -q origin main
+          git push
+          gh workflow run r2.yml --ref main
+          gh workflow run web.yml --ref main
