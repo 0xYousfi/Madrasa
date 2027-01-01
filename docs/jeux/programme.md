@@ -17,7 +17,7 @@
 | Mémoire auditive (arabe) | **L'écho des lettres** : écouter 2 à 6 lettres arabes, les toucher dans le même ordre | Retenu (30 décembre) |
 | Contrôle de soi | **La graine patiente** : arroser seulement quand la terre est sèche ; une vraie graine à la maison | Retenu (30 décembre) |
 | Nombres | **Le partage juste** : répartir des dattes à parts égales entre les assiettes de la famille | Retenu (30 décembre) |
-| Vision dans l'espace | **Les pièces de la lanterne** : reconstruire une lanterne, un chameau, un palmier (tangram) | Retenu (30 décembre) |
+| Vision dans l'espace | **Les pièces de la lanterne** : reconstruire une lanterne, un chameau, un palmier (tangram) | **Construit**, principe à valider (`docs/jeux/lanterne.md`) |
 | Mémoire de travail | **La suite des lanternes** : répéter une suite de lanternes qui s'allument, de plus en plus longue | Proposé |
 | Attention | **L'intrus** : trouver l'objet qui n'est pas de la même famille | Proposé |
 | Attention | **Les différences** entre deux dessins | Proposé |

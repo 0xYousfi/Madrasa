@@ -89,6 +89,16 @@ final games = <GameInfo>[
     lowerIsBetter: false,
     recordLabel: (n) => '$n labyrinthes sur 3',
   ),
+  GameInfo(
+    id: 'lanterne',
+    title: 'Les pièces de la lanterne',
+    skill: 'Vision dans l\'espace',
+    route: '/jeux/lanterne',
+    icon: Icons.extension_rounded,
+    color: const Color(0xFF8A5A00),
+    lowerIsBetter: true,
+    recordLabel: (n) => n == 0 ? 'sans faute' : '$n pièces mal placées',
+  ),
 ];
 
 /// L'en-tête d'un jeu : retour, titre, compétence et niveau.
