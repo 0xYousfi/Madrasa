@@ -41,7 +41,7 @@ const figuresLanterne = <String, List<List<Offset>>>{
     [Offset(5.5, 0.3), Offset(7, 1.0), Offset(5.5, 1.7)],
     [Offset(3.6, 3), Offset(4.4, 3), Offset(4.4, 4.8), Offset(3.6, 4.8)],
     [Offset(1.6, 3), Offset(2.4, 3), Offset(2.4, 4.8), Offset(1.6, 4.8)],
-    [Offset(1.5, 1.5), Offset(0.6, 2.8), Offset(1.5, 2.6)],
+    [Offset(1.5, 1.5), Offset(0.5, 2.8), Offset(1.5, 2.6)],
   ],};
 
 /// Le nom d'une figure, et ce qu'on peut faire ensuite avec Papa ou Maman (la vraie vie).
