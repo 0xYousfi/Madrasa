@@ -159,12 +159,12 @@ void main() {
       await progressStore.load(profileId: 'enfant2');
     });
 
-    testWidgets('la salle de jeux montre les six jeux', (tester) async {
+    testWidgets('la salle de jeux montre les sept jeux', (tester) async {
       tester.view.physicalSize = const Size(400, 1900);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       await tester.pumpWidget(const MaterialApp(home: GamesRoomScreen()));
-      for (final t in ['Les paires', 'Attrape les dattes', 'La tour de cubes', 'Le cube des formes', 'Le labyrinthe en relief', 'Les pièces de la lanterne']) {
+      for (final t in ['Les paires', 'Attrape les dattes', 'La tour de cubes', 'Le cube des formes', 'Le labyrinthe en relief', 'Les pièces de la lanterne', 'L\'écho des lettres']) {
         expect(find.text(t), findsOneWidget, reason: t);
       }
     });

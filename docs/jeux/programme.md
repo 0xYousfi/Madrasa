@@ -14,7 +14,7 @@
 | Rotation mentale (3D) | **Le cube des formes** : quelle face sera devant après les quarts de tour ? lettres arabes | **Construit** (`docs/jeux/cube.md`) |
 | Logique et planification (3D) | **Le labyrinthe en relief** : la datte glisse jusqu'au mur, la mener au panier ; les directions | **Construit** (`docs/jeux/labyrinthe.md`) |
 | Apparier, compter (récit de Nouh) | **Deux par deux** : dans la leçon de Nouh, faire monter les animaux par couples ; animaux animés au rendu des vidéos | **Pilote** (`docs/jeux/arche.md`) |
-| Mémoire auditive (arabe) | **L'écho des lettres** : écouter 2 à 6 lettres arabes, les toucher dans le même ordre | Retenu (30 décembre) |
+| Mémoire auditive (arabe) | **L'écho des lettres** : écouter 2 à 6 lettres arabes, les toucher dans le même ordre | **Construit**, principe à valider (`docs/jeux/echo.md`) |
 | Contrôle de soi | **La graine patiente** : arroser seulement quand la terre est sèche ; une vraie graine à la maison | Retenu (30 décembre) |
 | Nombres | **Le partage juste** : répartir des dattes à parts égales entre les assiettes de la famille | Retenu (30 décembre) |
 | Vision dans l'espace | **Les pièces de la lanterne** : reconstruire une lanterne, un chameau, un palmier (tangram) | **Construit**, principe à valider (`docs/jeux/lanterne.md`) |

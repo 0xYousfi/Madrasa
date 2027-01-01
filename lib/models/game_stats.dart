@@ -55,7 +55,7 @@ class GameStats extends ChangeNotifier {
   AgeBand get _age => profileStore.active?.age ?? AgeBand.moyens;
 
   /// Nombre de niveaux de chaque jeu (docs/jeux/programme.md, « La difficulté par étape »).
-  static const maxLevels = {'paires': 12, 'dattes': 12, 'cubes': 12, 'labyrinthe': 12, 'cube': 5, 'lanterne': 12};
+  static const maxLevels = {'paires': 12, 'dattes': 12, 'cubes': 12, 'labyrinthe': 12, 'cube': 5, 'lanterne': 12, 'echo': 12};
   static int maxOf(String game) => maxLevels[game] ?? 5;
 
   /// Le niveau de chaque pause-jeu du chemin (champ « niveau » de assets/path.json),

@@ -99,6 +99,16 @@ final games = <GameInfo>[
     lowerIsBetter: true,
     recordLabel: (n) => n == 0 ? 'sans faute' : '$n pièces mal placées',
   ),
+  GameInfo(
+    id: 'echo',
+    title: 'L\'écho des lettres',
+    skill: 'Mémoire des sons',
+    route: '/jeux/echo',
+    icon: Icons.hearing_rounded,
+    color: const Color(0xFF0F6B63),
+    lowerIsBetter: false,
+    recordLabel: (n) => '$n échos sur 4',
+  ),
 ];
 
 /// L'en-tête d'un jeu : retour, titre, compétence et niveau.

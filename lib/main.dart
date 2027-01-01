@@ -13,6 +13,7 @@ import 'screens/parents_screen.dart';
 import 'screens/challenge_screen.dart';
 import 'screens/games/catch_game_screen.dart';
 import 'screens/games/cube_game_screen.dart';
+import 'screens/games/echo_game_screen.dart';
 import 'screens/games/games_room_screen.dart';
 import 'screens/games/maze_game_screen.dart';
 import 'screens/games/lanterne_game_screen.dart';
@@ -134,6 +135,7 @@ Map<String, WidgetBuilder> appRoutes() => {
       '/jeux': (_) => const GamesRoomScreen(),
       '/jeux/paires': (_) => const MemoryGameScreen(),
       '/jeux/lanterne': (_) => const LanterneGameScreen(),
+      '/jeux/echo': (_) => const EchoGameScreen(),
       '/jeux/dattes': (_) => const CatchGameScreen(),
       '/jeux/cubes': (_) => const TowerGameScreen(),
       '/jeux/cube': (_) => const CubeGameScreen(),
