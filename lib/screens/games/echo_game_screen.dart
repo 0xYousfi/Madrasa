@@ -151,7 +151,11 @@ class _EchoGameScreenState extends State<EchoGameScreen> {
     for (final i in _suite) {
       if (jeton != _jeton || !mounted) return;
       setState(() => _allumee = _cfg.lumiere ? i : null);
-      await Future.wait([Voix.jouer([_cases[i].son]), Future.delayed(const Duration(milliseconds: 750))]);
+      // On attend la fin du son (1,6 s au plus : un son qui ne se charge pas ne bloque pas le jeu).
+      await Future.wait([
+        Future.any([Voix.jouer([_cases[i].son]), Future.delayed(const Duration(milliseconds: 1600))]),
+        Future.delayed(const Duration(milliseconds: 750)),
+      ]);
       if (jeton != _jeton || !mounted) return;
       setState(() => _allumee = null);
       await Future.delayed(const Duration(milliseconds: 280));

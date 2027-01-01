@@ -42,8 +42,9 @@ void main() {
   testWidgets('la voix dit l\'écho, puis l\'enfant touche', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await progressStore.load(profileId: 'enfant1');
+    await tester.runAsync(() => Arabe.load());
     await tester.pumpWidget(const MaterialApp(home: EchoGameScreen()));
-    for (var i = 0; i < 40; i++) {
+    for (var i = 0; i < 60; i++) {
       await tester.pump(const Duration(milliseconds: 200));
     }
     expect(find.text('À toi : touche les lettres dans le même ordre.'), findsOneWidget);
