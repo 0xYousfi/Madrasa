@@ -43,10 +43,14 @@ void main() {
     SharedPreferences.setMockInitialValues({});
     await progressStore.load(profileId: 'enfant1');
     await tester.runAsync(() => Arabe.load());
+    EchoGameScreen.sons = false;
+    addTearDown(() => EchoGameScreen.sons = true);
     await tester.pumpWidget(const MaterialApp(home: EchoGameScreen()));
     for (var i = 0; i < 60; i++) {
       await tester.pump(const Duration(milliseconds: 200));
     }
+    // En cas d'échec, on voit ce que l'écran montrait.
+    debugPrint('Textes : ${tester.widgetList<Text>(find.byType(Text)).map((t) => t.data).join(' | ')}');
     expect(find.text('À toi : touche les lettres dans le même ordre.'), findsOneWidget);
     await tester.tap(find.descendant(of: find.byType(Wrap), matching: find.byType(GestureDetector)).first);
     await tester.pump(const Duration(seconds: 3));

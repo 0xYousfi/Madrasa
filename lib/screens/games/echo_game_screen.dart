@@ -16,6 +16,9 @@ import 'game_common.dart';
 class EchoGameScreen extends StatefulWidget {
   const EchoGameScreen({super.key});
 
+  /// Faux dans les tests : l'écho se joue en silence, au même rythme.
+  static bool sons = true;
+
   @override
   State<EchoGameScreen> createState() => _EchoGameScreenState();
 }
@@ -153,7 +156,9 @@ class _EchoGameScreenState extends State<EchoGameScreen> {
       setState(() => _allumee = _cfg.lumiere ? i : null);
       // On attend la fin du son (1,6 s au plus : un son qui ne se charge pas ne bloque pas le jeu).
       await Future.wait([
-        Future.any([Voix.jouer([_cases[i].son]), Future.delayed(const Duration(milliseconds: 1600))]),
+        if (EchoGameScreen.sons)
+          Future.any([Voix.jouer([_cases[i].son]), Future.delayed(const Duration(milliseconds: 1600))])
+              .catchError((_) {}),
         Future.delayed(const Duration(milliseconds: 750)),
       ]);
       if (jeton != _jeton || !mounted) return;
@@ -173,7 +178,7 @@ class _EchoGameScreenState extends State<EchoGameScreen> {
 
   void _toucher(int i) {
     if (_phase != _Phase.joue) return;
-    Voix.jouer([_cases[i].son]);
+    if (EchoGameScreen.sons) Voix.jouer([_cases[i].son]);
     final bon = _suite[_pos] == i;
     HapticFeedback.selectionClick();
     setState(() {
