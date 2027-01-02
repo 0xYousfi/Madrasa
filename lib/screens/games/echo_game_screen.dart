@@ -14,7 +14,10 @@ import 'game_common.dart';
 /// L'écho des lettres (docs/jeux/echo.md) : la mémoire auditive, en arabe.
 /// La voix dit quelques syllabes (بَ، تُ…) ; l'enfant touche les lettres dans le même ordre.
 class EchoGameScreen extends StatefulWidget {
-  const EchoGameScreen({super.key});
+  const EchoGameScreen({super.key, this.lettres});
+
+  /// Les lettres déjà chargées (tests) ; sinon celles d'assets/arabe/lettres.json.
+  final List<Lettre>? lettres;
 
   /// Faux dans les tests : l'écho se joue en silence, au même rythme.
   static bool sons = true;
@@ -130,9 +133,9 @@ class _EchoGameScreenState extends State<EchoGameScreen> {
     _reussis = 0;
     _result = null;
     _phase = _Phase.charge;
-    final a = await Arabe.load();
+    final lettres = widget.lettres ?? (await Arabe.load()).lettres;
     if (!mounted) return;
-    setState(() => _cases = tirerCases(a.lettres, _cfg, _rnd));
+    setState(() => _cases = tirerCases(lettres, _cfg, _rnd));
     _echoSuivant();
   }
 

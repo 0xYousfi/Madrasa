@@ -42,10 +42,10 @@ void main() {
   testWidgets('la voix dit l\'écho, puis l\'enfant touche', (tester) async {
     SharedPreferences.setMockInitialValues({});
     await progressStore.load(profileId: 'enfant1');
-    await tester.runAsync(() => Arabe.load());
+    final a = (await tester.runAsync(() => Arabe.load()))!;
     EchoGameScreen.sons = false;
     addTearDown(() => EchoGameScreen.sons = true);
-    await tester.pumpWidget(const MaterialApp(home: EchoGameScreen()));
+    await tester.pumpWidget(MaterialApp(home: EchoGameScreen(lettres: a.lettres)));
     for (var i = 0; i < 60; i++) {
       await tester.pump(const Duration(milliseconds: 200));
     }
